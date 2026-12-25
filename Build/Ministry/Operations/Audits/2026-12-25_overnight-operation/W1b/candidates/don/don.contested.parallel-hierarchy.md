@@ -13,6 +13,9 @@ confidence:
   formation_confidence: Contested
   divergence_note: null
 sources:
+- source_id: don.source.gesta-collationis-carthaginiensis-411
+  locus: 'act III.258, the letter of Januarianus and the other Donatist bishops, read out on the third day: a defence of their case from scripture, with a list of those who had persecuted them -- cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 129601-130040; a cleaner extract is quoted in cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 230-240'
+  license: public-domain
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
   locus: 'the 411 Conference acts: the mandate roll-call and bishop counts, the naming contest, and Marcellinus''s own statement that the rescript had already assigned the name'
   license: public-domain
@@ -41,8 +44,7 @@ held_against:
   that he can argue they acknowledged belonging not to the Church of Christ but to a man's faction, and
   the rival's popular song names them the same way (don.term.pars-donati;
   don.source.augustine-psalmus-contra-partem-donati)
-- The catholicity argument was pressed on the record at 411 and this communion's answer to it was procedural
-  rather than substantive. The other side asked that the accusations made against a church spread through
+- The catholicity argument was pressed on the record at 411 and this communion's first answer to it was procedural. A longer answer from scripture came in the bishops' letter on the third day (III.258). The other side asked that the accusations made against a church spread through
   the whole earth be heard that day and found true or false; Petilian answered that the name they claim
   is empty until the case is decided - which contests the timing of the title, not the geographical argument
   behind it (don.story.conference-of-carthage-411)
@@ -53,8 +55,7 @@ held_against:
 - Individual bishops' conduct and motives - as against the bare institutional fact - reach this record hostile-mediated
   throughout, Optatus Gildonianus's characterization being this world's own named example
   (don.gravity.parallel-hierarchy's own divergence_note)
-- No vendored source gives this communion's own everyday self-naming in its own words - what Augustine
-  actually calls them, and in which contexts, remains an open question. The name this movement is
+- This communion's own formal name for itself is on the record. Its bishops wrote in 411 as "bishops of the catholic truth, which suffers persecution and does not inflict it" (Gesta III.258). What ordinary members called themselves is not known. The name this movement is
   remembered by was given to it by the people who defeated it (don.term.pars-donati)
 concedes: >-
   The bare institutional fact is Documented to an unusually high degree even by this world's hostile-source
@@ -62,8 +63,7 @@ concedes: >-
   hierarchies existed and contested the same sees - so nothing here is contested about the church's
   existence. Three things are conceded about the claim built on it. The precise numbers count different things. Augustine gives the officials' own count from the conference. It had 279 names on the Donatist side, including absent bishops for whom others had signed and one who had died, against 286 Catholics present, of whom twenty had not signed. So 266 signatures and twenty unsigned make the 286, and the 279 is a list of names, not of men in the room. The
   claim's confidence about institutional continuity ends precisely where the vendored record ends, not
-  where the movement itself ended. And the catholicity argument was never answered on its own terms in
-  any surviving text of this communion's own.
+  where the movement itself ended. And the argument about the worldwide church was answered, in this communion's own words, by the bishops' letter read at Carthage in 411. It says the scriptures foretell a church holy and without stain everywhere. That answer turns the question from where the church is to what it is.
 divergence_partners:
 - ijc.contested.primacy-reception (world imperial-juridical) - a genuine and unusually exact divergence,
   because each claim is the other's counter-evidence. That claim holds that Rome's primacy claim was

@@ -13,6 +13,9 @@ confidence:
   formation_confidence: Contested
   divergence_note: null
 sources:
+- source_id: don.source.augustine-donatist-correspondence
+  locus: 'Letter XCIII, section 43: Tyconius on a council of 270 Donatist bishops at Carthage, which let traditors be received without baptism if they refused it, and on Donatus keeping communion with bishops who did so -- cic/texts/npnf101_augustine-confessions-letters.xml, lines 39045-39072'
+  license: public-domain
 - source_id: don.source.augustine-on-baptism-against-the-donatists
   locus: seven books written to answer this doctrine - the traditor/ordination/sacrament chain as Augustine
     reconstructs it in order to refute it, and the Bagai reception turned against it
@@ -47,7 +50,7 @@ held_against:
   accusing side, and he denied having been to Numidia. The confession's own extraction
   under threat is a real reason to hold the finding loosely; it is not a reason to say the inquiry found
   in this communion's favor, which it did not (don.story.acta-purgationis-felicis)
-- The doctrine's own councils did not apply it to themselves. At Bagai in 394 a council condemned the Maximianists in the imagery of shipwrecked corpses. Two or three years later the same communion received Felicianus of Musti and Praetextatus of Assuris back into office without rebaptism and without reordination, and Augustine made exactly that
+- The doctrine was not always applied. Tyconius told of an early council of 270 Donatist bishops that let traditors into communion without baptism (Augustine, Letter 93.43). At Bagai in 394 a council condemned the Maximianists in the imagery of shipwrecked corpses. Two or three years later the same communion received Felicianus of Musti and Praetextatus of Assuris back into office without rebaptism and without reordination, and Augustine made exactly that
   the center of his case - if reordination could be waived there, on the mainstream party's own authority,
   the absolute rule did not hold even for the party that preached it most fiercely
   (don.story.bagai-reconciliation; don.gravity.rigor-against-reception)

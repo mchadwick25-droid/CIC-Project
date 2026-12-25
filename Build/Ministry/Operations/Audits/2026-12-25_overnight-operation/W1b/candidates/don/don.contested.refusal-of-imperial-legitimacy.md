@@ -16,6 +16,9 @@ sources:
 - source_id: don.source.optatus-appendix-of-documents
   locus: 'Appendix V, Constantine after Arles, 314: "they are appealing to my judgement" -- cic/texts/optatus_against-the-donatists.txt, lines 7123-7139; Appendix VI, Constantine to the Donatist bishops, 315, on their demand that the case be tried again -- lines 7141-7149'
   license: public-domain
+- source_id: don.source.gesta-collationis-carthaginiensis-411
+  locus: 'act III.258, the letter of Januarianus and the other Donatist bishops, read out on the third day: a defence of their case from scripture, with a list of those who had persecuted them -- cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 129601-130040; a cleaner extract is quoted in cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 230-240'
+  license: public-domain
 - source_id: don.source.optatus-against-the-donatists
   locus: Book III - Donatus's reported retort, Quid est imperatori cum ecclesia?, the one directly-quoted
     Donatist utterance corroborating the interpretive frame, reaching this record inside a hostile narrative
@@ -44,7 +47,7 @@ held_against:
   one directly-quoted Donatist utterance - Donatus's retort - which reaches this record inside Optatus's
   own hostile narrative frame, not through any Donatist-authored text
   (don.gravity.refusal-of-imperial-legitimacy's own divergence_note)
-- The rejection of Arles was not a refusal of the emperor. This communion appealed from the bishops at Arles to Constantine's own judgment, and he answered that they asked judgment from one who was himself waiting for the judgment of Christ. The refusal of the chairs had its own stated reason, that Christ had stood before the governor. This communion also turned to the same imperial machinery on other occasions - the 313 petition to Constantine forwarded
+- The rejection of Arles was not a refusal of the emperor. This communion appealed from the bishops at Arles to Constantine's own judgment, and he answered that they asked judgment from one who was himself waiting for the judgment of Christ. The refusal of the chairs had its own stated reasons. Petilian said that Christ had stood before the governor, and Augustine reports that the Donatists also cited the psalm that forbids sitting with the wicked (Breviculus III.9.18). This communion also turned to the same imperial machinery on other occasions - the 313 petition to Constantine forwarded
   through Anulinus's relatio, the 361 petition to Julian for restoration of confiscated basilicas, and
   the 390s invocation of existing imperial and proconsular anti-heretical legislation against its own Maximianist
   dissidents. The earliest of them is not a late drift but the founding moment itself
@@ -59,8 +62,7 @@ held_against:
   - and then said he was nevertheless bound to follow the imperial rescript, which had already been pleased
   to call the other side by it. Our own bishops both denied the court's standing and argued inside it for
   three days (don.story.conference-of-carthage-411)
-- No Donatist-authored account of any of this survives - no chronicle of Arles, no administrative record
-  of the Macarian repression, no reception of the 411 verdict in this communion's own words. The verdict
+- Little Donatist-authored account of any of this survives. There is no chronicle of Arles and no administrative record of the Macarian repression. There is a long letter of defence by Januarianus and the other bishops, read into the acts of 411 (III.258), and one answer by Emeritus in 418 on whether he had been beaten by truth or crushed by power. The verdict
   itself is not in the numbered acts read for this world's record, and Doc_08 declines to let the hostile
   record's account of it stand in for the missing one (don.core.donatism thin_topics;
   don.gravity.refusal-of-imperial-legitimacy)

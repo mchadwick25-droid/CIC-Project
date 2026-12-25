@@ -25,6 +25,9 @@ sources:
 - source_id: don.source.augustine-answer-to-petilian
   locus: 'Book II, Petilian''s letter quoted chapter by chapter, with some of its longest runs of scripture at chapters 32-49 and 63-79 -- cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 16452-16877 and 17102-17336'
   license: public-domain
+- source_id: don.source.gesta-collationis-carthaginiensis-411
+  locus: 'act III.258, the letter of Januarianus and the other Donatist bishops, read out on the third day: a defence of their case from scripture, with a list of those who had persecuted them -- cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 129601-130040; a cleaner extract is quoted in cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 230-240'
+  license: public-domain
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
   locus: the third day of the 411 conference - Emeritus answering the wheat and the tares verse against
     verse
@@ -64,7 +67,7 @@ text: >-
   stopped and all guilty before God; if you were of the world, the world
   would love its own, but because you are not of it, therefore it hates
   you; if any man love the world, the love of the Father is not in him.
-  That is our reading in one exchange. A letter of our bishop Petilian shows more. He quotes scripture on almost every page. He takes the Beatitudes one by one against our rivals. He hears our baptism in the psalm of the shepherd and the still waters. Even there he keeps to the same quarrel. We went to the text for a test of
+  That is our reading in one exchange. A letter of our bishop Petilian shows more. He quotes scripture on almost every page. He takes the Beatitudes one by one against our rivals. He hears our baptism in the psalm of the shepherd and the still waters. Even there he keeps to the same quarrel. So does the long letter our bishops had read out at Carthage in 411. It runs from text to text to show that the church must be pure. We went to the text for a test of
   which of two visible churches was the true one, and we found the
   church described as the party the world hates rather than the party it
   favors.
@@ -100,7 +103,7 @@ positions:
 tensions:
 - we cannot state which books we treated as scripture; nothing surviving from us settles it, and no canon
   list of ours is asserted here
-- our bishops handle scripture at length in two places, the exchange of 411 and the letter of Petilian; the first is in a badly damaged copy, and the second is quoted piece by piece by the man answering it
+- our bishops handle scripture at length in the acts of 411, in debate and in their own letter, and in the letter of Petilian; the acts are in a badly damaged copy, and Petilian is quoted piece by piece by the man answering him
 - the annual reading is attested through a seventeenth-century editor's note and a modern literary historian
   rather than directly, and the sermon's own full Latin has not been read here beyond checked passages
 relations: []

@@ -48,8 +48,7 @@ held_against:
 - The 390s instance turns the machinery on this communion's own dissidents - the identical use it condemns
   when the machinery is turned on itself. Whatever else the three instances are, they are not symmetrical
   with the refusal in what they ask the state to do
-- No account of the tension from this side survives at all. There is no Donatist chronicle, administrative
-  record, or documentary self-defense of any of these acts, so nothing in the record shows this communion
+- No account of the tension from this side survives at all. There is no Donatist chronicle or administrative record of any of these acts, and the bishops' letter of defence in the acts of 411 (III.258) has not been read closely for it, so nothing yet read shows this communion
   reasoning about the gap, defending it, or noticing it (don.core.donatism thin_topics)
 concedes: >-
   Every one of these instances is Documented on its own historical terms and none of them is disputed,

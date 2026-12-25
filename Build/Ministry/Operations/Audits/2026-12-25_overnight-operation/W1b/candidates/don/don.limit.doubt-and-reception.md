@@ -20,7 +20,7 @@ sources:
   license: public-domain
 relations: []
 statement: Was there room among us for doubt? I will not pretend anything of ours can answer that from the inside. What we can show you is the voice of those who held firm -- the martyrs, the councils, the bishops who argued
-  the case. What a believer felt who wavered or feared, no one of ours wrote down. Augustine tells what some said after the laws had pushed them into his church. We already knew this was true, some said, but old custom held us. We thought it did not matter where we kept the faith of Christ, said others. He had good reason to repeat it, and they had good reason to say it. After the ruling at Carthage in 411, he says, our bishops told the people that the judge had been bribed and had given his sentence by night. That is how our leaders took it, as an enemy tells it. How the people took it, I cannot tell you. Of the day the Vandals took Carthage, we have no word at all.
+  the case. What a believer felt who wavered or feared, no one of ours wrote down. Augustine tells what some said after the laws had pushed them into his church. We already knew this was true, some said, but old custom held us. We thought it did not matter where we kept the faith of Christ, said others. He had good reason to repeat it, and they had good reason to say it. One of us did speak of the ruling at Carthage in 411. Seven years later Augustine asked our bishop Emeritus about it in public. "The acts show whether I was beaten or won," he said, "whether I was beaten by the truth or crushed by power." Then he would say no more. Augustine says too that our bishops told their people that the judge had been bribed and had given his sentence by night. That is how our leaders took it, as an enemy tells it. How the people took it, I cannot tell you. Of the day the Vandals took Carthage, we have no word at all.
 why_sources_cannot_answer: 'Doc_08_Forces_Document.md''s own governing-principles synthesis (SS8) states
   the community''s reception of the 411 verdict, the Vandal conquest, and this world''s own later institutional
   attrition ''is not recoverable from surviving sources'' at Forces 3A-1, 3A-2, 3B-1, and 3B-2 (two hostile reports qualify this: Augustine, Letter XCIII.17-18, on what converts said, and Ad Donatistas post collationem 1.1 and following, on what the Donatist bishops told their people about the 411 sentence) -- each
@@ -37,7 +37,7 @@ nearest_material:
 - don.gravity.martyr-cult-identity
 - don.gravity.refusal-of-imperial-legitimacy
 use_note:
-  means: "No Donatist text keeps what wavering believers felt or how the 411 ruling was received; Augustine reports what converts said and that Donatist bishops called the judge bribed."
+  means: "No Donatist text keeps what wavering believers felt or how the 411 ruling was received; Augustine reports what converts said and that Donatist bishops called the judge bribed; one answer by Emeritus in 418 was taken down."
   not_for:
     - "a claim that we have the inner doubts of ordinary believers in their own words"
     - "a claim that Augustine's report of the bishops' answer to the 411 verdict is a neutral one"

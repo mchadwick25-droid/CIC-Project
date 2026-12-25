@@ -750,3 +750,192 @@ rec('gallic/contested_claim/gallic.contested.who-holds-antiquity.md',
  ("because the reporters' letters are not in this library, Celestine's letter reaches this record as editorial paraphrase and Vincent's own quotation, and the Commonitory's fuller applications were lost with its second book.",
   "because each side claimed it in letters written to win, Celestine's own letter names no doctrine of theirs when it says \"if the case be so\", and the Commonitory's fuller applications were lost with its second book."),
  note=EPN)
+# ---------------------------------------------------------------- fourth batch: don forces, gravities, terms, demonstrations, core
+G11='cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt'
+JAN=('don.source.gesta-collationis-carthaginiensis-411', f"act III.258, the letter of Januarianus and the other Donatist bishops, read out on the third day: a defence of their case from scripture, with a list of those who had persecuted them -- {G11}, lines 129601-130040; a cleaner extract is quoted in {PL8}, lines 230-240")
+JANN=f"The letter opens \"Januarianus et caeteri episcopi veritatis catholicae, quae persecutionem patitur, non quae facit\" (OCR corrected). It names Leontius, Ursatius, Macarius, Paulus, Taurinus and Romanus as persecutors. The scan is very poor; it was read for its shape, its opening and its list, not word by word."
+W270=('don.source.augustine-donatist-correspondence', f'Letter XCIII, section 43: Tyconius on a council of 270 Donatist bishops at Carthage, which let traditors be received without baptism if they refused it, and on Donatus keeping communion with bishops who did so -- {L}, lines 39045-39072')
+W270N="Augustine says the council is known only from Tyconius, and that Parmenian did not deny it. Tyconius said men were still alive who knew it was true."
+T270="Tyconius, who was one of ours, tells of an early council at Carthage. Two hundred and seventy of our bishops sat for seventy-five days. They agreed to take traditors into communion even if they would not be baptized. He says some of our bishops did so for forty years, and Donatus stayed in communion with them."
+def redo(path, a, b):
+    s,src0,n0=C[path]; hit=[i for i,x in enumerate(s) if a in x[1]]; assert len(hit)==1,(path,a[:50],len(hit))
+    s=list(s); i=hit[0]; s[i]=(s[i][0], s[i][1].replace(a,b)); C[path]=(tuple(s),src0,n0)
+def addsrc(path,*x): s,src0,n0=C[path]; C[path]=(s,list(src0)+list(x),n0)
+q='don/honest_limit/don.limit.doubt-and-reception.md'
+redo(q,"After the ruling at Carthage in 411, he says, our bishops told the people that the judge","One of us did speak of the ruling at Carthage in 411. Seven years later Augustine asked our bishop Emeritus about it in public. \"The acts show whether I was beaten or won,\" he said, \"whether I was beaten by the truth or crushed by power.\" Then he would say no more. Augustine says too that our bishops told their people that the judge")
+redo(q,"and that Donatist bishops called the judge bribed.","and that Donatist bishops called the judge bribed; one answer by Emeritus in 418 was taken down.")
+q='don/doctrinal_witness/don.dw.how-we-read-and-heard.md'
+redo(q,"Even there he keeps to the same quarrel. We went","Even there he keeps to the same quarrel. So does the long letter our bishops had read out at Carthage in 411. It runs from text to text to show that the church must be pure. We went")
+redo(q,"in two places, the exchange of 411 and the letter of Petilian; the first is in a badly damaged copy, and the second is quoted piece by piece by the man answering it","in the acts of 411, in debate and in their own letter, and in the letter of Petilian; the acts are in a badly damaged copy, and Petilian is quoted piece by piece by the man answering him")
+addsrc(q,JAN)
+q='don/contested_claim/don.contested.refusal-of-imperial-legitimacy.md'
+redo(q,"The refusal of the chairs had its own stated reason, that Christ had stood before the governor.","The refusal of the chairs had its own stated reasons. Petilian said that Christ had stood before the governor, and Augustine reports that the Donatists also cited the psalm that forbids sitting with the wicked (Breviculus III.9.18).")
+more(q,("No Donatist-authored account of any of this survives - no chronicle of Arles, no administrative record of the Macarian repression, no reception of the 411 verdict in this communion's own words.",
+ "Little Donatist-authored account of any of this survives. There is no chronicle of Arles and no administrative record of the Macarian repression. There is a long letter of defence by Januarianus and the other bishops, read into the acts of 411 (III.258), and one answer by Emeritus in 418 on whether he had been beaten by truth or crushed by power."),sources=[JAN])
+more('don/contested_claim/don.contested.refusal-against-recourse.md',
+ ("There is no Donatist chronicle, administrative record, or documentary self-defense of any of these acts, so nothing in the record shows",
+  "There is no Donatist chronicle or administrative record of any of these acts, and the bishops' letter of defence in the acts of 411 (III.258) has not been read closely for it, so nothing yet read shows"))
+more('don/contested_claim/don.contested.parallel-hierarchy.md',
+ ("And the catholicity argument was never answered on its own terms in any surviving text of this communion's own.",
+  "And the argument about the worldwide church was answered, in this communion's own words, by the bishops' letter read at Carthage in 411. It says the scriptures foretell a church holy and without stain everywhere. That answer turns the question from where the church is to what it is."),
+ ("this communion's answer to it was procedural rather than substantive.", "this communion's first answer to it was procedural. A longer answer from scripture came in the bishops' letter on the third day (III.258)."),
+ ("No vendored source gives this communion's own everyday self-naming in its own words - what Augustine actually calls them, and in which contexts, remains an open question.",
+  "This communion's own formal name for itself is on the record. Its bishops wrote in 411 as \"bishops of the catholic truth, which suffers persecution and does not inflict it\" (Gesta III.258). What ordinary members called themselves is not known."),
+ sources=[JAN])
+more('don/contested_claim/don.contested.rebaptism-boundary.md',
+ ("The bare practice is not in dispute and this record does not pretend it is contested ground: it is attested",
+  "The bare practice is not in dispute, but its place in the first decades is. Tyconius told of a council of 270 Donatist bishops at Carthage that let traditors be received without baptism, and of Mauretanian bishops who did so until the time of Macarius (Augustine, Letter 93.43). The practice is attested"),
+ sources=[W270])
+more('don/contested_claim/don.contested.ministerial-purity.md',
+ ("The doctrine's own councils did not apply it to themselves.", "The doctrine was not always applied. Tyconius told of an early council of 270 Donatist bishops that let traditors into communion without baptism (Augustine, Letter 93.43)."),
+ sources=[W270])
+rec('don/world_core/don.core.donatism.md',
+ ("The first is the empire-wide Diocletianic persecution, suffered alongside the eventual rival before the schism existed. It supplies the traditio accusation that the whole doctrinal argument stands on. The second is the later Macarian repression of 347-348, suffered at that same rival's own instigation. It supplies the named martyrs actually commemorated.",
+  "The first is the empire-wide Diocletianic persecution, suffered alongside the eventual rival before the schism existed. It supplies the traditio accusation that the whole doctrinal argument stands on. The second kind came after the split and was blamed on that same rival. It came more than once. Leontius and Ursatius led one early repression, and its dead were remembered each March. The Macarian repression of 347-348 is the best known. In 411 our bishops named six such persecutors. These repressions supply the martyrs actually commemorated."),
+ ("That is exactly why the refusal is held with three specific pragmatic exceptions, rather than as absolute purity of principle. They are the 313 appeal to Constantine and the 361 petition to Julian. The third is the 390s invocation",
+  "That is exactly why the refusal is held with pragmatic exceptions, rather than as absolute purity of principle. They are the 313 appeal to Constantine, the second appeal to him after Arles, and the 361 petition to Julian. The last is the 390s invocation"),
+ ("Last, no Donatist-written account of the outside forces on this world can be shown. We have no Donatist chronicle of Arles. We have no official Donatist account of the Macarian repression. There is only the martyr-cult narrative that answered it.",
+  "Last, Donatist writing on the outside forces is thin. We have no Donatist chronicle of Arles. We have no official Donatist account of the Macarian repression. There are the martyr narratives. There is also the long letter of defence our bishops had read out at Carthage in 411."),
+ ("The 411 conference transcript also holds Donatist bishops' own words. No adversary picked them out for refutation. Every one is short or occasional beside the vast opposing corpus.",
+  "The 411 conference transcript also holds Donatist bishops' own words, and one long letter by them (III.258). No adversary picked them out for refutation. All of them are few beside the vast opposing corpus."),
+ ("This communion turned to the power of emperors and proconsuls at three points: 313, 361 and the 390s. The last turn", "This communion turned to the power of emperors and proconsuls at several points: 313, after Arles in 314, 361 and the 390s. The last turn"),
+ ("Its councils also took back Maximianist clergy.", "Some years after its council condemned them, it also took back Maximianist clergy."),
+ ("No Donatist chronicle, administrative paper, or written self-defense of these events can be shown - only the martyr-cult narrative response.",
+  "No Donatist chronicle or administrative paper on these events can be shown. There are the martyr narratives, and the letter of defence by Januarianus and the other bishops in the acts of 411."),
+ sources=[JAN], note=JANN+f" Appeal after Arles: {OP}, lines 7123-7139.")
+WHY="Now and then our own people said why they wrote. The preacher of the yearly sermon says these things are written down and read out each year to honor the martyrs and to build up believers. He adds that sly tricks should be written down too, to warn plain people. The writer of the Passio Marculi says such accounts are read in church to stir courage. How they thought their books would last, they do not say."
+WHYN=f"Passio Donati I, {PL8}, lines 262-275 (\"in honorem martyrum et aedificationem credentium anniversaria solemnitate leguntur\"); Passio Marculi, same file, lines 878-885 (\"ad incentivum virtutis et laudis Ecclesiae semper auribus recitantur\"). OCR corrected."
+rec('don/force/don.force.transmission-hostile-manuscript-tradition.md',
+ ("What survives is only the martyr cult's narrative response to that repression. This is a genuine absence, not a silence we have filled. We cannot know what this world thought it was doing when it produced its texts. Its own view of how they would or would not survive cannot be recovered from what remains.",
+  "What survives is the martyr narratives, and a long letter of defence that Donatist bishops had read out at Carthage in 411. "+WHY),
+ sources=[JAN], note=WHYN+" "+JANN)
+rec('don/force/don.force.transmission-through-hostile-hands.md',
+ ("What survives is only the martyr cult's narrative response to that repression. This is a genuine absence, not a silence we have filled. We cannot know what this world thought it was doing when it produced its texts. Its own view of how they would or would not survive cannot be recovered from what remains.",
+  "What survives is the martyr narratives, and a long letter of defence that Donatist bishops had read out at Carthage in 411. "+WHY),
+ ("Its record does not show its own people reflecting on it directly.", "Its record shows little of its own people reflecting on it."),
+ sources=[JAN], note=WHYN+" "+JANN)
+rec('don/doctrinal_witness/don.dw.written-by-our-opponents.md',
+ ("Add to that the transcript of the great conference, where a notary took our bishops down verbatim with no adversary choosing which words to keep.",
+  "Add to that the transcript of the great conference, where a notary took our bishops down verbatim with no adversary choosing which words to keep. In it stands the longest thing we wrote together, a letter our bishops had read out in their own defence. They called themselves bishops of the catholic truth, which suffers persecution and does not inflict it."),
+ ("Our own account of any of the councils that judged us.", "Our own account of Rome and Arles."),
+ sources=[JAN], note=JANN)
+EM="We can read what one of them said of the ruling, seven years later. At Caesarea in 418 Augustine asked Emeritus about it. The acts show whether I was beaten or won, he answered, whether I was beaten by the truth or crushed by power. How our people at home received it, we know only from Augustine, who says our bishops told them the judge had been bribed."
+EMN=f"The numbered acts break off before the sentence (don.story.conference-of-carthage-411), so no words on the verdict are in them. Emeritus in 418: De gestis cum Emerito 3, {PL43}, lines 46172-46174. The bribe: Ad Donatistas post collationem 1.1, lines 42990-43005. Count: {PL43}, lines 40870-40925."
+rec('don/force/don.force.conference-of-411-verdict.md',
+ ("It seated 279 Donatist bishops against 286 Catholic bishops.", "Our list held 279 names, against 286 Catholic bishops."),
+ ("Their words on the verdict itself can be read. We cannot say how our people at home received it.", "The acts stop before the sentence. "+EM),
+ ("- 279 Donatist against 286 Catholic bishops seated, Marcellinus presiding,", "- 279 Donatist names against 286 Catholic bishops, Marcellinus presiding,"), note=EMN)
+rec('don/force/don.force.conference-of-carthage-verdict.md',
+ ("It seated 279 Donatist bishops against 286 Catholic bishops.", "The Donatist list held 279 names, against 286 Catholic bishops."),
+ ("We can read their words on the verdict directly. We cannot say how ordinary Donatists back home took it.", "The acts stop before the sentence. "+EM),
+ ("- 279 Donatist against 286 Catholic bishops seated", "- 279 Donatist names against 286 Catholic bishops"), note=EMN)
+rec('don/force/don.force.cyprianic-rigorist-inheritance.md',
+ ("What changed was the pressure, as persecution sharpened the old conviction to answer a question Cyprian never had to ask. What happens when the minister who baptizes has himself handed over the scriptures?",
+  "Cyprian had faced something close to our own question. Two bishops in Spain had fallen in persecution. He told their people to leave them. No one could stay clean, he wrote, while sharing in the sacrifice of a priest who was a sinner. Persecution then put the question to us in a new form. What happens when the minister who baptizes has himself handed over the scriptures?"),
+ sources=[('don.source.cyprian-epistles', f'Epistle LXVII (Oxford 67), sections 2-3, on Basilides and Martialis: "Nor let the people flatter themselves that they can be free from the contagion of sin, while communicating with a priest who is a sinner" -- {A}, lines 37462-37513')])
+for p_ in ('don/force/don.force.sustained-purity-and-rebaptism.md','don/force/don.force.sustained-purity-rebaptism-practice.md'):
+    rec(p_, ("It was a contested pattern the whole time.", "It was a contested pattern the whole time, and at first not every one of us kept it. "+T270), sources=[W270], note=W270N)
+rec('don/gravity/don.gravity.ministerial-purity.md',
+ ("It held from our beginning through the conference of 411.", "It held from our beginning through the conference of 411, though not everywhere at first. "+T270), sources=[W270], note=W270N)
+for p_ in ('don/gravity/don.gravity.rebaptism-boundary-marking.md','don/gravity/don.gravity.rebaptism-boundary.md'):
+    rec(p_, ("It held from our beginning through "+("411." if 'marking' in p_ else "that conference."), "It was the settled rule by the time of that conference. At first it was not kept everywhere. "+T270), sources=[W270], note=W270N)
+rec('don/term/don.term.rebaptism.md',
+ ("Its one recorded internal exception is the Maximianist clergy, received back without repeating either rite.",
+  "Two internal exceptions are recorded. One is the Maximianist clergy, received back without repeating either rite. The other is earlier. Tyconius told of a council of 270 Donatist bishops that let traditors be received without baptism, and of Mauretanian bishops who did so until the time of Macarius (Augustine, Letter 93.43)."),
+ sources=[W270], note=W270N)
+rec('don/term/don.term.concilium.md',
+ ("condemned that election in 394 and later received his clergy back.", "condemned that election in 394; some of his clergy were received back two or three years later."),
+ ("Beyond that the conciliar life of this church is invisible: no acta of its own survive, so how often it met, how it deliberated, and what else it decided are not recoverable from the vendored corpus.",
+  "Beyond that there are glimpses. Augustine preserves the letter the Cebarsussi council sent out against Primian. Tyconius told of a council of 270 bishops at Carthage that sat for seventy-five days and let traditors be received without baptism (Augustine, Letter 93.43). Cresconius said that councils had forbidden self-sought deaths (Contra Cresconium III.49.54). No full acts survive."),
+ sources=[W270], note=f"The Cebarsussi letter: cic/texts/augustine_enarrationes-in-psalmos-lat_migne-pl36-37.txt, lines 28049-28130 (on Psalm 36, sermon 2).")
+OG="It was not our choice alone. Optatus, our bishop at Thamugadi, had the soldiers of Count Gildo behind him. The people of Musti and Assuris were afraid of them, and they pressed their own bishops to come back. When our people were asked about it, some said, Optatus wanted this, Optatus did this."
+OGN=f"Contra Cresconium III.60.66 and IV.25.32, {PL43}, lines 34914-34932 and 37192-37206 (\"Optatus hoc voluit, Optatus hoc fecit\"). Gildo held imperial command in Africa."
+for p_ in ('don/gravity/don.gravity.rigor-against-reception.md','don/gravity/don.gravity.purity-rigor-vs-institutional-reception.md'):
+    rec(p_, ("The strain came from inside our councils. No outside force caused it.", OG),
+     ('- "a claim that the tension was driven by an outside imperial force"', '- "a claim that the reception was free of force, since the soldiers behind Optatus of Thamugadi frightened the two towns"'),
+     sources=[('don.source.augustine-contra-cresconium', f'III.60.66 and IV.25.32, the towns\' fear of Gildo\'s soldiers -- {PL43}, lines 34914-34932 and 37192-37206')], note=OGN)
+rec('don/term/don.term.martyr-martyrdom.md',
+ ("The imperial commissioners Paul and Macarius came in 347-348 to enforce unity across Africa. A bishop of Sicilibba was gravely wounded; the bishop of Advocata was killed with many of his faithful and buried near the altar; Marculus, Isaac and Maximianus died in the same repression.",
+  "Two repressions supplied the best-known dead. In the earlier one, under the count Leontius and the duke Ursatius, with Caecilian blamed for it, a tribune''s sword grazed the throat of a bishop of Sicilibba, and the bishop of Advocata was killed with many of his faithful in a basilica at Carthage. In 347-348 the commissioners Paul and Macarius came to enforce unity across Africa, and Marculus, Isaac and Maximianus died."),
+ ("Two persecutions are held distinct in memory: the Diocletianic one, suffered alongside the eventual rival, and the Macarian one, suffered at that rival''s instigation.",
+  "The Diocletianic persecution, suffered alongside the eventual rival, is held apart from the later ones, suffered at that rival''s instigation."),
+ note=f"Leontius, Ursatius and Caecilian: Passio Donati II, {PL8}, lines 325-332. The sword \"did not go in, but pricked\" (chapter VII).")
+rec('don/term/don.term.persecutio.md',
+ ("We held two persecutions in memory, and we did not let them blur into one. The first came from the empire, and our eventual rival suffered it beside us. The second came at that rival's own urging, through the emperor whose favor they had and we did not.",
+  "We kept two kinds of persecution apart. The first came from the empire, and our eventual rival suffered it beside us. The others came after the split, at that rival's own urging, through the emperor whose favor they had and we did not. In 411 our bishops could list six men who had led them, from Leontius to Macarius and after."),
+ ("The Macarian repression of 347-348, when the commissioners Paul and Macarius came to enforce unity, was suffered by this communion specifically and at the rival's instigation.",
+  "The repressions after the split were suffered by this communion specifically and at the rival's instigation, one under Leontius and Ursatius, and the Macarian one of 347-348, when the commissioners Paul and Macarius came to enforce unity."),
+ sources=[JAN], note=JANN)
+rec('don/term/don.term.episcopus.md',
+ ("At the great Conference at Carthage, 279 of our bishops sat facing 286 of theirs.", "At the great Conference at Carthage our list held 279 names, against 286 of theirs. Our men stood, for we would not sit."),
+ ("Where our rival had a bishop, so did we. Two men claimed one office over one city.", "In town after town our rival had a bishop, and so did we. Two men claimed one office over one city."),
+ ("Not one office per see but two, from Carthage down to the smallest town.", "In many places there was not one office per see but two, from Carthage down to small towns. In others one side had no bishop, as the roll-call of 411 shows."),
+ ("condemned him and later received his clergy back without repeating ordination or baptism.", "condemned him; some of his clergy were received back two or three years later without repeating ordination or baptism."),
+ ("the 411 Conference -- 279 Donatist against 286 Catholic bishops seated", "the 411 Conference -- 279 Donatist names against 286 Catholic bishops"),
+ ("the 411 Conference''s own acts record the seated counts precisely.", "the counts of 411 are on record.") ,
+ note=CSRC+f" One-bishop towns in the roll: {G11}, lines 121350-121375 (\"Non habemus\"; \"Catholica est omnis\").")
+rec('don/term/don.term.primas.md',
+ ("So there were two primates in one city, as there were two bishops in every town.", "So there were two primates in one city, as there were two bishops in many towns."),
+ note=f"In the roll-call of 411 a bishop often says the other side has no one in his town: {G11}, lines 121350-121375.")
+rec('don/term/don.term.pars-donati.md',
+ ("Whether we named ourselves that way among ourselves, we cannot say.", "Among ourselves we claimed another name. In 411 our bishops wrote as bishops of the catholic truth, which suffers persecution and does not inflict it."),
+ ("What is thin is the other side of the pair: no vendored source gives this communion''s own everyday self-naming in its own words.",
+  "The other side of the pair is on record too: the letter of Januarianus and the other bishops, read at Carthage in 411, calls them \"bishops of the catholic truth, which suffers persecution and does not inflict it\". What ordinary members said is not known."),
+ sources=[JAN], note=JANN)
+rec('don/term/don.term.catholicus.md',
+ ("on Mabillon''s reading of the commemorative sermon, twisted", "in the commemorative sermon (Passio Donati XII), twisted"),
+ ("The pun is reported by a modern editor annotating a sermon whose own full Latin this build has not read, and Doc_02 SS9 item 12 names that gap explicitly. The contest over the word itself is not in doubt; this particular witticism rests on editorial mediation and should be attributed that way if it is used.",
+  f"The pun is in the sermon''s own Latin ({PL8}, lines 645-652), in a rough scan. The contest over the word itself is not in doubt."),
+ note=f"\"ut eam vulgo dici fecisset catholicam, ubi impune committitur quicquid publico jure damnatur\" (OCR corrected). In 411 the bishops also used the word for themselves: \"episcopi veritatis catholicae\".")
+THREE=[('don/gravity/don.gravity.principled-refusal-vs-pragmatic-recourse.md',),('don/gravity/don.gravity.refusal-against-recourse.md',)]
+for (p_,) in THREE:
+    rec(p_, ("Yet at three points we also turned to that same imperial power for our own gain. In 313 we petitioned Constantine, through Anulinus's report, called a relatio. In 361",
+     "Yet we also turned to that same imperial power for our own gain. In 313 we petitioned Constantine, through Anulinus's report, called a relatio. The next year, when the bishops at Arles ruled against us, we appealed from them to the emperor himself. In 361"),
+     ("These are three separate acts that can be shown.", "These are separate acts that can be shown."), sources=[APP], note=APPN)
+rec('don/gravity/don.gravity.refusal-of-imperial-legitimacy.md',
+ ("So we rejected the rulings against us at Rome in 313 and at Arles in 314, and did not take them as verdicts of the church.", "We rejected the rulings against us at Rome in 313 and at Arles in 314. From Arles we appealed to the emperor himself, so the refusal was not whole at the start."),
+ ("Three times we turned to the same imperial power: in 313, in 361 and in the 390s.", "We turned to the same imperial power in 313, after Arles, in 361 and in the 390s."),
+ ("our three turns to the emperor, in 313, 361 and the 390s, are another matter", "our turns to the emperor are another matter"),
+ sources=[APP], note=APPN)
+rec('don/term/don.term.refusal-of-imperial-legitimacy.md',
+ ("Yet three times we went to that same court when it served us.", "Yet more than once we went to that same court when it served us."),
+ ("both verdicts were rejected -- not because a council cannot rule, but because a council convened and enforced by a state already favoring the rival is not the church judging itself. Three documented exceptions are held alongside: the 313 petition to Constantine through the governor Anulinus;",
+  "both verdicts were rejected. The first response to Arles was an appeal to the emperor himself, so the principle that a state-convened court is not the church judging itself is attested later, in Donatus''s reported question. Four documented turns to imperial power are held alongside: the 313 petition to Constantine through the governor Anulinus; the appeal to him after Arles;"),
+ sources=[APP], note=APPN)
+rec('don/force/don.force.oscillating-imperial-policy.md',
+ ("Yet three times we turned to that same power, when its swing offered something: in 313, in 361 and in the 390s.", "Yet we turned to that same power when its swing offered something: in 313, again after Arles, in 361 and in the 390s."),
+ sources=[APP], note=APPN)
+rec('don/force/don.force.maximianist-fracture.md',
+ ("Yet in taking those clergy back, they did not repeat the rebaptism we otherwise insisted on.", "Yet when some of those clergy came back, two or three years later, no one repeated the rebaptism we otherwise insisted on. The soldiers behind Optatus of Thamugadi had frightened their towns into it."),
+ ("and it was also one of the three times we turned to the state's power, this time against our own.", "and it was also one of the times we turned to the state's power, this time against our own."),
+ note=OGN)
+for p_ in ('don/gravity/don.gravity.parallel-hierarchy.md','don/gravity/don.gravity.parallel-institutional-hierarchy.md'):
+    rec(p_, ("with 279 bishops seated against 286.", "with 279 names on our list against 286 bishops of theirs."),
+     ("- 279 Donatist against 286 Catholic bishops seated at the 411 Conference of Carthage", "- 279 Donatist names against 286 Catholic bishops at the 411 Conference of Carthage"), note=CSRC)
+rec('don/demonstration/don.demo.did-the-empire-change-you.md',
+ ("and we refused both, because a court convened, staffed and enforced by a power that had already decided which side was the church was not the church judging itself.",
+  "and we refused both. From Arles we appealed to the emperor himself, and he judged against us too. In time we said it plainly. A court called and enforced by a power that has already chosen its side is not the church judging itself."),
+ ("Three times we used the same machinery we denied had standing: when we asked for judges at the start, when we asked", "We used the same machinery we denied had standing: when we asked for judges at the start, when we appealed from Arles, when we asked"))
+rec('don/demonstration/don.demo.death-wish.md',
+ ("That accusation is real and we cannot dismiss it. But you should know", "That accusation is real and we cannot dismiss it. "+CRF+" But you should know"),
+ ("We can neither repeat that portrait as fact nor produce a better one,", "We can neither repeat that portrait as fact nor draw a full one of our own,"), note=CRFN)
+rec('don/demonstration/don.demo.power-against-dissenters.md',
+ ("When our own council at Bagai condemned the breakaway party and then decided to take two of its bishops back, one of our own bishops, Optatus Gildonianus, came with soldiers and enforced the reconciliation.",
+  "Our own council at Bagai condemned the breakaway party. Two or three years later two of its bishops came back, because one of our own bishops, Optatus Gildonianus, had soldiers behind him and their towns were afraid."),
+ ("We can show you not one page from anyone on our side explaining how those two things go together. We are not going to invent the page.",
+  "One of ours, Cresconius, tried to explain the return. The council had given them time to come back, he said. No one of ours that we can show explained the use of the law. We are not going to invent the page."),
+ ("a charge that named four hundred pieces of silver,", "a charge that named four hundred bags of coin,"), note=OGN+" "+CRN)
+rec('don/demonstration/don.demo.undiscovered-traditor.md',
+ ("had handed over the scriptures to be burned.", "had been a betrayer in the persecution. The witnesses named a silver lamp and a casket that he gave up."),
+ ("says the men who consecrated Majorinus at Carthage had admitted at Cirta, years before, that they had handed over the scriptures. Their line stayed our line. No text of ours says how we fitted those two things together.",
+  "says the men who consecrated Majorinus at Carthage had admitted at Cirta, years before, that they had handed over the scriptures. In 411 our bishops said the account of that meeting was false. If it is true, their line stayed our line, and no text of ours says how we fitted those two things together."),
+ note=f"Silvanus: {OP}, lines 6308-6380. Cirta disputed in 411: Breviculus III.17, {PL43}, lines 42417-42530.")
+rec('don/demonstration/don.demo.woman-authority.md',
+ ("her money — four hundred pieces of silver, named as hers", "her money — four hundred bags of coin, named as hers"),
+ ("A hostile account of a rich woman's anger is the whole of what we have,", "For the power of a woman among us, a hostile account of a rich woman's anger is the whole of what we have,"),
+ note="Money: the Latin has folles, not silver (see don.story.gesta-apud-zenophilum).")
+VIC=('don.source.acta-saturnini-abitinian-martyrs', f'the interrogation of Victoria (chapters XVI-XVII of the Donatist form), "Mens mea est, numquam mutata sum" -- {PL8A}, lines 1946-1985')
+rec('don/honest_limit/don.limit.womens-own-voice.md',
+ ("We have neither woman''s own words. Everything we know of either of them,", "We have neither woman''s own words. One woman does speak in the acts of the martyrs of 304. The church had not yet split then, and both sides later claimed them. Her name was Victoria. Her brother told the proconsul she was out of her mind. \"My mind is my own,\" she said. \"I have never changed.\" She would not go home with him. Her brothers, she said, were those who keep God''s commands. Everything we know of Lucilla and the other woman,"),
+ ("but a woman''s own voice, in her own words, is attested nowhere in this world''s vendored record.", "but neither woman''s own voice is attested. The answers of Victoria, in the Acts of Saturninus, are the nearest thing to a woman''s own words; the acts come down in a form the Donatists kept, and whose they first were is disputed."),
+ sources=[VIC])

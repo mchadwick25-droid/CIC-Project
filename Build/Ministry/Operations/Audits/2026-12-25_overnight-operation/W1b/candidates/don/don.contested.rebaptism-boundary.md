@@ -13,6 +13,9 @@ confidence:
   formation_confidence: Contested
   divergence_note: null
 sources:
+- source_id: don.source.augustine-donatist-correspondence
+  locus: 'Letter XCIII, section 43: Tyconius on a council of 270 Donatist bishops at Carthage, which let traditors be received without baptism if they refused it, and on Donatus keeping communion with bishops who did so -- cic/texts/npnf101_augustine-confessions-letters.xml, lines 39045-39072'
+  license: public-domain
 - source_id: don.source.augustine-on-baptism-against-the-donatists
   locus: 'seven books answering this practice: the practice attested directly rather than merely described'
   license: public-domain
@@ -59,8 +62,7 @@ held_against:
   scale, doctrine or self-understanding at that date can be extended beyond what those letters themselves
   say
 concedes: >-
-  The bare practice is not in dispute and this record does not pretend it is contested ground: it is
-  attested directly and repeatedly, argued for in a Donatist voice, legislated against by name, and still named as a live practice in Africa a century and a half after this world's window closes. What this communion's own record concedes
+  The bare practice is not in dispute, but its place in the first decades is. Tyconius told of a council of 270 Donatist bishops at Carthage that let traditors be received without baptism, and of Mauretanian bishops who did so until the time of Macarius (Augustine, Letter 93.43). The practice is attested directly and repeatedly, argued for in a Donatist voice, legislated against by name, and still named as a live practice in Africa a century and a half after this world's window closes. What this communion's own record concedes
   is narrower and harder. The rite was not required of the returning Maximianist clergy or of those they had baptized. Cresconius, a Donatist layman, gave a reason, and Augustine quotes it: the council had allowed a term within which anyone who came back should be held innocent, so those men had never been cut off when they baptized. Augustine answers that Felicianus and Praetextatus came back long after the term, and that the sentence named them outright. And the claim that Cyprian's Carthage of 256 is simply this
   rite's own earlier self is a claim about continuity that the rival communion contested from inside the
   same texts - the African bishops of 256 held the position without making it a ground of separation, which
