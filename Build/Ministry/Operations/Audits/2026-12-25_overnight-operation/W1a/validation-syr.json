@@ -1,7 +1,7 @@
 {
- "candidates": 26,
+ "candidates": 36,
  "baseline_findings": 72,
- "overlay_findings": 90,
+ "overlay_findings": 95,
  "diff": {
   "readability": {
    "new": [],
@@ -10,8 +10,12 @@
     "syr.contested.jacob-death-year: claim scores FRE 46.1, below the floor of 60",
     "syr.dw.cost-distance: positions[0] scores FK grade 10.4, above the ceiling of 10",
     "syr.dw.cost-distance: positions[0] scores FRE 44.0, below the floor of 60",
+    "syr.dw.cost-distance: positions[2] scores FK grade 10.6, above the ceiling of 10",
+    "syr.dw.cost-distance: positions[2] scores FRE 47.8, below the floor of 60",
     "syr.dw.penitence-prayer: positions[2] scores FK grade 11.7, above the ceiling of 10",
-    "syr.dw.penitence-prayer: positions[2] scores FRE 32.5, below the floor of 60"
+    "syr.dw.penitence-prayer: positions[2] scores FRE 32.5, below the floor of 60",
+    "syr.gravity.heresiological-self-definition: description scores FK grade 15.8, above the ceiling of 10",
+    "syr.gravity.heresiological-self-definition: description scores FRE 30.1, below the floor of 60"
    ]
   },
   "status-ready": {
@@ -24,6 +28,7 @@
     "syr.demo.someone-like-me: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.demo.suffering: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.demo.woman-authority: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.dw.corpus-and-its-edges: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.dw.cost-distance: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.dw.death-judgment: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.dw.doubt: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
@@ -34,11 +39,19 @@
     "syr.dw.remains: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.dw.suffering: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.dw.was-jesus-god: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.figure.jacob-of-nisibis: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.force.raza-inheritance: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.force.yazdegerd-toleration: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.gravity.heresiological-self-definition: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.gravity.persecution-endurance: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.gravity.raza-shrara-method: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.limit.f5-enslaved: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.limit.f5-women-own-words: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.limit.marriage: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.limit.ritual-sequence: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.story.qyama-morning: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.story.simeon-martyrdom: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.term.catholicos: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.voice.craft: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic"
    ],
    "gone": []

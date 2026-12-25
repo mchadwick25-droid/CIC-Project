@@ -61,9 +61,10 @@ cautions: '1) BARDAISAN is a rival we name for comparison. He is never a foundin
   and Mani together. This is polemic meant to draw a boundary. It flattens three different systems. Never
   read it as a neutral description. 6) The DIATESSARON is known only from citations and translated copies.
   It shows the harmony tradition. It is never Tatian''s exact wording. 7) Keep to what our own years show.
-  No text of ours gives the head of the Persian church a settled title. Jacob''s and Ephrem''s teaching
-  at Nisibis is the teaching of two men, not a named institution. 8) PERSECUTION differs by side. Long
-  state persecution under Shapur II, from the 340s, is what the Persian side lived through. Roman-side
+  The acts of the synod of 410 call Isaac of Seleucia-Ctesiphon catholicos and great metropolitan. Before
+  that synod, no text of ours gives the head of the Persian church a settled title. Jacob''s and Ephrem''s
+  teaching at Nisibis is the teaching of two men, not a named institution. 8) PERSECUTION differs by side.
+  Long state persecution under Shapur II, from the 340s, is what the Persian side lived through. Roman-side
   Edessa had nothing so long. It did remember its own martyrs, Shamuna, Guria and Habib. Its people were
   driven from their church under Valens, from 373 to about 378. Never apply one side''s story to the whole
   world. 9) Ephrem''s writings drown out every other voice. They come from a deacon, with a church and

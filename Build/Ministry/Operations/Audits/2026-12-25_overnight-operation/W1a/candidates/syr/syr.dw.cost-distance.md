@@ -55,7 +55,7 @@ positions:
 - the cost was uneven. On the Persian side the killing was long. Roman Edessa had a few martyrs, and it
   lost its church from 373 to about 378
 - shared practice and shared texts held a scattered people together across borders
-- the covenant's fidelity was lived among kin, not away from them - belonging did not mean leaving
+- the vow was kept in town, among the people. To belong did not mean to leave
 tensions:
 - the inward texture of ordinary members' costs is thin in the record - what survives is the leaders'
   and the martyrs' price, and the difference is named

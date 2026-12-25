@@ -3,7 +3,7 @@ original_claim must be word for word in the record, source_passage word for word
 (markup, line breaks and footnotes ignored). Run from the repo root: python3 <this file>"""
 import glob, importlib.util, json, os, re, yaml
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.dirname(HERE)
-KEYS = ['id','world','record_id','original_claim','problem','defect_type','severity','source_file','source_lines','source_passage','supporting_evidence','conflicting_evidence','proposed_wording','confidence','remaining_uncertainty','dependencies','known_or_new','status','candidate_file']
+KEYS = ['root_fault', 'id','world','record_id','original_claim','problem','defect_type','severity','source_file','source_lines','source_passage','supporting_evidence','conflicting_evidence','proposed_wording','confidence','remaining_uncertainty','dependencies','known_or_new','status','candidate_file']
 def norm(s): return re.sub(r'[^a-z0-9]+', '', s.lower().replace('\u2019', "'"))
 def flat(v):
     if isinstance(v, str): return v
@@ -16,12 +16,12 @@ def src(f, rng, notes=False):
     s = '\n'.join(out); s = s if notes else re.sub(r'<note.*?</note>', '', s, flags=re.S); s = re.sub(r'<[^>]*>', '', s, flags=re.S)
     return re.sub(r'\[[^\]]{0,20}\]', '', s)
 bad, F, C, n = [], [], [], 0
-ORDER = ['syr', 'alx', 'desert', 'cappadocian', 'second']  # fixed, so ids stay stable as worlds are added
+ORDER = ['syr', 'alx', 'desert', 'cappadocian', 'second', 'third']  # fixed, so ids stay stable as worlds are added
 for p in [q for q in (os.path.join(HERE, f'findings_{w}.py') for w in ORDER) if os.path.exists(q)]:
     sp = importlib.util.spec_from_file_location('m', p); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
     for e in m.FINDINGS:
         n += 1; e = {'id': f'W1a-{n:03d}', 'world': m.WORLD, **e}
-        e.setdefault('known_or_new', 'new'); e.setdefault('dependencies', ''); e.setdefault('conflicting_evidence', ''); e.setdefault('supporting_evidence', '')
+        e.setdefault('root_fault', ''); e.setdefault('known_or_new', 'new'); e.setdefault('dependencies', ''); e.setdefault('conflicting_evidence', ''); e.setdefault('supporting_evidence', '')
         cf = f"candidates/{e['world']}/{e['record_id']}.md"; has = os.path.exists(os.path.join(OUT, cf))
         e.setdefault('candidate_file', cf if has else ''); e.setdefault('status', 'candidate_prepared' if has else 'source_verified')
         pth = e.pop('path', None); rp = [pth] if pth else glob.glob(f"records/{e['world']}/*/{e['record_id']}.md")
