@@ -21,11 +21,11 @@
  "traditions": {
   "sampled": 24,
   "rated": 18,
-  "texts_with_fault": 6,
-  "percent": 33,
+  "texts_with_fault": 7,
+  "percent": 39,
   "range95": [
-   16,
-   56
+   20,
+   61
   ],
   "texts_with_major_fault": 3,
   "major_percent": 17,
@@ -34,26 +34,26 @@
    39
   ],
   "sentences": 348,
-  "sentences_checked": 95,
-  "sentences_faulty": 7
+  "sentences_checked": 96,
+  "sentences_faulty": 8
  },
  "councils": {
   "sampled": 12,
   "rated": 12,
-  "texts_with_fault": 0,
-  "percent": 0,
+  "texts_with_fault": 1,
+  "percent": 8,
   "range95": [
-   0,
-   24
+   1,
+   35
   ],
-  "texts_with_major_fault": 0,
-  "major_percent": 0,
+  "texts_with_major_fault": 1,
+  "major_percent": 8,
   "major_range95": [
-   0,
-   24
+   1,
+   35
   ],
   "sentences": 380,
-  "sentences_checked": 107,
-  "sentences_faulty": 0
+  "sentences_checked": 108,
+  "sentences_faulty": 1
  }
 }

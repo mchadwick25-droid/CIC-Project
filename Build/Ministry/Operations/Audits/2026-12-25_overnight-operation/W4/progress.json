@@ -1,6 +1,6 @@
 {
  "workstream": "W4",
- "updated_utc": "2026-12-25T06:58Z",
+ "updated_utc": "2026-12-25T07:04Z",
  "done": [
   "inventory and screen of 1,199 texts",
   "quotation match against the whole Library",
@@ -23,16 +23,16 @@
  "blockers": [],
  "counts": {
   "screened": 607,
-  "examined": 497,
+  "examined": 495,
   "not_examined": 1,
-  "candidate_prepared": 40,
-  "source_verified": 49,
-  "unresolved": 5
+  "candidate_prepared": 42,
+  "source_verified": 48,
+  "unresolved": 6
  },
  "findings": {
   "blocking": 10,
-  "major": 24,
-  "minor": 24
+  "major": 25,
+  "minor": 25
  },
  "paths": {
   "findings": "findings.jsonl",

@@ -186,6 +186,17 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 - **Source:** `cic/texts/cyril-scythopolis_vita-sabae-in-surius-vitae-sanctorum-v12-december-lat_1880.txt`, lines 8033-8070; 8502-8512; 8630-8640. “Fames simul et pestis … decernunt ut a finitimis, qui attriti fuerant et perierant, ea exigerentur”
 - **New recording:** yes. **Draft:** `improved-drafts/sabas-at-court.md`
 
+### W4-059, major: Council of Dvin
+
+`council-of-dvin-609`. Three letters from Kyrion to Abraham are held, in his own voice, in the history of Ukhtanes (Brosset’s French, 1870, sections 45, 48 and 51). The sentence before, that no letter between the two church heads survives in the sources, is false for the same reason. Found by the night’s reviewer; the three letters were read whole for this entry.
+
+- **Now:** Kyrion's own words reach us only through James Issaverdens, a priest of the Armenian Catholic monastery of San Lazzaro in Venice, writing in 1875.
+- **Proposed:** Three letters from Kyrion to Abraham survive in the history of Ukhtanes, an Armenian bishop of the 900s who wrote against him. They are read here in Brosset’s French of 1870. In the first, Kyrion says that his fathers and Abraham’s alike followed the faith of Jerusalem. In the third, he says he has had the book of the four councils translated and sent to Abraham. “Whether you wish it or not, this is my faith,” he writes. Yet if Abraham wants peace, “I am ready to live in concord with you, as my fathers and yours did.” James Issaverdens, a priest of the Armenian Catholic monastery of San Lazzaro in Venice, wrote about Kyrion in 1875.
+- **Source:** `cic/texts/brosset_deux-historiens-armeniens-kiracos-oukhtanes-fra_1870.txt`, lines 30573-30612; 30740-30757; 30994-31015. “nos pères et les vôtres … suivaient la foi de Jérusalem … Que vous le vouliez ou ne le vouliez pas, telle est ma foi … je suis prêt à vivre dans la concorde avec vous, comme y vivaient mes pères et les vôtres (OCR corrected)”
+- **New recording:** no (not recorded)
+- **Also change:** (1) Paragraph 3: “No record of the council survives among the books this account draws on, and no letter between the two church heads.” Write: “No record of the council survives among the books this account draws on.” (2) “He gives Kyrion's reply:” Write: “He gives a reply of Kyrion's that is not in the three letters:”. (3) council.issue, “Kyrion's words reach us only in the report of James Issaverdens”, and council.record, where the letters are “Not held in any form” and Ukhtanes “is not held”, are both false and need rework. So does the note calling Issaverdens the only held source for the letters.
+- **Still uncertain:** Ukhtanes wrote more than three centuries later and against Kyrion, so his copies need that caution. The English is our own plain rendering of Brosset’s French, not of the Armenian, and needs the project’s rendering step. Abraham’s letters (sections 44 onward) and his encyclical (sections 68 to 71) are held too; they were not read whole here, nor searched for a list of bishops.
+
 ### W4-005, major: Victor of Tunnuna Records His Own Imprisonment
 
 `latin-africa-under-byzantium#0`. Loose paraphrase set in quotation marks. The entry names four bishops called from Africa, and Victor and Theodore called from Egypt. They resisted the emperor, and then the patriarch Eutychius, and were split up among the monasteries. The edition sets the entry at year 38 of Justinian (565, with a query), and the chronicle does not say “in the palace”.
@@ -320,6 +331,16 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 - **New recording:** already stale; waits for a new script
 - **Still uncertain:** From general knowledge; no source opened. Not counted in the fault rate.
 
+### W4-060, minor: Cyrillo-Methodian Slavic Christianity
+
+`cyrillo-methodian-slavic-christianity`. Both Lives say that the pope heard of them and sent for them. The argument in the Life of Constantine is at Venice, before the summons. Found by the night’s reviewer; both passages were read for this entry.
+
+- **Now:** The brothers traveled to Rome to argue the case, and there the pope approved the Slavonic books.
+- **Proposed:** The pope heard of the brothers and called them to Rome, and there he approved the Slavonic books.
+- **Source:** `cic/texts/ginzel_geschichte-der-slawenapostel-cyrill-und-method-deu-lat_1861.txt; cic/texts/vita-constantini_die-legende-vom-heiligen-cyrillus-in-denkschriften-wien-19-chu-lat-deu_duemmler-miklosich1870.txt`, lines 12226-12228; 20379-20384. “Nicolaus apostolicus de talibus viris certior factus, accersivit utrumque … Et papa romanus certior factus de eo accersivit eum”
+- **New recording:** already stale; waits for a new script
+- **Still uncertain:** Both Lives are Slavonic, read here in Latin, and both favor the brothers.
+
 ### W4-054, minor: Late Anglo-Saxon Christianity
 
 `late-anglo-saxon-christianity`. Alfred says this of the time when he came to the throne, not of the later time when he began the translations. By then, he says, there were learned men again.
@@ -328,6 +349,7 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 - **Proposed:** When he came to the throne, he wrote, he could not remember one man south of the Thames who could translate a Latin letter.
 - **Source:** `cic/texts/alfred-the-great_west-saxon-version-of-gregorys-pastoral-care-ang-eng_sweet1871.txt`, lines 256-262. “There were so few of them that I cannot remember a single one south of the Thames when I came to the throne.”
 - **New recording:** yes
+- **Also change:** why: “When he set out to rebuild, he wrote, he could not think of one man south of the Thames who could translate a Latin letter.” Write: “When he came to the throne, he wrote, he could not remember one man south of the Thames who could translate a Latin letter.”
 
 ## Era 5
 
@@ -406,10 +428,10 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 `byzantine-church-palaiologan`. The patriarch, Joseph II, did not sign. He died at Florence on 10 June 1439, and the Greeks signed on 5 July. The “why” field makes the same mistake.
 
 - **Now:** The emperor and the patriarch went to Italy, and in 1439 they signed a union with Rome at the Council of Florence.
-- **Proposed:** The emperor and the patriarch went to Italy. The patriarch died at Florence in June 1439, and in July the emperor and the Greek bishops with him signed a union with Rome.
+- **Proposed:** The emperor and the patriarch went to Italy. The patriarch died at Florence in June 1439, and in July the emperor and most of the Greek bishops signed a union with Rome.
 - **Source:** `cic/texts/doukas_historia-byzantina-grc-lat_bekker1834.txt; cic/texts/sphrantzes-cananus-anagnostes_chronicles-grc-lat_bekker1838.txt`, lines 32660-32664; index, “Iosephus patriarcha … Florentiae moritur”. “patriarcham scilicet Iunii die 10 … obiisse. decreto vero non subsignaverunt Graeci nisi Iulii sequentis die 5 (OCR corrected)”
 - **New recording:** yes
-- **Still uncertain:** Correct the “why” field in the same pass.
+- **Also change:** why: “the Byzantine emperor and patriarch signed a union with Rome at the Council of Florence in 1439.” Write: “the Byzantine emperor and most of his bishops signed a union with Rome at the Council of Florence in 1439.”
 
 ### W4-036, major: ‘Better the Turkish Turban Than the Latin Mitre’
 
@@ -549,7 +571,8 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 - **Proposed:** In 1817 the king of Prussia called on his Lutheran and Reformed subjects to join in one united church. He wrote that he would not force it on them, but in the 1830s his government did use force.
 - **Source:** `cic/texts/nitzsch_urkundenbuch-der-evangelischen-union-deu_bonn1853.txt; cic/texts/foerster-erich_die-entstehung-der-preussischen-landeskirche-bd1-2-deu_mohr1905-1907.txt`, lines 6479-6488; note on p. 278, correcting Nitzsch. “so weit bin Ich, ihre Rechte und Freiheiten achtend, davon entfernt, sie aufdringen und in dieser Angelegenheit etwas verfügen und bestimmen zu wollen (Fraktur scan, OCR corrected by hand)”
 - **New recording:** yes
-- **Still uncertain:** The date when force began (about 1830) is from general knowledge. Correct “why” and the relations summary in the same pass.
+- **Also change:** why: “When Prussia's king ordered Lutheran and Reformed churches merged in 1817, some Lutherans chose exile instead.” Write: “In 1817 Prussia's king called on Lutheran and Reformed churches to unite, and when the state later used force, some Lutherans chose exile instead.” The relations summary (“In 1817 the Prussian Union forced Lutheran and Reformed churches to merge”) needs the same change: “The Prussian Union, begun in 1817 and later enforced, merged Lutheran and Reformed churches.”
+- **Still uncertain:** The date when force began (about 1830) is from general knowledge.
 
 ### W4-046, minor: The Nurses of 1793
 
@@ -568,7 +591,7 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 `protestantism-in-latin-america`. The congress’s own report counts 304 representatives without the visitors: 149 from Latin America and 155 from the United States, Canada, England, Spain and Italy. The local visitors came on top. It speaks of twenty-two nations.
 
 - **Now:** It drew 304 delegates and visitors from 21 nations.
-- **Proposed:** Its report counts 304 delegates, 149 of them from Latin America, with local visitors besides.
+- **Proposed:** Its report counts 304 delegates, 149 of them representing Latin America, with local visitors besides.
 - **Source:** `cic/texts/congress-christian-work-latin-america_panama-1916-v1_1917.txt`, lines 1322-1343. “149 representatives from the former and 155 from the United States, Canada, England, Spain and Italy. This did not include 174 accredited visitors from Panama and the Canal Zone”
 - **New recording:** yes
-- **Still uncertain:** The next sentence, “Few of them were Latin Americans”, needs its own source. The 149 came from Latin America; the report does not say there how many were missionaries from abroad. Volume 3 gives 204 local visitors, not 174.
+- **Still uncertain:** The next sentence, “Few of them were Latin Americans”, needs its own source. The two fit together only if many who represented Latin America were missionaries from abroad, and this passage does not say so. Volume 3 gives 204 local visitors, not 174.

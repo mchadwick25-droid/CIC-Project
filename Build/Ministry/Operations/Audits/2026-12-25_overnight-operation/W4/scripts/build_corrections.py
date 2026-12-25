@@ -15,6 +15,7 @@ for era in range(1, 11):
               '- **Now:** ' + f['original_claim'], '- **Proposed:** ' + f['proposed_wording'],
               '- **Source:** ' + (('`%s`, lines %s. “%s”' % (f['source_file'], f['source_lines'], f['source_passage'])) if f['source_file'] else 'none opened'),
               '- **New recording:** ' + f['needs_new_recording'] + (('. **Draft:** `%s`' % f['candidate_file']) if f['candidate_file'] else '')]
+        if f.get('repeated_in'): o.append('- **Also change:** ' + f['repeated_in'])
         if f['remaining_uncertainty']: o.append('- **Still uncertain:** ' + f['remaining_uncertainty'])
         o.append('')
 (W / 'corrections').mkdir(exist_ok=True)

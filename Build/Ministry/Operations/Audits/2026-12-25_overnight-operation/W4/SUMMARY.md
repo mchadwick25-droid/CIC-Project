@@ -25,21 +25,21 @@ Random samples, seed 20261225, drawn from texts only screened or read before. Ea
 | Group | Sampled | Could be rated | With a fault | Rate (95% range) | With a major fault |
 |---|---|---|---|---|---|
 | People profiles | 30 | 30 | 3 | 10% (3 to 26) | 1 |
-| Traditions | 24 | 18 | 6 | 33% (16 to 56) | 3 |
-| Councils | 12 of 12 | 12 | 0 | none found | 0 |
+| Traditions | 24 | 18 | 7 | 39% (20 to 61) | 3 |
+| Councils | 12 of 12 | 12 | 1 | 8% (1 to 35) | 1 |
 
-**These rates are floors, not ceilings.** About half the sentences of the people profiles were confirmed in a source, and somewhat more than a quarter of those of the traditions and councils. `fault-rate/Report.md` has the detail.
+These are the reviewer's rates; two of the faults are ones I missed. **All are minimums.** About half the sentences of the people profiles were confirmed in a source, and somewhat more than a quarter of those of the traditions and councils. `fault-rate/Report.md` has the detail.
 
 ## Counts
 
-58 findings in 46 texts: 10 blocking, 24 major, 24 minor. 52 have a source or the text itself behind the correction or need only arithmetic; six rest on general knowledge and are marked `examined`. 20 editorial items are kept apart. In 83 texts or scenes no fault was found in the parts checked.
+60 findings in 48 texts: 10 blocking, 25 major, 25 minor. 54 have a source or the text itself behind the correction or need only arithmetic; five rest on general knowledge and are marked `examined`, and one (W4-058) is not settled. 20 editorial items are kept apart. In 81 texts or scenes no fault was found in the parts checked.
 
 | Era | Texts | Read or checked | Findings |
 |---|---|---|---|
 | 1 | 83 | 40 | 4 |
 | 2 | 128 | 73 | 9 |
-| 3 | 147 | 75 | 14 |
-| 4 | 129 | 55 | 7 |
+| 3 | 147 | 75 | 15 |
+| 4 | 129 | 55 | 8 |
 | 5 | 78 | 73 | 7 |
 | 6 | 65 | 60 | 4 |
 | 7 | 103 | 62 | 6 |
@@ -68,6 +68,6 @@ Sabas, Victor, Ashot, Migault, Arbaleste and Rabban Sauma, with claim-to-source 
 
 ## Suggested next step
 
-Correct the ten confirmed blocking faults first. After the stories, check the traditions that show no sources: the sample finds about one in three with a fault.
+Correct the ten confirmed blocking faults first. After the stories, check the traditions that show no sources: the sample finds at least one in three with a fault.
 
 Files: `corrections/Corrections.md` (start here), `findings.jsonl`, `editorial.jsonl`, `examined-correct.jsonl`, `improved-drafts/Claim-Tables.md`, `inventory.csv`, `screening.csv`, `quote-match.jsonl`, `scripts/`.
