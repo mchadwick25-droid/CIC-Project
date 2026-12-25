@@ -1,13 +1,13 @@
 # Independent review: summary
 
-Reviewed at W1a `0fd77af3`, W1b `9a7e582d`, W1c `1e136645`, W4 `607f76f1`, W4b `df954cac`. W3 is not covered. A second reviewer has W2, W4c and the rest of W1c; a third now has W4b's newer work. Nothing here is approved.
+Reviewed at W1a `fc52ec6e`, W1b `9a7e582d`, W1c `1e136645`, W4 `607f76f1`, W4b `df954cac`. W3 is not covered. A second reviewer has W2, W4c and the rest of W1c; a third now has W4b's newer work. Nothing here is approved.
 
-**The workers' findings are reliable. Their replacement texts need a careful edit before use.** I have given verdicts on 311 findings: all 89 graded blocking, all or most majors in W1a, W1b and W4, half of W4b's and a sample of W1c's. One is a false alarm (W1a-044, now withdrawn). One could not be settled (W4-036).
+**The workers' findings are reliable. Their replacement texts need a careful edit before use.** I have given verdicts on 333 findings: all 89 graded blocking, every major in W1a, W1b and W4, half of W4b's and a sample of W1c's. One is a false alarm (W1a-044, now withdrawn). One could not be settled (W4-036).
 
 | Worker | Checked | Agreed in full | Agreed, text needs a change | Agreed, graded too high | Not settled | Not a defect |
 |---|---|---|---|---|---|---|
-| W1a (syr, alx, desert, cappadocian) | 106 | 81 | 19 | 5 | 0 | 1 |
-| W1b (lpc, don, gallic) | 101 | 86 | 12 | 3 | 0 | 0 |
+| W1a (syr, alx, desert, cappadocian) | 114 | 87 | 21 | 5 | 0 | 1 |
+| W1b (lpc, don, gallic) | 115 | 97 | 15 | 3 | 0 | 0 |
 | W1c (ijc, hal, pahc, rzg, witt) | 34 | 19 | 9 | 6 | 0 | 0 |
 | W4 (Church Family Tree) | 31 | 27 | 2 | 1 | 1 | 0 |
 | W4b (stories, eras 1 to 5) | 39 | 33 | 5 | 1 | 0 | 0 |
@@ -27,6 +27,14 @@ W1c-041 and W1a-138 needed both a lower grade and a text change; each is counted
 ### W1b: don 98 of 153, lpc 21 of 102, gallic 34 of 156
 
 **The don figure reflects real faults, not strict grading. But it counts the same mistakes many times.**
+
+Serious means blocking or major. I have now reviewed every serious W1b finding and rejected none, so these are the rates I would stand behind:
+
+| World | Records with a serious fault | Leaving out records that only repeat one |
+|---|---|---|
+| don | 73 of 153 (48%) | 33 (22%) |
+| lpc | 14 of 102 (14%) | 13 (13%) |
+| gallic | 15 of 156 (10%) | 8 (5%) |
 
 - All 12 faulty don records I sampled have a real fault. So do all eight each in lpc and gallic.
 - The 98 come from 42 separate mistakes. 33 of those are blocking or major, so the world does need work. Say "42 mistakes, repeated across 98 records", not "two thirds of the world is wrong". Many repeats are one clause.
@@ -48,7 +56,7 @@ W1c-041 and W1a-138 needed both a lower grade and a text change; each is counted
 
 The common cause in W1 is one sentence type: "we have nothing on this". The search behind it was too narrow.
 
-**Basil and the Spirit** (W1a-137 to 139) needs care on both sides. In Oration 43.68 Basil held back "the exact term" in public for a time. In 43.69 he often "preached this truth" and swore to it in private. The live records leave this out. The replacement for W1a-138 goes too far the other way ("preached the word aloud").
+**Basil and the Spirit** (W1a-137 to 139). In Oration 43.68 Basil held back "the exact term" in public for a time. In 43.69 he often "preached this truth" and swore to it in private. The live records leave this out. W1a's corrected texts now give both.
 
 ## The broad claim about the 511 stories
 
@@ -61,10 +69,11 @@ The common cause in W1 is one sentence type: "we have nothing on this". The sear
 
 ## Faults in the replacement texts
 
-- **W1a corrected 17 texts after review** and I rechecked them. All are answered. W1a-040 still has a stale note saying no edition of the sayings is held. On W1a-051 I accept the wider years, with one change: "though not against them" is a new untested claim. Three wait on the date of the Teaching of the Apostles (W1a-018, 071, 072).
-- **Must not be used as they stand:** W1a-138 (above). W1c-007 still says "the altar stayed removed" in its meaning field. W1c-017 still forbids the ruling it now tells. W1c-041 says Calvin had Servetus recognized; his letter says he acted afterwards.
-- **Wrong detail in the new wording:** W4b-039 (the man was a bishop, not a cleric), W4b-030 (Aba taught in Arzon, not Nisibis), W4b-096 (nobody "sent" the metropolitan), W1a-123 (the letter "may" speak of Gregory), W1b-106 (not "his" faithful).
-- **A report told as plain fact:** W1b-104 and 105. Name Augustine.
+- **W1a corrected its texts after both reviews**, and I rechecked them. All are answered. On W1a-051 I accept the wider years, with one change: "though not against them" is a new untested claim. Three wait on the date of the Teaching of the Apostles (W1a-018, 071, 072).
+- **Must not be used as they stand:** W1b-092 still says "only four" texts survive in the Donatists' own voice, beside new lines that disprove it. W1c-007 still says "the altar stayed removed" in its meaning field. W1c-017 still forbids the ruling it now tells. W1c-041 says Calvin had Servetus recognized; his letter says he acted afterwards.
+- **Wrong detail in the new wording:** W4b-039 (the man was a bishop, not a cleric), W4b-030 (Aba taught in Arzon, not Nisibis), W4b-096 (nobody "sent" the metropolitan), W1b-106 (not "his" faithful), W1b-093 (a formal letter, not "among ourselves"), W1a-090 ("some of" the names).
+- **A safety guard dropped:** W1a-105. Keep the rule against presenting the martyr as one who seeks death.
+- **A report told as plain fact:** W1b-104, 105, 117 and 120. Name Augustine.
 - **An untested claim of absence:** W1b-002 ("Of pagans we can show you no answer").
 - **A preacher's answer overstated:** W1b-067. He leaves the reason to God.
 - **Good lines cut without need:** W1c-020, W4b-080.
@@ -72,7 +81,7 @@ The common cause in W1 is one sentence type: "we have nothing on this". The sear
 
 ## Grading
 
-Eleven findings graded blocking are major on the brief's own scale, because they are omissions or the main claim stands: W1a-041, 057 and 138, W1b-013, 061 and 155, W1c-040, 041, 058, 063, 065 (W1a has already lowered the first two). Seven majors are minor: W1a-092, 110, 115, W1c-015, 064, W4-039, W4b-002. The facts are not in dispute, only the grade.
+Eleven findings graded blocking are major on the brief's own scale, because they are omissions or the main claim stands: W1a-041, 057 and 138, W1b-013, 061 and 155, W1c-040, 041, 058, 063, 065 (W1a has already lowered its three). Seven majors are minor: W1a-092, 110, 115, W1c-015, 064, W4-039, W4b-002. The facts are not in dispute, only the grade.
 
 ## Decisions for Mark
 
@@ -81,7 +90,7 @@ Eleven findings graded blocking are major on the brief's own scale, because they
 3. New records on Servetus (W1c-041) and on the end of punishment (W1a-064).
 4. Moses the Ethiopian (W1a-066, 067): sensitive wording on race.
 5. Basil's canon telling a beaten wife to endure (W1a-063). It touches people in danger today, so no voice should say it until the Facilitator's part is settled.
-6. Self-chosen death (W1b-071, 072, W1a-127). The new evidence is sound, but a visitor who asks may be at risk. Decide the wording with the Facilitator's part settled.
+6. Self-chosen death (W1b-071, 072, 123, W1a-105, 127). The new evidence is sound, but a visitor who asks may be at risk. Decide the wording with the Facilitator's part settled.
 7. Hugh of Lincoln (W4b-074): the scene the story cites does not mention Jews, so decide what the story is about.
 8. May the Desert use Palladius's *Dialogue* (W1a-118)? It is mapped to other worlds.
 9. Read aloud before use, because they speak to grief: W1a-005, W1b-067, W1a-045, W1a-052, W1c-016, W1c-035.
