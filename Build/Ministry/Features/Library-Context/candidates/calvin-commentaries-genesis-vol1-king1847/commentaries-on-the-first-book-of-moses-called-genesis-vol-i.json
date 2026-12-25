@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "calvin-commentaries-genesis-vol1-king1847/commentaries-on-the-first-book-of-moses-called-genesis-vol-i",
+ "file": "calvin_commentaries-genesis-vol1_king1847.txt",
+ "title": "Calvin's commentary on Genesis, volume 1 (chapters 1 to 23)",
+ "row_ids": [
+  "calvin_commentaries-genesis-vol1_king1847--commentaries-on-the-first-book-of-moses-called-genesis-vol-i"
+ ],
+ "work_lines": [
+  334,
+  33358
+ ],
+ "in_brief": "Calvin's Latin commentary on Genesis 1 to 23, in John King's 1847 English translation. Calvin values Genesis for showing how God adopted a Church after the fall, and he argues against Roman Catholic claims. King softened some harsh wording and added footnotes of his own.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This is John Calvin's commentary on Genesis, in an English translation by John King of Hull, made from the Latin and compared with the French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 287,
+     "words": "TRANSLATED FROM THE ORIGINAL LATIN, AND COMPARED"
+    },
+    {
+     "line": 291,
+     "words": "BY THE REV. JOHN KING"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The translator's list, taken from Senebier, dates the Genesis commentary to 1554. The dedication to Henry, printed here, is signed at Geneva on 31 July 1563.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 990,
+     "words": "— oN GENESIS,"
+    },
+    {
+     "line": 2631,
+     "words": "GENEVA, July 31st, 1563."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Calvin dedicates the work to Henry, Duke of Vendome, heir to Navarre, then a youth, and urges him to stand firm in his profession of the faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2142,
+     "words": "HEIR TO THE KINGDOM OF NAVARRE"
+    },
+    {
+     "line": 2154,
+     "words": "ingenuous profession of the faith"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Calvin says he worked to make the teaching of the Law, whose obscurity had put many off, familiarly known. He kept it brief, partly because he had often despaired of life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2522,
+     "words": "doctrine of the Law, the obscurity of which has heretofore"
+    },
+    {
+     "line": 2531,
+     "words": "progress I have often despaired of life"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A running commentary: Calvin's Latin version of the text stands beside the English Authorised Version, followed by comment on the verses. This volume ends with chapter 23.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 720,
+     "words": "The reader will find Catvin"
+    },
+    {
+     "line": 1138,
+     "words": "Commentary on Genesis to the end of the"
+    },
+    {
+     "line": 33358,
+     "words": "END OF VOLUME FIRST."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Calvin writes as a Reformed teacher, against \"the Papists\", whose claim to be the Church he says Moses' marks of the Church expose as false.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2402,
+     "words": "We see how vehemently the Papists alarm the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Calvin wrote in Latin. The translator says Calvin's sometimes ambiguous Latin was cleared up with the French version of 1564, which he holds to be Calvin's own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 695,
+     "words": "FRENCH TRANSLATION, published at Geneva in the year"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The translator says a few passages offending against delicacy are left untranslated and one is omitted entirely. Some harsh expressions are softened, generally with the Latin in a note.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 678,
+     "words": "cases, he has generally placed the Latin expression"
+    },
+    {
+     "line": 685,
+     "words": "which is given in the translation. A few passages which"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The translator added footnotes of his own. He says they point out mistakes and quote other writers, some of whom disagree with Calvin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 773,
+     "words": "point out mistakes, to suggest such considerations"
+    },
+    {
+     "line": 775,
+     "words": "his Author, and to quote from other Writers passages"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The translator's preface praises Calvin warmly and ranks him far above Luther as an expositor. It is an admirer's estimate, not a neutral one.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 484,
+     "words": "left the great Leader of the Reformation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Calvin engages earlier writers as he goes, such as Augustine, whom he quotes with approval on the fall, and Pelagius, whose denial of original sin he rejects.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8311,
+     "words": "Pelagius, on the other hand, lest"
+    },
+    {
+     "line": 8407,
+     "words": "readily subscribe tothe exclamation of Augustine"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Calvin values Genesis because it alone, he says, shows how God adopted a Church for himself after the fall and what true worship of him was.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2384,
+     "words": "it alone reveals those things"
+    },
+    {
+     "line": 2387,
+     "words": "to himself a Church; what constituted the true worship"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "Calvin's dedication to Henry is signed at Geneva.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2631,
+     "words": "GENEVA, July 31st, 1563."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The translator compared Latin Bibles and concluded that Calvin's own Latin version of Genesis seems to be based on Leo Juda's, altered where he saw reason.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 801,
+     "words": "sion that Calvin took that of Leo Juda as his basis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "King says Thomas Tymme's English translation of this commentary was printed in 1578, and that it passes over nearly every criticism on Hebrew words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 702,
+     "words": "An ENGLISH TRANSLATION of this Commentary on Genesis"
+    },
+    {
+     "line": 705,
+     "words": "every criticism on Hebrew words is entirely passed over"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Creation as a mirror, Scripture as spectacles",
+   "ref": "Argument",
+   "lines": [
+    2946,
+    3045
+   ],
+   "anchor": {
+    "line": 2946,
+    "words": "Now, in describing the world as a mirror"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Calvin holds that created things do not give saving knowledge of God; Scripture, like spectacles, makes plain what our dull sight misses.",
+   "limit": "Calvin's own introduction to the book. It states his view of nature and Scripture. He goes on to say that believers may still study the world to confirm their knowledge of God."
+  },
+  {
+   "id": "p2",
+   "label": "Six days, fitted to human capacity",
+   "ref": "Gen. 1:5",
+   "lines": [
+    4003,
+    4024
+   ],
+   "anchor": {
+    "line": 4003,
+    "words": "The first day. Here the error of those"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "Calvin rejects the view that the world was made in a moment: God himself took six days, to fit his works to human capacity.",
+   "limit": "One commentator's reading of Genesis 1:5; he is answering an opposing view."
+  },
+  {
+   "id": "p3",
+   "label": "Moses wrote plainly; astronomers know more",
+   "ref": "Gen. 1:16",
+   "lines": [
+    4418,
+    4480
+   ],
+   "anchor": {
+    "line": 4428,
+    "words": "ence; Moses wrote in a popular style"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C5.S4",
+    "C5.S3d",
+    "C15.S2"
+   ],
+   "establishes": "Calvin says Moses spoke as things appear to ordinary people, while astronomy, which he praises and calls useful, finds Saturn greater than the moon.",
+   "limit": "Sixteenth-century astronomy and a single verse. It shows how Calvin handled this conflict, not a view on modern science."
+  },
+  {
+   "id": "p4",
+   "label": "The first sin and the corruption it brought",
+   "ref": "Gen. 3:6",
+   "lines": [
+    8135,
+    8410
+   ],
+   "anchor": {
+    "line": 8361,
+    "words": "death, is both our hereditary condition"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Calvin traces the fall to unbelief, rejects Pelagius, and holds that all are born corrupted, by God's appointment, and are guilty by their own fault.",
+   "limit": "Calvin's doctrine in brief; he points to the Institutes for fuller treatment."
+  },
+  {
+   "id": "p5",
+   "label": "Abram counted righteous by faith",
+   "ref": "Gen. 15:6",
+   "lines": [
+    22919,
+    23180
+   ],
+   "anchor": {
+    "line": 23132,
+    "words": "settled point, that men are justified before God by believing"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Calvin argues that believers are justified by faith, not works, to the end of life, and that their good works also need free acceptance.",
+   "limit": "A Reformed reading, argued against others he calls mistaken. His account of their views is an opponent's."
+  },
+  {
+   "id": "p6",
+   "label": "Circumcision, baptism and infants who die",
+   "ref": "Gen. 17:9-14",
+   "lines": [
+    25509,
+    25925
+   ],
+   "anchor": {
+    "line": 25870,
+    "words": "To consign to destruction those infants"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C3.S7"
+   ],
+   "establishes": "Calvin says baptism replaced circumcision and neglecting it brings punishment, yet infants covered by the promise, dying suddenly before any parental neglect, are not lost.",
+   "limit": "Calvin's own position. He wants the common opinion that baptism is necessary to salvation moderated, not baptism neglected. Its force depends on his covenant argument."
+  },
+  {
+   "id": "p7",
+   "label": "The seventh day: rest for worship",
+   "ref": "Gen. 2:3",
+   "lines": [
+    5570,
+    5665
+   ],
+   "anchor": {
+    "line": 5654,
+    "words": "tween what belongs to the perpetual government of human"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Calvin says a day set apart for God's worship should continue to the world's end, while the Sabbath as a Jewish ceremonial figure was abolished in Christ.",
+   "limit": "Calvin's distinction, drawn from this verse, between a lasting duty of worship and a passing Jewish ceremony."
+  }
+ ]
+}

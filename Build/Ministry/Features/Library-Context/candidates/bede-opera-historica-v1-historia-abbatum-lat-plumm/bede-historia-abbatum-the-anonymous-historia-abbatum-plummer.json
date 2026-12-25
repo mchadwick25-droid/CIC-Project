@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "work_key": "bede-opera-historica-v1-historia-abbatum-lat-plumm/bede-historia-abbatum-the-anonymous-historia-abbatum-plummer",
+ "file": "bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt",
+ "title": "Bede's History of the Abbots and the anonymous life of Ceolfrid (Latin, Plummer 1896)",
+ "row_ids": [
+  "bede_opera-historica-v1-historia-abbatum-lat_plummer1896--bede-historia-abbatum-the-anonymous-historia-abbatum-plummer"
+ ],
+ "work_lines": [
+  30372,
+  32512
+ ],
+ "in_brief": "Two Latin accounts of the abbots of Wearmouth and Jarrow: Bede's History of the Abbots, in two books, and an unnamed monk's life of Ceolfrid, written for his brothers. Both come from inside the community. Plummer holds that Bede used an earlier life written there.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The first work is Bede's. In the list of his writings he names a history, in two books, of the abbots of the monastery where he serves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30163,
+     "words": "Historiam  abbatum  monasterii  huius,  in  quo  supornao"
+    },
+    {
+     "line": 30617,
+     "words": "auctore  Baeda."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The second, a life of Ceolfrid, carries no author's name. Its writer counts himself among the brothers of the monastery, calling Benedict 'our' abbot.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31651,
+     "words": "beatae  memoriae  pastor  et  abba  noster  Benedictus,"
+    },
+    {
+     "line": 31653,
+     "words": "monasterium  hoc,  in  quo  nos  superna  pietas  congregauit,"
+    },
+    {
+     "line": 31556,
+     "words": "auctore  anonymo."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Plummer holds that Bede's lives of the abbots must have been written after 716, the year Bede gives for Ceolfrid's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3344,
+     "words": "The  lives  of  the  abbots  must  have  been  written  after"
+    },
+    {
+     "line": 31521,
+     "words": "23.  Obiit  autem  septimo  Mlendarum  Octohrium  die,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Plummer holds that Bede used an earlier life of the abbots by a member of his own community of Wearmouth and Jarrow.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3348,
+     "words": "that  of  the  abbots  by  a"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The anonymous writer says his brothers did well to order that an account be made of their father and head, Ceolfrid.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31579,
+     "words": "patet  quia  optime  agitis,"
+    },
+    {
+     "line": 31582,
+     "words": "fieri  sermonem.  Erat  enim  reuera  talis  cuius  Deo  deuotae"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The anonymous writer addresses as 'dearest' the brothers who ordered the account of Ceolfrid.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31580,
+     "words": "carissimi,  iubendo  de  memoria  reuerentissimi  patris  et"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Bede's work is a history of five abbots in two books; the anonymous one is a life centred on Ceolfrid, with a homiletic opening.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30372,
+     "words": "INCIPIT  YITA  BEATORUM  ABBATUM"
+    },
+    {
+     "line": 31076,
+     "words": "Incipit  Libellus  Secundus"
+    },
+    {
+     "line": 31576,
+     "words": "1.  Praecipit  apostolus  Paulus,  scribens  ad  Hebreos,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Both speak from inside Wearmouth and Jarrow and praise their abbots; Bede presents Benedict's life as a model of virtue.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 31653,
+     "words": "monasterium  hoc,  in  quo  nos  superna  pietas  congregauit,"
+    },
+    {
+     "line": 30402,
+     "words": "'Fuit  uir  uitae  uenerabilis,  gratia  Benedictus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Plummer says the little boy in the anonymous account of the plague, who kept up the psalms with Ceolfrid, can hardly be anyone but Bede.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 632,
+     "words": "Bede's  The  little  boy  here  mentioned  can  hardly  be  any  other"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Plummer collated eight manuscripts of Bede's work but knew only two of the anonymous one, Harley 3020 and Digby 112, the second mixed with Bede.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9182,
+     "words": "§  39.  Of  Bede's  History  of  the  Abbots,  eight  MSS.  are"
+    },
+    {
+     "line": 9589,
+     "words": "MSS.  ofthe      §  41.  These  are  only  two  in  number,  Harley  3020  (H)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Both works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31576,
+     "words": "1.  Praecipit  apostolus  Paulus,  scribens  ad  Hebreos,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held text is Plummer's Latin edition, Oxford 1896; the scan mixes marginal notes and variant readings into the lines, with misreadings.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Oxford: Clarendon Press, MDCCCXCVI (title page)"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Plummer says Bede more often shortens the earlier life than expands it, leaving out some interesting details and adding others. He thinks Bede must have seen many of the events himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3365,
+     "words": "In  the  Lives  of  the  Abbots  he  more  often  abbreviates"
+    },
+    {
+     "line": 3404,
+     "words": "have  been  an  eye-witness."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Plummer calls the tenth-century Harley 3020 the oldest and best text of Bede's work, but notes two considerable gaps in it, in sections 18 and 20-21.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9216,
+     "words": "This  MS.  furnishes  by"
+    },
+    {
+     "line": 9222,
+     "words": "Unfortunately  there  are  two  considerable  lacunae"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "openings and endings of both works, lines 30372-30420 and 31556-32512, for a statement of where each was written: the anonymous writer places himself in the monastery, Bede's passage does not state where he wrote"
+  },
+  {
+   "field": "audience",
+   "looked_in": "for Bede's own work (c5 and c6 concern the anonymous life): its opening, lines 30372-30470, and ending, lines 31493-31545"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "for Bede's own work: its opening, lines 30372-30470, and ending, lines 31493-31545"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Glass, books and pictures for the new church",
+   "ref": "Bede, History of the Abbots, chs. 5-6",
+   "lines": [
+    30575,
+    30690
+   ],
+   "anchor": {
+    "line": 30643,
+    "words": "Quintum,    pictiiras    imaginum     sanctanmi     quas    ad"
+   },
+   "speaker": "Bede",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Benedict's masons, glaziers, books, chant and pictures, with Bede's reason that even the unlettered could look on Christ and remember the judgment.",
+   "limit": "Bede's account of one abbot's church and his own explanation of its pictures."
+  },
+  {
+   "id": "p2",
+   "label": "The abbot who winnowed and milked",
+   "ref": "Bede, History of the Abbots, ch. 8",
+   "lines": [
+    30755,
+    30835
+   ],
+   "anchor": {
+    "line": 30799,
+    "words": "uel  ferrum  malleo  domando,  uel  uentilabrum  manu"
+   },
+   "speaker": "Bede",
+   "questions": [
+    "C12.S1",
+    "C12.S3"
+   ],
+   "establishes": "Eosterwine, once the king's thegn, threshing, milking and working in garden and kitchen as a monk; then, as abbot, joining the brothers at plough and forge and sharing their food and dormitory.",
+   "limit": "A portrait held up as an example; it describes one abbot."
+  },
+  {
+   "id": "p3",
+   "label": "How an abbot should be chosen",
+   "ref": "Bede, History of the Abbots, ch. 11",
+   "lines": [
+    30935,
+    31001
+   ],
+   "anchor": {
+    "line": 30968,
+    "words": "post  me  abbatis  nomine  succedat.  Ideoque  multum"
+   },
+   "speaker": "Bede, giving Benedict Biscop's words",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Benedict's charge that the abbot be chosen for life and teaching, not for family or from outside, by the community's common counsel, and blessed by a bishop.",
+   "limit": "Words put in Benedict's mouth by Bede for one house's rule."
+  },
+  {
+   "id": "p4",
+   "label": "A night of psalms at Benedict's death",
+   "ref": "Bede, History of the Abbots, ch. 14",
+   "lines": [
+    31076,
+    31160
+   ],
+   "anchor": {
+    "line": 31116,
+    "words": "Euangelium  tota  nocte  pro  doloris  leuamine,  quod"
+   },
+   "speaker": "Bede",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "The brothers' vigil, the gospel read all night, the sacrament given as viaticum, and Psalm 82 sung as Benedict died.",
+   "limit": "An edifying deathbed account from the dead man's own house."
+  },
+  {
+   "id": "p5",
+   "label": "Plague at Jarrow",
+   "ref": "Anonymous life, chs. 13-14",
+   "lines": [
+    31810,
+    31843
+   ],
+   "anchor": {
+    "line": 31827,
+    "words": "14.  Porro  iu  inoiiastorio,  eui  Ceolfriilus  pracorat,  oninrs"
+   },
+   "speaker": "the anonymous monk",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "All who could read, preach or sing antiphons died except Ceolfrid and one boy, who kept up the psalms with difficulty.",
+   "limit": "One community's memory; the boy is not named in the passage."
+  },
+  {
+   "id": "p6",
+   "label": "Ceolfrid's death at Langres, and after",
+   "ref": "Anonymous life, chs. 32-40",
+   "lines": [
+    32270,
+    32505
+   ],
+   "anchor": {
+    "line": 32471,
+    "words": "40.  Narrabant   autem  nobis  reuersi  comites  Deo   dilecti"
+   },
+   "speaker": "the anonymous monk",
+   "questions": [
+    "C13.S3",
+    "C13.S5",
+    "C10.S4",
+    "C12.S5"
+   ],
+   "establishes": "His daily psalms on the road, care for the poor, burial at Langres, and the companions' report of fragrance, light and healings at the tomb.",
+   "limit": "The wonders come from returned companions and local report; the writer passes them on."
+  }
+ ]
+}

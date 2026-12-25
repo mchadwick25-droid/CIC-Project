@@ -226,7 +226,7 @@
    "field": "relationship",
    "statement": "The English volume's table shows Neander placing the work before the writer's Montanist period, and Kaye placing it there as probable.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "anf03_tertullian.xml",

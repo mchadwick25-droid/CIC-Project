@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "olavus-petri-samlade-skrifter-v1-swe-hesselman1914/olavus-petri-samlade-skrifter-vol-1-the-reform-writings-of-1-2",
+ "file": "olavus-petri_samlade-skrifter-v1-swe_hesselman1914.txt",
+ "title": "Olavus Petri, Collected Writings, volume 1: the reform writings of 1526-1528 (Swedish)",
+ "row_ids": [
+  "olavus-petri_samlade-skrifter-v1-swe_hesselman1914--olavus-petri-reform-writings-1526-1528"
+ ],
+ "work_lines": [
+  32,
+  27057
+ ],
+ "in_brief": "Olavus Petri's Swedish reform writings of 1526 to 1528, edited in 1914 with introductions by Knut Westman: teaching books, a New Testament preface, replies to Catholic opponents, a coronation exhortation and tracts on sacraments, marriage, monastic life and human commandments.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "The held text is volume one of Olavus Petri's collected writings, edited by Bengt Hesselman, with literary-historical introductions by Knut B. Westman.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "UTGIFNA AF SVERIGES"
+    },
+    {
+     "line": 58,
+     "words": "KNUT B. WESTMAN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Westman says the volume holds Olavus Petri's writings from 1526 to 1528; the contents page lists teaching books, replies to opponents, a coronation exhortation and tracts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 435,
+     "words": "OLF skrifter af Olavus Petri, utkomna under åren 1526—28,"
+    },
+    {
+     "line": 115,
+     "words": "Swar vppa jtt ochristelighit sendebreff 1527"
+    },
+    {
+     "line": 127,
+     "words": "Een liten boock om Sacramenten 1528 ."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The first tract appeared without a name. Westman holds that there is clear proof Olavus Petri, then Stockholm's town secretary and preacher, wrote it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 449,
+     "words": "ken är anonym, men det finns klara bevis för att författaren är"
+    },
+    {
+     "line": 450,
+     "words": "Olavus Petri, då Stockholms stads sekreterare och predikant vid"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The book on the sacraments is anonymous and its authorship has been doubted. Westman judges the doubts unjustified, since its views match Olavus's elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 947,
+     "words": "tionsskrifter från detta år. Den är anonym, och man har därför"
+    },
+    {
+     "line": 948,
+     "words": "betviflat, att Olavus Petri skulle vara dess författare. Dock torde"
+    },
+    {
+     "line": 956,
+     "words": "eget namn. Åskådningar och tankegångar i denna skrift äro"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Westman says the first tract builds on Luther's Betbüchlein of 1522, mixing translation, free adaptation and Olavus's own writing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 463,
+     "words": "Till grund för sin undervisning har Olavus Petri lagt en liten"
+    },
+    {
+     "line": 464,
+     "words": "skrift af Luther, »Betbiichlein», utkommen 1522 (i en tidigare,"
+    },
+    {
+     "line": 540,
+     "words": "ning af öfversättning, fri bearbetning eller efterbildning och"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Westman says the short catechism of 1526 closely translates a Low German, Lutheran-revised form of a Bohemian Brethren teaching book; Olavus as translator is usually assumed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 620,
+     "words": "Egendomligt nog kan denna bok ytterst ledas tillbaka till"
+    },
+    {
+     "line": 640,
+     "words": "tan alldeles ordagrann öfversättning. Den öfverensstämmer"
+    },
+    {
+     "line": 647,
+     "words": "Öfversättningen är anonym. Man har vanligen antagit,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Westman says the 1527 reply answers a letter against Luther by the Danish Carmelite Paulus Heliae, a letter now lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 668,
+     "words": "läror, som tillägnats den danske riksmarsken och ledaren för det"
+    },
+    {
+     "line": 670,
+     "words": "munken och lektorn i teologi vid -Köpenhamns universitet Paulus"
+    },
+    {
+     "line": 674,
+     "words": "och var nu en afgjord motståndare till reformationen. Hans"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Westman says King Gustaf sent disputed questions to learned men; Olavus printed Doctor Peder Galle's answers with his own answers and refutations in May 1527.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 715,
+     "words": "började bli oro i landet öfver den nya lära, som predikades i"
+    },
+    {
+     "line": 720,
+     "words": "4 dec. till doktor Peder Galle med begäran om svar före julafton."
+    },
+    {
+     "line": 732,
+     "words": "frågorna om klosterlefverne och om altarets sakrament. Olavus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Westman dates the sacraments book to 14 August 1528 and the tract on God's word and human commands to 18 December 1528.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 946,
+     "words": "riet) den 14 aug. 1528. Det är den omfångsrikaste af alla"
+    },
+    {
+     "line": 1061,
+     "words": "som är själens regemente» utkom i Stockholm (Kungl."
+    },
+    {
+     "line": 1062,
+     "words": "riet) under Olavus Petris namn den 18 dec. 1528."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Westman says the first tract addresses all Christians, and especially priests, because they are bound to teach their congregations this.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 456,
+     "words": "ligen sagdt, Skriftens lära om frälsningens väg. Boken vänder"
+    },
+    {
+     "line": 459,
+     "words": "särskildt afser den emellertid prästerna, emedan dessa äro pliktiga"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Westman calls Olavus's religious thought in the first tract genuinely Lutheran, and says he held it only interpreted Scripture's true meaning.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 548,
+     "words": "stodo honom till buds, och därvid, obekymrad om förebilderna,"
+    },
+    {
+     "line": 550,
+     "words": "sak äro hans tankar genuint lutherska, och liksom Luther är han"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Westman says the 1528 exhortation to the clergy asks priests to carry out the Västerås diet's reformation decision that God's word be preached purely.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 927,
+     "words": "sidan en vädjan till prästerna att sätta i verket ständernas"
+    },
+    {
+     "line": 928,
+     "words": "mationsbeslut i Västerås, »att Guds ord måtte rent och klart"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The writings are in the Swedish of the 1520s; the New Testament preface says the translation was issued in Swedish so that simple priests and readers have the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7529,
+     "words": "sin almogha gudz oord, För thenna saak skul ar nw j förstonne thet"
+    },
+    {
+     "line": 7532,
+     "words": "ter som fögo latina kunna, och of6rfarne aro j scrifftenne, och"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan keeps page heads, printed line numbers and marginal Bible references inside the running text, so copy quotations from page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9180,
+     "words": "SWAR VPPÅ JTT OCHRISTELIGHIT SENDEBREFF 165"
+    },
+    {
+     "line": 9213,
+     "words": "doch foractar han noghra böker ther aff, serdelis them som äre"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Saving faith, its source and its fruit in love",
+   "ref": "Een nyttigh vnderwijsning, Om Troona",
+   "lines": [
+    2411,
+    2715
+   ],
+   "anchor": {
+    "line": 2623,
+    "words": "rätta troon är j hiertat, thå är thet såå til sinnes, ath thet är wist"
+   },
+   "speaker": "An unnamed author, whom Westman identifies as Olavus Petri.",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "God saves through Christ those who trust him; Christ's righteousness is counted theirs, and love and good works follow from that faith.",
+   "limit": "From a 1526 teaching book partly built on Luther, though Westman calls this section Olavus's own; one reformer's view, not agreed church doctrine."
+  },
+  {
+   "id": "p2",
+   "label": "Why the New Testament is given in Swedish",
+   "ref": "Preface to the New Testament, own part",
+   "lines": [
+    7488,
+    7547
+   ],
+   "anchor": {
+    "line": 7529,
+    "words": "sin almogha gudz oord, För thenna saak skul ar nw j förstonne thet"
+   },
+   "speaker": "Olavus Petri, as Westman identifies the preface's author.",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "Scripture should be in each land's tongue; priests weak in Latin and others who read now have the plain text, which outranks the added notes.",
+   "limit": "The translator's own case for his work in 1526; it does not show how many could read or obtain it."
+  },
+  {
+   "id": "p3",
+   "label": "Defending Luther on works, sacraments and Scripture",
+   "ref": "Reply to an unchristian letter, pp. 165-169",
+   "lines": [
+    9144,
+    9420
+   ],
+   "anchor": {
+    "line": 9320,
+    "words": "som wij, Men han rådher ther til ath wij skole bliffua widh"
+   },
+   "speaker": "Olavus Petri. He reports Paulus Heliae's charges and answers them.",
+   "questions": [
+    "C5.S1d",
+    "C4.S1",
+    "C6.S4"
+   ],
+   "establishes": "Luther does not reject good works; he may err like any man and is to be followed only where he agrees with Scripture, as with the church fathers.",
+   "limit": "A polemical defence; Heliae's lost letter is known here only through what his opponent reports."
+  },
+  {
+   "id": "p4",
+   "label": "A king is set for the people's sake",
+   "ref": "Coronation exhortation, 1528",
+   "lines": [
+    16278,
+    16500
+   ],
+   "anchor": {
+    "line": 16341,
+    "words": "for folkit skul, och icke folket for konungens skul, konungen 4r"
+   },
+   "speaker": "Olavus Petri.",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Rulers are God's order to curb violence; a king serves the people, not the reverse, must study God's law, and may not tyrannise his brothers.",
+   "limit": "One preacher's charge to Gustaf at his coronation; it says what a king ought to be, not how Gustaf ruled."
+  },
+  {
+   "id": "p5",
+   "label": "The Lord's supper in bread and wine for all",
+   "ref": "A book on the sacraments, The sacrament in wine and bread",
+   "lines": [
+    19928,
+    20189
+   ],
+   "anchor": {
+    "line": 20027,
+    "words": "ath apostolen haffuer befalet huariom och enom Christnom som"
+   },
+   "speaker": "An unnamed author, whom Westman identifies as Olavus Petri.",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "No set season binds the sacrament; each examines himself, and lay people should receive the wine too, with the usual objections answered.",
+   "limit": "A reforming argument against Roman practice. Its remarks on early and Greek practice are the author's claims."
+  },
+  {
+   "id": "p6",
+   "label": "No prayer for the dead and no purgatory",
+   "ref": "A book on the sacraments, on prayer for the dead",
+   "lines": [
+    21080,
+    21308
+   ],
+   "anchor": {
+    "line": 21095,
+    "words": "30troo, ty, hoo kan troo ath hon kan wara gudhi tack, epter han ther"
+   },
+   "speaker": "An unnamed author, whom Westman identifies as Olavus Petri.",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Prayer for the dead lacks God's command; proof texts offered for purgatory are answered one by one, and Maccabees is not counted as holy scripture.",
+   "limit": "One side of the dispute; opponents' readings appear as he states them, and the section continues past these lines."
+  },
+  {
+   "id": "p7",
+   "label": "Bishops should let priests marry",
+   "ref": "On marriage, exhortation to bishops and clergy",
+   "lines": [
+    23028,
+    23249
+   ],
+   "anchor": {
+    "line": 23157,
+    "words": "Såå formanar iach och alla clerker som sich kenna ey wara"
+   },
+   "speaker": "Olavus Petri.",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "He urges bishops to allow clergy to marry, and tells priests without the gift of chastity they must marry even if bishops refuse.",
+   "limit": "An appeal of 1528 to Swedish bishops and clergy; it does not show how many priests married."
+  },
+  {
+   "id": "p8",
+   "label": "Only God's word binds the soul; customs weighed",
+   "ref": "On God's word and human commandments, close",
+   "lines": [
+    26901,
+    27050
+   ],
+   "anchor": {
+    "line": 26922,
+    "words": "thet är, at intit creatwr haffuer then macht at thet kan setia"
+   },
+   "speaker": "Olavus Petri.",
+   "questions": [
+    "C6.S4",
+    "C7.S4",
+    "C7.S6"
+   ],
+   "establishes": "No creature may bind the soul. Human inventions, such as pilgrimages, relics and treating churches as God's dwelling, are not all to be dropped at once, for weaker neighbours' sake.",
+   "limit": "His principle and counsel at the end of 1528, not a record of what congregations then kept or dropped."
+  }
+ ]
+}

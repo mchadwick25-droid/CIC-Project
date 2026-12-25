@@ -11,12 +11,12 @@
   60,
   15907
  ],
- "in_brief": "John's Gospel in old vernacular, from Dublin and Paris manuscripts, edited by W. S. Gilly in 1848. His introduction argues for a twelfth-century origin linked to Peter Waldo, as conjecture. The Dublin copy is dated 1522. The held scan needs checking before quotation.",
+ "in_brief": "John's Gospel in an old southern vernacular, from Dublin and Paris manuscripts, edited by W. S. Gilly in 1848. He argues for a twelfth-century origin and conjectures a link to Peter Waldo; a later historian leaves origin and date open. The Dublin copy is dated 1522. Check the scan before quoting.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "A scholarly edition: John's Gospel in Romaunt (old southern French vernacular) from Dublin and Paris manuscripts, with a long English introduction and notes.",
+   "statement": "A scholarly edition: John's Gospel in Romaunt, an old vernacular of southern Europe, from Dublin and Paris manuscripts, with a long English introduction and notes.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -31,6 +31,10 @@
     {
      "line": 723,
      "words": "THE present Volume contains a specimen only"
+    },
+    {
+     "line": 864,
+     "words": "The LINGUA ROMANA or ROMAUNT, was, in one or other"
     }
    ]
   },
@@ -56,7 +60,7 @@
    "field": "authorship",
    "statement": "Gilly conjectures that Peter Waldo of Lyons and his associates made all or part of the version; he offers this for scholars to test.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 308,
@@ -92,10 +96,14 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "Gilly argues the translation is a twelfth-century work, older than other complete vernacular New Testaments.",
+   "statement": "Gilly argued in 1848 that the translation is a twelfth-century work, older than any complete vernacular New Testament yet produced in German, French, Italian, Spanish or English.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "line": 1475,
+     "words": "That the Komaunt version may be confidently assigned"
+    },
     {
      "line": 1481,
      "words": "I believe it to have been a work of the 12th century"
@@ -105,7 +113,7 @@
   {
    "id": "c6",
    "field": "transmission",
-   "statement": "The Dublin manuscript, a parchment quarto, came to Trinity College with Archbishop Ussher's books. The Paris manuscript 8086 has lost leaves.",
+   "statement": "The Dublin manuscript, a parchment quarto, was once Archbishop Ussher's. The Paris manuscript, 8086, has lost leaves; Montet in 1885 dates it to the fourteenth century.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -120,6 +128,11 @@
     {
      "line": 4016,
      "words": "appears to have suffered by use as well as by time"
+    },
+    {
+     "line": 451,
+     "words": "Le premier (fonds fr. n",
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt"
     }
    ]
   },
@@ -147,7 +160,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "Gilly describes two dialects: the Dublin copy shows Italian features, the Paris copy Provençal ones.",
+   "statement": "Gilly finds Italian features in the Dublin copy that the Paris copy lacks; he calls the Paris copy Provençal, though Dublin shares some Provençal forms.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -181,7 +194,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Both printed copies open John with \"the Son\" where the Latin has \"Word\", and have \"son of the virgin\" for \"son of man\". Check this before quoting.",
+   "statement": "Both printed copies open John with \"the Son\" where the Latin has \"Word\", and use \"son of the virgin\" for \"son of man\". These are not the usual readings.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -236,31 +249,38 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Gilly says Perrin gave some Waldensian documents false early dates, and that some belong to the fifteenth and sixteenth centuries.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "Comba wrote in 1893 that nothing is known of Waldo's own draft, that the Dublin copy more or less reproduces a fourteenth-century one, and that nobody can fix when these versions began.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 2469,
-     "words": "really the case. Perrin ignorantly or fraudulently gave"
+     "line": 1459,
+     "words": "che  abbozzò  Valdo",
+     "file": "comba_storia-de-valdesi-ita_claudiana1893.txt"
     },
     {
-     "line": 2477,
-     "words": "But, although a portion of these documents cannot be"
+     "line": 1473,
+     "words": "al  secolo  XIV,  e  quello  che  si  conserva  a  Dublino",
+     "file": "comba_storia-de-valdesi-ita_claudiana1893.txt"
     },
     {
-     "line": 2403,
-     "words": "documents attributed to the twelfth and thirteenth century"
+     "line": 1482,
+     "words": "Ma  chi  fisserà  mai  la  data  precisa",
+     "file": "comba_storia-de-valdesi-ita_claudiana1893.txt"
     }
    ]
   },
   {
    "id": "c14",
    "field": "audience",
-   "statement": "Gilly says the Dublin, Zurich and Grenoble copies hold the text used by the Waldensians of Piedmont.",
+   "statement": "Gilly says the version was meant for general use, and that the Dublin, Zurich and Grenoble copies hold the text received by the Waldensians of Piedmont.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 811,
+     "words": "St John in this publication is taken, was intended for as"
+    },
     {
      "line": 5881,
      "words": "The Dublin, the Zurich, and Grenoble MSS., contain a"
@@ -305,7 +325,7 @@
   },
   {
    "field": "date",
-   "looked_in": "description of Paris manuscript 8086, lines 4013-4132, for a date of that copy"
+   "looked_in": "a date for the translation itself that the held texts agree on: Gilly's introduction, lines 1475-1700 and 5116-6009, Montet 1885, introduction, and Comba 1893, section on Waldensian writings"
   }
  ],
  "passages": [
@@ -347,25 +367,25 @@
     "C5.S3b"
    ],
    "establishes": "Reports that four of six copies read 'Son' for 'Word', and offers conjectures that it guarded orthodoxy against charges of error.",
-   "limit": "The editor's explanation, partly conjecture; he also reports that older writers condemned the reading."
+   "limit": "The editor's explanation, partly conjecture. He agrees with the older writers who condemned the reading, and notes that the Lyons copy keeps 'Word'."
   },
   {
    "id": "p3",
    "label": "'Son of the virgin' for 'son of man'",
    "ref": "note on John 1:51",
    "lines": [
-    12833,
-    12860
+    12834,
+    12886
    ],
    "anchor": {
-    "line": 12833,
+    "line": 12834,
     "words": "Lo filh de la vergena. This reading for filius hominis"
    },
    "speaker": "Gilly",
    "questions": [
     "C5.S3b"
    ],
-   "establishes": "Explains that the Dublin copy regularly renders 'son of man' as 'son of the virgin', as does Paris 8086, perhaps to answer charges about the incarnation.",
+   "establishes": "Explains that the Dublin copy always renders 'son of man' as 'son of the virgin', as do three other copies, perhaps to answer the charge of denying that Christ was born of the Virgin.",
    "limit": "Gilly says he cannot otherwise account for it; the motive is his supposition."
   },
   {
@@ -385,7 +405,7 @@
     "C5.S6a",
     "C5.S6b"
    ],
-   "establishes": "Gathers thirteenth-century bans on vernacular scripture and Reiner's report of unlettered people who knew Job or the whole New Testament by heart.",
+   "establishes": "Gathers thirteenth-century bans on vernacular scripture and Reiner's report of an unlettered countryman who could recite Job, and of many who knew the whole New Testament.",
    "limit": "Reiner wrote against these people; Gilly selects the evidence to prove the version survived."
   },
   {
@@ -413,7 +433,7 @@
    "label": "Banned for being vernacular",
    "ref": "Introduction, pp. civ-cv",
    "lines": [
-    5970,
+    5968,
     6009
    ],
    "anchor": {
@@ -429,23 +449,24 @@
   },
   {
    "id": "p7",
-   "label": "Date of the Dublin copy and doubtful documents",
-   "ref": "Introduction, pp. xxxvi-xxxvii",
+   "label": "Date of the Dublin copy, its Apocrypha, and doubtful documents",
+   "ref": "Introduction, pp. xxxv-xxxvii",
    "lines": [
-    2429,
+    2379,
     2481
    ],
    "anchor": {
     "line": 2464,
     "words": "year 1619, the date of his book. Perrin made a very"
    },
-   "speaker": "Gilly",
+   "speaker": "Dr Todd, quoted by Gilly, then Gilly himself",
    "questions": [
+    "C5.S1a",
     "C16.S2",
     "C16.S4"
    ],
-   "establishes": "Gives 1522 for the manuscript, his reasons for choosing it, and his rejection of Perrin's early dates for Waldensian documents.",
-   "limit": "Gilly still holds that many other documents are twelfth or thirteenth century; that is his judgment."
+   "establishes": "Todd says the manuscript gives Wisdom and Ecclesiasticus with no hint that they are apocryphal, which counts against confessions that set them apart. Gilly dates it 1522 and rejects Perrin's early dates for other documents.",
+   "limit": "Two nineteenth-century scholars' judgments. Todd thinks it only very probable that the copy was made for Waldensians, and Gilly still holds many documents to be twelfth or thirteenth century."
   },
   {
    "id": "p8",

@@ -164,7 +164,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Some diary years are unreliable: the entry headed June 19, 1877 falls after the baptism on June 2 of the following year, and one headed 1848 here reads 1878 in the 1895 Revell edition.",
+   "statement": "Some diary years are unreliable: the entry headed June 19, 1877 follows the baptism on June 2 of the next year, and one headed 1848 in this scan reads 1878 in the 1895 Revell edition.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -182,8 +182,8 @@
      "file": "uchimura_diary-of-a-japanese-convert_1895.txt"
     },
     {
-     "line": 726,
-     "words": "Entered  the  gate  of  the"
+     "line": 801,
+     "words": "June  2,  Sunday.— At  10  A.M.  heard  a sermon"
     }
    ]
   },

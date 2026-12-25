@@ -1,0 +1,399 @@
+{
+ "schema_version": 1,
+ "work_key": "enders-aus-dem-kampf-der-schwaermer-gegen-luther-w/thomas-m-ntzer-hochverursachte-schutzrede-1524",
+ "file": "enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893.txt",
+ "title": "Thomas Müntzer, Highly Provoked Defence and Answer against Wittenberg (1524)",
+ "row_ids": [
+  "enders_aus-dem-kampf-der-schwaermer-gegen-luther-with-muentzer-schutzrede-deu_niemeyer1893--thomas-muntzer-hochverursachte-schutzrede-1524"
+ ],
+ "work_lines": [
+  1461,
+  2458
+ ],
+ "in_brief": "Müntzer's printed reply to Luther, in German, written in 1524. He defends his preaching, attacks Luther as a flatterer of princes, and argues that God's law, scripture's witness to the crucified Christ and the community's sword all stand against him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page of the pamphlet names Thomas Müntzer of Allstedt as its author.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1475,
+     "words": "Thomas Miinker Afitedter."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It calls itself a defence and answer against the spiritless, soft-living flesh at Wittenberg, which it accuses of befouling Christendom by stealing holy scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1461,
+     "words": "Hod) verurfadte Sdhubrede"
+    },
+    {
+     "line": 1464,
+     "words": "vnd antwwort, wider das Gaiftlobe"
+    },
+    {
+     "line": 1465,
+     "words": "lebende fleyjd) zi Wittenberg, weldes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is formally dedicated to Jesus Christ and to his troubled bride, poor Christendom. It also turns to beloved brothers and speaks to Luther directly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1496,
+     "words": "fto, dem gutigen Konig aller finige,"
+    },
+    {
+     "line": 1500,
+     "words": "mer, bund feiner betrubten, ainigen"
+    },
+    {
+     "line": 2410,
+     "words": "Sv allerliebjten briider in Chrifto,"
+    },
+    {
+     "line": 2338,
+     "words": "vnd fummeft ane ende wie"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Müntzer answers Luther's attack. He complains that Luther told the princes preaching should not be hindered, but that they must see the Allstedt spirit keeps its fists still.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2012,
+     "words": "jolt jx darauff fehen fpricht er, dab der"
+    },
+    {
+     "line": 2060,
+     "words": "fol mir dag predigen nit tweren,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The title page is dated 1524. Enders concludes it was probably written at Mühlhausen, and in any case places its composition in September 1524.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1484,
+     "words": "Anno. M.D. KXitiij."
+    },
+    {
+     "line": 300,
+     "words": "in Miihlhausen verfasste ,Hochverursachte"
+    },
+    {
+     "line": 301,
+     "words": "Abfassungszeit also jedenfalls in den September"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "Enders says Müntzer had it printed at Nuremberg, probably after writing it at Mühlhausen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 298,
+     "words": "Sie gingen nach Niirnberg, und"
+    },
+    {
+     "line": 300,
+     "words": "in Miihlhausen verfasste ,Hochverursachte"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Enders says the Nuremberg council seized the copies still there, and jailed the printer's journeyman, who had printed it without his master's knowledge.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 304,
+     "words": "vorhanden, confiscieren und den Druckergesellen des Hans Hergott,"
+    },
+    {
+     "line": 305,
+     "words": "Hergott, der das Buch ohne Wissen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Enders reprints it (Halle, 1893) from the one known printing, which he calls extremely rare, and lists the misprints he corrected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 801,
+     "words": "allerseltensten gehéren, existirt nur Ein Druck."
+    },
+    {
+     "line": 805,
+     "words": "Von verbesserten Druckfehlern der Orginaldrucke"
+    },
+    {
+     "line": 3,
+     "words": "Publisher: Halle a. S.: Max Niemeyer"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "This is one side of a fierce quarrel. Müntzer calls Luther Doctor Liar and the godless Wittenberg flesh, and defends his own preaching and calling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1819,
+     "words": "Do faget denn der Doctor Liigner ."
+    },
+    {
+     "line": 1690,
+     "words": "Wlfo thut mir auch das"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Müntzer says he preached before the Saxon princes and published it, and that he told them the whole community holds the power of the sword.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1751,
+     "words": "Wie wol ich das hab Lajfen in truc"
+    },
+    {
+     "line": 1775,
+     "words": "id) Harlich vor den Fiirften augpraytete, dab ein gannge gemayn gemalt de"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "It is written in the German of the 1520s, with a Latin motto and many Bible citations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1579,
+     "words": "Die gange heylige fchrifft, faget nit anderft (wie"
+    },
+    {
+     "line": 1485,
+     "words": "O deus redime me a calumnijs"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan of this Fraktur print is poor in places. Check the page image before quoting any wording.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "OCR fair, poor in the Fraktur."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor's introduction is hostile to Müntzer: it says he seems to have cut a pitiful figure at Weimar and hidden behind lame excuses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "In dem Verhér scheint er eine kliigliche Rolle"
+    },
+    {
+     "line": 247,
+     "words": "spielt und hinter allerlei faule Ausreden sich"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Dedication: Christ called a devil by the scribes, so is Müntzer",
+   "ref": "Title page and opening",
+   "lines": [
+    1461,
+    1578
+   ],
+   "anchor": {
+    "line": 1549,
+    "words": "So fy nun dich vnfduldigen herbogen, ond getroften"
+   },
+   "speaker": "Thomas Müntzer",
+   "questions": [],
+   "establishes": "Müntzer dedicates the work to Christ and compares Luther's calling him a devil with the insults Christ suffered from learned men who knew scripture.",
+   "limit": "His own framing of the quarrel; it claims Christ's side for himself."
+  },
+  {
+   "id": "p2",
+   "label": "All scripture speaks of the crucified Son of God",
+   "ref": "Against the scribes",
+   "lines": [
+    1579,
+    1630
+   ],
+   "anchor": {
+    "line": 1579,
+    "words": "Die gange heylige fchrifft, faget nit anderft (wie"
+   },
+   "speaker": "Thomas Müntzer",
+   "questions": [
+    "C5.S2c",
+    "C10.S6"
+   ],
+   "establishes": "Müntzer says all scripture speaks of the crucified Son of God, from Moses through the prophets, and accuses learned preachers of preaching only for large fees.",
+   "limit": "A charge against opponents in a polemic; it is not evidence of what those preachers were paid."
+  },
+  {
+   "id": "p3",
+   "label": "Law and Spirit before faith",
+   "ref": "On preaching the law",
+   "lines": [
+    1690,
+    1760
+   ],
+   "anchor": {
+    "line": 1699,
+    "words": "Dann der gevyft ftrafft erjt nach erfantnug des"
+   },
+   "speaker": "Thomas Müntzer",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Müntzer insists that faith must be explained together with God's law: the Spirit convicts unbelief only after the law is known, and the chosen have known their unbelief through it.",
+   "limit": "One side of the dispute about law and faith, stated against Luther."
+  },
+  {
+   "id": "p4",
+   "label": "The community and the sword; rulers as the root of revolt",
+   "ref": "On the sword and usury",
+   "lines": [
+    1773,
+    1824
+   ],
+   "anchor": {
+    "line": 1800,
+    "words": "Die grunbdtjuppe des twiichers der dieberey, vnd Rauberey,"
+   },
+   "speaker": "Thomas Müntzer",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Müntzer says a whole community holds the sword and princes are its servants, and blames lords' greed for making the poor their enemies, so that revolt comes from them.",
+   "limit": "A preacher's argument months before the Peasants' War; he is answering the charge of stirring up revolt."
+  },
+  {
+   "id": "p5",
+   "label": "Luther asked that preaching be free, but fists held still",
+   "ref": "Answer to Luther's letter",
+   "lines": [
+    2012,
+    2062
+   ],
+   "anchor": {
+    "line": 2012,
+    "words": "jolt jx darauff fehen fpricht er, dab der"
+   },
+   "speaker": "Thomas Müntzer",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Müntzer attacks Luther's request to the princes, calls him a hidden persecutor, and says he hoped Luther would instead deal with him by the word, at a public hearing.",
+   "limit": "A hostile reading of Luther's letter; compare the letter itself in this same volume."
+  },
+  {
+   "id": "p6",
+   "label": "Voices, the word of God and free will",
+   "ref": "On Luther's mockery",
+   "lines": [
+    2251,
+    2292
+   ],
+   "anchor": {
+    "line": 2253,
+    "words": "fiymme, ond die Engel reden mit mir 2c."
+   },
+   "speaker": "Thomas Müntzer",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Müntzer says that whatever God does or says with him, he claims little for it beyond what he preaches from scripture; he also attacks Luther over free will.",
+   "limit": "His reply to a charge of claiming heavenly voices; it is self-defence, and it offers to accept correction from God and friends."
+  },
+  {
+   "id": "p7",
+   "label": "Mocking Luther's courage at Leipzig, Augsburg and Worms",
+   "ref": "Near the end",
+   "lines": [
+    2334,
+    2410
+   ],
+   "anchor": {
+    "line": 2373,
+    "words": "Vber deinem rhiimen, modte einer woll endtichlaffen, por"
+   },
+   "speaker": "Thomas Müntzer",
+   "questions": [],
+   "establishes": "Müntzer says Luther ran little danger at Leipzig or Augsburg, and that at Worms the German nobles backed him because they expected gifts from his preaching.",
+   "limit": "An opponent's account of events he uses to belittle Luther; it is not a neutral report of those hearings."
+  },
+  {
+   "id": "p8",
+   "label": "The Weimar hearing and leaving Allstedt",
+   "ref": "Closing pages",
+   "lines": [
+    2410,
+    2458
+   ],
+   "anchor": {
+    "line": 2430,
+    "words": "Do id) heym fam von der verhorung gi"
+   },
+   "speaker": "Thomas Müntzer",
+   "questions": [],
+   "establishes": "Müntzer says that after the Weimar hearing his town councillors wanted to hand him to enemies of the gospel, so he left, shaking their dust from his shoes.",
+   "limit": "His own account of why he left; Enders's introduction tells the same events unfavourably."
+  }
+ ]
+}

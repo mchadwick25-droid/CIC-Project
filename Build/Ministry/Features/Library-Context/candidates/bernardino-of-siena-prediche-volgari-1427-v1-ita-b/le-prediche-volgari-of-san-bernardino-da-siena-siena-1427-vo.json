@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "bernardino-of-siena-prediche-volgari-1427-v1-ita-b/le-prediche-volgari-of-san-bernardino-da-siena-siena-1427-vo",
+ "file": "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt",
+ "title": "Bernardino of Siena's Italian sermons at Siena, 1427, volume 1 (sermons 1 to 15)",
+ "row_ids": [
+  "bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880--le-prediche-volgari-of-san-bernardino-da-siena-siena-1427"
+ ],
+ "work_lines": [
+  62,
+  18561
+ ],
+ "in_brief": "The first fifteen sermons Bernardino preached in Siena's main square from 15 August 1427, in Italian, written down by a cloth shearer. Banchi's 1880 edition adds an introduction and a contemporary's short life. The preacher talks directly to men and women and speaks against civic factions.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The sermons are Bernardino's preaching as written down by Benedetto di maestro Bartolomeo, a Sienese cloth shearer, according to a prologue by a citizen who knew the writer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1214,
+     "words": "che ebbe vera notizia dello scrittore"
+    },
+    {
+     "line": 1252,
+     "words": "ed era cimatore 'di panni"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The prologue says Benedetto wrote on wax tablets during each sermon, then copied it at his workshop before starting work, leaving out no word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1263,
+     "words": "scriveva in tavole di cera collo stile"
+    },
+    {
+     "line": 1254,
+     "words": "ricolse e scrisse le presenti"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Banchi says the first wax original has not survived. He knows four fifteenth-century manuscripts, three in Siena and one in Palermo; the Palermo copy, dated 1443, is the oldest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 640,
+     "words": "archetipo non ci è pervenuto"
+    },
+    {
+     "line": 641,
+     "words": "Io ne conosco quattro"
+    },
+    {
+     "line": 681,
+     "words": "Ma va innanzi"
+    },
+    {
+     "line": 687,
+     "words": "Ubrum. Anno Dni."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Banchi's 1880 edition takes one Siena manuscript as its text, compares it with the other Siena copies and the Palermo one, and gives the main variants in notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 725,
+     "words": "Elessi ancor io quel Codice come testo"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Preaching began in the Piazza del Campo on 15 August 1427. Banchi says it went on to the end of September.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1257,
+     "words": "in su la Piazza di Siena, detta il Campo"
+    },
+    {
+     "line": 450,
+     "words": "continuò fino a tutto il mese di settembre"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Banchi quotes Bernardino, from a later sermon, saying the pope and Siena's bishop wanted him to come because of the city's divisions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 430,
+     "words": "che io venissi qua; et anco il vostro vescovo"
+    },
+    {
+     "line": 433,
+     "words": "modo volevano eh’ io ci venisse"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Bernardino greets his hearers as fathers, brothers and children, and as mothers and sisters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1336,
+     "words": "madri e sorelle mie"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "These are popular sermons kept as spoken, with stories, direct questions to hearers and imagined replies.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1256,
+     "words": "come lui predicava"
+    },
+    {
+     "line": 3901,
+     "words": "ditemi: che sarebbe elli il mondo"
+    },
+    {
+     "line": 490,
+     "words": "ora contando apologhi e novellette"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The volume prints a short life by Vespasiano, whom Banchi calls his friend. It praises Bernardino as a Franciscan preacher and peacemaker who set the Observant branch of his order on a firm footing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 993,
+     "words": "Santo Bernardino è quello che ha sta"
+    },
+    {
+     "line": 760,
+     "words": "contemporaneo ed amico suo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The sermons are in Italian, with Latin Bible verses. Banchi praises the language as that of the fourteenth century as the people of Siena still spoke it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 562,
+     "words": "ma come si continuava a parlare"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Bernardino says that in speaking on factions he has always been armed with what the Doctors of the church said.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11782,
+     "words": "armato dal detto dei Dottori"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Banchi says he found nearly all the Bible citations in the manuscripts wrong, perhaps through copyists, and corrected them or noted the true reading.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 757,
+     "words": "trovai quasi tutte errate"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In this scan, Banchi's footnotes and running page heads break into the sermon text, and there are misread letters. Check any quotation against the page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3737,
+     "words": "Predicando, e’ non si vuol mai fare allusione"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Banchi corrects the printed life on a point of fact: Siena's bishop was moved, not dead, in 1427, and the pope concerned was Martin V, not Eugenius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1040,
+     "words": "IJ cardinale Antonio Casini"
+    },
+    {
+     "line": 1045,
+     "words": "Cioè, a papa Martino"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This volume holds sermons 1 to 15. Banchi counts forty-five in all.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 718,
+     "words": "che sono in numero di quarantacinque"
+    },
+    {
+     "line": 18465,
+     "words": "XV. — In questa seguente predica si contiene"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How one listener wrote the sermons down",
+   "ref": "Prologue",
+   "lines": [
+    1212,
+    1293
+   ],
+   "anchor": {
+    "line": 1254,
+    "words": "ricolse e scrisse le presenti"
+   },
+   "speaker": "The prologue's writer, a Sienese citizen, not Bernardino",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Who took the sermons down, how he did it, and when and where they were preached.",
+   "limit": "An admiring contemporary's account, which calls the feat as miraculous as it was human. It shows the claim of word-for-word accuracy, not a test of it."
+  },
+  {
+   "id": "p2",
+   "label": "Preach so clearly that hearers understand",
+   "ref": "Sermon III",
+   "lines": [
+    3606,
+    3757
+   ],
+   "anchor": {
+    "line": 3659,
+    "words": "Sai come? Dirlo diiarozo"
+   },
+   "speaker": "Bernardino, with his story of a friar and his dull brother",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Bernardino says preaching must be plain and understood, aimed at sins in general and not at a named person, and backed by a good life.",
+   "limit": "One preacher's advice. The lines run across Banchi's footnotes, and the story is an illustration."
+  },
+  {
+   "id": "p3",
+   "label": "Hearing the sermon rather than the Mass",
+   "ref": "Sermon III",
+   "lines": [
+    3898,
+    3936
+   ],
+   "anchor": {
+    "line": 3909,
+    "words": "tu debbi piuttosto lassare"
+   },
+   "speaker": "Bernardino",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He tells hearers that if they can do only one, they should miss Mass rather than the sermon, because faith and knowledge of sin come through preaching.",
+   "limit": "Said in a sermon to urge attendance. He himself says the church orders Sunday preaching and commands hearers to go to Mass; the ranking is his own argument."
+  },
+  {
+   "id": "p4",
+   "label": "Taking the sermon home",
+   "ref": "Sermon IV",
+   "lines": [
+    5811,
+    5888
+   ],
+   "anchor": {
+    "line": 5815,
+    "words": "Siconda è conferire"
+   },
+   "speaker": "Bernardino",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He asks hearers to write sermons down and repeat them to family, sick relatives, workmates and neighbours, for example his warning not to believe in charms and witches.",
+   "limit": "Shows what one preacher asked of his hearers, not what they did."
+  },
+  {
+   "id": "p5",
+   "label": "May a young widow remarry?",
+   "ref": "Sermon VII",
+   "lines": [
+    8747,
+    8822
+   ],
+   "anchor": {
+    "line": 8747,
+    "words": "Hai anco un altro essemplo"
+   },
+   "speaker": "Bernardino, telling a story of a Roman widow",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Through a tale about gossip, he says a young widow who cannot stay single may marry, and one who can should not.",
+   "limit": "A moral story used against fear of others' talk. It is not a record of real events or of Sienese practice."
+  },
+  {
+   "id": "p6",
+   "label": "Taking a faction's side is mortal sin",
+   "ref": "Sermon X",
+   "lines": [
+    11748,
+    11862
+   ],
+   "anchor": {
+    "line": 11798,
+    "words": "Primo vae: è guai a ogni parziale"
+   },
+   "speaker": "Bernardino",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He says anyone who dies holding to the Guelf or Ghibelline side in heart, word or deed is lost, and must give it up and confess it first.",
+   "limit": "A preacher's judgement on Italian city factions in 1427. It should not be read as a view on modern politics."
+  },
+  {
+   "id": "p7",
+   "label": "What the factions did",
+   "ref": "Sermon X",
+   "lines": [
+    12308,
+    12374
+   ],
+   "anchor": {
+    "line": 12359,
+    "words": "Che fu una femmina tanto cruda"
+   },
+   "speaker": "Bernardino",
+   "questions": [],
+   "establishes": "He lists killings of women and children and other atrocities that he blames on the factions, to move his hearers against them.",
+   "limit": "Said in a sermon to horrify, and partly from hearsay (\"I have heard\"). The lines alone do not show where or whether each act happened."
+  },
+  {
+   "id": "p8",
+   "label": "The stars do not force anyone to sin",
+   "ref": "Sermon II",
+   "lines": [
+    2577,
+    2740
+   ],
+   "anchor": {
+    "line": 2615,
+    "words": "essere eresia e peccato"
+   },
+   "speaker": "Bernardino",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "He calls it heresy to say a birth star forces a person to sin, and says the heavens govern bodies but have no power over souls.",
+   "limit": "Bernardino's argument, which still grants the heavens a real effect on bodies, tides, timber and the timing of medicine."
+  }
+ ]
+}

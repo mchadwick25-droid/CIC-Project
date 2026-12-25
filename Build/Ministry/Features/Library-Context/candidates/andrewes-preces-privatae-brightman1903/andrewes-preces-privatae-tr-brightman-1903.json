@@ -1,0 +1,408 @@
+{
+ "schema_version": 1,
+ "work_key": "andrewes-preces-privatae-brightman1903/andrewes-preces-privatae-tr-brightman-1903",
+ "file": "andrewes_preces-privatae_brightman1903.txt",
+ "title": "Lancelot Andrewes, Private Prayers (Preces Privatae), translated by F. E. Brightman (1903)",
+ "row_ids": [
+  "andrewes_preces-privatae_brightman1903--andrewes-preces-privatae-tr-brightman-1903"
+ ],
+ "work_lines": [
+  46,
+  27770
+ ],
+ "in_brief": "Lancelot Andrewes gathered these prayers for his own use, largely from Scripture and older prayer books; they were published after his death. Brightman's 1903 English version rearranges them and supplies headings, with a long introduction and notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "It is a collection of material for Andrewes's own daily and occasional devotion, covering faith, hope, love, praise, thanksgiving, penitence and petition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 391,
+     "words": "It is a collection of material to supply the needs, daily and"
+    },
+    {
+     "line": 393,
+     "words": "departments of the life of the spirit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The prayers are Lancelot Andrewes's, bishop successively of Chichester, Ely and Winchester; the English translation, introduction and notes are F. E. Brightman's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "LANCELOT  ANDREWES"
+    },
+    {
+     "line": 28,
+     "words": "F.   E.   BRIGHTMAN,   M.A."
+    },
+    {
+     "line": 1263,
+     "words": "and as bishop successively of Chichester, Ely and Winchester"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Andrewes compiled it for his own use, and it was not published until some years after his death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 389,
+     "words": "was compiled for his"
+    },
+    {
+     "line": 390,
+     "words": "own use and was not published till some years after his death."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A funeral preacher, quoted by Brightman, said Andrewes spent a great part of five hours daily in prayer, and near his end his prayer book seldom left his hands in private.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 398,
+     "words": "prayer \" ; a great part of five hours every day did he spend"
+    },
+    {
+     "line": 403,
+     "words": "prayer ; and his prayer book, when he was in private, was"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Brightman holds that the manuscript Andrewes gave Laud was written after 1618; Andrewes died in 1626, some original text was printed in 1668, and the first full edition in 1675.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 486,
+     "words": "old age, and this MS. was written after his translation to"
+    },
+    {
+     "line": 677,
+     "words": "appendix to some copies of the Verm Christianas of Dr"
+    },
+    {
+     "line": 696,
+     "words": "Hart Hall, and published at the Clarendon Press in"
+    },
+    {
+     "line": 1087,
+     "words": "last sickness, and on Sept. 26 of the next year himself died,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The originals are in Greek, Latin and some Hebrew. The translation puts Hebrew passages in italics but does not mark Greek from Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "Where  the  original  is  in  Hebrew,  the  translation  is"
+    },
+    {
+     "line": 117,
+     "words": "but  no  attempt  has  been  made  to  mark"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Brightman translates the 1675 Oxford text, corrected and supplemented from manuscripts, using Authorised Version and Prayer Book wording for much biblical quotation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "Oxford  edition  of  1675,  corrected  and  supplemented  by  the"
+    },
+    {
+     "line": 63,
+     "words": "language  of  the  Authorised  Version  and  of  the  Psalter  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Brightman rearranged the whole book for practical use, and the thick-type titles marking the arrangement are his, not Andrewes's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "The  whole  book  has  been  rearranged  for  practical"
+    },
+    {
+     "line": 110,
+     "words": "which  are  printed  in  thick  type  and  mark  the  arrangement  of"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Manuscripts differ: a secretary's copy omits some passages, including most petitions for the departed, and a Latin-only manuscript adds other devotions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 557,
+     "words": "the petitions for the departed. In many or most cases"
+    },
+    {
+     "line": 658,
+     "words": "The text is wholly Latin, and consists of"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Brightman says few lines, perhaps none, are wholly original; the prayers are mostly a mosaic of quotations, chiefly from Scripture, then older Jewish, Eastern and Latin collections.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1688,
+     "words": "whole mass of them there are comparatively few lines,"
+    },
+    {
+     "line": 1731,
+     "words": "The first and principal source is Holy Scripture."
+    },
+    {
+     "line": 1827,
+     "words": "those of the Synagogue, of the Eastern Church and of Latin"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Brightman says the devotions and Andrewes's sermons are closely related: the devotions abstract the sermons, and the sermons expand the devotions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2863,
+     "words": "edition to shew how close this relation is."
+    },
+    {
+     "line": 2865,
+     "words": "in fact an abstract of the sermons"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Brightman writes as a churchman with views: he calls the absence of one consecration prayer from the English rite since 1552 a deplorable defect.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2967,
+     "words": "which forms a glaring and deplorable defect in the English"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The 1630 Institutiones piae shares passages with Andrewes, but Brightman judges that the book as a whole cannot be ascribed to him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 841,
+     "words": "influence is clear throughout. But the book as a whole"
+    },
+    {
+     "line": 842,
+     "words": "cannot be ascribed to Andrewes."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Brightman thinks the manuscript Andrewes gave Laud, unfinished and with faulty Hebrew, was almost certainly written by a secretary, not by Andrewes. The Latin-only Harleian manuscript is not in his hand either.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 501,
+     "words": "was writing. It is almost certain therefore that the manu"
+    },
+    {
+     "line": 657,
+     "words": "script, with obvious mistakes of reading, is certainly not that"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "introduction, lines 385-760 and 1600-1640, for when the individual prayers were first written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What must I do? Opening texts on Christian life",
+   "ref": "Of Christian Life",
+   "lines": [
+    3394,
+    3432
+   ],
+   "anchor": {
+    "line": 3403,
+    "words": "What shall I do that I may inherit eternal life"
+   },
+   "speaker": "Andrewes's selection of Scripture, translated by Brightman",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He sets Gospel and Acts questions about being saved beside their answers: keep the commandments, repent and be baptized, believe, share with those in need, do no violence.",
+   "limit": "A list of questions and scriptural answers gathered for his own use."
+  },
+  {
+   "id": "p2",
+   "label": "When, where and how to pray",
+   "ref": "Of Prayer",
+   "lines": [
+    3469,
+    3676
+   ],
+   "anchor": {
+    "line": 3563,
+    "words": "CIRCUMSTANCES  OF  PRAYER"
+   },
+   "speaker": "Andrewes, gathering Scripture and earlier writers",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He collects sayings on why to pray, then lists times of day, places from closet to congregation, and bodily gestures such as kneeling and beating the breast.",
+   "limit": "One scholar-bishop's private scheme. It is not evidence of how ordinary parishioners prayed."
+  },
+  {
+   "id": "p3",
+   "label": "Penance and self-examination",
+   "ref": "Of Penance; Before Penitential Devotions",
+   "lines": [
+    11196,
+    11418
+   ],
+   "anchor": {
+    "line": 11353,
+    "words": "Do  I  repent ?  Am  I  sorry ?"
+   },
+   "speaker": "Andrewes, praying and questioning himself",
+   "questions": [
+    "C7.S5",
+    "C10.S2"
+   ],
+   "establishes": "He sets out contrition, confession and satisfaction by prayer, fasting and almsgiving, then tests himself: if not praying, fasting and giving like great biblical examples, yet at least in smaller measure.",
+   "limit": "Private self-examination, not a church rule or a description of common practice."
+  },
+  {
+   "id": "p4",
+   "label": "A penitent facing the Last Judgement",
+   "ref": "An Act of Penitence with a Meditation on the Last Judgement",
+   "lines": [
+    13976,
+    14317
+   ],
+   "anchor": {
+    "line": 14133,
+    "words": "For then shall be a judge incorruptible"
+   },
+   "speaker": "Andrewes, drawing on older prayers and Cyril of Alexandria as marked",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "He pictures the court, unending gehenna, river of fire and sleepless worm, then appeals from the bench of justice to the throne of grace.",
+   "limit": "A private penitential meditation built largely from older texts, not a treatise on the fate of the wicked."
+  },
+  {
+   "id": "p5",
+   "label": "The Creed turned into meditation",
+   "ref": "The Creed Meditated",
+   "lines": [
+    15068,
+    15350
+   ],
+   "anchor": {
+    "line": 15136,
+    "words": "that He was crucified"
+   },
+   "speaker": "Andrewes",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Clause by clause he says what each act of Christ does: taking away the curse of the law and the sting of death, and then asks to be conformed to it.",
+   "limit": "A devotional reading of the Creed for his own prayer."
+  },
+  {
+   "id": "p6",
+   "label": "Prayers around Holy Communion",
+   "ref": "The Holy Mysteries",
+   "lines": [
+    10931,
+    11185
+   ],
+   "anchor": {
+    "line": 10973,
+    "words": "to the touch and partaking"
+   },
+   "speaker": "Andrewes, using Eastern liturgies as marked",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He asks, as a great sinner, to touch and share the mysteries of Christ's Body and Blood, and lists what communion gives, from pardon to a pledge of resurrection.",
+   "limit": "Private prayers to use alongside the service. The headings for each moment are the translator's arrangement."
+  },
+  {
+   "id": "p7",
+   "label": "A general intercession for church and world",
+   "ref": "A General Intercession",
+   "lines": [
+    19612,
+    19850
+   ],
+   "anchor": {
+    "line": 19782,
+    "words": "stop the schisms of the churches"
+   },
+   "speaker": "Andrewes, using older litanies as marked",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He prays for creation, all people, the union of churches, king and parliament, the young, those who help the poor and those in deep trouble.",
+   "limit": "One man's private intercession shaped by his time and station, drawing heavily on older liturgies."
+  }
+ ]
+}

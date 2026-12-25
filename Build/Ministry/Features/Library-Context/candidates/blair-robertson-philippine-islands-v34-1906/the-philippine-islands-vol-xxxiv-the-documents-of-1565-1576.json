@@ -1,0 +1,497 @@
+{
+ "schema_version": 1,
+ "work_key": "blair-robertson-philippine-islands-v34-1906/the-philippine-islands-vol-xxxiv-the-documents-of-1565-1576",
+ "file": "blair-robertson_philippine-islands-v34_1906.txt",
+ "title": "The Philippine Islands, volume 34: documents of 1565–1605 on the early Spanish mission",
+ "row_ids": [
+  "blair-robertson_philippine-islands-v34_1906--early-mission-letters-1565-1605"
+ ],
+ "work_lines": [
+  4841,
+  11145
+ ],
+ "in_brief": "Letters and records from the first forty years of Spanish rule in the Philippines, in English translation. Officials and churchmen report conquest, tribute, slavery and quarrels with each other. Filipino voices come only through them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The documents are letters, memoranda, royal communications, a list of land grants, a council's resolution on slaves, a cathedral's founding act and an anonymous relation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4858,
+     "words": "Letter to the viceroy of Nueva España, Martin Enriquez. Martin de"
+    },
+    {
+     "line": 7822,
+     "words": "Letter to Gregory XIII. Pablo de Jesus, O.S.F.; 14 Kalends"
+    },
+    {
+     "line": 7830,
+     "words": "Relation of the Philipinas Islands. [Unsigned and undated; 1586?]"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The writers include royal officials, the king, Augustinians Rada, Herrera and Ortega, the Franciscan Pablo de Jesus, Bishop Salazar, the Jesuit Sedeño, and a governor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4849,
+     "words": "Letter to the Marquis de Falces. Martin de Rada, O.S.A.;"
+    },
+    {
+     "line": 7822,
+     "words": "Letter to Gregory XIII. Pablo de Jesus"
+    },
+    {
+     "line": 7833,
+     "words": "Letter to Felipe II. Gomez Perez Dasmariñas; June 21, 1591."
+    },
+    {
+     "line": 7824,
+     "words": "Bishop Salazar’s Council regarding slaves"
+    },
+    {
+     "line": 7828,
+     "words": "Letter to Felipe II. Antonio Sedeño, S.J.; June 17, 1583."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The dated documents run from May 1565 to June 1605, in two groups headed 1565–1576 and 1580–1605.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4844,
+     "words": "Letter to Felipe II. Guido de Lavezaris; May 30, 1565."
+    },
+    {
+     "line": 7840,
+     "words": "Letter to Felipe III. Bernardino Maldonado; June 21, 1605."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The memoranda are unsigned and undated. The editors judge they were probably compiled by the Augustinian missionaries about 1573. Their heading says they are for Herrera's meeting with the king or his council.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4856,
+     "words": "Augustinian memoranda. [Unsigned and undated, but probably compiled"
+    },
+    {
+     "line": 6878,
+     "words": "Memoranda of the religious of the islands of the West in regard to the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "The editors infer the anonymous relation was written by a religious, preferably a Franciscan, before 1587, though the British Museum copy queries the date 1595.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 635,
+     "words": "been written by a religious—Augustinian, Franciscan, or Jesuit,"
+    },
+    {
+     "line": 637,
+     "words": "Dominicans), notwithstanding that the British Museum copy"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Many are addressed to those in power: King Philip II or III, the viceroy of New Spain, and Pope Gregory XIII.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5578,
+     "words": "LETTER FROM MARTIN DE RADA TO THE MARQUIS DE FALÇES"
+    },
+    {
+     "line": 5714,
+     "words": "LETTER FROM DIEGO DE HERRERA TO FELIPE II"
+    },
+    {
+     "line": 7923,
+     "words": "LETTER FROM PABLO DE JESUS TO GREGORY XIII"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Writers report abuses and seek action. The memoranda ask that Herrera tell the king of the evil policy in conquest and government so he may correct it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6882,
+     "words": "The matters which father Fray Diego de Herrera is to discuss with his"
+    },
+    {
+     "line": 6887,
+     "words": "regimen in this country, both in the conquest and in the maintenance of"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "These are the voices of Spanish officials and churchmen. Even a Filipino's cry against pillage, in the memoranda, reaches us through them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6953,
+     "words": "where the night before, an"
+    },
+    {
+     "line": 6954,
+     "words": "Indian having climbed into a palmtree cried out"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writers disagree. Royal officials complain that the Augustinians denied the king's good title to the land, refused to confess them over the tribute, and thought a lower rate enough.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7582,
+     "words": "declare on their consciences that it is enough for each Indian to pay a"
+    },
+    {
+     "line": 7585,
+     "words": "just past as refusing to confess us. They have declared that your"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Blair and Robertson edited and annotated this 1906 volume. The editors say most translations are by James Alexander Robertson, others by Henry B. Lathrop and Rev. T. C. Middleton.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "Edited and annotated by Emma Helen Blair and James Alexander Robertson"
+    },
+    {
+     "line": 4871,
+     "words": "Translations: These are all by James Alexander Robertson except"
+    },
+    {
+     "line": 7849,
+     "words": "Translations: The second, fourth, and eleventh are by Rev."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Most come from manuscripts in the Archive of the Indies at Seville; two from the Vatican, one from a printed edition of Colin, one from a British Museum pamphlet.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4866,
+     "words": "Sources: These documents are all obtained from MSS. in the"
+    },
+    {
+     "line": 7843,
+     "words": "Sources: These documents are all obtained from MSS. in the"
+    },
+    {
+     "line": 4868,
+     "words": "translated from Pastells’s edition of Colin’s"
+    },
+    {
+     "line": 7844,
+     "words": "Archivo general de Indias, Sevilla, except the second and"
+    },
+    {
+     "line": 7846,
+     "words": "pamphlet in the British Museum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The editors correct a date in Pablo de Jesus's letter: the first Franciscan mission's departure should be March 1577, not 1578.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11564,
+     "words": "[67] This should be March 15, 1577, for the first Franciscan mission"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Rada says he encloses a copy of the written opinion on tribute that he had given the governor; the editors' note points to it in Volume III.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7275,
+     "words": "“Opinion” I handed to the governor the other day"
+    },
+    {
+     "line": 11532,
+     "words": "[57] See this “Opinion” in VOL. III"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The held documents are English translations. The editors name the translator of each group of texts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4871,
+     "words": "Translations: These are all by James Alexander Robertson except"
+    },
+    {
+     "line": 7849,
+     "words": "Translations: The second, fourth, and eleventh are by Rev."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The writers disagree about who was a Moro. Herrera says many Moros of Luzon were so in little but name; the anonymous relation says the Tagalogs were never Moros at all.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5802,
+     "words": "Many of them, such as those of Luçon, have"
+    },
+    {
+     "line": 9400,
+     "words": "though without any right or reason, for they are not nor"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The contents list addresses Dasmariñas's 1591 letter to Philip II. The editors' preface says it went to the viceroy of New Spain or some high official in Spain.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7833,
+     "words": "Letter to Felipe II. Gomez Perez Dasmariñas; June 21, 1591."
+    },
+    {
+     "line": 667,
+     "words": "Gomez Perez Dasmariñas in a letter to either the viceroy of Nueva"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "a statement of each document's original language: the two source and translation notes, lines 4866-4872 and 7843-7851, and the bibliographical data, lines 11146-11250"
+  },
+  {
+   "field": "place",
+   "looked_in": "the two contents lists for the documents, lines 4842-4860 and 7818-7841; individual letters give places but the set has no single place"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Conquest, tribute and slavery, according to the memoranda",
+   "ref": "Augustinian memoranda, about 1573",
+   "lines": [
+    6875,
+    7112
+   ],
+   "anchor": {
+    "line": 6891,
+    "words": "This is the way in which the land is pacified and colonies"
+   },
+   "speaker": "Augustinian missionaries, unsigned memoranda",
+   "questions": [
+    "C9.S6",
+    "C8.S3"
+   ],
+   "establishes": "Soldiers demanded tribute, pillaged and killed; religious instruction got no support, so very few natives outside Cebu were baptised. The writers ask the king to free people wrongly enslaved.",
+   "limit": "A complaint written to move the king. It is the missionaries' account of Spanish conduct, not a neutral survey."
+  },
+  {
+   "id": "p2",
+   "label": "Herrera defends the Moros against plunder and enslavement",
+   "ref": "Herrera to Philip II, July 1570",
+   "lines": [
+    5714,
+    5862
+   ],
+   "anchor": {
+    "line": 5818,
+    "words": "that any other reason can be given for authority to rob them, except"
+   },
+   "speaker": "Fray Diego de Herrera, Augustinian",
+   "questions": [
+    "C8.S3",
+    "C9.S6",
+    "C11.S4"
+   ],
+   "establishes": "Herrera says being Moros is no lawful reason to rob or enslave them, denies they block preaching, and reports that the friars will now baptise.",
+   "limit": "One friar's report to the king in 1570. His picture of Moro belief is an outsider's."
+  },
+  {
+   "id": "p3",
+   "label": "Rada on unjust tribute and the causes of slavery",
+   "ref": "Rada to the viceroy, June 1574",
+   "lines": [
+    7209,
+    7415
+   ],
+   "anchor": {
+    "line": 7294,
+    "words": "Finally since both the governor and the officials and all the rest who"
+   },
+   "speaker": "Fray Martin de Rada (Herrada), Augustinian",
+   "questions": [
+    "C8.S3",
+    "C9.S6"
+   ],
+   "establishes": "He calls the tribute excessive and says no one protects the Indians. He sorts native slavery into four causes: birth, capture, crimes and loans.",
+   "limit": "Rada's own account, with harsh judgements of the peoples he describes, written to move the viceroy. The editors say his sentence on where conversion had begun is unclear in the original."
+  },
+  {
+   "id": "p4",
+   "label": "Officials answer: friars refused them confession over tribute",
+   "ref": "Royal officials to Philip II, July 1574",
+   "lines": [
+    7574,
+    7600
+   ],
+   "anchor": {
+    "line": 7574,
+    "words": "The Augustinian religious who are in these districts have endeavored to"
+   },
+   "speaker": "Royal officials Cauchela and Aldave",
+   "questions": [
+    "C7.S5",
+    "C9.S6"
+   ],
+   "establishes": "Officials report daily disputes, friars refusing to confess them in Lent, and a claim that the king lacks good title to the land.",
+   "limit": "The officials' side of the quarrel; they defend collecting the amount Legazpi fixed."
+  },
+  {
+   "id": "p5",
+   "label": "Franciscan mission: conversion, local rites and marriages",
+   "ref": "Pablo de Jesus to Gregory XIII, 1580",
+   "lines": [
+    7923,
+    8148
+   ],
+   "anchor": {
+    "line": 8096,
+    "words": "Inasmuch, most blessed Father, as we were in doubt what course to"
+   },
+   "speaker": "Fray Pablo de Jesus for the discalced Franciscans",
+   "questions": [
+    "C7.S1",
+    "C8.S4",
+    "C11.S2",
+    "C13.S3",
+    "C13.S5"
+   ],
+   "establishes": "Reports crowds seeking baptism, describes local worship, and says converts believe in miracles through holy water and relics. The friars let converts keep their current wives after divorce, and ask the pope to rule.",
+   "limit": "An optimistic report to the pope, using a Christian's harsh labels for local religion. Numbers are not checked."
+  },
+  {
+   "id": "p6",
+   "label": "Salazar's council rules that slaves must be freed",
+   "ref": "Council at Tondo, October 1581",
+   "lines": [
+    8152,
+    8290
+   ],
+   "anchor": {
+    "line": 8251,
+    "words": "In reply to the third point, they declared that the freedom of the"
+   },
+   "speaker": "Bishop Salazar and the religious he assembled",
+   "questions": [
+    "C8.S3",
+    "C9.S6"
+   ],
+   "establishes": "The council holds that the royal decree only states existing justice, that petitions may not delay it, and that slaves must be freed at once, staying with masters at most twenty or thirty days.",
+   "limit": "A church opinion given to the governor. It does not show that the slaves were in fact freed."
+  },
+  {
+   "id": "p7",
+   "label": "Salazar on faith spread after conquest",
+   "ref": "Preamble to the cathedral's founding, December 1581",
+   "lines": [
+    8292,
+    8380
+   ],
+   "anchor": {
+    "line": 8349,
+    "words": "But I am aware that many of Ours will assert that the heathen of our"
+   },
+   "speaker": "Bishop Domingo de Salazar",
+   "questions": [
+    "C9.S5",
+    "C9.S6"
+   ],
+   "establishes": "He admits conquest and enslavement happened and that some say arms compelled converts, yet argues preaching won them, even through unlearned or unchaste ministers.",
+   "limit": "A bishop's theological reading in a formal document, about the new world in general. It is argument, not a measurement of why people converted."
+  },
+  {
+   "id": "p8",
+   "label": "A religious on idols given up, confession and holy water",
+   "ref": "Relation of the Philipinas, about 1586",
+   "lines": [
+    9396,
+    9478
+   ],
+   "anchor": {
+    "line": 9475,
+    "words": "They hold the holy water in great"
+   },
+   "speaker": "An unnamed religious working among the Tagalogs and Pampangos",
+   "questions": [
+    "C7.S5",
+    "C11.S2",
+    "C13.S5"
+   ],
+   "establishes": "He describes household idols now abandoned, says he baptised over a thousand, that converts confess with contrition, and that they keep holy water at home and take it to their fields.",
+   "limit": "One missionary's praise of his own province. The author and date are uncertain."
+  }
+ ]
+}

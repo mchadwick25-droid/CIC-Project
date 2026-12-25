@@ -12,7 +12,7 @@
   13,
   13828
  ],
- "in_brief": "An 1863 German scholar's edition of two question-and-answer catechisms, one Waldensian and one of the Bohemian Brethren, with studies of how they are related. Zezschwitz dates the Waldensian one about 1498 and gives it priority. Earlier scholars he names saw it as dependent on the Brethren.",
+ "in_brief": "An 1863 German scholar's edition of two question-and-answer catechisms, one Waldensian and one of the Bohemian Brethren, with studies of how they are related. Zezschwitz dates the Waldensian one about 1498 and argues for borrowing in both directions. Dieckhoff and Herzog, whom he answers, judged differently.",
  "claims": [
   {
    "id": "c1",
@@ -38,7 +38,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Gerhard von Zezschwitz edited the texts and wrote the studies. He says a pastor Meyer drafted the German translation of the Waldensian catechism, and Herzog looked it over.",
+   "statement": "Gerhard von Zezschwitz edited the texts and wrote the studies. He says a pastor Meyer made the first draft of the German translation of the Waldensian catechism, and Herzog looked it over.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -80,13 +80,17 @@
   {
    "id": "c4",
    "field": "relationship",
-   "statement": "Zezschwitz argues for exchange in both directions, with the Waldensian catechism partly the older model. He says Herzog still held it dependent on the Brethren's, and he opposes Dieckhoff's view.",
+   "statement": "Zezschwitz says our version of the Waldensian catechism arose under Bohemian influence, yet argues for exchange both ways, with it partly the older model. Herzog still held it dependent on the Brethren's; he opposes Dieckhoff.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 140,
      "words": "Herzog  noch  die  Abhängigkeit  des"
+    },
+    {
+     "line": 375,
+     "words": "jedenfalls viel jünger und entschieden grade unter Böhmi"
     },
     {
      "line": 379,
@@ -118,7 +122,7 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "Zezschwitz calls himself a Lutheran. He says he defended the honour of the Waldensian catechism without sympathy for what was particular to it or its community.",
+   "statement": "Zezschwitz calls himself a Lutheran, with family graves among the Brethren at Herrnhut. He says he defended the Waldensian catechism's honour without sympathy for what was particular to it or its community.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -129,6 +133,10 @@
     {
      "line": 10919,
      "words": "Ich  habe  für  die  Ehre  des  Waldensischen"
+    },
+    {
+     "line": 10926,
+     "words": "hört , den Brüdern von Herrnhut , auf deren Friedhof ich in"
     }
    ]
   },
@@ -177,7 +185,7 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "For the Brethren's catechism he prints a Dresden copy of 1522, probably a revised edition in his view, and supplies the omitted sacrament question and answer from other printings.",
+   "statement": "For the Brethren's catechism he prints a Dresden copy of 1522, in his view probably revised after Luther's objections, and supplies its omitted sacrament question mainly from Ehwalt's 1756 reprint.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -192,13 +200,17 @@
     {
      "line": 3229,
      "words": "Diese  Fr.  u.  Antw.,  welche  die  von  Luther  beanstandeten  Worte"
+    },
+    {
+     "line": 578,
+     "words": "Herzog hatten beide nur einen Abdruck von 1756 (Danzig)"
     }
    ]
   },
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "Zezschwitz says the Dublin manuscript, though late, gives the oldest and fullest text, but may contain later additions, some from after the Reformation and some from Bohemian sources.",
+   "statement": "Zezschwitz says the Dublin manuscript, from about the mid-sixteenth century, gives the oldest and fullest text, but may contain later additions, some from after the Reformation and some from Bohemian sources.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -209,6 +221,10 @@
     {
      "line": 10214,
      "words": "auch  vielleicht  durch  Zusätze ,  theils  nachreformatorischer  Art"
+    },
+    {
+     "line": 523,
+     "words": "(um die Mitte des 16. Jahrhunderts), könnte was"
     }
    ]
   },
@@ -266,12 +282,79 @@
      "words": "ist  die  Abhängigkeit  eines  grossen  Theiles  der"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "Tradition and the historian Gindely name Luke of Prague as author of the Brethren's catechism. Zezschwitz holds final judgement open, and thinks Luke probably reworked older material.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10685,
+     "words": "Man muss den Abschluss des Urtheils daher jedenfalls"
+    },
+    {
+     "line": 10694,
+     "words": "machen, wird die Tradition, die auf Lukas als Verf. hin"
+    },
+    {
+     "line": 10703,
+     "words": "dely zweifelt dieser indess an d. Verfasserschaft d. Lukas nicht,"
+    },
+    {
+     "line": 10758,
+     "words": "denfalls auf älterer Tradition, und indem Lukas so Vorge"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Zezschwitz thinks the Brethren's catechism was probably written in 1521, prompted by Luther's first catechetical writings appearing in Bohemian, and that it reached Luther by early 1522.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10647,
+     "words": "das Bekanntwerden von Luthers ersten katechet."
+    },
+    {
+     "line": 10652,
+     "words": "Böhmischen Brüder ist aller Wahrscheinlichkeit nach im J."
+    },
+    {
+     "line": 10654,
+     "words": "Jahre erschienen, Luther aber noch am Ende desselben oder"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Though the Brethren's catechism is a book for children, Zezschwitz judges from its long, blurred sentences that it cannot have grown out of practical teaching of children.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10598,
+     "words": "Schriften verfasst: einen Katechismus für dieKin"
+    },
+    {
+     "line": 10714,
+     "words": "kei.t steigere CS. 69), passt auf die langen verschwommnen"
+    },
+    {
+     "line": 10717,
+     "words": "dieses Buch unmöglich aus praktischem Gebrauch in der Kin"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "occasion",
-   "looked_in": "the Waldensian catechism's own heading and closing note, lines 690-710 and 2535-2600; the Brethren's heading, lines 2635-2650"
+   "looked_in": "a stated occasion for the Waldensian catechism: its heading and closing note, lines 690-710 and 2535-2600"
   },
   {
    "field": "audience",
@@ -284,7 +367,7 @@
    "label": "Living and dead faith in the Waldensian catechism",
    "ref": "Waldensian catechism, qq. 1-16",
    "lines": [
-    697,
+    692,
     935
    ],
    "anchor": {
@@ -315,7 +398,7 @@
     "C2.S3",
     "C7.S3"
    ],
-   "establishes": "The Spirit proceeds from Father and Son; God is three in persons and one in essence; worship is outward and inward; only God is adored, and the Lord's Prayer is taught.",
+   "establishes": "The Spirit proceeds from Father and Son; God is three in persons and one in essence; worship is outward and inward; only God is adored, and the pupil prays the Lord's Prayer.",
    "limit": "A short instruction, not a theological treatise. Variant readings crowd the page; check the wording before quoting."
   },
   {
@@ -335,8 +418,8 @@
     "C6.S4",
     "C6.S8"
    ],
-   "establishes": "The church is all the elect, and also ministers with their people. False ministers are known by bad life, false teaching and wrong use of sacraments; simony is condemned.",
-   "limit": "The catechism's own account of true and false ministry. It does not name here which clergy or churches are meant."
+   "establishes": "The church is all the elect, and also ministers with their people. False ministers are known by bad life, false teaching and wrong use of sacraments; priests' simony is condemned and separation commanded.",
+   "limit": "The catechism's own account of true and false ministry, from a group writing against priests it rejects. Parts of the scriptural proof come from other printed editions than the Dublin text."
   },
   {
    "id": "p4",
@@ -365,7 +448,7 @@
    "ref": "Brethren's catechism, qq. 51-60",
    "lines": [
     3088,
-    3228
+    3203
    ],
    "anchor": {
     "line": 3099,
@@ -377,7 +460,7 @@
     "C13.S5",
     "C2.S8"
    ],
-   "establishes": "The Brethren do not believe 'in' Mary or the saints, who are not God. They honour them by love and imitation, not by prayer, vows or pilgrimage, and refuse worship of images.",
+   "establishes": "The Brethren do not believe 'in' Mary or the saints, who are not God. They honour them by love, obedience and imitation, not by prayer, vows or pilgrimage, and refuse bowing to images.",
    "limit": "A German printing of 1522 in the editor's text; it states teaching, not how all members practised."
   },
   {
@@ -397,7 +480,7 @@
     "C7.S2"
    ],
    "establishes": "The blessed bread and cup are Christ's body and blood sacramentally; Christ is naturally and personally in heaven, and is not to be worshipped further in the sacrament.",
-   "limit": "The first of these two questions is missing from the Dresden copy and supplied from another printing; the editor says Luther objected to its wording."
+   "limit": "The first of these two questions is missing from the Dresden copy and supplied mainly from a 1756 reprint; the editor says Luther objected to its wording."
   },
   {
    "id": "p7",
@@ -413,7 +496,7 @@
    },
    "speaker": "The Brethren's catechism's answers",
    "questions": [
-    "C4.S4",
+    "C4.S1",
     "C4.S7",
     "C3.S5"
    ],
@@ -433,10 +516,8 @@
     "words": "die  drei  nachweisbaren,  historisch  feststehenden"
    },
    "speaker": "Zezschwitz",
-   "questions": [
-    "C6.S9"
-   ],
-   "establishes": "He counts three established contacts before 1500 (1467, 1480, 1498) and concludes that teaching was exchanged, though who borrowed what must be judged with great caution.",
+   "questions": [],
+   "establishes": "He counts three established contacts before 1500 (1467, 1480, 1498) and concludes that teaching was exchanged, though who borrowed what can be settled only with great caution.",
    "limit": "A nineteenth-century scholar's reconstruction from the sources he had; he notes the Brethren themselves repeatedly denied fellowship with Waldensians."
   }
  ]

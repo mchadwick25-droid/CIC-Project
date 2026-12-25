@@ -94,7 +94,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is an imagined pilgrimage through the world in two parts: first the follies of the world, then the true happiness of God's children.",
+   "statement": "It is an imagined pilgrimage in two parts: first the world's follies, until the pilgrim gives up hope, then the happiness of God's children, as Christ meets him in his own heart.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -109,6 +109,16 @@
     {
      "line": 2340,
      "words": "show it to others, I have imagined this pilgrimage",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 10259,
+     "words": "All my hopes are",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 10488,
+     "words": "I have brought thee to thy own self",
      "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
     }
    ]
@@ -290,6 +300,53 @@
      "words": "SECOND WITNESS: the OCR reads blackletter poorly"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Lutzow says Comenius, a minister of the Unity of Brethren, lost his house and books when Spanish troops took Fulneck in 1621, and wrote this while sheltered by Zerotin at Brandeis.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1432,
+     "words": "and was appointed a minister of his Church in 1616",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 1467,
+     "words": "almost a greater loss",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 1470,
+     "words": "refuge with Charles, Lord of Zerotin, at Brandeis",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The Amsterdam text this printing follows is not simply the 1623 text. Lutzow says it contains additions, among them the shipwreck in chapter 8, which first appears there.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 529,
+     "words": "näkladem dle Amsterodam"
+    },
+    {
+     "line": 2008,
+     "words": "The description of a shipwreck in chapter",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    },
+    {
+     "line": 7081,
+     "words": "from which I translate, contains additions",
+     "file": "comenius_labyrinth-of-the-world_lutzow1901.txt"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -342,7 +399,7 @@
    "label": "The pilgrim sees Christians and their quarrels",
    "ref": "Chapter 18, on the Christian religion",
    "lines": [
-    6010,
+    5980,
     6664
    ],
    "anchor": {
@@ -353,8 +410,8 @@
    "questions": [
     "C14.S5"
    ],
-   "establishes": "The allegory shows baptism and a shared holy rite, then open vice among those who received them, then quarrels and rival chapels; a quiet, mocked group is passed by.",
-   "limit": "One Christian's satire of the churches of his day, from within a Protestant minority. The scan is badly damaged; rely on Lutzow for wording.",
+   "establishes": "The allegory shows baptism and a shared holy rite, then open vice among people and clergy, then quarrels over faith and rival chapels; a quiet, mocked group is passed by.",
+   "limit": "Satire by a member of the Unity of Brethren, who favours the quiet group. Lutzow conjectures that its closing scene is drawn from Comenius's own life. The scan is badly damaged; use Lutzow for wording.",
    "read_with": "Lutzow, Chapter XVIII, from line 6477"
   },
   {
@@ -371,8 +428,7 @@
    },
    "speaker": "The pilgrim narrating, with his guides and a voice calling him back",
    "questions": [
-    "C14.S8",
-    "C12.S7"
+    "C14.S8"
    ],
    "establishes": "The pilgrim would rather die than see the world's cruelty, faces the dark beyond death, cries for mercy, and is called to return into his own heart.",
    "limit": "Allegory, not a report of an event. It moves straight from despair to rescue and does not give advice for someone in distress.",
@@ -390,7 +446,7 @@
     "line": 10692,
     "words": "Nämluwa gegich"
    },
-   "speaker": "Christ speaking to the pilgrim, in the allegory",
+   "speaker": "Christ speaking to the pilgrim, in the allegory; the pilgrim answers at the end",
    "questions": [
     "C12.S7"
    ],
@@ -412,7 +468,7 @@
    },
    "speaker": "Christ, then the pilgrim in thanksgiving",
    "questions": [],
-   "establishes": "Christ tells the pilgrim to stay in the world as a stranger, to be kind toward others and firm against wrong; the pilgrim answers with praise and self-surrender.",
+   "establishes": "Christ tells the pilgrim to stay in the world as a stranger, tender toward others' suffering and hardy under wrongs done to himself; the pilgrim answers with praise and self-surrender.",
    "limit": "The closing vision of an allegory. The scan is badly damaged; take wording from Lutzow's English, not from this text.",
    "read_with": "Lutzow, Chapters LIII-LIV, from line 12585"
   }

@@ -1,0 +1,317 @@
+{
+ "schema_version": 1,
+ "work_key": "john-ephesus-lives-eastern-saints-po18-brooks1924/le-synaxaire-arm-nien-de-ter-israel-basset-the-notice-of-st",
+ "file": "john-ephesus_lives-eastern-saints-po18_brooks1924.txt",
+ "title": "Armenian Synaxarion of Ter Israel: the notice of Saint Shushanik (Bayan's French translation)",
+ "row_ids": [
+  "john-ephesus_lives-eastern-saints-po18_brooks1924--armenian-synaxarion-shushanik",
+  "john-ephesus_lives-eastern-saints-po18_brooks1924--armenian-synaxarion-shushanik--voice"
+ ],
+ "work_lines": [
+  5964,
+  5966
+ ],
+ "in_brief": "Three lines in an Armenian church calendar remember Saint Shushanik, Vardan's daughter, killed by her husband, the governor of Georgia, after torture for Christ. The calendar was compiled far later than her death, and the date of her death is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a very short calendar notice of one martyr, Saint Shushanik (Chouchanik), in an Armenian synaxarion under the day 17 Kalotz, 25 December.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5846,
+     "words": "17 Kaxotz, 25 Decembre."
+    },
+    {
+     "line": 5964,
+     "words": "En ce jour sainte Chouchanik,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "It says she was the daughter of Vardan, head of the Armenian troops, and that her husband Vaskene, governor of Georgia, put her to death after many tortures for Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5964,
+     "words": "En ce jour sainte Chouchanik,"
+    },
+    {
+     "line": 5965,
+     "words": "mise ä mort pur son mari Vaskene, gouverneur de la Georgie"
+    },
+    {
+     "file": "po18_patrologia-orientalis-t18-yahya-ibn-said-histoire-ara-fra_kratchkovsky-vasiliev1924.txt",
+     "line": 7423,
+     "words": "fille de Vartan, chef des troupes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The synaxarion goes under the name of Ter Israel. An 1834 preface, translated by Bayan, says he condensed and arranged saints' lives early in the thirteenth century.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 202,
+     "words": "DE TER ISRAEL"
+    },
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17476,
+     "words": "Apres lui, Ter Israel"
+    },
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17478,
+     "words": "fit un abrege des vies des saints"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Bayan says Ter Israel's synaxarion was compiled in the thirteenth century, long after the death it recalls.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17597,
+     "words": "compile au xme siecle directement"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "The date of her death is disputed. An 1866 history says Georgian historians place it in the mid sixth century and Armenian authors in the fifth.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "ioselian_short-history-of-the-georgian-church-eng_malan1866.txt",
+     "line": 2541,
+     "words": "in the middle of the sixth century, but in the fifth"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The same history names her husband Vasken and says, of Shushanik's death, that it was because she renounced the worship of fire.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "ioselian_short-history-of-the-georgian-church-eng_malan1866.txt",
+     "line": 2541,
+     "words": "sixth century, but in the fifth"
+    },
+    {
+     "file": "ioselian_short-history-of-the-georgian-church-eng_malan1866.txt",
+     "line": 2543,
+     "words": "because she renounced the worship of fire"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "An Armenian history in Brosset's French calls Tsurtav the place of Saint Chouchan's martyrdom, tomb and relics, which the writer says \"we\" kissed on frequent pilgrimages.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "brosset_deux-historiens-armeniens-kiracos-oukhtanes-fra_1870.txt",
+     "line": 29026,
+     "words": "Chouchan , le théâtre do son martyre"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "A calendar list in Conybeare's edition of the Armenian lectionary also names a feast of Saint Shushanik.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "rituale-armenorum-lectionary_conybeare1905.txt",
+     "line": 37212,
+     "words": "15 S. Shushanik."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The 1834 preface says the synaxarion was read in Armenian churches before vespers while worshippers gathered for the service.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17518,
+     "words": "il etait de coutume de donner dans les eglises"
+    },
+    {
+     "file": "chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910.txt",
+     "line": 17519,
+     "words": "vepres, lecture du synaxaire"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The notice stands among the entries for its day as a commemoration, just before a bracketed feast of David and James marked B.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5964,
+     "words": "En ce jour sainte Chouchanik,"
+    },
+    {
+     "line": 5967,
+     "words": "[ir Fete du grand prophete et roi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The synaxarion is Armenian; what can be read here is a French translation, with the Armenian columns scanned as unusable characters.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 199,
+     "words": "LE SYNAXAIRE AMIßMKN"
+    },
+    {
+     "line": 208,
+     "words": "Le Dr G. BAYAN"
+    },
+    {
+     "line": 5964,
+     "words": "En ce jour sainte Chouchanik,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The French translator of this month, Kalotz, is G. Bayan. Manuscript A is a Paris manuscript and B the Constantinople printing of 1834.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "Le Dr G. BAYAN"
+    },
+    {
+     "line": 211,
+     "words": "MGIS DE KALOTZ"
+    },
+    {
+     "line": 219,
+     "words": "Ter Israel de Constantinople, 1834"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan of this volume garbles words in the notice. Another held scan carries the same French notice more cleanly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5965,
+     "words": "ful mise ä mort pur son mari"
+    },
+    {
+     "file": "po18_patrologia-orientalis-t18-yahya-ibn-said-histoire-ara-fra_kratchkovsky-vasiliev1924.txt",
+     "line": 7423,
+     "words": "En ce jour sainte Chouchanik, fille de Vartan"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Brosset, in 1849, calls the Georgian chronicle's sixth-century placing a grave anachronism. He dates her death about 458, citing the historian Lazar of Pharbe and Armenian martyrologies.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "brosset_histoire-de-la-georgie-pt1-fra_1849.txt",
+     "line": 2265,
+     "words": "grave anachronisme , en racontant à cette époque"
+    },
+    {
+     "file": "brosset_histoire-de-la-georgie-pt1-fra_1849.txt",
+     "line": 2266,
+     "words": "eut lieu réellement vers l'an 458"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Dowling's 1912 sketches put her in the eighth century, as wife of a King Alexander. He notes that the Armenian Church, according to Ioselian, dates her earlier.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "dowling_sketches-of-georgian-church-history_spck1912.txt",
+     "line": 5271,
+     "words": "(Eighth Century)"
+    },
+    {
+     "file": "dowling_sketches-of-georgian-church-history_spck1912.txt",
+     "line": 5277,
+     "words": "Shushanika (Susanna), the wife of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the notice and the title page of the Kalotz fascicle, lines 190-220 and 5960-5970"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "the notice and Bayan's preface in Patrologia Orientalis 5, lines 17375-17600; no source for this notice was found"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The notice of Saint Shushanik",
+   "ref": "17 Kalotz (25 December)",
+   "lines": [
+    5964,
+    5966
+   ],
+   "anchor": {
+    "line": 5964,
+    "words": "En ce jour sainte Chouchanik,"
+   },
+   "speaker": "The compiler of the synaxarion",
+   "questions": [],
+   "establishes": "Armenian calendar memory held that Vardan's daughter was killed for Christ by her husband Vaskene, governor of Georgia, after much torture.",
+   "limit": "Three lines of liturgical memory, compiled centuries later. It shows how Armenians remembered her, and is not a contemporary account."
+  }
+ ]
+}

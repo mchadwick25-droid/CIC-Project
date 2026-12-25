@@ -67,7 +67,7 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "He addressed the whole gathering, including sincere Christians who feared the day would give influence to false principles; closing addresses turn to Sparks, the church and all hearers.",
+   "statement": "Channing says he speaks because sincere Christians feared the day would give influence to principles they thought false. Closing addresses turn to Sparks, the church and society, and all hearers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -147,7 +147,7 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "The held copy is a Boston reprint of 1819 by Hews & Goss, published by request, in uncorrected scan text with some misread words.",
+   "statement": "The held copy is a Boston reprint of 1819 by Hews & Goss, published by request, in uncorrected scan text. Some words are misread, and the scan marks missing pages at its start and end.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -162,6 +162,14 @@
     {
      "line": 7,
      "words": "no OCR error corrected"
+    },
+    {
+     "line": 12,
+     "words": "Missing  Page"
+    },
+    {
+     "line": 1801,
+     "words": "Missing  Page"
     }
    ]
   },
@@ -185,9 +193,9 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The sermon stands in English, preached to an English-speaking gathering.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The sermon is in English.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 89,
@@ -211,6 +219,44 @@
      "words": "design  of  Christianity,  by  Bishop  Fowler"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The doctrines he sets out are God's unity as one person, Jesus distinct from and inferior to God, God's moral perfection and fatherly character, Christ's mission to free from sin, and Christian virtue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 389,
+     "words": "We believe in the doctrine of God's"
+    },
+    {
+     "line": 793,
+     "words": "there is one God, and that Jesus Christ is a being"
+    },
+    {
+     "line": 873,
+     "words": "To  give  our  views  of  God,  in  one  word"
+    },
+    {
+     "line": 1109,
+     "words": "that it is the recovery of men to virtue"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The closing note lists texts, among them 1 John 5:7 and Acts 20:28, that Trinitarians cite but Channing thinks interpolated, doubtful or mistranslated. He wants them dropped from the dispute.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1469,
+     "words": "which are either interpolations"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -220,7 +266,7 @@
    "label": "Reading Scripture with reason",
    "ref": "Part I, principles of interpretation",
    "lines": [
-    128,
+    109,
     382
    ],
    "anchor": {
@@ -352,7 +398,7 @@
     "C6.S5"
    ],
    "establishes": "He urges charitable judgment toward those who differ and objects to making creeds and casting out sincere people for differing in interpretation.",
-   "limit": "A plea from a reproached minority in 1819, addressed to the church generally. It is not an account of any particular case of expulsion."
+   "limit": "A plea from one side, whose opinions he says had drawn reproach. He speaks of the church's history generally, not of any particular case of expulsion."
   }
  ]
 }

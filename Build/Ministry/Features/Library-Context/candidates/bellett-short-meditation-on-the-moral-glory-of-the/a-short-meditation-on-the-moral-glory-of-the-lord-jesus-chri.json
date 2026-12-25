@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "bellett-short-meditation-on-the-moral-glory-of-the/a-short-meditation-on-the-moral-glory-of-the-lord-jesus-chri",
+ "file": "bellett_short-meditation-on-the-moral-glory-of-the-lord-jesus-christ_1865.txt",
+ "title": "A short meditation on the moral glory of the Lord Jesus Christ",
+ "row_ids": [
+  "bellett_short-meditation-on-the-moral-glory-of-the-lord-jesus-christ_1865--a-short-meditation-on-the-moral-glory-of-the-lord-jesus"
+ ],
+ "work_lines": [
+  20,
+  3229
+ ],
+ "in_brief": "A devotional study of the character of Jesus as the Gospels show it, printed in London in 1865 and signed J. G. B. It assumes he is God and man, says his moral glory could not be hidden, and holds that by learning his ways readers come to know God.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the author only as J. G. B. The archive's catalogue record names John Gifford Bellett, and an 1886 volume by J. G. Bellett lists The Moral Glory among his works.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "J. Gr. B."
+    },
+    {
+     "line": 2,
+     "words": "Creator: J. G. B. (the archive.org record names John Gifford Bellett)"
+    },
+    {
+     "file": "bellett_evangelists-gospel-by-st-john_7th-ed1886.txt",
+     "line": 28,
+     "words": "The Moral Glory"
+    },
+    {
+     "file": "bellett_evangelists-gospel-by-st-john_7th-ed1886.txt",
+     "line": 80,
+     "words": "J. G. BELLETT."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page gives 1865 and the London publisher W. H. Broom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "W. H. BEOOM, PATEENOSTER ROW."
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1865 (line 54, on the title page)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a meditation on the moral glory, or character, of Jesus, drawn from the Gospels and offered as food for thought, not a full treatment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "It is the moral gloiy, or, as we speak, the character"
+    },
+    {
+     "line": 106,
+     "words": "But in this meditation on the moral glory of the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The writer takes for granted that Jesus is God and man in one Christ and that his death on the cross reconciles, then treats his character.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "The Lord's person I assume — God and man in one"
+    },
+    {
+     "line": 120,
+     "words": "Christ. His work I also assume; that suflFering"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He addresses readers as fellow believers, calling them beloved and saying \"we\" of their shared needs and duties.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3087,
+     "words": "Surely, beloved, we should seek intimacy with him."
+    },
+    {
+     "line": 2550,
+     "words": "this we need. We may be busy in acquainting"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He says he reaches only a small part of the subject and may give occasion to fruitful thoughts in others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "wondrous subject I affect to have reached. I may"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "He quotes unnamed writers, marking their words as another's, including a long passage that the faith's strength lies in a person, not a system.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 373,
+     "words": "character that we must look at. Another has said of"
+    },
+    {
+     "line": 2566,
+     "words": "\" The prerogative of our Christian faith,*' says one,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "It is the moral gloiy, or, as we speak, the character"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The scan's text is the London 1865 printing; a line under the initials, possibly an edition statement, cannot be read.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "W. H. BEOOM, PATEENOSTER ROW."
+    },
+    {
+     "line": 9,
+     "words": "a line under the initials, which may be an edition statement, is not legible"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He sees his own time as one of confusion, like the exile or Jesus' day, yet says believers should not treat all as hopeless.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1333,
+     "words": "But again. There is a temptation in a time of"
+    },
+    {
+     "line": 1384,
+     "words": "character. And all this has a voice for us ; for ours"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The work is devotional reflection on Gospel scenes, not historical inquiry; it reads the four Gospels as giving a direct record of Jesus.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2527,
+     "words": "have its record in the evangelists, but not its reflection"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He says Jesus's moral glory could not be hidden, while he commonly veiled his personal and official glories, and that by learning what Jesus did and said we learn what God is.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "life day by day. But his moral glory could not be"
+    },
+    {
+     "line": 3205,
+     "words": "is the witness of what he was, and he is the witness"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He holds that Jesus's temptation was real although he could not be defiled. He calls this mysterious, a truth to receive and worship rather than analyse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1408,
+     "words": "head in him, that the temptation was as real in him"
+    },
+    {
+     "line": 1418,
+     "words": "is to receive it and worship, rather than to discuss"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He expects a future kingdom in which Jesus reigns as King in Zion and the Gentiles come to him, and says the moral glory had to be shown first.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3153,
+     "words": "moral glory must precede the kingdom."
+    },
+    {
+     "line": 3155,
+     "words": "and the Gentiles shall then come to Zion, and see the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "relationship",
+   "looked_in": "introduction, opening and ending, lines 20-480 and 2900-3229, for any stated link to a church movement"
+  },
+  {
+   "field": "place",
+   "looked_in": "title page and imprint, lines 20-60 and 3225-3229; only the London publisher is given"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What is meant by Jesus's moral glory",
+   "ref": "Introduction",
+   "lines": [
+    92,
+    138
+   ],
+   "anchor": {
+    "line": 119,
+    "words": "The Lord's person I assume — God and man in one"
+   },
+   "speaker": "J. G. B.",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "The writer assumes Jesus is God and man, sets out personal, official and moral glories, and says the moral glory could never be hidden.",
+   "limit": "An assumption stated, not argued; one writer's devotional scheme."
+  },
+  {
+   "id": "p2",
+   "label": "His fully human life and growth",
+   "ref": "Early pages, on Luke 2",
+   "lines": [
+    143,
+    218
+   ],
+   "anchor": {
+    "line": 143,
+    "words": "It has been said of the Lord — \" His humanity was"
+   },
+   "speaker": "J. G. B., opening with another writer's words",
+   "questions": [
+    "C1.S6"
+   ],
+   "establishes": "Jesus grew in an orderly way as child then man, without error, and showed human feeling, as at Lazarus's grave.",
+   "limit": "A theological reading of Gospel scenes, partly in another writer's words."
+  },
+  {
+   "id": "p3",
+   "label": "Jesus at the tables of others",
+   "ref": "Meals at Levi's, Zacchaeus's, Emmaus and Bethany",
+   "lines": [
+    455,
+    585
+   ],
+   "anchor": {
+    "line": 473,
+    "words": "come to call the righteous, but sinners to repentance.\""
+   },
+   "speaker": "J. G. B.",
+   "questions": [
+    "C1.S8"
+   ],
+   "establishes": "He presents Jesus as entering a sinner's house as a Saviour, answering even the first stirrings of desire, and being a friend of a family.",
+   "limit": "His reading of chosen Gospel meals; not a full account."
+  },
+  {
+   "id": "p4",
+   "label": "Giving up worldly advantage is not waste",
+   "ref": "On the box of ointment and Moses leaving Egypt",
+   "lines": [
+    955,
+    1046
+   ],
+   "anchor": {
+    "line": 1026,
+    "words": "All this renunciation, however, must be made in"
+   },
+   "speaker": "J. G. B.",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "He says giving up station and worldly openings for a rejected Lord is worship, but done to earn righteousness it is worse than waste.",
+   "limit": "One writer's counsel to believers; it shows no particular community's practice."
+  },
+  {
+   "id": "p5",
+   "label": "Satan bound and overthrown at the cross",
+   "ref": "Temptation in the wilderness to Calvary",
+   "lines": [
+    2660,
+    2725
+   ],
+   "anchor": {
+    "line": 2712,
+    "words": "his conqueror. By death he destroyed him that had"
+   },
+   "speaker": "J. G. B.",
+   "questions": [
+    "C1.S3",
+    "C13.S1"
+   ],
+   "establishes": "He says Jesus defeated Satan as tempter, then spoiled his power by healing, and at Calvary destroyed him by his death, putting away sin by sacrifice.",
+   "limit": "A devotional account of one theme, not a full teaching on the atonement."
+  },
+  {
+   "id": "p6",
+   "label": "A glory that shines without demanding",
+   "ref": "On Ananias (Acts 5)",
+   "lines": [
+    2500,
+    2545
+   ],
+   "anchor": {
+    "line": 2515,
+    "words": "to Ananias, \"While it remained, was it not thine"
+   },
+   "speaker": "J. G. B.",
+   "questions": [],
+   "establishes": "He says God's light in the early Jerusalem church exacted nothing, citing Peter to Ananias, and likens to it Jesus's moral glory, of which no living image remains.",
+   "limit": "One writer's interpretation of Acts, made in passing."
+  },
+  {
+   "id": "p7",
+   "label": "A person rather than a system",
+   "ref": "On knowing and loving Jesus",
+   "lines": [
+    2537,
+    2605
+   ],
+   "anchor": {
+    "line": 2566,
+    "words": "\" The prerogative of our Christian faith,*' says one,"
+   },
+   "speaker": "J. G. B., quoting an unnamed writer",
+   "questions": [],
+   "establishes": "He says heart attachment to Jesus matters more than knowledge about him, and quotes another that the faith rests on a living person, not rules.",
+   "limit": "Much of it is quotation from a writer he does not name."
+  }
+ ]
+}

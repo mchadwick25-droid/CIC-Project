@@ -1,0 +1,420 @@
+{
+ "schema_version": 1,
+ "work_key": "cordova-salinas-diego-de-vida-virtudes-y-milagros/vida-virtudes-y-milagros-de-francisco-solano-madrid-1643-the",
+ "file": "cordova-salinas-diego-de_vida-virtudes-y-milagros-de-francisco-solano-spa_madrid1643.txt",
+ "title": "Life, Virtues and Miracles of Francisco Solano (Diego de Córdoba y Salinas, Madrid, expanded edition)",
+ "row_ids": [
+  "cordova-salinas-diego-de_vida-virtudes-y-milagros-de-francisco-solano-spa_madrid1643--vida-virtudes-y-milagros-de-francisco-solano"
+ ],
+ "work_lines": [
+  37,
+  35100
+ ],
+ "in_brief": "A Spanish life of the Franciscan Francisco Solano by Diego de Córdoba y Salinas, in an expanded second printing put out to advance Solano's canonization. It draws on sworn statements, and asks only human credence for the miracles it tells until the Church judges. The scan is fair to poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The second edition's epistle says the whole work belongs to Fray Diego de Córdoba, a Franciscan chronicler.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2317,
+     "words": "Diego deCordooa»Coroniíl8Geocral"
+    },
+    {
+     "line": 2318,
+     "words": "cuya es todila"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is the second printing. The title page says it was enlarged by the Franciscan Alonso de Mendieta, procurator in Solano's canonization cause.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "segunda edición añadida"
+    },
+    {
+     "line": 76,
+     "words": "JdPerusy Procurador"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The book's account of the Lima province says this second printing comes out in the present year, 1642. The library's record dates the volume 1643.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16133,
+     "words": "en que fale a luz"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1643"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The title page says it was printed in Madrid, with licence, at the Royal Press.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "enla tmfrrnta"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Mendieta says he had orders to reprint Solano's life with additions fitting the goal of his canonization.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2303,
+     "words": "facar aiuz en íegunda"
+    },
+    {
+     "line": 2306,
+     "words": "coiuicnientes al fanto^n-de fu Canonización"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The volume carries a dedication to King Philip IV and an epistle to the Franciscan provincial and fathers of the Lima province.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "A i REY N V B S T R O"
+    },
+    {
+     "line": 2024,
+     "words": "A LOS M VY REVE"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a life of a holy friar, telling his virtues and miracles, assembled in support of a cause for canonization.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "IDA, VJRTVDES"
+    },
+    {
+     "line": 2306,
+     "words": "coiuicnientes al fanto^n-de fu Canonización"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "An approval in the front matter says everything written about Solano is drawn from inquiries made according to law; chapters cite sworn witnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 786,
+     "words": "Todo lo que cfcrinc de nueilroSajIto"
+    },
+    {
+     "line": 4550,
+     "words": "las declaraciones jurídicas"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "On Solano's languages the text also quotes a printed account of his life by Luis Jerónimo de Oré, bishop of Imperial in Chile.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4566,
+     "words": "don Luys Gerónimo Orc"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It is a Franciscan's admiring account, which presents Solano as an apostolic preacher and the peoples he met largely as souls to be converted.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4504,
+     "words": "Tema vna hambre"
+    },
+    {
+     "line": 2306,
+     "words": "coiuicnientes al fanto^n-de fu Canonización"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "A declaration in the front matter asks that the miracles and holiness described receive only the trust given to human histories, until the Church judges.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "a las Hiftorias copuef"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "It uses hard words for Indigenous people and Africans, such as barbarians, unbelievers and captives of Satan. These are the author's judgements.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3975,
+     "words": "y juntando los negros bar"
+    },
+    {
+     "line": 4508,
+     "words": "infieles cautiuos de Sat"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is in Spanish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: spa"
+    },
+    {
+     "line": 4301,
+     "words": "antes del auia entrado vn Diácono"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held text is uncorrected scan text from a Google copy in Rome's national library, fair to poor. Check quotations against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "a Google scan of a copy"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The author says the Lima crowd mistook a sermon on the soul's ruin for a threat to the city's buildings. Some, he adds, say God changed the words in their ears.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9323,
+     "words": "hablando el bendito Padre Solano de la ciudad"
+    },
+    {
+     "line": 9332,
+     "words": "permitió el Señor , q fe equmocaíVe"
+    },
+    {
+     "line": 9340,
+     "words": "no falta quien diga"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The printing licence says the book had been printed before in the City of the Kings, in Peru, which is Lima.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 270,
+     "words": "que hahccho;el libro de la Vida, virtudes"
+    },
+    {
+     "line": 274,
+     "words": "primioenla Ciudad"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the year of the first printing: title page, dedication, licence and epistle (lines 37-330 and 2024-2420), parts of which are badly damaged"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Only human faith is claimed for the miracles",
+   "ref": "front declaration",
+   "lines": [
+    82,
+    140
+   ],
+   "anchor": {
+    "line": 108,
+    "words": "a las Hiftorias copuef"
+   },
+   "speaker": "A declaration in the front matter; its signer was not read",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Words such as saint, miracle and revelation are not meant in a strict sense; the reports ask only the credit of well-attested human history.",
+   "limit": "A formal submission to the Church's judgement; it does not show the author doubted the events."
+  },
+  {
+   "id": "p2",
+   "label": "Shipwreck, and baptism of Africans aboard",
+   "ref": "Book I, the voyage from Panama",
+   "lines": [
+    3930,
+    4140
+   ],
+   "anchor": {
+    "line": 3960,
+    "words": "veíalo lleno de mas de ochenta negros"
+   },
+   "speaker": "The author, drawing on sworn witnesses",
+   "questions": [
+    "C8.S3",
+    "C4.S5"
+   ],
+   "establishes": "Solano refused to leave the wreck with over eighty Africans aboard, taught and baptized them; some drowned, which the author counts as souls saved.",
+   "limit": "Told from the friars' side. That these 'negros bozales de Guinea' were enslaved is our inference. Their asking for baptism, in mortal danger, is reported by others."
+  },
+  {
+   "id": "p3",
+   "label": "To Tucumán and the Río de la Plata",
+   "ref": "Book I, ch. XI",
+   "lines": [
+    4264,
+    4330
+   ],
+   "anchor": {
+    "line": 4301,
+    "words": "antes del auia entrado vn Diácono"
+   },
+   "speaker": "The author",
+   "questions": [],
+   "establishes": "Solano went by land to Tucumán and the Río de la Plata; Alonso de San Buenaventura had worked there earlier, and before him Luis Bolaños, who learned the languages.",
+   "limit": "A Lima Franciscan's account; it calls Bolaños the apostle of the Río de la Plata, a friar's honour, not a neutral judgement."
+  },
+  {
+   "id": "p4",
+   "label": "Languages, gold and conversion in Tucumán",
+   "ref": "Book I, the Tucumán chapters",
+   "lines": [
+    4440,
+    4568
+   ],
+   "anchor": {
+    "line": 4497,
+    "words": "que aquel Padre era Mago, y hechicero"
+   },
+   "speaker": "The author, quoting sworn witnesses",
+   "questions": [
+    "C11.S6",
+    "C9.S6"
+   ],
+   "establishes": "The lines contrast oppression for gold with the friars' aim, and report that some Indians, amazed at Solano's speech, called him a magician. One captain swears he himself taught Solano a language.",
+   "limit": "Damaged scan; named witnesses include friars, officers and clergy. Their view of why people accepted or feared him is not the Indians' own.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "Sending away the locusts",
+   "ref": "Book I, Tucumán",
+   "lines": [
+    4600,
+    4660
+   ],
+   "anchor": {
+    "line": 4634,
+    "words": "de parte de Dios os"
+   },
+   "speaker": "A sworn witness, as quoted by the author",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "A witness relates that Solano sprinkled holy water, read exorcisms and ordered locusts off a wheat farm, and they left without harm.",
+   "limit": "A reported miracle gathered for a canonization cause, years after the event."
+  },
+  {
+   "id": "p6",
+   "label": "A sermon that shook Lima",
+   "ref": "the sermon in the great square, 1604",
+   "lines": [
+    9270,
+    9450
+   ],
+   "anchor": {
+    "line": 9341,
+    "words": "no falta quien diga"
+   },
+   "speaker": "The author, citing the records of inquiry",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "After Solano preached against the city's sins, people believed Lima would be destroyed that night, filled the churches and crowded to confess.",
+   "limit": "A favourable account. The author himself says the hearers misunderstood: Solano spoke of the soul, and they took it of the city's buildings.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p7",
+   "label": "Healing by oil from Solano's tomb lamps",
+   "ref": "miracles after death",
+   "lines": [
+    31848,
+    32090
+   ],
+   "anchor": {
+    "line": 32075,
+    "words": "poco-de azeire de las lamparas"
+   },
+   "speaker": "The author, reporting sworn statements",
+   "questions": [
+    "C13.S5",
+    "C13.S3"
+   ],
+   "establishes": "Sick people, a child and an Indigenous woman with a swollen breast among them, are said to have been cured with oil from lamps at Solano's tomb.",
+   "limit": "Testimony collected for canonization; it shows what devotees did and believed, not a checked medical record."
+  }
+ ]
+}

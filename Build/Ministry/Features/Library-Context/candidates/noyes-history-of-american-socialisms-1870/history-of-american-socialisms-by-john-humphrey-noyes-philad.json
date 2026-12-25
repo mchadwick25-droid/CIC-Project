@@ -1,0 +1,432 @@
+{
+ "schema_version": 1,
+ "work_key": "noyes-history-of-american-socialisms-1870/history-of-american-socialisms-by-john-humphrey-noyes-philad",
+ "file": "noyes_history-of-american-socialisms_1870.txt",
+ "title": "History of American Socialisms, by John Humphrey Noyes (1870)",
+ "row_ids": [
+  "noyes_history-of-american-socialisms_1870--history-of-american-socialisms-by-john-humphrey-noyes"
+ ],
+ "work_lines": [
+  49,
+  28388
+ ],
+ "in_brief": "Noyes, founder of the Oneida Community, surveys American communal experiments, drawing on A. J. Macdonald's manuscripts and other sources. He argues that religion holds communities together. One chapter sets out Oneida's own religious and sexual teaching, including its rejection of ordinary marriage.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "John Humphrey Noyes wrote the book. It speaks as \"we\", and its Oneida chapter names Noyes as that community's founder.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "JOHN HUMPHREY NOYES."
+    },
+    {
+     "line": 25109,
+     "words": "Its founder and most of its members"
+    },
+    {
+     "line": 25104,
+     "words": "in the bosom of which, this history has been written"
+    },
+    {
+     "line": 25123,
+     "words": "John Humphrey Noyes was born at Brattleboro"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface is dated Wallingford, Connecticut, December 1869. The header records that the scan's page image gives 1870 as the publication year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "Wallingford, Conn., December, 1869"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1870"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The preface calls it first and chiefly a collection of facts to help the study of Socialism by induction, with interpretation secondary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "inductive method. It is, first and"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Noyes says it was high time Socialists learned from experience and turned from flattering theories to actual events.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "that they should chasten their confidence"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface speaks of Socialists, students of history and general readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122,
+     "words": "that they should chasten their confidence"
+    },
+    {
+     "line": 148,
+     "words": "student of history, and entertaining to the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The book draws on the manuscripts of A. J. Macdonald, a Scottish printer who collected accounts of communities and died in 1854, plus other sources.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "Scotchman by birth, and a printer by trade"
+    },
+    {
+     "line": 339,
+     "words": "pile of manuscripts"
+    },
+    {
+     "line": 631,
+     "words": "Much of our material will be obtained from"
+    },
+    {
+     "line": 514,
+     "words": "1842 till his death in 1854"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Noyes says the plan and theory are the writers' own, widely different from any Macdonald would have endorsed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 635,
+     "words": "The plan and theory of this history"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The Oneida chapter is the community describing itself, led by its own founder. It is not an outside assessment.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 25104,
+     "words": "in the bosom of which, this history has been written"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Noyes argues that religion, understood as a living inspiration he calls afflatus and not mere doctrine, is the first essential of successful communism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6689,
+     "words": "not as a mere doctrine, but as an afflatus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He holds that the Revivals and Socialism belong together, one remaking the soul and the other society, and that each failed without the other.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1703,
+     "words": "The Revivalists had for"
+    },
+    {
+     "line": 1750,
+     "words": "The Revivalists failed for want"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The book is written in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "The object of this book is to help the study"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the Philadelphia edition of J. B. Lippincott, printed at the Wallingford Community. The preface calls the issue a proof-sheet and hopes for corrections.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "J. B. LIPPINCOTT"
+    },
+    {
+     "line": 101,
+     "words": "Mount Tom Printing House"
+    },
+    {
+     "line": 151,
+     "words": "The present issue may be considered a proof-sheet"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The Oneida chapter condenses two earlier Putney and Oneida books, The Berean (1847) and Bible Communism (1848), both then long out of print.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25191,
+     "words": "was printed at Putney in 1847"
+    },
+    {
+     "line": 25195,
+     "words": "in 1848, a few months after the settlement"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan's tables and some words are garbled, for instance the index of Macdonald's collection. Check figures and names against the page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 669,
+     "words": "INDEX OF macdonald's COLLECTION"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Noyes adds that this inspiration must be strong enough to break up the old family unit. He thinks Brook Farm and Hopedale were weak partly because they were too conservative about marriage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6480,
+     "words": "want of religion, but because they were too conservative"
+    },
+    {
+     "line": 6487,
+     "words": "and, secondly, that the afflatus must be strong enough"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Noyes warns that \"Spiritualist\" and \"Free Love\" in the Oneida summaries do not carry the meanings popular in his day, and do not link Oneida with Modern Spiritualists.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26094,
+     "words": "Two expressions occur in the foregoing summaries"
+    },
+    {
+     "line": 26109,
+     "words": "what they mean in popular usage"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Revivals, socialism and the church at Pentecost",
+   "ref": "Chapter III",
+   "lines": [
+    1654,
+    1799
+   ],
+   "anchor": {
+    "line": 1716,
+    "words": "were present together in original Chris"
+   },
+   "speaker": "Noyes",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "Noyes reads Pentecost as both a great revival and the start of community of property, and says soul and society must be renewed together.",
+   "limit": "His own theory of history, written to support communal life. It is one nineteenth-century founder's reading of Acts."
+  },
+  {
+   "id": "p2",
+   "label": "Religion as inspiration holds communities together",
+   "ref": "Chapter XIII",
+   "lines": [
+    6468,
+    6696
+   ],
+   "anchor": {
+    "line": 6580,
+    "words": "Indeed, this is what we mean by religion"
+   },
+   "speaker": "Noyes",
+   "questions": [],
+   "establishes": "He says communities succeed by religion as a living inspiration working through leaders, not by doctrines and forms alone, and that it must be strong enough to replace the old family unit.",
+   "limit": "His interpretation of the cases he gathered. Earlier in the chapter he says he does not count Oneida among his examples, as too young to be pronounced successful."
+  },
+  {
+   "id": "p3",
+   "label": "How the Oneida Community began",
+   "ref": "Chapter XLVI",
+   "lines": [
+    25099,
+    25202
+   ],
+   "anchor": {
+    "line": 25104,
+    "words": "in the bosom of which, this history has been written"
+   },
+   "speaker": "Noyes, writing of himself in the third person",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Noyes's turn to divinity in the Finney revival, his Perfectionist teaching from 1834, the Putney circle, and the move into communism and to Oneida.",
+   "limit": "The founder's own account. It gives the opposition at Putney briefly and from the community's side."
+  },
+  {
+   "id": "p4",
+   "label": "The Second Coming already happened",
+   "ref": "Chapter XLVI, contents of The Berean",
+   "lines": [
+    25388,
+    25449
+   ],
+   "anchor": {
+    "line": 25390,
+    "words": "XL. The Second Coming of Christ"
+   },
+   "speaker": "Noyes, summarising The Berean",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "The summary says Christ came again within a generation of his first coming, that the Millennium is past, and that a second resurrection and final judgment are still to come.",
+   "limit": "A chapter-by-chapter outline, so it gives conclusions with little argument. This is Oneida teaching."
+  },
+  {
+   "id": "p5",
+   "label": "Community of goods extended to marriage",
+   "ref": "Chapter XLVI, summary of Bible Communism",
+   "lines": [
+    25531,
+    25760
+   ],
+   "anchor": {
+    "line": 25567,
+    "words": "In the Kingdom of Heaven, the"
+   },
+   "speaker": "Noyes, condensing Bible Communism",
+   "questions": [
+    "C10.S3",
+    "C8.S4"
+   ],
+   "establishes": "Argues from Acts and Paul that exclusive marriage, like private property, gives way in God's kingdom to what it calls complex marriage.",
+   "limit": "A distinctive Oneida reading of scripture, argued by the community that practised it."
+  },
+  {
+   "id": "p6",
+   "label": "Separating sex from having children",
+   "ref": "Chapter XLVI, summary of Bible Communism",
+   "lines": [
+    25843,
+    25928
+   ],
+   "anchor": {
+    "line": 25914,
+    "words": "The amative and propagative func"
+   },
+   "speaker": "Noyes, condensing Bible Communism",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Argues that sexual love and begetting children are distinct and may be separated, and names Male Continence as part of the theory.",
+   "limit": "The full exposition is left out here. It shows the teaching, not how members lived it."
+  },
+  {
+   "id": "p7",
+   "label": "Why this is not what others call free love",
+   "ref": "Chapter XLVI",
+   "lines": [
+    26094,
+    26209
+   ],
+   "anchor": {
+    "line": 26129,
+    "words": "From the Hand-Book of the Oneida Community"
+   },
+   "speaker": "The Oneida Community, quoted from its Hand-Book",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "The community says its bond is permanent, members join for life, and its property is pledged to support the women and educate the children.",
+   "limit": "A self-defence against charges of licentiousness. The claim that no one was forsaken is the community's own."
+  },
+  {
+   "id": "p8",
+   "label": "Why the communities failed",
+   "ref": "Chapter XLVII",
+   "lines": [
+    26527,
+    26811
+   ],
+   "anchor": {
+    "line": 26535,
+    "words": "testify as to the causes of their failure"
+   },
+   "speaker": "Noyes, quoting founders and members of failed experiments",
+   "questions": [],
+   "establishes": "Witness after witness blames dishonesty, idleness, self-love and quarrels, which Noyes sums up as general depravity. He finds it strange that the accounts report no trouble over love and marriage.",
+   "limit": "Statements chosen and arranged by Noyes. He says they were given reluctantly and are very imperfect, and goes on to argue that earnest religion can overcome the fault."
+  }
+ ]
+}

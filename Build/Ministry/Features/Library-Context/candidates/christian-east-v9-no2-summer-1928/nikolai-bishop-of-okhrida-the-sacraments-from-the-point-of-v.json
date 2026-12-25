@@ -1,0 +1,316 @@
+{
+ "schema_version": 1,
+ "work_key": "christian-east-v9-no2-summer-1928/nikolai-bishop-of-okhrida-the-sacraments-from-the-point-of-v",
+ "file": "christian-east_v9-no2-summer-1928.txt",
+ "title": "Bishop Nikolai of Okhrida, The Sacraments from the Point of View of the Eastern Church",
+ "row_ids": [
+  "christian-east_v9-no2-summer-1928--nikolai-of-okhrida-the-sacraments-from-the-point-of-view-of-the-eastern-church-1928"
+ ],
+ "work_lines": [
+  2494,
+  2737
+ ],
+ "in_brief": "A short Orthodox paper on seven sacraments, or Mysteries, by Bishop Nikolai of Okhrida. It was read for him at the 1927 Lausanne conference and printed here in 1928. It argues that none of the seven should be ranked below another.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The paper is headed as the work of the Right Reverend Nikolai, Bishop of Okhrida.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2498,
+     "words": "By THE RIGHT REVEREND NIKOLAI, BISHOP OF OKHRIDA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "This printing is in The Christian East for Summer 1928. The same paper had been read at Lausanne on 13 August 1927.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "faith-and-order_lausanne-1927-proceedings_bate1927.txt",
+     "line": 15384,
+     "words": "SATURDAY Mornine, AucusT 13TH"
+    },
+    {
+     "file": "faith-and-order_lausanne-1927-proceedings_bate1927.txt",
+     "line": 15393,
+     "words": "of Ochrida, was read, in his absence"
+    },
+    {
+     "line": 1,
+     "words": "Title: The Christian East, volume IX, number 2 (Summer, 1928)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "It was prepared for the World Conference on Faith and Order at Lausanne, in the full session on the sacraments. Archbishop Germanos read it because Nikolai was absent.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "faith-and-order_lausanne-1927-proceedings_bate1927.txt",
+     "line": 15388,
+     "words": "sider Subject VI, The Sacraments"
+    },
+    {
+     "file": "faith-and-order_lausanne-1927-proceedings_bate1927.txt",
+     "line": 15392,
+     "words": "The following paper, prepared by the Rt. Rev. Nicuotat"
+    },
+    {
+     "file": "faith-and-order_lausanne-1927-proceedings_bate1927.txt",
+     "line": 15393,
+     "words": "was read, in his absence, by Archbishop GERMANOs"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Its first hearers belonged to several churches. A Reformed professor who spoke afterwards noted that Protestants apply the term Sacraments only to Baptism and the Lord's Supper.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "faith-and-order_lausanne-1927-proceedings_bate1927.txt",
+     "line": 16108,
+     "words": "PROFESSOR DR. AUGUST LANG"
+    },
+    {
+     "file": "faith-and-order_lausanne-1927-proceedings_bate1927.txt",
+     "line": 16176,
+     "words": "who was unfortunately unable to read his speech in person"
+    },
+    {
+     "file": "faith-and-order_lausanne-1927-proceedings_bate1927.txt",
+     "line": 16180,
+     "words": "Protestants of all denominations only apply this term to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a short doctrinal paper. It goes through seven sacraments one by one, then argues that none should be ranked below another.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2501,
+     "words": "HERE are seven Sacraments in the Church militant on Earth"
+    },
+    {
+     "line": 2643,
+     "words": "Now when the question is raised as to which of these seven"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author speaks for 'us of the East'. He presents the teaching not as personal opinion but as the repeated experience of the Apostles and saints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2719,
+     "words": "us of the East, we are afraid to depreciate any of the seven"
+    },
+    {
+     "line": 2723,
+     "words": "said about the great Christian Mysteries is not an opinion of our"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The Orthodox delegates at Lausanne declared separately that the churches differed on the sacraments' number, significance, nature and effects, so an agreed formula on their necessity was of no practical value.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "faith-and-order_lausanne-1927-proceedings_bate1927.txt",
+     "line": 20380,
+     "words": "on behalf of the delegates from the Orthodox Church"
+    },
+    {
+     "file": "faith-and-order_lausanne-1927-proceedings_bate1927.txt",
+     "line": 20504,
+     "words": "value in an agreed formula as to the necessity of sacraments"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held copy is an uncorrected scan with page heads and junk lines. A page head naming the next article interrupts the paper's last page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2705,
+     "words": "A VISIT TO JERUSALEM $3"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Under Confirmation the held scan gives '1, 20-22' with no book named, as if it were Acts. The Lausanne printing reads '2 Cor. i, 20-22'.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2527,
+     "words": "15-17; 19, 1-6; 1, 20-22)"
+    },
+    {
+     "file": "faith-and-order_lausanne-1927-proceedings_bate1927.txt",
+     "line": 15434,
+     "words": "xix, 1-6; 2 Cor. i, 20-22)"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The paper credits a saying on unbaptised martyrs to Cyril of Alexandria. Closely similar words stand in Cyril of Jerusalem's catechetical lectures, so check the attribution before quoting it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2519,
+     "words": "Whosoever is unbaptized cannot be saved, except the martyrs"
+    },
+    {
+     "line": 2521,
+     "words": "of God ”’ (Cyril of Alexandria)"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 7206,
+     "words": "not salvation; except only Martyrs, who even without the water receive"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The paper is printed in English, both here and in the Lausanne proceedings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2501,
+     "words": "HERE are seven Sacraments in the Church militant on Earth"
+    },
+    {
+     "file": "faith-and-order_lausanne-1927-proceedings_bate1927.txt",
+     "line": 15400,
+     "words": "There are seven Sacraments in the Church militant on"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The two printings differ a little in wording. This one lists 'Holy Unction' where the Lausanne proceedings print 'Extreme Unction'.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2503,
+     "words": "(Cheirotonia), Marriage and Holy Unction"
+    },
+    {
+     "file": "faith-and-order_lausanne-1927-proceedings_bate1927.txt",
+     "line": 15402,
+     "words": "Marriage and Extreme Unction"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "whether the paper was first written in English: its heading and opening, lines 2494-2511; the Lausanne proceedings, editor's note, lines 110-135, and the paper's heading, lines 15389-15400"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the paper was written: the paper, lines 2494-2737"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mysteries: baptism, confirmation and the eucharist",
+   "ref": "Opening of the paper",
+   "lines": [
+    2501,
+    2544
+   ],
+   "anchor": {
+    "line": 2529,
+    "words": "In the Mystery of the Eucharist and at the moment of the priest"
+   },
+   "speaker": "Bishop Nikolai, speaking for the Eastern Church",
+   "questions": [
+    "C4.S5",
+    "C7.S2"
+   ],
+   "establishes": "Baptism cleanses from sin and is needed for salvation, martyrs excepted. At the priest's invocation the Spirit changes bread and wine into Christ's body and blood.",
+   "limit": "A 1927 Orthodox bishop's summary for an interchurch conference, using the word 'transubstantiates'. It is not evidence for how early Christians spoke."
+  },
+  {
+   "id": "p2",
+   "label": "Penance, ordination, marriage and anointing the sick",
+   "ref": "Middle of the paper",
+   "lines": [
+    2547,
+    2605
+   ],
+   "anchor": {
+    "line": 2600,
+    "words": "In the Mystery of Holy Unction God the Holy Spirit comes to"
+   },
+   "speaker": "Bishop Nikolai",
+   "questions": [
+    "C7.S5",
+    "C7.S7",
+    "C7.S8"
+   ],
+   "establishes": "Sins after baptism are forgiven through confession and absolution. The Spirit, not the priest, is the real performer. Unction heals the sick and remits sins. Each rite is traced to the Lord or apostles.",
+   "limit": "The claims that the Lord or the apostles instituted each rite are the author's reading of the texts he cites."
+  },
+  {
+   "id": "p3",
+   "label": "No sacrament ranked above another",
+   "ref": "Second half of the paper",
+   "lines": [
+    2607,
+    2737
+   ],
+   "anchor": {
+    "line": 2643,
+    "words": "Now when the question is raised as to which of these seven"
+   },
+   "speaker": "Bishop Nikolai",
+   "questions": [],
+   "establishes": "Ranking the seven would offend the Holy Spirit. Each meets a need of the soul or of the Church, and their truth rests on the experience of the saints.",
+   "limit": "Argues one side of a disagreement among the churches at the conference. A page break with scan junk interrupts the last page."
+  }
+ ]
+}

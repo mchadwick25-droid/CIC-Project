@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "khrimian-amboghjakan-yerker-hye-1929/khrimian-hayrik-amboghjakan-erker-collected-works-1929",
+ "file": "khrimian_amboghjakan-yerker-hye_1929.txt",
+ "title": "Khrimian Hayrik, Collected Works (Armenian, 1929)",
+ "row_ids": [
+  "khrimian_amboghjakan-yerker-hye_1929--khrimian-hayrik-amboghjakan-erker-collected-works-1929"
+ ],
+ "work_lines": [
+  13,
+  41019
+ ],
+ "in_brief": "Verse, family teaching, sermons, laments and church speeches by the Armenian churchman Khrimian Hayrik, gathered in New York in 1929. He writes to Armenians from inside their church and nation. The publisher says periodical writing and encyclicals are left out, and the scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gathers the works of Khrimian Hayrik (Mkrtich Khrimian). Its list of works and chronology are headed by that name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "ԽՐԻՄԵԱՆ ՀԱՅՐԻԿԻ ԵՐԿԵՐՆ"
+    },
+    {
+     "line": 324,
+     "words": "ԺԱՄԱՆԱԿԱԳՐԱԿԱՆ ՈՒՐՈՒԱԳԻԾ"
+    },
+    {
+     "line": 40159,
+     "words": "ՄԿՐՏԻԶՋ Ծառայ Յիսուսի"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "It was printed at the Kochnak press in New York in 1929, published by the Armenian Educational Foundation with the support of Patrik Gulbenkian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "Ի Լոյս Ընծայեալ Բարերար"
+    },
+    {
+     "line": 198,
+     "words": "ՀԱՑ կՐԹԱԿԱՆ ՀԻՄՆԱՐԿՈՒԹԵԱՆ"
+    },
+    {
+     "line": 201,
+     "words": "կոչնակ Տպարան"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The publisher's note says periodical writing and the patriarchal and catholicosal encyclicals are left out. So this is not everything he wrote.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "չատ մր դրութիւնները, ինչես նան Պատրիարքական"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The book's list of works gives first printings from the middle of the nineteenth century into the early twentieth, for example 1850 and 1902.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 257,
+     "words": "ՀՐԱՒԻՐԱԿ ԱՐԱՐԱՏԵԱՆ: 1850"
+    },
+    {
+     "line": 317,
+     "words": "ՈՂԲԱՑՈՂ ԽՈՐԵՆԱՑՓԻՆ: 1902"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The volume mixes verse, a discourse on the cross, family instruction, laments, a circular letter and a resignation speech.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40965,
+     "words": "ՑԱՆԿ ԵՐԿԵՐՈՒ"
+    },
+    {
+     "line": 40127,
+     "words": "ՇՐՋԱԲԵՐԱԿԱՆ ԹՈՒՂԹ"
+    },
+    {
+     "line": 40450,
+     "words": "ՈՐ ՏԵՂԻ ՈՒՆԵՑԱՒ 1873"
+    },
+    {
+     "line": 253,
+     "words": "Ոտանաւոր ղրալառը"
+    },
+    {
+     "line": 7900,
+     "words": "ՎԵՐՋԻՆ ՇԱԲԱԹ--ԽԱԶԻ ՃԱՌ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The works are in Armenian. The list marks the first Invitation to Ararat, on a damaged line, as classical Armenian; the family book of 1876 uses modern Armenian forms.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 258,
+     "words": "դրարբուը : Հայկական չավ"
+    },
+    {
+     "line": 12733,
+     "words": "Եկեղեցւոյ համար կըր խօսիմ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The family book is for the use of Armenian households, and the book of Sirak and Samuel was written for Armenian fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12617,
+     "words": "Ի ՊԻՏՍ ՀԱՅՈՑ ԸՆՏԱՆԵԱՑ"
+    },
+    {
+     "line": 17983,
+     "words": "զոր Հայոց հայրերուն համար գրեցի"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He writes as a churchman of the Armenian church. In the family book he calls himself a church teacher and disciple of the Gospel; the 1871 circular is written as Patriarch of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12726,
+     "words": "եկեղեցւոյ վարդապետ"
+    },
+    {
+     "line": 40161,
+     "words": "Պատրիարք կոստանդնուպծլսոյ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "One small work was written after a fire at Van, to be printed to help poor schoolchildren of Van.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11378,
+     "words": "վան վառուհցաւ"
+    },
+    {
+     "line": 11384,
+     "words": "միայն վանայ դպրատանց աղքատիկ մանուկներուն"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "Another work, Haygoyzh, laments the calamities that Armenians suffered at the hands of savage mobs in several districts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11660,
+     "words": "ողբալ մեր հայրենեաց համատարած"
+    },
+    {
+     "line": 11662,
+     "words": "վասպուրական աշխարհին"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "A letter of the Patriarch of Jerusalem, printed with the volume, honors Khrimian warmly. It says his writings lack literary art but keep a natural, touching beauty.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 554,
+     "words": "Հայրիկի գրուածները՝ թէեւ գրական արուհստի"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The same letter says these works had appeared in scattered volumes, and that this collection brings them together.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 513,
+     "words": "ցիր ու ցան հատորներով լոյս տեսած"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is fair in the front matter and poor in the body. Words and even dates on many pages are garbled, so quotations need checking against the printed book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The OCR is fair in the front matter and poor in the body"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "A chronology printed in the book, taken from Bishop Torgom Gushakian's life of him, has him elected Patriarch of Constantinople, later resign, and afterwards become Catholicos of All Armenians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 324,
+     "words": "ԺԱՄԱՆԱԿԱԳՐԱԿԱՆ ՈՒՐՈՒԱԳԻԾ"
+    },
+    {
+     "line": 422,
+     "words": "Ամենայն Հայոց կաթողիկոս"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the works were written: title leaf, publisher's note and list of works, lines 13-420"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "preface to the family book and the foreword near the Ararat poem, lines 880-1300 and 12600-12760"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Marriage, celibacy and one wife",
+   "ref": "The Family of Paradise, section on marriage",
+   "lines": [
+    13352,
+    13601
+   ],
+   "anchor": {
+    "line": 13355,
+    "words": "Մարդոյն Արարիչը ամուսնութիւնը"
+   },
+   "speaker": "Khrimian, in his own voice",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Marriage is grounded in creation. Paul praised unmarried service but gave no absolute command; those calling married life evil are rejected; one Eve is enough for one Adam.",
+   "limit": "One Armenian churchman's family teaching of the nineteenth century. He still ranks the Gospel's unmarried workers very high. The scan is damaged."
+  },
+  {
+   "id": "p2",
+   "label": "The Last Supper, bread and cup",
+   "ref": "The Upper Room and the Paschal Lamb",
+   "lines": [
+    7927,
+    8008
+   ],
+   "anchor": {
+    "line": 7968,
+    "words": "իակոոլես հւ չմարոտ մարմին իմ"
+   },
+   "speaker": "Khrimian, addressing Jesus and reporting Jesus' words",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "In this meditation Christ gives bread as his true body, though it looks like bread, and the cup as his blood; communion is called a hidden mystery.",
+   "limit": "A devotional retelling, not a treatise on the sacrament. The wording put in Christ's mouth is Khrimian's expansion, read from a damaged scan."
+  },
+  {
+   "id": "p3",
+   "label": "Mammon against God",
+   "ref": "The Sermon on the Cross, part on mammon",
+   "lines": [
+    9911,
+    10088
+   ],
+   "anchor": {
+    "line": 10007,
+    "words": "ընկեր զընկեր չը զրկէր մամոնային Համար"
+   },
+   "speaker": "Khrimian, praying to Christ and at times addressing Mammon and his hearers",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "He laments that greed leads people to defraud and fight one another, and that Christians too give up Christ's love for wealth; he then blesses the poor in spirit.",
+   "limit": "Preaching in the form of prayer. It condemns serving mammon; this passage alone does not say all wealth is sin."
+  },
+  {
+   "id": "p4",
+   "label": "A lament over Armenia's suffering",
+   "ref": "Haygoyzh",
+   "lines": [
+    12420,
+    12578
+   ],
+   "anchor": {
+    "line": 12499,
+    "words": "Հայե ց եւ տեսչ ո՛վ Տէր"
+   },
+   "speaker": "Khrimian, addressing his people, then Jesus and the Lord",
+   "questions": [
+    "C14.S3"
+   ],
+   "establishes": "He says Armenians have no great-power protector and only God to help, then pleads with a Lord who seems asleep amid war and bloodshed.",
+   "limit": "A political and religious lament of its moment, with his view of the powers. It asks God to act; it is not an argument about why God allows suffering."
+  },
+  {
+   "id": "p5",
+   "label": "Love of neighbor as a duty",
+   "ref": "Circular letter of 1871",
+   "lines": [
+    40248,
+    40279
+   ],
+   "anchor": {
+    "line": 40263,
+    "words": "Հեռնծձաս նս, քաղցելոյն նկանակ"
+   },
+   "speaker": "Khrimian as Patriarch of Constantinople, to the Armenian churches",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Christ is the model of love of neighbor: at least give bread to the hungry and water to the thirsty; for more, follow Moses and Vardan in self-giving.",
+   "limit": "A pastoral exhortation to Armenians in the Ottoman state. The scan is badly garbled in places."
+  },
+  {
+   "id": "p6",
+   "label": "Dioceses with no shepherd",
+   "ref": "Resignation speech, 1873",
+   "lines": [
+    40870,
+    40950
+   ],
+   "anchor": {
+    "line": 40882,
+    "words": "Հովիւ չիկայ։ կարբերդի ճոխ"
+   },
+   "speaker": "Khrimian, resigning as Patriarch, before the National Assembly",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He lists districts asking for a shepherd and finding none, says Protestantism is entering one such district, urges revision of the constitution and asks pardon.",
+   "limit": "One leader's account of his own term, given as he resigned. It is his side of the disputes only."
+  }
+ ]
+}

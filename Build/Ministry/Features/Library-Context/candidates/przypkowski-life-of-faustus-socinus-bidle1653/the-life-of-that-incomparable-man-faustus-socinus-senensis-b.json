@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "przypkowski-life-of-faustus-socinus-bidle1653/the-life-of-that-incomparable-man-faustus-socinus-senensis-b",
+ "file": "przypkowski_life-of-faustus-socinus_bidle1653.txt",
+ "title": "The life of Faustus Socinus by a Polish knight, with his Discourse (English of 1653)",
+ "row_ids": [
+  "przypkowski_life-of-faustus-socinus_bidle1653--life-of-faustus-socinus"
+ ],
+ "work_lines": [
+  19,
+  2878
+ ],
+ "in_brief": "A follower's admiring life of Faustus Socinus, with a discourse attacking common teaching on God, Christ and predestination and a catalogue of Socinus's works. Rees and Krasinski name the author Samuel Przypkowski. The 1653 scan is badly damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names only a \"Polonian Knight\". Rees (1818) and Krasinski (1840) name the author of the Life of Socinus as Samuel Przypkowski.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "Deferibed by а"
+    },
+    {
+     "file": "racovian-catechism_racovian-catechism_rees1818.txt",
+     "line": 3734,
+     "words": "Life  of  Socinus  by  Przipcovius  appended  to  it."
+    },
+    {
+     "file": "krasinski_historical-sketch-reformation-poland-v2_london1840.txt",
+     "line": 15035,
+     "words": "A  life  of  Socinus,  written  by  Samuel  Przypkowski,  is  pre"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This English version was printed in London for Richard Moone in 1653. Rees, writing in 1818, says John Biddle translated it.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "London’, Printed for Richard Moone, at the feven"
+    },
+    {
+     "file": "racovian-catechism_racovian-catechism_rees1818.txt",
+     "line": 1628,
+     "words": "English  translation  of  this,  from  the  pen  of  John"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The Life was written in Latin: a Latin Vita Authoris by the same Polish knight is printed with Socinus's collected works of 1656.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "socinus_opera-omnia-exegetica-lat_1656.txt",
+     "line": 1127,
+     "words": "Vita  Authoris  Confcripta  ab  Equite  Polono."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Rees says the Latin Life was already appended to a 1651 London printing of the Racovian Catechism; this English followed in 1653.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "racovian-catechism_racovian-catechism_rees1818.txt",
+     "line": 3729,
+     "words": "original  work  was  reprinted  in  London"
+    },
+    {
+     "line": 47,
+     "words": "London’, Printed for Richard Moone, at the feven"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The volume holds a short life of Faustus Socinus, a Discourse the same author meant to set before Socinus's works, a brief testimony by Bodecherus, and a catalogue of those works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "Deferibed by а"
+    },
+    {
+     "line": 32,
+     "words": "Whereunto is added"
+    },
+    {
+     "line": 2721,
+     "words": "ELOGY S OCINU 5 BODECHERUS."
+    },
+    {
+     "line": 2762,
+     "words": "CATALOGUE OFTHE WORKS"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author admires Socinus, saying no one in living memory deserved better of the Christian world, and above all of the Polish churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1157,
+     "words": "No man in. ourmemory did better deferve of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer is Polish and sides with the Polish churches that own only the Father of Jesus Christ as the most high God.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 795,
+     "words": "«m Churches, which acknowledge none but the"
+    },
+    {
+     "line": 847,
+     "words": "by the Privilege of Nobility in our Nation"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The author reports using letters, including one in Calvin's own hand to Lelius Socinus and a letter of Faustus, and records of the Polish churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 396,
+     "words": "2 have a Letter"
+    },
+    {
+     "line": 487,
+     "words": "I finde in the commentaries of the Polonian"
+    },
+    {
+     "line": 1044,
+     "words": "hinifelf Agnifieth ina certain letter."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The author says he wrote while pressed by many cares and confined to a short space of time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "haitying my difcourfe withi"
+    },
+    {
+     "line": 196,
+     "words": "account, ‘Being: сие with many cares"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "A note To the Reader urges people to read without prejudice. Its writer does not believe all Socinus taught, but thinks he hit the truth in the main.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "TO THE READER."
+    },
+    {
+     "line": 151,
+     "words": "not- théteby convinced. that -all THE"
+    },
+    {
+     "line": 162,
+     "words": "however ia the main he hit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scanned English is badly damaged: long s reads as f, and many words and page breaks are garbled. Check the page image before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 167,
+     "words": "as thou muft needs confefs"
+    },
+    {
+     "line": 512,
+     "words": "збег the Ides of May1 462 & in thexhirty feventh"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The Discourse attacks the common teaching that Jesus is the most high God, and Reformed teaching on predestination, another's merit and the enslaved will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2014,
+     "words": "taken from us by the common opi"
+    },
+    {
+     "line": 2308,
+     "words": "I have touched thofe points"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Krasinski says Przypkowski was born in 1592. If so, he was a child when Socinus died in 1604, and could not have been an adult witness of the events.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "krasinski_historical-sketch-reformation-poland-v2_london1840.txt",
+     "line": 15037,
+     "words": "was  born  1592"
+    },
+    {
+     "line": 571,
+     "words": "dyed in the уссг 1604"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "for when the Life was composed: title page, To the Reader and Life, lines 19-1230; Rees 1818, lines 1625-1632 and 3728-3738"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Socinus leaves the Florentine court",
+   "ref": "Life",
+   "lines": [
+    641,
+    688
+   ],
+   "anchor": {
+    "line": 667,
+    "words": "of that time his heart was touched with a ferious"
+   },
+   "speaker": "The Polish knight",
+   "questions": [],
+   "establishes": "After twelve years at the Florentine court, Socinus left without leave for Germany in 1574, for his own and others' salvation.",
+   "limit": "An admirer's account of Socinus's motives, written by a follower."
+  },
+  {
+   "id": "p2",
+   "label": "The Transylvanian dispute and Francis David's death",
+   "ref": "Life",
+   "lines": [
+    729,
+    788
+   ],
+   "anchor": {
+    "line": 752,
+    "words": "Cus cook far gréater care how to retain his credit"
+   },
+   "speaker": "The Polish knight",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Invited to turn Francis David from his view of Christ's honour and power, Socinus shared a house with him; David preached it publicly, was imprisoned by the prince and died.",
+   "limit": "A partisan defence of Socinus; the writer admits he is not certain whether someone favouring Socinus urged the prince to act."
+  },
+  {
+   "id": "p3",
+   "label": "Disputing without condemning, and winning the Polish pastors",
+   "ref": "Life",
+   "lines": [
+    946,
+    991
+   ],
+   "anchor": {
+    "line": 980,
+    "words": "Church, that thof men contended only"
+   },
+   "speaker": "The Polish knight",
+   "questions": [],
+   "establishes": "The knight praises the Polish church for disputing hotly while keeping mutual tolerance, as Socinus's party gradually grew.",
+   "limit": "One group's own account of its internal life, given to praise it. The same Life says these churches had roughly refused Socinus himself (lines 794-800)."
+  },
+  {
+   "id": "p4",
+   "label": "The mob attack on Socinus in Cracow",
+   "ref": "Life",
+   "lines": [
+    1038,
+    1085
+   ],
+   "anchor": {
+    "line": 1047,
+    "words": "1598the Scholars, having ftirred up the dregs of"
+   },
+   "speaker": "The Polish knight",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "In 1598 students stirred up a mob that dragged the sick Socinus through Cracow until a professor rescued him; his goods were plundered.",
+   "limit": "The knight's account, from a sympathiser. The OCR is damaged in places."
+  },
+  {
+   "id": "p5",
+   "label": "Against the common doctrine of God and Christ",
+   "ref": "Discourse",
+   "lines": [
+    1984,
+    2113
+   ],
+   "anchor": {
+    "line": 2015,
+    "words": "Chriftians : if Fefus that was raifed from"
+   },
+   "speaker": "The Polish knight",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "The author argues that if the risen Jesus is the most high God, his resurrection cannot ground our hope, and faults the old bishops' philosophy.",
+   "limit": "A Polish Brethren argument against mainstream teaching; it states the opposing view in order to reject it."
+  },
+  {
+   "id": "p6",
+   "label": "Against predestination and imputed merit",
+   "ref": "Discourse",
+   "lines": [
+    2260,
+    2339
+   ],
+   "anchor": {
+    "line": 2308,
+    "words": "go? Iknow I have touched thofe points"
+   },
+   "speaker": "The Polish knight",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "The author holds that fixed predestination, reliance on another's merit and an enslaved will undermine the effort to live piously.",
+   "limit": "An opponent's description of Reformed teaching, not the Reformed churches' own statement of it."
+  },
+  {
+   "id": "p7",
+   "label": "Persecution for disagreement, and Scripture as guide",
+   "ref": "Discourse",
+   "lines": [
+    2437,
+    2545
+   ],
+   "anchor": {
+    "line": 2460,
+    "words": "alfo killed with exquifice rortuces"
+   },
+   "speaker": "The Polish knight",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The author condemns torturing and killing Christians for differing. He says those who have expelled idolatry should now banish cruelty and tyranny and restore charity, guided by Scripture.",
+   "limit": "A persecuted minority's polemic; its charges against other churches are its own."
+  }
+ ]
+}

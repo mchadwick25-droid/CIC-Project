@@ -1,0 +1,433 @@
+{
+ "schema_version": 1,
+ "work_key": "bernard-clairvaux-opera-t5-with-vita-prima-pl185-l/s-bernardi-vita-prima-book-i-by-william-of-st-thierry-pl-185",
+ "file": "bernard-clairvaux_opera-t5-with-vita-prima-pl185-lat_migne1855.txt",
+ "title": "First Life of Bernard of Clairvaux, Book I, by William of Saint-Thierry (Latin)",
+ "row_ids": [
+  "bernard-clairvaux_opera-t5-with-vita-prima-pl185-lat_migne1855--s-bernardi-vita-prima-book-i-by-william-of-st-thierry-pl-185"
+ ],
+ "work_lines": [
+  15486,
+  18199
+ ],
+ "in_brief": "A friend's Latin account of Bernard of Clairvaux from childhood to the years of the papal schism, written while Bernard lived. It draws on brothers around him and on what the author saw. It praises him, reports miracles, and also questions his harshness to his own body. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is headed as William's. An appended note by the abbot of Balerne calls him formerly abbot of Saint-Thierry, then a monk of Signy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15486,
+     "words": "UDER I AUCTORE GUILLELMO"
+    },
+    {
+     "line": 18142,
+     "words": "venerabili Guillclmo pridem Sancti-Theoderid"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The author's preface says the book is being written without Bernard's knowledge and is not to be published while Bernard lives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15587,
+     "words": "nec edeiida vivente ipso, sicut nec"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The introduction printed in this volume reasons from events mentioned in the book that it dates after 1140, perhaps after 1145, and that William died before Bernard.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15367,
+     "words": "adeoque post annum 1140, et forte post 1145"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The author says illness made him fear death would come before he wrote, and that some brothers who attended Bernard urged him on.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15544,
+     "words": "Sed et me fratrum quorumdam pia benevolentia"
+    },
+    {
+     "line": 15540,
+     "words": "ne sero me peeniteat lamdiu distulisse"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The preface says brothers constantly with Bernard supplied things they had inquired into or witnessed, and that the author himself saw and heard some things.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15546,
+     "words": "Viro Dei jugiter assistant, omnia ejus noverunt"
+    },
+    {
+     "line": 15572,
+     "words": "nos quo<|iic ct parU* vidimus, ct audivimus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The author does not undertake the whole life. He offers outward signs, seen by witnesses, of Christ living in Bernard, gathered together rather than carefully arranged.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15567,
+     "words": "nequaquam lotam vitam Viri Dei"
+    },
+    {
+     "line": 15585,
+     "words": "sed saltem in unum congerenda ct reponenda"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is a devoted friend's account. The author says that on a visit he was so drawn to Bernard that he would have chosen to stay and serve him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16866,
+     "words": "nil lam optassem quam"
+    },
+    {
+     "line": 16864,
+     "words": "Cum circa hominem illum, taiitoque desiderio"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The abbot of Balerne's note says William was Bernard's very close friend, that Bernard wrote him several letters, and addressed to him the Apology and On Grace and Free Choice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18148,
+     "words": "amicitia ct familiaritas"
+    },
+    {
+     "line": 18158,
+     "words": "lihniiii Apmlogeticum, et alterum dc Gratia"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The same note says the book reaches the time of the papal schism against Pope Innocent and that death stopped William before he had written all he intended.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18145,
+     "words": "usque ad tempus schismatis adversus"
+    },
+    {
+     "line": 18181,
+     "words": "morte non explevit, quantum animo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The volume's introduction says this is the first of a set: Ernald of Bonneval wrote a second book and Geoffrey, Bernard's secretary, added three.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15370,
+     "words": "secundo libro Ernafdns seu Amolitus"
+    },
+    {
+     "line": 15378,
+     "words": "Superioribus duobus libris tres adjecit Gaufridus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The book reports visions, predictions and healings as signs of God's work through Bernard, some on the report of companions. Read these as what his circle told and believed.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17187,
+     "words": "De miracvlis per ruin patratis"
+    },
+    {
+     "line": 17180,
+     "words": "qua flde a fidelibus mihi viris assignata sunt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The author does not praise everything: he wishes Bernard had been as gentle to himself as to others, then defends his excess as fervour that devout minds may honour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17079,
+     "words": "talem exbibuiset qualem erga"
+    },
+    {
+     "line": 17127,
+     "words": "etsi nimietate forsitan excessit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Migne's Latin printing of 1855 (PL 185). The held file is an uncorrected two-column scan, often garbled; some columns run together line by line.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1855"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "The author asks who would not work so that Bernard's light may shine to all in God's house. The Balerne note says he wrote for the good of the whole Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15523,
+     "words": "oimiibiis qui sunt in domo tua"
+    },
+    {
+     "line": 18160,
+     "words": "generalis causa scribi'iidi, vide"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The introduction warns that passages in square brackets were added, by Horst from a Camp manuscript or by the editor. One stretch of the preface on the author's aims is bracketed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15480,
+     "words": "ab  Horslio  ex  codice  Campensi"
+    },
+    {
+     "line": 15565,
+     "words": "[Melicus tamen memciipsuro iu niemclipso"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the author wrote while Bernard was still alive",
+   "ref": "Preface",
+   "lines": [
+    15508,
+    15602
+   ],
+   "anchor": {
+    "line": 15587,
+    "words": "nec edeiida vivente ipso"
+   },
+   "speaker": "William, in his own voice",
+   "questions": [
+    "C16.S1",
+    "C16.S2"
+   ],
+   "establishes": "His motives, his informants, his limited aim of showing outward deeds, and his wish that the book stay unpublished in Bernard's lifetime.",
+   "limit": "The author's own account of his method, by an admiring friend. It does not test what informants told him. The part in square brackets is among the additions the editor warns of."
+  },
+  {
+   "id": "p2",
+   "label": "Bernard's parents and how the children were brought up",
+   "ref": "Ch. 1",
+   "lines": [
+    15612,
+    15700
+   ],
+   "anchor": {
+    "line": 15639,
+    "words": "cremo magis quam curis"
+   },
+   "speaker": "William, narrating",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "A knightly family; the mother offers each child to God, nurses them herself, feeds them plain food, and Bernard is put to study with church teachers.",
+   "limit": "One family of rank, told decades later with a holy outcome in view. Dreams and prophecy are part of the telling."
+  },
+  {
+   "id": "p3",
+   "label": "Choosing Citeaux and drawing in kin and friends",
+   "ref": "Ch. 3, sections 8-15",
+   "lines": [
+    15905,
+    16252
+   ],
+   "anchor": {
+    "line": 15950,
+    "words": "vehementius anxiari. Inventaqiie"
+   },
+   "speaker": "William, narrating",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "Bernard chooses Citeaux, undeterred by the hardness that kept others away and hoping to be hidden there. He wins kin and friends; a wife leaves for a nuns' house; families resist.",
+   "limit": "Told to show God at work through Bernard. The wife's consent comes during illness and is narrated by the winning side."
+  },
+  {
+   "id": "p4",
+   "label": "A novice's self-denial, field work and reading",
+   "ref": "Ch. 4",
+   "lines": [
+    16326,
+    16566
+   ],
+   "anchor": {
+    "line": 16516,
+    "words": "Messis leiu|)ore fratribus"
+   },
+   "speaker": "William, narrating",
+   "questions": [
+    "C7.S5",
+    "C5.S2a"
+   ],
+   "establishes": "Bernard's harsh treatment of sleep and food, his manual work with prayer, learning among oaks and beeches, and reading scripture straight through with approved expositors.",
+   "limit": "A portrait of one exceptional monk, praising him; it does not show what every Cistercian did."
+  },
+  {
+   "id": "p5",
+   "label": "The sister refused, then turned to a strict life",
+   "ref": "Ch. 6",
+   "lines": [
+    16779,
+    16835
+   ],
+   "anchor": {
+    "line": 16793,
+    "words": "pro talibus Christus mortuus est"
+   },
+   "speaker": "William, narrating, with the sister's words as he reports them",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Bernard will not see his finely dressed married sister until she promises to obey; she later lives austerely, is released by her husband and enters Juilly.",
+   "limit": "Her words come through a male biographer. The scan mixes two columns here, so check the page image before quoting."
+  },
+  {
+   "id": "p6",
+   "label": "The abbot confined to a hut under a healer",
+   "ref": "Ch. 7",
+   "lines": [
+    16823,
+    16925
+   ],
+   "anchor": {
+    "line": 16855,
+    "words": "quale leprosis in compitis"
+   },
+   "speaker": "William, who says he visited",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "A bishop puts the sick Bernard under obedience for a year; William visits the hut and is appalled at the food an unskilled healer gives him.",
+   "limit": "An eyewitness passage, coloured by affection and scorn for the healer."
+  },
+  {
+   "id": "p7",
+   "label": "Poverty, work and silence at early Clairvaux",
+   "ref": "Sections 35-36",
+   "lines": [
+    16927,
+    17004
+   ],
+   "anchor": {
+    "line": 16927,
+    "words": "Erat enim lunc temporis"
+   },
+   "speaker": "William, narrating",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Coarse bread, poor food, simple buildings, constant work and a silence that struck visitors; former men of wealth among the monks.",
+   "limit": "He calls it a golden age and likens the valley to Saint Benedict's cave. It is an ideal picture of one house."
+  },
+  {
+   "id": "p8",
+   "label": "A first sign: a dying lord regains speech",
+   "ref": "Ch. 9, sections 43-44",
+   "lines": [
+    17191,
+    17252
+   ],
+   "anchor": {
+    "line": 17191,
+    "words": "Primum ei^o signum"
+   },
+   "speaker": "William, narrating",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Bernard promises a dying man will speak if his wrongs to churches and the poor are undone; he speaks, confesses and dies. A child's arm is healed.",
+   "limit": "A miracle account told by a devoted author to show holiness; it records belief and report."
+  }
+ ]
+}

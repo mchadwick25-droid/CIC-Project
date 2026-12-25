@@ -109,7 +109,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "A church history of the English nation in five books, beginning with Britain and its Roman past, with letters copied in full and many accounts of miracles and visions.",
+   "statement": "A church history of the English nation in five books, beginning with Britain and its Roman past, with letters copied into it and accounts of miracles and visions.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -239,6 +239,44 @@
      "words": "cannot  be  very  far  removed  from"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "For the time before the English received the faith, Bede says he gathered from earlier writings. The 1903 editor names Orosius, Eutropius and, for the coming of the Angles, Gildas.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 174,
+     "words": "have we collected the"
+    },
+    {
+     "line": 15669,
+     "words": "such  writers  as  Orosius"
+    },
+    {
+     "line": 15784,
+     "words": "In  this  account  Bede  follows"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The 1903 editor's notes correct Bede in places: he moves the date of Caesar's coming to 55 B.C. and finds much confusion in the chapter on Marcus Antoninus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15694,
+     "words": "The  date  should  be  B.C.  55"
+    },
+    {
+     "line": 15727,
+     "words": "there is much con"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -258,10 +296,9 @@
    "speaker": "Bede",
    "questions": [
     "C16.S1",
-    "C16.S2",
     "C16.S4"
    ],
-   "establishes": "Bede names informants, written sources and oral report for each region, and says what rests on common report or his own knowledge.",
+   "establishes": "Bede names informants, written sources and oral report for several English kingdoms, and says he had some Northumbrian matters from his own knowledge.",
    "limit": "His own account of his method. It does not by itself test any particular story that follows."
   },
   {
@@ -302,7 +339,7 @@
     "C6.S4"
    ],
    "establishes": "Augustine asks the Britons for Roman Easter, Roman baptism and joint preaching; they refuse, and Bede reads a later slaughter of British monks as judgment.",
-   "limit": "Bede is on Augustine's side, and several details he gives as report. No British account is given here."
+   "limit": "Bede is on Augustine's side and gives several details only as report. What the Britons say here comes through his telling."
   },
   {
    "id": "p4",
@@ -320,7 +357,7 @@
    "questions": [
     "C11.S2"
    ],
-   "establishes": "Northumbrian counsellors weigh the new teaching, one likening life to a sparrow's flight through a hall, and the chief priest destroys his own temple.",
+   "establishes": "Northumbrian counsellors weigh the new teaching, one likening life to a sparrow's flight through a hall. The chief priest profanes the temple with a spear and has his companions burn it.",
    "limit": "Speeches as Bede tells them about a century later, from a Christian view of the old worship.",
    "read_with": "Book II, ch. 9-12"
   },
@@ -342,7 +379,7 @@
     "C8.S3",
     "C6.S1"
    ],
-   "establishes": "Bede praises Aidan for giving to the poor, going on foot, reading Scripture with companions, ransoming people wrongfully sold and making some of them priests.",
+   "establishes": "Bede praises Aidan for giving to the poor, going on foot, reading Scripture with companions, and ransoming people wrongfully sold, some of whom became priests. A council of the Scots chose him as bishop.",
    "limit": "A portrait held up against the slackness of Bede's own day; it concerns one bishop and his companions."
   },
   {

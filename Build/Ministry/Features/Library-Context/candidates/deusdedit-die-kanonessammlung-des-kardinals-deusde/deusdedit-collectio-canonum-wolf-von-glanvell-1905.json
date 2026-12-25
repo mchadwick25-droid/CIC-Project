@@ -1,0 +1,400 @@
+{
+ "schema_version": 1,
+ "work_key": "deusdedit-die-kanonessammlung-des-kardinals-deusde/deusdedit-collectio-canonum-wolf-von-glanvell-1905",
+ "file": "deusdedit_die-kanonessammlung-des-kardinals-deusdedit-bd1-lat-deu_wolf-von-glanvell1905.txt",
+ "title": "Cardinal Deusdedit's Collection of Canons (Latin, edited by Wolf von Glanvell, 1905)",
+ "row_ids": [
+  "deusdedit_die-kanonessammlung-des-kardinals-deusdedit-bd1-lat-deu_wolf-von-glanvell1905--deusdedit-collectio-canonum-wolf-von-glanvell-1905"
+ ],
+ "work_lines": [
+  2989,
+  47877
+ ],
+ "in_brief": "Deusdedit, a Roman cardinal, gathered extracts in four books to set out the Roman church's primacy and freedom from secular power. The 1905 editor dates it to 1087. It mixes genuine and misattributed authorities, so check each heading before relying on it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The dedication names the compiler: Deusdedit, a presbyter of the title church of the Apostles in Eudoxia at Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2999,
+     "words": "DEUSDEDIT  EXIGUUS  PRESBITER"
+    },
+    {
+     "line": 3001,
+     "words": "TlTULl  APOSTOLORUM  IN  EUDOXIA."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1905 editor says little is known of him: born at Todi, he became a Benedictine, was called to Rome and was made cardinal under Gregory VII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 214,
+     "words": "daß  er  in  Todi  das  Licht  der  Welt"
+    },
+    {
+     "line": 218,
+     "words": "den  Benediktinerorden  ein"
+    },
+    {
+     "line": 223,
+     "words": "noch  unter  Gregor  VIL  der  Kardinalshut  zuteil  ward"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor dates the collection's completion between 9 May and 16 September 1087, with a dedication to Pope Victor III.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 254,
+     "words": "er  zwischen  dem  9.  Mai  und"
+    },
+    {
+     "line": 255,
+     "words": "und  Viktor  III.,  dem  ehemaligen  Abte"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The prologue is addressed to Pope Victor III and all the clergy of the Roman church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2995,
+     "words": "PONTIEICI  DOMNO  PAPyE  ÜICTORI  TETITIO"
+    },
+    {
+     "line": 2997,
+     "words": "ET  OMNI^^  CLERO  SANCTE  ROMANE  ECCLESIE"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Deusdedit says he gathered these authorities to show the uninformed the Roman church's privilege, and, against secular efforts to subject the church, its liberty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3081,
+     "words": "ignorantibus patefacere  cupiens"
+    },
+    {
+     "line": 3090,
+     "words": "seculi  potestas   dei   ecclesiam   sibi   subiugare    nititur"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a collection of extracts in four books: Rome's primacy, the clergy, church property, and the church's freedom from secular power.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3078,
+     "words": "primus  Über   continet   priuile-"
+    },
+    {
+     "line": 3089,
+     "words": "secundum  et  tertium  de  clero  et  rebus"
+    },
+    {
+     "line": 3117,
+     "words": "tertio  et  maxime  IIII*"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The editor describes the collection as filled with a strictly centralising Roman spirit, its tendency stated openly in the prologue.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 324,
+     "words": "von streng  zentralistisch-römischem  Geiste"
+    },
+    {
+     "line": 329,
+     "words": "Die  Tendenz  der  ganzen  Sammlung"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The collection is in Latin. The editor's introduction and notes are in German.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2963,
+     "words": "Einleitung  und  Anmerkungen  nicht,"
+    },
+    {
+     "line": 2964,
+     "words": "lateinisch,  sondern  deutsch  geschrieben  sind"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Wolf von Glanvell's 1905 volume rests chiefly on Vatican manuscript lat. 3833, which he worked from in photographs; a second volume of studies was planned.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2686,
+     "words": "die  vatikanische  Handschrift  (Cod.  Vatjcan.  lat."
+    },
+    {
+     "line": 2733,
+     "words": "lassen,  eine  Arbeit,  welche  der  Photograph"
+    },
+    {
+     "line": 2645,
+     "words": "Band  2  soll  die  rechtsgeschichtlichen  Erörterungen"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Deusdedit says where authorities clash, the lesser must give way to the greater. He draws on councils, papal decrees, fathers such as Cyprian and Augustine, and other writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3133,
+     "words": "inferior  auctoritas  potiori   cedere  debebit"
+    },
+    {
+     "line": 3216,
+     "words": "de  opusculis  beatorum  Cypriani,"
+    },
+    {
+     "line": 3134,
+     "words": "de  quibusdam  uniuersalibus  sinodis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor lists many chapters with wrong or missing source headings. He blames the wrong ones on copyists or on the collections Deusdedit used, not on deliberate forgery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 499,
+     "words": "ist  jedenfalls  keine  absichtliche  Fälschung"
+    },
+    {
+     "line": 462,
+     "words": "eine  ganze  Reihe  von  Kapiteln  keine  Überschriften  trägt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Book IV opens with a privilege Constantine is said to have given Pope Silvester, quoted as an authority. The editor's note calls it the so-called donation of Constantine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31798,
+     "words": "die  sui  baptismatis  priuilegium  ecclesie"
+    },
+    {
+     "line": 31830,
+     "words": "die  Bedeutung  der  sogen.  Constantinischen  Schenkung"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor says the Vatican manuscript is the only known old one holding the whole collection; others carry only larger or smaller pieces.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2688,
+     "words": "einzige  bekannte,  alte  Handschrift"
+    },
+    {
+     "line": 2771,
+     "words": "Weil  aber  die  anderen  bloß  mehr  oder  minder  große  Bruch-"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editor says the collection seems not to have spread widely, and names Gratian among later compilers who drew on it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 637,
+     "words": "keine  große  Verbreitung  erlangt  zu  haben"
+    },
+    {
+     "line": 651,
+     "words": "wie namentHch  Gratian"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The closing extracts on the Constantinople synod of 879 are missing from Deusdedit's own contents list and may, the editor suggests, have been added later.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 448,
+     "words": "Photianischen Synode  von  879"
+    },
+    {
+     "line": 450,
+     "words": "möglicherweise erst  später  angehängt  worden"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Whether, and how far, Deusdedit deliberately altered the texts he copied the editor leaves open here, promising to discuss it in the second volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 460,
+     "words": "ihm  absichtliche  Änderungen  an  seinen  Vorlagen"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Dedication and prologue: Rome's primacy and the plan of the work",
+   "ref": "Prologus",
+   "lines": [
+    2989,
+    3288
+   ],
+   "anchor": {
+    "line": 3005,
+    "words": "quoniam  beatus  Petrus  ipsius"
+   },
+   "speaker": "Deusdedit, to Pope Victor III and the Roman clergy",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Deusdedit argues Rome is mother of all churches through Peter and the keys, that councils and bishops' condemnations need Rome's judgment, and explains his sources.",
+   "limit": "One Roman reformer's argument to a pope, citing authorities as he had them, some under names the editor's notes trace to Pseudo-Isidore."
+  },
+  {
+   "id": "p2",
+   "label": "Constantine's privilege to Pope Silvester",
+   "ref": "Book IV, ch. 1",
+   "lines": [
+    31787,
+    32152
+   ],
+   "anchor": {
+    "line": 31789,
+    "words": "DE  JJBERTATE  ECCLE81E"
+   },
+   "speaker": "A text in Constantine's name, quoted by Deusdedit",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "It shows what this collection presented as Constantine's grant: authority over other sees, the Lateran palace, imperial insignia and rule over Italy and the West to the pope.",
+   "limit": "Not Constantine's own act: the editor calls it the so-called donation. It is evidence for what was claimed in 1087, not for the fourth century."
+  },
+  {
+   "id": "p3",
+   "label": "Lay rulers and crowds kept out of bishops' elections",
+   "ref": "Book IV, chs. 18-22",
+   "lines": [
+    32679,
+    32807
+   ],
+   "anchor": {
+    "line": 32686,
+    "words": "neminem  laicorum  principum  uel  potentum"
+   },
+   "speaker": "Council canons as quoted by Deusdedit",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Canons bar lay princes and the powerful from choosing patriarchs and bishops unless the church invites their help, keep crowds from electing clergy, and depose those who gain a church through secular power.",
+   "limit": "A compiler's selection of older canons to serve the reform; the rules state what should happen, not how elections were in fact held."
+  },
+  {
+   "id": "p4",
+   "label": "Two powers: emperor and priest each keep to their own office",
+   "ref": "Book IV, chs. 172-173",
+   "lines": [
+    38025,
+    38111
+   ],
+   "anchor": {
+    "line": 38047,
+    "words": "nee  imperator  iura  pontificatus  arripuit"
+   },
+   "speaker": "Extracts from a letter of Pope Nicholas I to an emperor, partly drawn from Gelasius",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Christ separated the two offices: Christian emperors need bishops for eternal life, bishops use imperial laws for worldly affairs, and secular power can neither bind nor loose a bishop.",
+   "limit": "A pope's position put to an emperor and chosen by Deusdedit. Chapter 173 applies it to one case: Ignatius could not be expelled by the emperor's sentence alone."
+  },
+  {
+   "id": "p5",
+   "label": "The hearing of Ignatius at Constantinople in 861",
+   "ref": "Book IV, chs. 428-431",
+   "lines": [
+    46897,
+    47371
+   ],
+   "anchor": {
+    "line": 46900,
+    "words": "Sinodus  habita  in  Constantinopolis  sub  Nicoiao  papa"
+   },
+   "speaker": "Minutes reporting the emperor, papal legates, bishops and Ignatius",
+   "questions": [
+    "C6.S2",
+    "C6.S8"
+   ],
+   "establishes": "Papal legates rehear the case of the patriarch Ignatius before the emperor. He disputes their right to judge him; they find him worthy of deposition, and his vestments are taken off.",
+   "limit": "An abridged record preserved by a Roman compiler; the editor says it survives in this form only here. Speeches are reported, not independently checked."
+  }
+ ]
+}

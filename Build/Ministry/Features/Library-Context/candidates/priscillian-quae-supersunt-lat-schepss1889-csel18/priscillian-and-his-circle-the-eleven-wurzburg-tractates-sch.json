@@ -1,0 +1,503 @@
+{
+ "schema_version": 1,
+ "work_key": "priscillian-quae-supersunt-lat-schepss1889-csel18/priscillian-and-his-circle-the-eleven-wurzburg-tractates-sch",
+ "file": "priscillian_quae-supersunt-lat_schepss1889-csel18.txt",
+ "title": "The eleven Würzburg tractates of Priscillian and his circle",
+ "row_ids": [
+  "priscillian_quae-supersunt-lat_schepss1889-csel18--wurzburg-tractates"
+ ],
+ "work_lines": [
+  2768,
+  7715
+ ],
+ "in_brief": "Eleven Latin pieces from one old Würzburg manuscript, printed by Schepss under Priscillian's name: two defences, an argument for reading books outside the canon, tractates on Easter, Genesis, Exodus and Psalms, two addresses to the people, and a blessing. The defences give the accused group's own side. The held file is uncorrected scan text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Schepss attributes the eleven tractates to Priscillian, although his name appears nowhere in the manuscript, citing names in the first two and parallel passages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "scilliani  nomen  in  codice"
+    },
+    {
+     "line": 91,
+     "words": "tarnen  mox  mihi  et  aliis  persuasi  fieri  non  posse"
+    },
+    {
+     "line": 93,
+     "words": "nomiua  propria  in  tract.  I  et  II  obuia  et  locos  parallelos"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The first tractate speaks as \"we\" and calls Tiberianus, Asarbus and others \"our brothers\", sharing one faith, so it presents a group's defence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2808,
+     "words": "fratrum  nostrorum  Tiberiani,  Asarbi  et"
+    },
+    {
+     "line": 2810,
+     "words": "quibus  nobis  nna  fides  et  unus  est  sensus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The first tractate addresses \"most blessed priests\" who have asked for an account of the writers' faith; the second is addressed to Bishop Damasus of Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2805,
+     "words": "nol)is  uidimus,  Ix'atissimi"
+    },
+    {
+     "line": 2963,
+     "words": "quia  uultis  etiam  nos  uobis  probare  quod  nostis"
+    },
+    {
+     "line": 4326,
+     "words": "LIBER  AD  DAMASUM  EPISCOPUM"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The letter to Damasus says Hydatius obtained a rescript against false bishops and Manichaeans; the writers then came to Rome asking for a hearing or a council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4638,
+     "words": "tra  pseudoepiscopos  et  Mauichaeos  petit  et  necessario  inpetrat"
+    },
+    {
+     "line": 4674,
+     "words": "iudicium  malle  quam  saeculi,  uenimus  Komam"
+    },
+    {
+     "line": 4729,
+     "words": "es;   Hydatium  facias"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The first tractate answers, among other things, a charge read out by Itacius about consecrating first fruits and an ointment to Sun and Moon with magic; the writers condemn it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3810,
+     "words": "legens  Itacius  induxit"
+    },
+    {
+     "line": 3831,
+     "words": "magicis  praecautationibus  primitiuorum  fructuum"
+    },
+    {
+     "line": 3834,
+     "words": "non  soliim  anathema"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "The writers say none of theirs was condemned at Saragossa. Sulpicius Severus says Instantius, Salvianus, Helpidius and Priscillian were condemned there in their absence.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4382,
+     "words": "in  conuentu  episcopali  qui  Caesaraugustae  fuit"
+    },
+    {
+     "line": 4383,
+     "words": "nemo  e  nostris  reus  factus  tenetur"
+    },
+    {
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+     "line": 11505,
+     "words": "sentence, however, was passed against them in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Sulpicius Severus, hostile to Priscillian, reports the journey to Rome, where Damasus did not admit them, and later the execution of Priscillian and others under Maximus.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+     "line": 11546,
+     "words": "Salvianus, and Priscillian set out for Rome"
+    },
+    {
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+     "line": 11562,
+     "words": "they were not even admitted"
+    },
+    {
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+     "line": 11688,
+     "words": "accuser by Maximus. Accordingly, under him as prosecutor, Priscillian"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The collection holds a defence, a letter to Damasus, a piece on faith and apocryphal books, Easter, Genesis, Exodus and two Psalm tractates, two addresses to the people, and a blessing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2797,
+     "words": "LIBER  APOLOGETICUS"
+    },
+    {
+     "line": 4781,
+     "words": "ÜBER  DE  FIDE  ET  DE  APOCRYPHIS"
+    },
+    {
+     "line": 5402,
+     "words": "TRACTATUS  PASCHAE"
+    },
+    {
+     "line": 7551,
+     "words": "BENEDICTIO  SUPEE  FIDELES"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Schepss quotes Jerome, writing in 392, that Priscillian was put to death at Trier under Maximus, and adds that the year was apparently 385.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "libro  de  uir.  ill.  anno  392  conscripto"
+    },
+    {
+     "line": 123,
+     "words": "Ithacii  Treueris  a  Maximo  tyranno  caesus  est"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The tractates are in Latin. Schepss notes that their many biblical passages follow a version older than Jerome's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "multis  locis  biblicis  a  Priscilliano  secundum  uersionem"
+    },
+    {
+     "line": 98,
+     "words": "hieronymianam  allegatis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The text comes from Würzburg codex Mp. th. q. 3, which Schepss dates to the fifth or sixth century. He infers that two quires are lost, and calls the final page badly damaged.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 185,
+     "words": "Priscilliani  codex  Wirceburgensis,  insignitus  nota  Mp.  th.  q.  3"
+    },
+    {
+     "line": 413,
+     "words": "concludendum  est  duos  quaterniones"
+    },
+    {
+     "line": 7690,
+     "words": "ultima  coilicis   pagina  misere    focdata"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Schepss's 1889 first edition (CSEL 18). The held file is raw scan text with letter errors and the critical notes mixed in; check quotations against the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "PRIMVS  EDIDIT"
+    },
+    {
+     "line": 8,
+     "words": "SCAN QUALITY: second witness only"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Schepss reports that Priscillian drew much from Hilary of Poitiers, though in some places he seems deliberately to depart from him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1712,
+     "words": "Priscillianum  multa  ex  Hilario  Pictauiensi  hausisse"
+    },
+    {
+     "line": 1716,
+     "words": "illo  deflectit  Priscillianus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Jerome, as Schepss quotes him, says some accused Priscillian of the Gnostic heresy of Basilides or Mark, while others defended him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "gnosticae  idest  Basilidis  uel  Marci"
+    },
+    {
+     "line": 127,
+     "words": "defendentibus  aliis  non  ita"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Orosius's Commonitorium, printed later in the same volume, is an opponent's account and quotes a letter of Priscillian; it is not one of the eleven tractates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10144,
+     "words": "DE  ERRORE  TRISCILLIANISTARVM"
+    },
+    {
+     "line": 10256,
+     "words": "sicut  ipse  Priscillianus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Schepss admits the text holds many difficulties. He doubts whether all go back to Priscillian, whose style he calls obscure and confused, or whether some are the copyist's fault.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1686,
+     "words": "multas  inesse  difficultates  in  nostro  textu"
+    },
+    {
+     "line": 1689,
+     "words": "librarii  culpa  irrepserint"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where each tractate was written: Schepss's preface, lines 60-2766, and the openings of the tractates"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date for any single tractate: Schepss's preface, lines 60-2766, and the letter to Damasus, lines 4326-4765"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "whether any single tractate is by another member of the group: Schepss's preface, lines 60-2766, and the tractate headings"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The writers' account of their baptism and faith",
+   "ref": "Tractate I, opening",
+   "lines": [
+    2801,
+    3027
+   ],
+   "anchor": {
+    "line": 2857,
+    "words": "portum  securae  quietis  intrauimus"
+   },
+   "speaker": "The accused group, addressing bishops",
+   "questions": [
+    "C4.S5",
+    "C6.S9"
+   ],
+   "establishes": "The writers say they were not of obscure birth, turned from their former life to baptism and gave their lives to Christ. They condemn errors about God and Christ, and insist on one baptism.",
+   "limit": "A defence before bishops, in the writers' own words; it shows how they wished to be seen, not an outside check on their lives."
+  },
+  {
+   "id": "p2",
+   "label": "Condemning Manes and answering a magic charge",
+   "ref": "Tractate I",
+   "lines": [
+    3746,
+    3847
+   ],
+   "anchor": {
+    "line": 3810,
+    "words": "legens  Itacius  induxit"
+   },
+   "speaker": "The accused group",
+   "questions": [
+    "C13.S6",
+    "C6.S5",
+    "C11.S7"
+   ],
+   "establishes": "They condemn Mani, wishing to send his vileness to the underworld by the sword. Whoever read, believed, did or introduced the alleged magic rite, they say, should be pursued with the sword, citing Exodus.",
+   "limit": "A denial under accusation. It shows what they publicly condemned, not what was practised. Ithacius's side is known here only as they report it."
+  },
+  {
+   "id": "p3",
+   "label": "Saragossa and the defence of strict living",
+   "ref": "Tractate II, to Damasus",
+   "lines": [
+    4330,
+    4427
+   ],
+   "anchor": {
+    "line": 4417,
+    "words": "malluerit  amare  quam  saeculum"
+   },
+   "speaker": "The writers, to Damasus of Rome",
+   "questions": [
+    "C8.S5",
+    "C12.S6"
+   ],
+   "establishes": "They say none of theirs was condemned at Saragossa, and that nobody should forbid one who puts God before parents, children, wealth and rank, nor deny hope to those who reach lesser levels.",
+   "limit": "One party's account of a disputed council, at which they say they were absent. Sulpicius Severus says four of them were condemned there in their absence."
+  },
+  {
+   "id": "p4",
+   "label": "From Hydatius's return to the appeal at Rome",
+   "ref": "Tractate II, to Damasus",
+   "lines": [
+    4577,
+    4765
+   ],
+   "anchor": {
+    "line": 4625,
+    "words": "caedentem  potius  iuiuriam  fecisse"
+   },
+   "speaker": "The writers, to Damasus of Rome",
+   "questions": [
+    "C6.S3",
+    "C6.S2",
+    "C6.S1"
+   ],
+   "establishes": "They report charges against Hydatius, a beating at Emerita, advice that a priest's election rests on the people's request, and a rescript. They ask Damasus, as senior, for a hearing or a Spanish council.",
+   "limit": "Pleading by one side in a live quarrel. The scan is rough; names and wording need checking against the page."
+  },
+  {
+   "id": "p5",
+   "label": "Reading books outside the canon",
+   "ref": "Tractate III",
+   "lines": [
+    4783,
+    4965
+   ],
+   "anchor": {
+    "line": 4893,
+    "words": "(quae)  profetis  uel  euangeliis  non  inueniuntur"
+   },
+   "speaker": "The tractate writer, speaking as \"we\"",
+   "questions": [
+    "C5.S1"
+   ],
+   "establishes": "The writer argues that Jude cites Enoch and Tobit calls patriarchs prophets though the canon holds no such books of theirs; and heretical insertions should be deleted rather than good grain lost with the weeds.",
+   "limit": "The opening of the tractate is lost. One writer's argument; near its end (lines 5362-5367) he agrees that such books should not be entrusted to inexperienced hearers, since heretics have falsified many."
+  },
+  {
+   "id": "p6",
+   "label": "Forty days of preparation for Easter",
+   "ref": "Tractate IV, on Easter",
+   "lines": [
+    5406,
+    5561
+   ],
+   "anchor": {
+    "line": 5458,
+    "words": "diebus  quadragensimarum"
+   },
+   "speaker": "A preacher addressing hearers as most beloved",
+   "questions": [
+    "C7.S6",
+    "C7.S5"
+   ],
+   "establishes": "Hearers are told to prepare for Easter during forty days; the faithful, the penitent and the catechumen each have a goal; fasting must go with ending injustice and feeding the hungry.",
+   "limit": "One sermon's instruction. It shows what was urged, not how widely it was kept."
+  },
+  {
+   "id": "p7",
+   "label": "Are the rich shut out?",
+   "ref": "Tractate IX, to the people",
+   "lines": [
+    6949,
+    7004
+   ],
+   "anchor": {
+    "line": 6994,
+    "words": "noii  quod  absolute  diuitibus"
+   },
+   "speaker": "A preacher addressing the people",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "The preacher says punishment is not set for the rich simply as such; they should not be proud or trust riches, but should be rich in good works and alms, climbing step by step.",
+   "limit": "One address; its opening leaves are lost and the scan is rough."
+  },
+  {
+   "id": "p8",
+   "label": "A blessing prayed over the faithful",
+   "ref": "Tractate XI, blessing",
+   "lines": [
+    7555,
+    7715
+   ],
+   "anchor": {
+    "line": 7555,
+    "words": "Sancte  pater,  omnipotens  deus"
+   },
+   "speaker": "The one giving the blessing, praying to God",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "A long prayer to the Father. It praises one God, unseen in the Father, seen in the Son, with the Holy Spirit united in the work of the two, as maker of all things.",
+   "limit": "One written blessing; the end of the manuscript is badly damaged, and nothing here says how often it was used."
+  }
+ ]
+}

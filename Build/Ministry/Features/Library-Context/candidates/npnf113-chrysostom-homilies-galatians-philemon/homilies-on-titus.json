@@ -48,7 +48,7 @@
   },
   {
    "id": "c3",
-   "field": "audience",
+   "field": "perspective",
    "statement": "The preface notes that a passage in Homily I seems to put the preacher in a father's place over the people, but judges that he speaks as one of a clergy under another, its bishop.",
    "basis": "editor",
    "confidence": "Documented",
@@ -174,6 +174,40 @@
     {
      "line": 51341,
      "words": "imposing a restraint upon a class naturally so"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The preacher addresses listeners who are asked to pray for their clergy. He says the rest of Homily IV will be addressed to servants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50337,
+     "words": "do you pray for us, and"
+    },
+    {
+     "line": 51365,
+     "words": "the rest of my discourse will be addressed to servants"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The preface says Savile's text was compared in many places, and a British Museum manuscript, Burney 48, sometimes gave a better reading.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39335,
+     "words": "Savile’s has been compared with it"
+    },
+    {
+     "line": 39336,
+     "words": "reading has been sometimes found"
     }
    ]
   }
@@ -325,7 +359,7 @@
     "C4.S7",
     "C10.S3"
    ],
-   "establishes": "He says almsgiving was commanded for the giver's good, quenches the fire of sins and outranks other virtues, and he praises the sharing of goods in Acts.",
+   "establishes": "He says almsgiving was commanded for the giver's good, not only the poor's, quenches the fire of sins, and outranks other virtues. In Acts, he says, givers had one soul; receivers quarrelled.",
    "limit": "Exhortation by one preacher; the picture of the first believers is his reading of Acts, not independent evidence."
   },
   {

@@ -11,7 +11,7 @@
   52,
   9620
  ],
- "in_brief": "An admiring biography of the Church of England chaplain Samuel Marsden, by J. B. Marsden, reissued and cut in 1913. It quotes many of Marsden's letters and journal entries on New South Wales and the New Zealand mission. His words are valuable, but they reach us chosen and framed by the biographer.",
+ "in_brief": "An admiring biography of the colonial chaplain Samuel Marsden, by J. B. Marsden, reissued and cut in 1913. It quotes many of Marsden's letters and journal entries on New South Wales and the New Zealand mission. His words reach us chosen and framed by the biographer.",
  "claims": [
   {
    "id": "c1",
@@ -50,7 +50,7 @@
   {
    "id": "c3",
    "field": "edition",
-   "statement": "This is James Drummond's edited reissue, printed by Whitcombe and Tombs. He omitted many pages, mainly on Tahiti, and added footnotes and letters written to Marsden.",
+   "statement": "This is James Drummond's edited reissue, printed by Whitcombe and Tombs. He left out many pages on Tahiti and other portions, and added footnotes and letters written to Marsden.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -67,7 +67,7 @@
   {
    "id": "c4",
    "field": "dependency",
-   "statement": "The preface says the biographer used Marsden's correspondence held by two missionary societies, Sadleir's unpublished memoir, a manuscript by J. L. Nicholas, and letters from friends.",
+   "statement": "The preface says the biographer used Marsden's correspondence held by two missionary societies, Sadleir's unpublished memoir, a manuscript by J. L. Nicholas, and letters Marsden's friends had received from him.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -78,6 +78,10 @@
     {
      "line": 105,
      "words": "manuscript prepared by Mr. John Liddiard Nicholas,"
+    },
+    {
+     "line": 111,
+     "words": "Samuel  Marsden 's  friends,  who  placed"
     }
    ]
   },
@@ -170,7 +174,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "The book's text and title page give Marsden's death as May 1838. Its index says 1837, apparently a slip.",
+   "statement": "The title page and the text give Marsden's death as 12 May 1838. The index says 1837, apparently a slip.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -179,8 +183,8 @@
      "words": "died May l'2th, 1838"
     },
     {
-     "line": 9037,
-     "words": "On Tuesday the 8th of May, 1838"
+     "line": 9075,
+     "words": "On  Saturday  morning,  the  12th  of  May"
     },
     {
      "line": 10127,
@@ -191,13 +195,76 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Extracts from Marsden sometimes run into the biographer's narrative in this scan, so check where each quotation begins and ends before citing his words.",
+   "statement": "Some extracts from Marsden's journal run straight into the biographer's narrative in this scan, without quotation marks, so check where each begins and ends before citing his words.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 2965,
-     "words": "their conversion: \"More than twenty years"
+     "line": 3715,
+     "words": "Mr.  Marsden  thus  describes  it"
+    },
+    {
+     "line": 3803,
+     "words": "The  confidence  of  the  natives  in  Mr.  Marsden"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Marsden's view of civilisation and the gospel changed. Earlier he held that civilisation must prepare the way; late in life he is recorded as saying it is not necessary before Christianity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2079,
+     "words": "Nothing,  in  my"
+    },
+    {
+     "line": 8834,
+     "words": "which  Mr.  Marsden  himself  had  regarded"
+    },
+    {
+     "line": 8850,
+     "words": "Civilization  is  not  necessary  before  Christianity"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The Marsden letters printed in the book are of different dates, among them letters from Parramatta of 1810, 1815 and 1817.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2575,
+     "words": "Parramatta,  October  26,  1810"
+    },
+    {
+     "line": 3136,
+     "words": "Parramatta,  June  5th,  1815"
+    },
+    {
+     "line": 4326,
+     "words": "Parramatta,  December  9,  1817"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The 1913 preface says the biographer declined several times, then wrote at the Religious Tract Society's renewed request, believing Marsden's life too important to stay in comparative obscurity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "urged  repeatedly  to  write  the  biography"
+    },
+    {
+     "line": 126,
+     "words": "request  was  renewed  by  the  Religious  Tract"
     }
    ]
   }
@@ -266,7 +333,8 @@
    "speaker": "Marsden, the Church Missionary Society committee and the biographer",
    "questions": [],
    "establishes": "Marsden held civilisation necessary to prepare for the gospel, with teaching alongside; the biographer says the committee did not adopt that view.",
-   "limit": "Extracts chosen by the biographer to defend the Society; the committee's 1815 statement answers a charge about its early policy."
+   "limit": "Extracts chosen by the biographer, who sides with the Society. This is Marsden's earlier view; in old age he is recorded as saying the opposite.",
+   "read_with": "Passage p8, Marsden's later answer to the Bishop"
   },
   {
    "id": "p4",
@@ -292,8 +360,8 @@
    "label": "Female convicts at the Parramatta factory",
    "ref": "Chapter VI, letter to the Governor",
    "lines": [
-    4140,
-    4272
+    4139,
+    4273
    ],
    "anchor": {
     "line": 4177,
@@ -318,19 +386,19 @@
     "line": 2991,
     "words": "towards these people: ''One of my boys, whom"
    },
-   "speaker": "Marsden, quoted by the biographer",
+   "speaker": "Marsden, quoted by the biographer, who adds his own comments",
    "questions": [
     "C8.S7"
    ],
-   "establishes": "He cites failed attempts, including an infant taken from its mother's breast and raised in his home for twelve years, to answer charges of indifference.",
-   "limit": "A defence in his own cause, its attitudes toward Aboriginal people are his, and these are words about them, not theirs."
+   "establishes": "He cites failed attempts, including an infant taken from its mother's breast and raised with his children for twelve years. The biographer adds that this boy ran away and died in hospital.",
+   "limit": "A defence in his own cause. The attitudes toward Aboriginal people are his and the biographer's; these are words about them, not theirs."
   },
   {
    "id": "p7",
    "label": "A chaplain made a magistrate",
    "ref": "Chapter II",
    "lines": [
-    1056,
+    1041,
     1138
    ],
    "anchor": {
@@ -343,6 +411,24 @@
    ],
    "establishes": "The biographer condemns joining minister and judge in general, but argues it was forced on Marsden and that it made him enemies.",
    "limit": "An admirer's judgment; it defends Marsden and is a general account, not a record of his court."
+  },
+  {
+   "id": "p8",
+   "label": "Marsden's later answer: Christianity first",
+   "ref": "Chapter XII, a conversation with the Bishop",
+   "lines": [
+    8830,
+    8863
+   ],
+   "anchor": {
+    "line": 8850,
+    "words": "Civilization  is  not  necessary  before  Christianity"
+   },
+   "speaker": "Marsden, in a recorded answer; the biographer introduces it",
+   "questions": [],
+   "establishes": "Marsden tells the Bishop that civilisation follows Christianity more easily than the reverse. The biographer says he had argued the other side thirty years before.",
+   "limit": "A remembered conversation, printed by an admirer who shares the later view. It speaks of Maori people only from the missionary's side.",
+   "read_with": "Passage p3, his earlier view"
   }
  ]
 }

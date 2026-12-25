@@ -1,0 +1,438 @@
+{
+ "schema_version": 1,
+ "work_key": "sagard-theodat-grand-voyage-et-dictionaire-de-la-l/sagard-le-grand-voyage-and-dictionaire-de-la-langue-huronne",
+ "file": "sagard-theodat_grand-voyage-et-dictionaire-de-la-langue-huronne-fra-wdt_moreau1632.txt",
+ "title": "Gabriel Sagard, The Great Journey to the Huron Country and Dictionary of the Huron Language (Paris, 1632)",
+ "row_ids": [
+  "sagard-theodat_grand-voyage-et-dictionaire-de-la-langue-huronne-fra-wdt_moreau1632--grand-voyage-et-dictionaire-1632"
+ ],
+ "work_lines": [
+  52,
+  30800
+ ],
+ "in_brief": "A French Recollect friar's 1632 account of his mission among the Hurons, with a Huron dictionary. It describes daily life, belief and burial from a missionary's standpoint. His departure year is disputed. This first printing scans badly; the held reprint reads better.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book and its dictionary name Brother Gabriel Sagard Theodat, a Recollect friar of Saint Francis of the province of Saint Denis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 755,
+     "words": "Corapofe par Fr. Gabriel Sagard"
+    },
+    {
+     "line": 18111,
+     "words": "Par Fr. Gabriel Sag ARD , Recollet"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The royal privilege and the Recollect provincial's permission are dated July 1632, and a note says the first printing was finished in August. The scan damages some digits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 722,
+     "words": "Iuil]erjandegracei63^. &denofrrc regncle"
+    },
+    {
+     "line": 741,
+     "words": "Acheufc d'imprimer pour la premiere foil"
+    },
+    {
+     "line": 30799,
+     "words": "Roiien ceij. luillec 1632."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "This book says he left Paris on 18 March 1624. An 1890s editor notes that Sagard's later Histoire says 1623, and Champlain has him reach Quebec in June 1623.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1033,
+     "words": "le dix huiftiefme de Mars"
+    },
+    {
+     "file": "jesuit-relations_thwaites-v04-fra-eng_1896-1901.txt",
+     "line": 11083,
+     "words": "There is some confusion among historians in regard to the dates"
+    },
+    {
+     "file": "jesuit-relations_thwaites-v04-fra-eng_1896-1901.txt",
+     "line": 11091,
+     "words": "Champlain, however, says that Sa"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The preface addresses readers of every condition: the devout, the merely curious, and those who may go to convert the native peoples or settle there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "d'autant plus agreable a toutes"
+    },
+    {
+     "line": 432,
+     "words": "ceux qui pouilcz d y n"
+    },
+    {
+     "line": 444,
+     "words": "pour la conuerfion lies Sauuagcs,oupour"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says his chief reason for the dictionary was to help those who would travel there for the salvation and conversion of the Hurons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18482,
+     "words": "Laprincipalcchofe quim'a oblige"
+    },
+    {
+     "line": 18485,
+     "words": "dront ce voyage , pour le faluc"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a travel account with chapters on Huron life, belief, sickness and burial, a second part on animals and plants, and a Huron-French dictionary of words and phrases.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 594,
+     "words": "Table dcs Cliapitres."
+    },
+    {
+     "line": 14389,
+     "words": "Omlefi traittedes j^nimduxterrejlrex"
+    },
+    {
+     "line": 18103,
+     "words": "DICTIONAIRE DE LA LANGVE"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "A missionary's view: he calls the people barbarous, reads their offerings to spirits as the Devil's hold on them, and wants the English driven from their lands.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 368,
+     "words": "vn peuple Barbate"
+    },
+    {
+     "line": 11465,
+     "words": "Ceil ainfi que leDia*"
+    },
+    {
+     "line": 18515,
+     "words": "Dicu leur donner ^ banniflfant"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The book is French with Huron words. Sagard says Huron differs entirely from the neighbouring languages he names and, in his view, derives from none.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18192,
+     "words": "pour les Hurons eu Hcuandaites"
+    },
+    {
+     "line": 18194,
+     "words": "rentedetoutcs les autres^ quelle ne"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "He says Huron speech varies between villages, even within one house, and changes over time, so the same thing may be said quite differently.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18275,
+     "words": "re dans' vnc mefmc Cabane."
+    },
+    {
+     "line": 18286,
+     "words": "d Vne mefmc langue"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "He says he knows little Huron, made the dictionary roughly while supplying the press within some ten or twelve days, and admits possible errors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18226,
+     "words": "ie fois tres 'peu verfe"
+    },
+    {
+     "line": 18434,
+     "words": "eufl fa!!u employer vn grand temps"
+    },
+    {
+     "line": 18447,
+     "words": "cette difficuke me doit feruir d'excufc"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "He says he wrote down Huron words, repeated them before Hurons, who helped him correct them, and relied daily on their help with the language.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4191,
+     "words": "mentiesmocsdela langue, que fappre-"
+    },
+    {
+     "line": 18478,
+     "words": "Sauuagcs qui eft grandemenr vrile"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the original Paris print by Denys Moreau, 1632. The scan is poor, with long s and Huron words badly garbled; check readings against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the Huron words are severely garbled"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The Library also holds Tross's reprint, whose inner title leaf calls it a new edition; its French reads much more cleanly.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "sagard-theodat_grand-voyage-du-pays-des-hurons-fra-wdt_tross1865.txt",
+     "line": 8275,
+     "words": "NOUVELLE ÉDI T I 0 N"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Recollect censors approved the book as containing nothing against the Catholic faith; the provincial's permission says three qualified fathers approved it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 744,
+     "words": "^pprohatidndcs Peres d&tOrdre^"
+    },
+    {
+     "line": 757,
+     "words": "Au^uelnousn*auonsrien rrouue contraire a la"
+    },
+    {
+     "line": 30792,
+     "words": "Approbation detrois Peres des plus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "An 1890s editor calls Sagard a lay brother who stayed among the Hurons nearly one year. He later published a Histoire du Canada (1636), which the Library also holds.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "jesuit-relations_thwaites-v04-fra-eng_1896-1901.txt",
+     "line": 11063,
+     "words": "Gabriel Sagard Theodat, a lay brother"
+    },
+    {
+     "file": "jesuit-relations_thwaites-v04-fra-eng_1896-1901.txt",
+     "line": 11069,
+     "words": "with whom he remained nearly one year"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "dedications, preface, privilege and approbation, lines 100-800; file header"
+  },
+  {
+   "field": "place",
+   "looked_in": "preface and privilege, lines 354-760"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he publishes, and how little the mission had achieved",
+   "ref": "To the reader",
+   "lines": [
+    354,
+    592
+   ],
+   "anchor": {
+    "line": 470,
+    "words": "Chriftianirme eft bicn pcu aduance"
+   },
+   "speaker": "Sagard",
+   "questions": [],
+   "establishes": "Sagard explains his plain style and purpose, admits Christianity had advanced little, and argues that colonies of good French settlers are needed to establish it.",
+   "limit": "His own preface; the colonial view is his, which he says others share."
+  },
+  {
+   "id": "p2",
+   "label": "A friar's day in a village, and words Huron lacked",
+   "ref": "Part I, chapter 5",
+   "lines": [
+    4178,
+    4300
+   ],
+   "anchor": {
+    "line": 4227,
+    "words": "en ce qui eft dcs myfteres de"
+   },
+   "speaker": "Sagard",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "He describes his prayers, food and language study, says Huron lacked words for Christian mysteries, and says the first need was patient, charitable people rather than scholars.",
+   "limit": "One friar's experience and his judgement of a language he was still learning."
+  },
+  {
+   "id": "p3",
+   "label": "Huron accounts of the creator, spirits and souls",
+   "ref": "Part I, chapter 18",
+   "lines": [
+    11285,
+    11566
+   ],
+   "anchor": {
+    "line": 11285,
+    "words": "Lacroyancefen general^ denos Hurons"
+   },
+   "speaker": "Sagard, reporting what Hurons told him",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He reports Yoscaha and his grandmother, spirits called Oki given tobacco, and immortal souls going along the stars, the Milky Way.",
+   "limit": "A missionary's summary that he frames as devilry. He says Hurons spoke of these things very differently."
+  },
+  {
+   "id": "p4",
+   "label": "Praying for the rain to stop, and who may be baptised",
+   "ref": "Part I, chapter 18",
+   "lines": [
+    11957,
+    12236
+   ],
+   "anchor": {
+    "line": 12069,
+    "words": "vn temps pTopre& bon : prie-le"
+   },
+   "speaker": "Sagard, with a Huron captain's words",
+   "questions": [
+    "C14.S2",
+    "C7.S1"
+   ],
+   "establishes": "Hurons ask the friars to pray away rain. Sagard says God may refuse like a father, sets conditions for baptism, reports the rain stopping, and warns against expecting miracles.",
+   "limit": "Sagard's telling, offered as a marvel; the captain speaks only through him."
+  },
+  {
+   "id": "p5",
+   "label": "Death, mourning and burial among the Hurons",
+   "ref": "Part I, chapter 21",
+   "lines": [
+    13801,
+    14031
+   ],
+   "anchor": {
+    "line": 13902,
+    "words": "prcfentes > y font les pleurs"
+   },
+   "speaker": "Sagard",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "He describes the dead wrapped in a fine robe, relatives summoned, a feast of souls, women weeping at a captain's order, and the body placed with goods in a raised bark coffin.",
+   "limit": "An outside observer's general description. He notes that he saw one rite, a contest for thrown sticks, at some burials but not all."
+  },
+  {
+   "id": "p6",
+   "label": "The great Feast of the Dead",
+   "ref": "Part I, chapter 22",
+   "lines": [
+    14154,
+    14345
+   ],
+   "anchor": {
+    "line": 14274,
+    "words": "rens detenues dans les prifons de Dieu"
+   },
+   "speaker": "Sagard",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "About every ten years bones are gathered into one pit with gifts. He says it renews friendship, and shames Christians for neglecting their dead.",
+   "limit": "A general description by an outsider, used to rebuke Christians' neglect of their dead relatives."
+  },
+  {
+   "id": "p7",
+   "label": "On the Huron language and how to use the dictionary",
+   "ref": "Dictionaire, preface",
+   "lines": [
+    18144,
+    18522
+   ],
+   "anchor": {
+    "line": 18193,
+    "words": "langue eft teliement particuhere"
+   },
+   "speaker": "Sagard",
+   "questions": [],
+   "establishes": "He explains how Huron differs from other languages, varies by place, tells question from statement by tone, and why his dictionary is rough.",
+   "limit": "A beginner's view by his own account; his judgement that the language is imperfect is his."
+  }
+ ]
+}

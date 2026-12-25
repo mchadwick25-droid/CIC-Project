@@ -298,7 +298,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "Otto (1879) used a Strasbourg manuscript of the thirteenth or fourteenth century, burnt in 1870. He says the sixteenth-century copies by Stephanus and Beurer were both made from it.",
+   "statement": "Otto (1879) used other scholars' collations of a Strasbourg manuscript of the thirteenth or fourteenth century, burnt in 1870. He says the sixteenth-century copies by Stephanus and Beurer were both made from it.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -316,6 +316,11 @@
      "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
      "line": 675,
      "words": "uno eodemque exemplari usi sumus"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 662,
+     "words": "codicis (post flammä deleti) collationem, a Reussio"
     }
    ]
   },

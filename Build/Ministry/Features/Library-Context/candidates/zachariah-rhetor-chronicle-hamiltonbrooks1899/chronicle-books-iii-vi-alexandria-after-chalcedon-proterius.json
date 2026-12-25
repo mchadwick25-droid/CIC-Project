@@ -264,7 +264,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "Brooks says the London manuscript is considerably corrupted. The later Roman manuscript, which holds extracts, gives a better text, and the translators often correct from it.",
+   "statement": "Brooks says the London manuscript is considerably corrupted. The later Roman manuscript, which holds extracts, gives a better text. Notes mark where the translators follow it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

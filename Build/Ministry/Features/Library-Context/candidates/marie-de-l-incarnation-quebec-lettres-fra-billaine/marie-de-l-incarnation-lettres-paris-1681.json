@@ -1,0 +1,354 @@
+{
+ "schema_version": 1,
+ "work_key": "marie-de-l-incarnation-quebec-lettres-fra-billaine/marie-de-l-incarnation-lettres-paris-1681",
+ "file": "marie-de-l-incarnation-quebec_lettres-fra_billaine1681.txt",
+ "title": "Marie de l'Incarnation, Letters (Paris, 1681)",
+ "row_ids": [
+  "marie-de-l-incarnation-quebec_lettres-fra_billaine1681--lettres-1681"
+ ],
+ "work_lines": [
+  44,
+  31018
+ ],
+ "in_brief": "Letters by the Ursuline superior Marie de l'Incarnation, printed in French at Paris in 1681 and divided into spiritual and historical parts. They go to her son, her director and others. Her editor says many are lost. The scan is often rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are letters of Mother Marie de l'Incarnation, first superior of the Ursulines of New France, printed under her name after her death by an unnamed editor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "Ce  feront  auffi  les  Lettres  de  la  Mère  Marie  de"
+    },
+    {
+     "line": 54,
+     "words": "PREMIERE  SUPERIEURE"
+    },
+    {
+     "line": 352,
+     "words": "leur  mort  precicufe  devant  Dieu"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is a Paris printing by Louis Billaine. The editor divided it into two parts, spiritual letters and historical letters, though he says each kind mixes into the other.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "Chez  Louis  Billaine"
+    },
+    {
+     "line": 271,
+     "words": "Je  divife  tout  l'Ouvrage  en  deux  parties"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title page gives 1681, though the scan garbles the last letter of the Roman numeral. Printing is stated as finished in May.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72,
+     "words": "M.    DC.    LXXXL"
+    },
+    {
+     "line": 31014,
+     "words": "Achevé  d'imprimer  pour  la  première  fois"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor says the historical letters give a short, sincere history of events in Canada over the thirty-two years she lived there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 309,
+     "words": "Les  autres  Lettres  contiennent  une  Hiftoire"
+    },
+    {
+     "line": 311,
+     "words": "dans  le  Canada  depuis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The letters go to many people, among them her spiritual director, her son, a brother, religious superiors and a lady of rank.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14236,
+     "words": "A     SON      DIRECTEUR"
+    },
+    {
+     "line": 14936,
+     "words": "A     SON     FRERE"
+    },
+    {
+     "line": 14983,
+     "words": "A     UNE    DAME     DE"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The editor says readers of the Life of Marie he had printed, having seen fragments quoted there, urged him to publish the letters whole.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "que  j*ai  fait  imprimer  la  Vie"
+    },
+    {
+     "line": 110,
+     "words": "Lettres,  qui  y  font  rapportez"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The editor says many letters are lost: some receivers did not keep them, and those on prayer written to Monsieur de Bernières could not be found.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 128,
+     "words": "qui  elle  a  écrit,  les  onc"
+    },
+    {
+     "line": 137,
+     "words": "Mais  la  plus  grande  perte"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The editor vouches that she wrote only what she had seen or learned from the Jesuits by word or letter, sometimes from their Relation writer's notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 313,
+     "words": "peut  ajouter  foi  à  tout  ce  qu'elle  dit"
+    },
+    {
+     "line": 317,
+     "words": "chargé  de  travailler  aux  Relations"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Closing one historical letter, she says she drew both the news of the nations and the account of conversions from the Jesuit fathers' notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30960,
+     "words": "J'ai  tiré  l'un"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The editor warns that some readers doubt certain details in one letter of part two; he printed it as received. The scan garbles its number.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 323,
+     "words": "Quelques-uns  néanmoins  de  ceux  à  qui  j'ai  fait  voir"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor says that where she must mention people who caused her grief, she does so vaguely and without blaming them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 231,
+     "words": "Quand  la  necclTité  l'oblige"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "These are personal letters. The editor says spiritual teaching in them is mixed into familiar talk and covered by outward matters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 296,
+     "words": "mêlées  dans  les  entretiens  propres  aux  Lettres"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The letters are printed in French, with scripture phrases sometimes in Latin. The scan's French is often broken.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14940,
+     "words": "M  On  très-cher  Fi  ère"
+    },
+    {
+     "line": 4763,
+     "words": "Speciof'ts  forma"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "for the editor's name: title page and Avertissement (lines 44-330), privilege (lines 30970-31018)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Leaving her young son to enter religious life",
+   "ref": "Spiritual letters, Letter 119",
+   "lines": [
+    12765,
+    12876
+   ],
+   "anchor": {
+    "line": 12781,
+    "words": "en  me  feparant"
+   },
+   "speaker": "Marie, writing to her son",
+   "questions": [
+    "C12.S6",
+    "C8.S1"
+   ],
+   "establishes": "Marie tells her grown son how parting from him felt like dying, how he cried for her at the convent, and how an inner word assured her God would care for him.",
+   "limit": "Her own account, written many years later to justify and share the choice. It does not give the son's view in his own words."
+  },
+  {
+   "id": "p2",
+   "label": "Her answer to her son's reproach, and her way of prayer",
+   "ref": "Spiritual letters, Letter 49",
+   "lines": [
+    4623,
+    4795
+   ],
+   "anchor": {
+    "line": 4644,
+    "words": "de  ce  que  je  vous  ay  quitté"
+   },
+   "speaker": "Marie, writing to her son",
+   "questions": [
+    "C7.S3",
+    "C12.S6"
+   ],
+   "establishes": "She admits he has cause to complain, asks pardon, hopes to see him in eternity, and describes a prayer of constant familiar closeness to God, even amid business.",
+   "limit": "One contemplative nun's experience in her own words, not a rule of prayer for others."
+  },
+  {
+   "id": "p3",
+   "label": "First news from Quebec",
+   "ref": "Historical letters, Letter 12",
+   "lines": [
+    14934,
+    14980
+   ],
+   "anchor": {
+    "line": 14944,
+    "words": "nous  fommes  au  lieu  où  nousafpirions"
+   },
+   "speaker": "Marie, writing to her brother",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Newly arrived, she reports a stormy three-month crossing and her joy at seeing Native people baptised and preaching, and girls to be taught.",
+   "limit": "A first impression by a missionary. It gives no Native person's own account. The year in the date line is damaged."
+  },
+  {
+   "id": "p4",
+   "label": "Jesuits accused of sorcery among the Hurons",
+   "ref": "Historical letters, Letter 19",
+   "lines": [
+    15764,
+    15916
+   ],
+   "anchor": {
+    "line": 15786,
+    "words": "Les  Dcmons  ont  confpiré"
+   },
+   "speaker": "Marie, reporting Jesuit letters and visitors",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "She reports an elder woman's argument that the priests' spells caused the deaths, and the violence that followed, which she blames on demons.",
+   "limit": "Reported at second hand from Quebec by a partisan of the priests. The woman's speech is not her own record of it."
+  },
+  {
+   "id": "p5",
+   "label": "Brandy traded to new converts",
+   "ref": "Historical letters, Letter 63",
+   "lines": [
+    26263,
+    26341
+   ],
+   "anchor": {
+    "line": 26274,
+    "words": "leur  donnant  des  boilîbns"
+   },
+   "speaker": "Marie, writing to her son",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "She says some French ruin Native converts with drink to get beaver skins; the bishop excommunicated the traders, who ignored him, so he left for France.",
+   "limit": "Her view of a live quarrel between bishop and traders. Her remarks on Native character are a generalisation of her own."
+  },
+  {
+   "id": "p6",
+   "label": "Her son's questions on Native religion and ways",
+   "ref": "Historical letters, Letter 86",
+   "lines": [
+    29898,
+    30108
+   ],
+   "anchor": {
+    "line": 29916,
+    "words": "Je  répons  qu'ils  n'en  avoient  point"
+   },
+   "speaker": "Marie, answering her son",
+   "questions": [
+    "C4.S6",
+    "C11.S2"
+   ],
+   "establishes": "She answers that they had no knowledge of the true God, though some reasoned to a maker; and she describes worship, dreams, belief in the soul's survival and customs.",
+   "limit": "A missionary's outside description, approved by a Jesuit and at times scornful. It is not testimony from the peoples described."
+  }
+ ]
+}

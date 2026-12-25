@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "schwenckfeld-ander-verantwortung-auff-melanchthon/die-ander-verantwortung-auff-philippi-melanthonis-beschuldig",
+ "file": "schwenckfeld_ander-verantwortung-auff-melanchthon-deu_1556.txt",
+ "title": "Schwenckfeld's second answer to Philip Melanchthon's accusation (1556), German",
+ "row_ids": [
+  "schwenckfeld_ander-verantwortung-auff-melanchthon-deu_1556--die-ander-verantwortung-auff-philippi-melanthonis-beschuldigung-1556"
+ ],
+ "work_lines": [
+  11,
+  847
+ ],
+ "in_brief": "Caspar Schwenckfeld's 1556 German reply to Melanchthon, who had attached a warning against him to a Nuremberg proceeding on justification. He answers the charges one by one, then sets out his own view that justification makes a person truly righteous. The scan is badly garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer defends himself in the first person and complains that Melanchthon nicknames him, though Melanchthon knows he is called Schwenckfeld.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "famiert/mid? fd>m«b«d> ©tenet felb in bifem vnb"
+    },
+    {
+     "line": 98,
+     "words": "weif / baa idj Öt&wencrfdö fceyfle/ Hun ba« la?"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page of the held print is dated 1556 in roman numerals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "M> D. LVI*"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Schwenckfeld says a Nuremberg proceeding on justification, with a warning against him attached, has reached him, in which Melanchthon again attacks him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82,
+     "words": "3£ ö \\ tcn/ gcbuid'ce banthmg jß tlßtn'"
+    },
+    {
+     "line": 83,
+     "words": "berg/ von ber 3ufIifte«ion mit atigctjenctccr vcr '"
+    },
+    {
+     "line": 84,
+     "words": "war nung vo» nur/ aad) jit Ijanbcn fommen/barin"
+    },
+    {
+     "line": 85,
+     "words": "er mein abermal wie jutto: im auf fdjjcyten juc"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "It is a second defence: he refers to an earlier answer of his, to a writing Melanchthon issued at Naumburg.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "Dnnb wkwcl id) in metner vojigen verant'"
+    },
+    {
+     "line": 102,
+     "words": "woitung feine* aitffdjieibenö j«r flaumbitig/jutn"
+    },
+    {
+     "line": 391,
+     "words": "$ßuo* in meiner veramwozrong mffein avffcbiä'"
+    },
+    {
+     "line": 392,
+     "words": "ben $u? Naumburg abgeleynet/ vnnb mict) bee ge*"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The first part is a polemical reply that takes up Melanchthon's charges one after another, calling each an untruth.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "feine yc^tge mit jßgemepne vnwarbeiten vnb"
+    },
+    {
+     "line": 125,
+     "words": "Äö'r^icb aber/fo ifl btp bieaffc vnwarb*ü'"
+    },
+    {
+     "line": 395,
+     "words": "£>ie feebfie vnnwrbeft iß/ bet Pbtfippijs tm'c"
+    },
+    {
+     "line": 456,
+     "words": "iDarauff i/f mein antwo:t/ ba* fcleb6(rmc"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The second part is a judgment on justification, which Schwenckfeld says some people had asked him for.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 546,
+     "words": "£y:ennml bcn awcb von etlieb«/ mein 3fo'"
+    },
+    {
+     "line": 547,
+     "words": "^^V^fökmm vber Pbtlippi fllelantboniö/vnb bee"
+    },
+    {
+     "line": 550,
+     "words": "ber micb angeljcnefc i(i) frcuncdc^ wirt begert / vff"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "He writes so that every reader may know his innocence, and at the close of the reply turns to the authorities and devout Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "mamgfltd)/ ber bi? Itjcc/ mein vnfdjulb mtfge et>"
+    },
+    {
+     "line": 121,
+     "words": "lennen/Bm auebgöter Ijoftdung/ es werbe es mir"
+    },
+    {
+     "line": 532,
+     "words": "warnen befcbulbigung vnb tr antun g/ feiebey ein'"
+    },
+    {
+     "line": 533,
+     "words": "feit g angezeigt : ulic freunbtlieber bicr an alle"
+    },
+    {
+     "line": 534,
+     "words": "berfcyten vnb frome dtyiflcn/ mir folefca ber billk"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Schwenckfeld says that in an earlier book, on the Word of God, he had set out a middle way between Osiander's opinion and the Lutheran one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 554,
+     "words": "-articM / im Böeb vom wo«e (Botte*/ $ol."
+    },
+    {
+     "line": 556,
+     "words": "mittel 5 wifeben (Dfianbera vnb berfiutberifeben"
+    },
+    {
+     "line": 557,
+     "words": "Optnton in bifem banbel/aU icb t>cflv/ tlarlicb bab"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He argues that a merely imputed righteousness, which stays outside us, would leave people unjustified.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 807,
+     "words": "imputamii ^ mb/ was vn* vot ö>ot frotf? tfi gc"
+    },
+    {
+     "line": 813,
+     "words": "ewig vngett$t bleiben*"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He says he intends, if God grants life and health, to write more on justification against Melanchthon's decree, in dialogue form.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 769,
+     "words": "2lbet will« (5ot/fo bin id> willen«/ w« nur bec"
+    },
+    {
+     "line": 771,
+     "words": "«it Cw«rt «m 2Jrtirtelber 3»(iific«ion nadjbem"
+    },
+    {
+     "line": 775,
+     "words": "*nodum dialogi, frmpt ben allcgierten fpiüdicn jö"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The reply is in sixteenth-century German, with Latin phrases and quotations worked into the argument.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 480,
+     "words": "Veracbten : Sed regnum Dei noo in dialcfl icis difpu*"
+    },
+    {
+     "line": 481,
+     "words": "tationibus, fed in fioiplicitate fidei eft, faget 2f mblO'"
+    },
+    {
+     "line": 101,
+     "words": "Dnnb wkwcl id) in metner vojigen verant'"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held text is a Google digitisation of a copy bearing the Austrian National Library's stamp.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "Digitized by Google"
+    },
+    {
+     "line": 31,
+     "words": "ÖSTERR. NATIONALBIBLIOTHEK"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan reads blackletter as roman letters and is badly garbled. Every wording here needs checking against page images before quotation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "fdjulbißung/ vr,t> b Attblung/ wibct )tt"
+    },
+    {
+     "line": 591,
+     "words": "jjDen luftificarc i(| ctgcticlccb all We nic&w anbera / Nouul h0Ä"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and end of the held text, lines 11-75 and 840-883"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "title page, opening and close of the held text, lines 11-130 and 540-883"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Nuremberg warning and the first answers to it",
+   "ref": "Opening reply",
+   "lines": [
+    79,
+    214
+   ],
+   "anchor": {
+    "line": 125,
+    "words": "Äö'r^icb aber/fo ifl btp bieaffc vnwarb*ü'"
+   },
+   "speaker": "Caspar Schwenckfeld.",
+   "questions": [],
+   "establishes": "He answers charges of insulting him by name, of error in many articles, of disturbing churches and of having no body of Christian teaching, pointing to his books.",
+   "limit": "His own side of a quarrel; Melanchthon's words appear only as he reports them. Garbled scan."
+  },
+  {
+   "id": "p2",
+   "label": "The charge of creeping into corners to cause splits",
+   "ref": "Fourth charge",
+   "lines": [
+    218,
+    286
+   ],
+   "anchor": {
+    "line": 220,
+    "words": "*ü 3$> fricdyt in meine xvinchl/ vn b ycoade auf jrec"
+   },
+   "speaker": "Caspar Schwenckfeld.",
+   "questions": [],
+   "establishes": "He reports Melanchthon calling him a night bird who hides in corners, says Lutheran preachers drove him there, and denies seeking a split.",
+   "limit": "Schwenckfeld's account of his own treatment, not checked by any other witness here. Garbled scan."
+  },
+  {
+   "id": "p3",
+   "label": "The written word, and God working without it",
+   "ref": "Fifth charge",
+   "lines": [
+    365,
+    393
+   ],
+   "anchor": {
+    "line": 376,
+    "words": "Öas aber (Bote allein bnrefc ben tTJWct ten"
+   },
+   "speaker": "Caspar Schwenckfeld.",
+   "questions": [],
+   "establishes": "He owns saying God works salvation without the outward word as an instrument, through the man Christ, and denies that this despises Scripture.",
+   "limit": "His own distinction, argued briefly and pointing to his other books. Read the page images before stating it closely."
+  },
+  {
+   "id": "p4",
+   "label": "Accused of leaving Scripture for his own fancy",
+   "ref": "Sixth charge",
+   "lines": [
+    395,
+    444
+   ],
+   "anchor": {
+    "line": 409,
+    "words": "£>a* aber folfbö nidjt ifi/ möffen alle bte mieff"
+   },
+   "speaker": "Caspar Schwenckfeld.",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "He says he reads Scripture daily for its witness to Christ, asks readers to compare his books with it, and defends meditating on Christ in glory.",
+   "limit": "His description of his own reading, given in self-defence. Garbled scan."
+  },
+  {
+   "id": "p5",
+   "label": "Accused of justification by one's own virtues",
+   "ref": "Seventh charge and close of reply",
+   "lines": [
+    446,
+    539
+   ],
+   "anchor": {
+    "line": 490,
+    "words": "EDer bat fm aber gefagt s ober wa flreytc tcb ?"
+   },
+   "speaker": "Caspar Schwenckfeld.",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He calls it untrue that he ever taught people are justified by their virtues, and says reform should begin with Melanchthon and the Lutheran preachers.",
+   "limit": "A denial under attack, with a sharp counter-charge. Melanchthon's wording is reported by his opponent. Garbled scan."
+  },
+  {
+   "id": "p6",
+   "label": "What justification is: a making righteous",
+   "ref": "Judgment on justification",
+   "lines": [
+    543,
+    631
+   ],
+   "anchor": {
+    "line": 591,
+    "words": "jjDen luftificarc i(| ctgcticlccb all We nic&w anbera / Nouul h0Ä"
+   },
+   "speaker": "Caspar Schwenckfeld.",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Justification is God's whole gracious work from start to end, turning, rebirth and making righteous; forgiveness of sins alone says too little.",
+   "limit": "Schwenckfeld's doctrine set against Melanchthon's, not a neutral report of either. Garbled scan."
+  },
+  {
+   "id": "p7",
+   "label": "Christ in two states, and historical against justifying faith",
+   "ref": "Judgment on justification",
+   "lines": [
+    633,
+    744
+   ],
+   "anchor": {
+    "line": 650,
+    "words": "vn {uicpf* 2>ic weil aber PWPPM bie <Cb»|fl i<be gereefc*"
+   },
+   "speaker": "Caspar Schwenckfeld.",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He faults seeking righteousness only in Christ's suffering as past history; justifying faith looks to the now reigning Christ and truly receives his righteousness.",
+   "limit": "His criticism of the Lutheran view as he understands it. The argument is hard to follow in this damaged scan."
+  },
+  {
+   "id": "p8",
+   "label": "Against merely imputed righteousness; an appeal to Melanchthon",
+   "ref": "Conclusion",
+   "lines": [
+    746,
+    845
+   ],
+   "anchor": {
+    "line": 796,
+    "words": "tHitlcr weil wer jm sümi>cn/nad) bi er audj"
+   },
+   "speaker": "Caspar Schwenckfeld.",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He rejects a righteousness only counted to us, asks to be refuted from Scripture, and urges Melanchthon to attend to the new creature and new birth.",
+   "limit": "The close of one side's argument; no answer from Melanchthon is given here. Garbled scan."
+  }
+ ]
+}

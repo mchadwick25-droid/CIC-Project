@@ -264,7 +264,7 @@
   {
    "id": "c16",
    "field": "dependency",
-   "statement": "White thinks the matter in Book II did not come from Aedh, but probably from an Ulster (Ulidian) source, above all for the account of Patrick's death and burial.",
+   "statement": "White thinks the matter in Book II did not come from Aedh, but probably from an Ulster (Ulidian) source; he is almost certain of this for chapters 4-14, on Patrick's death and burial.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -437,7 +437,7 @@
    "questions": [
     "C3.S1"
    ],
-   "establishes": "In the Life an angel grants Patrick four petitions: jurisdiction at Armagh, judging the repentance of those who sing his hymn, mercy for Dichu's descendants, and judging the Irish on the last day.",
+   "establishes": "An angel grants Patrick four petitions: jurisdiction at Armagh, judging the repentance of those who sing his hymn on their dying day, mercy for Dichu's descendants, and judging the Irish on the last day.",
    "limit": "A claim made for Patrick and Armagh by a later writer, not Patrick's own words.",
    "read_with": "Book II, ch. 5"
   }

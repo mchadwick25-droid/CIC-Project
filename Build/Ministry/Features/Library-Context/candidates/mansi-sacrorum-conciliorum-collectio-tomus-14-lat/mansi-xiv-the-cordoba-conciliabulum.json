@@ -1,0 +1,305 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-14-lat/mansi-xiv-the-cordoba-conciliabulum",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-14-lat_welter-facsimile1902.txt",
+ "title": "The Cordoba gathering against voluntary martyrdom (Mansi, volume 14)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-14-lat_welter-facsimile1902--mansi-xiv-the-cordoba-conciliabulum"
+ ],
+ "work_lines": [
+  102256,
+  102319
+ ],
+ "in_brief": "A short Latin entry: a heading and a hostile editorial note on a gathering of bishops at Cordoba, dated 852, said to have forbidden voluntary martyrdom at the Arab king's prompting. The entry reports the decree only in summary, and Eulogius's own account of it differs.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The entry is a heading and an editorial footnote narrating the gathering; its decree is reported in summary inside that narrative.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102256,
+     "words": "CONCILIABULUM CORDUBENSE"
+    },
+    {
+     "line": 102265,
+     "words": "Gens perfida Saracenorum"
+    },
+    {
+     "line": 102304,
+     "words": "Impium fynodale decretum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The note cites Eulogius, a scholiast on Eulogius and Cardinal Baronius, so it was written long after the events, not by the bishops who met.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 102274,
+     "words": "quos nominatim recenfet Eulogius"
+    },
+    {
+     "line": 102318,
+     "words": "quem iluftriflimus car."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The heading dates the gathering to 852, under Pope Leo and the emperor Lothar; the note says a scholiast on Eulogius places it in this period, followed by Baronius under 851.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 102261,
+     "words": "anno Domini DCCCLII"
+    },
+    {
+     "line": 102316,
+     "words": "notte extingueretur. Hoc tempore"
+    },
+    {
+     "line": 102319,
+     "words": "dinalis Baronius anno 851"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The heading and the narrative set the events at Cordoba in Spain, the seat of the Arab ruler.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102269,
+     "words": "anno Domini 840. Cordube in"
+    },
+    {
+     "line": 102270,
+     "words": "pania ubi fedem regni fui habebant"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "According to the note, some of the Christians he had imprisoned and spared advised the Arab king to call all the bishops of his realm to a council, whose decrees would forbid martyrdom.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 102275,
+     "words": "in carcerem detrufit"
+    },
+    {
+     "line": 102277,
+     "words": "Cumque ex his nonnulli"
+    },
+    {
+     "line": 102279,
+     "words": "concilium omnium epifcoporum regni fui"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The note is hostile to the gathering: it calls it a conciliabulum and an assembly of the ill-disposed, and calls its decree impious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102256,
+     "words": "CONCILIABULUM CORDUBENSE"
+    },
+    {
+     "line": 102317,
+     "words": "hunc malignorum conventum"
+    },
+    {
+     "line": 102304,
+     "words": "Impium fynodale decretum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The note draws on Eulogius, whose Memoriale sanctorum it says refuted the decree. For the date it cites a scholiast on Eulogius, and adds that Baronius follows him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102305,
+     "words": "do&ifimo fuo"
+    },
+    {
+     "line": 102306,
+     "words": "Memoriale fanéoram infcripfit"
+    },
+    {
+     "line": 102318,
+     "words": "in Evlogium {choliaftes"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The entry is in Latin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 102256,
+     "words": "CONCILIABULUM CORDUBENSE"
+    },
+    {
+     "line": 102261,
+     "words": "Cultufque fangtorum martyrum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "It stands in volume 14 of Mansi's collection, in Welter's facsimile dated 1902.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154,
+     "words": "H. WELTER, Enrreur"
+    },
+    {
+     "line": 102256,
+     "words": "CONCILIABULUM CORDUBENSE"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The scan mixes the note's two columns: a line near its start belongs to the right column and follows the word 'Pfeudo-' at the foot of the left.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 102265,
+     "words": "habito conventu fatani-"
+    },
+    {
+     "line": 102292,
+     "words": "infidelibus conjunxerunt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The note says Eulogius lists by name the bishops and others who were imprisoned for detesting the sect of Muhammad.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102272,
+     "words": "quente Cordubenfem epifcopum"
+    },
+    {
+     "line": 102274,
+     "words": "quos nominatim recenfet Eulogius"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Eulogius's own account differs. He says the decree barred future martyrdom but did not attack those already dead, and was worded allegorically so that only the discerning would notice. He still thought this pretence blameworthy.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852.txt",
+     "line": 64126,
+     "words": "inhibitum esse martyrium"
+    },
+    {
+     "file": "eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852.txt",
+     "line": 64129,
+     "words": "eademque scheda minime decedentium"
+    },
+    {
+     "file": "eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852.txt",
+     "line": 64132,
+     "words": "nisi a prudentibus"
+    },
+    {
+     "file": "eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852.txt",
+     "line": 64133,
+     "words": "tamen (4) inculpabile illud"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the whole entry, lines 102256-102319"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "the whole entry, lines 102256-102319, for the name of the note's writer"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Persecution and the king's summons, as the note tells it",
+   "ref": "Conciliabulum of Cordoba, note, first part",
+   "lines": [
+    102256,
+    102292
+   ],
+   "anchor": {
+    "line": 102277,
+    "words": "Cumque ex his nonnulli"
+   },
+   "speaker": "The unsigned editorial note",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "It reports martyrdoms from 840, imprisonment of the bishop of Cordoba and clergy, the king's summoned council, volunteer martyrs, and Christians fleeing, hiding or joining the unbelievers.",
+   "limit": "A later, hostile retelling that depends on Eulogius, not a contemporary record of the council; the scan is uncorrected."
+  },
+  {
+   "id": "p2",
+   "label": "The reported decree against voluntary martyrdom",
+   "ref": "Conciliabulum of Cordoba, note, second part",
+   "lines": [
+    102292,
+    102319
+   ],
+   "anchor": {
+    "line": 102298,
+    "words": "martyrum fuftulerunt, dicentes"
+   },
+   "speaker": "The unsigned note, reporting the bishops' reasons",
+   "questions": [
+    "C9.S2",
+    "C13.S5"
+   ],
+   "establishes": "The bishops are said to have ended the martyrs' cult and denied volunteers the name, chiefly for lack of miracles and incorrupt bodies. Eulogius's refutation and a story of the king's death follow.",
+   "limit": "The bishops' reasons come only through a hostile note, and Eulogius describes the decree differently. The king's death is told as God's vengeance, which is the note's interpretation.",
+   "read_with": "p1; Eulogius, Memoriale sanctorum, Book II, chs. 15-16, in the held Migne volume 115"
+  }
+ ]
+}

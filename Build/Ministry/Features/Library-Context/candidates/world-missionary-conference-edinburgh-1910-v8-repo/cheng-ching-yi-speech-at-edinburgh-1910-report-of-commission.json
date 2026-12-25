@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The report gives the speech to Mr. Chang Ching-Yi of the London Missionary Society, China. Another volume spells him Cheng Ching-Yi and lists him among that society's official delegates.",
+   "statement": "The report gives the speech to Mr. Chang Ching-Yi of the London Missionary Society, China. The conference minutes list this speaker as Mr. Cheng Ching-yi, of that society and the Chinese Church.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -25,13 +25,8 @@
     },
     {
      "file": "world-missionary-conference_edinburgh-1910-v9-history-and-records_1910.txt",
-     "line": 2399,
-     "words": "22.    LONDON   MISSIONARY  SOCIETY."
-    },
-    {
-     "file": "world-missionary-conference_edinburgh-1910-v9-history-and-records_1910.txt",
-     "line": 2414,
-     "words": "Mr.  Cheng  Ching-Yi."
+     "line": 6062,
+     "words": "Mr.  Cheng  Ching-yi,  London  Missionary  Society,  Chinese  Church."
     }
    ]
   },
@@ -45,6 +40,10 @@
     {
      "line": 10076,
      "words": "At  the  Meeting  of  the  Conference,"
+    },
+    {
+     "line": 30,
+     "words": "the  Conference  on  21st  June"
     }
    ]
   },
@@ -233,6 +232,37 @@
      "words": "but  I \nfeel  it  my  duty  to  present  before  you  the  mind"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He hopes to see, in the near future, \"a united Christian Church without any denominational distinctions\", and says denominationalism has never interested the Chinese mind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10590,
+     "words": "Speaking  plainly  we  hope  to  see,"
+    },
+    {
+     "line": 10609,
+     "words": "denominationalism  has  never  interested  the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Cheng also spoke in the conference's discussion of its second Commission's report, on the church in the mission field; there his subject was the independence of the Chinese Church.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "world-missionary-conference_edinburgh-1910-v2-report-of-commission-2_1910.txt",
+     "line": 17603,
+     "words": "The  problem  in  China  is  the  independence  of  the  Chinese  Church."
+    }
+   ]
   }
  ],
  "gaps": [
@@ -277,7 +307,7 @@
    },
    "speaker": "Mr. Cheng, London Missionary Society, China",
    "questions": [],
-   "establishes": "He argues union is needed, possible, desirable and timely, admits he does not know if it would last, and asks that Chinese pastors and leaders be consulted.",
+   "establishes": "He argues union is needed, possible, desirable and timely, and expects any difficulties to come from Western friends. He does not know if it would last, and asks that Chinese leaders be consulted.",
    "limit": "His own answers, given briefly. Statements about \"the Chinese mind\" are his judgement, not a survey."
   }
  ]

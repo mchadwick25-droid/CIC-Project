@@ -1,0 +1,369 @@
+{
+ "schema_version": 1,
+ "work_key": "pachymeres-de-michaele-et-andronico-palaeologis-v1/george-pachymeres-history-books-i-vi-michael-viii-greek-and",
+ "file": "pachymeres_de-michaele-et-andronico-palaeologis-v1-grc-lat_bekker1835.txt",
+ "title": "George Pachymeres, History, books I-VI on Michael VIII (Greek and Latin)",
+ "row_ids": [
+  "pachymeres_de-michaele-et-andronico-palaeologis-v1-grc-lat_bekker1835--george-pachymeres-history-books-i-vi-michael-viii-greek-and"
+ ],
+ "work_lines": [
+  568,
+  31236
+ ],
+ "in_brief": "George Pachymeres, a Byzantine cleric, tells the history of Michael VIII in six books of Greek, printed with a Latin version. He claims largely first-hand knowledge. His account of the union with Rome shows imperial pressure, clergy argument and a split church.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The opening calls the writer George, born and raised in Nicaea, who came to Constantinople at nineteen, joined the clergy, rose to protekdikos and was also honoured as dikaiophylax in the palace.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1109,
+     "words": "Γ εώργιος Κωνσταντινουπολίτης μὲν τὸ ἀνέκαϑεν"
+    },
+    {
+     "line": 1111,
+     "words": "ὅτε ϑεοῦ νεύματι ὑπὸ Ῥωμαίων ἐγένετο"
+    },
+    {
+     "line": 1114,
+     "words": "χαὶ ἕως καὶ ἐς πρωτεχδίχου"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The author says he mostly saw the events himself or learned them carefully from first witnesses, with many others confirming them, and did not rely on hearsay alone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1116,
+     "words": "οὐ λόγους λαβὼν ἄνωθεν ἀμαρτύρους"
+    },
+    {
+     "line": 1137,
+     "words": "ἀλλ᾽ αὐτόπτης"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "He says he writes so that time, which hides many things, will not wear these events away, and calls truth the soul of history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1139,
+     "words": "ὡς ἂν μὴ ὃ ξύμπας χρόνος"
+    },
+    {
+     "line": 1146,
+     "words": "ψυχὴ ἥ ἀλήϑεια"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Telling of the church's split over the union with Rome, he says his aim is to narrate and not to accuse, and that readers may judge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23547,
+     "words": "ἀλλ᾽ ἱστορεῖν προεϑέμεϑα"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Possinus, the Latin translator, warns that Pachymeres often favours the Greek schism and plays down the Latin side, though Possinus still values him as an eyewitness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 343,
+     "words": "nam δῆς historiam non raro Graecorum schismati favere"
+    },
+    {
+     "line": 366,
+     "words": "idque ab oculato teste"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "This is a history in numbered chapters with summaries. The volume holds the first six books, on Michael VIII before and during his rule.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 400,
+     "words": "prior tomus in LIbros trihutus sex"
+    },
+    {
+     "line": 568,
+     "words": "ΤῊΣ ΠΡΩΤῊΣ ΒΙΒΛΟΥ͂. 1. προοίμιον"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The history is in Greek. Possinus's preface speaks of turning its obscure Greek into Latin for readers who cannot manage the original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 479,
+     "words": "nam Graece quidem docti"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is Bekker's 1835 Bonn edition, first volume, with the Greek text and Possinus's Latin version below it, followed by Possinus's glossary and observations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "recognovit Immanuel Bekkerus; volumen prius"
+    },
+    {
+     "line": 31249,
+     "words": "OBSERVATIONUVUM"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Possinus says his Latin does not follow the Greek closely and sometimes spills into paraphrase. Check any important point against the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 472,
+     "words": "Iterpretationis non anxie addictae"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Possinus says he based the text on a Barberini manuscript, consulted a Vatican copy and Allatius's copy, and filled gaps from a copy in Paris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 437,
+     "words": "tendoque fundum habui Barberinum codicem"
+    },
+    {
+     "line": 441,
+     "words": "duos consulei alios in"
+    },
+    {
+     "line": 461,
+     "words": "recurri ergo δ exemplar asſgerratum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The text names Urban as pope when a letter of apology was drawn up for Rome. Possinus holds that it was Nicholas III, a slip found in all the copies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27092,
+     "words": "Οὐρβανὸς δὲ τότε ἦν"
+    },
+    {
+     "line": 39698,
+     "words": "tune Urbanus. demonstrabimus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "This scan is rough, especially in the Latin, and it prints page 402 twice, so some lines of Book V appear two times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23542,
+     "words": "402 ᾿ GEORGI PACAVMERIS"
+    },
+    {
+     "line": 23656,
+     "words": "402 GEORGI ΡΑΓΒΥΜΈΕΒΙΒ"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "Book I, ch. 1, lines 1105-1215; Possinus's dedication and preface, lines 182-540"
+  },
+  {
+   "field": "audience",
+   "looked_in": "Book I, ch. 1, lines 1105-1215; Possinus's preface, lines 290-540"
+  },
+  {
+   "field": "place",
+   "looked_in": "Book I, ch. 1, lines 1105-1215"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface: who the author is and how he knows",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    1105,
+    1184
+   ],
+   "anchor": {
+    "line": 1137,
+    "words": "ἀλλ᾽ αὐτόπτης"
+   },
+   "speaker": "Pachymeres, in his own voice",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The author introduces himself, claims mostly first-hand or carefully checked knowledge, and says silence is better than telling things other than as they happened.",
+   "limit": "These are the writer's own claims about his method, made at the start. They do not prove that each later report is accurate."
+  },
+  {
+   "id": "p2",
+   "label": "Pope Gregory's approach and why the emperor wanted peace",
+   "ref": "Book V, ch. 11",
+   "lines": [
+    21669,
+    21762
+   ],
+   "anchor": {
+    "line": 21721,
+    "words": "δειλίαν τὴν πρὸς τὸν Κάρουλον"
+   },
+   "speaker": "Pachymeres narrating, with Gregory's message reported",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Gregory, newly called to be pope, sends word wishing for church peace. The author says the emperor sought it out of fear of Charles, while Gregory's side sought the union for its own good.",
+   "limit": "The motives are the historian's judgement of the two sides, not a statement by the emperor or the pope."
+  },
+  {
+   "id": "p3",
+   "label": "John Bekkos changes his mind",
+   "ref": "Book V, ch. 16",
+   "lines": [
+    22485,
+    22548
+   ],
+   "anchor": {
+    "line": 22541,
+    "words": "ὑπεκλίνετο πρὸς εἰρήνην"
+   },
+   "speaker": "Pachymeres reporting Bekkos's reading",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "After reading Cyril, Maximus and Athanasius, Bekkos concludes that the Spirit's coming through the Son can reconcile the two sides, and yields to peace to satisfy his conscience.",
+   "limit": "This is the historian's account of one churchman's reasoning. The patristic quotations are as he gives them.",
+   "read_with": "Book V, ch. 12-15"
+  },
+  {
+   "id": "p4",
+   "label": "The emperor's three points and the clergy's answers",
+   "ref": "Book V, ch. 18",
+   "lines": [
+    22667,
+    22893
+   ],
+   "anchor": {
+    "line": 22840,
+    "words": "ἀπέλεγε καὶ τὰ τρία"
+   },
+   "speaker": "Pachymeres reporting the emperor and several clergy",
+   "questions": [
+    "C6.S2",
+    "C6.S7"
+   ],
+   "establishes": "The emperor argues that papal primacy, appeal to Rome and naming the pope cost little and avert war. Clergy answer in different ways, one rejecting all three.",
+   "limit": "Speeches as the historian reports them. The emperor's case is pressure from a ruler, and the replies are not one agreed clergy position."
+  },
+  {
+   "id": "p5",
+   "label": "Signatures, searches and exile",
+   "ref": "Book V, ch. 19",
+   "lines": [
+    22894,
+    22968
+   ],
+   "anchor": {
+    "line": 22953,
+    "words": "τοὺς ἰδίους οἰκέαν ἑκάστου κατεψηλάφω"
+   },
+   "speaker": "Pachymeres narrating",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "The emperor has clergy sign a statement of loyalty, then examines their houses, brings some to trial for treason and exiles others to islands and towns; some give way and return.",
+   "limit": "One historian's account of pressure on the clergy of Constantinople during the union talks. It gives no count of those punished."
+  },
+  {
+   "id": "p6",
+   "label": "The pope is named in the liturgy, and the church splits",
+   "ref": "Book V, ch. 22-23",
+   "lines": [
+    23380,
+    23548
+   ],
+   "anchor": {
+    "line": 23402,
+    "words": "ἤρετο δὲ μεῖζον τὸ"
+   },
+   "speaker": "Pachymeres narrating",
+   "questions": [
+    "C15.S4"
+   ],
+   "establishes": "The patriarch Joseph is set aside, Gregory is named as pope at a liturgy read in Greek and Latin, and people refuse communion and even greetings with one another.",
+   "limit": "The historian's own account of Constantinople. He laments the split and blames some people for making it worse than it needed to be."
+  },
+  {
+   "id": "p7",
+   "label": "Papal envoys, chained relatives and the emperor's promise",
+   "ref": "Book VI, ch. 14-17",
+   "lines": [
+    26746,
+    27140
+   ],
+   "anchor": {
+    "line": 26978,
+    "words": "καϑειργμένους ἐδείχνυ προσγενεῖς"
+   },
+   "speaker": "Pachymeres narrating, with the emperor's speech",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "The emperor asks clergy to receive the envoys kindly, promising no change in the creed, then has envoys see his jailed, chained relatives. Signatures of nonexistent bishops are added to the reply.",
+   "limit": "The speech is as the historian reports it. The account of forged bishops' signatures is his claim; he says he does not know whether the patriarch approved."
+  }
+ ]
+}

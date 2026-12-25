@@ -1,0 +1,287 @@
+{
+ "schema_version": 1,
+ "work_key": "annales-cambriae-rolls-series-20-lat-williams-ab-i/annales-cambriae-to-954-latin",
+ "file": "annales-cambriae-rolls-series-20-lat_williams-ab-ithel1860.txt",
+ "title": "The Welsh Annals (Annales Cambriae), to 954",
+ "row_ids": [
+  "annales-cambriae-rolls-series-20-lat_williams-ab-ithel1860--annales-cambriae",
+  "annales-cambriae-rolls-series-20-lat_williams-ab-ithel1860--annales-cambriae--voice"
+ ],
+ "work_lines": [
+  2339,
+  3961
+ ],
+ "in_brief": "Brief Latin annals of British, Irish and English events, year by year, in an edition of 1860 that dates the oldest copy to the tenth or eleventh century. Its A.D. years are the editor's reckoning, and entries on early centuries were set down long afterwards.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A Latin chronicle set out year by year. Many years are only marked Annus, and the editor calls the entries few, especially at the beginning.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2344,
+     "words": "444. I. Annus — iii. Annus."
+    },
+    {
+     "line": 938,
+     "words": "The entries of events are but fe w"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The compiler is not named. The 1860 editor suggests he worked under Owain, son of Howel the Good, perhaps as a bard and churchman, but says the evidence cannot fix a name.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 564,
+     "words": "posing the chronicle in question to have been"
+    },
+    {
+     "line": 584,
+     "words": "genealogist was Owain's own bard,"
+    },
+    {
+     "line": 658,
+     "words": "also an ecclesiastic, for"
+    },
+    {
+     "line": 851,
+     "words": "mean to fix the compihition of"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor dates the oldest copy to the late tenth or early eleventh century. Its last year is what he reckons as A.D. 954.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 380,
+     "words": "3,859, on venum, in octavo, of tlie iatter part of"
+    },
+    {
+     "line": 833,
+     "words": "last date in the clironicle is equivalent to A.D."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The A.D. numbers are the editor's. He assumed that the first year of the oldest copy was 444 and numbered the others from there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1657,
+     "words": "mon era, the date 444, as already stated,"
+    },
+    {
+     "line": 1658,
+     "words": "assumed as concurrent with its first"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The editor thinks it was very probably written in South Wales, since it notices events there more fully than those in the north.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "bility written in South Wales, for it notices"
+    },
+    {
+     "line": 675,
+     "words": "nected with that part of the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The oldest copy, Harleian 3859, stands inside a manuscript of Nennius, without title, and is followed at once by the family tree of Owain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 379,
+     "words": "A. is a manuscript in tlie Harleian Collection,"
+    },
+    {
+     "line": 382,
+     "words": "witliout title or introduction in the body of"
+    },
+    {
+     "line": 383,
+     "words": "script of Nennius. It is follo^ved immediately by"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The editor concludes the compiler used an Irish chronicle, also used by Tigernach and the Annals of Ulster, because Irish and Scottish notices are unusually many, especially early on.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 859,
+     "words": "Whoever the compiler was, he appears"
+    },
+    {
+     "line": 861,
+     "words": "chronicle, which was also used by Tigernach, and"
+    },
+    {
+     "line": 863,
+     "words": "Irisli and Scottish events are, especially in the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This Rolls Series edition of 1860 follows the oldest copy, collated with two later ones, and prints some of their extra matter in brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1628,
+     "words": "been adopted as the basis, as far as"
+    },
+    {
+     "line": 1636,
+     "words": "C. Such additional matter as was afforded by"
+    },
+    {
+     "line": 1638,
+     "words": "inserted throughout in brackets,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The entries are in Latin, with Welsh words such as gueith for a battle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2402,
+     "words": "537. xciii. Annus. ^ Gueitb Camlann, in qua"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "It records events from a British side: at Badon it says the Britons were victors, and it names Saxons as killers or enemies in other entries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2397,
+     "words": "suos/ -^et Britones victores fuerunt.'"
+    },
+    {
+     "line": 3560,
+     "words": "riat, a Saxonibus' ^jugulatur."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Entries for the fifth and sixth centuries stand in a copy made centuries later. This edition cannot show what earlier records lie behind each one.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2394,
+     "words": "51G. LXXIL Annus. Bellum Badonis, in"
+    },
+    {
+     "line": 380,
+     "words": "3,859, on venum, in octavo, of tlie iatter part of"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "editor's preface, lines 316-1680, and the opening of the annals, lines 2339-2420, for an intended reader"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "editor's preface, lines 316-1680, where he discusses publicity for Owain's descent but states no occasion for the annals in the text"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Easter change, Badon, Camlann and the great plague",
+   "ref": "Years 453 to 547",
+   "lines": [
+    2344,
+    2413
+   ],
+   "anchor": {
+    "line": 2348,
+    "words": "453. IX. Annus. ^Pasca commutatur' super"
+   },
+   "speaker": "The annalist, with bracketed additions from later copies",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Brief notices give the Easter change under Pope Leo, Brigid, Patrick, Arthur at Badon and Camlann, and a great death in which Maelgwn of Gwynedd dies.",
+   "limit": "Written down long afterwards; the years are the editor's reckoning, and bracketed words come from later copies."
+  },
+  {
+   "id": "p2",
+   "label": "Caer Legion, Edwin's baptism and other notices",
+   "ref": "Years 601 to 627",
+   "lines": [
+    2564,
+    2600
+   ],
+   "anchor": {
+    "line": 2592,
+    "words": "626. CLXXXIL Amius. ^^ Etguin baptizatus"
+   },
+   "speaker": "The annalist",
+   "questions": [],
+   "establishes": "Entries include a church council at the City of the Legion, the battle of Caer Legion with Selim's death, and Edwin's baptism by Run son of Urbgen.",
+   "limit": "One-line notices with no explanation; some bracketed wording comes from later copies."
+  },
+  {
+   "id": "p3",
+   "label": "The Britons change Easter under Elbodug",
+   "ref": "Year 768",
+   "lines": [
+    2976,
+    2992
+   ],
+   "anchor": {
+    "line": 2984,
+    "words": "CCCXXiv. Annus. ^ Pasca"
+   },
+   "speaker": "The annalist",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "The entry says Easter was changed among the Britons, with Elbodug, called a man of God, making the correction.",
+   "limit": "One short notice; the year is the editor's reckoning, and the bracketed words about Sunday are not from the oldest copy."
+  }
+ ]
+}

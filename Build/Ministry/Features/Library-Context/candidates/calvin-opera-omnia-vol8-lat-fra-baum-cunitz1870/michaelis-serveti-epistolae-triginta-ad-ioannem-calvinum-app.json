@@ -10,7 +10,7 @@
   42458,
   47362
  ],
- "in_brief": "Servetus's thirty Latin letters to Calvin attack his teaching on the Trinity, the Son of God, justification and infant baptism, and end with sixty signs of Antichrist. They are printed here as an appendix to Calvin's defence against him. The scan text is damaged.",
+ "in_brief": "Servetus's thirty Latin letters to Calvin dispute his teaching on the Trinity, the Son of God, justification and infant baptism, and end with sixty signs of Antichrist. They are printed here as an appendix to Calvin's defence against him. When they were written, and how far they match letters really sent, is unsettled.",
  "claims": [
   {
    "id": "c1",
@@ -62,9 +62,9 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "The editors think Calvin probably learned of them not as separate posted letters but with Servetus's whole volume, while allowing that the two may have corresponded earlier.",
+   "statement": "The editors think Calvin met these letters inside Servetus's whole volume, not as separate posted letters. They allow that the two corresponded earlier, and that Servetus may have reworked quick drafts into these.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1535,
@@ -73,13 +73,17 @@
     {
      "line": 1540,
      "words": "antea iam inter utrumque oommercium"
+    },
+    {
+     "line": 1543,
+     "words": "fortasse Seryetus ex suis taUbus"
     }
    ]
   },
   {
    "id": "c5",
    "field": "genre",
-   "statement": "Thirty numbered theological letters disputing Calvin's teaching, followed by a list of sixty signs that the reign of Antichrist is present.",
+   "statement": "Thirty numbered theological letters disputing Calvin on the Son of God, the Trinity, justification and infant baptism, among other matters, then a list of sixty signs that Antichrist now reigns.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -90,6 +94,10 @@
     {
      "line": 46997,
      "words": "SIGNA SEXAGINTA BEGNI ANTICKRISTI"
+    },
+    {
+     "line": 44620,
+     "words": "Paedobaptismum aliis rationibus defendis"
     }
    ]
   },
@@ -186,6 +194,63 @@
      "words": "v read as y"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Trial papers in this volume point to letters really sent. Examined at Vienne, Servetus said he and Calvin had exchanged letters, and that he had written nothing to him for about ten years.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 55927,
+     "words": "nous envoyasmes des Epistres"
+    },
+    {
+     "line": 55950,
+     "words": "a bien dix ans ou enyiron"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "In prison at Geneva in September 1553, Servetus asked that Calvin be questioned about sending more than twenty of his Latin letters to Lyon, to have him accused and convicted.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53039,
+     "words": "enyoya derechef par le mesme Tria"
+    },
+    {
+     "line": 53040,
+     "words": "yingt epistres en latin"
+    },
+    {
+     "line": 53011,
+     "words": "le 22 de sep"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "They were printed in Servetus's Christianismi Restitutio, which Rilliet's history says appeared about the start of 1553. The held 1790 reprint of that book also has them.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "rilliet_calvin-and-servetus_tweedie1846.txt",
+     "line": 2922,
+     "words": "The  book  appeared  about  the"
+    },
+    {
+     "file": "servetus_christianismi-restitutio-lat_murr1790.txt",
+     "line": 27466,
+     "words": "TRIGINTA AD IOAN"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -265,7 +330,7 @@
     "C4.S5"
    ],
    "establishes": "He argues that baptism is new birth received by faith and repentance, so infants should not be baptised, and offers a prayer for them with laying on of hands.",
-   "limit": "Servetus's own position against Calvin's defence of infant baptism, not the practice of any church he reports."
+   "limit": "Servetus's own position. Calvin's arguments for infant baptism appear only as Servetus reports them in order to answer them."
   },
   {
    "id": "p5",
@@ -281,10 +346,12 @@
    },
    "speaker": "Michael Servetus, writing to Calvin",
    "questions": [
-    "C9.S4"
+    "C9.S4",
+    "C6.S5"
    ],
-   "establishes": "He holds that a Christian may rule and bear the sword, but that judges should prefer correction, such as exile, where there is hope of amendment.",
-   "limit": "He allows death for some obstinate wickedness. One writer's view; scan text, to be checked against the page."
+   "establishes": "He holds that a Christian may rule and bear the sword, but that judges should prefer correction, such as exile, where amendment is hoped for. He says schisms and heresies were first punished so.",
+   "limit": "He allows death for some obstinate wickedness. One writer's view; scan text, to be checked against the page.",
+   "read_with": "Calvin's Defence in the same file, lines 29661-29720, where he quotes and answers this letter"
   },
   {
    "id": "p6",

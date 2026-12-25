@@ -1,0 +1,354 @@
+{
+ "schema_version": 1,
+ "work_key": "innocent-iv-bulla-depositionis-in-mgh-constitution/innocent-iv-bull-deposing-frederick-ii-at-lyon-1245-and-the",
+ "file": "innocent-iv_bulla-depositionis-in-mgh-constitutiones-2-lat_weiland1896.txt",
+ "title": "Innocent IV's sentence deposing Frederick II at Lyon (1245), with an account of the council",
+ "row_ids": [
+  "innocent-iv_bulla-depositionis-in-mgh-constitutiones-2-lat_weiland1896--innocent-iv-bull-deposing-frederick-ii-at-lyon-1245-and-the"
+ ],
+ "work_lines": [
+  40588,
+  41171
+ ],
+ "in_brief": "Two Latin records of the 1245 Council of Lyon. In the first, Pope Innocent IV sets out his charges against Emperor Frederick II and deposes him. The second narrates the sessions, with the replies of the emperor's judge. Both give the papal side; the editor reports the account was made in the pope's chancery.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The sentence speaks in the name of Pope Innocent IV, who calls himself bishop and servant of the servants of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40598,
+     "words": "Innocentius episcopus servus servorum Dei"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1896 editor reports that Tangl showed the account of the council was made in the apostolic chancery, its last sentence perhaps added by the vice-chancellor.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 40902,
+     "words": "Qui comprobavit, eam in cancellaria apostolica"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The sentence is dated at Lyon, sixteen days before the Kalends of August, in Innocent's third year; the editor's heading gives 17 July.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40876,
+     "words": "Dat. Lugduni, XYI. Kal. Augusti"
+    },
+    {
+     "line": 40588,
+     "words": "400. BULLA DEPOSITIONIS. Iui. 17."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The sentence is addressed with the holy council then present in view, for a lasting record.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40598,
+     "words": "sacro presente concilio ad rei"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Innocent says long and dreadful wars had troubled Christian provinces, he had sought peace with Frederick, and Frederick scorned his warnings and failed to keep an oath sworn through proxies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40606,
+     "words": "cum dira guerrarum commotio nonnullas"
+    },
+    {
+     "line": 40653,
+     "words": "idem tamen Pharaonis imitatus duritiam"
+    },
+    {
+     "line": 40662,
+     "words": "postmodum tamen quod"
+    },
+    {
+     "line": 40663,
+     "words": "iuraverat non implevit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a judicial sentence: the pope declares Frederick cast out by God, deprives him of honour and dignity, and frees his sworn subjects from their oaths.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40867,
+     "words": "denuntiamus ac nichilominus sententiando privamus"
+    },
+    {
+     "line": 40868,
+     "words": "a iuramento huiusmodi perpetuo absolventes"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The sentence states the pope's case against Frederick under four main charges: repeated perjury, breaking a peace, sacrilege in seizing cardinals and clergy, and suspicion of heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40669,
+     "words": "quatuor gravissima"
+    },
+    {
+     "line": 40670,
+     "words": "Deieravit enim multotiens"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Some charges are marked in the sentence itself as report, with phrases such as 'as it is said' or 'as is asserted'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40835,
+     "words": "fecit per regnum Sicilie cum laudibus"
+    },
+    {
+     "line": 40840,
+     "words": "sicut pro certo asseritur"
+    },
+    {
+     "line": 40794,
+     "words": "set ut asseritur coguntur subire duella"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Both records are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40599,
+     "words": "Ad apostolice dignitatis apicem licet indigni"
+    },
+    {
+     "line": 40910,
+     "words": "Domini millesimo CCXLY. cum dominus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Weiland's edition reprints the sentence, already edited by Rodenberg, because the original had now been obtained from the Vatican archive; its seal is lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40592,
+     "words": "exemplar autographon nacti sumus"
+    },
+    {
+     "line": 40594,
+     "words": "bulla deperiit, foraminibus relictis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor prints the account from three manuscripts and two earlier editions; only the first manuscript has the closing remarks on the bishops' agreement and their seals.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40892,
+     "words": "Adhibuimus I ) codicem collegii Hispanici"
+    },
+    {
+     "line": 40903,
+     "words": "sententiam ultimam, quae nonnisi in codice 1 obvia est"
+    },
+    {
+     "line": 41186,
+     "words": "hic finiuntur 2"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Printed just before is an appeal by Thaddeus of Suessa, the emperor's judge and proctor, declaring any sentence from this council void.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40579,
+     "words": "ego Thadeus de Suessa"
+    },
+    {
+     "line": 40580,
+     "words": "dico nullam fore sententiam contra"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The editor reports scholars' finding that no bull summoning Frederick ever existed and that he was summoned only by Innocent's sermon of 27 December 1244.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 40543,
+     "words": "talem bullam nunquam exstitisse"
+    },
+    {
+     "line": 40544,
+     "words": "imperatorem potius per solum sermonem"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The pope's account of his peace offers to Frederick",
+   "ref": "No. 400, sections 1-3",
+   "lines": [
+    40598,
+    40668
+   ],
+   "anchor": {
+    "line": 40632,
+    "words": "quod nos et fratres nostri"
+   },
+   "speaker": "Pope Innocent IV",
+   "questions": [],
+   "establishes": "Innocent says he offered to treat for peace, to correct any wrong the church had done, and to submit disputes to kings, prelates and princes, and that Frederick did not comply.",
+   "limit": "One party's account inside its own sentence; it is not Frederick's account of the talks."
+  },
+  {
+   "id": "p2",
+   "label": "The case for suspecting Frederick of heresy",
+   "ref": "No. 400, section 8",
+   "lines": [
+    40808,
+    40851
+   ],
+   "anchor": {
+    "line": 40808,
+    "words": "Merito insuper contra cum de heretica"
+   },
+   "speaker": "Pope Innocent IV",
+   "questions": [
+    "C6.S5",
+    "C11.S4"
+   ],
+   "establishes": "The pope offers as grounds for suspicion Frederick's contempt of excommunication, friendship with Saracens and adoption of their customs, marriage alliances, and lack of pious works.",
+   "limit": "A hostile charge sheet arguing suspicion of heresy. It shows what counted against him for this pope, not what Frederick believed or did."
+  },
+  {
+   "id": "p3",
+   "label": "The sentence of deposition",
+   "ref": "No. 400, section 10",
+   "lines": [
+    40860,
+    40876
+   ],
+   "anchor": {
+    "line": 40861,
+    "words": "cum fratribus nostris et sacro concilio"
+   },
+   "speaker": "Pope Innocent IV",
+   "questions": [
+    "C6.S2",
+    "C9.S6"
+   ],
+   "establishes": "Citing the power to bind given to Peter, Innocent deprives Frederick, frees subjects from their oaths, excommunicates his helpers and tells the electors to choose a successor.",
+   "limit": "The pope's own claim of authority over an emperor, in one act of 1245. It does not show how far others accepted it."
+  },
+  {
+   "id": "p4",
+   "label": "The pope's sermon on five sorrows at the first session",
+   "ref": "No. 401, sections 2-3",
+   "lines": [
+    40963,
+    40984
+   ],
+   "anchor": {
+    "line": 40963,
+    "words": "Quibus peractis incepit predicare"
+   },
+   "speaker": "The chancery account, reporting Innocent's sermon",
+   "questions": [],
+   "establishes": "Innocent names five griefs: faults of prelates and their people, the Saracens, the Greek schism, the Tartars, and persecution by Frederick.",
+   "limit": "A summary of a sermon in an account the editor reports was made in the pope's chancery; not the sermon's own text."
+  },
+  {
+   "id": "p5",
+   "label": "The emperor's judge answers, and others speak against him",
+   "ref": "No. 401, sections 4-6",
+   "lines": [
+    41057,
+    41096
+   ],
+   "anchor": {
+    "line": 41057,
+    "words": "Quibus dictis4 iudex Thadeus"
+   },
+   "speaker": "The chancery account, reporting Thaddeus, a bishop, a Spanish archbishop and the pope",
+   "questions": [],
+   "establishes": "Thaddeus answered the pope point by point and many liked his reply; a bishop attacked Frederick's life and aims; Thaddeus won a delay of the third session against many prelates' wishes.",
+   "limit": "Reported speech from the papal side. The opponents' charges about Frederick's aims are accusations, not his own words."
+  },
+  {
+   "id": "p6",
+   "label": "The appeal refused, the sentence read and the council ended",
+   "ref": "No. 401, sections 7-8",
+   "lines": [
+    41136,
+    41171
+   ],
+   "anchor": {
+    "line": 41152,
+    "words": "Tunc surrexit iudex Thadeuss percipiens"
+   },
+   "speaker": "The chancery account, reporting the pope and Thaddeus",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Thaddeus appealed to a future pope and general council; Innocent answered that this was a general council and rejected the appeal, then passed sentence.",
+   "limit": "The closing claim that all agreed, with about 150 seals, is in one manuscript only, perhaps added by the vice-chancellor."
+  }
+ ]
+}

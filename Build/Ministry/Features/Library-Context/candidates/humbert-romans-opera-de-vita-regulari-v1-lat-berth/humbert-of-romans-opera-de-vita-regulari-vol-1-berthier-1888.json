@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "humbert-romans-opera-de-vita-regulari-v1-lat-berth/humbert-of-romans-opera-de-vita-regulari-vol-1-berthier-1888",
+ "file": "humbert-romans_opera-de-vita-regulari-v1-lat_berthier1888.txt",
+ "title": "Humbert of Romans on the religious life, volume 1: the three vows and the Rule of Augustine (Berthier 1888)",
+ "row_ids": [
+  "humbert-romans_opera-de-vita-regulari-v1-lat_berthier1888--humbert-of-romans-opera-de-vita-regulari-vol-1-berthier-1888"
+ ],
+ "work_lines": [
+  1,
+  40959
+ ],
+ "in_brief": "Two Latin works by a head of the Dominican order: a letter to his friars on their vows and virtues, and a long commentary on the Rule of Augustine. They show how one leader wanted friars to live. The 1888 editor gives only tentative dates.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter on the vows opens in the name of Brother Humbert, Master and servant of the Order of Preachers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1587,
+     "words": "Humbcrtus, eiusdem Ordinis Magister et servus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The 1888 editor says Humbert joined the Preachers in 1224, became Master in 1254, resigned in 1263, a year garbled in the scan, and died in 1277.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 446,
+     "words": "Ordinem Praedicatorum anno aicoxxiv amplexus est"
+    },
+    {
+     "line": 758,
+     "words": "Anno siquidem mccliv in Capitulo Budae"
+    },
+    {
+     "line": 864,
+     "words": "Anno autem MCCLXOi, in Capitulo Londonensi, sponte"
+    },
+    {
+     "line": 872,
+     "words": "a. d. mcclxxvii, pridie idus Julii"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The letter greets all members of the Order of Preachers. The commentary's prologue sends the work to brethren to examine before it is published to the friars.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1586,
+     "words": "de Ordine Praedicatorum universis"
+    },
+    {
+     "line": 4295,
+     "words": "Quae redacta in scripto dilectioni vestrae"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Humbert says talk among the friars about Augustine's Rule made him fear some would hold it in less devotion, so he studied and wrote on it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4277,
+     "words": "de sermone qui exiit inter Fratres de regula"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The letter says the duty of his office moves him to keep impressing on the friars what good to do and what evil to avoid.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1593,
+     "words": "Inde est quod officii necessitate"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The 1888 editor could not find the letter's year. He infers it dates from early in Humbert's time as Master, during the defence against William of Saint-Amour.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1174,
+     "words": "Epistola de tribus volis a Beato nostro jam Ordinis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The editor holds the commentary followed Humbert's time as provincial of Tuscany, and judges it more likely written after he resigned as Master.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1184,
+     "words": "Expositio Rpgulae post provincialatum in Provincia"
+    },
+    {
+     "line": 1188,
+     "words": "Quinimo post ipsius a summo Ordinis regimine"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The volume holds a short letter on the three vows of religion with some virtues, and a chapter-by-chapter commentary on the Rule of Saint Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 354,
+     "words": "Epistola do tribus votis substantialibus religionis"
+    },
+    {
+     "line": 4258,
+     "words": "EXPOSITIO REGULAE B. AUGUSTINI"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Humbert writes as an insider. He argues that the religious state suits a preacher better than life in the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4506,
+     "words": "Certum est enim quod status religionis excelsior"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He praises Augustine's Rule as shaped on the life of the apostles, and argues from Scripture and earlier church writers such as Augustine, Gregory and Bernard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4386,
+     "words": "Beatus vero Augustinus suam formavit ad"
+    },
+    {
+     "line": 35978,
+     "words": "De secundo loquens, idem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4277,
+     "words": "de sermone qui exiit inter Fratres"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Berthier's edition (Rome, 1888) prints the commentary from manuscripts alone. He says earlier printings gave barely half of it, in a badly corrupted form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1336,
+     "words": "Expositionem Regulae cx solis codicibus retulimus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor reports many manuscripts of the letter. He used one in Paris, one in Basel and older printed editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1287,
+     "words": "Epistolae istius de iribus votis plurimi occurrunt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan. Margin headings and footnotes of manuscript variants run into the Latin, and letters are often misread. Check wording against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 1587,
+     "words": "Humbcrtus, eiusdem Ordinis Magister"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's preface, lines 435-1540; opening of the letter, lines 1554-1600; prologue of the commentary, lines 4258-4300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the first Christians held goods in common, and why that changed",
+   "ref": "Commentary on the Rule, ch. 1, questions on the early church",
+   "lines": [
+    7312,
+    7445
+   ],
+   "anchor": {
+    "line": 7329,
+    "words": "quaeritur hic circa primum, utrum illa communitas"
+   },
+   "speaker": "Humbert, answering questions he raises",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "Humbert holds that the Jerusalem sharing came from love, not vow, was found only among Jewish believers, and was later changed to keeping property as the church spread.",
+   "limit": "A thirteenth-century friar's reading of Acts, used to defend his order's common life. It is interpretation, not first-century evidence."
+  },
+  {
+   "id": "p2",
+   "label": "Giving up private property",
+   "ref": "Letter on the three vows, on property",
+   "lines": [
+    2136,
+    2300
+   ],
+   "anchor": {
+    "line": 2139,
+    "words": "ex primitivae Jicclesiae perfectione discere potentis"
+   },
+   "speaker": "Humbert to all his friars",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "Friars are to own nothing privately, after the early church, Christ and Dominic. Humbert lists ways some friars still cling to things.",
+   "limit": "A rule for vowed friars, not for all Christians. The faults listed are his complaints and warnings, not a measure of how common they were."
+  },
+  {
+   "id": "p3",
+   "label": "Why the church sings",
+   "ref": "Commentary on the Rule, on singing only what is written",
+   "lines": [
+    12576,
+    12675
+   ],
+   "anchor": {
+    "line": 12618,
+    "words": "Circa primum notandum est quod, licet haeretici"
+   },
+   "speaker": "Humbert, commenting on Augustine's Rule",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He limits singing to what is written and handed down, and defends sung worship against heretics by its effects: stirring the heart, lifting the mind, driving off sadness and the devil.",
+   "limit": "One Dominican master's defence of chant in the office. It does not describe how congregations of lay people sang."
+  },
+  {
+   "id": "p4",
+   "label": "Should friars study pagan philosophy?",
+   "ref": "Commentary on the Rule, ch. CXLIV, on philosophy",
+   "lines": [
+    27227,
+    27430
+   ],
+   "anchor": {
+    "line": 27227,
+    "words": "Sed quaeritur interdum de libris philosophicis"
+   },
+   "speaker": "Humbert, answering a question",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He allows philosophy according to each friar's ability, to defend faith and understand Scripture, and warns that the books mix good and bad.",
+   "limit": "Advice for friars in one order. The story of a friar beating a philosopher in debate is told to make his point."
+  },
+  {
+   "id": "p5",
+   "label": "Against superiors who live more comfortably than their brothers",
+   "ref": "Commentary on the Rule, on superiors who live delicately",
+   "lines": [
+    35940,
+    36101
+   ],
+   "anchor": {
+    "line": 35978,
+    "words": "De secundo loquens, idem"
+   },
+   "speaker": "Humbert, quoting Bernard and adding his own rebuke",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He calls it gravely wrong for superiors to eat, drink and lodge better than those under them, and names them shepherds who feed only themselves.",
+   "limit": "A leader's reproof within religious houses. It shows the fault was a concern to him, not how widespread it was."
+  },
+  {
+   "id": "p6",
+   "label": "The duty to care for sick brothers",
+   "ref": "Commentary on the Rule, ch. CXXXVI",
+   "lines": [
+    25805,
+    25976
+   ],
+   "anchor": {
+    "line": 25805,
+    "words": "ad habendum curam magnam de infirmis"
+   },
+   "speaker": "Humbert, to friars and especially superiors",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "He gives reasons to care for the sick: mercy, the example of Christ and Paul, and the superior's role as shepherd, doctor and mother.",
+   "limit": "It concerns sick members of a religious house, not the sick in general. It states a duty and rebukes harsh superiors."
+  }
+ ]
+}

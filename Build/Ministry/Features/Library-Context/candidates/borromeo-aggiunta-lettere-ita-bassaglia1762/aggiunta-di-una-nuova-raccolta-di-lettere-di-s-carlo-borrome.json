@@ -10,7 +10,7 @@
   11,
   1180
  ],
- "in_brief": "A short Italian supplement printed at Venice in 1762. It holds letters by Carlo Borromeo and letters to him from Cesare Speciano in Rome, chiefly about disputes with the Jesuits. The printer's note and footnotes take Borromeo's side, so read it as a pointed selection.",
+ "in_brief": "A short Italian supplement printed at Venice in 1762. It holds letters by Carlo Borromeo and letters to him from Cesare Speciano in Rome, largely about disputes with the Jesuits. The printer's note takes Borromeo's side, and the printed footnotes argue against the Jesuits.",
  "claims": [
   {
    "id": "c1",
@@ -265,6 +265,27 @@
      "words": "ftantihus &e. Datum Roma i8. Julii 1570."
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "A long footnote tells how Acquaviva, as General, scattered Jesuits who opposed his changes. The note writer gives it as a story heard from the former Jesuit Quadrio, not as Borromeo's own words.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 884,
+     "words": "to Spettante al Suddetto Aquaviva"
+    },
+    {
+     "line": 933,
+     "words": "fiantemente e/so dimoflrato , fu difperfo"
+    },
+    {
+     "line": 937,
+     "words": "Se fo/se a te toccata la forte"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -294,7 +315,7 @@
    "questions": [
     "C16.S4"
    ],
-   "establishes": "How these letters reached print: kept privately, printed at Lugano, checked and reprinted here, with Borromeo's notes moved into the text.",
+   "establishes": "The printer's story of how these letters reached print: kept privately, printed at Lugano, checked and reprinted here, with Borromeo's notes left inside the text as at Lugano.",
    "limit": "A publisher recommending his own book; his judgment of authenticity names no examiner and describes no method."
   },
   {
@@ -309,7 +330,7 @@
     "line": 182,
     "words": "chè in quelle non ci è quello dubio"
    },
-   "speaker": "Borromeo; the footnotes are editorial",
+   "speaker": "Borromeo; one footnote quotes a brief of Pius V, and the other notes are editorial",
    "questions": [
     "C16.S5"
    ],
@@ -330,13 +351,13 @@
    },
    "speaker": "Cesare Speciano, reporting others, including the pope",
    "questions": [],
-   "establishes": "Speciano reports cardinals' talk about the case, and the pope's hesitation to shame the Society by punishing Mazzarino, given its good works.",
+   "establishes": "Speciano reports cardinals' talk, theologians who judged one of Mazzarino's propositions heretical, and the pope's hesitation to shame the Society by punishing him, given its good works.",
    "limit": "One correspondent's reports and hearsay from Rome, hostile to Mazzarino; these letters do not give Mazzarino's own account."
   },
   {
    "id": "p4",
    "label": "Borromeo tries to shape the election of a Jesuit General",
-   "ref": "Letters of 12 January 1581",
+   "ref": "Letters of January 1581 to Gregory XIII and Speciano",
    "lines": [
     673,
     984

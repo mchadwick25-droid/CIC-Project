@@ -22,10 +22,6 @@
     {
      "line": 18827,
      "words": "homilies of St. John Chrysostom,"
-    },
-    {
-     "line": 18842,
-     "words": "Introductory"
     }
    ]
   },
@@ -53,7 +49,7 @@
   {
    "id": "c3",
    "field": "place",
-   "statement": "The 1843 preface says the whole volume of these shorter-epistle homilies was delivered at Constantinople, chiefly because the preacher speaks of his responsibility as presiding in the Church.",
+   "statement": "The 1843 preface says the homilies on Philippians, Colossians and Thessalonians were delivered at Constantinople. For Philippians it relies on the end of Homily 9, as spoken by one presiding in the church.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -64,6 +60,10 @@
     {
      "line": 18746,
      "words": "He refers several times to his responsibility as presiding in"
+    },
+    {
+     "line": 18749,
+     "words": "The end of Hom. ix. on the Philippians"
     }
    ]
   },
@@ -86,6 +86,23 @@
    ]
   },
   {
+   "id": "c14",
+   "field": "date",
+   "statement": "In Homily 15 he speaks of the ruler 'who now rules' as troubled since his crowning. A note signed 'Montf.' identifies the reigning emperor as Arcadius.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 25817,
+     "words": "who now rules, from the time he received the"
+    },
+    {
+     "line": 25791,
+     "words": "The reigning emperor was Arcadius"
+    }
+   ]
+  },
+  {
    "id": "c5",
    "field": "audience",
    "statement": "He addresses a gathered congregation, and in one place answers hearers who accused their priests of being greedy for gain.",
@@ -93,8 +110,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 23308,
-     "words": "these things, no one searches them out. And this I have been compelled to say,"
+     "line": 23215,
+     "words": "They receive much, they are"
     },
     {
      "line": 21342,
@@ -255,7 +272,7 @@
     "C6.S1"
    ],
    "establishes": "Paul's 'bishops' at Philippi were presbyters, he says, since the titles were then used interchangeably; in his own day each office has its own name.",
-   "limit": "His explanation of earlier usage, drawn from the letters themselves. A note says his reading 'fellow-bishops' differs from the better manuscripts."
+   "limit": "His explanation of earlier usage, drawn from the letters themselves. A note says his reading 'fellow-bishops' differs from the early documents and modern critics."
   },
   {
    "id": "p2",
@@ -273,9 +290,9 @@
    "questions": [
     "C3.S5",
     "C12.S5",
-    "C7.S2"
+    "C3.S7"
    ],
-   "establishes": "Weep for those who die in sin, he says; help them by prayers and alms. Remembrance in the Eucharist benefits the faithful dead; catechumens may be helped only by alms.",
+   "establishes": "Weep quietly for those who die in sin or unbaptised, he says; help them by prayers and alms. Remembrance in the Eucharist benefits the faithful dead; catechumens may be helped only by alms.",
    "limit": "A preacher's teaching, with his claim that the apostles ordered it. It shows what he urged about mourning, not what everyone did."
   },
   {
@@ -314,16 +331,16 @@
    "questions": [
     "C12.S5"
    ],
-   "establishes": "The death of the just calls for joy, he says, since they go to their reward; sorrow's edge should be cut away and God thanked in all things.",
-   "limit": "Exhortation on how mourners ought to feel. A note by the translator questions his further claim that God never takes someone who might still change."
+   "establishes": "The death of the just calls for joy, he says, and even more so the death of the desperately wicked, since it cuts short their sins; mourners should stop lamenting and thank God.",
+   "limit": "Exhortation on how mourners ought to feel. A translator's note says he rather strains his principle here, since while there is life there is hope."
   },
   {
    "id": "p5",
    "label": "Should clergy be supported? Answering accusations of greed",
    "ref": "Homily 9, moral",
    "lines": [
-    23230,
-    23446
+    23208,
+    23464
    ],
    "anchor": {
     "line": 23253,
@@ -335,7 +352,7 @@
     "C6.S8"
    ],
    "establishes": "He defends a teacher's modest support, grants that one living in luxury is unworthy of the priesthood, and argues that Christ's command to carry nothing was for a season.",
-   "limit": "A clergyman's defence of clergy. The charges are reported by him, and he does not test whether any were true."
+   "limit": "A clergyman's defence of clergy, with the charges as he reports them. He says accusing priests harms the accuser whether the charge is true or false."
   },
   {
    "id": "p6",
@@ -354,7 +371,7 @@
     "C8.S2"
    ],
    "establishes": "Euodia and Syntyche seem to him to have been the chief of the church at Philippi; he stresses that women laboured with Paul and deserve honour.",
-   "limit": "A short comment on two verses, offered as what seems to him. It says nothing about offices for women in his own church."
+   "limit": "A short comment on two verses, offered as what seems to him. It speaks of Paul's time, not of arrangements in his own church."
   }
  ]
 }

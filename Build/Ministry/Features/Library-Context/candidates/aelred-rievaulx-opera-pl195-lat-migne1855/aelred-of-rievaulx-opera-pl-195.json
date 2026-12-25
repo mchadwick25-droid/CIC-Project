@@ -1,0 +1,485 @@
+{
+ "schema_version": 1,
+ "work_key": "aelred-rievaulx-opera-pl195-lat-migne1855/aelred-of-rievaulx-opera-pl-195",
+ "file": "aelred-rievaulx_opera-pl195-lat_migne1855.txt",
+ "title": "Aelred of Rievaulx, works in Migne's Patrologia Latina, volume 195",
+ "row_ids": [
+  "aelred-rievaulx_opera-pl195-lat_migne1855--aelred-of-rievaulx-opera-pl-195"
+ ],
+ "work_lines": [
+  14975,
+  57329
+ ],
+ "in_brief": "Latin works of Aelred, abbot of Rievaulx: sermons, writings on love and friendship, histories, a saint's life and an account from the nunnery of Watton. Migne printed them in 1855 alongside other authors. Powicke in 1922 dated several of them between 1141 and 1164. The held text is an uncorrected two-column scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Under Aelred, abbot of Rievaulx, the contents list sermons, the Mirror of Charity and its summary, Spiritual Friendship, the Battle of the Standard, a royal genealogy, Edward's life and the Watton account.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 438,
+     "words": "AELREDUS ABBAS RIEVALLENSIS IN ANGLIA."
+    },
+    {
+     "line": 438,
+     "words": "AELREDUS ABBAS RIEVALLENSIS IN ANGLIA."
+    },
+    {
+     "line": 443,
+     "words": "Sermones de oneribus, in capp."
+    },
+    {
+     "line": 452,
+     "words": "De sanctimoniali de Wattun."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The works differ in kind: sermons, spiritual treatises and a dialogue, then a historical part with a battle narrative, a genealogy, a saint's life and a miracle account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14994,
+     "words": "SERMONES DE TEMPORE"
+    },
+    {
+     "line": 50509,
+     "words": "OPERUM PARS SECUNDA. — HISTORICA"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is Migne's Paris printing of 1855, in a volume shared with other authors. Its headings show pieces taken from earlier collections, such as Tissier's Cistercian library and Twysden's English historians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 344,
+     "words": "EXCUDEBATUR ET VENIT APUD J.-P. MIGNE EDITOREM,"
+    },
+    {
+     "line": 14998,
+     "words": "(D. Tissign, Bibliotheca Patr. Cisterc."
+    },
+    {
+     "line": 50518,
+     "words": "(Twispex et SEtpex Rerum Anglic. Script."
+    },
+    {
+     "line": 425,
+     "words": "ECKBERTUS ABBAS SCHONAUGIENSIS."
+    },
+    {
+     "line": 425,
+     "words": "ECKBERTUS ABBAS SCHONAUGIENSIS."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The Jesus-at-twelve treatise and the rule for recluse women appear here only as headings, which send the reader to volumes of Bernard's and Augustine's works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50468,
+     "words": "(Exstat inter Opera S. Bernardi"
+    },
+    {
+     "line": 50492,
+     "words": "REGULA SIVE INSTITUTIO INCLUSARUM."
+    },
+    {
+     "line": 50496,
+     "words": "dice ad tomum 1 Operum S. Augustini"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The works are printed in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47466,
+     "words": "Cum adliuc puer essem in scholis"
+    },
+    {
+     "line": 56832,
+     "words": "De quodam miraculo mirabili"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Abbot Gervase's letter orders Aelred to write on charity, including an answer to complaints from people moving from easier ways of life to stricter ones.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36035,
+     "words": "Rogavi fraternitatem tuam,"
+    },
+    {
+     "line": 36037,
+     "words": "qui de remissioribus ad árctiora nituntur, obviares."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "In his preface Aelred calls himself unskilled, one who moved from the kitchens to the wilderness, and says he takes up the work because he was ordered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36098,
+     "words": "de coquinis ad eremum veniens, locum non"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Aelred says Cicero's book on friendship drew him as a schoolboy, and that in the monastery he wished to test and found such ideas by Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47477,
+     "words": "liber, quem de amicitia Tullius"
+    },
+    {
+     "line": 47500,
+     "words": "quzrebam, si forte possent Scripturarum auctoritate"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "authorship",
+   "statement": "The editor defends Aelred's authorship of Spiritual Friendship: a shortened form circulated among Augustine's works, but manuscripts commonly carry Aelred's name.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 47434,
+     "words": "compendium inter opera sancti Augustini reperiur"
+    },
+    {
+     "line": 47440,
+     "words": "in manuscriptis passim."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "A seventeenth-century editor, reprinted here, says the sermons for seasons and saints were given with unlettered lay brothers present, so in a plainer style, and should not be judged spurious for that.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14964,
+     "words": "quia sermones illos coram [ratribus laicis"
+    },
+    {
+     "line": 14968,
+     "words": "ideo humiliore ct [amiliariore sermone"
+    },
+    {
+     "line": 14824,
+     "words": "Bonofonte, 1662"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "The Life printed before the works puts Aelred's death on 12 January 1166, in his fifty-seventh year. Powicke in 1922 dates it 12 January 1167.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14712,
+     "words": "pridie Ides Januarii,"
+    },
+    {
+     "line": 14713,
+     "words": "anno Domini 1166 et anno"
+    },
+    {
+     "file": "walter-daniel_ailred-of-rievaulx-and-his-biographer-walter-daniel-lat-eng_powicke1922.txt",
+     "line": 3600,
+     "words": "12  January.  Death  of  Ailred."
+    },
+    {
+     "file": "walter-daniel_ailred-of-rievaulx-and-his-biographer-walter-daniel-lat-eng_powicke1922.txt",
+     "line": 3600,
+     "words": "12  January.  Death  of  Ailred."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Watton account reports a nun beaten and chained by her sisters and, while pregnant, forced to castrate her lover. Aelred says he praises the sisters' zeal, not the deed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57111,
+     "words": "spectaculum, illa malorum omnium causa"
+    },
+    {
+     "line": 57111,
+     "words": "spectaculum, illa malorum omnium causa"
+    },
+    {
+     "line": 57113,
+     "words": "abscidere invita compellitur."
+    },
+    {
+     "line": 57137,
+     "words": "Non laudo factum sed zelum;"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is uncorrected and two-columned: words are garbled, page heads interrupt sentences and digits can be wrong. Check any quotation or number against the page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 50530,
+     "words": "Anno Dominica Incarnationis 1158 rege Stephano"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Powicke in 1922 dated the Mirror of Charity to 1141-2, the genealogy to 1153-4, Edward's life to 1163 and publication of the Isaiah sermons to 1163-4.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "walter-daniel_ailred-of-rievaulx-and-his-biographer-walter-daniel-lat-eng_powicke1922.txt",
+     "line": 3478,
+     "words": "Ailred  novice  master  of  Rievaulx.  In  this  year  he  wrote"
+    },
+    {
+     "file": "walter-daniel_ailred-of-rievaulx-and-his-biographer-walter-daniel-lat-eng_powicke1922.txt",
+     "line": 3520,
+     "words": "work  was  finished,  therefore,  between  24  May"
+    },
+    {
+     "file": "walter-daniel_ailred-of-rievaulx-and-his-biographer-walter-daniel-lat-eng_powicke1922.txt",
+     "line": 3550,
+     "words": "Ailred  composed  his"
+    },
+    {
+     "file": "walter-daniel_ailred-of-rievaulx-and-his-biographer-walter-daniel-lat-eng_powicke1922.txt",
+     "line": 3553,
+     "words": "Publication  of   the  sermons  on   Isaiah"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Powicke places Spiritual Friendship in Aelred's last years, and thinks the Battle of the Standard was apparently written after the death of Walter Espec, whom it praises in the past tense.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "walter-daniel_ailred-of-rievaulx-and-his-biographer-walter-daniel-lat-eng_powicke1922.txt",
+     "line": 3603,
+     "words": "The  description  of  the"
+    },
+    {
+     "file": "walter-daniel_ailred-of-rievaulx-and-his-biographer-walter-daniel-lat-eng_powicke1922.txt",
+     "line": 3610,
+     "words": "also  belongs  to  the  last  years"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The Life printed here comes from the Bollandists, without its author's name. Powicke identifies their text as John of Tynemouth's summary of the longer Life by Aelred's monk Walter Daniel.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14125,
+     "words": "AUCTORE ANONYMO"
+    },
+    {
+     "file": "walter-daniel_ailred-of-rievaulx-and-his-biographer-walter-daniel-lat-eng_powicke1922.txt",
+     "line": 3648,
+     "words": "Anglie  (Oxford,  1901)"
+    },
+    {
+     "file": "walter-daniel_ailred-of-rievaulx-and-his-biographer-walter-daniel-lat-eng_powicke1922.txt",
+     "line": 3649,
+     "words": "summary  of  Walter  Daniel's  work  made  by  John  of  Tynemouth"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a year for the Watton account: the account itself, lines 56826-57318, and Powicke's table of dates, lines 3444-3614 of his 1922 study"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "An abbot orders the Mirror of Charity",
+   "ref": "Mirror of Charity, letter and preface",
+   "lines": [
+    36027,
+    36147
+   ],
+   "anchor": {
+    "line": 36035,
+    "words": "Rogavi fraternitatem tuam,"
+   },
+   "speaker": "Abbot Gervase's letter, then Aelred's reply",
+   "questions": [],
+   "establishes": "Gervase orders the book and names its aim; Aelred protests his weakness, obeys, and sets out three parts: charity's excellence, answers to complaints, and practice.",
+   "limit": "The modest protests belong to a preface's manner. It shows how the book was presented, not Aelred's full schooling."
+  },
+  {
+   "id": "p2",
+   "label": "Lament for his dead friend Simon",
+   "ref": "Mirror of Charity, Book I, ch. 34",
+   "lines": [
+    38698,
+    39190
+   ],
+   "anchor": {
+    "line": 38837,
+    "words": "sine Simone vivere. Mirum tamen,"
+   },
+   "speaker": "Aelred, mourning a fellow monk",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Aelred breaks off his argument to weep for Simon, trusting that he rests in Abraham's bosom, defending his tears, and telling of Simon's conversion and death.",
+   "limit": "One monk's grief for a close friend inside a monastery, shaped as literature. It is not a rule for mourning."
+  },
+  {
+   "id": "p3",
+   "label": "From Cicero to friendship in Christ",
+   "ref": "Spiritual Friendship, prologue",
+   "lines": [
+    47463,
+    47551
+   ],
+   "anchor": {
+    "line": 47503,
+    "words": "institui de spirituali amicitia scribere,"
+   },
+   "speaker": "Aelred in his own person",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "A schoolboy eager to be loved finds Cicero's book; as a monk he finds it lacks savour without Christ and plans three books on spiritual friendship.",
+   "limit": "Aelred's own account looking back. It shows one learned monk's use of a pagan author."
+  },
+  {
+   "id": "p4",
+   "label": "Two friends Aelred remembers",
+   "ref": "Spiritual Friendship, Book III",
+   "lines": [
+    50214,
+    50362
+   ],
+   "anchor": {
+    "line": 50214,
+    "words": "Recordor nune duorum amicorum,"
+   },
+   "speaker": "Aelred, within the dialogue",
+   "questions": [],
+   "establishes": "He recalls one friend of his early monastic life, soon lost, and another tested over years, made subprior against his wish, who corrected Aelred frankly.",
+   "limit": "An example chosen to teach, told by one side. The second friend was a monk under Aelred's own rule as abbot."
+  },
+  {
+   "id": "p5",
+   "label": "The nun of Watton",
+   "ref": "On the Nun of Watton",
+   "lines": [
+    56826,
+    57316
+   ],
+   "anchor": {
+    "line": 56856,
+    "words": "Inter monasteria virginum"
+   },
+   "speaker": "Aelred, writing to a friend; partly eyewitness, partly from others",
+   "questions": [
+    "C8.S1",
+    "C8.S7",
+    "C13.S3"
+   ],
+   "establishes": "A small child given to one of Gilbert's nunneries grows up unwilling, conceives by one of the brothers, is brutally punished and made to castrate him, and is reported freed of child and chains miraculously.",
+   "limit": "Aelred's telling, to edify. The woman's own account is not given apart from him; the wonders are his report."
+  },
+  {
+   "id": "p6",
+   "label": "Founding Rievaulx",
+   "ref": "Battle of the Standard",
+   "lines": [
+    50603,
+    50660
+   ],
+   "anchor": {
+    "line": 50621,
+    "words": "monasterium regularium condidit"
+   },
+   "speaker": "Aelred, praising Walter Espec",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Walter Espec, an old and wealthy noble, gives land for religious houses and brings monks from Bernard's Clairvaux to the valley that becomes Rievaulx.",
+   "limit": "Praise of the patron by an abbot of his own foundation. Printed dates in these lines should be checked."
+  },
+  {
+   "id": "p7",
+   "label": "A battle speech against the Scots",
+   "ref": "Battle of the Standard",
+   "lines": [
+    50678,
+    50862
+   ],
+   "anchor": {
+    "line": 50678,
+    "words": "Non inutile est, inquit,"
+   },
+   "speaker": "Walter Espec's speech, as composed in Aelred's narrative",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "The speaker calls the war just, recounts atrocities by the invaders, urges his side to wash hands in sinners' blood, and promises angels, apostles, martyrs and Christ.",
+   "limit": "A speech in a history, not a transcript and not Aelred's direct teaching. Its picture of the enemy is wartime rhetoric."
+  }
+ ]
+}

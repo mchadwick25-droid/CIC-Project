@@ -10,7 +10,7 @@
   5994,
   18704
  ],
- "in_brief": "John Chrysostom preaches through Ephesians in twenty-four homilies with moral appeals on communion, church division, marriage, children and slavery. The volume's preface argues for Antioch before 392, though it reports that some placed them in Constantinople.",
+ "in_brief": "John Chrysostom preaches through Ephesians in twenty-four homilies, turning from the text to moral appeals, including one on a live church split. The volume's preface argues for Antioch before 392, though it reports that some placed them in Constantinople.",
  "claims": [
   {
    "id": "c1",
@@ -83,20 +83,24 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The preface dates them before 392, because the schism it sees reflected ended with the death of Bishop Evagrius in that year.",
+   "statement": "The preface dates them before 392, when Bishop Evagrius died and, it holds, the schism ended. A note on Homily XI says his party lasted twenty years longer.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 700,
      "words": "Since Evagrius, the last Bishop"
+    },
+    {
+     "line": 12061,
+     "words": "terminated A.D. 392, on the death of Evagrius"
     }
    ]
   },
   {
    "id": "c6",
    "field": "caution",
-   "statement": "In Homily XI the preacher offers to resign his office if rightly suspected and speaks of being consecrated. Weigh this against the Antioch placing.",
+   "statement": "In Homily XI the preacher offers to retire from his office if hearers suspect him, and speaks of being lawfully made and consecrated. This wording bears on where he was preaching.",
    "basis": "inference",
    "confidence": "Contested",
    "anchors": [
@@ -130,7 +134,7 @@
   {
    "id": "c8",
    "field": "occasion",
-   "statement": "Homily XI answers a live split: some hearers are resentful of the preacher and are leaving for another body.",
+   "statement": "Homily XI answers a live split: some people are angry with the preacher and are leaving for another body.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -247,7 +251,7 @@
     "C7.S4"
    ],
    "establishes": "He faults those who commune only by the season or not at all while present, asks for a clean soul instead, and describes who is sent out before the offering.",
-   "limit": "A preacher's rebuke of habits he says he sees. It shows his aim and some of the service, not how every church acted."
+   "limit": "A preacher's rebuke of habits he says he sees, not proof of how every church acted. The American editor thinks the deacon's call is corrupt in the text."
   },
   {
    "id": "p2",
@@ -264,7 +268,8 @@
    "speaker": "Chrysostom, also voicing what hearers and Greeks say",
    "questions": [
     "C6.S1",
-    "C6.S8"
+    "C6.S8",
+    "C14.S7"
    ],
    "establishes": "He calls love of power the great divider, holds schism no less evil than heresy, says teachers advise rather than lord it, and offers to retire for unity.",
    "limit": "One preacher in a quarrel in which he is a party; the other side is heard only through him. Where it was preached is disputed."
@@ -272,7 +277,7 @@
   {
    "id": "p3",
    "label": "Wives, submit; husbands, love",
-   "ref": "Homily XX on Ephesians 5:22-33",
+   "ref": "Homily XX on Ephesians 5:22-25",
    "lines": [
     15785,
     15858
@@ -304,7 +309,8 @@
    "speaker": "Chrysostom",
    "questions": [
     "C8.S2",
-    "C8.S4"
+    "C8.S4",
+    "C8.S8"
    ],
    "establishes": "He tells the husband never to lift his hand or insult his wife, while calling her less perfect and lacking wisdom, to be taught and directed.",
    "limit": "The ban on violence and the low view of the wife stand together here; quoting one alone would mislead."

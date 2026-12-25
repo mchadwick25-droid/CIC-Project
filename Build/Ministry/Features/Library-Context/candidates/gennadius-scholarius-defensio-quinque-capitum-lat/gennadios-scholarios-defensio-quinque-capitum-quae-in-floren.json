@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "gennadius-scholarius-defensio-quinque-capitum-lat/gennadios-scholarios-defensio-quinque-capitum-quae-in-floren",
+ "file": "gennadius-scholarius_defensio-quinque-capitum-lat_benevento1637.txt",
+ "title": "Defence of the five chapters of the Council of Florence (Latin), printed under Gennadios Scholarios's name",
+ "row_ids": [
+  "gennadius-scholarius_defensio-quinque-capitum-lat_benevento1637--gennadios-scholarios-defensio-quinque-capitum-quae-in"
+ ],
+ "work_lines": [
+  1143,
+  13963
+ ],
+ "in_brief": "A Latin version of a Greek defence of the Council of Florence on five disputed points. It is printed as Gennadios Scholarios's, but Migne's editors give it to Joseph of Methone. It argues for union with Rome against Greek critics, and as printed it already laments Constantinople's fall.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Who wrote it is disputed. This Latin version names Gennadios Scholarios; Migne's editors of volume 159 give the work instead to Joseph of Methone, also called John Plusiadenos.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "nadij volumen Conflantinopoli"
+    },
+    {
+     "file": "chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866.txt",
+     "line": 66847,
+     "words": "Gennadium Scholarium etsi unioni"
+    },
+    {
+     "file": "chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866.txt",
+     "line": 66855,
+     "words": "Josepho Methonensi ascribendam esse"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Migne's editors argue that Scholarios had turned against the union soon after returning home, and that Joseph of Methone himself says he wrote a defence of the five chapters.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866.txt",
+     "line": 66845,
+     "words": "dum aliunde constat Geunadium Scholsrium, statim post reditum"
+    },
+    {
+     "file": "chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866.txt",
+     "line": 66856,
+     "words": "quibus testatur se ex industria propugnasse"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "Antonio Cauco accepts Scholarios as author and argues he cannot be dismissed as currying favour with Latins: his own people made him patriarch, and he was in Italy only for the council.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 461,
+     "words": "Quoniam huic obijcere"
+    },
+    {
+     "line": 469,
+     "words": "tum fit in Italia commoratus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Cauco says Scholarios became patriarch shortly before the Turks took Constantinople. Migne's volume 160 cites Syrigus that he was first patriarch after the city fell.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "uerfus,Conil:antinopolitanus"
+    },
+    {
+     "file": "gennadius-scholarius_opera-omnia-pg160-grc-lat_migne1866.txt",
+     "line": 19390,
+     "words": "primus post captam urbem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Migne's volume 160 notes that a lament for the fallen city, ascribed to Scholarios, also ends this defence, and suspects the text has been interpolated.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "gennadius-scholarius_opera-omnia-pg160-grc-lat_migne1866.txt",
+     "line": 306,
+     "words": "raginentum legitur ctiam in fine Apologig"
+    },
+    {
+     "file": "gennadius-scholarius_opera-omnia-pg160-grc-lat_migne1866.txt",
+     "line": 569,
+     "words": "qur Grace et Latine"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a defence of the Council of Florence and its five points: the Spirit's procession, the eucharistic bread, purgatory, the saints' sight of God, and the pope's primacy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1144,
+     "words": "Pr$ fanBa , & oecumenica fytiodo Florentina"
+    },
+    {
+     "file": "chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866.txt",
+     "line": 66839,
+     "words": "videlicot, De processione Spiritus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The work is addressed to Greeks, above all those who reject the council and call its supporters heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1147,
+     "words": "ad Gracos ."
+    },
+    {
+     "line": 1430,
+     "words": "vt nos inculpatos"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The writer says he is forced to write because opponents treat those who accepted union with the Latins as ignorant, lost and heretical.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1425,
+     "words": "perditos damnat"
+    },
+    {
+     "line": 1429,
+     "words": "fcribimus, vt nos inculpatos"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Chapter 5 cites a letter of Nicholas V dated 1451 and laments the capture of Constantinople in 1453. So the text as printed here was completed after the city fell.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12945,
+     "words": "O magnam calamitatem, anno MCCCCLI."
+    },
+    {
+     "line": 12947,
+     "words": "Capta eftConftantinopolis. num poteftis"
+    },
+    {
+     "line": 12990,
+     "words": "Conftantinopolis capta"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The writer firmly supports the union. He calls those who do not follow the council schismatics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7942,
+     "words": "maticos enim illos appello"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "He denies joining the union for glory or gifts, and says peace was never meant to abolish Greek customs or teachings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1209,
+     "words": "muneribus , & pollicitationibus fuafi"
+    },
+    {
+     "line": 1244,
+     "words": "ftituenda geftum eft , non vt aliquid ex noftris"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "He says he argues from the testimony of the church's teachers, Western and Eastern, beginning with Christ's words, not from logical syllogisms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1314,
+     "words": "non occidentalium"
+    },
+    {
+     "line": 1442,
+     "words": "ftra fyllogifmis no coftare"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Migne's editors report a Greek printing at Rome in 1577, Fabio Benevento's Latin in 1579, and a vernacular Greek version by Caryophyllus in 1628.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866.txt",
+     "line": 66839,
+     "words": "anno 1577, simul cum actis Grecis"
+    },
+    {
+     "file": "chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866.txt",
+     "line": 66867,
+     "words": "Translatio Latinaquam Fabius Denevolentius"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The work was written in Greek. This file is a Latin translation; a Greek text with Latin is printed in Migne's volume 159.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866.txt",
+     "line": 66922,
+     "words": "CPOLITANI PATRIARCH.JE"
+    },
+    {
+     "file": "chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866.txt",
+     "line": 66864,
+     "words": "Textus Greecus libelli"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is the 1637 Propaganda Press reprint at Rome of Benevento's Latin, with his dedication to Gregory XIII and a letter to readers by Antonio Cauco.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "ROMAE M. DC. XXXVII."
+    },
+    {
+     "line": 107,
+     "words": ". SANCTISSIMO D.N. GREGORIO"
+    },
+    {
+     "line": 379,
+     "words": "ANTONIVS CAVCVS"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface, lines 1143-1465; closing section, lines 13872-13963; Migne 159 editors' notice, lines 66838-66871"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Preface: why the writer defends the union",
+   "ref": "Preface",
+   "lines": [
+    1152,
+    1465
+   ],
+   "anchor": {
+    "line": 1244,
+    "words": "ftituenda geftum eft , non vt aliquid ex noftris"
+   },
+   "speaker": "The author of the work, in Benevento's Latin; authorship is disputed",
+   "questions": [
+    "C15.S4",
+    "C2.S5"
+   ],
+   "establishes": "The writer answers Greek critics, denies bribery, says Greek and Roman churches confess one faith, and lists the five disputed points he will defend.",
+   "limit": "A partisan's own defence, read in Latin translation. It does not show what most Greeks thought."
+  },
+  {
+   "id": "p2",
+   "label": "The Spirit proceeds also from the Son",
+   "ref": "Chapter 1, opening",
+   "lines": [
+    1466,
+    1640
+   ],
+   "anchor": {
+    "line": 1469,
+    "words": "theologicam veritate reuelauit. hic enim"
+   },
+   "speaker": "The author of the work, in Benevento's Latin; authorship is disputed",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "The defence of procession from the Son begins with Christ's words in John 16 that the Spirit will take from what is his.",
+   "limit": "Only the opening of a long chapter. It gives the writer's own reading of the Gospel, for the Latin position."
+  },
+  {
+   "id": "p3",
+   "label": "Leavened or unleavened bread",
+   "ref": "Chapter 2, sections 1-3",
+   "lines": [
+    4614,
+    4760
+   ],
+   "anchor": {
+    "line": 4642,
+    "words": "co Ecclefia nullum difcrime intercedere"
+   },
+   "speaker": "The author of the work, in Benevento's Latin; authorship is disputed",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The writer holds that either wheat bread serves for the sacrament, and argues from the Gospels that the Last Supper fell at the time of unleavened bread.",
+   "limit": "An argument for the council's ruling against critics of the Latin rite. It is not a report of how ordinary people worshipped."
+  },
+  {
+   "id": "p4",
+   "label": "Three states of the dead and purgatory",
+   "ref": "Chapter 3, section 1",
+   "lines": [
+    6121,
+    6300
+   ],
+   "anchor": {
+    "line": 6224,
+    "words": "In tres igitur generales partes"
+   },
+   "speaker": "The author of the work, in Benevento's Latin; authorship is disputed",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The writer divides the dead into three groups: the holy, the repentant who had not made satisfaction, who are purged and helped by prayers, and unrepentant grave sinners.",
+   "limit": "A union supporter's teaching, set against Greeks who deny the decree. The Latin is a translation and the scan is rough."
+  },
+  {
+   "id": "p5",
+   "label": "Do the righteous see God now?",
+   "ref": "Chapter 4, sections 1-2",
+   "lines": [
+    7935,
+    8120
+   ],
+   "anchor": {
+    "line": 7986,
+    "words": "I Nterrogamus ergo vos 6 fratres"
+   },
+   "speaker": "The author of the work, in Benevento's Latin; authorship is disputed",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Against those who say reward waits for the resurrection, the writer argues that the souls of the righteous already see God.",
+   "limit": "One side of a live dispute, argued in question and answer against opponents as he presents them."
+  },
+  {
+   "id": "p6",
+   "label": "The pope as head of the church",
+   "ref": "Chapter 5, sections 1-2",
+   "lines": [
+    10592,
+    10830
+   ],
+   "anchor": {
+    "line": 10637,
+    "words": "nam vero hoc eft ? Ecclefia: caput"
+   },
+   "speaker": "The author of the work, in Benevento's Latin; authorship is disputed",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The writer quotes the decree on Roman primacy and reads Christ's words to Peter as giving him headship over the other apostles, continued in his successors.",
+   "limit": "A defence of the council's ruling by a supporter. It quotes the decree and argues its meaning; opponents' replies are given through him."
+  },
+  {
+   "id": "p8",
+   "label": "Why Constantinople fell, as the writer reads it",
+   "ref": "Chapter 5, sections 14-15",
+   "lines": [
+    12913,
+    13118
+   ],
+   "anchor": {
+    "line": 12947,
+    "words": "Capta eftConftantinopolis. num poteftis"
+   },
+   "speaker": "The author of the work, in Benevento's Latin; authorship is disputed",
+   "questions": [
+    "C15.S4"
+   ],
+   "establishes": "The writer recalls Nicholas V's warning, laments the sack of the city, and concludes that his nation's ruin came only from schism and leaving obedience to Rome.",
+   "limit": "His own explanation of a disaster, made in controversy. It is not evidence of why the city fell or of how other Greeks understood it."
+  },
+  {
+   "id": "p7",
+   "label": "Closing appeal to the reader",
+   "ref": "Chapter 5, end",
+   "lines": [
+    13872,
+    13963
+   ],
+   "anchor": {
+    "line": 13886,
+    "words": "men hoc rerum contexere"
+   },
+   "speaker": "The author of the work, in Benevento's Latin; authorship is disputed",
+   "questions": [
+    "C15.S4"
+   ],
+   "establishes": "The writer asks readers to accept his case in charity or answer it in writing with reasons, promises to reply or retract, and urges one body under one head.",
+   "limit": "An appeal to opponents. It shows the writer's stated willingness to debate, not that any debate followed."
+  }
+ ]
+}

@@ -1,0 +1,557 @@
+{
+ "schema_version": 1,
+ "work_key": "synodicon-orientale-recueil-de-synodes-nestoriens/synodicon-orientale-the-synods-of-isaac-410-yahbalaha-420-an",
+ "file": "synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+ "title": "The synods of Isaac (410), Yahbalaha (420) and Dadisho (424), Syriac and French",
+ "row_ids": [
+  "synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902--synods-of-isaac-410-yahbalaha-420-and-dadisho-424"
+ ],
+ "work_lines": [
+  16074,
+  19431
+ ],
+ "in_brief": "Acts of three synods of the Church of the East, 410 to 424, with Syriac and Chabot's French. They show the bishops receiving Western creed and canons and then ruling that Easterners may not appeal against their catholicos to Western patriarchs. They give the side of the catholicos and his supporters.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are the acts of three synods of the Church of the East, with narrative, speeches and signatures. Isaac's also accepts the creed and canons of Nicaea and sets out twenty-one canons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16153,
+     "words": "PREMIER SYNODE | QUI EST GELUI] DE MAR ISAAC"
+    },
+    {
+     "line": 16928,
+     "words": "Canons établis dans le synode"
+    },
+    {
+     "line": 17934,
+     "words": "SYNODE DE MAR YAHBALAHA"
+    },
+    {
+     "line": 18551,
+     "words": "SYNODE DE DADIJESUS"
+    },
+    {
+     "line": 16574,
+     "words": "tous les canons régulateurs établis dans le grand synode"
+    },
+    {
+     "line": 16816,
+     "words": "Définition de la foi des trois cent dix-huit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The acts speak for the catholicos and the bishops gathered with him. Isaac's and Yahbalaha's acts mention a notary ordered to write down what was agreed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16806,
+     "words": "nous prescrivimes au notaire d'écrire"
+    },
+    {
+     "line": 18231,
+     "words": "IL donna donc des ordres au notaire"
+    },
+    {
+     "line": 17859,
+     "words": "j'adhere à tout ce que est écrit ci-dessus"
+    },
+    {
+     "line": 18474,
+     "words": "nous avons signé, scellé de nos"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Chabot's headings give 410, 420 and 424. The acts date Isaac's synod by Yezdegerd's eleventh year, Yahbalaha's by his twenty-first, and Dadisho's by Waran's fourth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16155,
+     "words": "En la 11° année du règne de Yezdegerd"
+    },
+    {
+     "line": 17950,
+     "words": "En l'an 21 du règne de Yezdegerd"
+    },
+    {
+     "line": 18569,
+     "words": "En 14 4° année de Waran"
+    },
+    {
+     "line": 16077,
+     "words": "A. D. 410"
+    },
+    {
+     "line": 18554,
+     "words": "A. D. 424"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The bishops of 410 and 420 met at Seleucia and Ctesiphon. Dadisho's assembly met at Markabta of the Tayyaye.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16415,
+     "words": "év. de Séleucie et Ctésiphon, catholicos"
+    },
+    {
+     "line": 18300,
+     "words": "rassemblés de divers lieux à Séleucie et Ctésiphon"
+    },
+    {
+     "line": 18560,
+     "words": "ÉVÈQUES QUI EUT LIEU"
+    },
+    {
+     "line": 18563,
+     "words": "TAYYAYÉ, AU TEMPS DE WARAN"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Bishops of the Roman lands wrote to bishop Marutha, asking that their letter be read to King Yezdegerd. On hearing it, he ordered the bishops gathered, to end disputes and schisms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16310,
+     "words": "en écrivant une lettre à"
+    },
+    {
+     "line": 16329,
+     "words": "à l'instant même où le roi Yezdegerd entendit cette lecture"
+    },
+    {
+     "line": 16405,
+     "words": "On écrivit les noms de quarante évêques"
+    },
+    {
+     "line": 16406,
+     "words": "les disputes cessassent"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "In 420 the bishops asked Yahbalaha for the canons of Western synods, among them Nicaea, Ancyra, Gangra, Antioch and Laodicea, saying their churches had lacked them and so suffered disputes and divisions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18259,
+     "words": "comme les églises de nos contrées en étaient privées"
+    },
+    {
+     "line": 18305,
+     "words": "que ces lois, établies par les illustres Pères"
+    },
+    {
+     "line": 18122,
+     "words": "qui eut lieu à Ancyre de Galatie"
+    },
+    {
+     "line": 18130,
+     "words": "lors de la dédicace"
+    },
+    {
+     "line": 18164,
+     "words": "dicée en Phrygie"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "In 424 the bishops begged Dadisho not to give up the office. He spoke of rebels' accusations that had led to his being bound and tormented.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18563,
+     "words": "LORSQUE MAR DADISO"
+    },
+    {
+     "line": 18670,
+     "words": "demandèrent de retourner à son siège"
+    },
+    {
+     "line": 18840,
+     "words": "hvré aux liens et aux tourments cruels"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The rulings are meant for the clergy and churches of the East, including later bishops. Isaac's synod tells each metropolitan over several bishops to keep a copy of its canons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17162,
+     "words": "ces canons 0, nous statuons que tout évêque métropolitain"
+    },
+    {
+     "line": 18476,
+     "words": "Que chacun de nous possède ce livre des Canons"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The acts give the side of the catholicos and the bishops who held with him. Opponents appear through condemnations and through charges reported in order to reject them.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 17809,
+     "words": "Batai de Mâémähig, qui était censuré et repoussé"
+    },
+    {
+     "line": 18819,
+     "words": "ceplons point la sentence de Dadisô"
+    },
+    {
+     "line": 18847,
+     "words": "ces hommes réprouvés veulent"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The acts are in Syriac; the French is Chabot's translation, which he calls as literal as possible. This file holds both.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1836,
+     "words": "traduction aussi Hittérale que possible du texte"
+    },
+    {
+     "line": 1852,
+     "words": "TEXTE SYRIAQUE"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Chabot edits from two modern copies, Borgia K.VI.4 and Paris Syriac 332. He traces the Borgia copy, and a scribal note traces the Paris one, to an old manuscript at Rabban Hormizd monastery near Mosul.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1798,
+     "words": "Notre texte est établi d'après les deux manuscrits"
+    },
+    {
+     "line": 872,
+     "words": "original fut apportée pour la première fois en Europe en 1869"
+    },
+    {
+     "line": 1564,
+     "words": "Sachant que le manuscrit original sur lequel"
+    },
+    {
+     "line": 1590,
+     "words": "Les premières nous apprennent que ce manuscrit"
+    },
+    {
+     "line": 1636,
+     "words": "Ge manuscrit se trouve dans le monastère"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "These acts come down within a later collection of synods. Chabot infers, without any express date in it, that it was assembled between 775 and 790.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1664,
+     "words": "Elle a dû être réunie à la fin du vu siècle"
+    },
+    {
+     "line": 1671,
+     "words": "C'est donc entre l'an 775"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "In 424 the bishops rule that Easterners may not complain of their patriarch to the Western patriarchs, and that neither his inferiors nor another patriarch may judge him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19310,
+     "words": "nous définissons : « Que les Orientaux ne"
+    },
+    {
+     "line": 19321,
+     "words": "on ne pourra penser ou dire que le catholicos"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The 424 acts rest the catholicos's rank partly on a letter from Western bishops. Chabot calls the related letter preserved by Ebedjesus apocryphal, made to favour Seleucia's primacy.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18893,
+     "words": "lire les lettres canoniques, qui furent envoyées"
+    },
+    {
+     "line": 18706,
+     "words": "Allusion à la lettre apocryphe citée par"
+    },
+    {
+     "line": 18708,
+     "words": "manifestement fabriquée en faveur de la"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "A reworked text in Paris manuscript 62, edited by Lamy, has the Spirit proceeding from Father and Son in its creed. Chabot says the words were slipped in, though they do stand in that manuscript.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1810,
+     "words": "certain nombre de variantes du texte remanié"
+    },
+    {
+     "line": 16855,
+     "words": "aucune trace de la mention de la procession du"
+    },
+    {
+     "line": 16856,
+     "words": "Saint-Esprit ex Filio, subrepticement intro"
+    },
+    {
+     "line": 16966,
+     "words": "trouvent réellement dans le texte, sans rature"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "This file is uncorrected scan output, and its Syriac must be checked against page images. Chabot also reports that the text of Isaac's twenty-first canon is damaged in places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17691,
+     "words": "Le texte de ce canon est fort altéré au"
+    },
+    {
+     "line": 17699,
+     "words": "Le passage est mutilé dans les deux"
+    },
+    {
+     "line": 6,
+     "words": "the Syriac has many misread letters"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "who drafted or edited the written acts of each synod: acts, lines 16074-19431, and Chabot's introduction, lines 779-1852; only notaries, unnamed, were seen"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The king's officials back the catholicos",
+   "ref": "Synod of Isaac, 410, opening narrative",
+   "lines": [
+    16686,
+    16813
+   ],
+   "anchor": {
+    "line": 16763,
+    "words": "à propos de ce qui concerne les évêques d'ici"
+   },
+   "speaker": "The synod's narrator, reporting the king's officials and then Isaac and Marutha",
+   "questions": [
+    "C6.S1",
+    "C9.S3"
+   ],
+   "establishes": "Royal officials announce that the man the bishops choose, once established by Isaac and Marutha, shall lead, and that opponents will be reported and punished. The bishops then pledge to obey the synod.",
+   "limit": "The bishops' own account of royal backing. It concerns this king and this synod, and who leads and enforces; it is not a general account of Persian royal policy."
+  },
+  {
+   "id": "p2",
+   "label": "Prayer for rulers and the Nicene creed",
+   "ref": "Synod of Isaac, creed",
+   "lines": [
+    16805,
+    16927
+   ],
+   "anchor": {
+    "line": 16816,
+    "words": "Définition de la foi des trois cent dix-huit"
+   },
+   "speaker": "The assembled bishops",
+   "questions": [
+    "C2.S5",
+    "C9.S3"
+   ],
+   "establishes": "The synod orders prayer in all churches for kings and the powerful, so that they plan no violence against the church. It then sets out the creed of the 318 bishops with its anathemas.",
+   "limit": "Chabot's French of the Syriac creed. Another manuscript words it differently on the Spirit (see Chabot's note), so do not quote that article without checking."
+  },
+  {
+   "id": "p3",
+   "label": "How a bishop is to be chosen and ordained",
+   "ref": "Synod of Isaac, canon I",
+   "lines": [
+    16928,
+    16949
+   ],
+   "anchor": {
+    "line": 16934,
+    "words": "qu'on doit établir un évêque, que les évêques s'assemblent"
+   },
+   "speaker": "The synod of 410",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Bishops gather to seek a man who cares for the poor, lends at no interest, takes no gifts and knows Scripture. He is ordained before the people and confirmed by the catholicos.",
+   "limit": "A rule laid down in 410. It states what should happen, not how appointments were in fact made."
+  },
+  {
+   "id": "p4",
+   "label": "Usury, magic, guest houses, funeral meals and Sunday",
+   "ref": "Synod of Isaac, canons IV to IX",
+   "lines": [
+    17012,
+    17098
+   ],
+   "anchor": {
+    "line": 17073,
+    "words": "Nous engageons à avoir dans toutes les"
+   },
+   "speaker": "The synod of 410",
+   "questions": [
+    "C10.S5",
+    "C13.S6",
+    "C10.S4",
+    "C7.S4"
+   ],
+   "establishes": "Clergy may not lend at interest or join funeral banquets; augury and amulets are condemned; churches are urged to house strangers and the poor; Sunday has readings, preaching and sacrifice.",
+   "limit": "Canons state the bishops' requirements. The ban on interest here is for clergy. They do not show how widely any rule was kept."
+  },
+  {
+   "id": "p5",
+   "label": "The bishops ask for the Western canons",
+   "ref": "Synod of Yahbalaha, 420",
+   "lines": [
+    18045,
+    18481
+   ],
+   "anchor": {
+    "line": 18298,
+    "words": "C'est pourquoi nous tous évèqnes"
+   },
+   "speaker": "The bishops in petition, then Yahbalaha and Acacius of Amid in reply",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The bishops ask to receive the canons observed in the Roman empire. Yahbalaha grants them, and the assembly agrees to keep Isaac's severe laws as a deterrent.",
+   "limit": "The synod's own account, in formal speeches. Acacius is an envoy from the Roman side; the narrative places the synod while he and Yahbalaha were with the king."
+  },
+  {
+   "id": "p6",
+   "label": "Dadisho refuses to resume office",
+   "ref": "Synod of Dadisho, 424, the catholicos's speech",
+   "lines": [
+    18774,
+    18890
+   ],
+   "anchor": {
+    "line": 18778,
+    "words": "Les réprouvés® qui sont parmi nous"
+   },
+   "speaker": "Dadisho, quoting his opponents' charges in order to reject them",
+   "questions": [
+    "C6.S8",
+    "C9.S2",
+    "C9.S1"
+   ],
+   "establishes": "Dadisho describes deposed bishops who accused him before believers and pagans, his imprisonment and torment, apostasy and flight among Christians, and his grief.",
+   "limit": "His own side of a bitter dispute. The charges at lines 18793 to 18798 and 18802 to 18831 are the opponents' words as he reports them, not facts and not his view."
+  },
+  {
+   "id": "p7",
+   "label": "Peter as the one steward, in a letter read to the synod",
+   "ref": "Synod of Dadisho, Agapit's speech",
+   "lines": [
+    19030,
+    19100
+   ],
+   "anchor": {
+    "line": 19073,
+    "words": "le Fils ne s'est choisi qu'un seul inten"
+   },
+   "speaker": "Agapit of Beit Laphat, quoting what he presents as the Western Fathers' ruling",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "The quoted ruling says one chief steward was given to Peter alone, and applies this to the see of Seleucia: its bishops may not sit in judgment on their head.",
+   "limit": "A quotation inside a speech. Chabot calls the Western letter apocryphal and finds these words not verbatim in Ebedjesus's version. He thinks this Agapit was probably once condemned in Isaac's synod."
+  },
+  {
+   "id": "p8",
+   "label": "No appeal from the catholicos to Western patriarchs",
+   "ref": "Synod of Dadisho, definition of the bishops",
+   "lines": [
+    19261,
+    19381
+   ],
+   "anchor": {
+    "line": 19310,
+    "words": "nous définissons : « Que les Orientaux ne"
+   },
+   "speaker": "The assembled bishops, then Dadisho accepting",
+   "questions": [
+    "C6.S3",
+    "C6.S2"
+   ],
+   "establishes": "The bishops quote a Western rule allowing appeal to other patriarchs, then bar Easterners from complaining to Western patriarchs. Dadisho agrees to their request, pardoning the misled but not the condemned rebels.",
+   "limit": "This synod's ruling for its own church, not proof of later practice. Chabot reads it as barring appeal to Antioch, and says Ebedjesus altered its sense by giving it to the Westerners."
+  }
+ ]
+}

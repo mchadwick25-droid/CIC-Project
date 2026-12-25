@@ -1,0 +1,404 @@
+{
+ "schema_version": 1,
+ "work_key": "drummond-henry-speeches-in-parliament-v2-lovaine18/drummond-speeches-in-parliament-and-some-miscellaneous-pamph",
+ "file": "drummond-henry_speeches-in-parliament-v2_lovaine1860.txt",
+ "title": "Henry Drummond's collected pamphlets (Speeches in Parliament, volume two)",
+ "row_ids": [
+  "drummond-henry_speeches-in-parliament-v2_lovaine1860--drummond-pamphlets-v2"
+ ],
+ "work_lines": [
+  105,
+  17337
+ ],
+ "in_brief": "Henry Drummond's occasional pamphlets on money, reform, church and state, and Rome, published together in 1860. The church pieces speak of a fourfold ministry of apostles, prophets, evangelists and pastors. A history of 1878 says he was himself called to be an apostle in 1833.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives these as speeches and pamphlets of the late Henry Drummond, edited by Lord Lovaine. This second volume holds occasional pamphlets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "HENRY DRUMMOND, ESQ."
+    },
+    {
+     "line": 53,
+     "words": "OCCASIONAL PAMPHLETS."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Edward Miller's 1878 history of Irvingism reports that Drummond, already head (\"angel\") of the church at Albury, was called to be an apostle there on 25 September 1833.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "miller-edward_history-and-doctrines-of-irvingism-v1_1878.txt",
+     "line": 5409,
+     "words": "On the 25th of September, 1833"
+    },
+    {
+     "file": "miller-edward_history-and-doctrines-of-irvingism-v1_1878.txt",
+     "line": 5417,
+     "words": "Mr. Drummond was called to the apostlcship at"
+    },
+    {
+     "file": "miller-edward_history-and-doctrines-of-irvingism-v1_1878.txt",
+     "line": 5442,
+     "words": "called the angel of the church in Albury to be an Apostle"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The volume was published in London in 1860. Its editor, Lord Lovaine, writes in volume one as an admirer who had long known Drummond closely.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "215 EEGENT STEEET 1860"
+    },
+    {
+     "file": "drummond-henry_speeches-in-parliament-v1_lovaine1860.txt",
+     "line": 294,
+     "words": "who has lived so long in Mr. Drummond's intimacy"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The contents mix currency, corn and reform pamphlets, a letter to the King, a dialogue, church controversy, public letters and a speech to electors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "Elementary Peopositions on the Ctjeiiency"
+    },
+    {
+     "line": 103,
+     "words": "Substance of the Speech of Henry Drummond"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Dates run from 1829 to the early 1850s. Contents and title leaves disagree for the dialogue (1829, 1839), the Sibthorp reply (1842, 1843) and the West Surrey speech (1852, 1853).",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "Patient.— 1829"
+    },
+    {
+     "line": 3221,
+     "words": "CHRISTIAN PATIENT 1839"
+    },
+    {
+     "line": 9918,
+     "words": "REV. R. W. SIBTHORP 1843"
+    },
+    {
+     "line": 16981,
+     "words": "ELECTORS OF WEST SURREY 1853"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "In a letter to the King, Drummond holds that nation and church are one, so office holders must remain communicants, though the required form may change.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2383,
+     "words": "Although there is no probability"
+    },
+    {
+     "line": 2451,
+     "words": "and the church are one"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "In the church pamphlets of the 1840s Drummond describes a fourfold ministry of apostles, prophets, evangelists and pastors, and says the Church lost that first form.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9196,
+     "words": "fourfold division of ministers"
+    },
+    {
+     "line": 10306,
+     "words": "were apostles, prophets"
+    },
+    {
+     "line": 8271,
+     "words": "it had fallen from its original"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "His 1841 Remarks follow a dispute between Dr. Wiseman and William Palmer. He says he will not aggravate it, but wants to draw priests to the hope all share.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9011,
+     "words": "It is not my intention to make any observations to aggravate"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The reply to R. W. Sibthorp, who had joined the Roman Church, is written so that other Church of England clergy will not follow him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9929,
+     "words": "Since there is reason to suppose that many clergymen"
+    },
+    {
+     "line": 11104,
+     "words": "that I earnestly hope no clergyman of the Church of England"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "His 1850 letter on Roman claims is fierce polemic against the Pope and priests. Its charges show his view; they are not evidence of what Catholics did or believed.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16875,
+     "words": "Dr. Wiseman commands or invites all the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The pamphlets are in English, with Latin Scripture quotations; the scan prints page headings among the text and sometimes garbles words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9196,
+     "words": "ipse dedit quosdam quidem"
+    },
+    {
+     "line": 56,
+     "words": "Peopositions on the Ctjeiiency"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "In the church pamphlets his arguments rest heavily on Scripture passages, especially Ephesians and Corinthians on the ministries, and on church history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10452,
+     "words": "Now in the passage which I have"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "The letter to the King is signed only \"A Tory of the Old School\", and the 1839 Address is \"by one of themselves\". The volume's title page is what gives them to Drummond.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3213,
+     "words": "A Tory of the Old School"
+    },
+    {
+     "line": 5801,
+     "words": "BY ONE OF THEMSELVES"
+    },
+    {
+     "line": 21,
+     "words": "HENRY DRUMMOND, ESQ."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He is not hostile to Catholics throughout. Answering Sibthorp, he agrees from long acquaintance that they show devotion and cheerful piety, and has found little of this among Protestants he knows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9948,
+     "words": "agreeing with you in testimony"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "contents, title leaves and the opening of each pamphlet read; no single place of writing settled"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Church and state: against repealing the Test Act",
+   "ref": "Letter to the King",
+   "lines": [
+    2383,
+    2510
+   ],
+   "anchor": {
+    "line": 2391,
+    "words": "there is nothing new beneath the sun"
+   },
+   "speaker": "Drummond",
+   "questions": [],
+   "establishes": "Drummond argues that repealing all religious tests for office separates church from state and teaches that power comes from the people, not God.",
+   "limit": "An argument by a self-described Tory about one English law. It is not a general account of how rulers should treat belief."
+  },
+  {
+   "id": "p2",
+   "label": "Where sin comes from",
+   "ref": "Dialogue between a physician and his patient",
+   "lines": [
+    3425,
+    3597
+   ],
+   "anchor": {
+    "line": 3561,
+    "words": "Grod did not create sin"
+   },
+   "speaker": "A sceptical physician and a Christian patient; both voices are written by Drummond",
+   "questions": [
+    "C2.S7",
+    "C4.S3"
+   ],
+   "establishes": "The patient argues that God did not create sin: a creature with a will of its own will depart from its Creator, and that departure is sin.",
+   "limit": "A dialogue Drummond composed. The physician's objections are there to be answered, and the patient's answer is one man's reasoning."
+  },
+  {
+   "id": "p3",
+   "label": "Church buildings and the lost fourfold ministry",
+   "ref": "Letter to Thomas Phillips, 1840",
+   "lines": [
+    8245,
+    8345
+   ],
+   "anchor": {
+    "line": 8258,
+    "words": "fourfold form of apostles, prophets, evangelists"
+   },
+   "speaker": "Drummond",
+   "questions": [
+    "C6.S1",
+    "C7.S4"
+   ],
+   "establishes": "Drummond says buildings for worship should suit the fourfold ministry, but that by the time churches could be built only priests and preachers remained.",
+   "limit": "His own reading of early church history, offered within an essay on art. It is not evidence for how early buildings were actually planned."
+  },
+  {
+   "id": "p4",
+   "label": "What Christ told the apostles to teach",
+   "ref": "Remarks on the Churches of Rome and England",
+   "lines": [
+    9161,
+    9252
+   ],
+   "anchor": {
+    "line": 9196,
+    "words": "fourfold division of ministers"
+   },
+   "speaker": "Drummond",
+   "questions": [
+    "C6.S1",
+    "C6.S4"
+   ],
+   "establishes": "Drummond says the commission was to teach observances, chiefly baptism and the Eucharist, carried by a fourfold ministry, and that the Church's first plan cannot now be recovered without prophets.",
+   "limit": "Drummond's argument of 1841, addressed to two priests. It is his reading of Scripture, not a church's official statement."
+  },
+  {
+   "id": "p5",
+   "label": "Did Peter rank above the other apostles?",
+   "ref": "Reply to Sibthorp",
+   "lines": [
+    10401,
+    10596
+   ],
+   "anchor": {
+    "line": 10439,
+    "words": "I have admitted that St. Peter had a distinction"
+   },
+   "speaker": "Drummond, answering Sibthorp, whose words he quotes",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Drummond grants Peter a distinction but denies he ranked above the other apostles, arguing from Ephesians, Corinthians and Paul's dealings with Peter and Rome.",
+   "limit": "Controversial writing against one convert. Sibthorp's side appears only as Drummond quotes and reports it."
+  },
+  {
+   "id": "p6",
+   "label": "Stay in your church and bear its faults",
+   "ref": "Reply to Sibthorp, near the end",
+   "lines": [
+    11048,
+    11106
+   ],
+   "anchor": {
+    "line": 11055,
+    "words": "Duty can only be performed in"
+   },
+   "speaker": "Drummond",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "Drummond argues that one who sees faults in his church should stay, share the burden and work to mend it, not rail at it and leave.",
+   "limit": "Said to a clergyman who left the Church of England for Rome. It does not address people leaving faith altogether."
+  },
+  {
+   "id": "p7",
+   "label": "Reasons for rejecting the Pope's claims",
+   "ref": "Letter to J. W. Freshfield",
+   "lines": [
+    16846,
+    16970
+   ],
+   "anchor": {
+    "line": 16857,
+    "words": "I always opposed the placing of Papists"
+   },
+   "speaker": "Drummond, to the High Sheriff of Surrey",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Drummond lists why Roman claims should be resisted, including loyalty to the Crown, confession, transubstantiation and the denial of lay Bible reading.",
+   "limit": "Hostile polemic, written when a cardinal had been sent to England. Its accusations against priests are not established facts."
+  }
+ ]
+}

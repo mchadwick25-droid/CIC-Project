@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-21-lat/mansi-xxi-the-council-of-troyes-and-the-latin-rule-of-the-te",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-21-lat_welter-facsimile1903.txt",
+ "title": "The Council of Troyes and the Latin Rule of the Templars (Mansi, volume 21)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-21-lat_welter-facsimile1903--mansi-xxi-the-council-of-troyes-and-the-latin-rule-of-the-templa"
+ ],
+ "work_lines": [
+  34372,
+  35917
+ ],
+ "in_brief": "Mansi's entry for the Council of Troyes prints an account quoted from William of Tyre, then the Latin Rule of the Templars with its prologue. The Rule orders prayer, food, dress and discipline for a religious knighthood. The entry gives both 1127 and 1128.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The entry has an editorial heading, a passage from William of Tyre, then the Templars' Rule: a prologue, a list of those present, and numbered chapters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34427,
+     "words": "Hac de Templariis Tyrius"
+    },
+    {
+     "line": 34429,
+     "words": "regula Templariorum , quam ex bibliotheca"
+    },
+    {
+     "line": 34596,
+     "words": "INCIPIT REGULA PAUPERUM COMMI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editorial heading puts the grant of the Rule and white habit in 1127, under Pope Honorius II, in the order's ninth year.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 34375,
+     "words": "anno fux inftitute religionis nono"
+    },
+    {
+     "line": 34376,
+     "words": "anno Domini Mcxxvil"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The prologue itself says the council met at Troyes on Saint Hilary's feast in 1128, the ninth year of the knighthood.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 34541,
+     "words": "folemnitate S. Hilarii"
+    },
+    {
+     "line": 34542,
+     "words": "ab incarnato Dei Filio, ab incho"
+    },
+    {
+     "line": 34543,
+     "words": "militiz 1x. ad Trecas"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The prologue's writer names himself John Michaelensis. He says the council and the abbot of Clairvaux ordered him to serve as its scribe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34566,
+     "words": "ego Joannes Michaclenfis"
+    },
+    {
+     "line": 34567,
+     "words": "juflu concilii ac venerabilis"
+    },
+    {
+     "line": 34570,
+     "words": "humilis {criba effe"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The prologue says the council heard the knighthood's way of life, chapter by chapter, from its master Hugh, who attended with some brothers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34516,
+     "words": "Ipfe vero magifter militia"
+    },
+    {
+     "line": 34546,
+     "words": "ipfius magiftri Hugonis audire meruimus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The prologue says matters the council could not settle from memory or reckoning were left to Pope Honorius and Patriarch Stephen of Jerusalem, with the Templar chapter's assent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34553,
+     "words": "fenti concilio nequivit"
+    },
+    {
+     "line": 34555,
+     "words": "confulte , providentiz & difcretioni"
+    },
+    {
+     "line": 34560,
+     "words": "nis capitulf unanimiter commendavimus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The Rule speaks for the churchmen of the council in favour of the new knighthood. The prologue lists a papal legate, archbishops, bishops, abbots including Bernard, and lay witnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34573,
+     "words": "Primus quidem refedit Mattheus"
+    },
+    {
+     "line": 34483,
+     "words": "fupra nominatus abbas Bernar"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The Rule addresses those who renounce their own wills to fight for the true king, and calls in men who had followed secular knighthood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34453,
+     "words": "Mnibus in primis fermo nofter"
+    },
+    {
+     "line": 34459,
+     "words": "qui ufque nunc militiam fecularem"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The account of the council before the Rule is quoted from William of Tyre, book 12, chapter 7.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34379,
+     "words": "Cta concilii, tempus"
+    },
+    {
+     "line": 34382,
+     "words": "rins lib. 12. cap.7"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "William of Tyre's passage is critical: it says the Templars later withdrew obedience from the patriarch of Jerusalem and took tithes and first fruits from churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34418,
+     "words": "bet unde cafum patiatur , domino patriarche"
+    },
+    {
+     "line": 34422,
+     "words": "denegantes: {ed & ecclefiis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editorial note says the Rule added here was received from the library of Saint Victor in Paris.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34429,
+     "words": "quam ex bibliotheca"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The Rule and prologue are printed here in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34453,
+     "words": "Mnibus in primis fermo nofter"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is volume 21 of Mansi's collection, a Venice printing by Antonio Zatta, reproduced in facsimile for H. Welter in 1903.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "APUD ANTONIUM ZATTA"
+    },
+    {
+     "line": 143,
+     "words": "Editionis principis exemplum ab Huberto Welter"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is uncorrected: columns and margin notes are interleaved, and some sentences sit far from their chapter. Check wording against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35404,
+     "words": "cedat, hoftem fine culpa feriat"
+    },
+    {
+     "line": 35494,
+     "words": "religioni militiam admi"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "uncertainty",
+   "looked_in": "the entry, lines 34372-35917, for a note weighing which chapters were added after the council"
+  },
+  {
+   "field": "place",
+   "looked_in": "nothing sought beyond Troyes, named at lines 34382-34383 and 34543"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "William of Tyre on the Templars' Rule and later growth",
+   "ref": "Heading extract, Tyre 12.7",
+   "lines": [
+    34379,
+    34425
+   ],
+   "anchor": {
+    "line": 34391,
+    "words": "Cumque jam annis novem in"
+   },
+   "speaker": "William of Tyre, as quoted",
+   "questions": [],
+   "establishes": "Troyes gave a rule and white habit by order of pope and patriarch; numbers and property then grew greatly, and the order later withdrew from the patriarch's obedience.",
+   "limit": "One chronicler's account, quoted by the editor; written after the growth it describes, and critical at the end."
+  },
+  {
+   "id": "p2",
+   "label": "How the council approved the Rule",
+   "ref": "Prologue of the Rule",
+   "lines": [
+    34450,
+    34593
+   ],
+   "anchor": {
+    "line": 34527,
+    "words": "Placuit itaque concilio"
+   },
+   "speaker": "John Michaelensis, scribe, for the council",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Master Hugh reported the observance; the council judged it from Scripture, left some points to pope and patriarch, and lists churchmen and laymen present.",
+   "limit": "The council's own framing, favourable to the knighthood; one synod's procedure, not a general account of how councils worked."
+  },
+  {
+   "id": "p3",
+   "label": "Prayer, and care for a dead brother",
+   "ref": "Rule, opening chapters",
+   "lines": [
+    34596,
+    34730
+   ],
+   "anchor": {
+    "line": 34665,
+    "words": "Quando vero quilibet fratrum remanentium"
+   },
+   "speaker": "The council, as the Rule",
+   "questions": [
+    "C7.S3",
+    "C3.S5",
+    "C10.S4"
+   ],
+   "establishes": "Knights hear the daily office or say set Lord's Prayers; for a dead brother there are Mass, a hundred Lord's Prayers, and food for a poor man for forty days.",
+   "limit": "Rules for one military order; they show what was prescribed, not what was done. The columns are interleaved."
+  },
+  {
+   "id": "p4",
+   "label": "Meals, fasting, reading and bread for the poor",
+   "ref": "Rule, chapters on the table",
+   "lines": [
+    34764,
+    34935
+   ],
+   "anchor": {
+    "line": 34780,
+    "words": "In hebdomada namque"
+   },
+   "speaker": "The council, as the Rule",
+   "questions": [
+    "C7.S5",
+    "C12.S1"
+   ],
+   "establishes": "Meals in silence with holy reading, meat normally three times a week, vegetable days, Friday Lenten food in season, and a tenth of the bread for alms.",
+   "limit": "A rule for these knights; lay or monastic diet elsewhere cannot be read from it."
+  },
+  {
+   "id": "p5",
+   "label": "A new kind of religious life: fighting as service",
+   "ref": "Rule, chapters 48-51",
+   "lines": [
+    35404,
+    35502
+   ],
+   "anchor": {
+    "line": 35460,
+    "words": "atque increduios, qui femper Vir"
+   },
+   "speaker": "The council, as the Rule",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "The brothers are told to lay down their lives and destroy from the earth unbelievers who threaten Christ; the Rule calls religion joined to knighthood new and lets them hold land and people.",
+   "limit": "A council's charter for an armed order; it is not the view of all Christians. One key clause stands apart in the scan, at line 35404."
+  },
+  {
+   "id": "p6",
+   "label": "Married brothers, no sisters, and children",
+   "ref": "Rule, chapters 55-56 and 62",
+   "lines": [
+    35545,
+    35623
+   ],
+   "anchor": {
+    "line": 35603,
+    "words": "Sorores quidem amplius periculofum"
+   },
+   "speaker": "The council, as the Rule",
+   "questions": [
+    "C8.S4",
+    "C8.S7"
+   ],
+   "establishes": "Married men may share the brotherhood without the white mantle; no more sisters are to be taken; children wait until they can bear arms.",
+   "limit": "Discipline of one order; its warning about women reflects the lawgivers' view. Two columns are interleaved."
+  },
+  {
+   "id": "p7",
+   "label": "White for knights, black or brown for others",
+   "ref": "Rule, chapters on dress",
+   "lines": [
+    34938,
+    35061
+   ],
+   "anchor": {
+    "line": 35046,
+    "words": "montanis partibus quidam pfeudofratres"
+   },
+   "speaker": "The council, as the Rule",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "Professed knights wear white for chastity; squires and servants wear black or brown, because false brothers in white had caused scandal.",
+   "limit": "Shows rank inside the order as ruled; it does not describe how members were recruited by class."
+  }
+ ]
+}

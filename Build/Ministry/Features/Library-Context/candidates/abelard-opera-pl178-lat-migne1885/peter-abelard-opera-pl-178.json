@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "edition",
-   "statement": "This is Migne's Patrologia Latina volume 178 (Paris, 1885). Its title page says it follows the Paris edition of 1626, adding works that edition lacked.",
+   "statement": "This is Migne's Patrologia Latina volume 178 (Paris, 1885). Its title leaf, a typed replacement for the lost original, says it follows the Paris edition of 1626 and adds works lacking there.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -60,6 +60,10 @@
     {
      "line": 32,
      "words": "Parisiis, apud Garnier Fratres, 1885"
+    },
+    {
+     "line": 3,
+     "words": "typescript replacement title leaf"
     }
    ]
   },
@@ -206,6 +210,44 @@
     {
      "line": 6788,
      "words": "reperia sunt"
+    },
+    {
+     "line": 6787,
+     "words": "qui Sontentiarum d.calur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The volume prints a summary of theology under Abelard's name. Its 1835 editor thought it likely that another learned man, perhaps a pupil, wrote it down from Abelard's teaching.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 145721,
+     "words": "Haud vero absimile videtur"
+    },
+    {
+     "line": 145723,
+     "words": "sed alium quemdam hominem doctum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "Yes and No is reprinted from the 1851 Marburg edition of Henke and Lindenkohl, who present theirs as the first complete one, using a Munich manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102450,
+     "words": "imum integrum ediderunt Ernestus"
+    },
+    {
+     "line": 102454,
+     "words": "Marburgi Cattorum"
     }
    ]
   }
@@ -261,8 +303,8 @@
    "label": "Abelard's statement of what he believes",
    "ref": "Apology or Confession of Faith",
    "lines": [
-    6672,
-    6795
+    6671,
+    6796
    ],
    "anchor": {
     "line": 6750,
@@ -303,8 +345,8 @@
    "label": "Doubting leads us to inquire",
    "ref": "Prologue to Yes and No",
    "lines": [
-    103380,
-    103545
+    103369,
+    103514
    ],
    "anchor": {
     "line": 103487,
@@ -316,7 +358,7 @@
     "C5.S3a",
     "C6.S4"
    ],
-   "establishes": "Scripture may not be charged with error, later writers may be judged freely, and frequent questioning is the first key to wisdom.",
+   "establishes": "Quoting Augustine and Jerome, he sets the canonical scriptures beyond error and leaves later writers open to free judgement. He calls frequent questioning the first key to wisdom.",
    "limit": "A scholar's rule of method for reading disagreeing authorities; the freedom he grants is for later writings, not the canonical books."
   },
   {
@@ -325,7 +367,7 @@
    "ref": "Ethics, ch. 3",
    "lines": [
     48050,
-    48110
+    48146
    ],
    "anchor": {
     "line": 48055,
@@ -364,7 +406,7 @@
    "ref": "Ethics, chs. 24-25",
    "lines": [
     50539,
-    50660
+    50745
    ],
    "anchor": {
     "line": 50545,

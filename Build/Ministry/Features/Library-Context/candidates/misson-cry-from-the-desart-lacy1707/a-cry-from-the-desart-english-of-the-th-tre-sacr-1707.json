@@ -1,0 +1,450 @@
+{
+ "schema_version": 1,
+ "work_key": "misson-cry-from-the-desart-lacy1707/a-cry-from-the-desart-english-of-the-th-tre-sacr-1707",
+ "file": "misson_cry-from-the-desart_lacy1707.txt",
+ "title": "A Cry from the Desart (English of the Théâtre sacré, 1707)",
+ "row_ids": [
+  "misson_cry-from-the-desart_lacy1707--a-cry-from-the-desart-english-of-the-theatre-sacre-1707"
+ ],
+ "work_lines": [
+  12,
+  11196
+ ],
+ "in_brief": "A 1707 English collection of testimonies, with John Lacy's preface, about inspired prophesying in the Cevennes. Witnesses lately in London tell what they saw, and Lacy argues the inspiration was from God. London's French church answered it in 1708, calling the work a contrivance.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translator credits Mr. Misson with the pains of collecting the testimonies. John Lacy's name stands on the title page as translator and author of the preface.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1818,
+     "words": "particularly to the Honour of Mr. Miſſon"
+    },
+    {
+     "line": 41,
+     "words": "John Lacy, TY"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The book gathers extracts from published writers, letters, and testimonies of eye and ear witnesses lately living in London. It reports that twelve named people swore to theirs before two Masters in Chancery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1744,
+     "words": "this ſmall Treatiſe are Quotations out of the Books of"
+    },
+    {
+     "line": 1747,
+     "words": "thoſe written by their own Hands, are tbe"
+    },
+    {
+     "line": 1799,
+     "words": "Clhbarras, did onthe fixth of March laſt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "Lacy calls the testimonies a translation of the French ones, which carry a preface by Mr. Misson.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 587,
+     "words": "Mr. Miſſon, in his"
+    },
+    {
+     "line": 590,
+     "words": "face to the French Teſtimonials, of which theſe are a"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The held copy's header dates this second edition 1707. Many of the dated statements were given in the opening months of that year, and recall events from years before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1707"
+    },
+    {
+     "line": 6532,
+     "words": "DURAND FAGE declared bn the 2306 of"
+    },
+    {
+     "line": 7696,
+     "words": "of March 1706-7."
+    },
+    {
+     "line": 1799,
+     "words": "Clhbarras, did onthe fixth of March laſt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "This is the second edition. Lacy says persecution of those concerned since the first edition has for now kept back further proofs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "The Second Edition"
+    },
+    {
+     "line": 556,
+     "words": "riſen upon thoſe, who have been concerned in be"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Lacy says printing bare matters of fact brought reproaches on him and others for abetting impostors, so he sets out why they think otherwise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 751,
+     "words": "the Printing of bare Matters of Fact, having occafion'd"
+    },
+    {
+     "line": 752,
+     "words": "upon my ſelf and ſeveral more, ſome Reproaches for"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Lacy writes as a convinced supporter. After visiting the Cevennes natives then in London, he says he was fully satisfied that divine inspiration in the Cevennes was true.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 526,
+     "words": "he viſited all the Natives of the Cevennes that were"
+    },
+    {
+     "line": 528,
+     "words": "full Satisfaction in himſelf, of the Truth of Divine"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The preface speaks to English readers. It suggests the inspired coming to England may bring a message suited to the English and to all the world.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 501,
+     "words": "the Circumſtances of that People) coming into"
+    },
+    {
+     "line": 505,
+     "words": "ſage as ſuitable to us likewiſe, and to all the World."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Lacy reports that the Savoy Consistory censured Marion, Fage and Cavalier as impostors on 5 January, and French churches barred them from communion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 575,
+     "words": "a Cenſure paſſed againſt them in the Save Conſiſtory"
+    },
+    {
+     "line": 579,
+     "words": "time they are by the Frenth"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The translator says he heard most certificates taken, saw no improper pressure, and that witnesses were told to say no more than they could affirm on oath.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1821,
+     "words": "believes never elſe, was there any indecent Urgentaes"
+    },
+    {
+     "line": 1829,
+     "words": "every one was deſired tn ſay no more than be was"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The witness John Cavalier of Sauve calls the troop leader Cavalier his cousin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4744,
+     "words": "JOHN CAVALIER of Sauye declared on the 31"
+    },
+    {
+     "line": 5802,
+     "words": "Our Leader Cavalier my Couſin"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Some opening matter is quoted from other writers, among them Brueys of Montpellier, whose hostile history was printed by the King's authority. Those extracts are his words, not the witnesses'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2114,
+     "words": "de Brueys of Montpellier, printed at Paris by Francs"
+    },
+    {
+     "line": 2115,
+     "words": "Muguet Anno 1692, by the King's Authority"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "A 1708 French examination, catalogued under London's French Church, calls the collection contrived to dazzle readers. It cites people from Montpellier who had not heard of Clary's fire there or disbelieved it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "french-church-of-london_examen-du-theatre-sacre-fra_1708.txt",
+     "line": 160,
+     "words": "un Ouvrage fait"
+    },
+    {
+     "file": "french-church-of-london_examen-du-theatre-sacre-fra_1708.txt",
+     "line": 2339,
+     "words": "Le feu de Clary, dont il eſt fait mention"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Lacy reports the inspired in London announcing God's kingdom over the whole earth within three years. He grants that if nothing visible follows, the error of believing them will soon vanish.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1517,
+     "words": "in the ſhorr Term of Three Years"
+    },
+    {
+     "line": 1640,
+     "words": "ſpace of time; ſo that if nothing ſhould viſibly appear"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "The held copy's header gives London as the place of printing, and several witnesses' statements are headed as declared there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "London: printed by B. Bragg"
+    },
+    {
+     "line": 7695,
+     "words": "declared what follows at London the 6th"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Lacy tests the inspiration by Scripture and by its fruits",
+   "ref": "Preface, 4th and following considerations",
+   "lines": [
+    1035,
+    1117
+   ],
+   "anchor": {
+    "line": 1035,
+    "words": "Athly. The Holy Seriprure 1s undoubtedly the"
+   },
+   "speaker": "John Lacy, translator, in his own preface",
+   "questions": [
+    "C2.S4",
+    "C13.S3"
+   ],
+   "establishes": "Lacy holds Scripture to be the test, and says the inspired discourses agree with sound doctrine, including the Trinity, the Lord's Supper, prayer and psalms.",
+   "limit": "A supporter's case, argued to English readers. It reports what he says he heard. The scan has garbled lines."
+  },
+  {
+   "id": "p2",
+   "label": "Women, children and Joel: who may be inspired",
+   "ref": "Preface, on women and the young",
+   "lines": [
+    1222,
+    1270
+   ],
+   "anchor": {
+    "line": 1234,
+    "words": "of, the Scriptures; ſome object to the Inſpiratian f"
+   },
+   "speaker": "John Lacy, translator",
+   "questions": [
+    "C8.S2",
+    "C2.S4"
+   ],
+   "establishes": "Lacy answers objections to inspired women with Old and New Testament prophetesses, and separates God speaking through a woman from women preaching as ordinary ministers.",
+   "limit": "His argument, not the Cevennes witnesses' own. It defends extraordinary gifts, not women holding ordinary office."
+  },
+  {
+   "id": "p3",
+   "label": "A sceptical youth is exposed by child prophets and converted",
+   "ref": "Testimony of John Cavalier of Sauve",
+   "lines": [
+    4744,
+    5145
+   ],
+   "anchor": {
+    "line": 4772,
+    "words": "tance invited me to go to an Aſſembly of People, that"
+   },
+   "speaker": "John Cavalier of Sauve, witness, speaking of his youth",
+   "questions": [
+    "C2.S4",
+    "C7.S4"
+   ],
+   "establishes": "Cavalier tells how inspired boys seemed to speak his thoughts, how one preached on Isaiah 55, and how he himself was then seized.",
+   "limit": "One man's later account, given in London in support of the prophets. The scan breaks up the column in places."
+  },
+  {
+   "id": "p4",
+   "label": "Clary stands in the fire to answer doubters",
+   "ref": "Testimony of John Cavalier of Sauve, August 1703",
+   "lines": [
+    5802,
+    6065
+   ],
+   "anchor": {
+    "line": 5873,
+    "words": "my Power among you, when I have made you ſee fo ma-"
+   },
+   "speaker": "John Cavalier of Sauve, eyewitness by his own account",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Cavalier says Clary exposed two spies, then stood in a wood fire under inspiration when some doubted, and came out unharmed.",
+   "limit": "A believer's account; Fage in this book also describes it. It shows what witnesses claimed. The 1708 French examination reports other explanations, including a short stay and a gap in the fire.",
+   "read_with": "French Church of London, Examen du Théâtre sacré (1708), on Clary's fire"
+  },
+  {
+   "id": "p5",
+   "label": "Who was admitted to communion, and how inspiration directed war",
+   "ref": "Testimony of Durand Fage",
+   "lines": [
+    7165,
+    7447
+   ],
+   "anchor": {
+    "line": 7187,
+    "words": "Lord's Supper; by one Inſpiration in particular, it"
+   },
+   "speaker": "Durand Fage, Camisard witness",
+   "questions": [
+    "C7.S2",
+    "C2.S4",
+    "C9.S4"
+   ],
+   "establishes": "Fage says inspirations screened soldiers before communion and governed the troop's decisions, and that inspired speech made them fearless in battle.",
+   "limit": "One fighter's memory of his own troop. The pages have garbled patches."
+  },
+  {
+   "id": "p6",
+   "label": "A family's inspiration and children speaking French",
+   "ref": "Testimony of John Vernet",
+   "lines": [
+    2781,
+    2970
+   ],
+   "anchor": {
+    "line": 2792,
+    "words": "my own Mother, my Brother, my Two Siſters, and"
+   },
+   "speaker": "John Vernet, witness",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Vernet says his mother and sisters spoke French under inspiration and urged repentance, and tells of hearing a cradle-age child speak.",
+   "limit": "One witness's memory, declared in London. He says he heard the cradle-age child himself but recalls little of its words; another infant preacher he knows only by talk."
+  },
+  {
+   "id": "p7",
+   "label": "Papist boys jailed as inspired, and two Camisards burned at Montpellier",
+   "ref": "Testimony headed M. R. of Montpellier",
+   "lines": [
+    10818,
+    10980
+   ],
+   "anchor": {
+    "line": 10924,
+    "words": "two young Men of thoſe they"
+   },
+   "speaker": "A woman of Montpellier, named in the French text as Mademoiselle M. P., now wife of M. R.",
+   "questions": [
+    "C9.S1",
+    "C9.S5"
+   ],
+   "establishes": "She describes the jailing of three inspired Papist boys, later released into the army. On a kinsman's report, she tells how two Camisards, broken and burned, rose from the fire and were pushed back.",
+   "limit": "She was in Montpellier but had the execution, with its claimed wonder, from a kinsman. The scan misreads the year as 1905; the French text gives 1705.",
+   "read_with": "The French text, Bost's 1847 reprint, deposition XVI"
+  },
+  {
+   "id": "p8",
+   "label": "A hostile history describes the Dauphiny prophets and their suppression",
+   "ref": "Extracts from Brueys on the movement of 1688",
+   "lines": [
+    2114,
+    2442
+   ],
+   "anchor": {
+    "line": 2285,
+    "words": "Strength, he ſer one of the Pſalms of Maro or of Beza."
+   },
+   "speaker": "Brueys of Montpellier, hostile historian, quoted in extracts",
+   "questions": [
+    "C9.S1",
+    "C9.S5",
+    "C7.S4"
+   ],
+   "establishes": "The extracts describe mass prophesying from June 1688, assemblies with prayer and psalms, and killings, prisons and gallows used to stop it.",
+   "limit": "An opponent's words, selected by the compiler. Its contempt is Brueys's, and the dates and numbers are his."
+  }
+ ]
+}

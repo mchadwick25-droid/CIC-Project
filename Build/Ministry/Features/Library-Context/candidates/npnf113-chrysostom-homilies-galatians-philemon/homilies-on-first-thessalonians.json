@@ -1,0 +1,392 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf113-chrysostom-homilies-galatians-philemon/homilies-on-first-thessalonians",
+ "file": "npnf113_chrysostom-homilies-galatians-philemon.xml",
+ "title": "John Chrysostom's homilies on First Thessalonians",
+ "row_ids": [
+  "npnf113_chrysostom-homilies-galatians-philemon--homilies-on-first-thessalonians"
+ ],
+ "work_lines": [
+  32288,
+  37245
+ ],
+ "in_brief": "Eleven sermons by John Chrysostom on First Thessalonians, which the Oxford preface places at Constantinople. They join comment to moral appeals, including severe words to the bereaved and an argument that hell is real.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives these homilies as John Chrysostom's, under the title he held as archbishop of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32295,
+     "words": "homilies of St. John Chrysostom,"
+    },
+    {
+     "line": 32297,
+     "words": "archbishop of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Eleven homilies expound First Thessalonians in order, joining verse-by-verse comment to moral appeals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32313,
+     "words": "1 Thessalonians i. 1–3"
+    },
+    {
+     "line": 36813,
+     "words": "1 Thessalonians v. 19–22"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The Oxford preface places these sermons at Constantinople, and in Homily VIII the preacher speaks of the office in which he presides over his hearers.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 18742,
+     "words": "The present Volume completes the commentaries"
+    },
+    {
+     "line": 18744,
+     "words": "delivered at Constantinople, and one may perhaps"
+    },
+    {
+     "line": 35816,
+     "words": "this office also in which I preside over you"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The preface dates the sermons to his years presiding over that church, citing Homily VIII; these remarks do not fix a year.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 18746,
+     "words": "He refers several times to his responsibility"
+    },
+    {
+     "line": 18751,
+     "words": "express for them. Hom. viii. on 1"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The preface thinks Homily VIII seems to be the one referred to in Homily III on Philemon, since it promises to treat a subject again.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18754,
+     "words": "Hom. viii. on 1 Thessalonians,"
+    },
+    {
+     "line": 18756,
+     "words": "Philemon, as it contains a promise"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He speaks directly to hearers who include women given to loud mourning, young men who go to the theatre, and rich men.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34833,
+     "words": "Hear this, ye women, as many of"
+    },
+    {
+     "line": 34631,
+     "words": "For when you go up to the theater"
+    },
+    {
+     "line": 37234,
+     "words": "disbelievest, thou who art rich"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The American editor says the Constantinople sermons on these letters seem generally to have been left to shorthand reporters and later editors.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 421,
+     "words": "and seem to have been generally"
+    },
+    {
+     "line": 422,
+     "words": "left afterwards to the mercy of shorthand reporters"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The Oxford translation of this series is by James Tweed, revised in the American edition by John A. Broadus, mainly following Field's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18806,
+     "words": "and for the rest of the volume, to the Rev. James Tweed"
+    },
+    {
+     "line": 18728,
+     "words": "rev. jOHN A. BROADUS,"
+    },
+    {
+     "line": 547,
+     "words": "as the rest, has been conformed to Field’s text"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The sermons are translated from Greek, and the editor's notes report where Greek manuscripts differ, sometimes with a common altered text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36508,
+     "words": "Field here retains the common text"
+    },
+    {
+     "line": 532,
+     "words": "Thessalonians, together with the Catena, satisfied him"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He sets the priest's work, praying, baptizing and admonishing, as a reason for hearers to love and obey him despite rebuke.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36463,
+     "words": "prays for thee, because he ministers to thee"
+    },
+    {
+     "line": 36483,
+     "words": "to you. Let no one raise divisions"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "In Homily VIII he reads Sodom's punishment as for men's passion for boys, within an argument that hell is real. Handle the passage with care.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35660,
+     "words": "certainly, yet but one. The men of that time had a passion for"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "To the bereaved he says God may have taken a husband or child because they were loved more than God. It is severe counsel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34880,
+     "words": "safety, and not God!"
+    },
+    {
+     "line": 34887,
+     "words": "On this account also God hath taken him"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the Oxford preface, lines 18735-18821, and the opening of Homily I, lines 32290-32340, for why the series was preached"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "One rule of chastity for every marriage",
+   "ref": "Homily V on 1 Thessalonians 4:3-8",
+   "lines": [
+    34426,
+    34511
+   ],
+   "anchor": {
+    "line": 34470,
+    "words": "So that even if thou shouldest"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He calls it the same crime to defile the Empress or one's own married slave woman. A married man who goes with an unmarried woman also commits adultery, though Roman law does not punish it.",
+   "limit": "Addressed here to men; it states his teaching, not how hearers lived."
+  },
+  {
+   "id": "p2",
+   "label": "Work with your hands",
+   "ref": "Homily VI on 1 Thessalonians 4:11-12",
+   "lines": [
+    34734,
+    34772
+   ],
+   "anchor": {
+    "line": 34742,
+    "words": "He shows of how many evils"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C10.S7",
+    "C12.S3"
+   ],
+   "establishes": "He praises manual work that lets one give to others, and says outsiders mock Christians who are healthy yet beg, calling them Christ-mongers.",
+   "limit": "His comment on Paul's charge; the outsiders' jibe is reported by him."
+  },
+  {
+   "id": "p3",
+   "label": "Grief for the dead",
+   "ref": "Homily VI on 1 Thessalonians 4:13",
+   "lines": [
+    34808,
+    34995
+   ],
+   "anchor": {
+    "line": 34833,
+    "words": "Hear this, ye women, as many of"
+   },
+   "speaker": "Chrysostom, voicing a widow's complaint in order to answer it",
+   "questions": [
+    "C12.S5",
+    "C14.S1"
+   ],
+   "establishes": "He rebukes wailing as unbelief, gives voice to a widow's real losses, and answers that God protects and that love of God should come first.",
+   "limit": "The widow's speech is the preacher's own composing. His answers are one preacher's, and severe."
+  },
+  {
+   "id": "p4",
+   "label": "How can a devoured body rise?",
+   "ref": "Homily VII on 1 Thessalonians 4:15",
+   "lines": [
+    35211,
+    35264
+   ],
+   "anchor": {
+    "line": 35214,
+    "words": "A certain one"
+   },
+   "speaker": "Chrysostom, quoting the objection in order to answer it",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "He sets out the objection of a drowned man eaten by fish and others, and answers from God's power and from plants growing from seed.",
+   "limit": "An argument with doubters, some Greek and some counted faithful. The objection is known here only as he reports it."
+  },
+  {
+   "id": "p5",
+   "label": "Proving that there is a hell",
+   "ref": "Homily VIII on 1 Thessalonians, end",
+   "lines": [
+    35643,
+    35829
+   ],
+   "anchor": {
+    "line": 35811,
+    "words": "I say not these things as"
+   },
+   "speaker": "Chrysostom, answering a hearer's doubt",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "He argues from Sodom, Scripture, history and unpunished wrongs that hell is real and lasting, saying he does not mean to frighten.",
+   "limit": "It shows that doubt about hell was voiced, as he reports it, and how one bishop answered."
+  },
+  {
+   "id": "p6",
+   "label": "Why love the priest who rebukes",
+   "ref": "Homily X on 1 Thessalonians 5:12-14",
+   "lines": [
+    36393,
+    36497
+   ],
+   "anchor": {
+    "line": 36413,
+    "words": "in the case of the Priest there is a great difficulty"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "He lists the resentments a priest meets, his work of prayer, baptism and visiting, and his power to exclude from the public prayers.",
+   "limit": "A leader's own view of clergy; it does not show how congregations saw them."
+  },
+  {
+   "id": "p7",
+   "label": "A slave woman's plea",
+   "ref": "Homily XI on 1 Thessalonians 5:27",
+   "lines": [
+    37039,
+    37066
+   ],
+   "anchor": {
+    "line": 37042,
+    "words": "was a certain maid-servant united to a wicked man"
+   },
+   "speaker": "Chrysostom, retelling a story he says he heard",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "A widow selling an offending slave decides to sell his slave wife with him rather than part them; the woman gets a friend of her mistress to plead for her, and succeeds.",
+   "limit": "A second-hand story told to teach respect for adjurations; its end includes a vision. The sale of people is assumed."
+  },
+  {
+   "id": "p8",
+   "label": "The poor at the church doors",
+   "ref": "Homily XI on 1 Thessalonians, end",
+   "lines": [
+    37134,
+    37243
+   ],
+   "anchor": {
+    "line": 37138,
+    "words": "gains no small instruction from the houses of prayer"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "He says the poor and maimed sit at the doors of churches and martyrs' chapels, share the same Table, and should be fed and invited.",
+   "limit": "His teaching on why the poor are there; the scene at the doors is as he describes it."
+  }
+ ]
+}

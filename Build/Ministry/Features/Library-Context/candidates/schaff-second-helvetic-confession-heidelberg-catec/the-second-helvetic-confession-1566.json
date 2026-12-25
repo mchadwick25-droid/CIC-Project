@@ -223,7 +223,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "By Schaff's note, bracketed sentences in chapter 17 are Bullinger's marginal replacement for a sharper attack on the pope, which he wanted cancelled. Other brackets, as in chapter 16, hold summary notes.",
+   "statement": "By Schaff's note, a bracketed passage in chapter 17 is Bullinger's marginal replacement for a sharper attack on the pope, which he wanted cancelled. Other brackets, as in chapter 16, hold summary notes.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -257,7 +257,7 @@
   {
    "id": "c15",
    "field": "dependency",
-   "statement": "Schaff says it is preceded by the imperial edict of 380 against heresy and a short Trinitarian creed ascribed to Pope Damasus, to show agreement with the ancient church.",
+   "statement": "Schaff says it is preceded by the imperial edict of 380 on orthodoxy and heresy, and inserts a short creed ascribed to Pope Damasus, because it holds the Reformed faith agrees with the ancient church.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

@@ -295,7 +295,7 @@
   {
    "id": "c15",
    "field": "perspective",
-   "statement": "Macler takes Sebeos for a contemporary who saw most of what he tells, but who reports events without critical examination and gives no sign of written sources.",
+   "statement": "Macler takes Sebeos for a contemporary who saw most of what he tells, and who reports without critical examination. He names no written sources, though Macler thinks he drew on Byzantine authors.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -310,13 +310,17 @@
     {
      "line": 263,
      "words": "Sebeos ne donne aucune indication de sources ecrites"
+    },
+    {
+     "line": 268,
+     "words": "servi des auteurs byzantins"
     }
    ]
   },
   {
    "id": "c16",
-   "field": "date",
-   "statement": "The held studies date Khosrau's assembly differently. Ter-Minassiantz puts it after Jerusalem's fall in 614, perhaps in 616. The East Syrian record gives the king's twenty-third year, which Braun counts from June 612.",
+   "field": "uncertainty",
+   "statement": "Khosrau's assembly is dated differently. Ter-Minassiantz puts it after Jerusalem's fall in 614, perhaps 616. The East Syrian record of what Braun calls perhaps the same meeting gives the king's twenty-third year, from June 612.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -329,6 +333,11 @@
      "file": "synodicon-orientale_das-buch-der-synhados-deu_braun1900.txt",
      "line": 14954,
      "words": "zigsten Jahre des Kosrav Bar Hormizd"
+    },
+    {
+     "file": "synodicon-orientale_das-buch-der-synhados-deu_braun1900.txt",
+     "line": 14984,
+     "words": "Diese Disputation ist viell. identisch"
     },
     {
      "file": "synodicon-orientale_das-buch-der-synhados-deu_braun1900.txt",

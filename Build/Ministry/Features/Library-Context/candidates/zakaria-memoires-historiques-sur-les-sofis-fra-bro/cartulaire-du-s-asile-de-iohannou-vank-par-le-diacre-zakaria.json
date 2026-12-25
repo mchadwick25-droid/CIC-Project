@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "zakaria-memoires-historiques-sur-les-sofis-fra-bro/cartulaire-du-s-asile-de-iohannou-vank-par-le-diacre-zakaria",
+ "file": "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876.txt",
+ "title": "Deacon Zakaria's register of the monastery of Hovhannavank (French translation, 1876)",
+ "row_ids": [
+  "zakaria_memoires-historiques-sur-les-sofis-fra_brosset1876--cartulaire-du-s-asile-de-iohannou-vank"
+ ],
+ "work_lines": [
+  8677,
+  10632
+ ],
+ "in_brief": "An Armenian deacon gathers what he can learn about his monastery, Iohannou-Vank: its founding tradition, lands, wall inscriptions, abbots, relics and his own family's story. He set to work in 1686, at an abbot's order. He uses documents and hearsay. We read it in Brosset's French.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer is Zakaria, a deacon from Kanaker. He says he had lived 47 years at the monastery; chapter XVI says fifty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8698,
+     "words": "Moi aussi, Zakaria, le dernier fils de"
+    },
+    {
+     "line": 8700,
+     "words": "étant venu résider durant 47 ans"
+    },
+    {
+     "line": 10612,
+     "words": "meurer durant 50 ans"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "He says he set to work in old age, at sixty, in Armenian year 1136, which the French edition gives as 1686.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8731,
+     "words": "à l’œuvre, aux jours de ma vieillesse"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "He had long wanted a full register, but was under masters and busy; after their deaths the abbot Sargis ordered him to do it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8724,
+     "words": "condac!) authentique du couvent"
+    },
+    {
+     "line": 8727,
+     "words": "Toutefois, après la mort de mes supérieurs"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A monastery register (condac): churches, lands, written and spoken witnesses, inscriptions recording gifts, the line of abbots, and relics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8724,
+     "words": "renfermant toutes les inscriptions"
+    },
+    {
+     "line": 10682,
+     "words": "XI. Propriétés et souvenirs."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He writes for those who come after, and calls on fellow believers in the Armenian faith not to despise his work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8735,
+     "words": "afin que la lecture en profite à ceux qui vien"
+    },
+    {
+     "line": 10616,
+     "words": "Enfants lumineux de la sainte vasque baptismale"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "He draws on histories, book colophons, inscriptions and informed old men, often asking the vartabied Arakel of Tabriz.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8733,
+     "words": "Au moyen des histoires, des mémentos, des inscriptions"
+    },
+    {
+     "line": 8805,
+     "words": "parmi eux se trouvait le varta"
+    },
+    {
+     "line": 10357,
+     "words": "comme je questionnais souvent le vartabied Ara"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as a member of the house, holds that Saint Gregory the Illuminator and King Trdat founded it, and admits that part of the evidence is hearsay.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8846,
+     "words": "nous donne la certitude qu’elle est l’œuvre"
+    },
+    {
+     "line": 8847,
+     "words": "Voilà ce que nous avons appris par"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Zakaria reports what the historian Arakel told of the founding. Brosset notes that Arakel's own book speaks of the monastery but does not say this.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8831,
+     "words": "Arakel, p. 308, 439, parle du couvent"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Notes report folios missing in at least three places; one says no other copy exists to fill them. A closing line says it was written by Grigor of Erivan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10146,
+     "words": "11 manquait ici quelques folios"
+    },
+    {
+     "line": 10381,
+     "words": "Iciil manquait deux folios à l'original"
+    },
+    {
+     "line": 10593,
+     "words": "Ici lacune d’un feuillet"
+    },
+    {
+     "line": 10632,
+     "words": "Écrit par le très pécheur Grigor d'Érivan"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "It was written in Armenian; the text held is Brosset's French, with his notes explaining Armenian words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8716,
+     "words": "i. e. Le diaconat en titre; le mot"
+    },
+    {
+     "line": 8828,
+     "words": "c'est le nom arménien"
+    },
+    {
+     "line": 9,
+     "words": "the translator's French rendering of Armenian originals"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Printed in St Petersburg in 1876 in the second volume of Brosset's collection of Armenian historians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Collection d'historiens arméniens, tome II"
+    },
+    {
+     "line": 374,
+     "words": "IMPRIMERIE DE L'ACADÉMIE IMPÉRIALE DES SCIENCES"
+    },
+    {
+     "line": 446,
+     "words": "les deux volumes de ma Collection"
+    },
+    {
+     "line": 461,
+     "words": "Cartulaire de Iohannon-Vank"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He traces his own family to noble Georgian hostages once held at the monastery, citing a family book that he says was lost in an earthquake.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10504,
+     "words": "mon père Zaké Mertitch était issu de ces fils d’Ibériens"
+    },
+    {
+     "line": 10509,
+     "words": "Ce livre, qui était chez moi, disparut lors"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In 1876 Brosset judged that Zakaria lacks critical sense but was educated, curious, fond of anecdotes and exact about events he had witnessed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "Cet auteur manque, il est vrai, de critique"
+    },
+    {
+     "line": 398,
+     "words": "exact dans le récit des faits dont il"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Brosset says he answers for neither the text nor his translation of the property names in one inscription.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9778,
+     "words": "Je ne réponds ni du texte"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why and how Zakaria compiled the register",
+   "ref": "Ch. I",
+   "lines": [
+    8687,
+    8740
+   ],
+   "anchor": {
+    "line": 8733,
+    "words": "Au moyen des histoires, des mémentos, des inscriptions"
+   },
+   "speaker": "Zakaria",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "His aim, the abbot's order, his age, and the kinds of sources he says he will use.",
+   "limit": "His own statement of method; it does not show how well he kept it."
+  },
+  {
+   "id": "p2",
+   "label": "The founding tradition and the Illuminator's cross",
+   "ref": "Ch. III",
+   "lines": [
+    8798,
+    8849
+   ],
+   "anchor": {
+    "line": 8815,
+    "words": "Où est la croix de l’Illuminateur"
+   },
+   "speaker": "Zakaria, quoting Arakel and pilgrims",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "He could find no founder named in the histories he read. From Arakel's account and pilgrims' measurement of a cross he concludes that the Illuminator and King Trdat built the house.",
+   "limit": "Hearsay, as he says himself. Brosset notes that Arakel's own book does not say what Zakaria reports from him."
+  },
+  {
+   "id": "p3",
+   "label": "Gifts written on the walls in return for masses",
+   "ref": "Ch. XI",
+   "lines": [
+    9377,
+    9468
+   ],
+   "anchor": {
+    "line": 9385,
+    "words": "donner - effets, propriétés, choses ouvragées"
+   },
+   "speaker": "Zakaria, then three donors' inscriptions",
+   "questions": [
+    "C10.S6",
+    "C3.S5"
+   ],
+   "establishes": "Donors gave property and recorded it on the walls. Three inscriptions, of 1216, 1217 and 1241, name yearly masses promised in return; a catholicos is promised forty-day commemorations after his death.",
+   "limit": "Inscriptions copied by Zakaria, as printed in French; they record one monastery's donors."
+  },
+  {
+   "id": "p4",
+   "label": "Lady Nana mourns her adopted son",
+   "ref": "Ch. XI, inscription after no. 14 (printed as 16)",
+   "lines": [
+    9732,
+    9750
+   ],
+   "anchor": {
+    "line": 9735,
+    "words": "Moi Nana, fille du grand chiliarque Sargis"
+   },
+   "speaker": "Nana, in an inscription on a cross",
+   "questions": [
+    "C12.S5",
+    "C3.S5",
+    "C8.S1"
+   ],
+   "establishes": "A noblewoman built a chapel and set up a cross on the tomb of a young vartabed she had adopted, asking others to remember him before God.",
+   "limit": "One donor's inscription, copied by Zakaria and translated; undated in these lines."
+  },
+  {
+   "id": "p5",
+   "label": "Abbot Zakaria: schools, common goods and feeding the poor",
+   "ref": "Ch. XIII",
+   "lines": [
+    10175,
+    10241
+   ],
+   "anchor": {
+    "line": 10229,
+    "words": "et forma quantité de disciples"
+   },
+   "speaker": "Zakaria the deacon",
+   "questions": [
+    "C10.S4",
+    "C10.S3",
+    "C12.S3"
+   ],
+   "establishes": "The abbot, from 1636, rebuilt, set up schools and had the deacon Zakaria teach the children, introduced common property and ordered that no poor person leave without food.",
+   "limit": "A pupil's praise of his own teacher."
+  },
+  {
+   "id": "p6",
+   "label": "The townspeople restore their abbot",
+   "ref": "Ch. XIII",
+   "lines": [
+    10294,
+    10346
+   ],
+   "anchor": {
+    "line": 10332,
+    "words": "le bas peuple de Carbi chassa les envieux"
+   },
+   "speaker": "Zakaria",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Opponents bribed supporters and took the abbot Sargis to secular judges; the common people of Carbi twice brought him back.",
+   "limit": "Told by a supporter of Sargis; two folios are missing in this account."
+  },
+  {
+   "id": "p7",
+   "label": "Saint George's relics and the Georgian hostages",
+   "ref": "Ch. XIV",
+   "lines": [
+    10353,
+    10445
+   ],
+   "anchor": {
+    "line": 10359,
+    "words": "Lorsque S. Georges fut martyrisé"
+   },
+   "speaker": "Zakaria, quoting Arakel",
+   "questions": [
+    "C13.S5",
+    "C16.S2"
+   ],
+   "establishes": "A tradition that lepers sought healing at the saint's body there. It was lent to Georgia against noble child hostages, the teeth and blood staying behind; Georgia kept the body and the hostages stayed.",
+   "limit": "A story told on Arakel's word. Brosset knows of no such king's son, yet accepts the core, since Zakaria claims descent from a hostage."
+  }
+ ]
+}

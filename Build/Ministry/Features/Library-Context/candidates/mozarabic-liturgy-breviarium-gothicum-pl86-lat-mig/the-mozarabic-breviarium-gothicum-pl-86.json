@@ -155,7 +155,7 @@
   {
    "id": "c9",
    "field": "date",
-   "statement": "The layers differ in age. Lorenzana says Corpus Christi and saints such as Thomas of Canterbury and Francis, commemorated in the book, are many centuries later than Isidore.",
+   "statement": "Layers differ in age. Lorenzana says Corpus Christi was composed after Berengar's errors, and saints such as Thomas of Canterbury and Francis came many centuries after a saint, apparently Isidore, whose name the scan loses.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -166,6 +166,10 @@
     {
      "line": 1098,
      "words": "sanctos Thomani Cantuariensem"
+    },
+    {
+     "line": 1100,
+     "words": "muliis saeculis post sanctum"
     }
    ]
   },
@@ -236,7 +240,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The scan is very rough and columns often run together. Leaves are misplaced too: part of the Office of the Dead stands inside the office for the sick, a fast-day leaf inside Saint John's feast.",
+   "statement": "The scan is very rough. A duplicate Office of the Dead leaf stands inside the office for the sick, and a duplicate fast-day leaf inside Saint John's feast; their proper leaves appear missing.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -251,6 +255,18 @@
     {
      "line": 10953,
      "words": "INCIPIT OFFICIUM JEJUNIORUM IN KALENDIS"
+    },
+    {
+     "line": 82939,
+     "words": "OFFiCIUM MOKTUORUM"
+    },
+    {
+     "line": 12582,
+     "words": "KNCIPIT OFFICIUM JEJUNIORUM IN KALENDIS"
+    },
+    {
+     "line": 82776,
+     "words": "[cxlvii] misericordia"
     }
    ]
   },
@@ -307,7 +323,7 @@
   {
    "id": "p2",
    "label": "An office for the sick",
-   "ref": "Office for one or several sick",
+   "ref": "Office for one or several sick, for a free Friday or when desired",
    "lines": [
     82503,
     82926
@@ -322,7 +338,7 @@
     "C12.S4"
    ],
    "establishes": "Christ is called the heavenly medicine; the church asks him to heal the wounds of sick believers, recalling his healing of Peter's mother-in-law.",
-   "limit": "A set service for a free Friday or when desired. It shows what was asked, not what people saw happen. Lines 82568-82755 are a misplaced leaf of the Office of the Dead; skip them."
+   "limit": "A set service: what was asked, not what people saw happen. Lines 82568-82755 are a stray Office of the Dead leaf. The proper leaf appears missing, with the end of Vespers and start of Matins."
   },
   {
    "id": "p3",
@@ -367,7 +383,7 @@
   {
    "id": "p5",
    "label": "Easter morning office",
-   "ref": "Easter Matins",
+   "ref": "Easter Sunday, Matins and Lauds",
    "lines": [
     50437,
     50711
@@ -380,7 +396,7 @@
    "questions": [
     "C7.S6"
    ],
-   "establishes": "Matins of the Resurrection: antiphons and prayers on the empty tomb and Mary's search, the Song of Moses and a paschal hymn.",
+   "establishes": "Matins and Lauds of the Resurrection: at Matins, antiphons and prayers on the empty tomb and Mary's search; at Lauds, the Song of Moses and a paschal hymn.",
    "limit": "Liturgical celebration, not an argument for the resurrection. The scan is rough and the columns are mixed."
   },
   {
@@ -389,7 +405,7 @@
    "ref": "Feast of Saint Eulalia of Barcelona, 12 February",
    "lines": [
     95777,
-    95960
+    95965
    ],
    "anchor": {
     "line": 95793,

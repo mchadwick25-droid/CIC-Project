@@ -1,0 +1,489 @@
+{
+ "schema_version": 1,
+ "work_key": "mogila-orthodox-confession-anon1762/the-orthodox-confession-of-the-catholic-and-apostolic-easter",
+ "file": "mogila_orthodox-confession_anon1762.txt",
+ "title": "The Orthodox Confession of the Catholic and Apostolic Eastern Church (Peter Mogila, 1762 English)",
+ "row_ids": [
+  "mogila_orthodox-confession_anon1762--the-orthodox-confession-of-the-catholic-and-apostolic-eastern-church-1762",
+  "mogila_orthodox-confession_anon1762--the-orthodox-confession-of-the-catholic-and-apostolic-eastern-church-1762-2",
+  "mogila_orthodox-confession_anon1762--the-orthodox-confession-of-the-catholic-and-apostolic-eastern-church-1762-3"
+ ],
+ "work_lines": [
+  10,
+  10969
+ ],
+ "in_brief": "An Orthodox confession of faith in question and answer, linked to Peter Mogila, Metropolitan of Kiev, and approved by the patriarchs in the 1640s. It covers faith, hope and love. This is its 1762 English, in a rough scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Nectarius of Jerusalem's letter says Peter Mogila, Metropolitan of Kiev, gathered bishops and learned men of his province, who agreed to set their exposition of faith in writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "Peter Mogilas, who lately departed piously"
+    },
+    {
+     "line": 207,
+     "words": "convened, in his metropolitical City"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Who drafted it is disputed. The 1898 editor says Mogila prepared, or rather revised, a catechism said to be by the abbot Isaias Koslovsky; the 1672 Synod of Jerusalem says Mogila compiled it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 159,
+     "words": "three  Bishops,  a  Catechism,  whose  author  is  said  to  have  been"
+    },
+    {
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+     "line": 758,
+     "words": "politan, Peter of Kieff, compiled"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Nectarius says delegates from Constantinople, among them Meletius Syrigus, met Russian delegates in Moldavia, purged the book of foreign doctrines, and sent it to the four patriarchs, who confirmed it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 256,
+     "words": "Aeli Hrigus, Doctor of the great Church"
+    },
+    {
+     "line": 301,
+     "words": "They also confirmed it with their Approbation"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The 1898 editor dates a provincial synod to 1640 and patriarchal approval to 1643; the reprint dates Patriarch Parthenius's approval to 11 March 1643.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 158,
+     "words": "or  rather  revised,  in  a  provincial  synod  (1640),  assisted  by"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 162,
+     "words": "and  in  1643  the  four  Patriarchs  approved  and  recommended"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 397,
+     "words": "March  in  the  Year  cidiocxliii."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The acts of the 1672 Synod of Jerusalem say the Eastern Church entirely received this book, compiled by Peter of Kiev and corrected by Meletius Syrigus at the instance of the Synod of Jassy.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+     "line": 756,
+     "words": "book intituled The Orthodox Confession of the"
+    },
+    {
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+     "line": 764,
+     "words": "this the Eastern Church hath entirely"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Nectarius says Mogila found his flock confused by new opinions of sectaries, and set out to restore the Russian Church to the purity of its doctrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "infected, With certain novel Opinions of Sectaries"
+    },
+    {
+     "line": 199,
+     "words": "utterly rooting out again, those novel Opinions"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Nectarius presents it as plain enough for the unlearned as well as the learned. He says copies, in Greek and Latin, were given away free at Lord Panagiota's expense.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 328,
+     "words": "Panagiotta, Interpreter to his imperial Majesty"
+    },
+    {
+     "line": 351,
+     "words": "fitted for the learned, but the unlearned"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a confession in question and answer, in three parts: faith, hope, and love, the last treating the commandments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 685,
+     "words": "SION ; namely, in the Hi Part we shall treat"
+    },
+    {
+     "line": 688,
+     "words": "In the Second, of Hope, and"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The patriarch and synod of Constantinople say they had not read the Latin translation printed opposite; they confirm only what is written in their own language.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 421,
+     "words": "Part: But not having read the Latin Tranflaoh"
+    },
+    {
+     "line": 423,
+     "words": "only confirm that, which is written in our own"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Nectarius presents it as the pure doctrine of the Greek and Eastern Church, free of novelty from other religions. The 1898 editor says Mogila aimed to combat the errors of Romanism and Calvinism.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "inasmuch as it hath no Admixture"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 154,
+     "words": "who  made  it  the  aim  of  his  life  to  combat  the  doctrinal  errors"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The 1898 editor reports that Anglican and Protestant divines generally called it tainted with Latinism because it agrees with expressions of Trent. He defends it as pure.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 167,
+     "words": "of  the  Council  of  Trent,  have  denounced  it  as  tainted  with"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 175,
+     "words": "guarantee  that  our  faith  is  here  represented"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the 1762 London printing, signed only 'the Translator'. An 1898 notice says the version is attributed to Philip Lodvel, and dates its first publication 1772.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "PRINTED A. D. Moc LxII"
+    },
+    {
+     "line": 63,
+     "words": "The TRANSLATOR"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 110,
+     "words": "Mogila  is  attributed  to  Philip  Lodvel,  otherwise"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 112,
+     "words": "1772.  Thus  having"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The held text is English, translated, its title page says, from the originals. Nectarius says the book was printed in Greek and Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "F N ThAnSLATED from he"
+    },
+    {
+     "line": 338,
+     "words": "our, and the Latin Languages"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held copy is a rough scan of an old microfilm, with garbled words, mixed-up headings and lines of junk. Check any quotation against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 571,
+     "words": "HAT doth it behove a Catholic and"
+    },
+    {
+     "line": 5000,
+     "words": "Whereas we here have Baptism"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Kimmel's 1843 preface judges that the first Kiev draft was in Russian, and says we do not know how much the delegates in Moldavia changed.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843.txt",
+     "line": 2825,
+     "words": "hoc symboli breviarium lingua Russica fuisse"
+    },
+    {
+     "file": "libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843.txt",
+     "line": 2919,
+     "words": "Quantum vero legati illi in breviario"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan dates Nectarius's letter 20 November, in a year that looks like 1672. The 1898 reprint and Kimmel's Greek and Latin give 1662.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 375,
+     "words": "Monastry, the xx Day of November"
+    },
+    {
+     "file": "mogila_orthodox-confession_overbeck1898.txt",
+     "line": 360,
+     "words": "Day  of  November  cioioclxii"
+    },
+    {
+     "file": "libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843.txt",
+     "line": 9641,
+     "words": "LXII. Novembris"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the translator's address and Nectarius's and Parthenius's letters, lines 63-460, for where the English was made"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Faith, good works, Scripture and tradition",
+   "ref": "Part I, opening questions",
+   "lines": [
+    571,
+    861
+   ],
+   "anchor": {
+    "line": 782,
+    "words": "From hence it is manifest that the Articles of"
+   },
+   "speaker": "The Confession, answering its own questions",
+   "questions": [
+    "C4.S1",
+    "C6.S4"
+   ],
+   "establishes": "Eternal life requires right faith and good works, not faith only. The articles of faith rest partly on Scripture, partly on church tradition, councils and fathers.",
+   "limit": "A seventeenth-century Orthodox statement as approved by its hierarchy, read in a 1762 English. It does not show what ordinary believers thought."
+  },
+  {
+   "id": "p2",
+   "label": "Original sin and free will",
+   "ref": "Part I, on the first article",
+   "lines": [
+    1936,
+    2139
+   ],
+   "anchor": {
+    "line": 2090,
+    "words": "What! is Free-will?"
+   },
+   "speaker": "The Confession, answering its own questions",
+   "questions": [
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "All share Adam's guilt and are born in sin. God predestines only good. Each may still choose good or evil, with grace helping and not overriding the will.",
+   "limit": "The church's confessional answer, not a survey of the debate. It cites Damascene and Basil in support."
+  },
+  {
+   "id": "p3",
+   "label": "Hell without end, prayer for the dead, no purgatory",
+   "ref": "Part I, questions 63 to 66",
+   "lines": [
+    3535,
+    3817
+   ],
+   "anchor": {
+    "line": 3722,
+    "words": "It is no where taught in the holy"
+   },
+   "speaker": "The Confession, answering its own questions",
+   "questions": [
+    "C3.S5",
+    "C3.S2"
+   ],
+   "establishes": "Torments after the last judgment are without end. Yet many sinners are freed from Hades by the Church's prayers, the Liturgy and alms, not by their own works after death. Purgatorial punishment is rejected.",
+   "limit": "Orthodox teaching of this period, argued against purgatory. The scan has a damaged stretch before page 66; check the page images."
+  },
+  {
+   "id": "p4",
+   "label": "The Holy Spirit proceeds from the Father only",
+   "ref": "Part I, on the eighth article",
+   "lines": [
+    3948,
+    4051
+   ],
+   "anchor": {
+    "line": 3953,
+    "words": "ONLY, as from the Fountain and Original of"
+   },
+   "speaker": "The Confession, answering its own questions",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "The Spirit proceeds from the Father alone, and the added words 'and from the Son' are to be refused, with Scripture, fathers and a council cited.",
+   "limit": "One side of the East-West dispute. Its report of Pope Leo III's silver tablets is the text's own historical claim, citing Baronius."
+  },
+  {
+   "id": "p5",
+   "label": "Jerusalem the mother church; Christ the only head",
+   "ref": "Part I, on the ninth article",
+   "lines": [
+    4484,
+    4664
+   ],
+   "anchor": {
+    "line": 4600,
+    "words": "taught, in this Article, that Chrift is the only Head i"
+   },
+   "speaker": "The Confession, answering its own questions",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Jerusalem is the mother church; emperors gave precedence to Old and New Rome. Christ alone is head; church rulers are his stewards in their provinces. General councils may judge patriarchs, popes and bishops.",
+   "limit": "The confessional answer of one side in the dispute over Rome's place. Its history of the early churches is its own reading of Acts and a council canon."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism: what it does and how it is given",
+   "ref": "Part I, on the first mystery, questions 102 and 103",
+   "lines": [
+    5058,
+    5154
+   ],
+   "anchor": {
+    "line": 5131,
+    "words": "And this Baptism, which is not to be again"
+   },
+   "speaker": "The Confession, answering its own questions",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Triple immersion washes away original sin, and actual sin in adults. A surety answers for infants. In urgent need any man or woman may baptise. It is not repeated if rightly given.",
+   "limit": "The norm the Confession prescribes, not a record of how baptism was carried out in parishes."
+  },
+  {
+   "id": "p7",
+   "label": "The Eucharist: presence, change and sacrifice",
+   "ref": "Part I, on the third mystery",
+   "lines": [
+    5252,
+    5469
+   ],
+   "anchor": {
+    "line": 5255,
+    "words": "The holy Eucharist, or the Body and Blood"
+   },
+   "speaker": "The Confession, answering its own questions",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ is really present; bread and wine are changed in substance by the Spirit. Clergy and laity receive both kinds. It is offered for Orthodox Christians living and dead.",
+   "limit": "Orthodox teaching of the 1640s as approved, in an eighteenth-century English; wording such as 'substance' should be checked against Greek and Latin."
+  },
+  {
+   "id": "p8",
+   "label": "Praying to saints; charms; honouring images",
+   "ref": "Part III, on the commandments",
+   "lines": [
+    10076,
+    10503
+   ],
+   "anchor": {
+    "line": 10367,
+    "words": "What are we to think of the Images, which"
+   },
+   "speaker": "The Confession, answering its own questions",
+   "questions": [
+    "C13.S5",
+    "C13.S6",
+    "C7.S7"
+   ],
+   "establishes": "Saints are asked to intercede, not called on as gods. Charms and amulets are condemned. Images receive honour passed to the saint, unlike worship due to God.",
+   "limit": "Defends Orthodox practice against the charge of idolatry. The distinction it draws is the church's teaching, not a report of popular behaviour."
+  }
+ ]
+}

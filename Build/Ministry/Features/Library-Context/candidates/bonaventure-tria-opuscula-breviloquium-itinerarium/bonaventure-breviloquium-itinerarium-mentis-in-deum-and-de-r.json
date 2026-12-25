@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "bonaventure-tria-opuscula-breviloquium-itinerarium/bonaventure-breviloquium-itinerarium-mentis-in-deum-and-de-r",
+ "file": "bonaventure_tria-opuscula-breviloquium-itinerarium-de-reductione-lat_quaracchi1911.txt",
+ "title": "Bonaventure: Breviloquium, The Mind's Journey into God, and The Return of the Arts to Theology (Latin)",
+ "row_ids": [
+  "bonaventure_tria-opuscula-breviloquium-itinerarium-de-reductione-lat_quaracchi1911--tria-opuscula"
+ ],
+ "work_lines": [
+  393,
+  16265
+ ],
+ "in_brief": "Three Latin works by Bonaventure: a short summary of theology written at companions' request, a guide to contemplating God begun from a stay on Mount Alverna, and a treatise on how all learning serves theology. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints three works under Bonaventure's name; the closing line of the first calls it the Breviloquium of Brother Bonaventure.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12222,
+     "words": "Explicit Breviloquium Fratris Bonaventurae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "In the Itinerarium the author writes that he is the seventh after blessed Francis in the general leadership of the brothers, and calls himself unworthy of it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12304,
+     "words": "qui loco. ipsius. patris. beatissimi post eius. transituni"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Itinerarium says the author went to Mount Alverna in the thirty-third year after Francis's death, which the editors calculate as about early October 1259. That dates the stay, not the writing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12307,
+     "words": "ipsius transitum, anno trigesimo tertio"
+    },
+    {
+     "line": 12324,
+     "words": "Scilicet 1259, et circa. initium Octobris"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The Breviloquium was written because companions asked for a short statement of theology's truth, since new theologians often dreaded scripture as uncertain and disordered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1340,
+     "words": "quod etiam novi theologi frequenter ipsam Seripturam"
+    },
+    {
+     "line": 1343,
+     "words": "quandam silvam opacum — rogatus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The Itinerarium grew from the author's search for peace on Mount Alverna, where Francis's vision of the crucified Seraph suggested to him a way of ascent to God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12308,
+     "words": "Alvernae tanquam. ad. loeum quietum"
+    },
+    {
+     "line": 12310,
+     "words": "tractareimi aliquas mentales asceasiones in Deum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The Itinerarium is offered to the humble and devout who love divine wisdom; the author warns that reading without devotion or charity is not enough.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12392,
+     "words": "humilibus et piis, comppunctis et. devotis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The Breviloquium is a compact summary of theology in seven parts and seventy-two chapters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1375,
+     "words": "quae septem partitionihus et septuaginta duobus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The Itinerarium is a guide to contemplation in seven chapters: steps of ascent from creatures to God, ending in rest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12405,
+     "words": "Placuit autem «distinguere traetatum in. septeni"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The third work is a short treatise arguing that all kinds of knowledge, from crafts to philosophy, serve theology.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16221,
+     "words": "etiam, quomodo omnes cognitiones famulantur"
+    },
+    {
+     "line": 15375,
+     "words": "DE REDUCTIONE ARTIUM AD THEOLOGIAM"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "In the Itinerarium the writer speaks as a Christian and a son of Francis, calling him leader and father and asking his and the Virgin's prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12265,
+     "words": "eiusdem Dei ct Domini nostri lesu. Christi, et beati"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The works name earlier authorities: Dionysius on mystical theology in the Itinerarium, and Hugh's Didascalicon on the mechanical arts in the third work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12483,
+     "words": "Ideo Dionysius in libro de"
+    },
+    {
+     "line": 15420,
+     "words": "artes mechanicas, quas assignat Hugo in Didascalico"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The three works are in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is the Quaracchi Franciscans' third small edition, 1911. It repeats the text of their Complete Works but leaves out the notes on manuscript variants.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 205,
+     "words": "Hanc tertiam editionem publicantes"
+    },
+    {
+     "line": 343,
+     "words": "dum adhibitas continent, quidem reiectis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editors say the text they reprint had been corrected for the Complete Works using older manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "adhibitis antiquioribus codicibus manuscriptis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held file is an uncorrected scan with many slips, and editors' footnotes run into the text. Check the page image before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "quote after checking the passage against the scanned page"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The editors say the Itinerarium has often been misunderstood, even by learned men, and that some misused its phrases to support opinions the editors call false.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14841,
+     "words": "Aurei huius opusculi doctrina a viris etiam doctis"
+    },
+    {
+     "line": 14846,
+     "words": "Alli non pauci quibusdam loquendi modis"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "for the Breviloquium and De reductione: their prologue or opening (lines 393-1381 and 15375-15420) and the editors' preface (188-392)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Scripture's deeper senses and how to expound it",
+   "ref": "Breviloquium, Prologue sections 4-6",
+   "lines": [
+    938,
+    1378
+   ],
+   "anchor": {
+    "line": 944,
+    "words": "expoui tripliciter, seilicet allegorice"
+   },
+   "speaker": "Bonaventure, teaching in his own voice",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "Beside the literal sense he sets allegorical, moral and anagogical senses, warns that not everything is to be read mystically, and insists on the letter first.",
+   "limit": "One scholastic theologian's account, resting on older authors. The editors' footnotes are mixed into the lines."
+  },
+  {
+   "id": "p2",
+   "label": "Original sin and infants who die unbaptised",
+   "ref": "Breviloquium III, chapters 5-7",
+   "lines": [
+    4688,
+    5020
+   ],
+   "anchor": {
+    "line": 4718,
+    "words": "verum etiam in parvulis non baptizatis"
+   },
+   "speaker": "Bonaventure",
+   "questions": [
+    "C4.S2",
+    "C3.S7"
+   ],
+   "establishes": "All are born lacking original justice; unbaptised infants lose the sight of God but suffer no pain of sense; baptism removes the guilt.",
+   "limit": "A theologian's reasoned teaching. He believes Augustine meant the same, though Augustine's words sound harsher. A footnote cites a harsher text printed among Augustine's works but assigned to Fulgentius."
+  },
+  {
+   "id": "p3",
+   "label": "What baptism needs and what it does",
+   "ref": "Breviloquium VI, chapter 7",
+   "lines": [
+    9580,
+    9722
+   ],
+   "anchor": {
+    "line": 9596,
+    "words": "mersio vcl ablutio per elementum aquae"
+   },
+   "speaker": "Bonaventure",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Baptism needs the Trinitarian words and immersion or washing with water; adults need their own faith and repentance, while the Church's faith serves infants.",
+   "limit": "Thirteenth-century Latin school teaching, not a description of a particular service."
+  },
+  {
+   "id": "p4",
+   "label": "Purgatory fire and prayers for the dead",
+   "ref": "Breviloquium VII, chapters 2-3",
+   "lines": [
+    10963,
+    11278
+   ],
+   "anchor": {
+    "line": 10983,
+    "words": "quod ignis purgatorius est ignis corporalis"
+   },
+   "speaker": "Bonaventure",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "He teaches a bodily purging fire for the just, who know they are not in hell, and says Masses, fasts, alms and prayers help them.",
+   "limit": "A systematic theologian's statement; it does not show what ordinary people pictured."
+  },
+  {
+   "id": "p5",
+   "label": "The punishment of hell and why it never ends",
+   "ref": "Breviloquium VII, chapter 6",
+   "lines": [
+    11665,
+    11840
+   ],
+   "anchor": {
+    "line": 11674,
+    "words": "quod poena infernalis est in. Joco corporali deorsum"
+   },
+   "speaker": "Bonaventure",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "Hell is a bodily place below where the reprobate suffer eternally, in differing degrees, by fire, worm and loss of the sight of God.",
+   "limit": "One theologian's reasoned doctrine, argued from divine justice."
+  },
+  {
+   "id": "p6",
+   "label": "Seeking peace on Alverna",
+   "ref": "Itinerarium, Prologue",
+   "lines": [
+    12250,
+    12455
+   ],
+   "anchor": {
+    "line": 12307,
+    "words": "ipsius transitum, anno trigesimo tertio"
+   },
+   "speaker": "Bonaventure, in the first person",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The author tells how he sought peace on the mountain, reflected on Francis's vision, and asks readers to begin with prayer through the crucified Christ.",
+   "limit": "His own account of the work's origin and aim. The scan has many errors; check the page image."
+  },
+  {
+   "id": "p7",
+   "label": "Passing beyond understanding into God",
+   "ref": "Itinerarium, chapter 7",
+   "lines": [
+    14628,
+    14821
+   ],
+   "anchor": {
+    "line": 14771,
+    "words": "roga gratiam, non doctrinam"
+   },
+   "speaker": "Bonaventure, quoting Dionysius at length in the middle",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "At the highest step thought is left behind and desire is carried into God: ask grace, not learning; desire, not understanding.",
+   "limit": "A contemplative ideal the author says is known only to one who receives it. The editors caution against seeking it rashly."
+  },
+  {
+   "id": "p8",
+   "label": "All knowledge serves theology",
+   "ref": "De reductione artium, sections 25-26",
+   "lines": [
+    16207,
+    16265
+   ],
+   "anchor": {
+    "line": 16221,
+    "words": "quomodo omnes cognitiones famulantur"
+   },
+   "speaker": "Bonaventure",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "God's wisdom lies hidden in all knowledge and nature; every science should build faith, honour God and end in charity.",
+   "limit": "A theologian's programme for knowledge in general; it does not report how students in fact studied. The editors think the work's basic idea comes from Hugh of Saint Victor."
+  }
+ ]
+}

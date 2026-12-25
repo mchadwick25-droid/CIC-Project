@@ -222,7 +222,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "I.49 and I.50 as printed are not whole letters: the text jumps with the words \"And after other things\", and dots mark lost words.",
+   "statement": "I.49 and I.50 are not printed whole: in both, the text jumps with the words \"And after other things\". In I.49 rows of dots also stand where a sentence breaks off.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -237,6 +237,10 @@
     {
      "line": 5263,
      "words": "And after other things. As to the devout and"
+    },
+    {
+     "line": 5619,
+     "words": "things. As to those who like the"
     }
    ]
   },

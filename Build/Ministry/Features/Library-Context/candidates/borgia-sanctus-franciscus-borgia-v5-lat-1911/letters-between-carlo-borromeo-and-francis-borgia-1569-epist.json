@@ -10,7 +10,7 @@
   4624,
   13748
  ],
- "in_brief": "Two short Italian letters of 1569. Francis Borgia, head of the Jesuits, explains to Cardinal Borromeo why a Jesuit must leave Milan. Borromeo later thanks Borgia for ordering prayers for him after an attempt on his life.",
+ "in_brief": "Two short Italian letters of 1569. Francis Borgia, head of the Jesuits, tells Cardinal Borromeo that a Jesuit must leave Milan, for causes he says would have moved the cardinal too. Borromeo later thanks Borgia for ordering prayers for him after an attempt on his life.",
  "claims": [
   {
    "id": "c1",
@@ -83,13 +83,17 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Borgia answers Borromeo's letter about Doctor Paez. He explains that Paez must leave Milan, though the cardinal would have liked him to stay, and that he sent Francesco Stephano in his place.",
+   "statement": "Borgia answers Borromeo's letter about Doctor Paez. Though the cardinal would like Paez to stay, he must leave, for causes Borgia says would have moved the cardinal too. Francesco Stephano was sent instead.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 4634,
      "words": "Ad una lettera di 9 del passato"
+    },
+    {
+     "line": 4641,
+     "words": "non dubito che, se V. Sria. Illma. stessi in mio lo"
     },
     {
      "line": 4646,
@@ -117,13 +121,17 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "The editors' note quotes an account of the attack: a shot was fired at Borromeo at evening prayer, on the seventh day before the Kalends of November 1569, and left him unhurt.",
+   "statement": "The editors quote an account: on the seventh day before the Kalends of November 1569 a priest, whom their bracket places in the Humiliati order, fired on Borromeo at evening prayer and left him unhurt.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 13739,
      "words": "Septimo Kalendas Novembris anni 1569"
+    },
+    {
+     "line": 13740,
+     "words": "sacrilegus [sacerdos"
     },
     {
      "line": 13746,
@@ -134,7 +142,7 @@
   {
    "id": "c8",
    "field": "genre",
-   "statement": "Both are short business and courtesy letters: one gives reasons for a change of staff, the other thanks a correspondent after danger. Neither is a treatise.",
+   "statement": "Both are short business and courtesy letters: one defends a change of staff, the other thanks a correspondent after danger. Neither is a treatise.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -215,6 +223,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 5,
+     "words": "Matriti: typis Gabrielis Lopez del Horno, 1911"
+    },
+    {
      "line": 24,
      "words": "MONUMENTA HISTORICA SOCIETATIS JESU"
     },
@@ -231,7 +243,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "The editors take Borgia's letter from the register of Italian letters, and Borromeo's from a copy, not from his original.",
+   "statement": "The editors take Borgia's letter from the register of Italian letters, and Borromeo's from a copy whose heading already calls both men saints, not from his original.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -242,6 +254,10 @@
     {
      "line": 13737,
      "words": "Ex apographo, in codice Epist. Sanctor."
+    },
+    {
+     "line": 13713,
+     "words": "Copia di lettera di S. Carlo Borromeo"
     }
    ]
   },
@@ -278,6 +294,27 @@
      "words": "ROMA 4 NOVEMBRIS I570"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The two letters, numbers 713 and 806, are not a letter and its reply. Each answers a different earlier letter: one about Doctor Paez, the other about the attack on Borromeo.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4634,
+     "words": "Ad una lettera di 9 del passato"
+    },
+    {
+     "line": 13719,
+     "words": "Ho ricevuto la let"
+    },
+    {
+     "line": 13720,
+     "words": "accidente mio"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -289,7 +326,7 @@
  "passages": [
   {
    "id": "p1",
-   "label": "Borgia explains why a Jesuit must leave Milan",
+   "label": "Borgia tells Borromeo that a Jesuit must leave Milan",
    "ref": "Epist. 713, Rome, 2 April 1569",
    "lines": [
     4624,
@@ -302,7 +339,7 @@
    "speaker": "Francis Borgia, writing to Cardinal Borromeo",
    "questions": [],
    "establishes": "A Jesuit General withdraws a man the cardinal wished to keep, sends a replacement, and says a duchess's demand had shaped a linked decision about another Jesuit.",
-   "limit": "One side of one staffing matter. The letter does not set out the reasons about Paez; the editors point to an earlier volume for them."
+   "limit": "One side of one staffing matter. Borgia refers to his causes only in general terms; the editors point to an earlier volume for them. Sending Gurrea back was tied to removing Paez."
   },
   {
    "id": "p2",
@@ -317,9 +354,7 @@
     "words": "molto piu tenuto deir ordine dato"
    },
    "speaker": "Charles Borromeo, writing to Francis Borgia",
-   "questions": [
-    "C7.S3"
-   ],
+   "questions": [],
    "establishes": "Borromeo thanks the Jesuit General for ordering continual prayer for him, and says God through this means does not abandon him in times of greatest need.",
    "limit": "One cardinal's brief letter of thanks, known from a copy. The account of the shooting in the footnote is the editors' quotation, not Borromeo's words."
   }

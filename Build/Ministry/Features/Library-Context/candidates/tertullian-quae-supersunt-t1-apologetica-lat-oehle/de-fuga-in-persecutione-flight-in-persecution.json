@@ -190,7 +190,7 @@
    "field": "relationship",
    "statement": "The English volume's table shows both Neander and Kaye placing the work in the writer's Montanist period; Kaye counts this certain.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "anf03_tertullian.xml",

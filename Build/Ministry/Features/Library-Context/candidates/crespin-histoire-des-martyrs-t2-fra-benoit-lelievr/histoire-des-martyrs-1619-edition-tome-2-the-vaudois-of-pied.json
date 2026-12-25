@@ -1,0 +1,324 @@
+{
+ "schema_version": 1,
+ "work_key": "crespin-histoire-des-martyrs-t2-fra-benoit-lelievr/histoire-des-martyrs-1619-edition-tome-2-the-vaudois-of-pied",
+ "file": "crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887.txt",
+ "title": "Some churches of the faithful in Piedmont: the Vaudois valleys (from Crespin's History of the Martyrs, tome 2)",
+ "row_ids": [
+  "crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887--histoire-des-martyrs-1619-edition-tome-2-piedmont-vaudois"
+ ],
+ "work_lines": [
+  73232,
+  73439
+ ],
+ "in_brief": "A short French notice in Crespin's book of martyrs on the Vaudois valleys of Piedmont, then held by France. It tells of public preaching and the Turin parliament's attempt to stop it. It takes the Vaudois side, and the editor traces it to an anonymous booklet.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The section stands in Jean Crespin's book of martyrs. The volume's editor says the martyrology was anonymous: Crespin's name appeared on its title only as publisher.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "JEAN CRESPIN"
+    },
+    {
+     "line": 150,
+     "words": "que le caractère anonyme de ces écrits"
+    },
+    {
+     "line": 151,
+     "words": "le nom de Crespin n'a"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "The editor's note names its source as an anonymous booklet on the persecutions and wars against the Vaudois since 1555, printed without author or place.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73244,
+     "words": "Cette notice a pour source"
+    },
+    {
+     "line": 73246,
+     "words": "contre le peuple appelé"
+    },
+    {
+     "line": 73250,
+     "words": "(sans nom d'auteur"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The editor says Crespin first drew only this short notice from the booklet, then took the whole of it into the martyrology in 1570, in book VIII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73252,
+     "words": "Crespin fit passer en entier"
+    },
+    {
+     "line": 73255,
+     "words": "il s'était borné"
+    },
+    {
+     "line": 73256,
+     "words": "à y puiser cette courte notice"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This text is the 1619 edition reprinted at Toulouse in 1887, with notes by Matthieu Lelièvre, who also signs the volume's avertissement.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "DES APOSTRES lUSQUES A PRESENT (1619)"
+    },
+    {
+     "line": 67,
+     "words": "RUE ROMIGUIÈRES, 7 1887"
+    },
+    {
+     "line": 177,
+     "words": "Matthieu Lelièvre."
+    },
+    {
+     "line": 54,
+     "words": "ACCOMPAGNÉE DE NOTES"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The text is in sixteenth-century French. The scan reads the old long s as f and breaks words, so exact wording needs checking against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 73236,
+     "words": "Les payfans des vallées de Piedmont"
+    },
+    {
+     "line": 73239,
+     "words": "périmenté en leur grand befoin que le"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The editor traces this notice to Crespin's 1564 edition. Its source booklet covers events from 1555; the margin beside the opening here reads 1557.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73242,
+     "words": "Crespin, 1564, p. 870"
+    },
+    {
+     "line": 73245,
+     "words": "guerres faites depuis l'an 1555"
+    },
+    {
+     "line": 73261,
+     "words": "le proteSleur m.d.lvii."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a short narrative notice within a martyrology, giving selected incidents and pointing readers to the fuller history of the persecutions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73287,
+     "words": "Chofes mémorables font récitées en"
+    },
+    {
+     "line": 73290,
+     "words": "qui méritent d'eflre"
+    },
+    {
+     "line": 73291,
+     "words": "leuës & entendues"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The account takes the Vaudois side. It calls their preachers true and faithful messengers of the Gospel in pure doctrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73277,
+     "words": "quement la prédication de l'Euangile"
+    },
+    {
+     "line": 73279,
+     "words": "uoya de vrais & fide'.es annonciateurs"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "It says these valley people came from those called Vaudois, who had long before withdrawn into the Piedmont mountains because of persecutions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73273,
+     "words": "iffus du peuple appelle \"Vaudois (qui"
+    },
+    {
+     "line": 73274,
+     "words": "iadis s'eftoit retiré, à caufe des"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "It reports that a man who boasted he would cut off the Angrogne minister's nose had it eaten by a rabid wolf, and presents this as widely known.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73293,
+     "words": "nommé Ican Martin Trombaut"
+    },
+    {
+     "line": 73296,
+     "words": "il couperoit le ne^"
+    },
+    {
+     "line": 73300,
+     "words": "Ceci a eflé conu notoirement par tout"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "The section tells how the Turin parliament tried to stop the Gospel in the valleys, in a country then held by the King of France.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73307,
+     "words": "comment le parlement de Turin"
+    },
+    {
+     "line": 73311,
+     "words": "ces du Roi de France (qui lors tenoit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The fuller history in tome 3 tells the same story, wolf included. It dates the start of public preaching in Angrogne to August 1555, though the margin beside this notice reads 1557.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "crespin_histoire-des-martyrs-t3-fra_benoit-lelievre1889.txt",
+     "line": 18504,
+     "words": "CONTRE LE PEUPLE APPELÉ VAUDOIS"
+    },
+    {
+     "file": "crespin_histoire-des-martyrs-t3-fra_benoit-lelievre1889.txt",
+     "line": 18768,
+     "words": "l'an M.D.LV. au commencement du"
+    },
+    {
+     "line": 73261,
+     "words": "le proteSleur m.d.lvii."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the section, lines 73232-73439, and the avertissement, lines 71-178"
+  },
+  {
+   "field": "place",
+   "looked_in": "the section and its footnotes, lines 73232-73439, for where the notice was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Public preaching in the valleys",
+   "ref": "Opening of the section",
+   "lines": [
+    73232,
+    73303
+   ],
+   "anchor": {
+    "line": 73282,
+    "words": "comme auparauant on auoit fait"
+   },
+   "speaker": "The narrator of Crespin's book",
+   "questions": [],
+   "establishes": "Valley people of Vaudois descent meant to keep preaching as covertly as they could, as before, but the crowds made public preaching necessary. A wolf story about a hostile man follows.",
+   "limit": "A sympathetic Reformed account. The wolf story is told as known report, and a margin calls it God's judgment."
+  },
+  {
+   "id": "p2",
+   "label": "The commissioners and the baptism",
+   "ref": "The Turin parliament's inquiry",
+   "lines": [
+    73305,
+    73401
+   ],
+   "anchor": {
+    "line": 73382,
+    "words": "Chrift. Là deffus ce Prefident , en"
+   },
+   "speaker": "The narrator, quoting a peasant and the President",
+   "questions": [
+    "C9.S5",
+    "C9.S1"
+   ],
+   "establishes": "Commissioners press the valleys to obey the Pope. A president orders a man, on pain of burning, to have his child rebaptised; asked to take the sin on himself in writing, he sends him away.",
+   "limit": "One remembered exchange told by the sufferers' side. The President's orders and words are not from an official record here."
+  },
+  {
+   "id": "p3",
+   "label": "Rest and growth of the churches",
+   "ref": "End of the section",
+   "lines": [
+    73403,
+    73439
+   ],
+   "anchor": {
+    "line": 73427,
+    "words": "par toutes les vallées il y eut"
+   },
+   "speaker": "The narrator",
+   "questions": [],
+   "establishes": "The commissioners' papers go to the French court; during about a year's wait the churches grow, ministers preach and give the sacraments, and Mass ceases in places.",
+   "limit": "A Reformed account of its own side's growth. Its picture of the Mass ceasing covers Angrogne and many other places it does not name."
+  }
+ ]
+}

@@ -1,0 +1,414 @@
+{
+ "schema_version": 1,
+ "work_key": "niemeyer-collectio-confessionum-lat-niemeyer1840/canones-synodi-dordrechtanae-the-canons-of-dort-latin-in-nie-2",
+ "file": "niemeyer_collectio-confessionum-lat_niemeyer1840.txt",
+ "title": "The Canons of the Synod of Dort (1619), Latin, in Niemeyer's collection",
+ "row_ids": [
+  "niemeyer_collectio-confessionum-lat_niemeyer1840--canones-synodi-dordrechtanae-the-canons-of-dort-latin-in"
+ ],
+ "work_lines": [
+  43906,
+  45887
+ ],
+ "in_brief": "The Latin judgement of the Dutch national synod of 1618-1619, with foreign divines, on five disputed points about election and grace. It states its teaching, rejects the Remonstrants' views and passes sentence on them. This scan is garbled and some pages are missing or out of place.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "It is the judgement of the national synod of the Dutch Reformed churches, attended by many theologians of Reformed churches in Britain, Germany and France, as its title says.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 51307,
+     "words": "CUI PLURIMI INSIGNES THEOLOGI REFORMATARUM"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title gives the synod's years as 1618 and 1619 and says the judgement was proclaimed on 6 May 1619.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 51304,
+     "words": "HABITAE DORDRECHTI ANNO MDCXVIII. ET MDCXIX."
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 51316,
+     "words": "PROMULGATUM VI. MAII MDCXIX."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The preface says Arminius and his followers, called Remonstrants, troubled the Dutch churches, so the States General called a synod at Dordrecht.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 51389,
+     "words": "authoritate sua, Dordrechtum convocarint"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It has doctrinal articles under five heads of teaching, rejections of errors, a conclusion, a sentence on the Remonstrants and the States General's approval.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 51456,
+     "words": "PRIMUM DOCTRINAE CAPUT,"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 53655,
+     "words": "SENTENTIA SYNODI"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 53804,
+     "words": "ORDINES Generales Foederati Belgii"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The sentence charges pastors, professors and schoolmasters in the Netherlands to keep this teaching; the conclusion appeals to all who call on Christ to judge fairly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 53662,
+     "words": "EXPLICATA. hacténus, et asserta"
+    },
+    {
+     "line": 45569,
+     "words": "toto pectore detestinlur"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is one side's verdict: the preface says the summoned Remonstrants rejected the synod's judgement, and the synod proceeded from their writings and declarations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 51420,
+     "words": "exponendas.' Sed eum Synodi iudicium repudiarent"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 51427,
+     "words": "qecepta, ingredi coacta fuit"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Niemeyer, the 1840 editor, remarks that the Calvinists here condemned a teaching widely spread and modestly and learnedly defended by leading theologians of that age.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 3944,
+     "words": "magna synodi fuerit auctoritas sciunt simulque reputant"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 3945,
+     "words": "starum chorum in ea condemnasse doctrinam late propagatam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The States General approved and confirmed the synod's judgement on 2 July 1619 and ordered that no other teaching on these five points be taught in their churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 53891,
+     "words": "Graphiari?, Hagae- Comitis, secundo Iuli?"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 53804,
+     "words": "ORDINES Generales Foederati Belgii"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The text here is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 51326,
+     "words": "INTER plurima, quae Dominus et Servator noster"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The text stands in Niemeyer's 1840 collection. He names a first quarto edition of 1619, soon after the synod, and printings in the synod's Acts of 1620 and other collections.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 3947,
+     "words": "princeps eo, qui pag. 690. indicatus est"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 3963,
+     "words": "coniunetim eum alis libris exierunt, Extant in actis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The main scan is badly garbled. Another held scan of the same 1840 book reads far better; check wording there and against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 43906,
+     "words": "lUDICIUM SYNODI NATIONALB"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 51312,
+     "words": "DE QUINQUE DOCTRINAE CAPITIBUS"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "In the main scan a page of the Thorn declaration stands after First Head article 16. The other scan there gives articles 17, on believers' children dying in infancy, and 18.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44267,
+     "words": "Dedanitio Thorniueiisis."
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 51716,
+     "words": "Quandoquidem de voluntate Dei ex verbo ipsius"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The main scan also lacks Second Head article 1, and jumps from article 8 into the second rejection. The other scan has these, with article 9 and the first rejection.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44712,
+     "words": "Cap.  II.    De  Bedemptuuii"
+    },
+    {
+     "line": 44772,
+     "words": "qoae docety Ghristom meUorit^ id est"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 52386,
+     "words": "REIECTIO ERRORUM."
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 52267,
+     "words": "SECUNDUM DOCTRINAE CAPUT"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Niemeyer notes that Remonstrant theologians published well-known writings against the synod, such as an antidote, an apology and synodal papers, and points readers to them for its history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 3979,
+     "words": "praeter celeberrima, quae theologi remon"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Election: God's unchangeable choice",
+   "ref": "First Head, arts. 5-12",
+   "lines": [
+    44103,
+    44204
+   ],
+   "anchor": {
+    "line": 44128,
+    "words": "Est autem electio immutabila Dei"
+   },
+   "speaker": "The Synod of Dort",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "Faith is God's gift; election is God's choice, before the world, of certain people in Christ, not for foreseen faith, and it cannot be undone.",
+   "limit": "The synod's doctrine against the Remonstrants; it is not the view of all Protestants of the time."
+  },
+  {
+   "id": "p2",
+   "label": "Those passed over, and troubled consciences",
+   "ref": "First Head, arts. 15-16",
+   "lines": [
+    44236,
+    44265
+   ],
+   "anchor": {
+    "line": 44248,
+    "words": "Aique hoc est decrelum reprobaliunis"
+   },
+   "speaker": "The Synod of Dort",
+   "questions": [
+    "C4.S3",
+    "C4.S4"
+   ],
+   "establishes": "Some are left in their sin and condemned justly; God is not the author of sin; those who seek God but feel little faith should not despair.",
+   "limit": "The synod's own teaching. The scan is damaged and breaks off in article 16, where a page of another document stands; read the rest in the other held scan."
+  },
+  {
+   "id": "p3",
+   "label": "Christ's death: enough for all, effective for the elect",
+   "ref": "Second Head, arts. 3-8",
+   "lines": [
+    44721,
+    44766
+   ],
+   "anchor": {
+    "line": 44723,
+    "words": "Haee mors Filii Dei est unica"
+   },
+   "speaker": "The Synod of Dort",
+   "questions": [
+    "C1.S3",
+    "C4.S3"
+   ],
+   "establishes": "Christ's death is enough for the whole world's sins and the gospel is to be offered to all, yet God willed its saving power for the elect.",
+   "limit": "One side's statement in a dispute on the reach of the atonement. Article 8 breaks off here mid-sentence at a missing page; finish it in the other held scan."
+  },
+  {
+   "id": "p4",
+   "label": "How God converts without treating people as blocks",
+   "ref": "Third and Fourth Head, arts. 10-16",
+   "lines": [
+    44966,
+    45061
+   ],
+   "anchor": {
+    "line": 45052,
+    "words": "non agit in hominibus tanqnam IrQncis"
+   },
+   "speaker": "The Synod of Dort",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "Conversion is God's work, not the work of free will, yet grace does not treat people as logs or force the will, but gives it life.",
+   "limit": "A doctrinal definition by the synod, not an account of anyone's experience."
+  },
+  {
+   "id": "p5",
+   "label": "True believers fall but are kept",
+   "ref": "Fifth Head, arts. 1-7",
+   "lines": [
+    45264,
+    45347
+   ],
+   "anchor": {
+    "line": 45314,
+    "words": "Talibus autem CDormibns peccatis Deum"
+   },
+   "speaker": "The Synod of Dort",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "The regenerate still sin and can fall gravely, as David and Peter did, but God does not wholly withdraw the Spirit and restores them.",
+   "limit": "The synod's teaching on perseverance; the rejected opinions come later in the text."
+  },
+  {
+   "id": "p6",
+   "label": "Answering the charges against Reformed teaching",
+   "ref": "Conclusion",
+   "lines": [
+    45528,
+    45604
+   ],
+   "anchor": {
+    "line": 45554,
+    "words": "iaterpolalum Stoicismuni"
+   },
+   "speaker": "The Synod of Dort",
+   "questions": [
+    "C4.S3",
+    "C3.S7"
+   ],
+   "establishes": "It lists charges, such as making God author of sin or damning believers' infants, says Reformed churches detest them, and asks preachers to speak with care.",
+   "limit": "The charges are quoted in order to be rejected; they are not the synod's teaching."
+  },
+  {
+   "id": "p7",
+   "label": "Sentence on the Remonstrant pastors",
+   "ref": "Sentence on the Remonstrants",
+   "lines": [
+    45673,
+    45763
+   ],
+   "anchor": {
+    "line": 45733,
+    "words": "citalis omni ecclesiastico mooere interdicit"
+   },
+   "speaker": "The Synod of Dort",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "The synod bars the cited Remonstrant leaders from all church office and academic work until they repent, and sends other cases to provincial and local bodies.",
+   "limit": "The victors' sentence with their reasons; it does not give the Remonstrants' account."
+  }
+ ]
+}

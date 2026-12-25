@@ -1,0 +1,261 @@
+{
+ "schema_version": 1,
+ "work_key": "le-couteulx-annales-ordinis-cartusiensis-v1-lat-18/bruno-of-cologne-an-excerpt-of-his-letter-to-raoul-le-verd-q",
+ "file": "le-couteulx_annales-ordinis-cartusiensis-v1-lat_1887.txt",
+ "title": "Bruno on his Calabrian hermitage: an excerpt from his letter to Raoul le Verd",
+ "row_ids": [
+  "le-couteulx_annales-ordinis-cartusiensis-v1-lat_1887--bruno-of-cologne-an-excerpt-of-his-letter-to-raoul-le-verd-quote"
+ ],
+ "work_lines": [
+  11813,
+  11836
+ ],
+ "in_brief": "A short Latin passage from Bruno's letter to Radulph of Reims, quoted in a Carthusian book of annals. Bruno describes the remote place in Calabria where he lives with religious brothers, its mild air, meadows and water, and why a tired spirit needs such relief.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The annals present the words as Bruno's own, taken from a letter he wrote to Radulph of Reims.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11813,
+     "words": "Inter eos qui variis ex regionibus ad Brunonem"
+    },
+    {
+     "line": 11815,
+     "words": "testatur in epistola quam aliquot post annis ad Radulphum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "This is a quoted excerpt from a personal letter, set inside a year-by-year history of the Carthusian order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11815,
+     "words": "in epistola quam aliquot post annis ad Radulphum Remensem dedit"
+    },
+    {
+     "line": 11817,
+     "words": "describit : « In finibus Calabrie cum fratribus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The annals call the recipient Radulphus Viridis, then provost of the church of Reims, later its archbishop.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5405,
+     "words": "ad Radulphum Viridem Remensis Ecclesie tunc"
+    },
+    {
+     "line": 13592,
+     "words": "Viridis eadem Praepositi dignitate donatur"
+    },
+    {
+     "line": 13619,
+     "words": "Radulphus cognomento Viridis Remorum archiepiscopus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The annals say Bruno kept urging his friend to honour a vow they had once made to take up the monastic habit.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13596,
+     "words": "multis modis sollicitare ad seculi contemptum,"
+    },
+    {
+     "line": 5405,
+     "words": "tola ad Radulphum Viridem Remensis Ecclesie"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The annals discuss the letter under 1097. The compiler of the Acta in Patrologia Latina 152 says the year it was written is wholly unknown to him.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13630,
+     "words": "$. BRUNO SCRIBIT AD RADULPHUM VIRIDEM."
+    },
+    {
+     "file": "bruno-cologne_opera-omnia-with-acta-pl152-lat_migne1879.txt",
+     "line": 30400,
+     "words": "ita etiam annus, quo epistola"
+    },
+    {
+     "file": "bruno-cologne_opera-omnia-with-acta-pl152-lat_migne1879.txt",
+     "line": 30413,
+     "words": "scripta sit, omnino me latet"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "The writer says he is living in a hermitage within the borders of Calabria, well away from where people live.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11817,
+     "words": "In finibus Calabrie cum fratribus religiosis"
+    },
+    {
+     "line": 11820,
+     "words": "eremum 1incolo ab hominum habitatione satis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The voice is Bruno's, speaking in the first person about his own retreat and companions, some of whom he calls well educated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11817,
+     "words": "cum fratribus religiosis et"
+    },
+    {
+     "line": 11820,
+     "words": "eremum 1incolo ab hominum habitatione"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The excerpt is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11831,
+     "words": "Verum quid hic diutius immoror?"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The text is the 1887 first volume of Charles Le Couteulx's annals, published by monks of his order; Le Couteulx died in 1709.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "D. Carolus Le Couteulx in Domo Borboniensi anno"
+    },
+    {
+     "line": 244,
+     "words": "evenit 15 septembris 1709."
+    },
+    {
+     "line": 173,
+     "words": "publicum proferimus D. Le Couteulx praeclarum opus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The annals send readers to Bruno's collected works for the whole letter, which the held Patrologia Latina volume 152 quotes at length.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13609,
+     "words": "inter alia S. Brunonis Opera, ubi eam devotus lector"
+    },
+    {
+     "file": "bruno-cologne_opera-omnia-with-acta-pl152-lat_migne1879.txt",
+     "line": 30340,
+     "words": "Sitivit anima mea ad Deum fontem vivum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The annals' wording lacks a clause about shady valleys that the Patrologia Latina printing has after the view of the hills.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11828,
+     "words": "collium undique se leniter erigentium"
+    },
+    {
+     "file": "bruno-cologne_opera-omnia-with-acta-pl152-lat_migne1879.txt",
+     "line": 30150,
+     "words": "prospectum opacarumque vallium recessum cum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The excerpt stops before the Patrologia printing goes on to say what the solitude and silence of the hermitage give those who love them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11835,
+     "words": "Arcus enim si assidue sit tensus"
+    },
+    {
+     "file": "bruno-cologne_opera-omnia-with-acta-pl152-lat_migne1879.txt",
+     "line": 30159,
+     "words": "Quid vero solitudo eremique silenlium"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "the annals' preface (lines 100-300) and the pages around the excerpt (lines 11750-11910 and 13585-13615), for the copy of the letter the annalist quoted from"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Calabrian hermitage and why a tired spirit needs it",
+   "ref": "Annales, under 1090, section IV",
+   "lines": [
+    11813,
+    11836
+   ],
+   "anchor": {
+    "line": 11831,
+    "words": "Verum quid hic diutius immoror?"
+   },
+   "speaker": "Bruno, quoted by the annalist, who introduces the letter in the first lines",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Bruno praises the site's air, meadows, hills, water and gardens, says divine delights are more welcome still, and says a weaker spirit tired by strict discipline and spiritual study often finds relief there.",
+   "limit": "One hermit's description of his own place, written to a friend and excerpted by a later annalist. It does not describe a daily timetable or a rule.",
+   "read_with": "The same letter's vow passage quoted at lines 5408-5437, and the invitation at lines 11903-11909."
+  }
+ ]
+}

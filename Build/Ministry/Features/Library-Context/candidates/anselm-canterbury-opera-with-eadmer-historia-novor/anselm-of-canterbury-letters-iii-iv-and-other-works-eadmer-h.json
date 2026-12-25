@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "anselm-canterbury-opera-with-eadmer-historia-novor/anselm-of-canterbury-letters-iii-iv-and-other-works-eadmer-h",
+ "file": "anselm-canterbury_opera-with-eadmer-historia-novorum-pl159-lat_migne1903.txt",
+ "title": "Anselm of Canterbury's later letters and other works, with Eadmer's History of Recent Events (Patrologia Latina 159)",
+ "row_ids": [
+  "anselm-canterbury_opera-with-eadmer-historia-novorum-pl159-lat_migne1903--anselm-of-canterbury-letters-iii-iv-and-other-works-eadmer-histo"
+ ],
+ "work_lines": [
+  247,
+  92833
+ ],
+ "in_brief": "A Latin volume of Anselm's letters as archbishop, spurious pieces once linked to him, and works by his monk companion Eadmer, including a history of Anselm's quarrel with English kings. Other writers are bound in. The scan mixes its two columns, so read with care.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume continues Anselm's works with Book III of his letters, written as archbishop of Canterbury, followed by a Book IV of letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 556,
+     "words": "LIBER TERTIUS"
+    },
+    {
+     "line": 558,
+     "words": "QUAS SCRIPSIT CANTUARIENSIS ARCHIEPISCOPUS"
+    },
+    {
+     "line": 15937,
+     "words": "LIBER QUARTUS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The title pages give it as Gerberon's edition of Anselm and Eadmer, checked against manuscripts and enlarged, reissued under J.-P. Migne.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 259,
+     "words": "D. GABRIELIS GERBERON"
+    },
+    {
+     "line": 263,
+     "words": "AD MSS. FIDEM EXPURGATA ET AUCTA"
+    },
+    {
+     "line": 269,
+     "words": "ACCURANTE ET DENUO RECOGNOSCENTE J.-P. MIGNE"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The editors' preface says Eadmer was born in England, became a Canterbury monk, and was Anselm's hearer, disciple, companion and friend, sharing his exiles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26806,
+     "words": "Eadmcrus, quem Angli pronuntiant"
+    },
+    {
+     "line": 26817,
+     "words": "S. Anselmi Cantuariensis archiepiscopi auditor et"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Eadmer says he set out to record briefly what he had seen with his own eyes or heard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26944,
+     "words": "sub oculis vidi vel audivi"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Eadmer says his chief aim is to show how Anselm became archbishop and why, after discord with the kings, he was so often and long in exile.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26976,
+     "words": "hujus operis intenlio"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Eadmer says he writes to satisfy friends who pressed him, and so that later generations may be helped by the example of these events.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26946,
+     "words": "ut amicorum meorura me ad id obnixe incitantium"
+    },
+    {
+     "line": 26979,
+     "words": "cxemplo aliquo modo juvari queat"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The editors' preface describes Eadmer's History of Recent Events as arranged in six books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26846,
+     "words": "sex libris dlstincta"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The History opens in the reign of King Edgar, well before Anselm, and closes with the death of Archbishop Ralph, which it dates to 1122.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26993,
+     "words": "Regnaute in Anglia gloriosissimo rogo Fdgaro"
+    },
+    {
+     "line": 40545,
+     "words": "mini inillesimus centcsimus vicesimus socundus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Book IV is headed as letters not printed before, taken from a manuscript in the Cotton library in England. Its first letter is Lanfranc's, so not every letter is Anselm's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15939,
+     "words": "EPISTOLAS CONTINENS"
+    },
+    {
+     "line": 15940,
+     "words": "Ex ms. bibliothcca"
+    },
+    {
+     "line": 15945,
+     "words": "Dilcctii>simisfratribusLANFRANcuetGuiDUNi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The volume prints an appendix of spurious works, and lists three others as restored to their true authors: Honorius, Gilbert of Westminster and Rupert.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21555,
+     "words": "APPENDIX SPURIORUM"
+    },
+    {
+     "line": 333,
+     "words": "AlIENA VERIS AUCTORIBUS RESTITCTA"
+    },
+    {
+     "line": 26505,
+     "words": "(Est HoNORii"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Eadmer's Life of Anselm is not reprinted among his works here. Under its heading stands only a note to see it above, under Anselm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26917,
+     "words": "[Vide supn^ in Anselmo.)"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The text is Latin. The repository's file header rates the scan fair, in two columns, and lines from both columns often run together.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair: two columns"
+    },
+    {
+     "line": 26926,
+     "words": "EADMERI HISTORIA NOVORUM"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Eadmer meant to end the History with Book IV, after Anselm's death. He opens Book V by saying he went on because many had welcomed what he had written.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37626,
+     "words": "Terminus quarli libri Hisloriae"
+    },
+    {
+     "line": 37641,
+     "words": "pseram certo comperiens me raultorum voluntati"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Other writers share the volume. The contents list names Gundulf of Rochester, King Philip I of France, Hugh of Cluny, Walram of Naumburg, Gilbert of Limerick and Gilbert Crispin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "Accedunt auctores alii nonnulli"
+    },
+    {
+     "line": 443,
+     "words": "S. HUGO ABB.\\S CLUNIACENSIS"
+    },
+    {
+     "line": 467,
+     "words": "VALRAMUS EPISCOPUS NUMBURGENSIS"
+    },
+    {
+     "line": 501,
+     "words": "GISLEBERTUS CRISPINUS"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "when Eadmer wrote the first four books of the History: its preface, lines 26926-26990, and the close of Book IV and opening of Book V, lines 37600-37690"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Anselm forced to accept the see of Canterbury",
+   "ref": "Eadmer, History of Recent Events, Book I",
+   "lines": [
+    28404,
+    28614
+   ],
+   "anchor": {
+    "line": 28475,
+    "words": "Rapiunt igilurhominem ad regcni aegrotuni"
+   },
+   "speaker": "Eadmer narrating, with speeches he gives to the sick king, the bishops and Anselm",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A sick king and bishops press Anselm; they drag him to the bedside, force the staff against his closed hand and acclaim him, while he protests.",
+   "limit": "One disciple's account of his own master, told to show his unwillingness. It shows one contested appointment, not the usual way bishops were chosen.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "Anselm's letter to Bec about his election",
+   "ref": "Letters, Book III, letter 1",
+   "lines": [
+    561,
+    709
+   ],
+   "anchor": {
+    "line": 563,
+    "words": "ANSELMl AD MONACHOS BECCENSES"
+   },
+   "speaker": "Anselm, writing to the monks of Bec",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Anselm says he resisted the election with cries, tears and pallor, now feels forced to see God's judgement in it, and urges the monks not to oppose it.",
+   "limit": "His own account, written to win his monks' consent and to answer talk that he had wanted the office.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Anselm answers the Greeks on the Spirit at Bari",
+   "ref": "Eadmer, History of Recent Events, Book II",
+   "lines": [
+    32059,
+    32178
+   ],
+   "anchor": {
+    "line": 32065,
+    "words": "Spiritum sanctura processionem non"
+   },
+   "speaker": "Eadmer, an eyewitness, with speeches of Pope Urban and Anselm",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "At the council of Bari Greeks argue the Spirit proceeds from the Father only; the pope calls on Anselm, who answers next day to general approval.",
+   "limit": "A report by Anselm's own companion, who sides with the Latins. He skips Anselm's arguments, saying Anselm later wrote them up, and gives the Greek view only in summary."
+  },
+  {
+   "id": "p4",
+   "label": "The pope's council condemns lay investiture",
+   "ref": "Eadmer, History of Recent Events, Book II",
+   "lines": [
+    32525,
+    32600
+   ],
+   "anchor": {
+    "line": 32525,
+    "words": "Inter ultima vero synodi"
+   },
+   "speaker": "Eadmer, who was present, reporting the pope's council at Rome",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The pope and council excommunicate laymen who give church investiture, clergy who take it from them, those who consecrate such clergy, and those who do homage to laymen for church offices.",
+   "limit": "Eadmer's report of one council's ruling. It shows the rule declared, not how far rulers obeyed it."
+  },
+  {
+   "id": "p5",
+   "label": "Canons of the Westminster council of 1102",
+   "ref": "Eadmer, History of Recent Events, Book III",
+   "lines": [
+    33877,
+    34115
+   ],
+   "anchor": {
+    "line": 34094,
+    "words": "Ne quis illud nefarium negolium"
+   },
+   "speaker": "The council's text as written by Anselm and copied by Eadmer",
+   "questions": [
+    "C6.S6",
+    "C8.S3",
+    "C8.S6",
+    "C13.S5"
+   ],
+   "establishes": "Canons forbid wives to priests, deacons and certain other clerics, ban selling people in England like animals, condemn sodomy, and bar unauthorised veneration of bodies and springs.",
+   "limit": "Rules enacted for England at one council. Eadmer adds straight after that many people soon broke them. The scan runs his comment into the canons."
+  },
+  {
+   "id": "p6",
+   "label": "Stopping a cult of an unapproved dead man",
+   "ref": "Letters, Book III, letter to archdeacon Stephen",
+   "lines": [
+    6366,
+    6445
+   ],
+   "anchor": {
+    "line": 6377,
+    "words": "Mando vobis ut (12) eatis ad Rumesei"
+   },
+   "speaker": "Anselm, instructing his archdeacon",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Anselm orders that the Romsey nuns, on pain of losing divine services, give a dead man some held holy no saintly honour, and that his son be driven from town.",
+   "limit": "One archbishop's order about one local case. It does not say how saints were approved in general."
+  },
+  {
+   "id": "p7",
+   "label": "Counsel to Basilia on climbing or falling",
+   "ref": "Letters, Book III, letter to Basilia",
+   "lines": [
+    13499,
+    13638
+   ],
+   "anchor": {
+    "line": 13615,
+    "words": "Nam quandiu vivit homo"
+   },
+   "speaker": "Anselm, writing to a devout woman",
+   "questions": [
+    "C3.S1",
+    "C4.S1"
+   ],
+   "establishes": "Life is a road: each good deed is a step up toward heaven and each sin a step down toward hell, so she should watch every act.",
+   "limit": "Pastoral advice to one woman, not a treatise on grace; read it beside his other works before saying how he joined grace and effort."
+  },
+  {
+   "id": "p8",
+   "label": "Calling runaway monks back without shame",
+   "ref": "Letters, Book III, letter to apostate monks",
+   "lines": [
+    11049,
+    11147
+   ],
+   "anchor": {
+    "line": 11058,
+    "words": "Audivi qiua persuasione serpcntis antiqui"
+   },
+   "speaker": "Anselm, writing to monks who had left and returned",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "Anselm grieves that they left, rejoices they are back, forgives them on repentance, and warns them not to let shame undo their return.",
+   "limit": "Addressed to men under vows who left the cloister, not to people leaving the faith. The scan mixes in the end of the letter before."
+  }
+ ]
+}

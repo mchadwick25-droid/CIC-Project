@@ -1,0 +1,491 @@
+{
+ "schema_version": 1,
+ "work_key": "persian-martyr-acts-ausgewahlte-akten-persischer-m/ausgew-hlte-akten-persischer-m-rtyrer-selected-syriac-acts-o",
+ "file": "persian-martyr-acts_ausgewahlte-akten-persischer-martyrer-bkv22-deu_braun1915.txt",
+ "title": "Selected acts of the Persian martyrs, in German, with an appendix on East Syrian monastic life",
+ "row_ids": [
+  "persian-martyr-acts_ausgewahlte-akten-persischer-martyrer-bkv22-deu_braun1915--selected-persian-martyr-acts-german"
+ ],
+ "work_lines": [
+  13,
+  18226
+ ],
+ "in_brief": "Oskar Braun's 1915 German translation of Syriac accounts of Christians who suffered under Persian kings, with a part on East Syrian monks. They are Christian accounts told from the martyrs' side, and Braun judges those from Shapur II's persecution very uneven.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "This 1915 Bibliothek der Kirchenväter volume gives Oskar Braun's German translation of selected Persian martyr acts, made mainly from Bedjan's printed Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1915"
+    },
+    {
+     "line": 36,
+     "words": "Ausgewählte akten-persischer"
+    },
+    {
+     "line": 684,
+     "words": "Übersicht über die nach den Veröffentlichungen"
+    },
+    {
+     "line": 696,
+     "words": "Ich übersetze nach"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The book holds twenty-one accounts of martyrs and confessors. A second part gives extracts from Thomas of Marga's ninth-century monastic history and the rules of the first two abbots of Izla.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "Ausgewählte Akten persischer"
+    },
+    {
+     "line": 130,
+     "words": "21. Mär Giwargis"
+    },
+    {
+     "line": 135,
+     "words": "Ostsyrisches Mönchsleben."
+    },
+    {
+     "line": 15890,
+     "words": "in der Mitte des neunten Jahrhunderts"
+    },
+    {
+     "line": 15898,
+     "words": "Den Schluß soll die Übersetzung der Mönchsregeln"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The held text is in German, translated from Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "DEM SYRISCHEN"
+    },
+    {
+     "line": 6,
+     "words": "Language: deu"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Braun judges the Shapur II martyr accounts very uneven. Most have no miracle stories, some are disfigured by absurd ones, and some are sober while others are rhetorically dressed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 325,
+     "words": "29 syrische Martyrien von sehr ungleichem Wert"
+    },
+    {
+     "line": 442,
+     "words": "Viele Stücke sind von"
+    },
+    {
+     "line": 444,
+     "words": "Die meisten entbehren der"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Braun finds the old grounds for giving the Shapur II collection to Marutha of Maiperqat weak, yet allows it may be his; he reports Kmosko argued otherwise.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 329,
+     "words": "griechisch - syrischen Bischof Maruta von Maiparkat"
+    },
+    {
+     "line": 333,
+     "words": "Aber die Gründe, auf die er sich stützt"
+    },
+    {
+     "line": 452,
+     "words": "Die Möglichkeit, daß diese Sammlung"
+    },
+    {
+     "line": 468,
+     "words": "Gründe sind nicht zwingend"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "A closing statement in Aqebshema's account says its compiler used fathers' hymns and reports from old bishops and priests, and had himself seen some witnesses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8035,
+     "words": "den korrekten Aufzeichnungen"
+    },
+    {
+     "line": 8096,
+     "words": "wir sahen sie"
+    },
+    {
+     "line": 8099,
+     "words": "waren, haben wir aus dem Munde"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "The account of the monk George (Giwargis) names its author as Rabban Mar Babai, abbot on Mount Izla.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12420,
+     "words": "Geschichte unseres herrlichen und allheiligen Vaters"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Babai addresses his life of George to Deacon Shapur, who asked for it, as did many believers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12425,
+     "words": "Wenn du, Diakon Schäpür"
+    },
+    {
+     "line": 12433,
+     "words": "baten mich, es zu tun"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Babai says he now grants that request for those gathered to honour the day of the saint's crowning, that is, his martyrdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12433,
+     "words": "Deshalb will ich jetzt eurer Bitte"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "Braun's overview runs from a martyrdom dated to 339, under Shapur II, to the monk George, who died in 615 under Khosrow II. These are dates of the deaths, not of the writing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 689,
+     "words": "Nach beiden fällt das Martyrium in das Jahr 30"
+    },
+    {
+     "line": 852,
+     "words": "XXI. Martyrium des Mönches Georg"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Braun says the first, great persecution under Shapur II cannot apparently be dated securely. Its first year was mostly put at 339/40; Kmosko argued that the killing began only in 344, which Braun doubts.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 277,
+     "words": "Die Chronologie dieser ersten"
+    },
+    {
+     "line": 279,
+     "words": "Während bisher zumeist das Jahr 31"
+    },
+    {
+     "line": 284,
+     "words": "daß aber die blutige Verfolgung erst"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "These are Christian accounts that take the martyrs' side; some also blame Jews, calling them enemies of the cross and accusing them of slander.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5575,
+     "words": "den Feinden des Kreuzes"
+    },
+    {
+     "line": 1587,
+     "words": "Die Juden, Leute, die jederzeit gegen unser"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The account of Bishop Abda breaks off in the manuscript Bedjan used. Braun's footnote supplies the outcome mainly from the church historian Theodoret.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8240,
+     "words": "Das Weitere fehlt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Braun leaves out parts: Aqebshema's long prologue and much of its closing praise, and from the Karka history he takes only the persecution under Yazdgerd II.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6914,
+     "words": "Den langen schwülstigen Prolog"
+    },
+    {
+     "line": 8052,
+     "words": "panegyrischen Schluß"
+    },
+    {
+     "line": 830,
+     "words": "die Verfolgung unier Jezdegerd II"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held scan has reading errors: one list shows III men where the heading has one hundred and eleven. Check names and numbers against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 738,
+     "words": "VIII. Martyrium der III Männer"
+    },
+    {
+     "line": 5946,
+     "words": "Zeugnis von einhundertelf Männern"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Simon bar Sabbae's martyrdom survives in two versions. Braun translates the one Bedjan printed, which he thinks more original; Kmosko held the other to be earlier.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 692,
+     "words": "II. Martyrium des Simon bar Sabbae"
+    },
+    {
+     "line": 421,
+     "words": "von denen die erste (cod. syr. vat. 160)"
+    },
+    {
+     "line": 426,
+     "words": "Ich möchte umgekehrt den"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Braun's introduction and overview of the acts, lines 156-946"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Simon and the double tax",
+   "ref": "Simon bar Sabbae, sections 4-7",
+   "lines": [
+    1301,
+    1586
+   ],
+   "anchor": {
+    "line": 1313,
+    "words": "die Christen in Persien durch doppelte Steuer"
+   },
+   "speaker": "The narrator of the acts, quoting Shapur's edict, Simon and the officials",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "As the account tells it, Shapur orders Simon to collect double tax from Christians. Simon refuses to collect it, affirms obedience and prayer for the king, and sets limits to obedience.",
+   "limit": "A martyr account; its writer gives the speeches. Braun notes that the opening dates conflict, that patriarchs did represent their people to the state, and that the other version's Simon speaks far more harshly."
+  },
+  {
+   "id": "p2",
+   "label": "Tarbo, accused of sorcery",
+   "ref": "Martyrdom of Tarbo and companions",
+   "lines": [
+    5568,
+    5761
+   ],
+   "anchor": {
+    "line": 5573,
+    "words": "Damals erkrankte die Königin"
+   },
+   "speaker": "The narrator, with Tarbo and her judges",
+   "questions": [
+    "C9.S1",
+    "C11.S1"
+   ],
+   "establishes": "Tarbo, her sister and maid are accused of bewitching the queen. Tarbo denies it and refuses her judges' marriage offers. The women refuse to worship the sun to save their lives, and are killed.",
+   "limit": "A martyr story that blames Jews for the charge. It shows how the writer spoke of Jews; it does not prove what any Jews did. Braun says it recalls the biblical Susanna."
+  },
+  {
+   "id": "p3",
+   "label": "How the compiler knew",
+   "ref": "End of Aqebshema and companions",
+   "lines": [
+    8028,
+    8102
+   ],
+   "anchor": {
+    "line": 8098,
+    "words": "Die genaue Geschichte derer"
+   },
+   "speaker": "The compiler of the accounts, speaking as 'we'",
+   "questions": [
+    "C16.S1",
+    "C16.S3"
+   ],
+   "establishes": "The compiler names his sources, says he could show only a little out of much, and mentions people killed by Magian officials whose names and homes he never learned.",
+   "limit": "The compiler's own claim about his work on the Shapur II persecution, not the later acts here. Braun finds the passage not clear enough and prints only the more important parts of this closing."
+  },
+  {
+   "id": "p4",
+   "label": "A courtier falls away and returns",
+   "ref": "Martyrdom of Jacob the Cut-to-Pieces, sections 1-3",
+   "lines": [
+    8702,
+    8857
+   ],
+   "anchor": {
+    "line": 8748,
+    "words": "Als Jakob diesen Brief erhielt"
+   },
+   "speaker": "The narrator, with the letter of Jacob's mother and wife, Jacob and the king",
+   "questions": [
+    "C9.S2",
+    "C14.S7"
+   ],
+   "establishes": "Jacob gives up Christianity under royal favour. His mother and wife write that they now count him a stranger; he repents, reads scripture and confesses before the king.",
+   "limit": "One courtier's story, honouring a martyr. Braun says it claims an eyewitness author but is mostly dialogue with few facts, and its dates conflict. Labourt guessed that it merges two other acts."
+  },
+  {
+   "id": "p5",
+   "label": "Narse and the fire temple",
+   "ref": "Martyrdom of Narse",
+   "lines": [
+    8268,
+    8688
+   ],
+   "anchor": {
+    "line": 8374,
+    "words": "Er löschte das Feuer aus"
+   },
+   "speaker": "A narrator who says 'we' Christians, with Narse, a Magian chief and officials",
+   "questions": [
+    "C9.S2",
+    "C13.S5"
+   ],
+   "establishes": "Narse clears a church turned fire temple and puts out its fire. Offered release if he denies this or restores the fire, he refuses and is executed; Christians later move his bones.",
+   "limit": "A martyr account from the Christian side of a clash in which a Christian destroyed a Zoroastrian fire hearth. It honours him; the Magians' words reach us only as this narrator gives them."
+  },
+  {
+   "id": "p6",
+   "label": "A mother buries Jacob the notary",
+   "ref": "Jacob the notary, sections 14-17",
+   "lines": [
+    10080,
+    10178
+   ],
+   "anchor": {
+    "line": 10125,
+    "words": "Die Mutter des Seligen war seit vielen Jahren"
+   },
+   "speaker": "A narrator writing as 'I' and 'we', with the martyr's countrymen, his mother and the bishop",
+   "questions": [
+    "C12.S5",
+    "C10.S4"
+   ],
+   "establishes": "Christians recover Jacob's body by disguise and bribe. His mother wears white as for a wedding, buries him honourably, and uses the wedding provisions for a memorial that takes in widows, poor and sick.",
+   "limit": "One family's burial as a martyr story tells it, not evidence of general mourning custom. The word 'hospice' is Braun's addition in brackets."
+  },
+  {
+   "id": "p7",
+   "label": "The persecution at Karka",
+   "ref": "History of the martyrs of Karka de Beth Slokh",
+   "lines": [
+    10199,
+    10647
+   ],
+   "anchor": {
+    "line": 10358,
+    "words": "Wie es heißt, waren sie"
+   },
+   "speaker": "The unnamed narrator of the Karka history, with judge Tahm-Yazdgerd and Christians",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "It tells of mass arrests and killings under Yazdgerd II, of bishops, clergy, laity, women and children, and ends with the judge himself turning Christian and being executed.",
+   "limit": "The large crowd figure is given as hearsay; the numbers are not counts. Visions and the judge's conversion belong to the story. Braun's overview says 446; his bracketed year at the end is 447."
+  },
+  {
+   "id": "p8",
+   "label": "Monks' rule on quiet, fasting and prayer",
+   "ref": "Canons of Abraham of Izla, canons 1-3",
+   "lines": [
+    17569,
+    17703
+   ],
+   "anchor": {
+    "line": 17569,
+    "words": "Zuerst ist die Ruhe nach dem Befehle"
+   },
+   "speaker": "The brothers of the monastery on Izla, in canons written in Abraham's days, quoting scripture and earlier fathers",
+   "questions": [
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "The rule asks monks to keep stillness in their cells through reading and prayer or manual work and meditation, to fast, and to pray at set times.",
+   "limit": "A rule for one monastery's monks, dated by Braun to June 571. It does not show what lay Christians did."
+  }
+ ]
+}

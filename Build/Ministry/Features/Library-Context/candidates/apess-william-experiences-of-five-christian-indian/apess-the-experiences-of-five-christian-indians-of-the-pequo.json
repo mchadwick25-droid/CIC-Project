@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "apess-william-experiences-of-five-christian-indian/apess-the-experiences-of-five-christian-indians-of-the-pequo",
+ "file": "apess-william_experiences-of-five-christian-indians-of-the-pequod-tribe_1833.txt",
+ "title": "The Experiences of Five Christian Indians of the Pequod Tribe (William Apess, 1833)",
+ "row_ids": [
+  "apess-william_experiences-of-five-christian-indians-of-the-pequod-tribe_1833--five-christian-indians"
+ ],
+ "work_lines": [
+  14,
+  2616
+ ],
+ "in_brief": "Conversion accounts of five people whom the title calls Christian Indians of the Pequod tribe, published by the preacher William Apes in Boston in 1833: his own, his wife's and three other women's. It closes with his appeal to white Christians against race prejudice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "William Apes published the pamphlet. It holds his own experience, his wife's, headed as written by herself, and accounts of Hannah Caleb, Sally George and Anne Wampy headed \"by the missionary\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "PUBLISHED EY WILLIAM APES"
+    },
+    {
+     "line": 946,
+     "words": "MISSIONARY’S CONSORT."
+    },
+    {
+     "line": 949,
+     "words": "WRITTEN BY BERSELF."
+    },
+    {
+     "line": 1675,
+     "words": "BY THE MISSIONARY."
+    },
+    {
+     "line": 2143,
+     "words": "BY THE MISSIONARY,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page prints 1833. Within the text, Apes dates his birth to 1798, his conversion to March 1813, and his mission to the tribe to 1831.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "PRINTED BY JAMES B, DOW. 1833"
+    },
+    {
+     "line": 131,
+     "words": "I was born atColerain, Massachusetts, A.D. 1798"
+    },
+    {
+     "line": 700,
+     "words": "entirely on the Lord— perfect freedom. On the 15th day"
+    },
+    {
+     "line": 2146,
+     "words": "In the year 1831,1 was sent by the New York annual"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Apes's own narrative often addresses young readers, and at points parents. The closing \"Indian's Looking-Glass\" is addressed to the white man.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "for the purpose of giving the youth a transient view"
+    },
+    {
+     "line": 267,
+     "words": "It would be well for heads of families"
+    },
+    {
+     "line": 2250,
+     "words": "FOB. THE WHITE MAN."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Apes says he recounts his early life so that young readers may compare their condition with his and with that of the dispossessed children of the forest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "pamphlet, any farther, than to notice the origin"
+    },
+    {
+     "line": 81,
+     "words": "their condition and mine; or those poor children"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Spiritual life-narratives of five Christians, telling of conviction, conversion and trials, followed by a direct appeal against race prejudice.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 952,
+     "words": "I WAS born in Lyme, (Conn.)"
+    },
+    {
+     "line": 914,
+     "words": "a regular member in the Methodist Episcopal and Protest"
+    },
+    {
+     "line": 2255,
+     "words": "Having a desire to place a few things before my fellow"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Apes writes as a Protestant Methodist minister who calls the Pequots his native tribe. He blames white people for bringing rum to his people and condemns prejudice against colored skin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 924,
+     "words": "I have been in the Protestant church something like four years"
+    },
+    {
+     "line": 2148,
+     "words": "native tribe, I took pleas"
+    },
+    {
+     "line": 188,
+     "words": "for they most certainly brought spir"
+    },
+    {
+     "line": 2357,
+     "words": "pretend to take the skin as a pretext"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The pamphlet is in English. Apes gives Anne Wampy's account in what he calls her broken language.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2163,
+     "words": "We will give it to you in her own"
+    },
+    {
+     "line": 2164,
+     "words": "language;—it is broken, but you can understand it"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Apes says he did not know Hannah Caleb and works from a copy furnished by a young lady, though many of his relations knew her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1879,
+     "words": "Not being personally acquainted with sister"
+    },
+    {
+     "line": 1882,
+     "words": "version, precisely. But bdng furnished by a young lady"
+    },
+    {
+     "line": 1884,
+     "words": "doubt of its authenticity. But nearly all my relations"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Apes calls Sally George an aunt on his father's side. His wife's account is printed here, and the closing appeal points readers to her experience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2041,
+     "words": "Aunt upon my father’s side, and personal acquaintance"
+    },
+    {
+     "line": 2559,
+     "words": "est cast, as you no doubt would understand while you read"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The title page names Apes as author of The Son of the Forest, yet his own narrative here still speaks of intending to publish a longer life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "The Son of the Forest"
+    },
+    {
+     "line": 120,
+     "words": "as I intend publishing, should the Lord spare"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The accounts of the three other women reach readers through Apes. Each mixes her story with his comments or framing, and Anne Wampy's speech is rendered in dialect.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1877,
+     "words": "Here the publisher would take the liberty of making a"
+    },
+    {
+     "line": 2042,
+     "words": "She belonged to the same church"
+    },
+    {
+     "line": 2165,
+     "words": "began thus :—^Wben Christian come talk with me"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "A scan of the Boston printing by James B. Dow. It misreads letters and names in places, and the heading of the last account reads \"Anne Wamply\".",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "PRINTED BY JAMES B, DOW."
+    },
+    {
+     "line": 2140,
+     "words": "ANNE WAMPLY."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Not all five were Methodists: Apes says Hannah Caleb joined the Free-will Baptists, and Sally George belonged to the same church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1903,
+     "words": "come; though she herself united to the Free-will Bap"
+    },
+    {
+     "line": 2042,
+     "words": "She belonged to the same church"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The title presents five Indians of the Pequod tribe, but Mary Apes says her father was of Spanish origin and her mother an English woman.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25,
+     "words": "FIVE CHRISTIAN INDIANS"
+    },
+    {
+     "line": 953,
+     "words": "My father was a descendant of one of"
+    },
+    {
+     "line": 954,
+     "words": "My mother was"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Sally George's dates do not agree: she is said to be born in 1779, yet to have died in May 1826 aged forty-five.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1937,
+     "words": "I WAS born in Groton, Conn. 1779"
+    },
+    {
+     "line": 2114,
+     "words": "May 6th, 1826, aged forty"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A Pequot childhood of poverty, violence and rum",
+   "ref": "The Experience of the Missionary",
+   "lines": [
+    78,
+    230
+   ],
+   "anchor": {
+    "line": 78,
+    "words": "It is not my intention to descend to particulars"
+   },
+   "speaker": "William Apes",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Apes describes hunger, a beating by his drunken grandmother and white contempt, blames white people for rum, and tells of being placed with a kind white family and sent to school.",
+   "limit": "A grown man's memory of early childhood, written to move young readers and to indict white conduct."
+  },
+  {
+   "id": "p2",
+   "label": "Conversion, falling away, return and call to preach",
+   "ref": "The Experience of the Missionary",
+   "lines": [
+    572,
+    935
+   ],
+   "anchor": {
+    "line": 845,
+    "words": "that I had committed the unpardonable sin"
+   },
+   "speaker": "William Apes",
+   "questions": [
+    "C4.S4",
+    "C4.S8"
+   ],
+   "establishes": "Apes tells of conversion in 1813, being kept from meetings, backsliding in the war, fear of the unpardonable sin, restoration and preaching.",
+   "limit": "One man's conversion story in Methodist terms; it does not show how others understood these things."
+  },
+  {
+   "id": "p3",
+   "label": "Mary Apes on seeking full salvation and sanctification",
+   "ref": "The Experience of the Missionary's Consort",
+   "lines": [
+    1479,
+    1658
+   ],
+   "anchor": {
+    "line": 1559,
+    "words": "Thei'e was much said about sanctification"
+   },
+   "speaker": "Mary Apes",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "She rejects the common saying that the converted are in no danger, then tells of immersion, renewed doubts, a disputed teaching of sanctification and lasting assurance after camp meetings.",
+   "limit": "Her own account within one Methodist circle; she says others there denied that sinlessness was possible."
+  },
+  {
+   "id": "p4",
+   "label": "Hannah Caleb's grief, despair and conversion",
+   "ref": "Experience of Hannah Caleb",
+   "lines": [
+    1678,
+    1922
+   ],
+   "anchor": {
+    "line": 1785,
+    "words": "whispered to me to throw myself in"
+   },
+   "speaker": "Hannah Caleb, with closing remarks by Apes",
+   "questions": [
+    "C14.S8",
+    "C14.S5"
+   ],
+   "establishes": "After losing husband and children she resents Christians' treatment of Indians, is tempted to end her life, and finds peace in prayer.",
+   "limit": "Received as a copy from another hand. It recounts a suicidal temptation and should be read with care."
+  },
+  {
+   "id": "p5",
+   "label": "Sally George, unlettered exhorter and healer",
+   "ref": "Experience of Sally George",
+   "lines": [
+    1937,
+    2130
+   ],
+   "anchor": {
+    "line": 2071,
+    "words": "She was counted almost a preacher"
+   },
+   "speaker": "Sally George's account, then William Apes on her life",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "She could not read, was tempted to destroy herself, was baptized by immersion and exhorted others. Apes says she was counted almost a preacher and doctored the sick.",
+   "limit": "A nephew's admiring portrait of one woman; it does not show what her church allowed women generally. It recounts a suicidal temptation."
+  },
+  {
+   "id": "p6",
+   "label": "Anne Wampy's late conversion in her own words",
+   "ref": "Experience of Anne Wampy",
+   "lines": [
+    2146,
+    2222
+   ],
+   "anchor": {
+    "line": 2165,
+    "words": "began thus :—^Wben Christian come talk with me"
+   },
+   "speaker": "Anne Wampy as written down by William Apes",
+   "questions": [],
+   "establishes": "An old woman who first hated Christians tells of fear, Jesus leading her by the hand, then joy and wanting no more rum.",
+   "limit": "Her speech is filtered through Apes's recording of her broken English."
+  },
+  {
+   "id": "p7",
+   "label": "An Indian's Looking-Glass for the white man",
+   "ref": "Closing appeal",
+   "lines": [
+    2255,
+    2616
+   ],
+   "anchor": {
+    "line": 2255,
+    "words": "Having a desire to place a few things before my fellow"
+   },
+   "speaker": "William Apes",
+   "questions": [
+    "C9.S6",
+    "C14.S5",
+    "C1.S6"
+   ],
+   "establishes": "Apes argues from Scripture that skin colour gives no rank before God, counts Jesus as a Jew among people of colour, and challenges white Christians to match their professions.",
+   "limit": "A minister's polemical appeal about Indians' treatment, chiefly in New England. He voices white objections himself, and praises white people who take the Indians' side."
+  }
+ ]
+}

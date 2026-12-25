@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "work_key": "bacci-life-of-st-philip-neri-v2-with-letters-antro/bacci-the-life-of-saint-philip-neri-english-vol-ii",
+ "file": "bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902.txt",
+ "title": "Bacci, The Life of Saint Philip Neri, volume II (English, 1902)",
+ "row_ids": [
+  "bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902--bacci-the-life-of-saint-philip-neri-english-vol-ii"
+ ],
+ "work_lines": [
+  743,
+  13986
+ ],
+ "in_brief": "The second volume of an English Life of Philip Neri, founder of the Roman Oratory. Father Bacci of that house gathered it from the canonization proceedings. It covers gifts, death and miracles, and includes matter later than his first edition of 1622.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives this as a Life from the Italian of Father Bacci of the Roman Oratory, edited by Frederick Ignatius Antrobus of the London Oratory.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 395,
+     "words": "FROM THE ITALIAN OF"
+    },
+    {
+     "line": 410,
+     "words": "FREDERICK IGNATIUS ANTROBUS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Italian first edition, held in the Library, was printed by Andrea Brugiotti in 1622, the year Philip was canonized.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt",
+     "line": 98,
+     "words": "ApprefTo Andrea Brugiotti . M. DC. XXII."
+    },
+    {
+     "line": 6613,
+     "words": "the 12th of March, 1622"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Bacci's title page says the Life was gathered from the proceedings made for Philip's canonization.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt",
+     "line": 88,
+     "words": "Raccolta da' Proceffi fatti per la lua"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1291,
+     "words": "minutely examined the Processes"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The book says Father Antonio Gallonio had published a Life of Philip, in Latin and Italian, five years after Philip's death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6189,
+     "words": "Five years after the death of Philip, his life"
+    },
+    {
+     "line": 6192,
+     "words": "was composed by Father Antonio Gallonio"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "A Venetian editor's preface, printed in volume I, says Bacci himself revised six early impressions, adding to them and correcting mistakes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1336,
+     "words": "revised by the author him"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Volume I's preface says the 1847 English series translated an enlarged and corrected Italian edition of Bacci published at Rome in 1837.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 390,
+     "words": "translated from the enlarged and corrected edition of"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 392,
+     "words": "published at Rome by Marini"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "That preface says the second English edition left out Books V and VI and the Letters, which the 1902 edition reprints as part of two volumes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 406,
+     "words": "the Fifth and Sixth Books, recording the"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 424,
+     "words": "reprint the Fifth and Sixth Books"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Not all of this English text can be Bacci's 1622 work: the canonization chapter reaches 1745, and a later chapter reports eighteenth-century miracles.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6685,
+     "words": "in 1745 approved the proper office"
+    },
+    {
+     "line": 13021,
+     "words": "OF THE PERSONS THAT HAVE BEEN PROTECTED"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a saint's Life arranged by subject. This volume covers spiritual gifts, sickness and death, miracles in Philip's lifetime and miracles after his death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 746,
+     "words": "WHICH TREATS OF THE GIFTS"
+    },
+    {
+     "line": 8304,
+     "words": "IN WHICH THE MIRACLES WROUGHT BY PHILIP AFTER"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The 1622 Italian opens with a dedication to Gregory XV in the name of the Congregation of the Oratory. It is the founder's own house presenting him.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt",
+     "line": 158,
+     "words": "LA CONGR.EGATIONE'"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1307,
+     "words": "spiritual profit and consolation of many"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "The dedication says the Life was being published for the spiritual profit of many, and asks Gregory XV to bring the canonization to its end.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1307,
+     "words": "spiritual profit and consolation of many"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1325,
+     "words": "that the canonization might be proceeded with"
+    },
+    {
+     "file": "bacci_life-of-st-philip-neri-v1_antrobus1902.txt",
+     "line": 1329,
+     "words": "it to the end, which we all desire"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The canonization chapter addresses general readers, so that all who read the Life may see how cautiously Rome proceeds in declaring saints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6243,
+     "words": "all who read his life may see"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "Bacci wrote in Italian; this is an English version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 395,
+     "words": "FROM THE ITALIAN OF"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The miracle accounts are told to show Philip's holiness. Book VI opens by saying God glorified him after death to confirm his sanctity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8317,
+     "words": "the more to confirm"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page of the 1902 volume, lines 371-430, and the opening of the 1622 Italian, lines 60-215"
+  },
+  {
+   "field": "edition",
+   "looked_in": "volume II front matter, lines 371-741, for who translated Books III-VI into English"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Philip's rules for guiding souls",
+   "ref": "Book III, ch. IX",
+   "lines": [
+    2359,
+    2567
+   ],
+   "anchor": {
+    "line": 2359,
+    "words": "He laid down many rules for the guidance and"
+   },
+   "speaker": "Bacci, reporting Philip's maxims, with a priest's quoted testimony",
+   "questions": [
+    "C7.S5",
+    "C4.S4",
+    "C10.S7"
+   ],
+   "establishes": "Advice reported as Philip's on confessors, vows, keeping to one's calling, holiness at home and in trade, recovery after a fall, and women staying at home.",
+   "limit": "A biographer's collection of sayings, after Philip's death, from one Roman circle. It shows what was praised in him, not common Catholic practice."
+  },
+  {
+   "id": "p2",
+   "label": "Philip tests reputed holy people",
+   "ref": "Book III, ch. IX",
+   "lines": [
+    2191,
+    2357
+   ],
+   "anchor": {
+    "line": 2191,
+    "words": "The gift which Philip had in this respect was so"
+   },
+   "speaker": "Bacci, narrating",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Philip is shown testing visions and reputations for holiness, chiefly by humiliations; a pope is said to have asked him to judge one woman's ecstasies.",
+   "limit": "Stories told to show Philip's gift of discernment. The harsh methods and their good outcomes are the biographer's account."
+  },
+  {
+   "id": "p3",
+   "label": "Philip's last day and death",
+   "ref": "Book IV, ch. III",
+   "lines": [
+    4487,
+    4784
+   ],
+   "anchor": {
+    "line": 4487,
+    "words": "As the time drew near when the Saint was to depart"
+   },
+   "speaker": "Bacci, narrating",
+   "questions": [],
+   "establishes": "Philip hears confessions, says Mass, has saints' lives read to him, and dies with the fathers round him; his wills ask the Congregation to love poverty.",
+   "limit": "A devotional death account by his own Congregation, shaped to show he foreknew his death."
+  },
+  {
+   "id": "p4",
+   "label": "A nun doubts the miracle stories",
+   "ref": "Book IV, ch. IV",
+   "lines": [
+    4889,
+    4925
+   ],
+   "anchor": {
+    "line": 4889,
+    "words": "A few days after the death of the Saint, Artemisia"
+   },
+   "speaker": "Bacci, quoting the nun Artemisia Cheli's doubt",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "A Roman nun is quoted saying many miracle stories are exaggerated and she is not yet satisfied of Philip's sanctity; a vision then changes her mind.",
+   "limit": "The doubt survives inside an account written to overturn it. It is one reported conversation and one dream."
+  },
+  {
+   "id": "p5",
+   "label": "How the canonization evidence was gathered",
+   "ref": "Book IV, ch. X",
+   "lines": [
+    6238,
+    6428
+   ],
+   "anchor": {
+    "line": 6284,
+    "words": "The first Process, made with ordinary authority"
+   },
+   "speaker": "Bacci's book, narrating",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The book dates the successive inquiries from 1595, says over three hundred and sixty people were examined on oath by 1605, and follows Rome's review.",
+   "limit": "The book's own account of its evidence. The chapter as printed here also contains later matter, and the testimony itself is not reproduced in these lines."
+  },
+  {
+   "id": "p6",
+   "label": "Miracles in childbirth and the hidden bag",
+   "ref": "Book V, ch. VI",
+   "lines": [
+    8129,
+    8298
+   ],
+   "anchor": {
+    "line": 8274,
+    "words": "attributed to himself, he always carried about with him"
+   },
+   "speaker": "Bacci, narrating",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Women in dangerous labour are said to be delivered by Philip's prayers or touch; a bag he said held relics was later found to hold only a chalice cloth (a purificatory) and a medal.",
+   "limit": "Reported cures, not medical records. One story ends with mother and child dying after the child's baptism."
+  }
+ ]
+}

@@ -103,7 +103,7 @@
   {
    "id": "c5",
    "field": "caution",
-   "statement": "The scan often reads 3 as 5: a heading shows 1651 where the text spells out thirty-one. The preface's end year 1652 is probably 1632.",
+   "statement": "The scan often reads 3 as 5: the heading of no. 230 shows 1651 where its text spells out thirty-one. The preface's end year 1652 is probably 1632.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -112,12 +112,12 @@
      "words": "Сигизмунда ІІІ-го, отъ 1388 по 1652 годъ."
     },
     {
-     "line": 52379,
-     "words": "235. — 1651. Посланіе Кіевскаго"
+     "line": 51772,
+     "words": "1651 Сентября 29. Жалован"
     },
     {
-     "line": 52235,
-     "words": "тысяча шесть сотъ тридцать первого"
+     "line": 52136,
+     "words": "шестьсотъ тридцать первого"
     }
    ]
   },
@@ -254,7 +254,7 @@
   },
   {
    "id": "c13",
-   "field": "dependency",
+   "field": "relationship",
    "statement": "The editors remark that the Uniate bishop Jerome, in his consecration oath, recited the creed without the papal addition that the Spirit proceeds also from the Son.",
    "basis": "editor",
    "confidence": "Documented",
@@ -268,14 +268,43 @@
      "words": "не помѣстилъ папскаго о исхожденіи Св. Духа"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c14",
    "field": "authorship",
-   "looked_in": "title page and preface, lines 11-215, for a named individual editor or compiler of the volume"
+   "statement": "The preface says the volume was prepared and printed under the supervision of Archpriest Ioann Grigorovich, chief editor of the Archaeographic Commission.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "приготовленъ къ изданію и напечатанъ подъ наблюденіемъ"
+    },
+    {
+     "line": 206,
+     "words": "Протоіерея Іоанна Григо"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The editors note that the manuscript gives no date for Kopynsky's letter to Prince Vyshnevetsky, and seemingly none for his rules for priests. The year in both headings is the editors'.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 52650,
+     "words": "Ваіит не означено"
+    },
+    {
+     "line": 52376,
+     "words": "церковными числительными буквами"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -293,7 +322,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "The patriarch gives the lay brotherhood a share in monastery life: monks and brotherhood together choose the abbot and other stewards, and lawfully remove disorderly ones.",
+   "establishes": "The patriarch confirms the brotherhood's standing. Its monks are to run the school and press with its help; monks and brotherhood together choose the abbot and other stewards, and lawfully remove disorderly ones.",
    "limit": "One patriarch's grant to one brotherhood, known from a copy. It shows what was authorised, not how it worked."
   },
   {
@@ -314,7 +343,8 @@
     "C6.S1"
    ],
    "establishes": "He recites the creed, accepts the Council of Florence and union, and promises obedience to Metropolitan Joseph, limits on ordaining outside his see, and care of church property.",
-   "limit": "A formal oath in the Uniate church, not an Orthodox text. The editors take its date from a later bishop list."
+   "limit": "A formal oath in the Uniate church, not an Orthodox text. The editors take its date from a later bishop list.",
+   "read_with": "c13"
   },
   {
    "id": "p3",
@@ -352,7 +382,7 @@
     "C6.S3"
    ],
    "establishes": "He announces royal permission for a local council at Kyiv and calls all Orthodox, clergy and lay, high and low, to settle the troubles caused by some leaving the faith.",
-   "limit": "A summons before the council; it does not report what happened. The scanned page is interleaved with the next document's heading."
+   "limit": "A summons before the council; it does not report what happened, and the editors say the council's acts have not come down to them. The scanned page is interleaved with the next document's heading."
   },
   {
    "id": "p5",
@@ -388,11 +418,10 @@
    "speaker": "Isaiah Kopynsky, Orthodox metropolitan of Kyiv",
    "questions": [
     "C7.S2",
-    "C7.S7",
-    "C10.S6"
+    "C7.S7"
    ],
    "establishes": "Priests must have a confessor, marry couples after the liturgy and examine them first, visit the sick without bargaining over communion, and give it to the condemned and dying.",
-   "limit": "Rules as ordered by one metropolitan, taken from a chronicle manuscript of later date. They do not show what priests actually did."
+   "limit": "Rules as ordered by one metropolitan, taken from a late seventeenth-century chronicle manuscript. They do not show what priests actually did."
   },
   {
    "id": "p7",

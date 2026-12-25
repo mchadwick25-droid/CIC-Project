@@ -1,0 +1,326 @@
+{
+ "schema_version": 1,
+ "work_key": "scher-notice-manuscrits-syriaques-patriarcat-chald/notice-sur-les-manuscrits-syriaques-du-patriarcat-chald-en-d",
+ "file": "scher_notice-manuscrits-syriaques-patriarcat-chaldeen-mossoul-fra_1907.txt",
+ "title": "Scher's catalogue of the Syriac manuscripts of the Chaldean Patriarchate at Mosul (1907)",
+ "row_ids": [
+  "scher_notice-manuscrits-syriaques-patriarcat-chaldeen-mossoul-fra_1907--colophons-of-the-sixteenth-century"
+ ],
+ "work_lines": [
+  11,
+  2193
+ ],
+ "in_brief": "Addai Scher's short French catalogue of 116 manuscripts he saw at Mosul in 1902. It reports their copying notes, which give dates, places, scribes and often the patriarch of the day, including some from 1521 to 1588. The notes are mostly Scher's summaries, and the scan has errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The catalogue is by Addai Scher, whose name closes the opening note; the running heads style him \"Mgr\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "Addaï Scher."
+    },
+    {
+     "line": 1063,
+     "words": "MGR ADDAÏ SCHER"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Scher says he had the chance to visit the Chaldean Patriarchate's library in 1902, when it held 116 manuscripts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33,
+     "words": "C'est en 1902 que nous avons eu l'occasion"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Scher says the manuscripts were gathered at Mosul mainly through the zeal of the recent patriarchs Joseph Audo, Elias Abou'l-Yaunan and Ebedjesus Khayyat.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29,
+     "words": "lement par le zèle intelligent des derniers titulaires"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a brief description of manuscripts, numbered as \"Cod.\" entries under subject headings, often reporting a copyist's closing note.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27,
+     "words": "description sommaire, sont conservés"
+    },
+    {
+     "line": 1037,
+     "words": "V. — Droit canonique."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The printing's running head reads October to December 1907.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "octobre-décembre 1907. xvn"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Scher writes in French, giving the manuscripts' notes in French, with dates in the era of the Greeks and the common year in brackets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1278,
+     "words": "Achevé en 1861 des Grecs (1550)"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The held text is an uncorrected scan with page heads and \"Digitized by Google\" lines mixed into it; check numbers and names against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56,
+     "words": "Digitized by"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Some years are wrong in the scan or the print: one entry reads 1992 of the Greeks as 1631, where another entry reads 1992 as 1681.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 797,
+     "words": "Écrit en 1992 des Grecs (1631)"
+    },
+    {
+     "line": 420,
+     "words": "Achevé en 1992 des Grecs (1681)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Some notes name an \"heir to the see\" beside the patriarch, for example Elia beside Patriarch Simeon in 1550.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1279,
+     "words": "du temps de Mar Siméon patr., et de Mar Elia, héritier du"
+    },
+    {
+     "line": 202,
+     "words": "par Mar Isô'yahb, héritier du siège"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Notes of 1550 to 1588 name patriarchs Simeon, Abdisho and Elia. Do not assign a name to a line of patriarchs from these entries alone.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1279,
+     "words": "du temps de Mar Siméon patr., et de Mar Elia"
+    },
+    {
+     "line": 1073,
+     "words": "de Mar v Abdisô', patr., par Hnauisô"
+    },
+    {
+     "line": 884,
+     "words": "Achevé en 1889 des Grecs (1578), à Gazarta, au temps de Mar Elia"
+    },
+    {
+     "line": 413,
+     "words": "temps de Mar Elia, patr., par révoque Yohannan"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Scher sometimes judges a work by confession, saying of Patriarch Joseph II's explanation of the church offices that it is Catholic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1029,
+     "words": "Cet ouvrage est catholique"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Scher refers to Assemani's Bibliotheca Orientalis for authors and works, and at least once says Assemani was mistaken.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 427,
+     "words": "Assemani se Irompe en plaçant cet écrivain"
+    },
+    {
+     "line": 1197,
+     "words": "analyse dans Assemani"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "opening note, lines 11-36, and the headings and entries sampled through the catalogue"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Where the collection came from and Scher's visit",
+   "ref": "Opening note",
+   "lines": [
+    11,
+    40
+   ],
+   "anchor": {
+    "line": 27,
+    "words": "sont conservés dans la bibliothèque du"
+   },
+   "speaker": "Addai Scher",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "What the catalogue describes: the manuscripts of the Chaldean Patriarchate at Mosul as Scher found them in 1902.",
+   "limit": "A summary description by a visitor; it is not an edition of the texts."
+  },
+  {
+   "id": "p2",
+   "label": "A priest copies a book for his daughters, 1521",
+   "ref": "Cod. 74",
+   "lines": [
+    1188,
+    1204
+   ],
+   "anchor": {
+    "line": 1202,
+    "words": "pour ses propres et savantes filles"
+   },
+   "speaker": "Scher, summarising the copyist's note",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "A priest, Aprem, wrote this volume at Ahtous in the Seert diocese in 1521 for his own learned daughters, Tamar and Smoni.",
+   "limit": "One family's case in a summary. It does not show how common learning was among girls."
+  },
+  {
+   "id": "p3",
+   "label": "The patriarch and his heir in 1550",
+   "ref": "Cod. 80",
+   "lines": [
+    1276,
+    1281
+   ],
+   "anchor": {
+    "line": 1278,
+    "words": "au couvent de Rabban Hormezd"
+   },
+   "speaker": "Scher, summarising the copyist's note",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A copy finished at Rabban Hormezd monastery in 1550 is dated by Patriarch Simeon and Elia, heir to the see.",
+   "limit": "It names the two men only; it says nothing here about how the heir was chosen.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "A pontifical: ordination rites, notes of 1568, thefts",
+   "ref": "Cod. 55",
+   "lines": [
+    887,
+    965
+   ],
+   "anchor": {
+    "line": 888,
+    "words": "Imposition des mains sur tous les ecclésiastiques"
+   },
+   "speaker": "Scher, listing contents and summarising later notes",
+   "questions": [
+    "C6.S6",
+    "C6.S1"
+   ],
+   "establishes": "The book holds ordination rites, including one for deaconesses. Its notes place the copy at Gazarta under Patriarch Elia, for his brother and heir Hnanisho.",
+   "limit": "The year is damaged in the scan (\"156S\"). The list gives the rites' titles, not their words or how often they were used."
+  },
+  {
+   "id": "p5",
+   "label": "Abdisho: a death notice and an Amid copy",
+   "ref": "Cod. 63 and 65",
+   "lines": [
+    1041,
+    1080
+   ],
+   "anchor": {
+    "line": 1043,
+    "words": "mourut lundi 11 septembre"
+   },
+   "speaker": "Scher, quoting notes found in two law books",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A note dates Patriarch Abdisho of Gazarta's death to 1570; another book was written at Amid in 1564 in his time and praises him.",
+   "limit": "Scribes' notes. The praise is devotional, and these entries do not say which line of patriarchs he headed."
+  },
+  {
+   "id": "p6",
+   "label": "A bishop's copy in 1588, given to a monastery",
+   "ref": "Cod. 16",
+   "lines": [
+    410,
+    418
+   ],
+   "anchor": {
+    "line": 412,
+    "words": "Il a été terminé en 1899 des Grecs (1588)"
+   },
+   "speaker": "Scher, summarising the copyist's note",
+   "questions": [],
+   "establishes": "A bishop, Yohannan, finished a copy at Abnaye in 1588 under Patriarch Elia; it was bought from Rabban Qouriaqos and given to Mar Elia monastery near Mosul.",
+   "limit": "The scan reads \"révoque\" where \"l'évêque\" (the bishop) is apparently meant. This is one copy's history."
+  }
+ ]
+}

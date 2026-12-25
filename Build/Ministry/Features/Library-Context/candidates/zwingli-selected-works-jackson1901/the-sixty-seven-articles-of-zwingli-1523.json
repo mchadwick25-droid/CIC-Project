@@ -278,7 +278,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Two years later Zwingli said that under the eighteenth article, on the Eucharist, he had written many things to suit the times, and that his newer account should outweigh it.",
+   "statement": "In 1525 Zwingli said he wrote on the Eucharist under the eighteenth article to suit the times, and his newer account should outweigh it. The 1929 editor cites his exposition of the articles.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -291,6 +291,11 @@
      "file": "zwingli_latin-works-correspondence-vol3_heller1929.txt",
      "line": 10087,
      "words": "the understanding that what I offer here"
+    },
+    {
+     "file": "zwingli_latin-works-correspondence-vol3_heller1929.txt",
+     "line": 10095,
+     "words": "*Auslegen und Oriinde der Schlussreden."
     }
    ]
   }

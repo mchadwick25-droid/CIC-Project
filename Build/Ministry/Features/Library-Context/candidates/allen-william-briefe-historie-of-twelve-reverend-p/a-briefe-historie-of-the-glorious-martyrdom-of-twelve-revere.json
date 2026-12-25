@@ -8,23 +8,23 @@
  ],
  "work_lines": [
   65,
-  7719
+  7816
  ],
- "in_brief": "Pollen's 1908 partial reprint of William Allen's 1582 Catholic account of priests executed in England, including Campion. It draws on eyewitness reports, carries the martyrs' own letters and speeches, and argues that they died for faith, not treason.",
+ "in_brief": "Pollen's 1908 partial reprint of William Allen's 1582 Catholic account of priests executed in England, including Campion. It draws on eyewitness reports, records death scenes and last words, and argues that the men died for faith, not treason.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
    "statement": "Pollen, the 1908 editor, names William Allen as author. He says nobody knew Allen had written it until Allen's letters were published.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 45,
      "words": "By WILLIAM CARDINAL ALLEN"
     },
     {
-     "line": 143,
+     "line": 149,
      "words": "tory of the composition of the volume"
     },
     {
@@ -38,7 +38,7 @@
    "field": "dependency",
    "statement": "Pollen says Allen took over, verbatim or nearly so, the whole of Vallenger's True Report history, apart from its introductory and apologetic paragraphs.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 525,
@@ -55,7 +55,7 @@
    "field": "caution",
    "statement": "Campion's scaffold speech is mostly verbatim from that Report, observed by a Catholic priest present. Its \"I\" in places is his, not Allen's, Pollen notes.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 7713,
@@ -79,7 +79,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 143,
+     "line": 149,
      "words": "tory of the composition of the volume"
     },
     {
@@ -131,7 +131,7 @@
    "field": "genre",
    "statement": "It is a set of martyr accounts, drawn from those who knew the men and were at their trials and deaths, centred on the death scenes and last words.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 126,
@@ -192,7 +192,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The reprint keeps the original printer's spelling. Pollen supplemented punctuation, sometimes restored Allen's spelling of \"one\" and \"all\", and did most paragraphing.",
+   "statement": "The text is English. The reprint keeps the original printer's spelling; Pollen supplemented punctuation, sometimes restored Allen's spelling of \"one\" and \"all\", and did most paragraphing.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -240,7 +240,7 @@
    "field": "transmission",
    "statement": "Pollen says Italian and Latin versions appeared in 1583. Later translations from the Latin enlarged the book, and Allen's own words dropped from view.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 222,
@@ -267,7 +267,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Allen wrote in 1583 that Catholics would not allow full details of persons to be published, for fear of betrayal. Much was passed over in silence.",
+   "statement": "Allen wrote in 1583 that Catholics would not allow detailed descriptions of persons to be published, for fear of betrayal. Pollen says much was therefore passed over in silence.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -305,6 +305,23 @@
      "words": "but there seems good reason for believing the first"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Pollen says that, so far as he knows, every copy but one of the original has perished. He reprints from that copy, in the British Museum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "unknown. Every copy but one, so far as I"
+    },
+    {
+     "line": 53,
+     "words": "Reprinted from the (probably unique) Copy in the"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -331,7 +348,7 @@
     "C9.S1",
     "C9.S3"
    ],
-   "establishes": "Campion denies treason, says if his religion is treason he must grant it, refuses joint prayer with a minister, and prays for Elizabeth.",
+   "establishes": "Campion denies treason, says that if his religion is counted treason he must grant it, gives no answer on the Pope's bull against the Queen, refuses joint prayer with a minister, and prays for Elizabeth.",
    "limit": "A Catholic eyewitness account taken into Allen's book. The opening paragraph and narrator's comments are partisan; officials' words come through that account. Marginal notes interrupt the scan."
   },
   {
@@ -350,7 +367,6 @@
    "questions": [
     "C9.S1",
     "C9.S2",
-    "C7.S2",
     "C12.S6"
    ],
    "establishes": "A priest's working day in hiding: riding, hearing confessions, Mass and sermons, changes of dress and name, and expectation of arrest.",
@@ -374,7 +390,7 @@
     "C9.S1"
    ],
    "establishes": "The book's account of Campion's racking, the questions put to him, the rumours spread against him, and the disputations held with him.",
-   "limit": "A Catholic narrator's account, sharply hostile to the examiners and Protestant disputers. It does not give their side."
+   "limit": "A Catholic narrator's account, sharply hostile to the examiners and Protestant disputers. Their words and motives come only through him here."
   },
   {
    "id": "p4",
@@ -393,8 +409,8 @@
     "C9.S2",
     "C7.S3"
    ],
-   "establishes": "Briant describes a vow, prayer on the rosary, and feeling almost no pain on the rack; he leaves open whether it was miraculous.",
-   "limit": "One prisoner's own testimony, printed by partisans. The opening bracketed sentences were supplied by Pollen from elsewhere."
+   "establishes": "Briant describes prayer on the rosary, a vow to enter the Society of Jesus, and feeling almost no pain by the end of the racking; he leaves open whether it was miraculous.",
+   "limit": "One prisoner's own testimony, printed by partisans. Pollen made up the bracketed opening from a longer prologue that Allen had left out."
   },
   {
    "id": "p5",
@@ -413,7 +429,7 @@
     "C6.S2",
     "C9.S3"
    ],
-   "establishes": "Kirby calls the Pope's power to depose a disputable school question, offers the Queen a subject's duty, and refuses to deny the Pope's authority to save his life.",
+   "establishes": "Kirby calls the Pope's power to depose princes a question schools may dispute, offers the Queen a subject's duty, and refuses to deny the Pope's authority to save his life.",
    "limit": "One priest's answers under pressure, as recorded by a narrator who says the speeches were intricate and given from memory."
   },
   {
@@ -430,10 +446,9 @@
    },
    "speaker": "The book's narrator, quoting Nelson",
    "questions": [
-    "C7.S2",
     "C9.S2"
    ],
-   "establishes": "Before his trial Nelson confesses and receives the Sacrament; at Tyburn he says he dies in the unity of the Catholic Church and forgives all.",
+   "establishes": "Before trial Nelson confesses and receives the Sacrament. At execution he says he dies in the Catholic Church's unity, forgives his enemies, and at last asks forgiveness if he offended the Queen.",
    "limit": "A Catholic account of one man's death; the narrator notes one reported last saying he did not hear himself."
   },
   {
@@ -442,7 +457,7 @@
    "ref": "Verses added from the True Report",
    "lines": [
     2180,
-    2429
+    2534
    ],
    "anchor": {
     "line": 2319,

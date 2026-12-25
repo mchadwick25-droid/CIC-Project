@@ -309,7 +309,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Reports from 358 onward say the synod against Paul rejected the word homoousios. Hilarius says Paul had taught it; Athanasius says he had not. Loofs accepts the rejection and sides with Hilarius.",
+   "statement": "Reports from 358 on say the synod against Paul rejected homoousios. Hilarius says Paul had taught it; Athanasius says he had not. Loofs accepts a rejection, not an express condemnation, and sides with Hilarius.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -331,7 +331,7 @@
     },
     {
      "line": 8909,
-     "words": "Lapoodtwy Sedoypévors"
+     "words": "das homousion repudia"
     }
    ]
   },

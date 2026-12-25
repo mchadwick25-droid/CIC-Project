@@ -10,7 +10,7 @@
   309,
   2803
  ],
- "in_brief": "A short Ethiopian account of the Galla: their clans, leaders, campaigns and customs, written by a monk from the side they attacked, in Schleicher's free German of 1893. Schleicher calls the text shortened and often corrupt; Guidi, in 1907, doubted the shortening and thought the author was probably Bahrey.",
+ "in_brief": "A short Ethiopian account of the Galla: their clans, leaders, campaigns and customs, written by a monk from the side they attacked, in Schleicher's free German of 1893. Schleicher calls the text shortened and often corrupt; Guidi, in 1907, doubted the shortening and saw some reason to name Bahrey as author.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c16",
    "field": "authorship",
-   "statement": "Guidi, in 1907, thought the author could with some likelihood be Bahrey, a churchman of Sarsa Dengel's time, because the closing words name him.",
+   "statement": "Guidi, in 1907, thought there was some reason to name Bahrey, a churchman of Sarsa Dengel's time, as author, because the closing words name him.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [

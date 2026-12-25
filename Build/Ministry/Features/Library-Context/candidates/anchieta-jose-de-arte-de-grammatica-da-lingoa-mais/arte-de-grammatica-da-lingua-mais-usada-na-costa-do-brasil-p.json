@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The grammar's heading says it was made by Father Joseph de Anchieta, calling him a theologian and Provincial of the Society of Jesus in Brazil.",
+   "statement": "The grammar's heading says it was made by Father Joseph de Anchieta, calling him a theologian and former Provincial of the Society of Jesus in Brazil.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "The grammar seems meant for learners from outside: it compares sounds with Portuguese and Castilian ones and notes what is heard especially in those not native to the language.",
+   "statement": "The grammar seems meant for learners from outside: it compares sounds with Portuguese and Castilian ones and notes how those not native to the language hear or say them.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -222,12 +222,52 @@
      "words": "interpõem  i  áspero"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "Vicente do Salvador, a Franciscan of Bahia whose history is dated 1627, says the religious who taught the Indians Christian doctrine learned the language from Anchieta's grammar.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "vicente-do-salvador_historia-do-brazil-por_rio1889.txt",
+     "line": 2691,
+     "words": "este  aprendem  os  Religiosos"
+    },
+    {
+     "file": "vicente-do-salvador_historia-do-brazil-por_rio1889.txt",
+     "line": 2692,
+     "words": "que  compoz  o Padre  Joseph  de  Ancheta"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "Some of its example sentences touch religion: why someone does not believe in God, desiring God, and forms of the word for a priest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2478,
+     "words": "porque  não  crês  em  Deos?"
+    },
+    {
+     "line": 4186,
+     "words": "desejo  a  Deos."
+    },
+    {
+     "line": 4011,
+     "words": "abarê,  padre"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "occasion",
-   "looked_in": "title pages and grammar heading, lines 243-600; the ending, lines 4850-4906; searches of the grammar for religious and mission words"
+   "looked_in": "title pages and grammar heading, lines 243-600; the ending, lines 4850-4906; searches of the grammar for religious and mission words; Vicente do Salvador's history, lines 2680-2705 (its use, not why it was written)"
   },
   {
    "field": "place",
@@ -248,9 +288,7 @@
     "words": "diversas  partes  do  Brasil  será  o  melhor  mestre"
    },
    "speaker": "The grammar, under Anchieta's name",
-   "questions": [
-    "C12.S2"
-   ],
+   "questions": [],
    "establishes": "The grammar reports that pronunciation differed between groups on the coast, naming the Pitiguares, the Tamoios and the Tupis of São Vicente, and says local usage is the best teacher.",
    "limit": "A missionary grammarian's notes on sounds. They do not show what was spoken in any one household, and the Indian forms are damaged in the scan."
   },
@@ -284,11 +322,9 @@
     "words": "0  macho  chama  á  irmã"
    },
    "speaker": "The grammar, under Anchieta's name",
-   "questions": [
-    "C12.S2"
-   ],
-   "establishes": "Words of address for relatives differed by the speaker's sex: a man, a woman, a sister to a brother, parents to a son, one woman to another.",
-   "limit": "A list of forms, partly garbled in the scan. It says nothing about family life beyond the words."
+   "questions": [],
+   "establishes": "Words of address for relatives and others differed by who was speaking: a man to his sister, a sister to her brother, parents to a son, one woman to another.",
+   "limit": "A list of forms, partly garbled in the scan. These lines give words of address, not an account of family life."
   },
   {
    "id": "p4",
@@ -319,7 +355,7 @@
     "line": 395,
     "words": "Veja-se  por  exemplo"
    },
-   "speaker": "Writers quoted by Platzmann: Vasconcellos, Laet, a Portuguese dictionary's author",
+   "speaker": "Writers quoted by Platzmann: Vasconcellos, Laet, the unnamed author of a Portuguese and Brazilian dictionary",
    "questions": [],
    "establishes": "The extracts praise the language's richness; one says that, though its speakers had no religion but that of nature, it could express the Christian mysteries without borrowing.",
    "limit": "Outsiders' judgments gathered by the editor, including the religious verdict on the speakers. None of it is Anchieta's own grammar or an Indian voice."

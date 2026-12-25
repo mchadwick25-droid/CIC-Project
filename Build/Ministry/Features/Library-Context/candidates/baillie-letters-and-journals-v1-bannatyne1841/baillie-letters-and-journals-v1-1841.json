@@ -10,7 +10,7 @@
   13,
   26976
  ],
- "in_brief": "Robert Baillie, a minister at Kilwinning, writes to family, colleagues and others about the Scottish quarrel over the new Service-Book, the Covenant and the Glasgow Assembly. He begins accepting bishops and fearing violence. David Laing's 1841 edition adds a memoir and opponents' papers.",
+ "in_brief": "Robert Baillie, a minister at Kilwinning, writes to family, colleagues and others about the Scottish quarrel over the new Service-Book, the Glasgow Assembly, the army at Duns and London in 1640-41. He begins by loving bishops and comes to want them removed. David Laing's 1841 edition adds opponents' papers.",
  "claims": [
   {
    "id": "c1",
@@ -112,7 +112,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "The volume mixes private letters with narratives of public events, such as a history of the Glasgow General Assembly written for Spang some months afterwards.",
+   "statement": "The volume mixes private letters with narratives of public events, such as a history of the Glasgow General Assembly written for Spang about half a year afterwards.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -236,6 +236,40 @@
      "words": "Bifliopes  I  love"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "At the 1638 Assembly Baillie wanted the bishop's office removed from the Scottish church for ever, but did not want it declared wicked and unlawful in itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12263,
+     "words": "I  thought  that  office  neceffarlie"
+    },
+    {
+     "line": 12267,
+     "words": "count  that  for  wicked"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "Later letters report from the field and from London: Baillie served as a preacher with the army at Duns in 1639, and in 1641 watched the trial of the Earl of Strafford.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14525,
+     "words": "being  chofen  preacher  by  the  gentlemen"
+    },
+    {
+     "line": 18855,
+     "words": "By  favour  we  got  place  within  the  raile"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -261,20 +295,22 @@
   },
   {
    "id": "p2",
-   "label": "Refusing the Archbishop's request to preach for the Service-Book",
-   "ref": "To the Archbishop of Glasgow, 14 August 1637",
+   "label": "An armed preacher in the Covenanters' camp at Duns",
+   "ref": "Narrative of the 1639 campaign",
    "lines": [
-    6360,
-    6401
+    14521,
+    14670
    ],
    "anchor": {
-    "line": 6373,
-    "words": "as  yit  I  have  not  fludied"
+    "line": 14528,
+    "words": "a  couple  of  Dutch  piftols"
    },
-   "speaker": "Robert Baillie, to the Archbishop of Glasgow",
-   "questions": [],
-   "establishes": "Baillie declines to preach urging obedience, saying he has only glanced at the books, is not satisfied, and is grieved by the dislike among pastors and people.",
-   "limit": "A courteous refusal to a superior; it shows his stated reasons at that date, not the whole church's."
+   "speaker": "Robert Baillie",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Baillie carried a sword and pistols but says ministers were there only to pray and preach. He describes colours reading 'For Christ's Crown and Covenant', psalms in the tents, and swearing too.",
+   "limit": "A committed chaplain's glowing picture of his own side's army, written after peace was made. It gives his view of a just cause, not a general teaching on war."
   },
   {
    "id": "p3",
@@ -291,7 +327,7 @@
    "speaker": "Robert Baillie, to William Spang",
    "questions": [],
    "establishes": "After William Annan preached for the Liturgy, women railed at him, and at night hundreds of women beat him, though he escaped without bloody wounds.",
-   "limit": "Baillie's account, partly reporting what was said; he disliked the violence. It gives nothing in the women's own words about their reasons."
+   "limit": "Baillie's account, partly reporting what was said; elsewhere he calls such fury unchristian. The women's threats reach us only through him."
   },
   {
    "id": "p4",
@@ -312,19 +348,21 @@
   },
   {
    "id": "p5",
-   "label": "The Covenant sworn in parishes across the country",
+   "label": "The Covenant sworn, and Glasgow split over kneeling at Communion",
    "ref": "To William Spang, 5 April 1638",
    "lines": [
     8414,
-    8445
+    8488
    ],
    "anchor": {
     "line": 8436,
     "words": "man  and  woman,  fworn  it"
    },
    "speaker": "Robert Baillie, to William Spang",
-   "questions": [],
-   "establishes": "Baillie reports all but four or five noblemen offered it had signed, and men and women swore it in parishes where ministers could be persuaded; some towns held out.",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Baillie reports nearly all noblemen asked had signed, and men and women swore it in willing ministers' parishes; three towns held out. In Glasgow one party planned Communion kneeling, the other sitting.",
    "limit": "A supporter-side tally soon after the event, partly hearsay; he also notes one signer who reportedly said he was forced."
   },
   {
@@ -340,10 +378,8 @@
     "words": "maks  fuch  dinn"
    },
    "speaker": "Robert Baillie, writing to William Spang in 1639",
-   "questions": [
-    "C7.S4"
-   ],
-   "establishes": "Baillie complains that crowds made such din in church that his people might learn manners from Canterbury, the Pope, Turks or pagans, with their deep reverence.",
+   "questions": [],
+   "establishes": "Baillie complains that crowds made such din in church that his people might learn manners even from Canterbury, the Pope, Turks or pagans, though he thinks their reverence runs to adoring timber and stones.",
    "limit": "One member's irritation about crowds at a great public sitting, not a description of ordinary Sunday worship."
   },
   {
@@ -360,10 +396,10 @@
    },
    "speaker": "Robert Baillie, writing to William Spang in 1639",
    "questions": [
-    "C6.S5"
+    "C6.S8"
    ],
    "establishes": "The Assembly tried bishops on charges including Arminian teaching and misconduct. Baillie first voted to depose without immediate excommunication, then changed and joined the majority.",
-   "limit": "The charges are as the Assembly found them against absent opponents; Baillie was a member and voter, not a neutral reporter."
+   "limit": "The charges are as the Assembly heard them against absent opponents. Baillie calls one adultery only very probable, and another was still to be proved. He was a voter, not a neutral reporter."
   },
   {
    "id": "p8",
@@ -382,7 +418,7 @@
     "C7.S3",
     "C8.S7"
    ],
-   "establishes": "He asks her to pray morning and evening with the servants and alone, put Rob to school, teach Rob and Harie the beginnings of the fear of God and care for Lillie.",
+   "establishes": "He asks her to pray morning and evening with the servants, and to read and pray alone; to put Rob to school, teach Rob and Harie the beginnings of God's fear, and care for Lillie.",
    "limit": "One father's instructions to one household; they do not show how widely families did this."
   }
  ]

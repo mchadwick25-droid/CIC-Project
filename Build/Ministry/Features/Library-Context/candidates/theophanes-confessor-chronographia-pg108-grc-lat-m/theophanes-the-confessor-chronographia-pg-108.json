@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "It is a year-by-year chronicle from Diocletian to the second year of Michael and his son Theophylact, with tables of rulers and patriarchs.",
+   "statement": "It is a year-by-year chronicle from Diocletian to the second year of Michael and his son Theophylact, covering rulers, patriarchs and their deeds.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -96,7 +96,7 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The chronicle reaches 813, and the seventeenth-century editor Goar puts Theophanes's death in exile in 818, so it was written between.",
+   "statement": "The chronicle reaches 813, and the seventeenth-century editor Goar puts Theophanes's death in exile in 818, so it was finished between those years.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -160,17 +160,25 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "Migne reprints Goar's edition with later notes by Combefis; the notes are set into the pages among the chronicle's own text.",
+   "statement": "Migne follows the Bonn printing of Goar's Paris edition. Notes by Goar, and later ones by Combefis, are set into the pages among the chronicle's own text.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3734,
-     "words": "Varias e Jac. Goar"
+     "line": 468,
+     "words": "esse videtur, inquit Edi"
+    },
+    {
+     "line": 490,
+     "words": "tor Bonnensis, quem sequi"
     },
     {
      "line": 3748,
      "words": "IAC. GOARI NOT."
+    },
+    {
+     "line": 3749,
+     "words": "Intermiscentur Franc. Combefisii"
     }
    ]
   },
@@ -211,10 +219,18 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "Goar's text rests on several manuscripts, among them a Barberini, Vatican and Palatine copy, with variant readings printed below.",
+   "statement": "Goar says he copied the chronicle from an old royal manuscript, written over six hundred years earlier. Readings from others, among them Barberini, Vatican and Palatine copies, are printed below the text.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 553,
+     "words": "Ms. codex ex quo reliqua, nulla mutatione inducta"
+    },
+    {
+     "line": 555,
+     "words": "ante annos sexcentos"
+    },
     {
      "line": 3734,
      "words": "est codex Francisci Barberini"
@@ -224,9 +240,9 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "A notice in the volume quotes Henschen, who judged the chronological tables very unreliable but the year-by-year history golden.",
+   "statement": "A notice in the volume quotes Henschen, who judged the chronicle's year tables very unreliable but its year-by-year history golden. He was surprised that anyone could think the tables Theophanes's own.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 475,
@@ -239,6 +255,44 @@
     {
      "line": 496,
      "words": "historiam exhibet per annos digestam"
+    },
+    {
+     "line": 513,
+     "words": "potuisse sibi persuadere, ab auctore Theo"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This printing leaves out the tables of rulers and patriarchs found in the Paris edition, as full of errors, and sets years of the world and of Christ beside the text instead.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 462,
+     "words": "His tabellis"
+    },
+    {
+     "line": 469,
+     "words": "tabellis istis abjectis"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The same volume also prints Anastasius the Librarian's Latin church history, drawn from Theophanes and Syncellus, which can be set beside the Greek chronicle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 220,
+     "words": "Historia ecclesiastica ex Theophane"
+    },
+    {
+     "line": 106302,
+     "words": "HISTORIA ECCLESIASTICA EX SYNCELLO"
     }
    ]
   }
@@ -264,11 +318,10 @@
    },
    "speaker": "Theophanes, in his preface",
    "questions": [
-    "C16.S1",
-    "C16.S4"
+    "C16.S1"
    ],
    "establishes": "He explains George's unfinished work and request, his gathering from older writers, the year-by-year plan and tables, and asks readers' charity.",
-   "limit": "The author's own account of his method, with customary modesty; it does not name every source. Notes are interleaved."
+   "limit": "The author's own account of his method, with customary modesty. It speaks of the older historians only in general terms. Notes are interleaved."
   },
   {
    "id": "p2",
@@ -327,12 +380,12 @@
     "C6.S7"
    ],
    "establishes": "338 bishops met without Rome, Alexandria, Antioch or Jerusalem, the emperor named a new patriarch from the pulpit, and image defenders were anathematized.",
-   "limit": "An opponent's report that calls the council unlawful; its own decrees are not quoted here."
+   "limit": "An opponent's short report, which calls the council unlawful."
   },
   {
    "id": "p5",
    "label": "The second council of Nicaea",
-   "ref": "Annus mundi 6279-6280",
+   "ref": "Annus mundi 6280, with the end of 6279",
    "lines": [
     83740,
     83837
@@ -353,7 +406,7 @@
    "label": "Death sentences for Paulicians defended",
    "ref": "Annus mundi 6304",
    "lines": [
-    89606,
+    89603,
     89660
    ],
    "anchor": {

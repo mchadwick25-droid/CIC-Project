@@ -10,7 +10,7 @@
   517,
   12139
  ],
- "in_brief": "Letters in old Russian from a prince who had gone over to the Polish king, accusing Tsar Ivan of killing and persecuting his own people and calling him to repent. They give one side of a bitter quarrel. The tsar's replies are printed between them.",
+ "in_brief": "Letters in old Russian from a prince who had gone over to the Polish king, accusing Tsar Ivan of killing and persecuting his own people and calling him to repent. They give one side of a bitter quarrel. The tsar's replies are printed between them. Whether the letters are genuine is disputed.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "A heading in two manuscripts, given in the editors' notes, says Kurbsky left Yuriev for King Sigismund Augustus in 7072 (1564) and then wrote to the tsar.",
+   "statement": "A heading in two manuscripts, given in the editors' notes, says Kurbsky left Yuriev for King Sigismund Augustus in the year 7072 (1563-1564) and wrote to the tsar from Poland.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -45,7 +45,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The long answer and its postscript are dated at Polotsk after King Stephen took it; an editors' note puts the capture in August 1579.",
+   "statement": "The long answer is dated at Polotsk, the third day after King Stephen took it; an editors' note gives 31 August 1579. The postscript follows a victory at Sokol, noted as September 1579.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -56,6 +56,14 @@
     {
      "line": 11704,
      "words": "Полоциз взипз Стефаноме Баторель"
+    },
+    {
+     "line": 11754,
+     "words": "81-г0 августа 1579"
+    },
+    {
+     "line": 12147,
+     "words": "взять 95-20 сентября 1579 года"
     }
    ]
   },
@@ -79,7 +87,7 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "They are addressed to Tsar Ivan; the first ends asking that the writing be laid in the author's grave, to go with him to God's judgement.",
+   "statement": "They are addressed to Tsar Ivan. Near its close the first says the writer will have it laid in his own grave, as he goes with the tsar to God's judgement.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -109,7 +117,7 @@
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "The long answer says an earlier reply had long been ready but could not be sent, because the tsar had closed the Russian land.",
+   "statement": "The long answer says a reply to the tsar's earlier letter had long been ready but could not be sent, because the tsar had closed the Russian land.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -241,12 +249,25 @@
      "words": "Тоанну Васильевичю всеа Росс листь"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The library's header to this file warns that scholars contest the authenticity and dating of the whole correspondence, citing Keenan (1971), and that this 1914 edition does not discuss the dispute.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The authenticity and dating of this correspondence are contested in scholarship"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "uncertainty",
-   "looked_in": "title pages, manuscript list and contents summary, lines 30-516, for any doubt about authenticity"
+   "looked_in": "the arguments for and against authenticity: title pages, manuscript list and contents summary, lines 11-516"
   }
  ],
  "passages": [
@@ -295,7 +316,7 @@
    "label": "The short answer: leaving judgement to Christ",
    "ref": "Short answer",
    "lines": [
-    9071,
+    8937,
     9155
    ],
    "anchor": {
@@ -306,7 +327,7 @@
    "questions": [
     "C3.S1"
    ],
-   "establishes": "He declines to answer word by word, leaves the matter to Christ's judgement, and says knightly men should not quarrel like slaves.",
+   "establishes": "He mocks the tsar's long letter, declines to answer it word by word, leaves the matter to Christ's judgement, and says knightly men should not quarrel like slaves.",
    "limit": "His own stated reason for restraint, set beside sharp accusations in the same lines."
   },
   {
@@ -345,8 +366,8 @@
     "C9.S2",
     "C9.S4"
    ],
-   "establishes": "He argues a forced oath's sin lies on the forcer and Christ permits flight; confesses burning Vitebsk's churches, forced by the tsar's command; and refused the Perekop tsar.",
-   "limit": "His self-defence against charges of treason and sacrilege; it cannot be checked from these lines."
+   "establishes": "He argues a forced oath's sin lies on the forcer and Christ bids the persecuted flee; confesses burning Vitebsk and its churches at the tsar's command; says he refused to march with the Perekop tsar.",
+   "limit": "His self-defence against charges of treason and sacrilege. He admits raiding Russian land for the Polish king, and that one church burned, he says without his knowledge."
   },
   {
    "id": "p6",
@@ -385,7 +406,7 @@
     "C4.S4",
     "C4.S3"
    ],
-   "establishes": "He urges the tsar to remember his first days, rise and repent: it is never too late, since God-given free will for repentance lasts until death.",
+   "establishes": "He urges the tsar to remember his first days, rise and repent: it is not too late, since the free will God gave for repentance lasts until death.",
    "limit": "A plea joined to heavy accusations; it states his view of repentance and will in passing."
   }
  ]

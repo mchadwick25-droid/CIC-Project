@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "gerard-de-frachet-vitae-fratrum-lat-reichert1896/gerard-de-frachet-vitae-fratrum-reichert-1896",
+ "file": "gerard-de-frachet_vitae-fratrum-lat_reichert1896.txt",
+ "title": "Lives of the Brethren of the Order of Preachers, by Gerard de Frachet (Latin, Reichert 1896)",
+ "row_ids": [
+  "gerard-de-frachet_vitae-fratrum-lat_reichert1896--gerard-de-frachet-vitae-fratrum-reichert-1896"
+ ],
+ "work_lines": [
+  1277,
+  19921
+ ],
+ "in_brief": "Stories of the early Dominicans, gathered at the order's request and compiled by Gerard de Frachet by 1260. It was written for the brothers themselves and is full of visions and miracles. Use it for how the order remembered and taught its own life.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Humbert, the master of the order, says he gave the brothers' written accounts to Gerard of Limoges, prior of Provence, to examine and make into a book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1434,
+     "words": "karissimo  nostro  fratri  Geraldo"
+    },
+    {
+     "line": 1434,
+     "words": "Lemovicensi,  tunc  priori  provinciah"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor, following Bernard Gui, says Gerard was born near Limoges, joined the order at Paris, served as prior provincial of Provence and died in 1271.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 632,
+     "words": "castro  Luceti  ad  Lemovicas  ortus,  ordinem"
+    },
+    {
+     "line": 702,
+     "words": "Octavus  prior"
+    },
+    {
+     "line": 717,
+     "words": "MCCLXXI.  ly.  nonas  octobris"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor says a general chapter at Paris in 1256 called for memorable accounts, and Gerard had finished the work by 1260, when it was approved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 863,
+     "words": "1256  Parisiis  ordinatum  fuit"
+    },
+    {
+     "line": 867,
+     "words": "iam  anno  1260  confecerat"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor says Gerard later added stories and polished the style, between 1265 and 1271.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 870,
+     "words": "(1265-1271)  ipse  Gerardus  plura  addidit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Humbert addresses the book to all the Preaching Brothers and says it is not to be given outside the order without his special permission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1389,
+     "words": "predicatoribus  universis,  fr."
+    },
+    {
+     "line": 1464,
+     "words": "Ordinem  tradatur  sine  nostra  licencia"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Humbert says it was made so that forgetfulness, which had already taken much, would not bury everything, and for the brothers' consolation and spiritual progress.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1425,
+     "words": "ohlivio.  que  iam  plurima  de"
+    },
+    {
+     "line": 1422,
+     "words": "ad  fratum  consolacionem  et  spiritualem"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a collection of accounts sent by many brothers, in five parts: the order's beginnings, Dominic, Master Jordan, the order's progress, and the brothers' deaths.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1480,
+     "words": "de  diversis  narracionibus,  quas  fratres  multi  Deum"
+    },
+    {
+     "line": 1490,
+     "words": "Quinta  de  egressu  fratrum  de  hoc"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is the order's own account. The opening prologue, missing from several manuscripts, hopes later brothers will be ashamed of their negligence when they see the early fathers' perfection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1338,
+     "words": "pudeat  eos  suae  negligentiae"
+    },
+    {
+     "line": 1336,
+     "words": "perfectione  amhutaverunt  priores  Fratres"
+    },
+    {
+     "line": 1293,
+     "words": "Iste  prologus  deest  in  cod.  B  D  E  G  H  I."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The editor says Gerard drew on writings sent from the provinces, reports of witnesses, his own experience and Jordan's booklet on the order's beginnings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 878,
+     "words": "tum  e  scriptis  a  singulis  provinciis"
+    },
+    {
+     "line": 882,
+     "words": "tum  ex  libello  lordani  de  initiis  Ordinis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The 1896 editor allows that Gerard was perhaps too credulous, telling apparent miracles at great length, yet holds him truthful and careful about his sources.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 939,
+     "words": "Gerardus  noster  nimis  credulus"
+    },
+    {
+     "line": 942,
+     "words": "non  potest  non  fateri  Gerardum  esse  virum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1476,
+     "words": "Incipit  liber  Vitas  (sic !)  Fratrum"
+    },
+    {
+     "line": 1479,
+     "words": "Libellus  ^^Mste  qui  vitas"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Reichert's Louvain edition of 1896, with a preface by J. J. Berthier and variant readings from many manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 173,
+     "words": "Quum  R.  P.  Reichert  illud  optimi"
+    },
+    {
+     "line": 601,
+     "words": "Fr.  J.  J.  Berthier,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor divides the manuscripts into two classes: one gives the text as approved in 1260, the other Gerard's enlarged version. He prints chapters added later in italics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1034,
+     "words": "In  duplicem  classem  dividi  possunt"
+    },
+    {
+     "line": 1038,
+     "words": "Gerardum  ipsum  intcr"
+    },
+    {
+     "line": 1092,
+     "words": "vimus.  Capituhi  in  secunda  reccnsione  addita  itahcis  quas  dicunt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "A chronicle of the order from 1203 to 1254 is printed with it; the editor reports Denifle's finding that Gerard wrote it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 836,
+     "words": "Chronika  fr.  Gerardi  de  Fracheto  exhibetur"
+    },
+    {
+     "line": 835,
+     "words": "cronicam  esse  Gerardi"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor says where the book was written cannot be shown for certain, but thinks Limoges very probable.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 873,
+     "words": "Ubi  vero  liber  sit  scriptus  pro  certo  ostendi  non  potest"
+    },
+    {
+     "line": 876,
+     "words": "valde  probabile  videtur."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Humbert explains how the book was gathered",
+   "ref": "Prologue of Humbert",
+   "lines": [
+    1387,
+    1475
+   ],
+   "anchor": {
+    "line": 1434,
+    "words": "karissimo  nostro  fratri  Geraldo"
+   },
+   "speaker": "Humbert of Romans, master of the order",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "The 1256 chapter asked brothers to send memorable events; Gerard sifted them, many discreet brothers approved the result, and Humbert published it for the order.",
+   "limit": "The order's leader vouching for its own book; approval by brothers is not outside checking of the stories."
+  },
+  {
+   "id": "p2",
+   "label": "Mary obtains preachers from her Son",
+   "ref": "Part I, ch. 1",
+   "lines": [
+    1534,
+    1805
+   ],
+   "anchor": {
+    "line": 1540,
+    "words": "Dominam  nostram  Beatani"
+   },
+   "speaker": "The compiler, reporting visions told by others",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "It teaches that Mary intercedes to soften God's justice, and tells of visions in which her prayers gained the Order of Preachers to warn the world.",
+   "limit": "The order's account of its own origin, through visions credited to monks, a Franciscan and others and retold by its brothers. Several manuscripts lack the opening paragraph on Mary's intercession."
+  },
+  {
+   "id": "p3",
+   "label": "Why the brothers sing Salve Regina after Compline",
+   "ref": "Part I, ch. 7",
+   "lines": [
+    4462,
+    4795
+   ],
+   "anchor": {
+    "line": 4503,
+    "words": "ut  ad^^  honorem  eius  post  completorium"
+   },
+   "speaker": "The compiler, citing Jordan and other witnesses",
+   "questions": [
+    "C7.S3",
+    "C7.S7",
+    "C13.S1"
+   ],
+   "establishes": "Attacks and apparitions blamed on the devil led the brothers to add a procession with Salve Regina after Compline; visions of Mary blessing them follow.",
+   "limit": "A devotional explanation of a custom, told with wonders; the scan is rough in places."
+  },
+  {
+   "id": "p4",
+   "label": "The fervour of the first brothers",
+   "ref": "Part IV, ch. 1",
+   "lines": [
+    9313,
+    9536
+   ],
+   "anchor": {
+    "line": 9315,
+    "words": "fuit  fervor  in  ordine,  quod  nulius"
+   },
+   "speaker": "The compiler, with brothers' recollections",
+   "questions": [
+    "C7.S5",
+    "C7.S3"
+   ],
+   "establishes": "It describes early brothers' confessions with tears, night prayer, self-discipline with rods, devotion to Mary, and many volunteering for dangerous missions.",
+   "limit": "An idealised picture of the first years, meant for imitation; it does not show how every house or brother lived."
+  },
+  {
+   "id": "p5",
+   "label": "Jordan: is it better to pray or to study?",
+   "ref": "Part III, sayings of Jordan",
+   "lines": [
+    9228,
+    9240
+   ],
+   "anchor": {
+    "line": 9230,
+    "words": "Quid  est  mehus  semper  bibere"
+   },
+   "speaker": "Jordan of Saxony, answering a brother, as reported",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Jordan answers that prayer and study should alternate, like drinking and eating, and that the best way to pray is whatever most stirs devotion.",
+   "limit": "Two brief sayings to individual brothers, handed down in a collection; not a rule of the order."
+  },
+  {
+   "id": "p6",
+   "label": "Jordan lets the novices laugh",
+   "ref": "Part III, sayings of Jordan",
+   "lines": [
+    9115,
+    9149
+   ],
+   "anchor": {
+    "line": 9124,
+    "words": "ridete  fortiter"
+   },
+   "speaker": "Jordan of Saxony, as reported",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "When new novices laugh helplessly during Compline, Jordan stops a companion from scolding them and bids them laugh, since they have left the devil's prison.",
+   "limit": "One anecdote about one master; it shows a welcomed joy, not a general licence in the order."
+  },
+  {
+   "id": "p7",
+   "label": "A purified novice and a delayed preacher",
+   "ref": "Part V, ch. 5",
+   "lines": [
+    16189,
+    16221
+   ],
+   "anchor": {
+    "line": 16196,
+    "words": "gaudens  infirmario  apparuit,  ut"
+   },
+   "speaker": "Two dead brothers appearing to an infirmarian, as reported",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "A novice says his conversion fervour cleansed him quickly; a preacher says familiarity with lay people kept him longer in purgatory, though his glory is greater.",
+   "limit": "A vision story used to teach; it shows what brothers believed about purgatory, not a defined doctrine."
+  },
+  {
+   "id": "p8",
+   "label": "Deathbed fears and Mary's help",
+   "ref": "Part V, ch. 5",
+   "lines": [
+    16256,
+    16303
+   ],
+   "anchor": {
+    "line": 16264,
+    "words": "Frater  Alanus,  prior  fratrum"
+   },
+   "speaker": "Dying brothers, reported by those present",
+   "questions": [
+    "C13.S1",
+    "C13.S5"
+   ],
+   "establishes": "A prior at York cries out at demons come to take his soul, says Mary drove them away, and dies in peace.",
+   "limit": "Reported by brothers at the bedside, as the collection gives it; an experience of dying, not a teaching about who is saved."
+  }
+ ]
+}

@@ -28,7 +28,7 @@
   {
    "id": "c2",
    "field": "uncertainty",
-   "statement": "Another Life, printed by Sirmond, was also issued under Michael's name. Mai denies him that one, calling its author anonymous or perhaps a John.",
+   "statement": "Another Life of Theodore, in the edition of Sirmond's works, was also issued under Michael's name. Mai denies him that one, calling its author anonymous or perhaps a John.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -232,6 +232,23 @@
      "words": "Nos hanc luculentam"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "A notice in the volume reports that the first editor of the other Life knew a manuscript naming yet another author, Theodore Daphnopates.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 375,
+     "words": "sub Michaelis monachi nomine edidit"
+    },
+    {
+     "line": 377,
+     "words": "Theodoro Daphnopatz tribui"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -358,7 +375,7 @@
    "questions": [
     "C7.S4"
    ],
-   "establishes": "Theodore has brothers carry holy images aloft round the monastery vineyard; Leo threatens him; Theodore advises the city abbots, frames a letter to the opponents, and is sent into exile.",
+   "establishes": "Theodore has brothers carry holy images aloft round the vineyard next to the monastery; Leo threatens him; Theodore advises the city abbots, frames a letter to the opponents, and is sent into exile.",
    "limit": "One community's public act during the image dispute, told by its partisan; not ordinary Palm Sunday practice everywhere."
   },
   {

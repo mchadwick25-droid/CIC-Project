@@ -122,13 +122,17 @@
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "The author appeals to Tauler, the German Theology and a little book on the love of God by 'John Stapitius', as the scan reads the name.",
+   "statement": "The author appeals to Tauler, the German Theology and a little book on the love of God, whose writer's name the damaged scan gives as 'John Stapi ius'.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 163,
      "words": "especially Tawlerm"
+    },
+    {
+     "line": 2425,
+     "words": "the 1. Chapt. of the German Theolog e"
     },
     {
      "line": 2426,
@@ -190,6 +194,19 @@
      "words": "as of Jewes"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The library's note calls this an English form of the Latin version of Franck's German book on the Tree of Knowledge, dated 1561, itself reworking something from the 1530s. We have not confirmed this.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "an English rendering (1640) of the Latin version of his German"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -203,7 +220,7 @@
   },
   {
    "field": "date",
-   "looked_in": "date of first composition: file header, title page, and a search of cic/texts for 'Eluthenius' and 'arbore scientiae'"
+   "looked_in": "date of first composition: the title page gives only the print's date; the library's note (line 8) gives dates we could not confirm in a search of cic/texts for 'Eluthenius' and 'arbore scientiae'"
   },
   {
    "field": "place",
@@ -264,6 +281,7 @@
    },
    "speaker": "The treatise's author",
    "questions": [
+    "C2.S6",
     "C5.S2a"
    ],
    "establishes": "Knowledge of God and faith cannot be taught by one person to another or given by Scripture's letter; the Holy Spirit must teach the heart.",
@@ -284,7 +302,8 @@
    },
    "speaker": "The treatise's author, asking and answering his own questions",
    "questions": [
-    "C7.S4"
+    "C5.S5",
+    "C3.S8"
    ],
    "establishes": "The author identifies the Beast and Antichrist with each person's carnal reason, and calls sacraments, assemblies and ceremonies an apple of the forbidden tree.",
    "limit": "Sharp polemic by one author. The passage says these things look like the Tree of Life; read it in context before quoting."
@@ -330,7 +349,7 @@
   {
    "id": "p7",
    "label": "Spirit and Scripture at the close",
-   "ref": "closing chapter",
+   "ref": "ch. 13, closing pages",
    "lines": [
     7385,
     7747
@@ -364,7 +383,7 @@
     "C10.S1"
    ],
    "establishes": "Possessions, spouse, children and life are abused when claimed as one's own; the reborn hold them freely in the Lord, ready to give them back.",
-   "limit": "Devotional teaching on inner detachment; in these lines it does not tell anyone to give property away."
+   "limit": "Devotional teaching on inner ownership before God: the fault he names is claiming things as one's own, more than having them."
   }
  ]
 }

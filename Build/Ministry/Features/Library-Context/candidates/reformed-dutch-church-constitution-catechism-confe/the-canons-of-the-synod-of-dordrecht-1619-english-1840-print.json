@@ -1,0 +1,378 @@
+{
+ "schema_version": 1,
+ "work_key": "reformed-dutch-church-constitution-catechism-confe/the-canons-of-the-synod-of-dordrecht-1619-english-1840-print",
+ "file": "reformed-dutch-church_constitution-catechism-confession-canons-liturgy_1840.txt",
+ "title": "The Canons of the Synod of Dordrecht, 1619 (English printing of 1840)",
+ "row_ids": [
+  "reformed-dutch-church_constitution-catechism-confession-canons-liturgy_1840--the-canons-of-the-synod-of-dordrecht",
+  "reformed-dutch-church_constitution-catechism-confession-canons-liturgy_1840--the-canons-of-the-synod-of-dordrecht-2"
+ ],
+ "work_lines": [
+  6242,
+  7084
+ ],
+ "in_brief": "The doctrinal rulings of the Synod of Dordrecht (1618 to 1619) on predestination, Christ's death, human corruption, conversion and perseverance, in an English printing made for an American Dutch church in 1840. A closing section answers charges against this doctrine.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading presents these as canons ratified by the National Synod of the Reformed Church at Dordrecht. The closing lines say members from Dutch and foreign churches subscribed them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6244,
+     "words": "RATIFIED IN THE NATIONAL SYNOD"
+    },
+    {
+     "line": 7069,
+     "words": "That this is our faith and decision"
+    },
+    {
+     "line": 7076,
+     "words": "that is. of the Delegates"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The heading places the Synod at Dordrecht in 1618 and 1619. This English text was printed in 1840.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6247,
+     "words": "in the years 1618 and 1619"
+    },
+    {
+     "line": 271,
+     "words": "Session in June, 1840"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The conclusion says the text answers five articles that had been disputed in the Belgic churches, stating the orthodox doctrine and rejecting errors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6988,
+     "words": "tion of the orthodox doctrine respecting"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A church synod's doctrinal ruling in numbered articles under heads: predestination, Christ's death, human corruption and conversion (third and fourth together), and perseverance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6252,
+     "words": "Of Divine Predestination"
+    },
+    {
+     "line": 6494,
+     "words": "Of the death of Christ, and the redemption"
+    },
+    {
+     "line": 6583,
+     "words": "THIRD AND FOURTH HEADS"
+    },
+    {
+     "line": 6821,
+     "words": "Of the Perseverance of the"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "It is a ruling in a controversy. It names Pelagians as heretics of old and denies charges that its doctrine makes God the author of sin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6607,
+     "words": "the Pelagians of old asserted"
+    },
+    {
+     "line": 7005,
+     "words": "thor of sin, unjust, tyrannical"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The Synod addresses the churches. It asks ministers and teachers to handle this doctrine reverently, in universities and churches, to God's glory, holy living and the comfort of troubled souls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7047,
+     "words": "this Synod exhorts all their brethren"
+    },
+    {
+     "line": 7052,
+     "words": "the consolation of afflicted souls"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The volume was published at Philadelphia under three American ministers for the Reformed Dutch Church's General Synod, as part of its constitution and formularies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 264,
+     "words": "PUBLISHED BY G. W. MENTZ"
+    },
+    {
+     "line": 281,
+     "words": "JOlIxX LUDLOW"
+    },
+    {
+     "line": 273,
+     "words": "publication of the Constitution"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The Canons are given here in English. The volume's title page and publishing certificate name no translator.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6244,
+     "words": "RATIFIED IN THE NATIONAL SYNOD"
+    },
+    {
+     "line": 279,
+     "words": "We certify that this Book has been published"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The conclusion speaks of a rejection of errors, yet in this printing the Canons run from head to head with no separate sections listing rejected errors.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6990,
+     "words": "the rejection of tlie errors"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The same volume requires ministers of the Reformed Dutch Church to subscribe that the Confession, Catechism and the Dordrecht explanation fully agree with God's word.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 431,
+     "words": "that we heartily believe"
+    },
+    {
+     "line": 436,
+     "words": "tional Synod held at Dordrecht"
+    },
+    {
+     "line": 437,
+     "words": "do fully agree with the word of God"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "This is scanned text with misread letters, for instance in article headings. Check wording against the page before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6497,
+     "words": "God is not only supreint-ly merciful"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "the title page and certificate, lines 239-283, for the translator or the source text of the English"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Election and why some believe",
+   "ref": "First head, articles 1 to 11",
+   "lines": [
+    6249,
+    6388
+   ],
+   "anchor": {
+    "line": 6356,
+    "words": "This election was not founded upon"
+   },
+   "speaker": "The Synod of Dordrecht",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God chose a certain number to salvation in Christ before the world's foundation, out of grace and not on foreseen faith, and the choice cannot be changed or lost.",
+   "limit": "One synod's ruling in a controversy; the views it opposes are not set out here in their own words."
+  },
+  {
+   "id": "p2",
+   "label": "Assurance, and those troubled by reprobation",
+   "ref": "First head, articles 12 to 16",
+   "lines": [
+    6390,
+    6462
+   ],
+   "anchor": {
+    "line": 6448,
+    "words": "ought not to be"
+   },
+   "speaker": "The Synod of Dordrecht",
+   "questions": [
+    "C4.S4",
+    "C4.S3"
+   ],
+   "establishes": "The elect may gain assurance from the fruits of election in themselves. Those who lack a lively faith but keep using the means of grace are told not to count themselves reprobate.",
+   "limit": "Doctrinal and pastoral direction; it does not show how ordinary believers felt or were treated."
+  },
+  {
+   "id": "p3",
+   "label": "Children who die in infancy",
+   "ref": "First head, article 17",
+   "lines": [
+    6464,
+    6485
+   ],
+   "anchor": {
+    "line": 6468,
+    "words": "godly parents have no reason to doubt"
+   },
+   "speaker": "The Synod of Dordrecht",
+   "questions": [
+    "C3.S7"
+   ],
+   "establishes": "Godly parents, it says, need not doubt the election and salvation of their children who die in infancy, because of the covenant of grace.",
+   "limit": "It speaks of believers' children only. It says nothing in these lines about others."
+  },
+  {
+   "id": "p4",
+   "label": "The death of Christ and who is redeemed",
+   "ref": "Second head, articles 1 to 9",
+   "lines": [
+    6491,
+    6580
+   ],
+   "anchor": {
+    "line": 6513,
+    "words": "is of infinite worth"
+   },
+   "speaker": "The Synod of Dordrecht",
+   "questions": [
+    "C1.S3",
+    "C4.S3"
+   ],
+   "establishes": "Christ's death is of infinite worth and sufficient for the whole world, and the gospel is to be preached to all, but God willed its saving effect for the elect.",
+   "limit": "The Synod's own formulation; the two statements, sufficiency and limited effect, belong together."
+  },
+  {
+   "id": "p5",
+   "label": "The fall, inherited corruption and natural light",
+   "ref": "Third and fourth heads, articles 1 to 6",
+   "lines": [
+    6583,
+    6644
+   ],
+   "anchor": {
+    "line": 6605,
+    "words": "all the posterity of Adam"
+   },
+   "speaker": "The Synod of Dordrecht",
+   "questions": [
+    "C4.S2",
+    "C4.S6"
+   ],
+   "establishes": "Adam's descendants inherit a corrupt nature and cannot turn to God without the Spirit; the light of nature and the law cannot bring saving knowledge.",
+   "limit": "A theological statement about all people, not a report of any particular people."
+  },
+  {
+   "id": "p6",
+   "label": "Regeneration, grace and the use of means",
+   "ref": "Third and fourth heads, articles 7 to 17",
+   "lines": [
+    6646,
+    6814
+   ],
+   "anchor": {
+    "line": 6716,
+    "words": "is the regeneration so highly"
+   },
+   "speaker": "The Synod of Dordrecht",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "Conversion is God's effective work, not left to human choice, yet it does not treat people as blocks of wood, and preaching, sacraments and discipline remain the means.",
+   "limit": "Controversial theology aimed against free-will accounts; the opponents are only characterised."
+  },
+  {
+   "id": "p7",
+   "label": "Perseverance of the saints",
+   "ref": "Fifth head, articles 1 to 15",
+   "lines": [
+    6819,
+    6978
+   ],
+   "anchor": {
+    "line": 6839,
+    "words": "these remains of indwelling sin"
+   },
+   "speaker": "The Synod of Dordrecht",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "True believers can fall into serious sin and lose the sense of God's favour, but God keeps them from falling away totally, and this assurance should lead to humility and good works.",
+   "limit": "The Synod's teaching on the saved; it does not address how a church judged any particular person."
+  },
+  {
+   "id": "p8",
+   "label": "The Synod answers the charges against it",
+   "ref": "Conclusion",
+   "lines": [
+    6984,
+    7084
+   ],
+   "anchor": {
+    "line": 6998,
+    "words": "That the doctrine of the Reformed churches"
+   },
+   "speaker": "The Synod of Dordrecht",
+   "questions": [
+    "C6.S3",
+    "C3.S7",
+    "C4.S3"
+   ],
+   "establishes": "The Synod rejects a list of charges as slanders, including that its doctrine dulls piety or damns believers' infants, and asks to be judged by the churches' public confessions.",
+   "limit": "The charges are quoted in order to be rejected; they are not the Synod's teaching nor a fair sample of its critics' words."
+  }
+ ]
+}

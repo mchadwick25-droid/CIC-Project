@@ -1,0 +1,442 @@
+{
+ "schema_version": 1,
+ "work_key": "macarius-metropolitan-velikie-minei-chetii-septemb/great-menaion-of-metropolitan-macarius-september-25-the-life",
+ "file": "macarius-metropolitan_velikie-minei-chetii-september-25-30-chu_arkheograficheskaya-kommissiya1883.txt",
+ "title": "Great Menaion, September 25: two Lives of Sergius of Radonezh and a Praise of him",
+ "row_ids": [
+  "macarius-metropolitan_velikie-minei-chetii-september-25-30-chu_arkheograficheskaya-kommissiya1883--great-menaion-of-metropolitan-macarius-september-25-the-life"
+ ],
+ "work_lines": [
+  1363,
+  13292
+ ],
+ "in_brief": "Slavonic writings on the abbot Sergius of Radonezh, printed for September 25: a Life by Pachomius, a longer Life under Epiphanius's name, and a Praise. They are devotees' accounts, full of miracles. They show monastic common life, poverty, leadership and veneration of a saint.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer of the first Life in this volume names himself the hieromonk Pachomius. He says he came to Sergius's monastery and saw miracles happen at the shrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5076,
+     "words": "нахъ Пахоме, пришедшю ми въ обитель"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "Pachomius says he learned from Epiphanius, a disciple who had lived many years with Sergius from his youth, and from other brothers, and added what he himself saw.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5079,
+     "words": "отъ самого ученика блаженнаго, иже многа"
+    },
+    {
+     "line": 5081,
+     "words": "живша со святымъ, глаголю же Епиханя"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "A second, longer Life and a closing Praise of Sergius follow. Both are headed in this volume as written by his disciple, the hieromonk Epiphanius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5170,
+     "words": "УЧЕНИКОМЪ ЕГО, СВЯЩЕНОИНОКОМЪ"
+    },
+    {
+     "line": 12159,
+     "words": "священноинокомъ Епифанемъ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The editors note that this second Life stands only in the Uspensky manuscript, placed at its end. The Tsarsky and Sophia copies do not have it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5247,
+     "words": "находится только въ Успенскомъ спискЪ"
+    },
+    {
+     "line": 5248,
+     "words": "скомъ спискахть этого"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The writer of the second Life says twenty-six years had passed since Sergius died, and nobody had yet dared to write his life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5225,
+     "words": "преставися 26 лБть прейде, никтоже не"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "He says he began private notes a year or two after the death and kept them twenty years. He also questioned elders, among other witnesses, and used what Sergius's brother Stefan told.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5229,
+     "words": "По лёте убо единомъ ли по двою"
+    },
+    {
+     "line": 5237,
+     "words": "имфх’ же у собя за 20 ть"
+    },
+    {
+     "line": 5346,
+     "words": "его брата старфйшаго Отехана"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The 1883 edition's footnote says Epiphanius finished and passed on his Life twenty-six years after the death, in 1418, and that Pachomius the Logothete supplemented it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12265,
+     "words": "окончиль и прелаль другимъ Въ назидане спустя"
+    },
+    {
+     "line": 12271,
+     "words": "26 лЪть послЪ кончины преподобнаго (1418 г.)"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "As scanned, the two Lives give different death years. The second is headed with year 6900 from creation; Pachomius's gives 6905, at age seventy-eight. Check the page images.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5174,
+     "words": "Въ лфто 6900 мфсяца Септября 25"
+    },
+    {
+     "line": 4133,
+     "words": "предасть, в лто 6905,"
+    },
+    {
+     "line": 4134,
+     "words": "живъ же преподоб"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Pachomius's Life opens by calling its hearers to keep a festival in Sergius's memory, and speaks of God choosing to glorify him after thirty years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1409,
+     "words": "дим'ся добраго нынфшняго торжества"
+    },
+    {
+     "line": 1415,
+     "words": "Минув'ши же тридеся"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The opening calls on fathers and brothers, which points to reading aloud to monks gathered for the saint's feast.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1431,
+     "words": "дфте отци и брата"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "Both Lives are saints' biographies full of signs: visions, prophecy and healings, including a visit of the Mother of God with two apostles.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11652,
+     "words": "0 посещеншт Богоматере къ святому"
+    },
+    {
+     "line": 4048,
+     "words": "с1е убо Симонъ зрить чюдное"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "These are devotees' accounts. The Praise speaks to Sergius as still living before God and asks him to remember them in prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13027,
+     "words": "бесфдующе к нему, аки живу,"
+    },
+    {
+     "line": 13032,
+     "words": "не забуди насъ,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editors note that tales following the second Life in its manuscript, with Pachomius's closing words, are printed above in his Life. So that copy, though headed with Epiphanius's name, also carried Pachomius's material.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12241,
+     "words": "котпорыя поммльщены вылце"
+    },
+    {
+     "line": 12262,
+     "words": "закмочительное слово Пахомя"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the Archaeographic Commission's printing of Metropolitan Macarius's Great Menaion, September 25 to 30. The scanned title page reads 1888, though the file's header dates it 1883.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126,
+     "words": "СОБРАННЫЯ\nВОЕРОССТИСКИМЪ МИТРОПОЛИТОМЪ"
+    },
+    {
+     "line": 148,
+     "words": "1888.\nгениев"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The text is Church Slavonic printed in civil type; the series calls these books monuments of Slavonic-Russian writing.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "СЛАВЯНО-РУССКОЙ ПИСЬМЕННОСТИ"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan misreads many Slavonic letters and mixes columns, footnotes and margin numbers into the text. Check any wording against the page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12262,
+     "words": "комы», и закмочительное слово Пахомя"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "prologues of both Lives and the Praise's opening, lines 1363-1470, 5170-5450 and 12159-12300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the writer justifies writing and names his sources",
+   "ref": "Second Life, prologue",
+   "lines": [
+    5170,
+    5450
+   ],
+   "anchor": {
+    "line": 5221,
+    "words": "Дивлю же ся о семъ, како толико"
+   },
+   "speaker": "The writer of the Life headed with Epiphanius's name",
+   "questions": [
+    "C16.S1",
+    "C16.S2",
+    "C16.S4"
+   ],
+   "establishes": "He explains why a saint's life must be written down, says twenty-six years passed unrecorded, and lists his notes and witnesses.",
+   "limit": "The author's own account of his method, in a prologue shaped to honour the saint. It does not test the witnesses."
+  },
+  {
+   "id": "p2",
+   "label": "The patriarch urges common life and Sergius sets it up",
+   "ref": "Pachomius's Life, common life",
+   "lines": [
+    2541,
+    2710
+   ],
+   "anchor": {
+    "line": 2600,
+    "words": "недостаточьствуеть, ко не общежите"
+   },
+   "speaker": "Pachomius as narrator, quoting a letter in Patriarch Philotheus's name",
+   "questions": [
+    "C10.S3",
+    "C10.S4"
+   ],
+   "establishes": "Sergius, with the metropolitan's approval, sets up common life: offices are assigned, nobody owns anything privately, and poor travellers are fed.",
+   "limit": "One monastery as a later admirer describes it. The letter is as the Life gives it. It is a rule for monks, not for lay believers."
+  },
+  {
+   "id": "p3",
+   "label": "No bread, and a refusal to go begging",
+   "ref": "Second Life, on provisions",
+   "lines": [
+    9205,
+    9660
+   ],
+   "anchor": {
+    "line": 9210,
+    "words": "Бяше же заповЪдь преподобнаго игумена"
+   },
+   "speaker": "The narrator, with Sergius speaking to the brothers",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "Sergius forbids monks to leave and ask laypeople for bread, works for mouldy bread himself, answers grumbling from scripture, and food arrives.",
+   "limit": "A saint's-life story ending in provision read as God's gift. It shows the ideal of dependence, not the monastery's accounts."
+  },
+  {
+   "id": "p4",
+   "label": "A quarrel over who leads, and Sergius leaves",
+   "ref": "Second Life, the Kirzhach monastery",
+   "lines": [
+    10562,
+    10815
+   ],
+   "anchor": {
+    "line": 10562,
+    "words": "0 начале монаетыря, иже на Кир’жаче,"
+   },
+   "speaker": "The narrator, quoting Stefan, the brothers and the metropolitan",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "His brother Stefan challenges who is abbot; Sergius slips away and founds another house, until the brothers and the metropolitan bring him back.",
+   "limit": "Told to show the abbot's meekness; the other side speaks only through this narrator. Pachomius's Life, in this same volume, gives another reason for leaving: escape from fame (lines 2734-2830)."
+  },
+  {
+   "id": "p5",
+   "label": "Blessing the prince before the battle with Mamai",
+   "ref": "Pachomius's Life, on Mamai",
+   "lines": [
+    3345,
+    3493
+   ],
+   "anchor": {
+    "line": 3345,
+    "words": "0 побълЪ, еже на Мамая,"
+   },
+   "speaker": "Pachomius as narrator, with Prince Dmitry and Sergius speaking",
+   "questions": [
+    "C9.S4",
+    "C3.S5"
+   ],
+   "establishes": "Sergius blesses Dmitry to fight, sends encouragement when the army hesitates, and at the monastery names the fallen and makes offering for them.",
+   "limit": "A hagiographer's telling of the battle and of the saint's foresight. It is not a neutral record of the campaign."
+  },
+  {
+   "id": "p6",
+   "label": "Sergius refuses to succeed the metropolitan",
+   "ref": "Second Life, on the metropolitan's see",
+   "lines": [
+    11526,
+    11651
+   ],
+   "anchor": {
+    "line": 11526,
+    "words": "0 хотящимъ святаго повинути на, митрополию,"
+   },
+   "speaker": "The narrator, with Metropolitan Alexis and Sergius speaking",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Alexis wants Sergius to succeed him; Sergius refuses, also after Alexis dies, and another man takes the see and, in the story, dies as Sergius foretold.",
+   "limit": "The story favours Sergius against his rival Michael and reads the rival's death as judgment."
+  },
+  {
+   "id": "p7",
+   "label": "The death of Sergius and what followed",
+   "ref": "Pachomius's Life, on his death",
+   "lines": [
+    4070,
+    4184
+   ],
+   "anchor": {
+    "line": 4070,
+    "words": "0 преставлени святаго,"
+   },
+   "speaker": "Pachomius as narrator, with Sergius's last instructions",
+   "questions": [
+    "C12.S5",
+    "C13.S5"
+   ],
+   "establishes": "He names Nikon to lead, urges unity, love and hospitality, receives communion, dies; the brothers bury him, and healings at the shrine are claimed.",
+   "limit": "A model holy death written to honour him. The healings are the writer's claim."
+  },
+  {
+   "id": "p8",
+   "label": "Believers at the tomb asking Sergius to pray for them",
+   "ref": "Praise of Sergius",
+   "lines": [
+    12960,
+    13080
+   ],
+   "anchor": {
+    "line": 13027,
+    "words": "бесфдующе к нему, аки живу,"
+   },
+   "speaker": "The author of the Praise, voicing the visitors' prayer",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "People come to the tomb, kiss the relics, speak to Sergius as alive and ask him to intercede before God's throne.",
+   "limit": "Devotional praise from the saint's own community. It shows what they sought and believed, not a doctrinal argument."
+  }
+ ]
+}

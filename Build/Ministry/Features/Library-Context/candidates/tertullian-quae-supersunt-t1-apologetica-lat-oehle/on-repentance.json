@@ -184,6 +184,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 70804,
+     "words": "edictom esse"
+    },
+    {
      "line": 70817,
      "words": "'^Erit igitur et hic adversus psychicos"
     },

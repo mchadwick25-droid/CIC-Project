@@ -1,0 +1,350 @@
+{
+ "schema_version": 1,
+ "work_key": "innocent-iii-opera-t4-sermones-de-contemptu-mundi/innocent-iii-sermons-and-de-miseria-conditionis-humanae-pl-2",
+ "file": "innocent-iii_opera-t4-sermones-de-contemptu-mundi-pl217-lat_migne1890.txt",
+ "title": "Innocent III: sermons and On the Misery of the Human Condition (Patrologia Latina 217)",
+ "row_ids": [
+  "innocent-iii_opera-t4-sermones-de-contemptu-mundi-pl217-lat_migne1890--innocent-iii-sermons-and-de-miseria-conditionis-humanae-pl"
+ ],
+ "work_lines": [
+  24915,
+  55788
+ ],
+ "in_brief": "Latin sermons by Pope Innocent III, two of them given at the Lateran council he called, and a treatise on human misery written before he was pope. They show a preacher on sin, judgment, riches, clergy and papal authority.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This part of the volume holds sermons for the church year, saints and special occasions, and smaller works, including three books On the Misery of the Human Condition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24920,
+     "words": "SERMONES, OPUSGULA"
+    },
+    {
+     "line": 52486,
+     "words": "DE GONTEMPTU MUNDI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The treatise's prologue is written in the name of Lothar, an unworthy deacon, to the bishop of Porto.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52505,
+     "words": "Lotharius indignus diaconus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The anonymous Deeds of Innocent III says he wrote On the Misery before becoming pope, and his books of sermons afterwards.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "innocent-iii_opera-with-gesta-innocentii-pl214-lat_migne1853.txt",
+     "line": 1199,
+     "words": "Fecit enim, ante pontificalum, libros De miseria"
+    },
+    {
+     "file": "innocent-iii_opera-with-gesta-innocentii-pl214-lat_migne1853.txt",
+     "line": 1201,
+     "words": "De quadripartita specic nuptiarum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "In his opening council sermon Innocent speaks of the eighteenth year of his pontificate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50704,
+     "words": "in hoc nostri pontificatus anno xviii"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He says he called the council chiefly for two ends: freeing the Holy Land and reforming the whole church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50622,
+     "words": "potissimum Terrae Sanctas; propter quse duo"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The treatise's prologue says he used a short leisure to describe the lowliness of the human state, so as to put down pride.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52508,
+     "words": "Modicum otii, quod intermultas angustias nuper"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The collection of sermons is sent with a prologue to Arnulf, a Cistercian abbot.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24948,
+     "words": "Innocentius episcopus, servus servorum Dei, dileclo filio Arnulpho"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The treatise deliberately shows only the low side of human life. Its prologue offers to write on human dignity if the bishop suggests it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52512,
+     "words": "vilitatem humanae conditionis utcunque descripsi"
+    },
+    {
+     "line": 52517,
+     "words": "dignitatem humanae naturae"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52508,
+     "words": "Modicum otii, quod intermultas angustias nuper"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held volume is Migne's printing, dated 1890 on one title page. Its sermons follow the Cologne edition of 1575, with twelve more taken from Vatican manuscripts by Angelo Mai.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1890"
+    },
+    {
+     "line": 24924,
+     "words": "Bx editione Coloniensi, principe, anni 1575"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Mai, quoted by the editor, describes a Vatican manuscript of seventy-nine sermons, copied a little after Innocent's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24929,
+     "words": "paulo posf obitiim Innocentii scriptus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "A sermon on penance printed among these works is headed as the work of a cardinal Romanus, not Innocent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51533,
+     "words": "magistri Romani cardinalis De"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held text is an uncorrected two-column scan with misread letters and interleaved column marks. Check wording against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 50628,
+     "words": "desideras manducare nobiscum"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "sermon prologue, lines 24915-24970; treatise prologue, lines 52492-52520; council sermons, lines 50603-51528"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The pope's power and its one limit",
+   "ref": "Sermon II on the consecration of a pope",
+   "lines": [
+    49195,
+    49704
+   ],
+   "anchor": {
+    "line": 49202,
+    "words": "Quis putas est fidelis servus et prudens"
+   },
+   "speaker": "Innocent, speaking of his own office",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "He grounds Rome's primacy in Christ's words to Peter, calls himself servant, above man, judged by none, yet open to the church's judgment for sin against faith.",
+   "limit": "The pope's own account of papal authority. It states a claim and does not show how others received it."
+  },
+  {
+   "id": "p2",
+   "label": "Why he called the council: Holy Land and reform",
+   "ref": "First sermon at the Lateran council",
+   "lines": [
+    50603,
+    50804
+   ],
+   "anchor": {
+    "line": 50608,
+    "words": "Desiderio desideravi hocpascha manducare vobis"
+   },
+   "speaker": "Innocent, to the assembled council",
+   "questions": [
+    "C9.S4",
+    "C11.S4"
+   ],
+   "establishes": "He names the council's aims, urges priests to aid the Holy Land with persons and goods, offers to travel to rouse rulers, and speaks harshly of Muhammad.",
+   "limit": "A call to crusade from its chief promoter. Its language about Muslims is polemic, not information about them."
+  },
+  {
+   "id": "p3",
+   "label": "Corruption starts with the clergy",
+   "ref": "First sermon at the Lateran council, on the vision of Ezekiel",
+   "lines": [
+    50837,
+    50930
+   ],
+   "anchor": {
+    "line": 50911,
+    "words": "Nam omnisin populo corruptela principa"
+   },
+   "speaker": "Innocent, to the bishops",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "He tells bishops to punish the wicked by church censures so as to heal, and says all corruption in the people comes chiefly from the clergy.",
+   "limit": "A reforming sermon's sweeping charge. It is not a measurement of how clergy behaved."
+  },
+  {
+   "id": "p4",
+   "label": "How clergy should pray",
+   "ref": "Second sermon at the Lateran council",
+   "lines": [
+    51106,
+    51236
+   ],
+   "anchor": {
+    "line": 51110,
+    "words": "Quidara enira orant tam negligenter et inde"
+   },
+   "speaker": "Innocent, to the clergy",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He faults careless and hurried prayer, commends prayer from the heart in secret, and asks for clear, unhurried speaking without laughter or shouting.",
+   "limit": "Addressed to clergy at a council, with their worship in view."
+  },
+  {
+   "id": "p5",
+   "label": "Rich and poor, servants and masters",
+   "ref": "On the Misery of the Human Condition, Book I, chs. 16-17",
+   "lines": [
+    53017,
+    53101
+   ],
+   "anchor": {
+    "line": 53079,
+    "words": "Natura liberos genuit, sed fortuna servos constituit"
+   },
+   "speaker": "Lothar, before he became pope",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He lists the sufferings of the poor, the rich, servants and lords, saying nature made people free but fortune made them servants.",
+   "limit": "A rhetorical catalogue of human misery, where servitude is mourned as one misery among many. The Latin word can cover slave, serf or servant."
+  },
+  {
+   "id": "p6",
+   "label": "Are riches ever lawful?",
+   "ref": "On the Misery of the Human Condition, Book II, chs. 13-15",
+   "lines": [
+    54040,
+    54135
+   ],
+   "anchor": {
+    "line": 54078,
+    "words": "Casterum Abraham dives fuit, et Job locuples"
+   },
+   "speaker": "Lothar, before he became pope",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "He attacks greed, grants that Abraham, Job and David were rich and righteous, and warns that it is hard to own riches without loving them.",
+   "limit": "Moral exhortation, not a church ruling on property. The scan interleaves the two columns, so read with page images."
+  },
+  {
+   "id": "p7",
+   "label": "The fire of hell, without end",
+   "ref": "On the Misery of the Human Condition, Book III, chs. 6-11",
+   "lines": [
+    55420,
+    55556
+   ],
+   "anchor": {
+    "line": 55421,
+    "words": "Ignis gehennae nec lignis nutritur"
+   },
+   "speaker": "Lothar, before he became pope",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "He describes hell's fire as dark, unquenchable and fitted to each sin, and argues that punishment never ends because the wicked never wished to stop sinning.",
+   "limit": "A vivid devotional treatise by one author. Its details draw on Scripture and poets and are meant to warn."
+  }
+ ]
+}

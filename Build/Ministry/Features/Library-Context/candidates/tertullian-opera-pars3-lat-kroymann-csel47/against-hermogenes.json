@@ -238,7 +238,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "The manuscript F closes this work with a copyist's note: Brother Thomas of Lypham, a Friar Minor, finished it at Pforzheim. The scan of the year is damaged.",
+   "statement": "Manuscript F closes this work with a copyist's note: 'this book' was finished by Brother Thomas of Lypham, a Friar Minor, at Pforzheim. The scan garbles the year; Kroymann's preface gives 1426.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -249,6 +249,10 @@
     {
      "line": 9467,
      "words": "minorum In pfortzen feria quarta"
+    },
+    {
+     "line": 842,
+     "words": "anno  1426  in  coenobio  Pforzhinensi"
     }
    ]
   }

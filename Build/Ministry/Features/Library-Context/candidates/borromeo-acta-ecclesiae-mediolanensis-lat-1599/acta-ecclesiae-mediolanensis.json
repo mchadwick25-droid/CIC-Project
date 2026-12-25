@@ -1,0 +1,406 @@
+{
+ "schema_version": 1,
+ "work_key": "borromeo-acta-ecclesiae-mediolanensis-lat-1599/acta-ecclesiae-mediolanensis",
+ "file": "borromeo_acta-ecclesiae-mediolanensis-lat_1599.txt",
+ "title": "Acts of the Church of Milan (1599 printing)",
+ "row_ids": [
+  "borromeo_acta-ecclesiae-mediolanensis-lat_1599--acta-ecclesiae-mediolanensis",
+  "borromeo_acta-ecclesiae-mediolanensis-lat_1599--acta-ecclesiae-mediolanensis-2"
+ ],
+ "work_lines": [
+  56,
+  131046
+ ],
+ "in_brief": "Church laws and instructions of Milan under Archbishop Carlo Borromeo, printed in 1599 in Latin with some Italian. They put the Council of Trent into effect. They show what was ordered, not what people did. This scan ends at Part IV of eight listed parts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page presents these acts as established by Cardinal Carlo Borromeo, archbishop of Milan, and collected and published at the order of Cardinal Federico Borromeo, also archbishop of Milan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "A    C  A  R  O  L  O"
+    },
+    {
+     "line": 68,
+     "words": "FEDERICI  CARD-  BORROMAEI"
+    },
+    {
+     "line": 74,
+     "words": "Vndique  diligentm  colleda"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The first provincial council's decrees are not one man's private work: Borromeo writes that they were enacted with the counsel and consent of the bishops of the province.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 550,
+     "words": "Epifcoporum  confilio,  atque  confenfu"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The volume is a 1599 Milan printing from the press of Pacificus Pontius. A dedication by the Congregation of Oblates calls it a second edition of the Acts, with added material and a more corrected text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "ExOfficinaTypographicaquon.PacificiPontij"
+    },
+    {
+     "line": 128,
+     "words": "ad  altcram  hancAdlorum  editionem"
+    },
+    {
+     "line": 129,
+     "words": "jamdiu  moIiti,aliquando  tandcm  abfoIuimus"
+    },
+    {
+     "line": 147,
+     "words": "nonilludmodocontendimus"
+    },
+    {
+     "line": 149,
+     "words": "fcd  qux  addita  eflent"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The Oblates say the decrees were enacted only to instruct the clergy of the province of Milan, though Borromeo's authority led others to think them worth following.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "Mediolancnfisduntaxat  prouinci^  inftitucndum"
+    },
+    {
+     "line": 145,
+     "words": "vtqu^eabillodccrctacircnt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Borromeo says he held the first provincial council because the Council of Trent strictly required it, to restore discipline among the clergy and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 543,
+     "words": "ex  grauifsimo  iuflb  fandi  Tridentini"
+    },
+    {
+     "line": 551,
+     "words": "perturbatam  cleri,  ac  reliquorum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The headings date the provincial councils from the first in 1565 to the sixth in 1582. The first diocesan synod is dated August 1564, when the text says Borromeo could not leave the pope's side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 529,
+     "words": "N  N  O        ^.    \"D.     L  X  V."
+    },
+    {
+     "line": 49202,
+     "words": "M.   D.  LXXXII."
+    },
+    {
+     "line": 53663,
+     "words": "LXIV.  menfe"
+    },
+    {
+     "line": 53672,
+     "words": "latere  difcedere  non  potuit"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "This is church legislation: provincial councils, diocesan synods, edicts and practical instructions. It states what was ordered or advised, and does not by itself show what people did.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 219,
+     "words": "PARS    TERTIA."
+    },
+    {
+     "line": 304,
+     "words": "P  A  R  S    QJ^  A  R  TA."
+    },
+    {
+     "line": 621,
+     "words": "I  J^  P  R  O  V  I  J^C  I  A  L  I"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The council decrees and prefaces are in Latin, but some edicts and instructions in the volume are in Italian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 542,
+     "words": "onusimponeret  Archiepifcopalis  officij ratio"
+    },
+    {
+     "line": 71704,
+     "words": "Laondenoijche  vnicamentc  vi  amiamonel"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The voice is that of a Catholic archbishop putting Trent into effect. Heretics appear as wolves seducing the flock, and Jews as a danger to Christian morals and goods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 69819,
+     "words": "vc  lupi  rapaces  didipenc"
+    },
+    {
+     "line": 9916,
+     "words": "ludxis  corrumpen"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The contents list eight parts, but this scan ends at the close of Part IV. It should not be used as if it held the pastoral letters listed under Part VII.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 407,
+     "words": "PARS    SEPTIMA."
+    },
+    {
+     "line": 131022,
+     "words": "A6lorum  Partis  Quartx  Finis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan's text is often damaged: letters are misread, words run together and two-column pages can break a sentence. Wording should be checked against page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 71564,
+     "words": "convnanoftr3  lctera  pubhcatail"
+    },
+    {
+     "line": 69843,
+     "words": "lamicic  cuiufuislevSirs"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The acts repeatedly rest their rules on the Council of Trent, as in the rules on preaching and on sacred images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 899,
+     "words": "audforitatem  lacrofandi  Tridentini  Conci"
+    },
+    {
+     "line": 1152,
+     "words": "facrofanfta  Tridentina  fynodus  decrc-"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the first provincial council was held",
+   "ref": "First Provincial Council, Borromeo's preface",
+   "lines": [
+    514,
+    581
+   ],
+   "anchor": {
+    "line": 542,
+    "words": "VANTVM  mihi  onusimponeret"
+   },
+   "speaker": "Carlo Borromeo",
+   "questions": [],
+   "establishes": "Borromeo's account of calling the council at Trent's command, the delay in publishing, and his plea that the faithful keep the decrees.",
+   "limit": "His own account of his purpose, addressed to the faithful of the province. It does not show how the decrees were received."
+  },
+  {
+   "id": "p2",
+   "label": "Rules for preachers",
+   "ref": "First Provincial Council, on preaching the word of God",
+   "lines": [
+    889,
+    1139
+   ],
+   "anchor": {
+    "line": 895,
+    "words": "AP  o  s  T  o  L  I, in  quoru"
+   },
+   "speaker": "the provincial council under Borromeo",
+   "questions": [
+    "C3.S1",
+    "C3.S8",
+    "C5.S2",
+    "C7.S4"
+   ],
+   "establishes": "Preaching is the bishop's chief duty. Preachers follow the Church's reading of scripture, fix no time for Antichrist or judgment, avoid apocryphal tales, and may warn of eternal fire.",
+   "limit": "Rules for preachers in one province, not a sample of actual sermons."
+  },
+  {
+   "id": "p3",
+   "label": "Sacred images, sacred plays and relics",
+   "ref": "First Provincial Council, on images, representations and relics",
+   "lines": [
+    1145,
+    1268
+   ],
+   "anchor": {
+    "line": 1152,
+    "words": "facrofanfta  Tridentina  fynodus  decrc-"
+   },
+   "speaker": "the provincial council under Borromeo",
+   "questions": [
+    "C2.S8",
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "Images need the bishop's approval and may show nothing false or unseemly; the Passion and martyrdoms are to be told, no longer acted; relics are to be honoured and not shown for gain.",
+   "limit": "Norms set by bishops. They show what was to be corrected, not how far painters and people complied."
+  },
+  {
+   "id": "p4",
+   "label": "Decree on the Jews",
+   "ref": "First Provincial Council, De Iudaeis",
+   "lines": [
+    9914,
+    10073
+   ],
+   "anchor": {
+    "line": 9916,
+    "words": "ludxis  corrumpen"
+   },
+   "speaker": "the provincial council under Borromeo",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Jews must wear yellow, social ties are forbidden, princes are asked to make them live apart, and they are to be ordered to hear sermons aimed at conversion.",
+   "limit": "A hostile decree from the Christian side only. It records what the bishops demanded, partly of civil rulers, not what was carried out or how Jews answered."
+  },
+  {
+   "id": "p5",
+   "label": "Confessionals and the screen between men and women",
+   "ref": "Instructions on church building, chapters 23-24",
+   "lines": [
+    93458,
+    93785
+   ],
+   "anchor": {
+    "line": 93736,
+    "words": "ET  quoniamex  inftitutaantiqua"
+   },
+   "speaker": "instructions issued under Borromeo",
+   "questions": [
+    "C7.S4",
+    "C7.S5"
+   ],
+   "establishes": "Design and number of confessionals, and a wooden screen down the nave so that men and women stand apart, justified by ancient custom with Chrysostom as witness.",
+   "limit": "A building specification. The appeal to ancient custom is the text's own claim; it does not show how many churches had such screens."
+  },
+  {
+   "id": "p6",
+   "label": "Edicts on keeping Lent",
+   "ref": "Edicts, Part III: the first Sunday of Lent and the observance of Lent (Italian)",
+   "lines": [
+    71546,
+    71985
+   ],
+   "anchor": {
+    "line": 71563,
+    "words": "E  s  s  I  M  0  a  tutti  notitia"
+   },
+   "speaker": "Carlo Borromeo",
+   "questions": [
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "Lent in the Ambrosian rite begins on the Sunday after Quinquagesima; meat, eggs and dairy are barred, fasting is required except on Sundays and for those exempt by age, and food sales are controlled.",
+   "limit": "An archbishop's orders for Milan city and diocese. The picture of early Christian Lent in the second edict is his own."
+  },
+  {
+   "id": "p7",
+   "label": "Edict requiring heretics to be denounced",
+   "ref": "Edicts, Part III: De haereticis, December 1570",
+   "lines": [
+    69787,
+    69886
+   ],
+   "anchor": {
+    "line": 69815,
+    "words": "viam  veritatis  tanqu^m"
+   },
+   "speaker": "Carlo Borromeo",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Clergy and laity of every rank are ordered, under pain of excommunication, to report suspected heretics and holders of banned books to him or the Inquisitor; the edict is read in parishes twice yearly.",
+   "limit": "The law as proclaimed. It does not show how many were reported or what happened to them. The scan is damaged in places."
+  },
+  {
+   "id": "p8",
+   "label": "Magic, divination and astrology",
+   "ref": "First Provincial Council, on forbidden magic arts",
+   "lines": [
+    1272,
+    1330
+   ],
+   "anchor": {
+    "line": 1277,
+    "words": "MAgos  &maIeficos,qui  feligaturis"
+   },
+   "speaker": "the provincial council under Borromeo",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "Bishops are to punish spell-makers, diviners and those who consult them, makers of magic rings, astrologers who claim certainty about free human acts, and omen-watchers.",
+   "limit": "A prohibition. It shows what the bishops feared was practised, not how common it was."
+  }
+ ]
+}

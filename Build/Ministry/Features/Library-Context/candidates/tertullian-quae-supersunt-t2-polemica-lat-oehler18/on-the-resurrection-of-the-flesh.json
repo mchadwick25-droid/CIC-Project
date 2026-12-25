@@ -239,7 +239,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The English edition's annotator calls chapter 11 'a decisive ebullition of Montanistic fanaticism'. That is a hostile nineteenth-century judgment on the writer's use of the new prophecy.",
+   "statement": "The English edition's annotator finds 'a decisive ebullition of Montanistic fanaticism' in chapter 11. That is a hostile nineteenth-century judgment, not a neutral description.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [

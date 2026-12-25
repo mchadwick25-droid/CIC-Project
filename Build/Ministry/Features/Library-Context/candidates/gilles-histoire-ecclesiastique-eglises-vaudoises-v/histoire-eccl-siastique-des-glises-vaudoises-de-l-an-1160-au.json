@@ -172,7 +172,7 @@
   {
    "id": "c10",
    "field": "dependency",
-   "statement": "He draws on old handwritten Waldensian books, adversaries' writings and official records; for one persecution a descendant of the commissioner lent him the originals.",
+   "statement": "He draws on old handwritten Waldensian books, adversaries' writings and official records; for one persecution the commissioner's grandson lent him the originals.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -223,7 +223,7 @@
   {
    "id": "c13",
    "field": "relationship",
-   "statement": "Lantaret, the 1881 editor, endorses the historian Alexis Muston's verdict that Gilles ranks first for exactness, impartiality and moderation.",
+   "statement": "Lantaret, the 1881 editor, endorses the historian Alexis Muston's verdict that Gilles stands in the first rank for exactness, impartiality and moderation.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -236,16 +236,60 @@
      "words": "il  est  au  premier  rang  par  son"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Gilles says that around 1530 these churches joined the other Reformed churches, newly freed from superstitions, and then practised their religion more publicly than before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "auquel  temps  elles  s'adjoignirent  aux"
+    },
+    {
+     "line": 250,
+     "words": "firent  leurs  exercices  de  religion"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Gilles argues that the Reformed religion was no recent arrival: God had always kept true apostolic teaching in these valleys. He uses opponents' own words as proof. This is his case, not an independent finding.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 706,
+     "words": "dès  le  temps  des  Apostres"
+    },
+    {
+     "line": 722,
+     "words": "a  toujours  conservée  en  ces"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "The first printing, made at Geneva for Jean de Tournes in 1644, is also held, as a rougher scan. It can be used to check the wording of this 1881 text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gilles_histoire-ecclesiastique-eglises-reformees-vallees-de-piemont-fra_1644.txt",
+     "line": 83,
+     "words": "Pour  Iean  de"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "uncertainty",
    "looked_in": "how later scholarship or other held works judge Gilles's account of origins before Valdo's time: the editor's preface, dedication and chapters I-II, lines 57-1199"
-  },
-  {
-   "field": "place",
-   "looked_in": "where the 1644 first printing was made, within this 1881 text: title and dedication, lines 160-352"
   }
  ],
  "passages": [
@@ -255,7 +299,7 @@
    "ref": "Ch. I",
    "lines": [
     486,
-    600
+    594
    ],
    "anchor": {
     "line": 502,
@@ -273,7 +317,7 @@
    "label": "The barbes: their teaching, work and travels",
    "ref": "Ch. II",
    "lines": [
-    998,
+    1033,
     1195
    ],
    "anchor": {
@@ -305,7 +349,8 @@
    "speaker": "Gilles, quoting the assembly's conclusions and a letter from Bohemian pastors",
    "questions": [
     "C4.S3",
-    "C6.S3"
+    "C6.S3",
+    "C7.S5"
    ],
    "establishes": "The assembly rejected attending Mass, affirmed election against free will, held auricular confession not commanded and marriage forbidden to none; two barbes dissented and went to Bohemia.",
    "limit": "Gilles sides with the majority and reports the dissenters through his own judgement; he says they made away with what old manuscripts they could."
@@ -315,8 +360,8 @@
    "label": "A French Bible and students sent abroad",
    "ref": "Ch. VII",
    "lines": [
-    2566,
-    2639
+    2554,
+    2640
    ],
    "anchor": {
     "line": 2620,
@@ -327,7 +372,7 @@
     "C5.S6"
    ],
    "establishes": "Gilles reports that after pastor Gounin's execution the valleys sent students to Reformed academies; they also paid for Olivétan's French Bible, having had scripture only in handwritten copies.",
-   "limit": "Gilles's later account; he gives no print figures or date in these lines."
+   "limit": "Gilles's account, written about a century later, from the side that paid for the Bible."
   },
   {
    "id": "p5",
@@ -353,8 +398,8 @@
    "label": "Attending Mass under pressure, and private detestation",
    "ref": "Ch. IV",
    "lines": [
-    1736,
-    1776
+    1747,
+    1772
    ],
    "anchor": {
     "line": 1755,

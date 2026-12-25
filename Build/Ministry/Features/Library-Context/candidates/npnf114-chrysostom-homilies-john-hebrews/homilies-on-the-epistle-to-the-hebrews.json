@@ -1,0 +1,387 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf114-chrysostom-homilies-john-hebrews/homilies-on-the-epistle-to-the-hebrews",
+ "file": "npnf114_chrysostom-homilies-john-hebrews.xml",
+ "title": "Homilies on the Epistle to the Hebrews (John Chrysostom)",
+ "row_ids": [
+  "npnf114_chrysostom-homilies-john-hebrews--homilies-on-the-epistle-to-the-hebrews"
+ ],
+ "work_lines": [
+  15517,
+  22507
+ ],
+ "in_brief": "Thirty-four sermons by John Chrysostom on Hebrews, published after his death from notes by the presbyter Constantine. He takes Paul as its author, which the American editor disputes. Each sermon expounds the text and ends with pastoral exhortation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names John Chrysostom as preacher, and says the homilies were published after his death from notes by Constantine, presbyter of Antioch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16087,
+     "words": "Published after his Falling Asleep, from Notes by Constantine"
+    },
+    {
+     "line": 15563,
+     "words": "The short-hand writer, who took down these Homilies"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "Schaff, in another volume of the series, says the Hebrews homilies were preached in Constantinople.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1931,
+     "words": "The Homilies on the Hebrews, likewise preached in Constantinople",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "If preached in Constantinople, they fall between his move there in 398 and his exile, which the 1877 preface puts in 404.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1931,
+     "words": "likewise preached in Constantinople",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    },
+    {
+     "line": 816,
+     "words": "in which he was removed to Constantinople"
+    },
+    {
+     "line": 15568,
+     "words": "At the beginning of St. Chrysostom’s exile in 404"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He addresses rich and poor, women and men, and rebukes some of their funeral customs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17004,
+     "words": "both to rich and poor, both to women and men"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "There are thirty-four homilies of exposition. The 1877 preface values the fervent exhortation at the end of each, on themes such as penitence or almsgiving.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15574,
+     "words": "the pious fervent exhortation at the end of each"
+    },
+    {
+     "line": 15556,
+     "words": "treated of in Greek in 34 homilies"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Chrysostom assumes throughout that Paul wrote Hebrews, and answers objections to this in his opening.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15680,
+     "words": "Chrysostom assumes throughout St. Paul"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Who wrote Hebrews is disputed. Chrysostom says Paul. The American editor, Gardiner, reports that most careful students of his day reject Paul, and himself argues for Barnabas.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15680,
+     "words": "Chrysostom assumes throughout St. Paul"
+    },
+    {
+     "line": 15713,
+     "words": "it has come to be rejected by the great majority of careful students"
+    },
+    {
+     "line": 16070,
+     "words": "that he was also the author of the Epistle to the Hebrews"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Chrysostom's homilies were in Greek, and this volume gives them in English. Cassiodorus records thirty-four Greek homilies, which he had Mutianus put into Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15556,
+     "words": "treated of in Greek in 34 homilies"
+    },
+    {
+     "line": 15559,
+     "words": "we own the Latin version of Mutianus"
+    },
+    {
+     "line": 15662,
+     "words": "The English translation was originally made from the Benedictine"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The 1877 preface says two forms of the Greek survive, the shorthand record and a later polished one, and that Field worked to restore the older.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15550,
+     "words": "there are two distinct text still extant"
+    },
+    {
+     "line": 15551,
+     "words": "to restore the older form of these Homilies"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Schaff, in another volume, calls the text of these homilies confused.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1931,
+     "words": "The Homilies on the Hebrews, likewise preached",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    },
+    {
+     "line": 1933,
+     "words": "and the text is in a confused",
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "T. Keble's Oxford translation, revised from Field's Greek, was further revised for this American edition by Frederic Gardiner, who simplified the language and added bracketed notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15543,
+     "words": "Translated a quarter of a century ago by the Rev. T. Keble"
+    },
+    {
+     "line": 15662,
+     "words": "Effort has been made to simplify the language"
+    },
+    {
+     "line": 15665,
+     "words": "additions being enclosed in square brackets"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Gardiner says that, in giving Chrysostom's meaning more accurately than the earlier English, he has sometimes even reversed the sense.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15662,
+     "words": "sometimes even reversing the sense"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Gardiner conformed the Bible quotations to the Authorised Version, except where Chrysostom followed a different text. Their English wording is therefore not always a fresh rendering of Chrysostom's own words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15659,
+     "words": "It has therefore seemed best to take the A.V. as the standard"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Preface, lines 15539-15669; Introduction, lines 15671-15720; Argument, lines 16091-16300"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "Preface, lines 15539-15669; Argument, lines 16091-16300"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Paul wrote to the Hebrews",
+   "ref": "Argument and Summary, sections 1-3",
+   "lines": [
+    16095,
+    16272
+   ],
+   "anchor": {
+    "line": 16166,
+    "words": "It seems to me in Jerusalem and Palestine"
+   },
+   "speaker": "John Chrysostom, opening the series",
+   "questions": [
+    "C5.S3c"
+   ],
+   "establishes": "Chrysostom takes Paul as author, asks why an apostle to the Gentiles wrote to Hebrews, places the readers in Jerusalem and Palestine, and says they were worn down under affliction.",
+   "limit": "His own reconstruction, partly marked 'it seems to me'; the American editor disputes Paul's authorship."
+  },
+  {
+   "id": "p2",
+   "label": "Funerals without hired wailing",
+   "ref": "Homily IV, on Hebrews 2",
+   "lines": [
+    16977,
+    17039
+   ],
+   "anchor": {
+    "line": 17012,
+    "words": "for what cause dost thou invite presbyters, and the singers"
+   },
+   "speaker": "John Chrysostom, preaching; objectors quoted",
+   "questions": [
+    "C12.S5",
+    "C7.S7"
+   ],
+   "establishes": "Funerals had torches, psalms, presbyters and singers; he forbids hiring mourning women and threatens long exclusion from the church.",
+   "limit": "A threat in a sermon; these lines do not show it was carried out."
+  },
+  {
+   "id": "p3",
+   "label": "No second baptism, but repentance",
+   "ref": "Homily IX, on Hebrews 6",
+   "lines": [
+    17873,
+    17937
+   ],
+   "anchor": {
+    "line": 17882,
+    "words": "there is no second baptism: but repentance there is"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C4.S5",
+    "C4.S4",
+    "C7.S5"
+   ],
+   "establishes": "Baptism is not repeated, but repentance can free the baptised: self-condemnation, confession of particular sins, humility, tearful prayer, almsgiving and forgiving others.",
+   "limit": "One preacher's account of repentance in a sermon; priests get only a brief mention among the means he lists."
+  },
+  {
+   "id": "p4",
+   "label": "Give without cross-examining the poor",
+   "ref": "Homily XI, on Hebrews 6",
+   "lines": [
+    18212,
+    18277
+   ],
+   "anchor": {
+    "line": 18228,
+    "words": "But what say they? He is an impostor."
+   },
+   "speaker": "John Chrysostom, preaching; hearers' objections quoted",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "He answers hearers who call beggars impostors or idlers, and tells them to give food and shelter without prying, though claimed clergy should be checked.",
+   "limit": "His hearers' suspicions reach us as he voices them, in order to refute them."
+  },
+  {
+   "id": "p5",
+   "label": "One sacrifice, and who should come to it",
+   "ref": "Homily XVII, on Hebrews 9",
+   "lines": [
+    19535,
+    19602
+   ],
+   "anchor": {
+    "line": 19535,
+    "words": "We offer indeed, but making a remembrance of His death"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He calls the daily offering a remembrance of Christ's one sacrifice, yet always the same offering. Some communed yearly, some often; he puts a pure life before frequency, while wishing them to come continually.",
+   "limit": "One preacher's explanation; the practices he reports are as he describes them."
+  },
+  {
+   "id": "p6",
+   "label": "Obeying rulers, and when not to",
+   "ref": "Homily XXXIV, on Hebrews 13.17",
+   "lines": [
+    22311,
+    22380
+   ],
+   "anchor": {
+    "line": 22335,
+    "words": "if indeed in regard to Faith, flee and avoid him"
+   },
+   "speaker": "John Chrysostom, preaching; objector quoted",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "Spiritual rulers are to be obeyed even if their lives are bad, but shunned if wrong in faith; they must give account for those they rule.",
+   "limit": "A preacher who was himself a church leader, on leaders; not a rule for removing one."
+  },
+  {
+   "id": "p7",
+   "label": "The Son, neither greater nor less",
+   "ref": "Homily II, on Hebrews 1.3",
+   "lines": [
+    16454,
+    16518
+   ],
+   "anchor": {
+    "line": 16487,
+    "words": "that He is neither greater, nor less"
+   },
+   "speaker": "John Chrysostom, preaching; opponents' views quoted",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He says God surpasses understanding, and reads Hebrews 1.3 as showing the Son distinct in subsistence and equal in honour, against Sabellian and Arian readings.",
+   "limit": "Doctrinal exposition against named errors; the editor's notes explaining them are not Chrysostom's words."
+  }
+ ]
+}

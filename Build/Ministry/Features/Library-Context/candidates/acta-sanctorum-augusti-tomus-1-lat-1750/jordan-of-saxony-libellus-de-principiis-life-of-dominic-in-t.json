@@ -1,0 +1,418 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-sanctorum-augusti-tomus-1-lat-1750/jordan-of-saxony-libellus-de-principiis-life-of-dominic-in-t",
+ "file": "acta-sanctorum_augusti-tomus-1-lat_1750.txt",
+ "title": "Jordan of Saxony, Life of Dominic and the beginnings of the Preachers (Acta Sanctorum, August I)",
+ "row_ids": [
+  "acta-sanctorum_augusti-tomus-1-lat_1750--jordan-of-saxony-libellus-de-principiis-life-of-dominic-in-the-a"
+ ],
+ "work_lines": [
+  92238,
+  94618
+ ],
+ "in_brief": "Jordan of Saxony, Dominic's successor as head of the Preachers, tells in Latin how Dominic lived and how the Order began, from what he saw and heard. It includes miracle stories and prayer customs. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editors head this Life as by Blessed Jordan, a contemporary of Dominic and second master general of the Order of Preachers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92244,
+     "words": "Auftore B. Jordino fyochrono ex Ordine"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The prologue is addressed to all the brothers of the Order of Preachers, and says it is written for sons yet to be born.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92261,
+     "words": "univerfis Ordinis Prcdicatoram Jordanis"
+    },
+    {
+     "line": 92300,
+     "words": "ne filii* qui aafceotur"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Jordan says brothers were asking how the Order began, what its first brothers were like and how they grew, so he set it down.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92263,
+     "words": "Flagirantibus pie"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "He says he was not among the very first, but lived with them, knew Dominic well, confessed to him and became a deacon at his wish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92288,
+     "words": "Dominicum non folum extra"
+    },
+    {
+     "line": 92290,
+     "words": "ei confefTus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "He writes what he saw and heard himself, and learned partly from the report of trustworthy brothers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92295,
+     "words": "audivi , ac partim verorum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Jordan says he took the habit four years after the Order was first founded and was not among the first brothers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92292,
+     "words": "qui etiam quadrieooio poll primam"
+    },
+    {
+     "line": 92285,
+     "words": "de primis non"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The printed text ends with the moving of Dominic's body and miracles of that time, so this last part at least was written after that event.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 94159,
+     "words": "fiira P, Bttnardi entrgumeni biflorla"
+    },
+    {
+     "line": 94346,
+     "words": "Quando corpus beati Dominici cranslatum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a Life of Dominic and an account of the Order's beginnings, with a prologue and chapters that end in miracle stories.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92244,
+     "words": "Auftore B. Jordino fyochrono"
+    },
+    {
+     "line": 94159,
+     "words": "fiira P, Bttnardi entrgumeni biflorla"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This printing is in the Acta Sanctorum, August volume one (Venice, 1750), from an old parchment manuscript of Osma, compared with Echard's edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92249,
+     "words": "Em antique Mi. membrauacee Uxameufi"
+    },
+    {
+     "line": 92254,
+     "words": "Ecbardi ctUatum tfi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The Life is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92261,
+     "words": "univerfis Ordinis Prcdicatoram Jordanis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan is rough: old long s reads as f, two columns and footnotes run together, and many words are broken. Check readings against a clean edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair to garbled: long-s"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The editors judge that the gathered miracles were written down by Jordan himself or by someone very close to the time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94589,
+     "words": "ex vtrofimUlter ab Ipfo B. Jordanoeonfcrlpta"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "Bernard Gui, quoted by the editors, says Jordan wrote the book before Dominic was canonized. The editors put it a few years after Dominic's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61641,
+     "words": "DE PR1NCIP10 ORDINIS FRATRUM"
+    },
+    {
+     "line": 61654,
+     "words": "els annie pofi ebltum S. Dominici"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editors report that a general chapter at Bologna in 1242 ordered one sentence scraped out: Dominic's admission that young women's talk moved him more than old women's. This printing keeps it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61668,
+     "words": "Item monemus & volumus , quod abradatur"
+    },
+    {
+     "line": 61673,
+     "words": "dularum colloquiis"
+    },
+    {
+     "line": 93942,
+     "words": "quin magis meafficerent"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "That sentence is scraped but still partly legible in the Osma manuscript, so the editors judge the copy was made before 1242.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 61677,
+     "words": "In apegrapbo nefiro membranacte Ita erafa efi"
+    },
+    {
+     "line": 63589,
+     "words": "enfi ifiiut anni dtcretum eft"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "heading, prologue and editors' notes, lines 92238-92317"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why and how Jordan wrote",
+   "ref": "Prologue",
+   "lines": [
+    92257,
+    92317
+   ],
+   "anchor": {
+    "line": 92284,
+    "words": "Igitur vifum eft raihi"
+   },
+   "speaker": "Jordan, to the brothers of his Order",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "He names his sources: his own sight and hearing, his acquaintance with Dominic, and the accounts of earlier brothers.",
+   "limit": "His own statement about his sources; he also says memory shaped what occurred to him."
+  },
+  {
+   "id": "p2",
+   "label": "Selling books for the poor, praying at night",
+   "ref": "Life, ch. 1",
+   "lines": [
+    92439,
+    92530
+   ],
+   "anchor": {
+    "line": 92456,
+    "words": "Vendent uaque libtos"
+   },
+   "speaker": "Jordan",
+   "questions": [
+    "C10.S4",
+    "C7.S3"
+   ],
+   "establishes": "In a famine the young Dominic sold his books and goods for the poor, and he often prayed through the night.",
+   "limit": "A follower's portrait of the founder, partly of times before Jordan knew him."
+  },
+  {
+   "id": "p3",
+   "label": "The book that would not burn",
+   "ref": "Life, ch. 1",
+   "lines": [
+    92690,
+    92742
+   ],
+   "anchor": {
+    "line": 92719,
+    "words": "ut libellos utrofque flammisinjicerent"
+   },
+   "speaker": "Jordan",
+   "questions": [
+    "C13.S3",
+    "C6.S5"
+   ],
+   "establishes": "At Fanjeaux, in a debate with heretics, Dominic's book is said to leap unharmed from the fire while the heretics' book burns.",
+   "limit": "A miracle report from the Order's side; no account from the other party is given here."
+  },
+  {
+   "id": "p4",
+   "label": "\"I am not worthy of martyrdom\"",
+   "ref": "Life, ch. 2",
+   "lines": [
+    92925,
+    92975
+   ],
+   "anchor": {
+    "line": 92939,
+    "words": "imperteritui eU refpondebat : Non ego"
+   },
+   "speaker": "Jordan, reporting Dominic's answer to enemies",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Threatened with death, Dominic is said to answer that he had not earned martyrdom and would ask a slow, maiming death.",
+   "limit": "A reported exchange, shaped to show his courage and zeal."
+  },
+  {
+   "id": "p5",
+   "label": "Choosing Augustine's rule, refusing property",
+   "ref": "Life, ch. 2",
+   "lines": [
+    93045,
+    93105
+   ],
+   "anchor": {
+    "line": 93075,
+    "words": "mo* beati Auguftini"
+   },
+   "speaker": "Jordan",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "The brothers chose Augustine's rule and resolved to hold no estates, keeping only revenues for food, so preaching would not be hindered.",
+   "limit": "Early arrangements at Toulouse as Jordan tells them; it says revenues were still accepted."
+  },
+  {
+   "id": "p6",
+   "label": "Dominic's death and the miracles at his tomb",
+   "ref": "Life, ch. 4",
+   "lines": [
+    93926,
+    93999
+   ],
+   "anchor": {
+    "line": 93945,
+    "words": "Ante mortem quoque Tuans dixit Fratribus"
+   },
+   "speaker": "Jordan",
+   "questions": [
+    "C13.S5",
+    "C13.S3",
+    "C12.S5"
+   ],
+   "establishes": "Dying at Bologna, Dominic told the brothers he would help them more dead than living; crowds came to his tomb.",
+   "limit": "The Order's memory of its founder's death, with its hopes of his intercession. A sentence here, on young women's talk, was later ordered removed."
+  },
+  {
+   "id": "p7",
+   "label": "Nights of prayer and tears",
+   "ref": "Life, ch. 4",
+   "lines": [
+    94030,
+    94080
+   ],
+   "anchor": {
+    "line": 94046,
+    "words": "inflamicr . Ad vcfperum"
+   },
+   "speaker": "Jordan",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Jordan portrays Dominic as cheerful with others by day and given to watching, prayer and weeping at night.",
+   "limit": "A eulogy of character; it shows the ideal held up to the brothers."
+  },
+  {
+   "id": "p8",
+   "label": "How singing the Salve Regina began",
+   "ref": "Life, ch. 5",
+   "lines": [
+    94184,
+    94345
+   ],
+   "anchor": {
+    "line": 94323,
+    "words": "qua permoti antiphonam"
+   },
+   "speaker": "Jordan, speaking in his own person and reporting the demon's words",
+   "questions": [
+    "C7.S4",
+    "C7.S7",
+    "C13.S2"
+   ],
+   "establishes": "After a brother was tormented by a demon, they began singing Salve Regina after Compline at Bologna, and it spread.",
+   "limit": "Jordan's own account of the custom's origin, with visions reported to him."
+  }
+ ]
+}

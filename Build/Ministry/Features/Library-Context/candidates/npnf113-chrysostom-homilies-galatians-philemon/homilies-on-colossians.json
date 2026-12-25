@@ -10,7 +10,7 @@
   25898,
   32287
  ],
- "in_brief": "Twelve sermons by John Chrysostom on Colossians, which the Oxford preface places in his years as bishop at Constantinople. Their moral appeals take up the bishop's office, amulets for sick children, reading Scripture, baptism and wedding customs.",
+ "in_brief": "Twelve sermons by John Chrysostom on Colossians, which the Oxford preface places in his years as bishop at Constantinople. They move from the text to moral appeals, and in them he claims a bishop's authority and urges hearers with families to read the Scriptures.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "genre",
-   "statement": "Twelve homilies expound Colossians in order, each moving from the text to a moral or practical appeal.",
+   "statement": "Twelve homilies expound Colossians in order, turning from the text to moral or practical appeals.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -58,6 +58,10 @@
      "words": "The present Volume completes the commentaries"
     },
     {
+     "line": 18744,
+     "words": "delivered at Constantinople, and one may perhaps"
+    },
+    {
      "line": 27635,
      "words": "then no more will I endure to impose commands. But so long"
     }
@@ -66,13 +70,13 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The preface dates the sermons to his time presiding over the church, chiefly from such remarks; the close of Homily III is its clearest example.",
+   "statement": "The Oxford preface dates the sermons chiefly by remarks in which he speaks as presiding over the church, and finds the close of Homily III especially clear.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
-     "line": 18749,
-     "words": "gathered. The end of Hom. ix."
+     "line": 18746,
+     "words": "He refers several times to his responsibility"
     },
     {
      "line": 18750,
@@ -155,7 +159,7 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The sermons are translated from Greek; the editor judged the text of Field and the 1529 Verona edition far better than the common printed one.",
+   "statement": "The sermons are translated from Greek. The American editor judged the 1529 Verona text, as Field reworked it, generally correct and greatly to be preferred.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -179,6 +183,23 @@
     {
      "line": 18763,
      "words": "v. on Colossians goes farther"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The American editor says an altered Greek text enlarged and smoothed the rough, sometimes obscure wording. His notes mark some of these changes, so other printed versions may read differently.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 550,
+     "words": "The foot-notes also present some few specimens"
+    },
+    {
+     "line": 552,
+     "words": "by which the altered text printed by Savile"
     }
    ]
   }
@@ -216,7 +237,7 @@
    "ref": "Homily VIII on Colossians, moral",
    "lines": [
     29975,
-    30054
+    30164
    ],
    "anchor": {
     "line": 29991,
@@ -228,8 +249,8 @@
     "C14.S1",
     "C12.S4"
    ],
-   "establishes": "He counts it as martyrdom when a mother refuses amulets and gives thanks though her child dies, calls charms idolatry, and warns users.",
-   "limit": "A severe sermon word, not comfort for one grieving. It shows charms in use among some who counted as faithful."
+   "establishes": "He counts it as martyrdom when a mother gives thanks though her child dies, or refuses amulets for a sick child. He calls charms idolatry, warns users, and mentions fear of the eye.",
+   "limit": "A severe sermon word, though he says he does not forbid weeping. It shows charms in use among some who counted as faithful, as he tells it."
   },
   {
    "id": "p3",
@@ -247,8 +268,7 @@
    "questions": [
     "C5.S6b",
     "C5.S6",
-    "C8.S7",
-    "C7.S4"
+    "C8.S7"
    ],
    "establishes": "He urges married lay people to get at least the New Testament books, learn them, teach their households, and teach children psalms.",
    "limit": "An exhortation; it assumes some could get books but does not show how many owned or read them."

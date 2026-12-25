@@ -44,6 +44,10 @@
     {
      "line": 127,
      "words": "BRUXELLIS \nTYPIS FRANCISCI VROMANT"
+    },
+    {
+     "line": 242,
+     "words": "coUegio S, MichaeUi, anno 1S64"
     }
    ]
   },
@@ -85,7 +89,7 @@
   {
    "id": "c5",
    "field": "place",
-   "statement": "Susza writes of Smotrytsky's writings that are \"here\" in Rome, in the Barberini library and the papal library at Castel Sant'Angelo.",
+   "statement": "Susza speaks of Smotrytsky's writings held \"here\" in Rome, in the Barberini library and the papal library at Castel Sant'Angelo, so he seems to have written the preface there.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -216,7 +220,7 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The life is in Latin. It prints Duke Alexander Zaslavsky's letter to Smotrytsky, sent in Polish and Latin, in Latin.",
+   "statement": "The life is in Latin. It prints Duke Alexander Zaslavsky's letter to Smotrytsky, which Susza says was composed in both Polish and Latin, in Latin only.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -276,6 +280,27 @@
      "words": "Header prepended; the OCR text follows unchanged"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Susza says neither inquiry into Archbishop Josaphat's killing showed that Smotrytsky wanted his blood. He holds that Smotrytsky's heated writing stirred the crowd, which did what he had neither ordered nor planned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 846,
+     "words": "neutro testium examine, de mandato"
+    },
+    {
+     "line": 850,
+     "words": "sanguinem tanti sitiret"
+    },
+    {
+     "line": 864,
+     "words": "neque imperata ab eo, neque cogitata"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -321,7 +346,8 @@
    "speaker": "Susza",
    "questions": [],
    "establishes": "After Archbishop Josaphat was killed, Smotrytsky fled toward Kyiv. Susza says he struggled with doubts, blamed himself for the blood, and planned a journey east.",
-   "limit": "Susza tells the inner struggle as a conversion story, comparing it with Saul on the road."
+   "limit": "Susza tells the inner struggle as a conversion story, comparing it with Saul on the road.",
+   "read_with": "Part I, ch. 3 (lines 841-866), where Susza weighs Smotrytsky's share in the killing"
   },
   {
    "id": "p3",
@@ -373,7 +399,7 @@
    "questions": [
     "C7.S5"
    ],
-   "establishes": "Susza describes plain dress, long prayer in church, severe fasting, care for the monastery's dependants and library, and unbroken work during illness.",
+   "establishes": "Susza describes plain dress, long prayer in church, severe fasting, a hair shirt and scourge, care for the monastery's dependants and library, and unbroken work during illness.",
    "limit": "A portrait meant to show holiness, built on friends' accounts; it is one man's practice, not a rule for his church."
   },
   {
@@ -392,7 +418,7 @@
    "questions": [
     "C13.S3"
    ],
-   "establishes": "Susza relates that the dead hand gripped the pope's brief, refused a Constantinople patriarch's letter and released the brief only to Rutsky; some Orthodox suspected the papers were stitched or glued on.",
+   "establishes": "Susza relates that the dead hand gripped the pope's brief, refused a Constantinople patriarch's letter and first released the brief to Rutsky, later to anyone. Some Orthodox suspected the papers were stitched or glued on.",
    "limit": "A miracle story told to prove Rome's authority. Witnesses named are monastery people and soldiers; it is not independent evidence."
   },
   {
@@ -411,7 +437,7 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "He argues the obstinate must be compelled, and asks that Catholic patrons who shelter Orthodox clergy be refused absolution and communion, and be required as penance to expel Orthodox bishops.",
+   "establishes": "He argues the obstinate must be compelled. Catholic patrons sheltering Orthodox clergy should be refused absolution and communion, and made to expel Orthodox bishops. Orthodox pupils of the Jesuits should keep their own rite.",
    "limit": "One convert's proposal to the pope, printed by Martinov, not Susza. It shows what was urged, not what was done."
   }
  ]

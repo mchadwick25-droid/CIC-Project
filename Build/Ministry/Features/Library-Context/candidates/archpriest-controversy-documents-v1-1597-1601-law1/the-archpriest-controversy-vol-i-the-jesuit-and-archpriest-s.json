@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "archpriest-controversy-documents-v1-1597-1601-law1/the-archpriest-controversy-vol-i-the-jesuit-and-archpriest-s",
+ "file": "archpriest-controversy_documents-v1-1597-1601_law1896.txt",
+ "title": "The Archpriest Controversy, volume 1: the Jesuit and Archpriest letters and orders",
+ "row_ids": [
+  "archpriest-controversy_documents-v1-1597-1601_law1896--the-archpriest-controversy-vol-i-the-jesuit-and-archpriest-side-garnet"
+ ],
+ "work_lines": [
+  1760,
+  9628
+ ],
+ "in_brief": "Letters and orders from the Jesuit and Archpriest side of a quarrel among English Catholic clergy, 1598 to 1601. Garnet, Parsons, Blackwell and Holtby defend the new archpriest and treat resistance as disobedience. The pope later ruled it was not schism.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This side of the volume includes pieces by the Jesuits Henry Garnet, Robert Parsons and Richard Holtby, and by George Blackwell, the archpriest set over the English secular clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1760,
+     "words": "6. Copy of circular Letter from Father Henry Garnet"
+    },
+    {
+     "line": 1917,
+     "words": "8. Copy of Letter from Parsons to Garnet"
+    },
+    {
+     "line": 8408,
+     "words": "Georgius Blackwellus"
+    },
+    {
+     "line": 8529,
+     "words": "11. Letter to a Lady, from Father Richard Holtby"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The pieces run from Garnet's circular of 1 March 1598 to Holtby's letter of 30 June 1601.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1763,
+     "words": "March 1. 1598."
+    },
+    {
+     "line": 8532,
+     "words": "June 30, 1601"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Readers differ by piece: Garnet's circular goes to priests throughout England, Blackwell writes to particular priests and assistants, and Holtby writes to a laywoman.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1765,
+     "words": "Reuerendis Dominis Presbyteris Vniversis per Angliam"
+    },
+    {
+     "line": 4057,
+     "words": "4. Copy of Letter from Blackwell"
+    },
+    {
+     "line": 8534,
+     "words": "Good Madam, though of late I haue"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editor says Parsons in 1598 suggested and obtained Blackwell's appointment as archpriest, told in grave cases to follow the Jesuit superior's advice. Some secular priests resisted it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 526,
+     "words": "suggested and"
+    },
+    {
+     "line": 531,
+     "words": "cases of gravity to follow the advice"
+    },
+    {
+     "line": 530,
+     "words": "was to be provided with twelve assistants"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Garnet's circular answers a memorial against the Jesuits sent to the pope in 1597, denying its charges and asking priests to testify for the Society.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1794,
+     "words": "mense Septembri, superioris anni"
+    },
+    {
+     "line": 1760,
+     "words": "in reply to"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "These are working documents of a quarrel: a Latin circular, letters in Latin and English, an order to examine a priest, his suspension, and a list of priestly faculties.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1760,
+     "words": "6. Copy of circular Letter"
+    },
+    {
+     "line": 8378,
+     "words": "Order for the Examination of William"
+    },
+    {
+     "line": 7467,
+     "words": "11. Faculties for the Clergy communicated"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The pieces are in Latin or in English with the writers' own abbreviations and spellings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4060,
+     "words": "Qui plurimos aetate, eruditione, et dignitate"
+    },
+    {
+     "line": 1921,
+     "words": "My very loving and deare brother"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "They give the Jesuits' and archpriest's side: resistance to Blackwell is disobedience or worse. The same volume holds the opposing priests' replies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4359,
+     "words": "Some have refused to acknowledge"
+    },
+    {
+     "line": 4237,
+     "words": "6. Draft of Letter from Bluet to Blackwell"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Thomas Graves Law edited the volume in 1896 for the Camden Society from papers in the Inner Temple's Petyt manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "Edited  from  the  Petyt  MS8.  of  the  Inner  Temple"
+    },
+    {
+     "line": 19,
+     "words": "THOMAS   GRAVES  LAW"
+    },
+    {
+     "line": 27,
+     "words": "PRINTED  FOR  THE  CAMDEN  SOCIETY"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Law says the originals are often hasty copies full of clerical errors, some left uncorrected. He thinks it not improbable that most were first gathered for Bishop Bancroft of London.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 982,
+     "words": "The original papers, often hastily written copies"
+    },
+    {
+     "line": 937,
+     "words": "It is not improbable that the bulk"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "An endorsement suggests Parsons's letter went to Blackwell. Law concludes it was written to Garnet, from a note by the opposing priest Mush and internal evidence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1932,
+     "words": "Parsons to Blackwell"
+    },
+    {
+     "line": 1933,
+     "words": "draft reply in his own"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Law reports that in April 1602 the pope's decision held that the resisting priests had not been guilty of schism or disobedience, charges these writers made.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 783,
+     "words": "on April 4 made known the decision"
+    },
+    {
+     "line": 785,
+     "words": "appellants had not been guilty of schism"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text is a scan of old spelling and abbreviated Latin, with damaged words; check the page images before quoting exactly.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1765,
+     "words": "Reuerendis Dominis Presbyteris"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Garnet denies the memorial and asks for testimony",
+   "ref": "I, no. 6",
+   "lines": [
+    1760,
+    1875
+   ],
+   "anchor": {
+    "line": 1765,
+    "words": "Reuerendis Dominis Presbyteris Vniversis"
+   },
+   "speaker": "Henry Garnet, Jesuit superior",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Garnet says no priest can justly complain of injury from Jesuits, calls the memorial's charges false, and asks priests to certify their view to the cardinal protector, without pressure.",
+   "limit": "The accused party's own defence, in Latin; the memorial it answers is printed earlier only in abstract."
+  },
+  {
+   "id": "p2",
+   "label": "Parsons compares the new superior with the first deacons",
+   "ref": "I, no. 8 (Parsons to Garnet, Naples, July 1598)",
+   "lines": [
+    1917,
+    1999
+   ],
+   "anchor": {
+    "line": 1962,
+    "words": "order and subordinacion of"
+   },
+   "speaker": "Robert Parsons",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Parsons argues growing numbers needed ordered superiors, as with the deacons in Acts, and that the pope's new order, declaring Jesuits never sought rule over priests, must be obeyed.",
+   "limit": "Parsons' claim about Jesuit intentions, disputed by the priests; it is not neutral evidence of the appointment's motive.",
+   "read_with": "The editor's introduction on the appointment, around lines 515-560."
+  },
+  {
+   "id": "p3",
+   "label": "Blackwell rebukes two senior priests and demands submission",
+   "ref": "II, no. 4 (22 August 1598)",
+   "lines": [
+    4057,
+    4135
+   ],
+   "anchor": {
+    "line": 4060,
+    "words": "Qui plurimos aetate, eruditione"
+   },
+   "speaker": "George Blackwell, archpriest",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "In Latin Blackwell admonishes Bagshaw and Bluet for speech against his authority, urges them to drop a planned association and to support his office.",
+   "limit": "One side of an exchange; their draft reply follows and denies or turns back his charges."
+  },
+  {
+   "id": "p4",
+   "label": "Garnet tells Clark that refusal cuts off from the head",
+   "ref": "II, no. 7 (11 November 1598)",
+   "lines": [
+    4319,
+    4457
+   ],
+   "anchor": {
+    "line": 4359,
+    "words": "Some have refused to acknowledge"
+   },
+   "speaker": "Henry Garnet",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "Garnet lists the objections he hears, that the office is a Jesuit device, and argues that whoever opposes the archpriest must oppose the Society too.",
+   "limit": "Garnet's view in a personal letter; the objections are reported by him in order to be answered."
+  },
+  {
+   "id": "p5",
+   "label": "Blackwell threatens Colleton with correction",
+   "ref": "II, no. 10 (March 1599)",
+   "lines": [
+    4608,
+    4704
+   ],
+   "anchor": {
+    "line": 4614,
+    "words": "I admonishe yow to reflect"
+   },
+   "speaker": "George Blackwell",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Blackwell charges schism, delays punishment, holds that a bishop's commission can be given by word of mouth, and refuses the oath demanded about it.",
+   "limit": "Heated polemic from the party whose authority was disputed. The endorsement names another addressee than the editor does."
+  },
+  {
+   "id": "p6",
+   "label": "Faculties Blackwell passes to priests who submit",
+   "ref": "III, no. 11 (February 1599)",
+   "lines": [
+    7467,
+    7557
+   ],
+   "anchor": {
+    "line": 7505,
+    "words": "Facultas absolvendi"
+   },
+   "speaker": "Blackwell; faculties issued under Cardinal Cajetan",
+   "questions": [],
+   "establishes": "The powers listed include absolving reserved cases, dispensing some marriages, commuting simple vows, blessing Mass items, permitting controversy books and replacing the breviary in danger.",
+   "limit": "A formal list of permissions, not evidence of how they were used. Only the first item names England, Scotland and Ireland."
+  },
+  {
+   "id": "p7",
+   "label": "A priest examined in prison and suspended",
+   "ref": "IV, no. 9",
+   "lines": [
+    8378,
+    8455
+   ],
+   "anchor": {
+    "line": 8378,
+    "words": "Order for the Examination of William"
+   },
+   "speaker": "George Blackwell",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Blackwell orders two men to examine William Clark in the Clink about signing the appeal letter, then suspends him for refusing a direct answer.",
+   "limit": "Blackwell's own orders; Clark's side appears in other letters in the volume."
+  },
+  {
+   "id": "p8",
+   "label": "Holtby argues that resisting Blackwell was grave sin",
+   "ref": "IV, no. 11 (June 1601)",
+   "lines": [
+    8529,
+    8872
+   ],
+   "anchor": {
+    "line": 8534,
+    "words": "Good Madam, though of late"
+   },
+   "speaker": "Richard Holtby, writing as Duckett",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Holtby tells a lady the archpriest was lawful from the start, cites Scripture on obeying superiors, and says the resistance tended to schism.",
+   "limit": "A Jesuit's argument to win a laywoman; he does not insist on the word schism in its strictest sense. Law reports the pope later cleared the priests."
+  }
+ ]
+}

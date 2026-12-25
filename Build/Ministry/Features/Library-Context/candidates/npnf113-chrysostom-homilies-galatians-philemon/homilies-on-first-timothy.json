@@ -177,7 +177,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "This is the Oxford translation, edited by Schaff. James Tweed is credited with translation and notes, chiefly from the New Paris Greek text, compared with Savile's.",
+   "statement": "This is the Oxford translation, edited by Schaff. James Tweed is credited with translation and notes; the new Paris Greek text was chiefly used, compared with Savile's.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -239,8 +239,7 @@
    "speaker": "Chrysostom, expounding",
    "questions": [
     "C9.S3",
-    "C7.S3",
-    "C9.S4"
+    "C7.S3"
    ],
    "establishes": "He says the church prays every evening and morning for the world and its rulers, that prayer removes hatred, and that soldiers' safety in war protects Christians.",
    "limit": "One preacher's account of his church's prayers and his reasons for them. His remark about persecutors looks back to earlier times."
@@ -342,8 +341,8 @@
     "C10.S1",
     "C10.S3"
    ],
-   "establishes": "He argues that great riches go back to injustice, that God left the earth common to all, and that wealth is good only when given away.",
-   "limit": "A sermon argument that he says he will not press too closely; he allows that an heir may hold justly gained riches without guilt."
+   "establishes": "He argues that great riches go back to injustice, that God left the earth free to all, and that a rich person is good only in giving wealth away.",
+   "limit": "A sermon argument he says he will not press too closely; he allows that an heir is not to blame for a father's plunder."
   },
   {
    "id": "p7",
@@ -383,7 +382,7 @@
     "C8.S3"
    ],
    "establishes": "He holds up slaves' endurance as a model for serving God, admits owners' violence and scant food, and says slaves are free by nature and slavery comes from circumstances.",
-   "limit": "He also says he does not mean to make servants slack, and asks no one here to free them. It is the owners' side addressed."
+   "limit": "He speaks to owners about slaves, not to slaves. He says he does not mean to make servants remiss, and his aim is to shame free hearers into serving God."
   }
  ]
 }

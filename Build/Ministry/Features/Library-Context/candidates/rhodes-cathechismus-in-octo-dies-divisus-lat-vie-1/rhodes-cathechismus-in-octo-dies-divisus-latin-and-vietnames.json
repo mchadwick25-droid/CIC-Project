@@ -1,0 +1,438 @@
+{
+ "schema_version": 1,
+ "work_key": "rhodes-cathechismus-in-octo-dies-divisus-lat-vie-1/rhodes-cathechismus-in-octo-dies-divisus-latin-and-vietnames",
+ "file": "rhodes_cathechismus-in-octo-dies-divisus-lat-vie_1651.txt",
+ "title": "Alexandre de Rhodes, Catechism in Eight Days, Latin and Vietnamese (Rome, 1651)",
+ "row_ids": [
+  "rhodes_cathechismus-in-octo-dies-divisus-lat-vie_1651--rhodes-cathechismus-in-octo-dies-divisus"
+ ],
+ "work_lines": [
+  17,
+  25908
+ ],
+ "in_brief": "A Jesuit missionary's catechism for people preparing for baptism, printed at Rome in Latin beside Vietnamese. It teaches Catholic belief over eight days and argues sharply against Buddhist, Confucian and ancestral practice. This scan's Latin is readable; its Vietnamese is not.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The printed licence says Alexandre de Rhodes, a Jesuit priest, wrote this catechism in Latin and Tunchinese, and that some Jesuit theologians examined it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "C Vm C athee hi fmum Latinum , Tunchinenfem"
+    },
+    {
+     "line": 85,
+     "words": "a P. Alexandro de Rhode s noSlra Societatis"
+    },
+    {
+     "line": 86,
+     "words": "aliquot noSJri T heologi recognouerint"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "It was printed in Rome by the press of the Sacred Congregation de Propaganda Fide.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "ROM JE , Typis Sac rat Congregationis de Propaganda Fido"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The licence printed at the front is dated at Rome, 8 July 1651. It dates the permission to print, not the composition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "manu noHra fubfcriptas y"
+    },
+    {
+     "line": 90,
+     "words": "damus Roma 8 Julij 1 6 j i."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A catechism divided into eight days, for people who wish to receive baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "qui volunt fufcipere"
+    },
+    {
+     "line": 121,
+     "words": "Dies Prinus."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Latin and Vietnamese are given side by side. In this scan the Latin can be read, but the Vietnamese is badly garbled and has lost its tone marks.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "C Vm C athee hi fmum Latinum , Tunchinenfem"
+    },
+    {
+     "line": 145,
+     "words": "Phcp giing tam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The teaching of the fifth day is reserved for hearers who have already left idols and other sects and are preparing for baptism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11201,
+     "words": "V J J unt committes"
+    },
+    {
+     "line": 11205,
+     "words": "iam idola , & inanes fe~"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author says experience in non-Christian lands taught him that people seeking baptism promise much beforehand, but do not carry it out unless it is done before baptism, especially about concubines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25864,
+     "words": "enim me docuit in illts"
+    },
+    {
+     "line": 25871,
+     "words": "f prafertim quod ad"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is a Catholic missionary's teaching. It attacks Vietnamese offerings to dead parents as false and sinful, and calls them an insult to the parents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10397,
+     "words": "bus didieiflis , ‘ atque ideo"
+    },
+    {
+     "line": 10481,
+     "words": "tlor ibus , * quia funt vera s"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "It argues from local and Chinese material, quoting an Annamite proverb and referring to the books of Confucius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 586,
+     "words": "prouerbium : > firmis furti- r"
+    },
+    {
+     "line": 672,
+     "words": "libris Confusi/ , fupremi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Its accounts of the Buddha, Confucius and local rites are an opponent's polemic. Do not use them as evidence of how followers understood their own traditions.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9158,
+     "words": "fi quos etiam docuit fdbu"
+    },
+    {
+     "line": 9326,
+     "words": "alteram vero interiorem"
+    },
+    {
+     "line": 9767,
+     "words": "trits peruerfus & malus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "In the scan, small reference letters and damaged Vietnamese are mixed into the Latin, so quotations need checking against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "querendus ejl igitur d"
+    },
+    {
+     "line": 148,
+     "words": "Ngay thu' nhft."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The title page calls de Rhodes a member of the Society of Jesus and apostolic missionary of the Sacred Congregation de Propaganda Fide.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "Ab Alexandro de Rhodes e Societate"
+    },
+    {
+     "line": 39,
+     "words": "eiufdemque Sacra: Congregationis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "In his travel account Rhodes says experience in Tonkin showed the value of teaching step by step, starting from the soul's immortality. He says he explained this method at length in his eight-day Catechism.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "rhodes_divers-voyages-de-la-chine-et-autres-royaumes-de-l-orient-fra_1682.txt",
+     "line": 4030,
+     "words": "La méthode que"
+    },
+    {
+     "file": "rhodes_divers-voyages-de-la-chine-et-autres-royaumes-de-l-orient-fra_1682.txt",
+     "line": 4036,
+     "words": "relesPayens eft fortvtile"
+    },
+    {
+     "file": "rhodes_divers-voyages-de-la-chine-et-autres-royaumes-de-l-orient-fra_1682.txt",
+     "line": 4037,
+     "words": "dans mon Catechifme queie diuife"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This scan gives printed pages 94 to 107, in Day 4, twice. The same Latin, including the account of the Buddha, therefore appears in two places with different scanning errors.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7096,
+     "words": "Dies quartus"
+    },
+    {
+     "line": 8254,
+     "words": "94 Dies quarius"
+    },
+    {
+     "line": 8000,
+     "words": "Trjbus itaque millibus"
+    },
+    {
+     "line": 9069,
+     "words": "Trjbus itaque millibus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages, licence and opening, lines 17-200, for where the catechism was composed"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "title pages and licence, lines 17-120, for who prepared or checked the Vietnamese column"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The opening: how to live for ever",
+   "ref": "Day 1, opening",
+   "lines": [
+    121,
+    345
+   ],
+   "anchor": {
+    "line": 133,
+    "words": "querendus ejl igitur d"
+   },
+   "speaker": "Rhodes, as catechist",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "He begins with the shortness of life. God's law is to be learned not to grow rich in this world but to live for ever, since nothing can be carried out of it.",
+   "limit": "The opening of a missionary's lesson; it frames what follows and shows his method, not how hearers answered."
+  },
+  {
+   "id": "p2",
+   "label": "The reasons for refusing religious honour to Confucius",
+   "ref": "Day 4",
+   "lines": [
+    9733,
+    9893
+   ],
+   "anchor": {
+    "line": 9878,
+    "words": "tamen vix iliuenfitur qui:"
+   },
+   "speaker": "Rhodes, instructing people preparing for baptism",
+   "questions": [
+    "C11.S8"
+   ],
+   "establishes": "Rhodes allows at most the civil honour given to living teachers, and only with an open declaration that it is not worship. Since few dare declare that, he urges leaving it out altogether.",
+   "limit": "One Jesuit's teaching in his catechism. It judges Confucius and those who honour him from outside."
+  },
+  {
+   "id": "p3",
+   "label": "Against offerings and feasts for dead parents",
+   "ref": "Day 4",
+   "lines": [
+    10060,
+    10533
+   ],
+   "anchor": {
+    "line": 10240,
+    "words": "namiU grauiter errant, cui"
+   },
+   "speaker": "Rhodes, arguing with Vietnamese custom",
+   "questions": [
+    "C3.S5",
+    "C12.S5"
+   ],
+   "establishes": "He argues that care for dead parents shows souls survive, but rejects feeding them and burning paper goods. Children who practise what their parents taught them, he says, increase the parents' torments.",
+   "limit": "A hostile description of the rites; it shows what he forbade and how he argued, not what families meant by them."
+  },
+  {
+   "id": "p4",
+   "label": "Rhodes's account of the Buddha and his teaching",
+   "ref": "Day 4",
+   "lines": [
+    9056,
+    9337
+   ],
+   "anchor": {
+    "line": 9259,
+    "words": "Vnde fit zit idolorum"
+   },
+   "speaker": "Rhodes, telling a polemical history",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He presents the founder as an Indian king's clever, proud son, taught by demons, who gave the public idol worship and a few followers an inner teaching of atheism.",
+   "limit": "Polemic told as history; useful for what missionaries told hearers about Buddhism, not for Buddhist history. An earlier copy of most of it stands at lines 7990-8202."
+  },
+  {
+   "id": "p5",
+   "label": "One man and one woman from creation",
+   "ref": "Day 3",
+   "lines": [
+    5745,
+    5847
+   ],
+   "anchor": {
+    "line": 5771,
+    "words": "terta Deus non duas aut"
+   },
+   "speaker": "Rhodes, teaching from Genesis",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Woman was made as companion, not servant, yet under man as head; God gave one wife, and each has a claim on the other.",
+   "limit": "A missionary's reading of creation for converts; it states a rule and does not show how households lived."
+  },
+  {
+   "id": "p6",
+   "label": "The Trinity explained, with Augustine at the shore",
+   "ref": "Day 5",
+   "lines": [
+    11457,
+    11930
+   ],
+   "anchor": {
+    "line": 11461,
+    "words": "uis Deus fit vnus in"
+   },
+   "speaker": "Rhodes, as catechist",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "God is one in essence and three persons; he uses a mirror image and the tale of the child emptying the sea to show the mystery exceeds reason.",
+   "limit": "A catechism's summary for people preparing for baptism. The Augustine story is retold as an illustration, not as history to rely on."
+  },
+  {
+   "id": "p7",
+   "label": "Obeying rulers, but God first",
+   "ref": "Day 8, fourth commandment",
+   "lines": [
+    23833,
+    24063
+   ],
+   "anchor": {
+    "line": 23924,
+    "words": "obediendum enim magis ejl"
+   },
+   "speaker": "Rhodes, expounding the commandments",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Kings, princes, teachers and elders are to be obeyed and rebellion is grave, but not against God's commands; masters must also care for their people.",
+   "limit": "General moral teaching in a missionary's catechism. It states what he taught, not how converts acted toward their rulers."
+  },
+  {
+   "id": "p8",
+   "label": "What must be settled before baptism",
+   "ref": "Day 8, end",
+   "lines": [
+    25774,
+    25875
+   ],
+   "anchor": {
+    "line": 25864,
+    "words": "enim me docuit in illts"
+   },
+   "speaker": "Rhodes, addressing those who baptise",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Candidates must have put idolatry out of heart and house and hold no grudge; marriage and debts are to be set right before baptism, not after.",
+   "limit": "His pastoral rule from his own experience; the scan is rough, so the exact list of cases needs checking against page images."
+  }
+ ]
+}

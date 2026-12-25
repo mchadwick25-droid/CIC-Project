@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "barratt-in-the-days-of-the-latter-rain-1909/barratt-in-the-days-of-the-latter-rain",
+ "file": "barratt_in-the-days-of-the-latter-rain_1909.txt",
+ "title": "Barratt, In the Days of the Latter Rain",
+ "row_ids": [
+  "barratt_in-the-days-of-the-latter-rain_1909--barratt-in-the-days-of-the-latter-rain"
+ ],
+ "work_lines": [
+  37,
+  9074
+ ],
+ "in_brief": "In this book, printed in London in 1909, T. B. Barratt, who had led a Methodist city mission in Christiania, gathers pamphlets in support of the Pentecostal revival. He tells how he met it in New York in 1906, answers criticisms, and speaks to ministers, children and seekers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is by T. B. Barratt, who signs the preface. A short introduction is signed by Cecil Polhill.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 238,
+     "words": "T. B. BARRATT."
+    },
+    {
+     "line": 181,
+     "words": "CECIL POLHILL."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page gives 1909. One chapter, a lecture, says Barratt has been engaged in the Pentecostal work for two years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1909 (title page)"
+    },
+    {
+     "line": 5748,
+     "words": "that has now for two years claimed my FULL sympathy and"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The preface calls the chapters pamphlets, written mostly on journeys in India and England, with no inner connection beyond a common aim.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "It is with much prayer we again"
+    },
+    {
+     "line": 207,
+     "words": "They have been written mostly during travel in"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Barratt says he tries to meet current criticisms and, being questioned about his faith, to state it clearly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 230,
+     "words": "will not do so, but being questioned as to our /fazth,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Chapters address different readers, among them ministers and Christian workers, children, and people seeking the baptism of the Holy Ghost.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 686,
+     "words": "A Friendly Talk"
+    },
+    {
+     "line": 7203,
+     "words": "SUFFER THE LITTLE CHILDREN TO COME UNTO ME."
+    },
+    {
+     "line": 7548,
+     "words": "To Seekers after"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Barratt writes as an advocate of the Pentecostal revival, while saying some things that arose in connection with it have not had his sympathy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5650,
+     "words": "Claiming, as I do, to be in favour of this Revival as such,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "He says he first heard of the revival in New York late in 1906, read its account in the paper The Apostolic Faith, and wrote to Los Angeles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5665,
+     "words": "The first time I heard anything about this Revival was in"
+    },
+    {
+     "line": 5695,
+     "words": "A copy of the paper"
+    },
+    {
+     "line": 5700,
+     "words": "I wrote to them and received an answer"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He says he resigned from the Methodist city mission in Christiania and later left the Annual Conference. He stayed a church member, but his elder's certificate was recalled as he worked outside denominations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5670,
+     "words": "Christiania, Norway. A new hall was to be erected there if"
+    },
+    {
+     "line": 5731,
+     "words": "might choose for me. I accordingly immediately resigned"
+    },
+    {
+     "line": 5735,
+     "words": "Annual Conference of the M. E. Church in Norway"
+    },
+    {
+     "line": 5742,
+     "words": "willing, officially, to have anything to do with the Revival."
+    },
+    {
+     "line": 5744,
+     "words": "tional lines, my Certificate has been recalled"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "On the gift of tongues the book quotes other writers, including a Mr. Arthur, whose book Barratt has in an American edition of 1856.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1877,
+     "words": "was one of HEARING rather than speaking, Mr. Arthur says:"
+    },
+    {
+     "line": 1781,
+     "words": "that we have before us was issued in America in 1856."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The held book is in English and was printed in London.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "SIMPKIN, MARSHALL, HAMILTON, KENT"
+    },
+    {
+     "line": 197,
+     "words": "It is with much prayer we again"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is uncorrected machine reading of a scan of the 1909 printing, rated fair to poor, with many garbled words. Check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "OCR quality: fair to poor"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Numbers and wonders are reported from the movement's side. The figure of some fifty thousand baptized is introduced with 'It is said'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5768,
+     "words": "It is said that some fifty thousand people have within two"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Barratt says friends of the revival differ on whether tongues must accompany Spirit baptism; he says the greater number accept them as a sign.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5830,
+     "words": "expected. Some hold that there has been no Baptism of"
+    },
+    {
+     "line": 5833,
+     "words": "The GREATER NUMBER accept them as a sign or evidence of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The preface says the pamphlets are being sent out again: only a few of them appear in print here for the first time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "send these pamphlets forth to the world: only"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Barratt supports visions but says that, so far, he has had none himself, and that he has corrected people who claimed to know the time of Christ's coming.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3858,
+     "words": "them, Personally I have, so far, not had any visions."
+    },
+    {
+     "line": 3944,
+     "words": "statement as to the time of our Lord"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and preface, lines 37-240: printing in London and writing mostly in India and England are stated, but no single place of composition for the book"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Barratt's own account of 1906 and after",
+   "ref": "The Truth about the Pentecostal Revival, 'Personal experience'",
+   "lines": [
+    5659,
+    5750
+   ],
+   "anchor": {
+    "line": 5708,
+    "words": "to say that on the 7th of October, when ali alone in my little"
+   },
+   "speaker": "T. B. Barratt",
+   "questions": [
+    "C2.S4",
+    "C2.S6"
+   ],
+   "establishes": "Barratt's narrative of his New York experience, his receiving tongues five weeks after Spirit baptism, and his return to Norway.",
+   "limit": "His own retrospective account, given in a lecture defending the revival."
+  },
+  {
+   "id": "p2",
+   "label": "A statement of shared beliefs",
+   "ref": "A Spiritual Union",
+   "lines": [
+    8897,
+    9074
+   ],
+   "anchor": {
+    "line": 8917,
+    "words": "WE BELIEVE, that the Bible is the Word of God, that"
+   },
+   "speaker": "T. B. Barratt, speaking for 'we'",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Tenets on scripture, the Trinity, heart-cleansing, Spirit baptism and tongues, restored gifts, denominations, social reform and the Second Coming.",
+   "limit": "A formulation in broad lines inside Barratt's book; the passage does not show who else adopted it."
+  },
+  {
+   "id": "p3",
+   "label": "Tongues as a sign of Spirit baptism",
+   "ref": "The Truth about the Pentecostal Revival, 'The Speaking in Tongues as a Sign'",
+   "lines": [
+    6018,
+    6056
+   ],
+   "anchor": {
+    "line": 6023,
+    "words": "evidences of the indwelling Spirit, I am perfectly convinced"
+   },
+   "speaker": "T. B. Barratt",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Barratt holds that the apostles took tongues as a sure sign, yet thinks people may receive mighty baptisms without it.",
+   "limit": "One leader's position in 1909; he reports that friends of the revival differ."
+  },
+  {
+   "id": "p4",
+   "label": "Answering the charge that the movement is of the devil",
+   "ref": "Pentecost with Tongues from Heaven, not from Below",
+   "lines": [
+    3557,
+    3736
+   ],
+   "anchor": {
+    "line": 3642,
+    "words": "It is a fact that people are getting better through this"
+   },
+   "speaker": "T. B. Barratt",
+   "questions": [
+    "C2.S4",
+    "C13.S3"
+   ],
+   "establishes": "His test by changed lives, among them restitution and ended feuds, and his appeal to Luke 11 against satanic origin.",
+   "limit": "A defender's argument; the changed lives are asserted, not documented case by case."
+  },
+  {
+   "id": "p5",
+   "label": "Reports of speech in unlearned languages",
+   "ref": "The Truth about the Pentecostal Revival, 'instances of the speaking in known Tongues'",
+   "lines": [
+    6724,
+    6945
+   ],
+   "anchor": {
+    "line": 6727,
+    "words": "I could relate mumerous cases. Take that in India,"
+   },
+   "speaker": "T. B. Barratt, relaying others' reports",
+   "questions": [
+    "C2.S4",
+    "C13.S3"
+   ],
+   "establishes": "The kinds of cases the movement offered as proof, from India, Scandinavia, Wales and America, and his remark that tongues do not replace language study.",
+   "limit": "Largely second-hand reports chosen by a supporter; nothing here tests them independently."
+  },
+  {
+   "id": "p6",
+   "label": "Visions, prostrations and the last days",
+   "ref": "The Pentecostal Visions of To-day",
+   "lines": [
+    3739,
+    4068
+   ],
+   "anchor": {
+    "line": 3802,
+    "words": "prophecy applies to our time. Surely this is clear. Then"
+   },
+   "speaker": "T. B. Barratt",
+   "questions": [
+    "C2.S4",
+    "C3.S8"
+   ],
+   "establishes": "He defends visions and prostrations from the Bible, argues these are the last days, tests visions by scripture and results, and rejects claims to know the time of Christ's coming.",
+   "limit": "One leader's reply to a letter of warning, given from his side only."
+  },
+  {
+   "id": "p7",
+   "label": "Two girls in Sunderland",
+   "ref": "The Baptism in the Holy Ghost for Children",
+   "lines": [
+    7435,
+    7543
+   ],
+   "anchor": {
+    "line": 7435,
+    "words": "I was present when the two girls, who were"
+   },
+   "speaker": "T. B. Barratt",
+   "questions": [
+    "C2.S4",
+    "C8.S7"
+   ],
+   "establishes": "His eyewitness account of Janie and May Boddy speaking in tongues at Sunderland vicarage, and his invitation to children to seek the same.",
+   "limit": "Told to encourage children; the claim that they were first in England is his."
+  },
+  {
+   "id": "p8",
+   "label": "What a seeker must do first",
+   "ref": "To Seekers after 'The Promise of the Father'",
+   "lines": [
+    7548,
+    7708
+   ],
+   "anchor": {
+    "line": 7565,
+    "words": "Then let me ask you,"
+   },
+   "speaker": "T. B. Barratt",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Barratt requires new birth before Spirit baptism: give up sin, make restitution without counting it merit, and claim salvation by faith.",
+   "limit": "One revival preacher's counsel to seekers."
+  }
+ ]
+}

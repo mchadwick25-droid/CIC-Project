@@ -10,12 +10,12 @@
   50,
   1835
  ],
- "in_brief": "A short English booklet printed at Trevecka in 1774: Howell Harris's farewell appeal and prayer, extracts from his journal, and some recorded last words. A friend's preface praises him. It shows a dying revival preacher's warnings and hope, in his own voice for most of it.",
+ "in_brief": "A short English booklet printed at Trevecka in 1774: Howell Harris's farewell appeal and prayer, extracts from his journal, and some recorded last words. A friend's preface praises him. It shows a dying man's warnings and longings, mostly in his own words.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The title page names Howell Harris, late of Trevecka in Wales, and says these pieces were found among his papers.",
+   "statement": "The title page names Howell Harris, late of Trevecka in Wales, and says the message was found among some of his papers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -82,7 +82,7 @@
   {
    "id": "c4",
    "field": "transmission",
-   "statement": "A note says the reflections are unconnected pieces from different places in Harris's journal, and the last words were taken from his mouth, printed unaltered.",
+   "statement": "A note says the reflections are unconnected pieces from Harris's journal, and the last words came from his own mouth, all printed unaltered. The closing lines add that many more sayings were not written down.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -93,23 +93,27 @@
     {
      "line": 1084,
      "words": "lafi words hefpake were taken from his own mouth"
+    },
+    {
+     "line": 1827,
+     "words": "Many more precious fayings"
     }
    ]
   },
   {
    "id": "c5",
-   "field": "transmission",
-   "statement": "Whoever recorded the last words says many more were spoken just before he died and were not written down.",
+   "field": "occasion",
+   "statement": "The advertisement offers the piece as a specimen of other writings by Harris, which may follow if it is well received. It says his message met enmity in his lifetime.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1827,
-     "words": "Many more precious fayings"
+     "line": 119,
+     "words": "tended as a fpecimen of fome other pieces"
     },
     {
-     "line": 1828,
-     "words": "departed, which were not taken"
+     "line": 123,
+     "words": "hope that, that emnity has in fome"
     }
    ]
   },
@@ -293,6 +297,23 @@
      "words": "nothing else altered, no OCR error corrected"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The preface says Harris travelled over a hundred miles a week for many years, preaching or speaking more than twice a day. The writer grants this may seem incredible; it is a friend's praise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "during many years together, above an hundred miles a week"
+    },
+    {
+     "line": 201,
+     "words": "This may feem incredible"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -316,7 +337,7 @@
    "ref": "opening of the Dying Testimony",
    "lines": [
     421,
-    545
+    550
    ],
    "anchor": {
     "line": 445,
@@ -333,7 +354,7 @@
    "ref": "Dying Testimony",
    "lines": [
     563,
-    648
+    641
    ],
    "anchor": {
     "line": 580,
@@ -352,7 +373,7 @@
    "label": "Warning of judgment and the narrow way",
    "ref": "Dying Testimony",
    "lines": [
-    633,
+    635,
     705
    ],
    "anchor": {
@@ -361,10 +382,11 @@
    },
    "speaker": "Howell Harris",
    "questions": [
-    "C3.S1"
+    "C3.S1",
+    "C3.S2"
    ],
-   "establishes": "He refuses to soften the threat of damnation, pictures the last day with fire and opened graves, and says faith is very hard for an unbelieving heart.",
-   "limit": "Shows how one preacher pressed judgment on readers at his death; it says nothing about how long punishment lasts."
+   "establishes": "He refuses to soften the threat of damnation, pictures the last day with fire and opened graves, and says people must have the Saviour or be with damned spirits forever.",
+   "limit": "One preacher pressing judgment on readers at his death. \"Forever\" comes in a passing warning, not in an argument about how long punishment lasts."
   },
   {
    "id": "p4",
@@ -372,7 +394,7 @@
    "ref": "farewell to fellow travellers",
    "lines": [
     816,
-    912
+    911
    ],
    "anchor": {
     "line": 816,
@@ -383,8 +405,8 @@
     "C6.S4",
     "C3.S6"
    ],
-   "establishes": "All the redeemed, of every denomination, share one life, bread and faith with him. He expects to meet again those who now misjudge him, and watches for Christ's return.",
-   "limit": "Harris's own sense of unity with the redeemed; it does not describe any shared church organisation."
+   "establishes": "All the redeemed, of every denomination, share one life, bread and faith with him. He expects to meet again those who now misjudge him, and tells his fellow travellers to watch for Christ's return.",
+   "limit": "Harris's own sense of spiritual unity with the redeemed; he is speaking of shared faith, not of church organisation."
   },
   {
    "id": "p5",
@@ -409,7 +431,7 @@
    "ref": "detached Reflections",
    "lines": [
     1117,
-    1260
+    1263
    ],
    "anchor": {
     "line": 1121,
@@ -438,7 +460,7 @@
     "C4.S4"
    ],
    "establishes": "In great pain from the stone, Harris repeatedly states that God is his Father, that death has no sting and that all is well.",
-   "limit": "An unnamed recorder's selection of sayings; it shows one man's assurance as followers chose to print it."
+   "limit": "An unnamed recorder's selection of sayings; it shows one man's assurance as those who printed it chose to present it."
   }
  ]
 }

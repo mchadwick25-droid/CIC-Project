@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "gurney-observations-on-the-religious-peculiarities/observations-on-the-religious-peculiarities-of-the-society-o",
+ "file": "gurney_observations-on-the-religious-peculiarities-of-the-society-of-friends_1824.txt",
+ "title": "Observations on the Religious Peculiarities of the Society of Friends",
+ "row_ids": [
+  "gurney_observations-on-the-religious-peculiarities-of-the-society-of-friends_1824--observations-on-the-religious-peculiarities-of-the-society"
+ ],
+ "work_lines": [
+  40,
+  14074
+ ],
+ "in_brief": "Joseph John Gurney's 1824 defence of what sets the Society of Friends apart: the Spirit's perceptible guidance, silent worship, no outward rites, unpaid ministry, women's preaching, and refusal of oaths and war. He writes chiefly for younger Friends.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Joseph John Gurney as author of these observations on the Society of Friends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "RELIGIOUS    PECULIARITIES"
+    },
+    {
+     "line": 49,
+     "words": "JOSEPH  JOHN^URNEY"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page is dated 1824.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "PUBLISHED  BY  J.  AND  A.   ARCH,"
+    },
+    {
+     "line": 61,
+     "words": "CONSTABLE    AND    CO.    EDINBURGH. 1824."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The held copy is the printing published in London by J. and A. Arch, with booksellers in York, Norwich and Edinburgh; S. Wilkin of Norwich printed it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "PUBLISHED  BY  J.  AND  A.   ARCH,   CORNHILL,"
+    },
+    {
+     "line": 14077,
+     "words": "PRINTED    BY    S.    WILKIN"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Gurney addresses the essays chiefly to younger members of the Society, and also has in view some non-members closely connected with it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "intended  not  so"
+    },
+    {
+     "line": 141,
+     "words": "principally  to  the  junior  members  of  our  own"
+    },
+    {
+     "line": 143,
+     "words": "a  number  of  individuals  who  do  not  actually"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He is persuaded that many young people brought up as Friends are not well enough informed about the principles that set the Society apart.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "there  are  not  a  few  of  our  young"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Gurney writes as a Friend by birth who says he later had to choose a religious course for himself and settled on Friends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "enjoyed  a  birthright  in  the  Society"
+    },
+    {
+     "line": 113,
+     "words": "to  a  settled  preference"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He judges that Friends have been brought to more religious light than any other Christians he knows, while valuing fellowship with all true believers in Jesus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13623,
+     "words": "Friends,  viewed  as  a  distinct  fraternity"
+    },
+    {
+     "line": 13628,
+     "words": "While,  therefore,  I"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "The work is a set of distinct dissertations in twelve chapters and a conclusion, meant to form one connected argument.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "present  work  are  discussed  in  distinct"
+    },
+    {
+     "line": 175,
+     "words": "one  continued  train  of  reflexion"
+    },
+    {
+     "line": 281,
+     "words": "On  the  moral  views  of  Friends.  Plainness  of  speech"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "It is written in English. Gurney cites ancient and modern commentators but holds the common English Bible sufficient for the most important practical purposes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "appeal  to  the  decisions  of  various  commentators"
+    },
+    {
+     "line": 207,
+     "words": "version  of  the  Bible  may  be"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Gurney says his views are entirely religious, so he refers largely to Scripture as the test of religious opinions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "necessary  for  me  largely"
+    },
+    {
+     "line": 192,
+     "words": "to  the  test  of  which"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The conclusion urges Friends to keep their distinctive testimonies, and warns both against dropping them and against keeping them only formally.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13859,
+     "words": "Let  us  then  be  circumspect,  steady,  and  bold"
+    },
+    {
+     "line": 13774,
+     "words": "the  case  of  a  loose  and  lut'itudiuarian  quaker"
+    },
+    {
+     "line": 13975,
+     "words": "list.  Such  is  the  weakness"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "His summary names disuse of typical rites, unpaid and Spirit-led ministry, women's public ministry, silent waiting, refusal of oaths and war, and avoidance of flattering titles and useless ornament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13472,
+     "words": "our  disuse  of  typical  ordinances"
+    },
+    {
+     "line": 13479,
+     "words": "our  allowance  of  the  public  praying"
+    },
+    {
+     "line": 13531,
+     "words": "self,  by  the  utterance  of  oaths"
+    },
+    {
+     "line": 13545,
+     "words": "the  useless  ornamenting  of  the  person  or  the  apparel"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is scanned print with misread words and running page heads inside the sentences, so quotations need checking against a page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13388,
+     "words": ",350  COMCLUSION."
+    },
+    {
+     "line": 13774,
+     "words": "lut'itudiuarian  quaker"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and preface, lines 40-215"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Gurney's own summary of the Friends' distinctives",
+   "ref": "Conclusion",
+   "lines": [
+    13360,
+    13700
+   ],
+   "anchor": {
+    "line": 13441,
+    "words": "immediate  and  perceptible  guidance"
+   },
+   "speaker": "Joseph John Gurney",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "How Gurney gathers his case: other Christians are true members of the church, the Spirit's perceptible guidance roots the Friends' peculiarities, and Friends hold truths for the wider church.",
+   "limit": "A Friend's own defence of his Society, published 1824; it is his judgement, not an outside description or an official statement."
+  },
+  {
+   "id": "p2",
+   "label": "The Spirit's guidance can be perceived",
+   "ref": "Chapter III, opening",
+   "lines": [
+    1619,
+    1760
+   ],
+   "anchor": {
+    "line": 1669,
+    "words": "inward  Guide  or  Monitor"
+   },
+   "speaker": "Joseph John Gurney",
+   "questions": [
+    "C2.S4",
+    "C2.S6"
+   ],
+   "establishes": "Gurney states that the Holy Spirit works on the soul immediately and perceptibly, sets this against two other views, and begins arguing it from Scripture.",
+   "limit": "Only the opening of a long chapter; the view is Gurney's account of Friends' principle, which he thinks many others also hold."
+  },
+  {
+   "id": "p3",
+   "label": "Why Friends disuse water baptism and the Lord's supper",
+   "ref": "Chapter IV, opening",
+   "lines": [
+    2501,
+    2700
+   ],
+   "anchor": {
+    "line": 2536,
+    "words": "that  we  have  been  led  out  of  the  practice"
+   },
+   "speaker": "Joseph John Gurney",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Friends believe the Spirit led them out of both rites. Gurney argues that Christian worship is to be spiritual, not typical, from Jesus's words to the woman of Samaria and from Hebrews.",
+   "limit": "The opening argument only; the chapter goes on to treat baptism and the supper separately."
+  },
+  {
+   "id": "p4",
+   "label": "Paying ministers",
+   "ref": "Chapter VII, first part",
+   "lines": [
+    7434,
+    7752
+   ],
+   "anchor": {
+    "line": 7618,
+    "words": "hiring  the  ministers  of  the  gospel"
+   },
+   "speaker": "Joseph John Gurney",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Friends pay travelling ministers' expenses and maintain them while so engaged, but give no stipend for preaching; Gurney argues from Paul that hiring preachers is wrong.",
+   "limit": "Gurney's defence of Friends' practice against that of other bodies; he says he means no offence to their ministers. The chapter continues."
+  },
+  {
+   "id": "p5",
+   "label": "Women's ministry",
+   "ref": "Chapter VIII",
+   "lines": [
+    8333,
+    8810
+   ],
+   "anchor": {
+    "line": 8345,
+    "words": "freely  and  equally  to  allow"
+   },
+   "speaker": "Joseph John Gurney",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Friends allow women and men alike to preach and pray; Gurney argues from biblical women and Pentecost, and answers Paul's two commands of silence.",
+   "limit": "Gurney's reading: the authoritative teaching he says Paul forbade women is separate from inspired preaching. He also calls men the stronger sex and thinks it no favourable sign that women's ministry now outweighs men's."
+  },
+  {
+   "id": "p6",
+   "label": "Silent worship",
+   "ref": "Chapter IX, opening",
+   "lines": [
+    8812,
+    8901
+   ],
+   "anchor": {
+    "line": 8829,
+    "words": "invented.  They  sit  down"
+   },
+   "speaker": "Joseph John Gurney",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "Friends' meetings stay silent except when a minister is moved by the Spirit to speak, and Gurney values that silence as fitted to worship.",
+   "limit": "A description and defence by a member; he also says ministers were far more numerous in the Society's earlier days."
+  },
+  {
+   "id": "p7",
+   "label": "Against all war",
+   "ref": "Chapter XI, first part",
+   "lines": [
+    10261,
+    10697
+   ],
+   "anchor": {
+    "line": 10640,
+    "words": "offensive  or  defensive,  whether  aggressive"
+   },
+   "speaker": "Joseph John Gurney",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Gurney holds that Christ's law of love forbids all war, defensive and just war included, and answers arguments from Israel's wars and John the Baptist.",
+   "limit": "Gurney's argument for the Friends' position, which he says few other Christians fully share. The chapter continues."
+  },
+  {
+   "id": "p8",
+   "label": "Warnings to Friends about lax and formal religion",
+   "ref": "Conclusion, second part",
+   "lines": [
+    13700,
+    14074
+   ],
+   "anchor": {
+    "line": 13774,
+    "words": "the  case  of  a  loose  and  lut'itudiuarian  quaker"
+   },
+   "speaker": "Joseph John Gurney",
+   "questions": [
+    "C14.S5",
+    "C14.S7"
+   ],
+   "establishes": "Gurney admits Friends' failings, distinguishes sincere members who left for other churches from those who drop the testimonies to avoid their cost, and warns of hypocrisy in those who keep outward marks.",
+   "limit": "An insider's exhortation. He names no one, though he says such members exist, and he judges those who left by his own Society's standard."
+  }
+ ]
+}

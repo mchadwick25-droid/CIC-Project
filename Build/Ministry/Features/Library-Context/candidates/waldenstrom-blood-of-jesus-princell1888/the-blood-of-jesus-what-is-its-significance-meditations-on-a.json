@@ -223,7 +223,7 @@
   {
    "id": "c13",
    "field": "perspective",
-   "statement": "He still calls Christ's death a sacrifice offered to God and required by the Father, and speaks of it as a ransom. What he rejects is a payment to make God gracious.",
+   "statement": "He still calls Christ's death a sacrifice offered to God and required by the Father, and a ransom. He rejects the blood as a payment to God for sins or to make him gracious.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -234,6 +234,10 @@
     {
      "line": 212,
      "words": "The Father required of his Son"
+    },
+    {
+     "line": 313,
+     "words": "being a payment to God for our sins"
     },
     {
      "line": 393,

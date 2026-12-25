@@ -1,0 +1,387 @@
+{
+ "schema_version": 1,
+ "work_key": "bernard-clairvaux-opera-t2-sermones-pl183-lat-mign/bernard-of-clairvaux-sermones-in-cantica-and-other-sermons-p",
+ "file": "bernard-clairvaux_opera-t2-sermones-pl183-lat_migne1854.txt",
+ "title": "Bernard of Clairvaux, sermons, including those on the Song of Songs (Latin, Patrologia Latina 183)",
+ "row_ids": [
+  "bernard-clairvaux_opera-t2-sermones-pl183-lat_migne1854--bernard-of-clairvaux-sermones-in-cantica-and-other-sermons-pl-18"
+ ],
+ "work_lines": [
+  469,
+  122216
+ ],
+ "in_brief": "Bernard's sermons in Latin: for the church year, saints' days and other subjects, and eighty-six on the Song of Songs. This is Migne's 1854 printing of Mabillon's edition. The scan is two-columned and garbled in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints Bernard's sermons for the church year and saints' days, sermons on various subjects, short Sententiae and eighty-six sermons on the Song of Songs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 469,
+     "words": "SERMONES DE TEMPORE ET DE SANCTIS"
+    },
+    {
+     "line": 47795,
+     "words": "SERMONES DE DIVERSIS,"
+    },
+    {
+     "line": 69368,
+     "words": "SERMONES IN CANTICA NUMERO LXXXVI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "They are sermons; the editor says the short Sententiae and Parvi were first outlines of sermons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 593,
+     "words": "que sermonum prime delineationes erant"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is Migne's 1854 printing of Mabillon's edition, with prefaces and notes by the editors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 360,
+     "words": "NOVIS PRAEFATIONIBUS, ADMONITIONIBUS, NOTIS"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1854 (title page)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The preface holds that the sermons were addressed to Bernard's monks, who knew Scripture and Latin, while he spoke the vernacular to lay brothers and outsiders.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 792,
+     "words": "vulgari idiomate proeul dubio utebatur"
+    },
+    {
+     "line": 784,
+     "words": "Bernardi auditores litteratos, ae Latine"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The preface weighs whether Bernard preached in Latin or the vernacular, notes a French version in one manuscript, and concludes the sermons were preached in Latin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 669,
+     "words": "Bernardus sermones. suos latina"
+    },
+    {
+     "line": 755,
+     "words": "in Latina lingua natos"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "In a sermon the preface quotes, Bernard says he preaches more often than the order's custom because fellow abbots laid it on him, since he could not do manual work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 565,
+     "words": "vobis loquimur preter consuetudinem"
+    },
+    {
+     "line": 566,
+     "words": "de voluniate venerabilium fratrum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Bernard writes in a letter that some brothers who heard him took down his words \"suo stylo\". The preface argues this means with their own pen, not in their own wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 684,
+     "words": "qui me coram audiere loquentem"
+    },
+    {
+     "line": 769,
+     "words": "seu scriptione, non propria oralione"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The editor dates the start of the sermons on the Song to 1135.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 69693,
+     "words": "Inchoati anno 1135"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The editor's note dates the sermon mourning Bernard's brother Gerard, number 26 on the Song, to 1138.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 79939,
+     "words": "Habitus anno 1138"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "These are one abbot's sermons, shaped for a monastic hearing; he tells his monks he speaks by the will of fellow abbots, not his own presumption.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 565,
+     "words": "non nostra id agimus preesumptione"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The library also holds Eales's English of the eighty-six sermons on the Song, from Mabillon's text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bernard-clairvaux_life-and-works-v4_eales1896.txt",
+     "line": 334,
+     "words": "EIGHTY SIX SERMONS ON THE SONG OF SOLOMON"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Editors' prefaces and footnotes sit among Bernard's words. The preface discusses his tentative view that departed saints see Christ's humanity but not yet his divinity, and lists passages that seem to say otherwise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1024,
+     "words": "sed non divinitatem, quod nonnisi post resurrectionem"
+    },
+    {
+     "line": 1016,
+     "words": "aliter fuerit revelatum"
+    },
+    {
+     "line": 1088,
+     "words": "in quibusdam tamen loeis sanctis animabus iribuit visionem Dei"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is two-columned and garbled in places, with page headers and footnotes breaking into sentences. Check any quotation against the page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 98025,
+     "words": "faetum non suademus ;: quia: fides"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The preface moves some sermons once printed as Bernard's to the spurious class, and says many of the sermons on various subjects are summaries rather than full sermons.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1207,
+     "words": "spurios rejecimus sermonem secundum in Cena Domini"
+    },
+    {
+     "line": 1287,
+     "words": "quorum plures quidem sermonum potius compendia sunt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the preface to volume three and the sermons cited here"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A middle coming of Christ",
+   "ref": "Advent sermon 5, sections 1-3",
+   "lines": [
+    3478,
+    3614
+   ],
+   "anchor": {
+    "line": 3487,
+    "words": "Tertius enim quidam adventus est medius"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Between the coming in flesh and the coming in glory, Bernard places a hidden coming in which only the chosen see Christ within themselves, keeping his word.",
+   "limit": "A devotional image from one Advent sermon; the two visible comings remain as they are."
+  },
+  {
+   "id": "p2",
+   "label": "Praying through Mary",
+   "ref": "Sermon on the birth of Mary, section 7",
+   "lines": [
+    39424,
+    39478
+   ],
+   "anchor": {
+    "line": 39427,
+    "words": "habere voluit per Mariam"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "Bernard urges wholehearted veneration of Mary, since God willed that we have everything through her, and sends the fearful hearer to her as advocate with her Son.",
+   "limit": "Preaching for a Marian feast; it is devotional exhortation by one abbot.",
+   "read_with": "Letter 174 in Patrologia Latina 182, against a feast of her conception."
+  },
+  {
+   "id": "p3",
+   "label": "Angels who care and can be called on",
+   "ref": "First sermon for Saint Michael",
+   "lines": [
+    39967,
+    40240
+   ],
+   "anchor": {
+    "line": 40081,
+    "words": "familiarius in omni necessitate"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C13.S4"
+   ],
+   "establishes": "Bernard says angels serve people, carry their toil and tears to God, and should be trusted and called on in every need.",
+   "limit": "A feast-day sermon; it gives his teaching to monks, not a full account of angels."
+  },
+  {
+   "id": "p4",
+   "label": "Where the holy dead wait",
+   "ref": "Fourth sermon for All Saints, sections 1-2",
+   "lines": [
+    42108,
+    42300
+   ],
+   "anchor": {
+    "line": 42131,
+    "words": "sub altare Dei"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C3.S5",
+    "C3.S6"
+   ],
+   "establishes": "Before Christ, says Bernard, the just waited at rest in darkness; now they rest beneath the altar, which he takes as Christ's humanity, until they see God fully.",
+   "limit": "He offers it without prejudice to another view; the editor's preface discusses it as his own opinion."
+  },
+  {
+   "id": "p5",
+   "label": "Weeping for Gerard",
+   "ref": "Sermon 26 on the Song, sections 8-10",
+   "lines": [
+    80381,
+    80519
+   ],
+   "anchor": {
+    "line": 80415,
+    "words": "Exite, exite, lacrymio jampridem cupientes"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C12.S5",
+    "C14.S2"
+   ],
+   "establishes": "Bernard lets held-back tears flow for his dead brother. He faults mourning only when excessive or for worldly loss, and says his own is for lost spiritual help.",
+   "limit": "A preacher's lament for his own brother, not a rule for mourners.",
+   "read_with": "The Eales English of the same sermon."
+  },
+  {
+   "id": "p6",
+   "label": "Corruption within the church",
+   "ref": "Sermon 33 on the Song, sections 15-16",
+   "lines": [
+    85133,
+    85205
+   ],
+   "anchor": {
+    "line": 85182,
+    "words": "Intestina et insanabilis"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Bernard says clergy seek office for wealth and display, and that the church's bitterness from her own members is now worse than that from persecution or heresy.",
+   "limit": "A reformer's sweeping charge; no names and no measured survey."
+  },
+  {
+   "id": "p7",
+   "label": "Faith persuaded, not imposed",
+   "ref": "Sermon 66 on the Song, section 12",
+   "lines": [
+    97939,
+    98031
+   ],
+   "anchor": {
+    "line": 98025,
+    "words": "fides suadenda est, non"
+   },
+   "speaker": "Bernard, preaching to his monks",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "On heretics killed by a crowd, Bernard approves the zeal but not the deed, since faith is persuaded not imposed. Yet he prefers coercion by the ruler's sword to their spreading error.",
+   "limit": "Both halves belong together; the footnote reconciling this with Sermon 64 is the editor's.",
+   "read_with": "Sermon 64, section 8, and the Eales English."
+  }
+ ]
+}

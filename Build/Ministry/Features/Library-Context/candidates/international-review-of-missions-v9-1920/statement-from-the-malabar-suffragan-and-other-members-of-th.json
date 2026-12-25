@@ -1,0 +1,302 @@
+{
+ "schema_version": 1,
+ "work_key": "international-review-of-missions-v9-1920/statement-from-the-malabar-suffragan-and-other-members-of-th",
+ "file": "international-review-of-missions_v9_1920.txt",
+ "title": "Statement by Mar Thoma Syrian Church members on church union in South India",
+ "row_ids": [
+  "international-review-of-missions_v9_1920--mar-thoma-statement-on-church-union-in-south-india-1919"
+ ],
+ "work_lines": [
+  8289,
+  8441
+ ],
+ "in_brief": "Abraham Mar Thoma and two other members of the Mar Thoma Syrian Church answer an invitation from pastors who met at Tranquebar in 1919 to consider church union. Writing unofficially, they accept four proposed articles, sketch their church's history and agree to work toward union.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The statement is signed by Abraham Mar Thoma, Malabar Suffragan, and two others, writing as individual members of the Mar Thoma Syrian Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8439,
+     "words": "AsrasaM Mar Tuoma, Malabar Suffragan."
+    },
+    {
+     "line": 8435,
+     "words": "as individual members of the Mar Thoma Syrian Church"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "The signatories write unofficially and say they do not commit their Metropolitan or Synod, which would have to take final action.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8433,
+     "words": "While writing unofficially without committing our Metropolitan and the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "It answers an invitation from Anglican and South India United Church pastors who had met at Tranquebar on May 1 and 2, 1919, to consider uniting the churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8293,
+     "words": "As individual members of the Mar Thoma Syrian Church, we have received"
+    },
+    {
+     "line": 8295,
+     "words": "South India United Church who met at Tranquebar, May 1 and 2, 1919"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The volume's survey says the statement was issued shortly after the Tranquebar conference of 1919; the volume printing it is for 1920.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2026,
+     "words": "Shortly after, the"
+    },
+    {
+     "line": 26,
+     "words": "VOLUME THE NINTH 1920"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a statement of willingness to pray and work toward union, printed as item 2 in an appendix of South India union proposals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8289,
+     "words": "2. STATEMENT FROM THE MALABAR SUFFRAGAN AND OTHER MEMBERS OF THE"
+    },
+    {
+     "line": 8151,
+     "words": "SOUTH INDIA PROPOSALS FOR CHURCH UNION"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It speaks directly to the Tranquebar proposers as \"you\", agreeing that union is the will of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8306,
+     "words": "We agree with you that union is the will of God"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The signatories agree with the proposal's four articles (Scripture, creeds, two sacraments, episcopate), though their formal worship does not use the Apostles' Creed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8336,
+     "words": "We see that you propose union on the basis of four articles"
+    },
+    {
+     "line": 8347,
+     "words": "Creed it has not been our practice to use it in formal worship."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "They hold the tradition that St Thomas founded their church; whether or not provable, they say a strong South Indian church certainly existed after the fourth century.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8360,
+     "words": "We have always held firmly to the tradition that our Church was founded"
+    },
+    {
+     "line": 8362,
+     "words": "but whether or not it can be proved historically"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "They say they stood with the Eastern churches against the filioque, yet now find it incomprehensible to keep the church divided over one word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8373,
+     "words": "Eastern Churches and maintained the original wording"
+    },
+    {
+     "line": 8380,
+     "words": "perpetuating the division of the Church of Christ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The volume's surveyor reports that Indian Christian leaders and foreign missionaries were divided on the issues, and that the Mar Thoma Church's official voice remained to be heard.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2040,
+     "words": "Opinion, both of Indian Christian leaders and of"
+    },
+    {
+     "line": 2062,
+     "words": "The official voice of the Mar Thoma Syrian"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The statement is printed in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8293,
+     "words": "As individual members of the Mar Thoma Syrian Church"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "It is printed in The International Review of Missions, volume nine, 1920, edited by J. H. Oldham.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "J. H. OLDHAM"
+    },
+    {
+     "line": 26,
+     "words": "VOLUME THE NINTH"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan garbles some words, including the signatories' names. Its figures, such as the year 1045 given for the division of the Western and Eastern churches, should be checked against a page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8439,
+     "words": "AsrasaM Mar Tuoma"
+    },
+    {
+     "line": 8372,
+     "words": "1045 A.D., when the Western and Eastern Churches divided"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "They say their church, during the period of strong Nestorian missions to Asia, would seem for a time to have been related to the bishops of Persia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8370,
+     "words": "In the period of strong Nestorian Missions to Asia the Church"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the statement, lines 8289-8441, and the survey, lines 2015-2065"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Welcoming the invitation and accepting four articles",
+   "ref": "Appendix C 2, first part",
+   "lines": [
+    8289,
+    8356
+   ],
+   "anchor": {
+    "line": 8336,
+    "words": "We see that you propose union on the basis of four articles"
+   },
+   "speaker": "Abraham Mar Thoma, Malabar Suffragan, and two fellow signatories",
+   "questions": [],
+   "establishes": "Why the signatories welcome union: divisions harm the church in India. They understand that they are not asked to give up convictions, practices or autonomy, and they accept the four articles.",
+   "limit": "Three members' unofficial view in 1919 or soon after, not a decision of the Mar Thoma Church."
+  },
+  {
+   "id": "p2",
+   "label": "The signatories' account of their church's history",
+   "ref": "Appendix C 2, middle",
+   "lines": [
+    8357,
+    8411
+   ],
+   "anchor": {
+    "line": 8360,
+    "words": "We have always held firmly to the tradition that our Church was founded"
+   },
+   "speaker": "Abraham Mar Thoma, Malabar Suffragan, and two fellow signatories",
+   "questions": [
+    "C6.S9",
+    "C2.S5"
+   ],
+   "establishes": "How these members told their church's story: the Thomas tradition, Syrian arrivals in 345, links with Persia and the Eastern churches, the filioque, and Anglican help a century earlier.",
+   "limit": "A brief self-account made to explain a position on union, not a historical study; its dates are as the signatories give them."
+  },
+  {
+   "id": "p3",
+   "label": "Hope for a union of East, West and Free churches",
+   "ref": "Appendix C 2, closing",
+   "lines": [
+    8412,
+    8441
+   ],
+   "anchor": {
+    "line": 8412,
+    "words": "We believe that it is under the guidance of the Spirit that union is now"
+   },
+   "speaker": "Abraham Mar Thoma, Malabar Suffragan, and two fellow signatories",
+   "questions": [
+    "C15.S4"
+   ],
+   "establishes": "The signatories' hope that the Spirit is leading to a first union of East and West, Catholic and Protestant, on equal footing without absorption.",
+   "limit": "Three members' hope, written before their own Synod had acted; it does not show that union happened."
+  }
+ ]
+}

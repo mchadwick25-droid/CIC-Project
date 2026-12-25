@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The editor says the author's name is unknown and calls him a churchman attached to the royal house. A margin note in one manuscript names a Walda Haymanot, perhaps only a scribe.",
+   "statement": "The editor says the author's name is unknown and calls him a churchman attached to the royal house. A margin note names a Walda Haymanot, whether author or scribe the editor cannot tell.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -91,13 +91,13 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The 1906 editor says the first seven books were written at the king's order in Aksum just after the 1579 coronation, the eighth in 1580, and the rest by 1591, following the Oxford manuscript.",
+   "statement": "The 1906 editor puts chapters one to seven at Aksum just after the 1579 coronation and the first Jewish war's history in 1580. The rest, he thinks, was written in 1586 and 1591.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 9564,
-     "words": "Scripta estbaec historiae nostrae sectio"
+     "words": "Scripta estbaec"
     },
     {
      "line": 9578,
@@ -105,7 +105,11 @@
     },
     {
      "line": 9591,
-     "words": "reliqua aestate anni"
+     "words": "finem mense februario"
+    },
+    {
+     "line": 9655,
+     "words": "Romae, Kal. Oct. , anni mdccccvi"
     }
    ]
   },
@@ -140,6 +144,10 @@
     {
      "line": 13817,
      "words": "pour obéir aux ordres de son maître"
+    },
+    {
+     "line": 17033,
+     "words": "Ce livre a été commencé par ordre de Malak Sagad"
     }
    ]
   },
@@ -239,24 +247,24 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "The 1907 Paris and Leipzig edition gives Ge'ez and French. In the French, italics marked words the translator added, so check the page image where wording matters.",
+   "statement": "Only the French is usable here; the Ge'ez pages are unreadable in this scan. The translator put added words in italics, which the scan does not show, so check the page image.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 9537,
-     "words": "LIPSIAE : OTTO HARRASSOWITZ"
-    },
-    {
      "line": 18053,
      "words": "Les mots imprimés dans notre version en caractères italiques"
+    },
+    {
+     "line": 6,
+     "words": "not recovered by the OCR, which renders it as noise"
     }
    ]
   },
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "The editor knows Oxford, Paris and Frankfurt manuscripts. He says the Oxford copy was written during the reign, and that Pedro Paez used the other narrative for his history of Ethiopia.",
+   "statement": "The editor compares Oxford, Paris and Frankfurt manuscripts. He says the Oxford copy was written during the reign, and that Pedro Paez used the Paris and Frankfurt version for his history of Ethiopia.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -273,7 +281,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "There is a gap from Easter 1580 to November 1585, which the editor cannot explain, and the last years of the reign, to 1597, are not told.",
+   "statement": "The editor notes a gap from Easter 1580 to November 1585, which he cannot explain, and says the history of the reign's last six years is lacking.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -284,6 +292,27 @@
     {
      "line": 9595,
      "words": "toria dosideratur"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The second Jewish war is printed twice. The main text follows the Oxford manuscript; a separate translation of the differing Paris text comes after the chronicle's end. They are two versions of the same events.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14841,
+     "words": "le texte des manuscrits de"
+    },
+    {
+     "line": 17047,
+     "words": "assez sensiblemi-nt de celui d'Oxford"
+    },
+    {
+     "line": 17051,
+     "words": "ici la traduction du texte de Paris"
     }
    ]
   }
@@ -313,25 +342,23 @@
    "ref": "Chapter VII, coronation at Aksum",
    "lines": [
     13652,
-    13758
+    13756
    ],
    "anchor": {
     "line": 13658,
     "words": "célébrer les cérémonies royales"
    },
    "speaker": "The anonymous court chronicler",
-   "questions": [
-    "C7.S4"
-   ],
-   "establishes": "Clergy meet the king with cross and censers; maidens challenge him; he names his line back to David; he is anointed on the Throne of David and hears mass.",
-   "limit": "A courtier's idealised account of a royal ceremony, not of ordinary Sunday worship."
+   "questions": [],
+   "establishes": "Clergy meet the king with cross and censer; two old women challenge him; he names his line back to David; he is anointed on the Throne of David, and mass follows.",
+   "limit": "A courtier's admiring account of one royal ceremony; it is not a picture of ordinary worship."
   },
   {
    "id": "p3",
    "label": "Baptism of the Gafat and of Enarya",
-   "ref": "Conversions of the Gafat and Enarya",
+   "ref": "Chapter IX, conversions of the Gafat and Enarya",
    "lines": [
-    15874,
+    15850,
     16166
    ],
    "anchor": {
@@ -345,17 +372,17 @@
     "C11.S6",
     "C11.S2"
    ],
-   "establishes": "The Gafat accept baptism after fearing the king's anger, then turn back. Enarya's chief is urged, taught and given a tribute remission; crowds are baptised, some without a priest.",
-   "limit": "The court's praise of its king. It does not show what the baptised themselves believed. Manuscripts differ in part of this account.",
-   "read_with": "Editor's note on manuscripts at lines 14843 and 15974"
+   "establishes": "The Gafat accept baptism in fear of the king's anger, then turn back. Enarya's chief is urged, sent teachers and granted half his tribute; crowds are baptised, some without a priest.",
+   "limit": "The court's praise of its king, who is said to convert without force although fear moved the Gafat. It does not show what the baptised themselves believed. Manuscripts differ in part of this account.",
+   "read_with": "The Paris manuscript's account of the chief's baptism, lines 17976-18046"
   },
   {
    "id": "p4",
    "label": "Why the king turned from the Galla to the Falasha",
    "ref": "Chapter VIII, start of the campaign",
    "lines": [
-    13985,
-    14009
+    13984,
+    14013
    ],
    "anchor": {
     "line": 13998,
@@ -371,10 +398,10 @@
   {
    "id": "p5",
    "label": "The fight and killing at Sekana Amba",
-   "ref": "War against the Falasha, Sekana Amba",
+   "ref": "Second Jewish war at Sekana Amba, Oxford manuscript text",
    "lines": [
-    14998,
-    15137
+    15006,
+    15142
    ],
    "anchor": {
     "line": 15054,
@@ -385,16 +412,17 @@
     "C11.S1",
     "C8.S3"
    ],
-   "establishes": "Jewish defenders attack first, then surrender through thirst; some flee by night, are caught and beheaded; women and girls are given to the king.",
-   "limit": "The victors' account. The reason it gives for the killing is a suspected betrayal, and it says some claims about a plot are uncertain."
+   "establishes": "Jewish defenders storm the besiegers' camp, later surrender through thirst, then try to flee by night. The commander has the men he holds killed; about two hundred women and girls go to the king.",
+   "limit": "The victors' account. It blames the killing on the night flight, and says God alone knows whether a reported plot against the commander was true.",
+   "read_with": "The Paris manuscript's version of the same killing, lines 17308-17363"
   },
   {
    "id": "p6",
-   "label": "Prisoners who chose death",
-   "ref": "War against the Falasha, after a night flight",
+   "label": "The same killing in another manuscript: a prophet who chose death",
+   "ref": "Second Jewish war, Paris manuscript text, printed after the chronicle",
    "lines": [
-    17286,
-    17368
+    17308,
+    17363
    ],
    "anchor": {
     "line": 17338,
@@ -406,12 +434,13 @@
     "C9.S5"
    ],
    "establishes": "Captured Jews are put to death. Their prophet refuses to name Mary to save his life. The commander sends the king about 300 captive women and children.",
-   "limit": "A hostile narrator who calls the prophet false, yet records the onlookers' astonishment at his courage."
+   "limit": "A hostile narrator who calls the prophet false, yet records the onlookers' astonishment at his courage. This is a second version of the events in the Oxford text, with different details and numbers.",
+   "read_with": "The Oxford version, lines 15006-15142; editor's note at lines 17044-17051"
   },
   {
    "id": "p7",
    "label": "A surrender, a plundering and a massacre",
-   "ref": "Campaign against the Gambo",
+   "ref": "Chapter IX, campaign against the Gambo",
    "lines": [
     16930,
     16990
@@ -425,7 +454,7 @@
     "C9.S4",
     "C8.S3"
    ],
-   "establishes": "The king accepts the Gambo; soldiers plunder them; he forces captives' return under pain of excommunication; after one Gambo kills a soldier, he orders all killed.",
+   "establishes": "The king accepts the Gambo's surrender; soldiers plunder them; he makes the soldiers give back their captives under pain of excommunication. After a Gambo kills one of the king's craftsmen, he orders them all massacred.",
    "limit": "One campaign as the court tells it. The excommunication threat shows what was enforced here, not a standing rule."
   }
  ]

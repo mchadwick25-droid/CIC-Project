@@ -203,14 +203,26 @@
      "words": "the argument remains as ingenious and eclectic"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c13",
    "field": "place",
-   "looked_in": "editors' introduction on printing, lines 1490-1515, and the opening and ending of the work"
+   "statement": "The 1907 editors say its printers are not fully identified. Printing at a secret press of Cartwright's at Wandsworth is, they say, very likely a true conjecture, without positive evidence.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1491,
+     "words": "The printers employed have not been fully identified"
+    },
+    {
+     "line": 1493,
+     "words": "secret press at Wandsworth"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -245,7 +257,7 @@
    "questions": [
     "C10.S6"
    ],
-   "establishes": "His proposal that every parish have a preaching pastor with sufficient maintenance, using old church provision and bishops' and cathedrals' property.",
+   "establishes": "His proposal that every parish have a preaching pastor with sufficient maintenance, by restoring old church provision or, if no other way is found, using bishops' and cathedrals' property.",
    "limit": "A programme he asks Parliament to enact, not a description of how ministers were then paid."
   },
   {
@@ -284,7 +296,7 @@
     "C6.S1",
     "C6.S3"
    ],
-   "establishes": "His proposed ladder of local conference, provincial and national synod, and wider council, with no minister holding authority outside his own charge.",
+   "establishes": "His proposed ladder of local conference, provincial and national synod, and wider council, with no minister acting outside his own charge unless a conference or council appoints him.",
    "limit": "One reformer's scheme, argued from his reading of Acts and the letters; not an account of the Church of England then."
   },
   {
@@ -322,8 +334,8 @@
    "questions": [
     "C10.S4"
    ],
-   "establishes": "His case for deacons chosen to visit and relieve the poor, for widows' service, and for welcoming refugee strangers from abroad.",
-   "limit": "A plea and a plan; it shows what he wanted and complained of, not how much relief was given."
+   "establishes": "His case for deacons chosen to visit and relieve the poor, for widows' service, and for welcoming refugees of the foreign churches driven out by persecution.",
+   "limit": "A plea and a plan, not a record of relief given. His welcome is for strangers who belong to the churches; he prays that others find little favour unless they repent."
   },
   {
    "id": "p7",
@@ -347,7 +359,7 @@
   },
   {
    "id": "p8",
-   "label": "God's word above church, law and Queen's enforcement",
+   "label": "God's word above church, law and prince",
    "ref": "Main treatise, authority",
    "lines": [
     5815,
@@ -359,7 +371,7 @@
    },
    "speaker": "The writer",
    "questions": [
-    "C5.S1",
+    "C5.S1d",
     "C9.S4"
    ],
    "establishes": "He grants the Queen the highest civil place and the sword, but holds that church matters are ruled by God's word, even against law.",

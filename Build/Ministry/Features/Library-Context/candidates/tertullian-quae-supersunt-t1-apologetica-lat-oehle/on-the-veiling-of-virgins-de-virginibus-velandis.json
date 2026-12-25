@@ -238,7 +238,7 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "Oehler prints a closing blessing that names Tertullian. His apparatus records that Semler proposed different closing words; the scan is damaged there, so check the printed page.",
+   "statement": "Oehler prints a closing blessing that names Tertullian. His note says some have thought the words spurious, which he rejects. His apparatus gives Semler's different wording, but the scan is damaged there.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -249,6 +249,10 @@
     {
      "line": 80449,
      "words": "tepleniio  A.  Va^lta"
+    },
+    {
+     "line": 80494,
+     "words": "quibosdam spuria sioi visa"
     }
    ]
   }
@@ -294,7 +298,7 @@
    },
    "speaker": "Tertullian, also reporting what objectors say",
    "questions": [],
-   "establishes": "Practice differed between churches, and choice had been tolerated in his. He says veiled virgins are now being made to uncover in church, and calls that a violation.",
+   "establishes": "Practice differed between churches, and choice had been tolerated in his. He says veiled virgins were brought into church and unveiled, and calls that a violation.",
    "limit": "A partisan account of a quarrel. The other side is known here only as he reports it, and his charge of force is an accusation."
   },
   {

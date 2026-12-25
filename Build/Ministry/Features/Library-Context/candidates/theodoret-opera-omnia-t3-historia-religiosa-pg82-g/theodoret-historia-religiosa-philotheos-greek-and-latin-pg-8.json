@@ -1,0 +1,475 @@
+{
+ "schema_version": 1,
+ "work_key": "theodoret-opera-omnia-t3-historia-religiosa-pg82-g/theodoret-historia-religiosa-philotheos-greek-and-latin-pg-8",
+ "file": "theodoret_opera-omnia-t3-historia-religiosa-pg82-grc-lat_migne1864.txt",
+ "title": "Theodoret, A History of the Lovers of God (Religious History), lives of Syrian ascetics",
+ "row_ids": [
+  "theodoret_opera-omnia-t3-historia-religiosa-pg82-grc-lat_migne1864--theodoret-historia-religiosa-greek-pg-82"
+ ],
+ "work_lines": [
+  99629,
+  117223
+ ],
+ "in_brief": "Theodoret, bishop of Cyrrhus, narrates the lives of ascetics of the East, three women among them, some from what he saw and some from others' reports. He writes in admiration, with many wonders, to keep their memory and give readers models. A discourse on divine love follows.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names Theodoret, bishop of Cyrrhus, as author of the Philotheos History, or Ascetic Way of Life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99635,
+     "words": "ΤΟΥ ΜΑΚΑΡΙΟΥ"
+    },
+    {
+     "line": 99641,
+     "words": "ΦΙΛΟΘΕΟΣ ΙΣΤΟΡΙ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Theodoret calls it a plain narrative that does not follow the rules of praise speeches, telling a few things from each life to show its character.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100227,
+     "words": "᾿Αφηγηματικῶς δὲ ὁ λόγος προδήσεται"
+    },
+    {
+     "line": 100217,
+     "words": "ἀρχέσειεν’ ἀλλ᾽ ὀλίγα τῶν ἑχάστῳ βεδιωμένων"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "He writes so that forgetting will not erase these ascetics' struggles, and so that their lives may teach others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99713,
+     "words": "διαθαινούσης. Ἐπειδὴ δὲ ὁ"
+    },
+    {
+     "line": 99783,
+     "words": "Ἡμεῖς δὲ βίον μὲν συγγράφομεν"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He addresses whoever will read it, and asks them not to disbelieve reports of things beyond their own powers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100229,
+     "words": "ποιούμενος τὴν διήγησιν. ᾿Αξιῶ δὲ τοὺς"
+    },
+    {
+     "line": 100232,
+     "words": "ἀπιστεῖν τοῖς λεγομένοις"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "At the end he says he added women's lives so that old men, young men and women alike may have models to copy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115391,
+     "words": "γεύσαμεν βίων, καὶ γυναιχῶν διηγήματα"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Theodoret says he saw some of what he tells himself; the rest he heard from people who saw it and who followed these men's way of life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100274,
+     "words": "Τῶν δὲ λεχθησομένων ἐνίων μὲν αὐτόπτη"
+    },
+    {
+     "line": 100336,
+     "words": "μὲν ἐροῦμεν ὡς αὐτόπται"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He writes as an admirer who asks these holy people for their prayers, and presents their miracles as God's grace, like the works of Moses, Elijah and the apostles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100265,
+     "words": "οὐδὲ τοῖς διὰ Μωσέως"
+    },
+    {
+     "line": 115435,
+     "words": "Ἱχετεύω δὲ καὶ τούτους, ὧν τὸν βίον συνεγραψάμην"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He was personally tied to some subjects: as a boy he went with his mother to Aphraates, and his mother long supplied Macedonius with barley.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 106252,
+     "words": "Τούτου χἀγὼ θεχτὴς ἐγενόμην"
+    },
+    {
+     "line": 108338,
+     "words": "τὴν αὐτῷ τὴν τροφὴν ἡ μήτηρ ἡ ἐμὴ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Theodoret's Ecclesiastical History says he has already given an account of certain people in the Philotheus, so this work came before that history.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 6256,
+     "words": "as I have already given an account of them in my work"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 6260,
+     "words": "composed before the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "In the chapter on Symeon, who was still alive as Theodoret wrote, he says Symeon had by then kept forty-day fasts without food for twenty-eight years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113530,
+     "words": "Ἐξ ἐκείνου τοίνυν μέχρι καὶ τήμδρον"
+    },
+    {
+     "line": 114545,
+     "words": "εἰ δὲ χαὶ ἐπιβιῴτ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Theodoret limits himself to holy people who shone in the East, saying he does not know all those who shone elsewhere. The English editor counts thirty-three ascetics, three of them women.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100220,
+     "words": "Οὐ πάντων ὃὲ τῶν ἁπανταχιῦ"
+    },
+    {
+     "line": 100224,
+     "words": "Μόνων τοίνυν τῶν χατὰ τὴν ἕω φωστήρων"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 4077,
+     "words": "contains the lives of thirty-three famous"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "In this volume a discourse on divine love follows the lives. It points back to the narratives and asks what drew these people to such a life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115471,
+     "words": "ΛΟΓῸΣ ΠΕΡῚ ΤΗΣ ΘΕΙΑΣ"
+    },
+    {
+     "line": 115495,
+     "words": "οἵοις στεφάνοις λαμπρύνονται"
+    },
+    {
+     "line": 115520,
+     "words": "καὶ χαταμαθεῖν ἀχριδῶς, πόθεν ὁρμώμενοι"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is in Greek. Theodoret shows some of his subjects using other tongues: Macedonius spoke Syriac to imperial generals, and an interpreter put it into Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108589,
+     "words": "Ταῦτα τῇ Σύρῳ χεχρημένος ἔλεγς"
+    },
+    {
+     "line": 108592,
+     "words": "οἱ δὲ τοῦ ἑρμηνέως εἰς τὴν Ἑλλάδα φωνὴν"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held copy is Migne's Patrologia Graeca volume 82 (Paris 1864), Greek and Latin. Its scan notes call the Greek clean to fair and the Latin column unreadable.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Patrologiae cursus completus, series Graeca, tomus LXXXII"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: the Greek is clean to fair; the Latin column is unreadable throughout"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The English editor discusses why Theodoret accepted these wonders. He quotes Newman's suggestion that Theodoret experienced some so directly that he trusted the rest; the editor thinks the age's beliefs probably explain many cases.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 4081,
+     "words": "accepts and repeats marvellous tales"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 4085,
+     "words": "some miracles were brought home so"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 4095,
+     "words": "views of the age and place as to cause"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "A note in the English volume of Theodoret's letters, discussing a view of the old editor Garnerius, gives 445 as the year this work was written.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 33858,
+     "words": "may have become an Archimandrite after 445"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 33859,
+     "words": "when the Religious History was written"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "For the author's own statement of a year: the prologue, the Symeon chapter and the close (lines 99635-100364, 113103-114550, 115231-115444)."
+  },
+  {
+   "field": "place",
+   "looked_in": "For where it was written: the prologue (lines 99635-100364), the close (115250-115445) and the introduction in npnf203."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why believe these accounts",
+   "ref": "Prologue",
+   "lines": [
+    100213,
+    100340
+   ],
+   "anchor": {
+    "line": 100274,
+    "words": "Τῶν δὲ λεχθησομένων ἐνίων μὲν αὐτόπτη"
+   },
+   "speaker": "Theodoret, narrating",
+   "questions": [
+    "C16.S1",
+    "C13.S3"
+   ],
+   "establishes": "Theodoret states his method: a few deeds from each life, some seen by him, others from eyewitnesses, defended by the example of Luke and Mark.",
+   "limit": "His own defence of his work, addressed to readers he expects may doubt. It is not an outside check on any story."
+  },
+  {
+   "id": "p2",
+   "label": "Maron: a hilltop hermit, healing and the fight for his body",
+   "ref": "Ch. 16, Maron",
+   "lines": [
+    109562,
+    109752
+   ],
+   "anchor": {
+    "line": 109575,
+    "words": "ἰαμάτων ἐδωρήσατο χάρισμα"
+   },
+   "speaker": "Theodoret, narrating",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Maron lived in the open on a hill once honoured by unbelievers and healed bodies and souls. After his death neighbours fought for his body, and one village built it a great shrine.",
+   "limit": "A short, admiring notice by Theodoret of one local holy man's cult. The scan interleaves the Latin column here, so the Greek lines run out of order in places."
+  },
+  {
+   "id": "p3",
+   "label": "Abraames wins a hostile village and becomes its priest",
+   "ref": "Ch. 17, Abraames",
+   "lines": [
+    109755,
+    109852
+   ],
+   "anchor": {
+    "line": 109809,
+    "words": "ἀφίχοντο, τὰς εἰσφορὰς ἐχτιννύειν"
+   },
+   "speaker": "Theodoret, narrating",
+   "questions": [
+    "C6.S1",
+    "C10.S4"
+   ],
+   "establishes": "Attacked in an unbelieving village, Abraames pledges gold to meet its tax demand. The villagers beg him to be their patron; he agrees if they build a church, and they press him to be priest.",
+   "limit": "One story of one monk, told in praise of him. It does not show how priests were usually chosen."
+  },
+  {
+   "id": "p4",
+   "label": "Aphraates answers the emperor Valens",
+   "ref": "Ch. 8, Aphraates",
+   "lines": [
+    105732,
+    106020
+   ],
+   "anchor": {
+    "line": 105928,
+    "words": "μιμούμενος παραθολιχῶς συλλογίζεσθαι"
+   },
+   "speaker": "Theodoret, narrating",
+   "questions": [
+    "C6.S7",
+    "C9.S3"
+   ],
+   "establishes": "Under Valens's measures against his side, the hermit Aphraates says he goes to pray for the world and the empire, and that a daughter whose father's house is burning must leave her quiet room.",
+   "limit": "Theodoret's telling, from the side opposed to Valens, with a punishment story about a court eunuch. The words are as he reports them.",
+   "read_with": "Theodoret's Ecclesiastical History IV.23 (npnf203, from line 14885), his other telling of the same meeting"
+  },
+  {
+   "id": "p5",
+   "label": "Macedonius pleads for a city after the statues are attacked",
+   "ref": "Ch. 13, Macedonius",
+   "lines": [
+    108556,
+    108601
+   ],
+   "anchor": {
+    "line": 108580,
+    "words": "τῶν εἰχόνων εἴνεχα τῶν οἰχείων τὰς θείας εἰχόνας"
+   },
+   "speaker": "Theodoret, narrating",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "A hill hermit tells imperial generals to remind the emperor that he is human, and must not destroy people, God's images, over his own bronze images.",
+   "limit": "A speech as Theodoret reports it, given in Syriac and passed through an interpreter; here the generals promise to carry the words to the emperor.",
+   "read_with": "Theodoret's Ecclesiastical History V.19 (npnf203, from line 16800), his other telling, where the words are said to have calmed the emperor"
+  },
+  {
+   "id": "p6",
+   "label": "Why Symeon stood on a column",
+   "ref": "Ch. 26, Symeon",
+   "lines": [
+    113671,
+    113966
+   ],
+   "anchor": {
+    "line": 113740,
+    "words": "ρους ἠαραχαλῶ χαλινῶσαι τὴν γλῶτταν"
+   },
+   "speaker": "Theodoret, narrating",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Theodoret says crowds pressing to touch Symeon led to the column. He answers critics by the strange acts God asked of prophets, and reports many Ishmaelites breaking their idols there and accepting the gospel.",
+   "limit": "A defence written by a supporter while Symeon was still practising. It shows that critics existed but gives only Theodoret's side."
+  },
+  {
+   "id": "p7",
+   "label": "Marana and Cyra: two women enclosed",
+   "ref": "Ch. 29, Marana and Cyra",
+   "lines": [
+    114934,
+    115142
+   ],
+   "anchor": {
+    "line": 115080,
+    "words": "Διορύξα!: γάρ μοι παρεχελεύσαντο"
+   },
+   "speaker": "Theodoret, narrating",
+   "questions": [
+    "C8.S1",
+    "C8.S5"
+   ],
+   "establishes": "Two women of Beroea live walled in, wearing heavy iron, for forty-two years, though they also go on pilgrimage. Only Marana speaks, to women, at Pentecost. Theodoret, let in as a priest, saw them.",
+   "limit": "A man's admiring account, not the women's own words. He calls women weaker by nature, and for that reason worthy of greater praise."
+  },
+  {
+   "id": "p8",
+   "label": "Many communities of women and men",
+   "ref": "Ch. 30 and close",
+   "lines": [
+    115231,
+    115416
+   ],
+   "anchor": {
+    "line": 115234,
+    "words": "ὧν πρόσθεν ἐμνήσθην, ἐμιμήσαντο; Πολλαὶ γὰρ καὶ"
+   },
+   "speaker": "Theodoret, narrating",
+   "questions": [
+    "C8.S1",
+    "C8.S2"
+   ],
+   "establishes": "Theodoret says many women live alone or in communities, some of about two hundred and fifty, working wool and singing hymns. Virtue, he says, is not divided into male and female: bodies differ, not souls.",
+   "limit": "A general sketch by one bishop, about ascetic life and not about church office. His figure for Egyptian monasteries is hearsay, as he marks with 'they say'."
+  }
+ ]
+}

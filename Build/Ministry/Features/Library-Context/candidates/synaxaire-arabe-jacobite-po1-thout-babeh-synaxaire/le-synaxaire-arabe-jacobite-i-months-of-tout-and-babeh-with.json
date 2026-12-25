@@ -50,7 +50,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "One notice tells of a darkening of the sun that Basset dates to 1242, so the text in that manuscript is no earlier than the mid-thirteenth century.",
+   "statement": "One notice, missing from Basset's older manuscript, tells of a darkening of the sun that he dates to 1242. The text that includes it can be no earlier than that year.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [

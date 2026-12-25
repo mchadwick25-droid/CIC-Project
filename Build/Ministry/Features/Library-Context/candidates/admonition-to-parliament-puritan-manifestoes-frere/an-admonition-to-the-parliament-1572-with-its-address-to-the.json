@@ -1,0 +1,445 @@
+{
+ "schema_version": 1,
+ "work_key": "admonition-to-parliament-puritan-manifestoes-frere/an-admonition-to-the-parliament-1572-with-its-address-to-the",
+ "file": "admonition-to-parliament_puritan-manifestoes_frere-douglas1907.txt",
+ "title": "An Admonition to the Parliament (1572), with its preface and View of Popish Abuses",
+ "row_ids": [
+  "admonition-to-parliament_puritan-manifestoes_frere-douglas1907--an-admonition-to-the-parliament-1572"
+ ],
+ "work_lines": [
+  1711,
+  4198
+ ],
+ "in_brief": "An anonymous Puritan manifesto of 1572, which its editors assign to John Field and Thomas Wilcox. It asks Parliament for a preaching ministry, discipline by elders and removal of popish remnants. It is a partisan case, printed here with two older letters.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1907 editors report that John Field and Thomas Wilcox were sent to Newgate on 7 July as its writers, and admitted on 11 September that they wrote it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 558,
+     "words": "John Field and Thomas Wilcox, were sent to Newgate"
+    },
+    {
+     "line": 561,
+     "words": "they admitted that they"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The tract is anonymous. Its authors say they withheld their names and the printer's, fearing to provoke those they opposed and to betray themselves to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3399,
+     "words": "to kepe back our names, and also to suppresse the name of the"
+    },
+    {
+     "line": 3419,
+     "words": "yet wee feared it"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "It addresses the Parliament of 1572. The editors say it had appeared before that Parliament ended on 30 June.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 543,
+     "words": "The parliament ended on June 30"
+    },
+    {
+     "line": 1833,
+     "words": "in this present Parliament assembled"
+    },
+    {
+     "line": 209,
+     "words": "The Admonition to the Parliament of 1572"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The Admonition speaks to members of Parliament and asks them to reform the church. A separate preface speaks to 'godly readers' and asks them to weigh it by scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1874,
+     "words": "therfore please your wysedomes to understand"
+    },
+    {
+     "line": 1711,
+     "words": "TO THE GODLY READERS"
+    },
+    {
+     "line": 1775,
+     "words": "weigh them by the woorde of God"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The View of Popish Abuses says ministers were made, after the 1571 Parliament, to subscribe to articles to keep their livings, and some who refused were removed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2465,
+     "words": "immediatly after the laste Parliament"
+    },
+    {
+     "line": 2474,
+     "words": "doth the foresaid ministers from subscribing"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A printed manifesto. The Admonition argues from three marks of a true church: pure preaching, sincere sacraments and discipline. The View then answers three articles required for subscription.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1879,
+     "words": "markes wherby a true christian church is knowne"
+    },
+    {
+     "line": 2485,
+     "words": "The fyrst Article"
+    },
+    {
+     "line": 3336,
+     "words": "TTie 3 article"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is a partisan case. It sets an idealised 'then' of the early church against English practice 'now', and calls for popish remnants in ceremony and government to be removed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1835,
+     "words": "not onely in abandoning al popish"
+    },
+    {
+     "line": 1925,
+     "words": "election was made by"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The authors say they do not mean to take away the authority of the civil magistrate and chief governor, for whom they say they pray daily.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2373,
+     "words": "take away the authoretie of the civill"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "They say they are ready to subscribe to the articles on the substance of doctrine, reading a point or two favourably. Their quarrel is over government, discipline, worship and sacraments.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3348,
+     "words": "For the Articles concerning that substance of doctrine"
+    },
+    {
+     "line": 3354,
+     "words": "accordyng to dutie, to subscribe unto them"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This 1907 reprint follows the first edition's text, including the letters, and gives the second edition's variants in footnotes. Second-edition additions in the notes are not the first-edition wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1608,
+     "words": "text of the first edition of the Admonition (with the Letters)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editors say it spread widely despite censorship and soon had a second edition with alterations and additions. They say it is not clear who produced that edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 567,
+     "words": "The first edition was soon exhausted"
+    },
+    {
+     "line": 1292,
+     "words": "the men were that brought out the second edition"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "A royal proclamation of 11 June 1573, reprinted in the same volume, ordered the Admonition and books defending it to be handed in to a bishop or privy councillor.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9181,
+     "words": "Proclamation of June ii, 1573"
+    },
+    {
+     "line": 9222,
+     "words": "bookes called The Admonition to the Parliament"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Two 1566 letters from reformed churchmen abroad, Rodolphe Gualter and Theodore Beza, are annexed. The annexing note admits the writers had not consented to their printing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3486,
+     "words": "annexed the private letters"
+    },
+    {
+     "line": 3488,
+     "words": "consent is not there unto"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editors' introduction says Gualter wrote to Grindal and Beza to Parkhurst. The printed letters show the reverse: Gualter wrote to the Bishop of Norwich, Beza to Grindal, Bishop of London.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 597,
+     "words": "Gualter to Grindal, then bishop of London"
+    },
+    {
+     "line": 3565,
+     "words": "John Parkhurst, Bp. of Norwich"
+    },
+    {
+     "line": 3624,
+     "words": "Rodolphe Gualter, Minister of the"
+    },
+    {
+     "line": 4181,
+     "words": "Theodore Beza minister of the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The text is English of 1572 in old spelling, with scripture and reply references in the footnotes. The editors say they did not follow the original use of i, j, u and v.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1621,
+     "words": "not been followed in the use of i for j"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editors' introduction, lines 530-600 and 1400-1530, and the authors' note to the reader, lines 3394-3475"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the treatises were written and who is opposed",
+   "ref": "To the Godly Readers",
+   "lines": [
+    1711,
+    1826
+   ],
+   "anchor": {
+    "line": 1760,
+    "words": "a few wordes to saye what we meane"
+   },
+   "speaker": "The anonymous authors of the Admonition",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The authors say there can be no right religion without a right ministry and government of the church set up by scripture, and they attack the lordship of bishops.",
+   "limit": "A polemical preface by the party under pressure; its account of the bishops' conduct is their charge."
+  },
+  {
+   "id": "p2",
+   "label": "Three marks of the church and how ministers should be chosen",
+   "ref": "An Admonition, first part",
+   "lines": [
+    1828,
+    2099
+   ],
+   "anchor": {
+    "line": 1925,
+    "words": "election was made by"
+   },
+   "speaker": "The anonymous authors of the Admonition",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "They name preaching, sacraments and discipline as marks of a true church, want the congregation to choose ministers, and want preaching ministers in place of bare readers.",
+   "limit": "The 'then' of the early church is the authors' reconstruction, argued for a cause; it is not neutral evidence for early practice or for every parish."
+  },
+  {
+   "id": "p3",
+   "label": "Communion and baptism",
+   "ref": "An Admonition, second part",
+   "lines": [
+    2100,
+    2203
+   ],
+   "anchor": {
+    "line": 2103,
+    "words": "they were ministred"
+   },
+   "speaker": "The anonymous authors of the Admonition",
+   "questions": [
+    "C7.S2",
+    "C7.S1"
+   ],
+   "establishes": "They object to wafer bread, kneeling and private sacraments, and ask for elders to examine communicants and for parents to present infants with a profession of faith.",
+   "limit": "One party's demands for change. The claims about which pope introduced which custom are the authors' own."
+  },
+  {
+   "id": "p4",
+   "label": "Discipline, elders, deacons and excommunication",
+   "ref": "An Admonition, third part",
+   "lines": [
+    2204,
+    2436
+   ],
+   "anchor": {
+    "line": 2274,
+    "words": "to these three jointly"
+   },
+   "speaker": "The anonymous authors of the Admonition",
+   "questions": [
+    "C6.S1",
+    "C6.S6",
+    "C10.S4"
+   ],
+   "establishes": "They want ministers, elders and deacons to govern each congregation together, deacons to care for the poor and sick, and excommunication taken out of one person's hands.",
+   "limit": "A programme proposed to Parliament, not a description of any English parish then working this way."
+  },
+  {
+   "id": "p5",
+   "label": "The Prayer Book: reading services, saints' days, kneeling",
+   "ref": "A View of Popish Abuses, first article",
+   "lines": [
+    2453,
+    2724
+   ],
+   "anchor": {
+    "line": 2511,
+    "words": "that popishe dunghil"
+   },
+   "speaker": "The anonymous authors of the Admonition",
+   "questions": [
+    "C7.S4",
+    "C7.S6",
+    "C7.S2"
+   ],
+   "establishes": "They call the Prayer Book imperfect and drawn from the Mass book, say reading is not feeding the flock, and object to saints' days and kneeling at communion.",
+   "limit": "Sharp polemic from ministers refusing subscription. They also say they had used the book as far as they could."
+  },
+  {
+   "id": "p6",
+   "label": "Marriage, confirmation, burial and churching",
+   "ref": "A View of Popish Abuses, items 9 to 12",
+   "lines": [
+    2835,
+    2936
+   ],
+   "anchor": {
+    "line": 2840,
+    "words": "abuse the name of the Trinitie"
+   },
+   "speaker": "The anonymous authors of the Admonition",
+   "questions": [
+    "C7.S7",
+    "C3.S5"
+   ],
+   "establishes": "They object to the wedding ring, confirmation by the bishop alone, the set burial service, which they say keeps up prayer for the dead, and the churching of women.",
+   "limit": "Their description of customs is hostile. They say several burial and childbirth customs rest on habit and are not in the book."
+  },
+  {
+   "id": "p7",
+   "label": "Apparel, the plea to be heard, and the doctrinal articles",
+   "ref": "A View of Popish Abuses, second and third articles",
+   "lines": [
+    3235,
+    3384
+   ],
+   "anchor": {
+    "line": 3303,
+    "words": "willingly lay our heads to the"
+   },
+   "speaker": "The anonymous authors of the Admonition",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "They reject the prescribed vestments, ask to be heard by Parliament and the Queen, say they will otherwise suffer for the truth, and accept the doctrinal articles with reservation.",
+   "limit": "The authors' own statement of their stance and resolve; it does not show what Parliament or the bishops answered."
+  },
+  {
+   "id": "p8",
+   "label": "A Zurich minister on vestments and deprivations",
+   "ref": "Gualter's letter, 11 September 1566",
+   "lines": [
+    3536,
+    3625
+   ],
+   "anchor": {
+    "line": 3559,
+    "words": "we counselled certain Ministers"
+   },
+   "speaker": "Rodolphe Gualter, minister at Zurich, writing to the Bishop of Norwich",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Gualter says he advised ministers not to leave their churches over a cap or surplice, but faults bishops for casting out those who will not yield.",
+   "limit": "A private letter of 1566, printed here without his consent to serve the Admonition's cause; it predates the tract."
+  }
+ ]
+}

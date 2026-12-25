@@ -252,7 +252,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "The scan drops some printed pages: 154 is followed by 156 and 158 in Book III, 164 by 166 and 248 by 250 in Book IV. The text is broken at those places.",
+   "statement": "The scan drops many printed pages, and the text breaks at each. Across the end of Book III and start of Book IV, for example, only the even pages 154 to 166 are here.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -269,20 +269,20 @@
      "words": "158 QUIKTI 8BPTIIIU"
     },
     {
+     "line": 8316,
+     "words": "160 QUIRTI SEPTIMII"
+    },
+    {
+     "line": 8381,
+     "words": "162 QUINTI SEPTIMTI"
+    },
+    {
      "line": 8429,
      "words": "164 OniNTI SBPTIMII"
     },
     {
      "line": 8484,
      "words": "166 OnniTI SEPTUin"
-    },
-    {
-     "line": 12916,
-     "words": "248 QDIRTI SEPTIMII"
-    },
-    {
-     "line": 12975,
-     "words": "250 QUIIfTI SEPTIMn"
     }
    ]
   },

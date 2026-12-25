@@ -138,7 +138,7 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "Sabatier's Paris edition of 1902 reproduces the text of the two best manuscripts he could study. He calls it provisional, not a critical edition.",
+   "statement": "Sabatier's Paris edition of 1902 follows one manuscript, then in Paris, with variants from another at Liège dated 1408. He calls it provisional, not a critical edition.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -153,6 +153,14 @@
     {
      "line": 329,
      "words": "ment établi, et qui pourra tout au moins servir de base"
+    },
+    {
+     "line": 16037,
+     "words": "le Ms. Rosenthal, aujourd'hui Ms. de Paris"
+    },
+    {
+     "line": 16040,
+     "words": "celui de Liège parce qu'il est le plus ancien (1408)"
     }
    ]
   },
@@ -228,6 +236,61 @@
      "words": "the French introduction has scattered letter errors."
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Sabatier thinks parts were added later: chapters 61 to 66 probably lay outside the original work, and the first eleven verses of chapter 1 are a clumsily joined introduction.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 407,
+     "words": "Notre édition a d'ailleurs aussi quelques"
+    },
+    {
+     "line": 1158,
+     "words": "ception est le vestige de la soudure maladroite faite"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Heywood, translating the Fioretti in 1906, warns of strong antipathy towards Brother Elias, and calls the story of Elias slamming the door on an angel manifestly fabulous.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "fioretti_little-flowers-of-st-francis_heywood1906.txt",
+     "line": 1209,
+     "words": "strong  antipathy  displayed  towards  Brother  Elias."
+    },
+    {
+     "file": "fioretti_little-flowers-of-st-francis_heywood1906.txt",
+     "line": 1215,
+     "words": "door  in  the  face  of  an  angel,  is  manifestly  fabulous"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Heywood in 1906 also dated the Latin collection to the first half of the fourteenth century and thought it probably the work of Ugolino (Hugolino) of the Brunforte family.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "fioretti_little-flowers-of-st-francis_heywood1906.txt",
+     "line": 1236,
+     "words": "pilation  dates  from  the  first  half  of  the  fourteenth"
+    },
+    {
+     "file": "fioretti_little-flowers-of-st-francis_heywood1906.txt",
+     "line": 1237,
+     "words": "century,  and  was  probably  the  work  of  Ugolino"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -250,7 +313,7 @@
     "C7.S5"
    ],
    "establishes": "An angel asks whether followers of the Gospel may eat what is set before them; Elias, shown as proud and as having banned meat, shuts the door and is rebuked by Francis.",
-   "limit": "A story hostile to Elias, told long after. It shows how this circle remembered the quarrel, not independent evidence of what Elias decreed."
+   "limit": "A story hostile to Elias, told long after. It shows how this circle remembered the quarrel; it is not independent evidence of what Elias decreed."
   },
   {
    "id": "p2",
@@ -276,7 +339,7 @@
    "label": "How a story reached the writer",
    "ref": "Actus, ch. 9",
    "lines": [
-    7495,
+    7497,
     7674
    ],
    "anchor": {
@@ -336,7 +399,7 @@
    "label": "Washing a man with leprosy",
    "ref": "Actus, ch. 28",
    "lines": [
-    10129,
+    10128,
     10304
    ],
    "anchor": {
@@ -354,22 +417,20 @@
   },
   {
    "id": "p7",
-   "label": "Francis curses a house of study",
+   "label": "Francis curses a minister who founded a house of study",
    "ref": "Actus, ch. 61",
    "lines": [
     14314,
-    14362
+    14369
    ],
    "anchor": {
     "line": 14352,
     "words": "Tu vis destruere ordinem meum"
    },
    "speaker": "The compiler's narrative; Francis to the minister of Bologna",
-   "questions": [
-    "C12.S3"
-   ],
-   "establishes": "Francis rebukes a learned minister for founding a study house without leave, wishing friars to pray more than read, and refuses to lift his curse; the minister dies horribly.",
-   "limit": "A sharp partisan story about learning in the order. Sabatier's note records another form of it."
+   "questions": [],
+   "establishes": "Francis rebukes and curses a learned minister for founding a study house without leave, wishing friars to pray more than read, and refuses to lift the curse; the minister dies horribly.",
+   "limit": "A sharp partisan story about learning in the order. Sabatier thinks chapters 61 to 66 were probably not in the original work, and notes another form of this story."
   },
   {
    "id": "p8",
@@ -377,7 +438,7 @@
    "ref": "Actus, ch. 65",
    "lines": [
     14588,
-    14640
+    14672
    ],
    "anchor": {
     "line": 14620,
@@ -386,7 +447,7 @@
    "speaker": "Conrad's report, from Leo, of Christ answering Francis",
    "questions": [],
    "establishes": "Christ tells Francis the order will one day fall away, suffer scandals and expulsion, and be rebuilt in its first perfect state by friars fed in the desert.",
-   "limit": "A prophecy passed on in the order. It reads as the voice of friars troubled by the order's direction; these lines name no party."
+   "limit": "A prophecy passed on in the order, read best as the voice of friars troubled by its direction. Sabatier doubts that this chapter belonged to the original work."
   }
  ]
 }

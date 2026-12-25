@@ -254,7 +254,7 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "The book's word Agarenes is an old name for an enemy people; other held works use Hagarenes for Saracens and for Turks.",
+   "statement": "A war prayer here names 'Agarenes' as the enemy. Other held works use the like name, Hagarenes, for Saracens and for Turks; which people this prayer first meant is not settled by that.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -311,7 +311,7 @@
    "ref": "Prayers and order of baptism",
    "lines": [
     7777,
-    8300
+    8307
    ],
    "anchor": {
     "line": 7818,
@@ -361,7 +361,7 @@
    "questions": [
     "C8.S4"
    ],
-   "establishes": "Nikephoros forbids crowning and bars communion two years, five for a third marriage; Niketas says the Great Church's custom crowns them, with one or two years without communion.",
+   "establishes": "Nikephoros forbids crowning and bars communion two years, five for a third marriage. Niketas says strictness does not crown them, but the Great Church's custom does, with one or two years without communion.",
    "limit": "Two authorities printed side by side, differing. It shows rule and custom both recorded, not which a given parish followed."
   },
   {
@@ -435,13 +435,13 @@
     "line": 29539,
     "words": "τοῖς περικύκλῳ ἀθέοις ᾿Αγα"
    },
-   "speaker": "The congregation, led by the priest",
+   "speaker": "A set prayer in the people's own voice (\"we\")",
    "questions": [
     "C14.S1",
     "C11.S4"
    ],
    "establishes": "The people confess that captivity and mockery by godless Agarenes come from their own sins, and ask God to strengthen their army and destroy these enemies.",
-   "limit": "A set prayer for wartime, hostile to the enemy it names. It is not a report of any particular attack."
+   "limit": "A set prayer for wartime, hostile to the enemy it names. Other held works use that name for Saracens and for Turks. It is not a report of any particular attack."
   }
  ]
 }

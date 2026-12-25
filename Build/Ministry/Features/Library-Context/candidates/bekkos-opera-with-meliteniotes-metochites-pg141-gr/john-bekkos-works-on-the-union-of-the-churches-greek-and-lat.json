@@ -1,0 +1,390 @@
+{
+ "schema_version": 1,
+ "work_key": "bekkos-opera-with-meliteniotes-metochites-pg141-gr/john-bekkos-works-on-the-union-of-the-churches-greek-and-lat",
+ "file": "bekkos_opera-with-meliteniotes-metochites-pg141-grc-lat_migne1882.txt",
+ "title": "John Bekkos, writings on the union of the Greek and Latin churches (Patrologia Graeca 141)",
+ "row_ids": [
+  "bekkos_opera-with-meliteniotes-metochites-pg141-grc-lat_migne1882--john-bekkos-works-on-the-union-of-the-churches-greek-and"
+ ],
+ "work_lines": [
+  295,
+  79441
+ ],
+ "in_brief": "Writings of John Bekkos, patriarch of Constantinople, defending union with Rome: arguments on the Holy Spirit, a profession of faith sent to the pope, and an apology and testament written against his accusers. Mostly Greek with Latin translation; the scan of the Greek is poor to fair.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The collection includes treatises on church union and the Spirit's procession, a letter to the pope, a synod's statement, replies to opponents, an apology and a testament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 249,
+     "words": "De unione Ecclesiarum veteris et nove Roma"
+    },
+    {
+     "line": 269,
+     "words": "Testamentum . . . ."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The notice reprinted from Fabricius says Bekkos was chartophylax of the great church, then patriarch of Constantinople until the emperor Michael died in 1282, was repeatedly banished, and died in prison in 1298.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 305,
+     "words": "Joannes Beccus sive Veccus"
+    },
+    {
+     "line": 308,
+     "words": "in carcere a. 1298 obiit"
+    },
+    {
+     "line": 307,
+     "words": "imp., post quem a. 1282 defunctum"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The same notice says Bekkos first held Photius's view, then, after reading Nicephorus Blemmydes, wrote much to defend Latin teachings or reconcile them with the Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 308,
+     "words": "Photianus primum, deinde lectis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Bekkos says his book on union aims to show that the schism entered wrongly, without proper church grounds, over a variation of wording that did not harm piety.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 709,
+     "words": "demonstrare, prave dissidium hoc"
+    },
+    {
+     "line": 712,
+     "words": "soni cujusdam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "In that book he says he means to answer people living now and those who will come after.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 665,
+     "words": "faturis respondere"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The profession to the pope is dated April in the year 6785 of the world, which the edition's note converts to 1277.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73323,
+     "words": "mense Aprilis, quinte"
+    },
+    {
+     "line": 73329,
+     "words": "Annus Grecorum 6785"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "His testament says he was condemned to exile and prison for holding that the Spirit proceeds from the Father through the Son.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79428,
+     "words": "dogma. ex latre scilicet per Filium"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The works are mostly printed in Greek with a Latin translation; the letter to the pope stands here in Latin only. The repository's header rates the Latin scan fair and the Greek poor to fair.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: the Latin is fair"
+    },
+    {
+     "line": 72972,
+     "words": "Sanctissimo et beatissimo summo pontifici"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This volume reprints texts from earlier editions, among them Leo Allatius's Graecia orthodoxa for the book on union and Mansi's councils for the letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 588,
+     "words": "Grocic orthodoxa tom. I"
+    },
+    {
+     "line": 72969,
+     "words": "Apud Mansi, Concil"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Hergenröther says he found the refutation of Photius in one Florence manuscript in 1857, and judged it Bekkos's although it lacks his name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56151,
+     "words": "Spiritus sancti mystagogia liber, cum autumno"
+    },
+    {
+     "line": 56153,
+     "words": "Florentie in Laurentiana"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The same volume also prints works of Constantine Meliteniotes and George Metochites; do not cite their pages as Bekkos's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 272,
+     "words": "CONSTANTINUS MELITENIOTA, MAGNAS"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The held notice disagrees on when he became patriarch: Fabricius says 1274, while a note reports Lambecius's date of 29 May 1275.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 306,
+     "words": "atriarcha CPol. ab a. 1974"
+    },
+    {
+     "line": 354,
+     "words": "a. C.1275 d.29 Maii patriarcham"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The notice says many of Bekkos's writings have perished or at least were not in print, among them several replies to named opponents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 311,
+     "words": "Ejus scripta mulia interciderunt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "introductory notice, lines 295-500, and the passages cited"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the schism was wrongful",
+   "ref": "On the Union of the Churches, chapters 1-2",
+   "lines": [
+    587,
+    787
+   ],
+   "anchor": {
+    "line": 709,
+    "words": "demonstrare, prave dissidium hoc"
+   },
+   "speaker": "Bekkos, in his own voice",
+   "questions": [
+    "C2.S5",
+    "C15.S4"
+   ],
+   "establishes": "Bekkos mourns the division of old and new Rome and sets out to show it arose over wording that did not harm piety.",
+   "limit": "His opening statement of purpose, not the proof itself. It is the view of the side that accepted union."
+  },
+  {
+   "id": "p2",
+   "label": "History of the quarrel from Photius",
+   "ref": "On Ecclesiastical Peace, fragment",
+   "lines": [
+    71838,
+    72009
+   ],
+   "anchor": {
+    "line": 71854,
+    "words": "eumdem Photium in ratione scandali"
+   },
+   "speaker": "Bekkos, in his own voice",
+   "questions": [
+    "C2.S5",
+    "C15.S4"
+   ],
+   "establishes": "Bekkos argues from history that Photius both raised and undid the quarrel, so the churches fought without reasonable cause; he begins with Photius taking the patriarch's seat.",
+   "limit": "A partisan reading of an earlier quarrel. The volume prints only what it heads a fragment, taken from Allatius."
+  },
+  {
+   "id": "p3",
+   "label": "Profession of faith and primacy sent to the pope",
+   "ref": "Letter to Pope John with profession of faith",
+   "lines": [
+    72957,
+    73329
+   ],
+   "anchor": {
+    "line": 73204,
+    "words": "eorum animas in igne purgatorii"
+   },
+   "speaker": "Bekkos as patriarch, writing with his synod to the pope",
+   "questions": [
+    "C6.S2",
+    "C3.S5",
+    "C2.S5",
+    "C7.S2"
+   ],
+   "establishes": "Bekkos renounces the schism and accepts the pope's primacy and what Rome teaches on purgatory, prayer for the dead and the sacraments. He keeps leavened bread as his church's own tradition.",
+   "limit": "A formal submission that repeats what the Roman Church \"says and preaches\". It shows what was officially professed, not what Greek Christians in general believed."
+  },
+  {
+   "id": "p4",
+   "label": "Scandal in the city and the Fathers' example",
+   "ref": "On His Deposition, oration I, opening",
+   "lines": [
+    73335,
+    73577
+   ],
+   "anchor": {
+    "line": 73437,
+    "words": "Quod Romana Ecclesia Symbolo"
+   },
+   "speaker": "Bekkos, after losing his throne",
+   "questions": [
+    "C2.S5",
+    "C6.S8"
+   ],
+   "establishes": "Bekkos says all reckoned Rome's adding 'from the Son' to the creed the chief cause of scandal, so he recalled how Fathers healed divisions over words.",
+   "limit": "His own defence after his fall, written against those who removed him."
+  },
+  {
+   "id": "p5",
+   "label": "His trial under threat from the crowd",
+   "ref": "On His Deposition, oration I",
+   "lines": [
+    73933,
+    74347
+   ],
+   "anchor": {
+    "line": 74081,
+    "words": "Cesarem appello auditorem rerum mearum"
+   },
+   "speaker": "Bekkos, narrating his own case",
+   "questions": [
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "He describes days of fear from crowds, bishops threatened into condemning him, his appeal to the emperor refused, and judges who declared him orthodox yet removed him.",
+   "limit": "The accused man's account of his own trial; the other side is heard only through him."
+  },
+  {
+   "id": "p6",
+   "label": "Answering the rumour that customs would be lost",
+   "ref": "Apology, sections 1-3",
+   "lines": [
+    78170,
+    78399
+   ],
+   "anchor": {
+    "line": 78302,
+    "words": "suo patrocinio Ecclesiam Romanam"
+   },
+   "speaker": "Bekkos, answering those who accused him",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "He reports the charge that he backs Rome's addition so that Greeks will adopt the same creed. He answers from church teachers' deeds, beginning with Athanasius making peace over disputed words.",
+   "limit": "The charge is given in his words. The heading says union destroys no Greek custom; these lines only open the case."
+  },
+  {
+   "id": "p7",
+   "label": "Testament from exile",
+   "ref": "Testament",
+   "lines": [
+    79285,
+    79431
+   ],
+   "anchor": {
+    "line": 79291,
+    "words": "Multi in exsilio et carcere ex hominum"
+   },
+   "speaker": "Bekkos, writing his will",
+   "questions": [
+    "C6.S5",
+    "C2.S5"
+   ],
+   "establishes": "Stripped of throne and goods, he refuses to deny the charge and confesses the Spirit's procession from the Father through the Son.",
+   "limit": "His own declaration of why he suffered. It records his conviction, not his opponents' case."
+  },
+  {
+   "id": "p8",
+   "label": "Is Basil's sentence genuine",
+   "ref": "On the Procession of the Holy Spirit, ch. 1",
+   "lines": [
+    12091,
+    12340
+   ],
+   "anchor": {
+    "line": 12142,
+    "words": "adulteratum essc"
+   },
+   "speaker": "Bekkos, answering those who call a text corrupted",
+   "questions": [
+    "C2.S5",
+    "C16.S4"
+   ],
+   "establishes": "Against opponents who say a sentence of Basil, that the Spirit has his being from the Son, was tampered with, Bekkos sets out to defend the manuscripts.",
+   "limit": "One side's handling of a disputed reading. These lines do not show whether he was right."
+  }
+ ]
+}

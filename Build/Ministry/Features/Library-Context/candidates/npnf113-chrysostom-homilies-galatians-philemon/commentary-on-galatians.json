@@ -51,7 +51,7 @@
    "field": "place",
    "statement": "The volume's preface says it was written at Antioch, following Montfaucon, who infers this from a reference to other writings made there.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 663,
@@ -207,7 +207,7 @@
   {
    "id": "c13",
    "field": "language",
-   "statement": "The notes quote the Greek wording of the text commented on, so this English is a translation from Greek.",
+   "statement": "A bracketed note gives Chrysostom's own Greek behind \"But this is not so,\" so this English is a translation from Greek.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -235,7 +235,7 @@
    "ref": "Galatians ch. 1, introduction",
    "lines": [
     791,
-    857
+    868
    ],
    "anchor": {
     "line": 793,
@@ -266,7 +266,7 @@
     "C11.S7",
     "C3.S7"
    ],
-   "establishes": "He argues against reading \"this present evil world\" as making life itself evil: evil comes from deeds and a depraved will, and Christ delivers from sins.",
+   "establishes": "He argues against reading \"this present evil world\" as making life itself evil: evil comes from deeds and a depraved will. In passing he says God punishes suicide more than murder.",
    "limit": "A polemical reply. The editor's note names the opponents as Manichees. The harsh remark on suicide is a step in the argument, not pastoral counsel."
   },
   {
@@ -283,10 +283,9 @@
    },
    "speaker": "Chrysostom",
    "questions": [
-    "C6.S2",
     "C11.S1"
    ],
-   "establishes": "He denies that Paul accused Peter of hypocrisy: Peter withdrew so that Paul's rebuke, taken in silence, would free the Jewish believers from the Law.",
+   "establishes": "He denies that Paul accused Peter of hypocrisy: Peter withdrew to avoid offending Jewish visitors and so that Paul's rebuke, taken in silence, would free Jewish believers from the Law.",
    "limit": "His interpretation; the volume's notes say others, Augustine among them, held that Peter was at fault."
   },
   {
@@ -341,8 +340,7 @@
    },
    "speaker": "Chrysostom",
    "questions": [
-    "C2.S7",
-    "C11.S7"
+    "C2.S7"
    ],
    "establishes": "He says that by \"flesh\" Paul means the depraved will or slothful mind, not the body, which is good though inferior to the soul.",
    "limit": "A defence of the body's goodness made while explaining Paul's wording."

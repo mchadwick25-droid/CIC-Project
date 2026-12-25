@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "lettres-edifiantes-memoires-de-la-chine-t22-fra-17/lettres-edifiantes-et-curieuses-memoires-de-la-chine-tome-22",
+ "file": "lettres-edifiantes_memoires-de-la-chine-t22-fra_1781.txt",
+ "title": "Edifying and Curious Letters, China memoirs, volume 22 (Paris, 1781)",
+ "row_ids": [
+  "lettres-edifiantes_memoires-de-la-chine-t22-fra_1781--lettres-edifiantes-et-curieuses-memoires-de-la-chine-tome-22"
+ ],
+ "work_lines": [
+  32,
+  15999
+ ],
+ "in_brief": "A French collection printed in Paris in 1781, mostly Jesuit letters from China in the 1730s and 1740s. They report converts, expulsion and persecution, and also Chinese learning. From printed page 402 the scan appears to carry other matter, including a dialogue and letters from Tonkin and Siam.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The title pages present the book as Edifying and Curious Letters written from foreign missions by missionaries of the Society of Jesus, in the China memoirs series.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "PAR  DES   MISSIONNAIRES"
+    },
+    {
+     "line": 87,
+     "words": "LA    COMPAGNIE   DE   JESUS."
+    },
+    {
+     "line": 93,
+     "words": "MÉMOIRES  DELA  CHINE, &c."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is a new edition printed in Paris by J. G. Mérigot the younger in 1781.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "NOUVELLE   ÉDITION."
+    },
+    {
+     "line": 64,
+     "words": "Chez  J.  G.  Merigot  le  jeune"
+    },
+    {
+     "line": 69,
+     "words": "M.     DCC.    LXXXL"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The China letters are headed with their writers' names, among them Fathers de Mailla, Porquet, d'Entrecolles, Parennin and Chalier.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "Du  Pcrc    de  Mailla"
+    },
+    {
+     "line": 810,
+     "words": "Du  Père  Porquct"
+    },
+    {
+     "line": 3195,
+     "words": "Du  Père  cT EntrecoUes"
+    },
+    {
+     "line": 4495,
+     "words": "Du  Pcn  Parennin"
+    },
+    {
+     "line": 13867,
+     "words": "Du  F  ère  Chal'ur"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The China letters read here carry dates from October 1731 into the 1740s, written at Peking or Macao.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "A  Peking  ,  ce  lo  o^lobre  173 1."
+    },
+    {
+     "line": 814,
+     "words": "A  Macao^ce  11  décembre  1732,"
+    },
+    {
+     "line": 10349,
+     "words": "A  Peking,  ce  20  repternbre"
+    },
+    {
+     "line": 13872,
+     "words": "APekIng  ,  ce  lo  oftobre  174?."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Letters go to Jesuit superiors and fellow Jesuits. Parennin also writes to Dortous de Mairan of the Academy of Sciences.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "au  R.  P.  Hervieu"
+    },
+    {
+     "line": 10344,
+     "words": "n  M.  Dortous  de"
+    },
+    {
+     "line": 13868,
+     "words": "au  Rcvirend  Père  Fer"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Parennin writes that he has no replies to send that year, having had no letters from Europe, and encloses a copy of his letter to Father Duhalde.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4505,
+     "words": "Nous  n'aurons  cette  année  aucunes"
+    },
+    {
+     "line": 4515,
+     "words": "je  vas  joindre  ici  la  copie"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Besides mission news, the volume prints Chinese learning. D'Entrecolles reports secrets and observations from Chinese books, saying he has had no chance to test them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3202,
+     "words": "J'ai  balancé  quelque  temps"
+    },
+    {
+     "line": 3208,
+     "words": "dans  l?s  livres  Chinois"
+    },
+    {
+     "line": 3209,
+     "words": "d'en  faire  des  épreuves"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writers are Catholic missionaries judging China from their faith. Porquet ends commending a desolated mission to his reader's Masses; the converts' and officials' words reach us through missionaries.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2205,
+     "words": "cette  Miflion  défolée"
+    },
+    {
+     "line": 972,
+     "words": "Nous,  Ngao^  généraliflime"
+    },
+    {
+     "line": 626,
+     "words": "A  peine  vous  eus-je  quitté  mercredi"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The text is French, with Chinese titles and terms romanised in it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "Je  dois  vous  rendre  compte"
+    },
+    {
+     "line": 972,
+     "words": "Nous,  Ngao^  généraliflime  de  cette"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Parennin's letter of 1734 shows one route to print: he sends a copy ahead because his correspondent would otherwise see it late, with the public, after Duhalde had read it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4516,
+     "words": "j'écris  au  Père  Duhalde"
+    },
+    {
+     "line": 4517,
+     "words": "ne  la  verriez  que  bien  tard"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Father Baborier's letter breaks off after its opening at page 401. Page 402 begins in the middle of a dialogue between a Chinese scholar and a European doctor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14464,
+     "words": "Je  fuis  enfin  arrivé  ,  mon  cher  neveu"
+    },
+    {
+     "line": 14471,
+     "words": "parcourut  toutes  les  Provinces"
+    },
+    {
+     "line": 14480,
+     "words": "Le  Docteur  Européen."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The closing contents table lists Fleury pieces and dialogues from page 111, unlike this volume's opening. So the pages from 402 onward probably belong to another volume.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15889,
+     "words": "J_jETTK'E  de  M.  VAhhc  de  Fleury"
+    },
+    {
+     "line": 15921,
+     "words": "Entretiens  d'un  Lettré  Cliinois"
+    },
+    {
+     "line": 122,
+     "words": "6  Lettres  édifiantes"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text is uncorrected machine reading of an old print, with long s read as f and many garbled words and digits. Check dates, names and figures against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13872,
+     "words": "ce  lo  oftobre  174?."
+    },
+    {
+     "line": 6868,
+     "words": "ce  8  o6lobre  i73.^v"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "title pages (lines 32-95), end of file (lines 15860-15999): searched for an editor's name or preface for the 1781 edition."
+  },
+  {
+   "field": "date",
+   "looked_in": "heading and opening of the letter on a Chinese family book (lines 12346-12460) and its end (lines 13790-13856), for that letter's date."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "An imprisoned Christian seeker is baptised by his jailer",
+   "ref": "Mailla to Hervieu, Peking, 10 October 1731",
+   "lines": [
+    461,
+    741
+   ],
+   "anchor": {
+    "line": 573,
+    "words": "chrcîien  moi-même  ,  je  pouvois  vous"
+   },
+   "speaker": "Jean de Mailla, giving the account of the Chinese lay Christian Joseph Tcheou",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Joseph Tcheou, coached by Mailla, has a not yet baptised prison captain baptise the old prisoner Tchao, giving him the words on paper; the captain tells Tchao he lacks only baptism to be Christian.",
+   "limit": "One emergency case in a prison, told by a missionary who was not there and relies on Tcheou's report. It is not a statement of ordinary practice.",
+   "read_with": "The whole letter from line 99, which tells how the captain was won over."
+  },
+  {
+   "id": "p2",
+   "label": "Missionaries ordered out of Canton to Macao",
+   "ref": "Porquet to Goville, Macao, 11 December 1732",
+   "lines": [
+    893,
+    1050
+   ],
+   "anchor": {
+    "line": 972,
+    "words": "Nous,  Ngao^  généraliflime  de  cette"
+   },
+   "speaker": "Porquet; inside it, the Chinese provincial officials' proclamation as he reports it",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The proclamation gives the Europeans three days to move to Macao, charging them with spreading their law, holding assemblies and mixing men with women.",
+   "limit": "The officials' charges and order are given in the missionaries' French. It concerns Europeans at Canton in 1732, not all Chinese Christians.",
+   "read_with": "The letter's account before and after the order, from line 808."
+  },
+  {
+   "id": "p3",
+   "label": "A catechist punished for baptising abandoned infants",
+   "ref": "State of religion in China, 1738",
+   "lines": [
+    8763,
+    9015
+   ],
+   "anchor": {
+    "line": 8800,
+    "words": "Licou- eiil^  catéchifte  des  Pères  Po^-*"
+   },
+   "speaker": "The writer of the 1738 report, quoting the Board of Punishments' sentence and Liu's answers as reported",
+   "questions": [
+    "C9.S1",
+    "C7.S1",
+    "C10.S4"
+   ],
+   "establishes": "The Jesuits kept catechists to baptise abandoned infants in Peking. One was arrested, tortured, and sentenced to beating and the cangue; the sentence calls the baptismal words magic and renews the ban on Christianity.",
+   "limit": "A missionary account of one case at Peking in 1737. The interrogation and sentence come in translation through that writer.",
+   "read_with": "What follows, on the Jesuits' appeal to the court (to about line 9400)."
+  },
+  {
+   "id": "p4",
+   "label": "Converts who signed an ambiguous declaration",
+   "ref": "State of religion in China, 1738, Hou-quang",
+   "lines": [
+    10252,
+    10332
+   ],
+   "anchor": {
+    "line": 10281,
+    "words": "traita  comme  des  apodats"
+   },
+   "speaker": "The writer of the 1738 report",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Christians who signed a promise not to enter the religion, meaning privately no rebaptism, were treated as apostates by their missionary and refused church and sacraments; they repented and offered to retract.",
+   "limit": "One local incident and one missionary's discipline, told approvingly. The same page tells of a Christian military official who got the declaration back."
+  },
+  {
+   "id": "p5",
+   "label": "Why the world went wrong, and the incarnation",
+   "ref": "Dialogue of a Chinese scholar and a European doctor (pages 407-411)",
+   "lines": [
+    14680,
+    14800
+   ],
+   "anchor": {
+    "line": 14744,
+    "words": "En  naiffant ,  nous  portons  tous  une"
+   },
+   "speaker": "Two characters in a dialogue: the European Doctor, answering the Chinese Scholar",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "The Doctor says the first man's revolt wounded human nature, so all are born stained; nature stays good in itself, and with God's help one can amend. God then came as Jesus.",
+   "limit": "A teaching dialogue, not a letter from this volume's China series. These lines do not name its author or date."
+  },
+  {
+   "id": "p6",
+   "label": "Christian officials in Siam refuse the oath water",
+   "ref": "Condé to the Grand Vicar of Vannes, Siam, 19 June",
+   "lines": [
+    15279,
+    15879
+   ],
+   "anchor": {
+    "line": 15333,
+    "words": "n'admet  point  les  difïimulations"
+   },
+   "speaker": "M. Condé, a missionary in Siam",
+   "questions": [
+    "C9.S2",
+    "C11.S2"
+   ],
+   "establishes": "Three Christian officials refused to drink the oath water at a pagoda and swore as Christians instead; they were chained and beaten, and the missionaries were seized and bound with them, then later released.",
+   "limit": "A participant's account of one episode in Siam, not China. It stands in the pages of this scan that appear to belong to another volume; the year in the heading is unreadable."
+  }
+ ]
+}

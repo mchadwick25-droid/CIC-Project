@@ -1,0 +1,383 @@
+{
+ "schema_version": 1,
+ "work_key": "corpus-iuris-canonici-pars-2-decretalium-collectio/constitutions-of-lyon-ii-in-the-liber-sextus-friedberg-corpu",
+ "file": "corpus-iuris-canonici_pars-2-decretalium-collectiones-lat_friedberg1881.txt",
+ "title": "Constitutions of the Second Council of Lyon as Boniface VIII's Liber Sextus gives them",
+ "row_ids": [
+  "corpus-iuris-canonici_pars-2-decretalium-collectiones-lat_friedberg1881--constitutions-of-lyon-ii-in-the-liber-sextus-friedberg"
+ ],
+ "work_lines": [
+  113877,
+  129754
+ ],
+ "in_brief": "Church laws issued under Gregory X at Lyon in 1274, read here as Boniface VIII's law book of 1298 took them up. They cover doctrine, papal elections, clergy, religious orders, church behaviour and usury. Boniface says he altered some texts he collected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are separate laws, filed by subject in the Liber Sextus, on doctrine, elections, clergy, orders, usury and more, headed as Gregory X at Lyon or 'the same'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113993,
+     "words": "Gregorius  X.  in  generali  concilio  Lugdunensi"
+    },
+    {
+     "line": 115112,
+     "words": "Idem  in  eodem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The chapters are issued in Pope Gregory X's name. The first condemns an error with the sacred council's approval.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113993,
+     "words": "Gregorius  X.  in  generali  concilio  Lugdunensi"
+    },
+    {
+     "line": 114005,
+     "words": "sacro  approbante  concilio  damnamus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Friedberg's notes assign these chapters to the Second Council of Lyon in 1274. Boniface's sending of the Sextus is dated in the notes to 1298.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 125258,
+     "words": "c.  23.  Conc.  Litgd.  II.  (1274.)"
+    },
+    {
+     "line": 113943,
+     "words": "die  Marl.  1298"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Boniface sends the Sextus to the doctors and students of Bologna, to be used in courts and schools.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113897,
+     "words": "doctoribus  et  scholaribus  universis"
+    },
+    {
+     "line": 113967,
+     "words": "prompto  suscipientes  affectu"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Boniface says decretals issued after Gregory IX's collection had caused doubt in courts and schools, so he had them reviewed and collected.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113915,
+     "words": "omnino  tollere,  ac  elucidare"
+    },
+    {
+     "line": 113920,
+     "words": "decretales  huiusmodi  diligentius  fecimus  recenseri"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Boniface says that in collecting these decretals some were cut away, some shortened, and others changed, corrected or added to. So a chapter need not match the council's wording.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113922,
+     "words": "quibusdam  e.\\  eis  abbreviatis"
+    },
+    {
+     "line": 113954,
+     "words": "correctionibus,  detractionibus  et  additionibus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "On the law about new religious orders, Friedberg's note quotes Boniface republishing it in 1298 and noting cuts he had made to it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 125258,
+     "words": "Jiisce  verlis:  Tenorem"
+    },
+    {
+     "line": 125362,
+     "words": "cum  quibusdam  mutilatlonibus  et  detractionilius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Friedberg records that some witnesses add words saying Augustinians and Carmelites stand only until otherwise ordered. The main text lets them remain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 125320,
+     "words": "in  solido  statu"
+    },
+    {
+     "line": 125372,
+     "words": "donec  de  ipsis  fuerit  aliter  ordinatum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "This is papal law speaking for the Roman church, which the first chapter calls mother and teacher of all the faithful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 114000,
+     "words": "mater  omnumi  fidelium  et  magistra"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The constitutions are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 114000,
+     "words": "mater  omnumi  fidelium  et  magistra"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Some chapters renew or back earlier law, such as the Lateran council's decree against usurers and Innocent IV's rule on visitation gifts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 127762,
+     "words": "contra  usurarios  editam"
+    },
+    {
+     "line": 125523,
+     "words": "Innocentii  Papae  IV.  praedecessoris"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The text is Friedberg's 1881 edition of the papal law books, with variant readings below; the held file is uncorrected scan with letter confusions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55,
+     "words": "AEMILIUS  FRIEDBERG"
+    },
+    {
+     "line": 8,
+     "words": "the Latin is fair, with letter confusions"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The summaries before chapters, signed with names such as 'loann. Andr.', read as later commentators' aids, not part of the law.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 114818,
+     "words": "loann.  Andr.  —"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Read each heading. The Sextus also holds laws of Innocent IV from the earlier Lyon council of 1245, headed in much the same way, and laws of Boniface himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 114086,
+     "words": "Innocentius  IV.  in  concilio  Lugdunensi"
+    },
+    {
+     "line": 114860,
+     "words": "c.  3.  Conc.  Lugd.  I.  (1245.)"
+    },
+    {
+     "line": 125552,
+     "words": "Bonifacius  VIIL"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The procession of the Holy Spirit from Father and Son",
+   "ref": "VI 1.1.1, Fideli ac devota",
+   "lines": [
+    113993,
+    114010
+   ],
+   "anchor": {
+    "line": 113994,
+    "words": "Spiritus  sanctus  aeternaliter  ex  Patre  et  Filio"
+   },
+   "speaker": "Gregory X, legislating in the general council of Lyon, as the Liber Sextus gives it",
+   "questions": [
+    "C2.S3",
+    "C2.S5"
+   ],
+   "establishes": "The chapter states that the Spirit proceeds eternally from Father and Son as from one principle, and condemns those who deny it or teach two principles.",
+   "limit": "The Latin papacy's definition; it claims Latin and Greek fathers agree, which is the law's own assertion, not a Greek voice."
+  },
+  {
+   "id": "p2",
+   "label": "Shutting the cardinals in to elect a pope",
+   "ref": "VI 1.6.3, Ubi periculum",
+   "lines": [
+    114827,
+    115100
+   ],
+   "anchor": {
+    "line": 114936,
+    "words": "panis,  vinum  et  aqua  ministrentur"
+   },
+   "speaker": "Gregory X, legislating in the general council of Lyon, as the Liber Sextus gives it",
+   "questions": [
+    "C6.S2",
+    "C6.S1"
+   ],
+   "establishes": "After ten days' wait the cardinals are enclosed together; food is reduced after three days and again later; outside contact and election pacts are forbidden.",
+   "limit": "A rule for how elections should run, in the form the Sextus gives; the scan is noisy and variant notes interrupt."
+  },
+  {
+   "id": "p3",
+   "label": "Age, residence and ordination of parish rectors",
+   "ref": "VI 1.6.14, Licet canon",
+   "lines": [
+    115546,
+    115608
+   ],
+   "anchor": {
+    "line": 115595,
+    "words": "nisi  sit  idoneus"
+   },
+   "speaker": "Gregory X, legislating in the general council of Lyon, as the Liber Sextus gives it",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Parish rectors must be twenty-five and fit in character and learning, be ordained priest within a year, and reside, though the bishop may dispense from residence for a time.",
+   "limit": "A legal requirement, which itself says many neglected the earlier rule; it does not show that this one was kept."
+  },
+  {
+   "id": "p4",
+   "label": "Stopping new religious orders and limiting unapproved ones",
+   "ref": "VI 3.17.1, Religionum diversitatem",
+   "lines": [
+    125254,
+    125325
+   ],
+   "anchor": {
+    "line": 125290,
+    "words": "novum  ordinem  aut  religionem"
+   },
+   "speaker": "Gregory X, legislating in the general council of Lyon, as the Liber Sextus gives it",
+   "questions": [],
+   "establishes": "New orders are forbidden; unapproved mendicant ones are revoked, and approved later begging orders may admit nobody new. Preachers and Minors are exempt; Carmelites and Augustinian Hermits remain.",
+   "limit": "Boniface republished it with cuts, and witnesses vary, so this is not certainly the wording of 1274."
+  },
+  {
+   "id": "p5",
+   "label": "No money for bishops' visitations, and Boniface's later easing",
+   "ref": "VI 3.20.2 and 3.20.3",
+   "lines": [
+    125519,
+    125583
+   ],
+   "anchor": {
+    "line": 125533,
+    "words": "duplum  eius"
+   },
+   "speaker": "Gregory X in the council, then Boniface VIII in the next chapter",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "Visitors who take money or gifts instead of food must repay double; Boniface then allows money from willing churches, for one procuration a day.",
+   "limit": "The second chapter changes the first: read both before saying what the later church required."
+  },
+  {
+   "id": "p6",
+   "label": "Reverence in churches, and no markets or trials there",
+   "ref": "VI 3.23.2, Decet domum Domini",
+   "lines": [
+    125907,
+    125987
+   ],
+   "anchor": {
+    "line": 125921,
+    "words": "genua  cordis  sui"
+   },
+   "speaker": "Gregory X, legislating in the general council of Lyon, as the Liber Sextus gives it",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Worshippers are to bow knees of the heart at Jesus's name; assemblies, idle talk, trading, fairs and lay trials are to stop in churches and cemeteries.",
+   "limit": "What the law demands, which implies these things happened somewhere. Editor's variant notes are mixed into these scan lines."
+  },
+  {
+   "id": "p7",
+   "label": "Expelling foreign moneylenders and refusing burial to usurers",
+   "ref": "VI 5.5.1 and 5.5.2",
+   "lines": [
+    127759,
+    127836
+   ],
+   "anchor": {
+    "line": 127760,
+    "words": "Usurarum  voraginem"
+   },
+   "speaker": "Gregory X, legislating in the general council of Lyon, as the Liber Sextus gives it",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "No community or person may house foreign moneylenders, who must be expelled within three months; known usurers are refused church burial until restitution is made or properly secured.",
+   "limit": "Penal law from one council; it concerns open moneylenders and shows the sanctions ordered, not how far they were applied."
+  }
+ ]
+}

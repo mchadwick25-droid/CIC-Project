@@ -1,0 +1,389 @@
+{
+ "schema_version": 1,
+ "work_key": "jacopone-da-todi-laude-ita-ferri1915/le-laude-of-jacopone-da-todi-edited-by-giovanni-ferri-1915",
+ "file": "jacopone-da-todi_laude-ita_ferri1915.txt",
+ "title": "The Laude (spiritual songs) of Jacopone da Todi, in Giovanni Ferri's edition of 1915",
+ "row_ids": [
+  "jacopone-da-todi_laude-ita_ferri1915--le-laude-of-jacopone-da-todi-edited-by-giovanni-ferri-1915"
+ ],
+ "work_lines": [
+  56,
+  15962
+ ],
+ "in_brief": "Italian spiritual songs under the name of the Franciscan Jacopone da Todi, reprinted by Ferri from the Florence edition of 1490. They range over penitence, poverty, love of Christ, the state of the Church, prison, and letters to popes. Ferri doubts that the last nine are certainly Jacopone's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1490 editor, Bonaccorsi, presents the songs as made by the friar minor Iacopone of Todi, but warns he has no certainty that all of them are his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9633,
+     "words": "de l'ordine de frati minori, le quali"
+    },
+    {
+     "line": 9658,
+     "words": "Non si dice però per questo che lui"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Ferri holds that the original output is limited to about the hundred poems in fourteenth-century manuscripts, but doubts the last nine; Brugnoli, whom he quotes, disagrees.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9818,
+     "words": "originaria produzione iacoponica debba"
+    },
+    {
+     "line": 9837,
+     "words": "quelle nove laudi con cui si chiude"
+    },
+    {
+     "line": 9846,
+     "words": "non condivide i miei dubbi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Ferri's text follows the Florence print of 1490, which Bonaccorsi's preface says was begun on 12 August; the songs, he says, were composed at various times.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9651,
+     "words": "tal modo fo cominciata tale impressione a dí XII de agosto"
+    },
+    {
+     "line": 9634,
+     "words": "lui compose a diversi tempi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Bonaccorsi says the songs were composed for the use and comfort of those who wish to follow the Lord by the way of the cross and the virtues.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9634,
+     "words": "per utilitá et consolatione di coloro"
+    },
+    {
+     "line": 9635,
+     "words": "che desiderasseno per via de croce"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Some poems are headed as letters to Popes Celestine V and Boniface VIII, or as a song on the poet's own imprisonment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4522,
+     "words": "EPISTOLA A CELESTINO PAPA QUINTO"
+    },
+    {
+     "line": 4705,
+     "words": "EPISTOLA A PAPA BONIFAZIO OTTAVO"
+    },
+    {
+     "line": 4574,
+     "words": "CANTICO DE FRATE IACOPONE DE LA SUA PREGIONIA"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The collection holds rhymed Italian laude, including dialogues, teaching on sin and virtue, laments and verse letters.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 274,
+     "words": "CONTENZIONE INFRA L'ANIMA E CORPO"
+    },
+    {
+     "line": 898,
+     "words": "COMO L'ANEMA DEVENTA MORTA PER EL PECCATO"
+    },
+    {
+     "line": 4436,
+     "words": "DEL PIANTO DE LA CHIESA REDUTTA A MAL STATO"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The poet writes as a friar who prizes strict poverty and laments that study at Paris has ruined Assisi.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2355,
+     "words": "Mal vedemmo Parisci--c'hane destrutto Ascisi"
+    },
+    {
+     "line": 4980,
+     "words": "DE LA SANTA POVERTÁ E SUO TRIPLICE CIELO"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The poems are in Italian. Ferri says Jacopone composed in his Todi dialect, little altered in the 1490 text; he reports Brugnoli's finding of Tuscan alterations.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9786,
+     "words": "Iacopone parlava e componeva nel suo nativo dialetto"
+    },
+    {
+     "line": 9763,
+     "words": "non abbia poi subíto nel testo"
+    },
+    {
+     "line": 9596,
+     "words": "tracce di alterazioni dovute all'uso di codici toscani"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Ferri reprints the 1490 Florence edition with modernised spelling where respect for that print allows; it is not the critical edition scholars had asked for.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9580,
+     "words": "modificata ancora nella grafia"
+    },
+    {
+     "line": 9582,
+     "words": "luce nella collezione degli"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Bonaccorsi says he worked from two very old Todi copies, two other old books, one dated 1336, and many others; Ferri reports the Todi copies no longer exist.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9639,
+     "words": "questa diligentia, cioè che si sono havute due copie"
+    },
+    {
+     "line": 9686,
+     "words": "Orbene, quei mss. non"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Ferri warns that certain facts about Jacopone are very scarce and that detailed stories of his life were built from uncertain material and an early biographer's imagination.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9942,
+     "words": "Tutti sanno che le notizie certe"
+    },
+    {
+     "line": 9947,
+     "words": "fantasia del primo anonimo biografo"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Ferri reports dispute over the invective against Boniface VIII: written by another hand, or written by Jacopone in 1297 and later enlarged; he finds the second more likely.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9924,
+     "words": "Di qui due ipotesi"
+    },
+    {
+     "line": 9933,
+     "words": "attendibile invece appare la seconda"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Ferri on which poems are really Jacopone's",
+   "ref": "Nota",
+   "lines": [
+    9794,
+    9885
+   ],
+   "anchor": {
+    "line": 9794,
+    "words": "studiosi è quella che concerne l'autenticitá"
+   },
+   "speaker": "Giovanni Ferri, editor, quoting Bonaccorsi and Brugnoli",
+   "questions": [
+    "C16.S2",
+    "C16.S4"
+   ],
+   "establishes": "How the body of poems grew to over two hundred, what was rejected as spurious, and why Ferri doubts the last nine of the 1490 set.",
+   "limit": "An editor of 1915 arguing for the print he reprints; he reports that others disagree."
+  },
+  {
+   "id": "p2",
+   "label": "A friar's complaint against learning and ambition",
+   "ref": "Lauda XXXI",
+   "lines": [
+    2351,
+    2384
+   ],
+   "anchor": {
+    "line": 2355,
+    "words": "Mal vedemmo Parisci--c'hane destrutto Ascisi"
+   },
+   "speaker": "The poet",
+   "questions": [],
+   "establishes": "The poet attacks the teaching posts of Paris as ruining Assisi and mocks the privileges, quarrels and class pride he sees among friars.",
+   "limit": "A satire by one voice in the order; it is not a balanced account of the friars' schools."
+  },
+  {
+   "id": "p3",
+   "label": "The Church weeps over her state",
+   "ref": "Lauda LIII",
+   "lines": [
+    4434,
+    4518
+   ],
+   "anchor": {
+    "line": 4437,
+    "words": "Piange la Ecclesia, piange e dolura"
+   },
+   "speaker": "The poet, mostly in the voice of the Church",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The Church laments banished poverty, returning gold and silver, proud prelates, scholars whose lives do not fit their learning, and few faithful religious.",
+   "limit": "A poetic complaint; it shows how the poet judged clergy and religious, not the measured state of the Church.",
+   "read_with": "Lauda LII, just before, where Christ complains of the Roman Church."
+  },
+  {
+   "id": "p4",
+   "label": "Jacopone sings of his prison",
+   "ref": "Lauda LV",
+   "lines": [
+    4572,
+    4702
+   ],
+   "anchor": {
+    "line": 4575,
+    "words": "Que farai, fra Iacovone?"
+   },
+   "speaker": "The poet, naming himself Iacovone",
+   "questions": [],
+   "establishes": "He describes chains, an underground cell, scant food and cold, confesses his presumption at the court of Rome, and says hatred of himself arms him against the pain.",
+   "limit": "Verse self-portrait with irony and hyperbole; it is not a record of the sentence against him."
+  },
+  {
+   "id": "p5",
+   "label": "Two letters asking Boniface VIII for absolution",
+   "ref": "Lauda LVI-LVII",
+   "lines": [
+    4703,
+    4816
+   ],
+   "anchor": {
+    "line": 4706,
+    "words": "O papa Bonifazio,--io porto el tuo prefazio"
+   },
+   "speaker": "The poet, addressing the pope",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Under excommunication he asks the pope to absolve him, accepts that other penalties stay, and in Gospel images begs to be restored to Saint Francis's table.",
+   "limit": "A prisoner's pleas in verse; the pope's reasons and any reply are not given in these lines."
+  },
+  {
+   "id": "p6",
+   "label": "The invective against Boniface VIII",
+   "ref": "Lauda LVIII",
+   "lines": [
+    4818,
+    4928
+   ],
+   "anchor": {
+    "line": 4821,
+    "words": "O papa Bonifazio,--molt'hai iocato al mondo"
+   },
+   "speaker": "The poet, addressing the pope",
+   "questions": [
+    "C6.S2",
+    "C6.S8"
+   ],
+   "establishes": "The poem charges Boniface with greed, raising his own family, selling favour to bishops, scandals and pride, and foretells or recalls his ruin.",
+   "limit": "A fierce enemy's satire, its authorship or later stanzas disputed; its charges are not established facts.",
+   "read_with": "Ferri's note on this poem in the Nota, lines 9886-9940."
+  },
+  {
+   "id": "p7",
+   "label": "Holy poverty and its three heavens",
+   "ref": "Lauda LX",
+   "lines": [
+    4978,
+    5076
+   ],
+   "anchor": {
+    "line": 4981,
+    "words": "O amor de povertate,--regno de tranquillitate"
+   },
+   "speaker": "The poet",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Poverty is praised as peace and freedom; the poem moves from giving up riches, learning and reputation to having nothing, wanting nothing and possessing all.",
+   "limit": "A mystical poem by a friar devoted to poverty; it is not a rule about what every Christian must own."
+  },
+  {
+   "id": "p8",
+   "label": "Mary's lament at the Passion",
+   "ref": "Lauda XCIII",
+   "lines": [
+    8578,
+    8697
+   ],
+   "anchor": {
+    "line": 8582,
+    "words": "Donna del paradiso,--lo tuo figliolo è preso"
+   },
+   "speaker": "A dialogue of a messenger, the Virgin Mary, the crowd and Christ",
+   "questions": [],
+   "establishes": "A dramatised Passion: Mary pleads with Pilate, sees the nailing, and Christ from the cross gives her into John's care.",
+   "limit": "Devotional drama that expands the Gospel story with invented speech; it is not evidence about the events."
+  }
+ ]
+}

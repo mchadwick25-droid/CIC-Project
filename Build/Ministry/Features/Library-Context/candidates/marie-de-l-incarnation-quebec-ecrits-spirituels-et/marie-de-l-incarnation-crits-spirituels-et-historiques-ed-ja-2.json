@@ -49,9 +49,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The retreat notes are headed as a ten-day retreat of 1634 and an eight-day retreat of 1636.",
+   "statement": "The headings date the two retreats 1634 and 1636. Jamet's own preface puts the second in the first half of 1635, and thinks the first more likely 1634.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 749,
@@ -60,6 +60,14 @@
     {
      "line": 3137,
      "words": "DE HUIT JOURS (1636)"
+    },
+    {
+     "line": 287,
+     "words": "La  seconde  Retraite  est  de  la  première"
+    },
+    {
+     "line": 521,
+     "words": "Retraite nous semblerait-elle plutôt de 1634"
     }
    ]
   },
@@ -164,7 +172,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Jamet says her original is lost. He prints a copy kept by the Ursulines of Trois-Rivières, which he dates tentatively between 1672 and 1700.",
+   "statement": "Jamet says her original is lost. He prints a copy kept by the Ursulines of Trois-Rivières, probably made in France, with 1672 and 1700 as its outer dates.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -185,10 +193,14 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "Jamet's volume sets variants from Martin's 1677 Life beside the manuscript; brackets mark words found only in the Life.",
+   "statement": "Jamet prints the Trois-Rivières copy with variants from Martin's 1677 Life below. Brackets in her text mark words this edition supplies; brackets in the variants mark words peculiar to the Life.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 7711,
+     "words": "les suppléances faites au texte du Manuscrit"
+    },
     {
      "line": 7729,
      "words": "les parties propres à la Vie"
@@ -238,7 +250,7 @@
    "field": "uncertainty",
    "statement": "Jamet judges Martin's doctrinal corrections to the printed Relation insignificant, on the evidence of the Trois-Rivières copy. That is the editor's verdict.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 6584,
@@ -262,14 +274,22 @@
      "words": "est toujours la même"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
-   "field": "relationship",
-   "looked_in": "not searched beyond the editor's prefaces (lines 181-720 and 5869-6720), which were read for links to her son, directors and Teresa"
+   "id": "c16",
+   "field": "audience",
+   "statement": "Jamet says she made the retreat notes for her own use and to show her director.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 294,
+     "words": "Marie avait pris ces notes sur son oraison pour son usage"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -288,7 +308,7 @@
     "C2.S6"
    ],
    "establishes": "At about seven she dreamed that Christ came from the sky, embraced her and asked if she would be his; she says it left a bent toward good.",
-   "limit": "Her memory of childhood, written in her fifties; bracketed words and footnotes belong to the printed Life and the editor."
+   "limit": "Her memory of childhood, written in her fifties. Bracketed words in her text are supplied by the editor; the variants below come from the printed Life."
   },
   {
    "id": "p2",
@@ -308,7 +328,7 @@
     "C8.S5"
    ],
    "establishes": "She found her chief relief in daily communion, insisted the Host was the incarnate Word, and describes beating her body and wearing a hair shirt.",
-   "limit": "One woman's severe practice, as she tells it; it is not advice to others in these lines."
+   "limit": "One woman's severe practice, as she tells it of herself."
   },
   {
    "id": "p3",
@@ -326,7 +346,7 @@
    "questions": [
     "C13.S1"
    ],
-   "establishes": "She tells of the devil urging her to drop penance and obedience, and of anguish that she had wronged her conscience by leaving her son.",
+   "establishes": "She tells of the devil urging her to drop her penances and obedience to a director, and of anguish that choosing poverty for her son and herself had burdened her conscience.",
    "limit": "Her own reading of an inner struggle; her director reassured her, and she says the temptation did not then lessen."
   },
   {
@@ -366,7 +386,7 @@
     "C2.S6"
    ],
    "establishes": "She says God told her in prayer that the country shown her was Canada and that she must go and make a house for Jesus and Mary.",
-   "limit": "Her report of an inward experience; bracketed words come from the printed Life."
+   "limit": "Her report of an inward experience, written many years later; words in brackets in her text are supplied by the editor."
   },
   {
    "id": "p6",
@@ -390,11 +410,11 @@
   },
   {
    "id": "p7",
-   "label": "The monastery fire",
-   "ref": "Relation of 1654, the fire of 1650",
+   "label": "The monastery fire, taken as God's chastening",
+   "ref": "Relation of 1654, the fire of 1650, and article LXII",
    "lines": [
     23086,
-    23300
+    23474
    ],
    "anchor": {
     "line": 23088,
@@ -404,8 +424,8 @@
    "questions": [
     "C14.S1"
    ],
-   "establishes": "She describes how a novice's banked coals burned the monastery at night, the sisters' escape into the snow, their calm, and help from neighbours.",
-   "limit": "She calls it a visit from the Lord; it shows how she bore loss, not an argument about why suffering happens."
+   "establishes": "She tells how a novice's banked coals burned the monastery and the sisters stood calm in the snow. She believed her own sins the cause, accepted it as a good father's chastisement, and blessed God.",
+   "limit": "Her reading of her own loss. She blames her own sins, not her sisters'; it is not a rule about why others suffer."
   },
   {
    "id": "p8",
@@ -424,7 +444,7 @@
     "C7.S3"
    ],
    "establishes": "Martin says her director gave her Scripture texts but left her free, and that God works in souls in a thousand ways, to be judged by their fruit.",
-   "limit": "This is her son's advice to readers, not her own words; he also reports filling gaps in her notes."
+   "limit": "Her son's advice to readers, not her own words. He names Raymond de Saint-Bernard as the director; Jamet thinks his memory is probably at fault."
   }
  ]
 }

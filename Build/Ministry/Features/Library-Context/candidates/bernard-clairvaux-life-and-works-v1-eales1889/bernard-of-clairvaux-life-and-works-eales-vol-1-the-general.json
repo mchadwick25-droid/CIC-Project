@@ -1,0 +1,359 @@
+{
+ "schema_version": 1,
+ "work_key": "bernard-clairvaux-life-and-works-v1-eales1889/bernard-of-clairvaux-life-and-works-eales-vol-1-the-general",
+ "file": "bernard-clairvaux_life-and-works-v1_eales1889.txt",
+ "title": "Bernard of Clairvaux, Life and Works, volume 1 (Eales): prefaces, chronology and letters 1 to 145",
+ "row_ids": [
+  "bernard-clairvaux_life-and-works-v1_eales1889--bernard-of-clairvaux-life-and-works-eales-vol-1-the-general-pref"
+ ],
+ "work_lines": [
+  157,
+  28130
+ ],
+ "in_brief": "Letters 1 to 145 of Bernard, abbot of Clairvaux, in English, with prefaces and a chronology by their editors. The General Preface is John Mabillon's, not Bernard's. The letters speak to monks, clergy, popes, rulers and religious women, and take sides in the quarrels of their day.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume prints Bernard's letters 1 to 145. The long General Preface is not his: it is John Mabillon's preface to his second edition of Bernard's works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "Letters No. I. to No. CXLV"
+    },
+    {
+     "line": 671,
+     "words": "OF DOM JOHN MABILLON"
+    },
+    {
+     "line": 672,
+     "words": "To his Second Edition of the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is Samuel Eales's English translation of Mabillon's edition, London 1889. W. F. Cobb translated letters 127 to 173, so the last of this volume's letters are Cobb's work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 634,
+     "words": "Letters 127- 173 and 175-298"
+    },
+    {
+     "line": 635,
+     "words": "have been translated by the Rev. W."
+    },
+    {
+     "line": 81,
+     "words": "LONDON. 1889."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "Bernard wrote in Latin. Eales says Bernard quotes the Vulgate; where the Vulgate wording matters, the translation follows it and marks it, and otherwise keeps the Authorized Version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 339,
+     "words": "Latin in which they are"
+    },
+    {
+     "line": 644,
+     "words": "course, quotes the Vulgate"
+    },
+    {
+     "line": 642,
+     "words": "and the wording of that"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Dates on the letters are the editors'. For letters 1 to 145 they run from about 1119 to 1138, and many headings say only about a given year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5277,
+     "words": "1 1 19."
+    },
+    {
+     "line": 8573,
+     "words": "LETTER I. ( Circa 1 1 1 9.)"
+    },
+    {
+     "line": 6573,
+     "words": "CXLII. 1138. To the Monks of the Abbey of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The body of the volume is a letter collection. Recipients range from a runaway cousin and fellow monks to popes, a king, city populations and a religious virgin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8575,
+     "words": "To his Cousin Robert, who had Withdrawn from"
+    },
+    {
+     "line": 5385,
+     "words": "To Pope Honorius"
+    },
+    {
+     "line": 22949,
+     "words": "To the Virgin Sophia."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Each letter has its own occasion, such as a monk who left the Order, a promise to enter Clairvaux not kept, or a disputed papal election.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8578,
+     "words": "He recalls , with wonderful gentleness"
+    },
+    {
+     "line": 21754,
+     "words": "urges his tardy spirit to fulfil them"
+    },
+    {
+     "line": 24228,
+     "words": "against Gerard of Angoulême"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The letters give Bernard's side of each matter. In the papal schism he argues for Innocent II against the party of Anacletus.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 24227,
+     "words": "He nobly defends the cause of Innocent as the rightful"
+    },
+    {
+     "line": 24267,
+     "words": "upheld the right of Anacletus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Mabillon reports that the received order of the first 310 letters seems to go back to Bernard's lifetime, while other letters were gathered later, and manuscripts differ in number and order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1331,
+     "words": "while * Bernard was"
+    },
+    {
+     "line": 1335,
+     "words": "were united to the great body of"
+    },
+    {
+     "line": 1400,
+     "words": "gather that there were, not one collection"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The audience is the person or group each letter names; some letters are written in another's name, such as one for the Duke of Burgundy to the Duke of Aquitaine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25088,
+     "words": "IN THE NAME OF HUGH, DUKE OF BURGUNDY"
+    },
+    {
+     "line": 8575,
+     "words": "To his Cousin Robert, who had Withdrawn from"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The 1889 editor openly admires Bernard and says his own notes avoid doctrinal comment. Headings, summaries and footnotes are editorial matter, not Bernard's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 174,
+     "words": "the wonderful piety and saintliness"
+    },
+    {
+     "line": 603,
+     "words": "confined to elucidations or illustrations of the text"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The text is an uncorrected scan of fair quality, with page headings and footnotes running into the letters. Check wording against a page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "OCR quality: fair."
+    },
+    {
+     "line": 24356,
+     "words": "the dignity of Legate."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Eales later explained that he had condensed letters 1 and 2 in translating them. The missing sentences, with other corrections to this volume, are printed at the end of volume 3.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bernard-clairvaux_life-and-works-v3_eales1896.txt",
+     "line": 20855,
+     "words": "that in view of the prolix style of the Letters"
+    },
+    {
+     "file": "bernard-clairvaux_life-and-works-v3_eales1896.txt",
+     "line": 20860,
+     "words": "these two letters escaped notice"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the title pages, English preface and the headings and openings of the letters cited here"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bernard calls his cousin Robert back from Cluny",
+   "ref": "Letter 1",
+   "lines": [
+    8573,
+    9252
+   ],
+   "anchor": {
+    "line": 8585,
+    "words": "I ha^e waited long enough"
+   },
+   "speaker": "Bernard, writing to his cousin Robert",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "Bernard accepts blame for possible harshness, offers forgiveness, attacks the Cluny prior who drew Robert away, and argues that Robert's own vow outweighs his parents' earlier promise of him to Cluny.",
+   "limit": "One side of a quarrel between monastic houses; Robert's complaints come only through Bernard. The translation leaves out sentences that volume 3 supplies. A footnote says Robert later returned to Clairvaux.",
+   "read_with": "the corrections to volume 1 at the end of volume 3"
+  },
+  {
+   "id": "p2",
+   "label": "Love of God: slave, hired worker and son",
+   "ref": "Letter 11, to the Carthusians",
+   "lines": [
+    11575,
+    12130
+   ],
+   "anchor": {
+    "line": 11751,
+    "words": "charity which is in him"
+   },
+   "speaker": "Bernard, writing to Prior Guigues and the monks of the Grande Chartreuse",
+   "questions": [
+    "C2.S6",
+    "C3.S6"
+   ],
+   "establishes": "Fear and self-interest do not convert the soul; charity does. Love rises by degrees, and Bernard doubts the fourth is reachable in this life.",
+   "limit": "A monk's teaching to monks. Its view that the blessed will not grieve for the lost is Bernard's, stated inside this letter."
+  },
+  {
+   "id": "p3",
+   "label": "Calling, justification and assurance",
+   "ref": "Letter 107, to Thomas of Beverley",
+   "lines": [
+    21750,
+    22303
+   ],
+   "anchor": {
+    "line": 21956,
+    "words": "see how faith precedes"
+   },
+   "speaker": "Bernard, writing to Thomas of Beverley",
+   "questions": [
+    "C4.S1",
+    "C4.S3",
+    "C4.S4"
+   ],
+   "establishes": "Bernard links predestination, calling, justification and glory: a soul that loves may trust it is loved, yet holds this in hope, not secure possession.",
+   "limit": "Written to press one man to keep a monastic vow, so salvation is tied to that appeal; not a treatise. The editor's heading says the plea failed."
+  },
+  {
+   "id": "p4",
+   "label": "Praise of a religious virgin",
+   "ref": "Letter 113, to the Virgin Sophia",
+   "lines": [
+    22949,
+    23233
+   ],
+   "anchor": {
+    "line": 22961,
+    "words": "I rejoice with you, my daughter"
+   },
+   "speaker": "Bernard, writing to Sophia",
+   "questions": [
+    "C8.S2",
+    "C8.S5"
+   ],
+   "establishes": "Bernard praises her rejection of worldly rank and adornment, calls virtue rarer in a woman of high birth than among men, and says virginity joined with modesty is something an angel might envy.",
+   "limit": "A male abbot's counsel to one woman; her own voice is not given. His remark on women's weakness belongs to this letter."
+  },
+  {
+   "id": "p5",
+   "label": "Why Innocent is pope and not Anacletus",
+   "ref": "Letter 126, to the bishops of Aquitaine",
+   "lines": [
+    24222,
+    25084
+   ],
+   "anchor": {
+    "line": 24315,
+    "words": "It is during peace that bravery is acquired"
+   },
+   "speaker": "Bernard, writing to four dioceses' bishops",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Bernard defends Innocent by the character of the man, the electors, the earlier time of election and the consecration, and doubts a new council could settle it.",
+   "limit": "A partisan's case against Gerard of Angouleme. The editor's footnotes note that others upheld Anacletus."
+  }
+ ]
+}

@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "beza-histoire-ecclesiastique-t3-fra-baum-cunitz-re/histoire-ecclesiastique-des-eglises-reformees-au-royaume-de",
+ "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt",
+ "title": "Church History of the Reformed Churches in France, volume 3 (1580, reprinted 1889)",
+ "row_ids": [
+  "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889--histoire-ecclesiastique-des-eglises-reformees-au-royaume-de",
+  "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889--histoire-ecclesiastique-des-eglises-reformees-au-royaume-de-2"
+ ],
+ "work_lines": [
+  4047,
+  35724
+ ],
+ "in_brief": "The last volume of a French Protestant church history printed in 1580, gathering local accounts of persecution, civil war and church life, mainly of 1562-1563. Its authorship is disputed. The nineteenth-century editor finds it a collective work, gathered under Beza's direction.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1580 work names no author. Reuss, finishing this edition in 1889, finds it a collective work of French Protestant churches, compiled at Geneva under Beza's close direction but not by Beza himself.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 822,
+     "words": "Nous avons donc à examiner comment il se fait qu'un ouvrage"
+    },
+    {
+     "line": 1873,
+     "words": "auquel ont collaboré"
+    },
+    {
+     "line": 2002,
+     "words": "Ce ne fut pas, à coup sûr,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Reuss reviews the older debate: many writers gave the whole work to Beza, others denied it. He finds neither side's arguments decisive on Beza's authorship by themselves.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1853,
+     "words": "sous les yeux du lecteur. Ni les uns ni les autres ne nous"
+    },
+    {
+     "line": 1204,
+     "words": "M. Guillaume Soldan, publiée en 1 855, que nous"
+    },
+    {
+     "line": 1266,
+     "words": "M. Gottlob de Polenz revendiquait énergiquement pour Bèze"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The work appeared early in 1580. Reuss finds its parts were written at different times; one passage in this volume mentions Charles IX's death, so it dates from 1574 or later.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 332,
+     "words": "mencement de  i3So"
+    },
+    {
+     "line": 2195,
+     "words": "férentes parties de V Histoire ecclésiastique ont été rédigées"
+    },
+    {
+     "line": 2235,
+     "words": "on fait mention de la mort de Charles IX"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The title page says Antwerp, from Jean Remy's press. Reuss says the book was in fact printed at Geneva.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4067,
+     "words": "De r Imprimerie de Jean Remy."
+    },
+    {
+     "line": 434,
+     "words": "de Londres au dix-huitième siècle), on sait fort bien que cet"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Reuss reads the very compact printing as meant to make the volumes easier to smuggle into France.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 420,
+     "words": "afin d'en faciliter l'introduction clandestine en France"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Reuss traces the work to the national synod of Lyon in 1563, which asked churches to send faithful accounts of notable events in their districts to Geneva.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1886,
+     "words": "quatrième Synode national, réuni à Lyon, avait décrété"
+    },
+    {
+     "line": 1899,
+     "words": "est arrivé de plus remarquable par la Providence divine"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "This third volume holds Books X to XVI, local church histories grouped mainly by the jurisdiction of royal courts, from Toulouse and Lyon to Provence, Turin, Burgundy and Metz.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2152,
+     "words": "dixième dans celle de Toulouse. Le onzième livre renferme"
+    },
+    {
+     "line": 2158,
+     "words": "nous transporte en Bourgogne, et le seizième et dernier livre"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It tells events from the Reformed churches' side. Reuss calls it not impartial, yet sincere; that is a nineteenth-century Protestant editor's verdict.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3773,
+     "words": "ecclésiastique n'est point impartiale"
+    },
+    {
+     "line": 3785,
+     "words": "notre livre est, je le répète"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The history is in sixteenth-century French; the preface, introduction, notes and index of this edition are in nineteenth-century French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4087,
+     "words": "E vendredi, fixiefme de Février, mille cinq cens"
+    },
+    {
+     "line": 3677,
+     "words": "Après tout ce qu on vient de lire sur la formation"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is volume three of the Paris reprint of 1889, annotated by Baum and Cunitz; Rodolphe Reuss supplied the preface, introduction and index after Cunitz died.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "rédigées  par  Rodolphe  REUSS."
+    },
+    {
+     "line": 95,
+     "words": "EDITION  NOUVELLE  AVEC  COMMENTAIRE"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The reprinted text is a scan in old spelling, with long s often read as f and many damaged words. Check page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4089,
+     "words": "deux, l'Edid: de Janvier, par lequel l'exercice de la religion"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Reuss allows that the three volumes contain errors of fact and of date, though he thinks none was made to hide or inflame.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3871,
+     "words": "des erreurs de faits, il y a des erreurs de date aussi"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Though the title page ends the story at the first peace edict, the Metz book carries events on to the 1570s, including preaching there from July 1576.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4057,
+     "words": "tenant la continuation des premières"
+    },
+    {
+     "line": 35692,
+     "words": "continuèrent   jufques   au    vingtiefme"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Writing to the Landgrave of Hesse in February 1580, Beza presented the new history and said its writer had withheld his name. Reuss finds this letter settles nothing.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1786,
+     "words": "édita est nunc primum"
+    },
+    {
+     "line": 1794,
+     "words": "scriptor  nomen  suum  reticuit"
+    },
+    {
+     "line": 1838,
+     "words": "Tout dépendra de"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the Metz church organised itself",
+   "ref": "Book XVI (Metz)",
+   "lines": [
+    32874,
+    33052
+   ],
+   "anchor": {
+    "line": 32943,
+    "words": "les premiers anciens jufques au"
+   },
+   "speaker": "The history's narrator, on the church of Metz",
+   "questions": [
+    "C6.S1",
+    "C7.S2",
+    "C7.S1",
+    "C7.S6",
+    "C8.S7",
+    "C12.S5",
+    "C10.S6"
+   ],
+   "establishes": "Twenty elders confirmed before the people, collectors and deacons; consistory twice weekly; Supper every two months after censures; baptisms, children's catechism, funerals, feast days dropped except Sunday.",
+   "limit": "One town's arrangements, in a book Reuss dates much later than the rest. The scan garbles the year of the start."
+  },
+  {
+   "id": "p2",
+   "label": "Consistory objects to giving the seneschal's lieutenant entry",
+   "ref": "Book X (Montauban, siege of 1562)",
+   "lines": [
+    10702,
+    10857
+   ],
+   "anchor": {
+    "line": 10755,
+    "words": "l'authorité des magiiïrats & la jurifdidion ecclefiaiïique"
+   },
+   "speaker": "The narrator, reporting the Montauban consistory's replies",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "It says civil and church jurisdiction are distinct, though it would not physically resist him; argues against parleying with besiegers; defends publicly rebuking public sins from the pulpit.",
+   "limit": "One consistory's answer in a siege, told by a sympathetic narrator; the lieutenant's own case is only summarised."
+  },
+  {
+   "id": "p3",
+   "label": "A funeral sets off killing at Toulouse",
+   "ref": "Book X (Toulouse, April 1562)",
+   "lines": [
+    4225,
+    4321
+   ],
+   "anchor": {
+    "line": 4232,
+    "words": "certains preftres des"
+   },
+   "speaker": "The history's Toulouse narrator",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Priests seize a Reformed woman's body, a crowd attacks the Reformed with stones and swords, some are killed, and the Reformed then take up arms in defence.",
+   "limit": "The Reformed side's account of who began the violence; it also reports two attackers killed by the capitouls' party."
+  },
+  {
+   "id": "p4",
+   "label": "Lists of the dead in Provence, by manner",
+   "ref": "Book XIII (Provence)",
+   "lines": [
+    25821,
+    25983
+   ],
+   "anchor": {
+    "line": 25866,
+    "words": "Antoine Julien, de Thoard, fendu tout vif"
+   },
+   "speaker": "The history's compiler of the Provence dead",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Victims, mostly named, listed under kinds of death, including mutilation, burial alive, exhumation, starvation and drowning. Contains very graphic violence.",
+   "limit": "A partisan catalogue of one province; individual cases are not tested here, and Reuss's notes flag a repeated entry.",
+   "read_with": "Reuss's notes at the foot of these pages."
+  },
+  {
+   "id": "p5",
+   "label": "The Turin church and a minister's escape",
+   "ref": "Book XIV (Turin)",
+   "lines": [
+    28896,
+    29098
+   ],
+   "anchor": {
+    "line": 28928,
+    "words": "Cependant advint qu'un Miniftre de l'Eglife"
+   },
+   "speaker": "The history's narrator, first person",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "A church with ministry and discipline from 1557 survives informers; an armourer keeps a jailed minister alive; executions are foiled until a court president lets him flee.",
+   "limit": "One short, providential account from the churches' side; the narrator reads the rescue as God's doing."
+  },
+  {
+   "id": "p6",
+   "label": "Soldiers destroy an old library at Cluny",
+   "ref": "Book XV (Burgundy)",
+   "lines": [
+    30860,
+    30915
+   ],
+   "anchor": {
+    "line": 30910,
+    "words": "La librairie, où"
+   },
+   "speaker": "The history's narrator",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "When Poncenat's Reformed troops took Cluny, soldiers destroyed the library of old manuscripts, taking them for Mass books; the narrator blames their insolence and ignorance.",
+   "limit": "One episode. It shows this narrator condemning his own side's soldiers, not what all Reformed churches held."
+  }
+ ]
+}

@@ -1,0 +1,436 @@
+{
+ "schema_version": 1,
+ "work_key": "jessup-fifty-three-years-in-syria-v2-1910/fifty-three-years-in-syria-in-two-volumes-volume-ii",
+ "file": "jessup_fifty-three-years-in-syria-v2_1910.txt",
+ "title": "Fifty-Three Years in Syria, volume II",
+ "row_ids": [
+  "jessup_fifty-three-years-in-syria-v2_1910--fifty-three-years-in-syria-in-two-volumes-volume-ii"
+ ],
+ "work_lines": [
+  288,
+  22067
+ ],
+ "in_brief": "The second half of Henry Jessup's sketch of his missionary life and the American Mission in Syria, in English, ending in 1909. It covers colleagues, converts, schools, press censorship and the 1908 Turkish Constitution. He writes as a Protestant missionary, judges monasticism harshly, and hopes Muslims will turn to Christ.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Henry Harris Jessup wrote it, a missionary in Syria who in 1908 was in his seventy-seventh year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54,
+     "words": "HENRY HARRIS JESSUP, D.D."
+    },
+    {
+     "line": 16835,
+     "words": "WITH this year, in my seventy-seventh year, I conclude"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "He calls it a sketch of a missionary's life and of the American Mission in Syria. This volume mixes memorial notices, converts, schools, press censorship and politics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16836,
+     "words": "this sketch of a missionary's"
+    },
+    {
+     "line": 86,
+     "words": "Notable  Visitors  and  Converts"
+    },
+    {
+     "line": 1516,
+     "words": "The chief difficulty is with the"
+    },
+    {
+     "line": 94,
+     "words": "XXII. Mission Schools"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The last chapter covers January 1908 to May 1909. Jessup says he added a further conclusion after the upheavals in Constantinople and the killings in Cilicia, and mentions April 1909.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16833,
+     "words": "What Shall the Harvest Be? — January 1908-May 1909"
+    },
+    {
+     "line": 17428,
+     "words": "After writing two successive conclusions to this history"
+    },
+    {
+     "line": 17440,
+     "words": "Sultan Mohammed V"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Jessup closes his sketch as Turkey's restored Constitution brings what he calls a time of transition, and asks those interested in these lands to pay for Christian literature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17405,
+     "words": "Now is the time for distributing God's Word"
+    },
+    {
+     "line": 16836,
+     "words": "this sketch of a missionary's"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He seems to write for supporters of missions: in English, appealing to all interested in these lands to supply the means for wholesome literature.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17407,
+     "words": "Let all interested in these historic lands supply the means"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as a Protestant missionary. He calls monasticism unnatural and unscriptural, and expects the Eastern churches to revive by casting off what he calls dead forms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12283,
+     "words": "The monastic system is unnatural, unscriptural, and unsavoury"
+    },
+    {
+     "line": 16940,
+     "words": "These effete systems of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "In a forecast written in June 1908 he expects some Muslims to accept Christ and call others to do so, and the Arabic Bible to supplant the Koran.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16952,
+     "words": "There will arise from among the Moslems themselves earnest"
+    },
+    {
+     "line": 16990,
+     "words": "The Arabic Bible will supplant the Arabic Koran"
+    },
+    {
+     "line": 16926,
+     "words": "In June, 1908, one month before the fall"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The book is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: eng"
+    },
+    {
+     "line": 16836,
+     "words": "this sketch of a missionary's"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the second of two volumes, published by Fleming H. Revell with a 1910 copyright notice. It holds chapters XIX to XXX and appendices.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "IN  TWO  VOLUMES"
+    },
+    {
+     "line": 71,
+     "words": "Copyright, 1910, by"
+    },
+    {
+     "line": 84,
+     "words": "SECOND VOLUME"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "A postscript signed H. W. J. as editor says the author, the signer's father, could not supervise production and is not responsible for proof-reading oversights.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17482,
+     "words": "Postscript : — It was impracticable for my father"
+    },
+    {
+     "line": 17492,
+     "words": "H. W. J., Ed."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "For the mission's history Jessup lists what he consulted, including the Pliny Fisk memoirs, Levi Parsons's journal, the Missionary Herald and Churchill's book on Druses and Maronites.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18690,
+     "words": "In writing the history of the Syria Mission I have consulted"
+    },
+    {
+     "line": 18692,
+     "words": "The Memoirs of Pliny Fisk"
+    },
+    {
+     "line": 18711,
+     "words": "Churchill's Druses and Maronites"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "He had already published a separate Life of Kamil, the Muslim convert, and says there is therefore no need to give details of his character and work here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6856,
+     "words": "As I have already published his life, there is no need of enter"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "He says the facts about converts from Islam could not then be published, for fear mobs would kill them. His totals rest on his own word.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9517,
+     "words": "refuted. The facts cannot be published at the"
+    },
+    {
+     "line": 9525,
+     "words": "converts of whom I have knowledge is between forty"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The book was not written at one time. One passage treats 1906 as the present; the forecast for Syria was written in June 1908, before the revolution, and later conclusions follow it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3819,
+     "words": "little thinking that at this time (1906)"
+    },
+    {
+     "line": 16926,
+     "words": "In June, 1908, one month before the fall"
+    },
+    {
+     "line": 17428,
+     "words": "After writing two successive conclusions to this history"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages (lines 56-80), chapter XXX and its conclusion (lines 16831-17495) for where the volume was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Butrus el Bistany: conversion, work and death",
+   "ref": "Ch. XXI",
+   "lines": [
+    3681,
+    3806
+   ],
+   "anchor": {
+    "line": 3698,
+    "words": "About the year 1840 he found"
+   },
+   "speaker": "Jessup",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "Bistany, born Maronite, fled to Eli Smith for protection, stayed two years inside for fear of being shot, helped translate the Bible, wrote dictionaries and served as elder.",
+   "limit": "A missionary's memorial tribute to a convert and colleague; the threat from the patriarch's spies is Jessup's report."
+  },
+  {
+   "id": "p2",
+   "label": "Kamil el Aietany, a Muslim convert",
+   "ref": "Ch. XXIV",
+   "lines": [
+    6808,
+    7063
+   ],
+   "anchor": {
+    "line": 6808,
+    "words": "The brightest event in the year 1890"
+   },
+   "speaker": "Jessup, quoting Muir, Kamil and Ellinwood",
+   "questions": [
+    "C4.S1",
+    "C7.S1",
+    "C11.S4"
+   ],
+   "establishes": "Kamil's inquiry, his talk in Hums with Greek weavers and the Greek bishop about faith and baptism, his baptism and death in 1892.",
+   "limit": "A missionary's admiring account, partly from Kamil's own report. Jessup calls the death suspicious without proving a cause. His dates clash: a January baptism, yet Arabia \"in the fall of 1890, after his baptism\"."
+  },
+  {
+   "id": "p3",
+   "label": "Converts from Islam: Jessup's own count",
+   "ref": "Ch. XXV",
+   "lines": [
+    9511,
+    9527
+   ],
+   "anchor": {
+    "line": 9516,
+    "words": "The statement so often made that there are no converts"
+   },
+   "speaker": "Jessup",
+   "questions": [
+    "C11.S4",
+    "C12.S6"
+   ],
+   "establishes": "Jessup says he had baptised at least thirty Muslims, most of whom had to flee, and knew of forty to fifty converts.",
+   "limit": "One missionary's own figures, given to answer a claim that no Muslims convert. He names one new convert just before, but withholds the facts about the rest."
+  },
+  {
+   "id": "p4",
+   "label": "Monks who left, and monasteries",
+   "ref": "Ch. XXVI",
+   "lines": [
+    12235,
+    12298
+   ],
+   "anchor": {
+    "line": 12283,
+    "words": "The monastic system is unnatural, unscriptural, and unsavoury"
+   },
+   "speaker": "Jessup, reporting escaped monks and quoting Bistany",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Monks who took up Bible study and left; a priest who returned to Rome; charges that monasteries own much of Lebanon and extort from the dying.",
+   "limit": "Hostile polemic against monasteries by a Protestant. The immorality reports come from monks who had left, and Jessup passes them on as told."
+  },
+  {
+   "id": "p5",
+   "label": "Jessup's forecast for Syria, June 1908",
+   "ref": "Ch. XXX",
+   "lines": [
+    16931,
+    17031
+   ],
+   "anchor": {
+    "line": 16938,
+    "words": "people and a new Syria. But it will not be evolved"
+   },
+   "speaker": "Jessup",
+   "questions": [
+    "C11.S4",
+    "C8.S7"
+   ],
+   "establishes": "Before the revolution he hoped for a renewed Eastern Christianity, liberty of conscience and women freed from harem and veil, and saw Muslims and Eastern Christians competing to found girls' schools.",
+   "limit": "A hope written by a missionary, not a record of events; it carries his assumptions about Islam and the Eastern churches."
+  },
+  {
+   "id": "p6",
+   "label": "The 1908 Constitution and religious liberty",
+   "ref": "Ch. XXX",
+   "lines": [
+    17033,
+    17165
+   ],
+   "anchor": {
+    "line": 17075,
+    "words": "The whole empire burst forth in universal rejoicing"
+   },
+   "speaker": "Jessup",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "News of the restored constitution, rejoicing, then backlash. Muslim and Jewish students at the Protestant college refused compulsory worship; it excused them temporarily, then required Bible classes, planning full attendance again from October 1909.",
+   "limit": "Jessup reports Beirut's mood and defends the college's rule; he calls the students' protest a rebellion. The scan has stray marks in places."
+  },
+  {
+   "id": "p7",
+   "label": "Censorship of the mission press",
+   "ref": "Ch. XX",
+   "lines": [
+    1482,
+    1545
+   ],
+   "anchor": {
+    "line": 1516,
+    "words": "The chief difficulty is with the"
+   },
+   "speaker": "Jessup",
+   "questions": [],
+   "establishes": "How Ottoman officials and censors handled the American Press and others: a closure and fine ordered in 1874, which the press protested; manuscripts returned mutilated; foreign books seized; newspaper columns struck out.",
+   "limit": "The press's own side of its disputes with government and Maronites."
+  },
+  {
+   "id": "p8",
+   "label": "The death of the poet Nasif el Yazigy",
+   "ref": "Ch. XIX",
+   "lines": [
+    484,
+    499
+   ],
+   "anchor": {
+    "line": 485,
+    "words": "acters of Syria died in Beirut, Sheikh Nasif el Yazigy"
+   },
+   "speaker": "Jessup, quoting Yazigy",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "Yazigy, a leading Arabic poet, had helped Eli Smith translate the Bible into Arabic; he died in February 1871, mourned by a great crowd.",
+   "limit": "A brief notice; Jessup's praise and his remark about Justinian's day are rhetoric."
+  }
+ ]
+}

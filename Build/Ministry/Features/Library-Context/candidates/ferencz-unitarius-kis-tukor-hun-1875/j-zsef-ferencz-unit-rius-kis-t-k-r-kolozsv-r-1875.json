@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "place",
-   "statement": "The library record for this copy gives Kolozsvár, printed by Stein, as the place of publication.",
+   "statement": "The library record for this copy gives Kolozsvár as the place of publication and Stein as publisher.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -125,10 +125,14 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "Ferencz writes as an insider. He traces Unitarian belief back to the first Christians and calls the first three centuries Unitarian ones.",
+   "statement": "Ferencz writes as an insider. He holds the Unitarian faith to be as old as Christianity and says the first three centuries could rightly be called Unitarian.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 265,
+     "words": "rán tul messze keresendő"
+    },
     {
      "line": 266,
      "words": "a keresztény vallással. Nevezetesen a három első"
@@ -138,7 +142,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "He praises Ferencz Dávid's teaching that Christ should not be worshipped as bold and vindicated only three hundred years later.",
+   "statement": "He praises Ferencz Dávid's teaching that Christ should not be worshipped as bold, and says it was vindicated only three hundred years later.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -185,17 +189,21 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "It reports contact with American and English Unitarians, including money collected for professorships at the Kolozsvár college.",
+   "statement": "It reports contact with English Unitarians since 1821 and with American ones, including American money raised for professorships at the Kolozsvár college.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 1704,
+     "words": "Az angol unitáriusok a magyarországiakkal 1821"
+    },
     {
      "line": 1786,
      "words": "Az amerikai unitáriusokkal a magyar unitárhisok"
     },
     {
-     "line": 1804,
-     "words": "lágkiáUitás alkalmával szerencsénk volt"
+     "line": 1825,
+     "words": "atyánkfiai már is tetemes segélyt gyűjtöttek kolozsvári"
     }
    ]
   },
@@ -219,7 +227,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The history is told from the church's side, with strong words for Jesuits and others; it needs checking against other accounts before being treated as settled.",
+   "statement": "The history is told from the church's side and calls the Jesuits branded enemies of purified faith and freedom; check it against other accounts before treating it as settled.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -247,6 +255,19 @@
     {
      "line": 8,
      "words": "OCR quality: readable Hungarian with accent errors"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Ferencz says the Trinity doctrine was wholly unknown in the church's first three centuries. This is his church's own claim about early Christianity, stated here in a brief opening sketch.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 267,
+     "words": "zadokban a szentháromság tana teljesen ismeretlen volt"
     }
    ]
   }
@@ -281,8 +302,8 @@
     "C4.S2",
     "C5.S1d"
    ],
-   "establishes": "Denies the Trinity, original sin and satisfaction through Christ's death; accepts from Scripture what agrees with Jesus' spirit, sound reason and conscience.",
-   "limit": "One pastor's summary of his church's position in 1875, partly answering critics; not a formally adopted confession."
+   "establishes": "Denies the Trinity, original sin, satisfaction through Christ's death and any hidden power in sacraments; accepts from Scripture only what agrees with Jesus' spirit, sound reason and conscience.",
+   "limit": "One pastor's summary of his church's position in 1875, partly answering critics."
   },
   {
    "id": "p2",
@@ -304,8 +325,8 @@
     "C4.S1",
     "C4.S3"
    ],
-   "establishes": "God is one in being and person; Jesus is the greatest prophet and model human; people are born innocent with free will and answer for their deeds.",
-   "limit": "A brief statement of principles; the author says their wording may differ among believers."
+   "establishes": "God is one in being and person; Jesus is the greatest prophet, Messiah and perfect human; the Spirit is God's power within; people are born innocent, with free will, and answer for their deeds.",
+   "limit": "A brief statement of principles by one pastor; he adds just after (line 2146) that unity lies in their spirit, not in single words."
   },
   {
    "id": "p3",
@@ -313,7 +334,7 @@
    "ref": "Hittani rész, principles 5-7",
    "lines": [
     2060,
-    2171
+    2164
    ],
    "anchor": {
     "line": 2070,
@@ -326,7 +347,7 @@
     "C3.S1"
    ],
    "establishes": "Scripture is inspired yet written by people; differing readings do not split the one church if all honour the law of love; the good are rewarded and the wicked punished after death.",
-   "limit": "His church's teaching as he states it; he does not say here what the punishment is or how long it lasts."
+   "limit": "His church's teaching as he states it. The words on reward and punishment after death are a single brief sentence."
   },
   {
    "id": "p4",
@@ -352,7 +373,7 @@
    "label": "Churches seized after 1693",
    "ref": "history",
    "lines": [
-    1040,
+    1036,
     1127
    ],
    "anchor": {
@@ -364,7 +385,7 @@
     "C9.S5"
    ],
    "establishes": "Under Habsburg rule the Unitarians lost their Kolozsvár college, then the main church in 1716, further churches, and political office.",
-   "limit": "The church's own memory of persecution; dates and blame rest on this account alone here."
+   "limit": "The church's own memory of persecution, told by one of its pastors; dates and blame should be checked elsewhere."
   },
   {
    "id": "p6",
@@ -382,9 +403,10 @@
    "questions": [
     "C7.S4",
     "C2.S8",
-    "C7.S3"
+    "C7.S3",
+    "C7.S6"
    ],
-   "establishes": "Churches have no images, altar or candles; the pulpit with the Bible is chief. Describes singing, free or read prayer, preaching and private worship.",
+   "establishes": "Churches have no images, altar or candles; the pulpit with the Bible is the chief ornament. Describes singing, free or read prayer, preaching, private worship, and the feasts kept.",
    "limit": "A description of practice as of 1875, with local differences the text itself notes."
   },
   {
@@ -403,9 +425,10 @@
    "questions": [
     "C7.S1",
     "C7.S2",
-    "C4.S5"
+    "C4.S5",
+    "C3.S7"
    ],
-   "establishes": "Infants are baptised, though baptism is not needed for salvation. The Supper is a memorial meal, usually four times a year; unconfirmed children and some others may not take it.",
+   "establishes": "Infants are baptised, though a child dying unbaptised is not damned. The Supper is a memorial meal, usually four times a year; unconfirmed children and some others may not take it.",
    "limit": "The rules and customs as one pastor sets them out; they show intended practice, not how every congregation behaved."
   },
   {
@@ -413,8 +436,8 @@
    "label": "Funerals and no masses for the dead",
    "ref": "Szertartási rész, end of funeral rite",
    "lines": [
-    3990,
-    4019
+    3994,
+    4017
    ],
    "anchor": {
     "line": 4010,
@@ -425,7 +448,7 @@
     "C3.S5"
    ],
    "establishes": "Church rites end with burial: the church holds no mass for the souls of the dead and keeps no feast for them.",
-   "limit": "States what this church does not do; it does not argue the question of the state after death."
+   "limit": "States what this church does; it is not an argument about the state of the soul after death."
   }
  ]
 }

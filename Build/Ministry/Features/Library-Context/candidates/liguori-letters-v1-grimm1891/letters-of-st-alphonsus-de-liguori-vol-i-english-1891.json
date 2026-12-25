@@ -1,0 +1,376 @@
+{
+ "schema_version": 1,
+ "work_key": "liguori-letters-v1-grimm1891/letters-of-st-alphonsus-de-liguori-vol-i-english-1891",
+ "file": "liguori_letters-v1_grimm1891.txt",
+ "title": "Letters of St. Alphonsus de Liguori, volume one (English, 1891)",
+ "row_ids": [
+  "liguori_letters-v1_grimm1891--letters-of-st-alphonsus-de-liguori-vol-i-english-1891"
+ ],
+ "work_lines": [
+  2256,
+  29521
+ ],
+ "in_brief": "Letters of Alphonsus de Liguori from 1730 to early 1762, in English translation. They go to nuns, priests, officials and others about his new missionary community, prayer and conscience. An Italian editor's preface and notes accompany them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are letters of Alphonsus de Liguori, whom the title page calls founder of the Congregation of the Most Holy Redeemer, edited in English by Eugene Grimm.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "TRANSLATED FROM THE ITALIAN."
+    },
+    {
+     "line": 2643,
+     "words": "ST. ALPHONSUS MARIA DE LIGUORI"
+    },
+    {
+     "line": 222,
+     "words": "and Founder of the Congregation"
+    },
+    {
+     "line": 229,
+     "words": "REV. EUGENE GRIMM"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The general correspondence printed here runs from October 1730 to early 1762, ending in this volume with letters numbered up to 373.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2661,
+     "words": "October 29, 1730"
+    },
+    {
+     "line": 29470,
+     "words": "[January, 1762.]"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The letters are printed in English, translated from the Italian, with Latin phrases and scattered brackets from the editors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "TRANSLATED FROM THE ITALIAN."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is volume 18 of the Centenary Edition (1891). It carries an Italian editor's preface dated Rome, June 1887.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 259,
+     "words": "which is Vol. XVIII. of the new and complete edition"
+    },
+    {
+     "line": 2640,
+     "words": "ROME, June 19, 1887"
+    },
+    {
+     "line": 261,
+     "words": "Centenary Edition.\""
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The Italian editor says he used originals, old copies and earlier editions, mainly the Roman one, and that in 1887 more than three hundred letters were still missing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2496,
+     "words": "beatification shows us that more than three hundred letters"
+    },
+    {
+     "line": 2551,
+     "words": "excellent copies in the general archives"
+    },
+    {
+     "line": 2560,
+     "words": "we have closely followed the Roman edition"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The Italian editor found that the Roman edition, which he often follows, sometimes left out parts of letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2569,
+     "words": "we had at hand, we found more than one omission"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The Italian editor says that from 1758 an illness made Alphonsus use a secretary. Alphonsus himself says he could still force himself to write a little when needed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2525,
+     "words": "for from the year 1758 he required the services of an amanuensis"
+    },
+    {
+     "line": 2535,
+     "words": "necessary little by little"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Where a letter had no date, the Italian editor worked one out from its contents and marked it with a special sign.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2521,
+     "words": "elate from the matter treated ; we have marked with a special"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "Part One holds general letters to his own congregation and to outsiders of every class. Letters on his books and as bishop are placed in a second part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2584,
+     "words": "In the first division we place all the letters"
+    },
+    {
+     "line": 2590,
+     "words": "In the second part we shall place, first, the letters"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Recipients include nuns, priests, a cardinal, his own father and the King of Naples.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2653,
+     "words": "To Mother Angiola del Cielo"
+    },
+    {
+     "line": 8716,
+     "words": "To Cardinal Giuseppe Spinelli"
+    },
+    {
+     "line": 450,
+     "words": "To His FATHER DON GIUSEPPE DE LIGUORI"
+    },
+    {
+     "line": 7386,
+     "words": "To the King of Naples."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Many letters concern his new community, its houses and missions. One petition says its members had lived together at Scala since 1732.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7401,
+     "words": "Since the year 1732, we have been living together for the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "He writes as a Catholic priest and founder, and often directs consciences with commands and appeals to obedience. The editor's preface admires him as a saint.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6649,
+     "words": "I beg you, and I command you, never to omit holy"
+    },
+    {
+     "line": 2282,
+     "words": "saints the heroes of humanity"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The editor's footnotes are printed among the letters, and the scanned text has some garbled characters. Check a footnote is not read as the author's words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2666,
+     "words": "Mother Angiola del Cielo, called in the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Italian editor's preface, lines 2256-2645; letters name their own places of writing and no single place applies"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Must a priest go to preach to the heathen?",
+   "ref": "Letter 17 (July 1734)",
+   "lines": [
+    4726,
+    4834
+   ],
+   "anchor": {
+    "line": 4826,
+    "words": "Thus at least aliter subveniri potest"
+   },
+   "speaker": "Alphonsus, to Father Tommaso Pagano",
+   "questions": [],
+   "establishes": "Alphonsus weighs theologians' rules on grave and extreme need, and concludes that a person is excused from going if others can help.",
+   "limit": "A case of moral theology about one mission field. A footnote says he had himself wished to go to heathen countries, and that Monsignor Falcoia and Father Pagano forbade it in 1734."
+  },
+  {
+   "id": "p2",
+   "label": "Refusing to be made a bishop",
+   "ref": "Letter 30 (August 1736)",
+   "lines": [
+    5636,
+    5672
+   ],
+   "anchor": {
+    "line": 5651,
+    "words": "do not mention it to me any more"
+   },
+   "speaker": "Alphonsus, to his father, Don Giuseppe",
+   "questions": [],
+   "establishes": "He says he would refuse even the see of Naples to keep his work, and that his institute's Rule requires renouncing the episcopate and dignities.",
+   "limit": "A letter of 1736. It shows his mind then, not what he did later: the title page calls him Bishop of Saint Agatha."
+  },
+  {
+   "id": "p3",
+   "label": "Do not give up Communion",
+   "ref": "Letter 44 (January 1740)",
+   "lines": [
+    6633,
+    6693
+   ],
+   "anchor": {
+    "line": 6649,
+    "words": "never to omit holy"
+   },
+   "speaker": "Alphonsus, to a nun at Fisciano",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He orders a troubled nun to keep receiving Communion unless she can swear at once that she deliberately consented to the temptation.",
+   "limit": "One director's command to one scrupulous or tempted nun, resting on obedience. It is not a general rule for all."
+  },
+  {
+   "id": "p4",
+   "label": "A short method of mental prayer",
+   "ref": "Letter 54 (December 1742)",
+   "lines": [
+    7290,
+    7380
+   ],
+   "anchor": {
+    "line": 7301,
+    "words": "Mental prayer has three parts"
+   },
+   "speaker": "Alphonsus, to Don Matteo Greco",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "A practical outline of meditation in three parts, with acts of faith and humility, affections, petitions, resolutions, and help for times of dryness.",
+   "limit": "A written summary for one man. It shows a method taught, not how ordinary people actually prayed."
+  },
+  {
+   "id": "p5",
+   "label": "Asking the King for a house among the rural poor",
+   "ref": "Letter 55 (late 1742)",
+   "lines": [
+    7384,
+    7427
+   ],
+   "anchor": {
+    "line": 7401,
+    "words": "Since the year 1732"
+   },
+   "speaker": "Alphonsus and three companions, to the King of Naples",
+   "questions": [],
+   "establishes": "The priests describe their work among country people with little spiritual help and ask leave to build a house and chapel near Nocera.",
+   "limit": "A petition to a ruler, written to win approval. Its account of need and success is the petitioners' own."
+  },
+  {
+   "id": "p6",
+   "label": "Against elaborate music in a convent",
+   "ref": "Letter 71 (early 1746)",
+   "lines": [
+    8825,
+    8950
+   ],
+   "anchor": {
+    "line": 8846,
+    "words": "As for figured music"
+   },
+   "speaker": "Alphonsus, writing as 'we' for the preachers, to nuns at Foggia",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The letter condemns figured music as unsuitable for pious people and above all for nuns, and explains what the preachers had said about officials' spending under a papal order.",
+   "limit": "A judgement for one monastery, about one style of music. It is not a verdict on all singing."
+  },
+  {
+   "id": "p7",
+   "label": "Comfort for a sister near despair",
+   "ref": "Letter 152 (July 1753)",
+   "lines": [
+    14924,
+    15066
+   ],
+   "anchor": {
+    "line": 14935,
+    "words": "why didst thou doubt"
+   },
+   "speaker": "Alphonsus, to Sister Anna Camilla de' Leoni",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "He assures her God loves her and that temptations she hates are no sin. He tells her to keep Communion, obey, look cheerful before the sisters, and not beg God to end the trial.",
+   "limit": "Spiritual direction to one nun in one trial. It does not speak to illness or give medical counsel."
+  }
+ ]
+}

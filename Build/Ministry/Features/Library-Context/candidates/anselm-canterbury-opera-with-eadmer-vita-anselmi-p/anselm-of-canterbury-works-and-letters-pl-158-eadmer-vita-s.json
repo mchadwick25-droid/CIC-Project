@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "anselm-canterbury-opera-with-eadmer-vita-anselmi-p/anselm-of-canterbury-works-and-letters-pl-158-eadmer-vita-s",
+ "file": "anselm-canterbury_opera-with-eadmer-vita-anselmi-pl158-lat_migne1864.txt",
+ "title": "Anselm of Canterbury's works and early letters, with Eadmer's Life of him (Patrologia Latina 158)",
+ "row_ids": [
+  "anselm-canterbury_opera-with-eadmer-vita-anselmi-pl158-lat_migne1864--anselm-of-canterbury-works-and-letters-pl-158-eadmer-vita-s-anse"
+ ],
+ "work_lines": [
+  264,
+  90901
+ ],
+ "in_brief": "A Latin volume holding the Life of Anselm by his companion Eadmer, Anselm's works of reasoning about God and salvation, prayers and meditations, and letters written before he was archbishop. The editors reject or question some works long printed under his name. The scan mixes columns and is only fair.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The contents list opens with prefatory matter and Eadmer's Life with its supplement, then Anselm's doctrinal works, devotional writings and the first two books of letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 324,
+     "words": "AUCTORE EADMERO"
+    },
+    {
+     "line": 496,
+     "words": "cpistolas contincns quai"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Life of Anselm printed here is by Eadmer, not by Anselm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88345,
+     "words": "Viia sancti Aoselmi auctore Eadraero"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "Eadmer's prologue presents this Life as a companion to another work of his, arranged so that each helps the reader understand the other.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3469,
+     "words": "curavi disponerc , ul quamvis aliud opus quo"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The title page names Gerberon's edition, enlarged in a new printing under J.-P. Migne, as the first volume of Anselm's collected works.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 275,
+     "words": "D. GABRIELIS GEKBEHOIN"
+    },
+    {
+     "line": 283,
+     "words": "ACCURANTE J.-P. MIGNE"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The text is Latin in two columns. The repository's file header rates the scan only fair.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The editors set aside some works in an appendix. They reject the Elucidarium as unworthy of Anselm's name and explain their doubts about others printed there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2761,
+     "words": "judicalum cst"
+    },
+    {
+     "line": 2771,
+     "words": "Censura libri De conceplione beativ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Eadmer dates Anselm's death to April 1109, on the Wednesday before the day of the Lord's Supper.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8363,
+     "words": "millcsimo ccntcsimo nono"
+    },
+    {
+     "line": 8474,
+     "words": "Kalendas Maii, anno videliccl"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Anselm's preface to Why God Became Man says some people copied its first parts before it was finished, without his knowledge, so he completed it in more haste than he wished.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26511,
+     "words": "parlcs ejus, mc ncsciontc, sihi transcribcbanf"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Why God Became Man answers a question that Anselm says unbelievers raise in mockery and many believers turn over in their hearts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26590,
+     "words": "objicere , et iideles"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The Proslogion's preface says an earlier work, the Monologion, was written at some brothers' entreaty, and that he then sought a single argument for God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16888,
+     "words": "Postquam opusculum quoddam"
+    },
+    {
+     "line": 16890,
+     "words": "precibus qiiorumdam fratrum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Eadmer writes as one of those who waited on Anselm in his last illness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8375,
+     "words": "nos qui ei servicbamus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The Life reports wonders, such as balsam multiplying while Anselm's body was anointed, which Eadmer says happened under his own hand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8443,
+     "words": "copia sui manum meam com"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "After the Life the editors add a supplement, headed as taken from Wharton's Anglia sacra, with further stories about Anselm.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8516,
+     "words": "AD EADMERI LIBROS DE VITA"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The editors say Anselm certainly wrote prayers and meditations, and cite Eadmer for it. They judge each printed piece separately, to show which are truly his.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1785,
+     "words": "Sancliim Auselmum oraliones sivc incdilationcs"
+    },
+    {
+     "line": 1856,
+     "words": "Non tina vero :elale, scd divcrsis lemporibns"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The editors' note orders the letters by Anselm's office: Book I holds those written before he was abbot, Book II those he wrote as abbot of Bec.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76640,
+     "words": "Ko itaipte ordine ipsius epistolas"
+    },
+    {
+     "line": 76641,
+     "words": "quas scripsil nondu.n abbas"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "when Eadmer wrote the Life: its prologue, lines 3441-3478, and its ending, lines 8322-8515"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Seeking God and the argument for his existence",
+   "ref": "Proslogion, chapters 1-3",
+   "lines": [
+    16976,
+    17207
+   ],
+   "anchor": {
+    "line": 17127,
+    "words": "quoau majus cogitari ncquit"
+   },
+   "speaker": "Anselm, praying and reasoning",
+   "questions": [
+    "C2.S1",
+    "C2.S6"
+   ],
+   "establishes": "Anselm prays to find God whom he cannot see, then argues that that than which nothing greater can be thought exists in reality, not only in the mind.",
+   "limit": "A believer's reasoning from faith, addressed to God. It is one argument by one thinker. The scan is badly damaged at the start of chapter 1 and mixes its columns."
+  },
+  {
+   "id": "p2",
+   "label": "Why only one who is God and man could make satisfaction",
+   "ref": "Why God Became Man, Book II, ch. 6",
+   "lines": [
+    29392,
+    29494
+   ],
+   "anchor": {
+    "line": 29422,
+    "words": "nisi Deus, nec dcbct nisi homo"
+   },
+   "speaker": "Anselm in dialogue with his questioner Boso",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "The debt for sin exceeds all that is not God; only God can pay it and only a human ought to, so a God-man must.",
+   "limit": "One step in a long argument that depends on what comes before it, in Anselm's own reasoning. The scan runs the end of chapter 5 into these lines."
+  },
+  {
+   "id": "p3",
+   "label": "Do unbaptised infants perish",
+   "ref": "On the Virginal Conception and Original Sin, ch. 28",
+   "lines": [
+    33604,
+    33623
+   ],
+   "anchor": {
+    "line": 33606,
+    "words": "non putant infanles debtre damnari"
+   },
+   "speaker": "Anselm, answering those who deny it",
+   "questions": [
+    "C4.S2",
+    "C3.S7"
+   ],
+   "establishes": "Against those unwilling to accept it, Anselm argues that no one with any sin is saved, so anyone born in original sin without its forgiveness is condemned.",
+   "limit": "One theologian's argument. The chapters around it say how he understands original sin and what baptism does."
+  },
+  {
+   "id": "p4",
+   "label": "Anselm rebukes an abbot for beating boys",
+   "ref": "Eadmer, Life of Anselm, Book I, ch. 4",
+   "lines": [
+    4766,
+    4871
+   ],
+   "anchor": {
+    "line": 4774,
+    "words": "Non cessatis, inquit"
+   },
+   "speaker": "Eadmer narrating a conversation between Anselm and an abbot",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Told boys in a monastery are beaten day and night, Anselm likens them to a cramped sapling and gold shaped gently, urging kindness with discipline.",
+   "limit": "About boys given to a monastery, not children at home. Eadmer reports it to show Anselm's wisdom."
+  },
+  {
+   "id": "p5",
+   "label": "Was Archbishop Elphege a martyr",
+   "ref": "Eadmer, Life of Anselm, Book I",
+   "lines": [
+    5266,
+    5473
+   ],
+   "anchor": {
+    "line": 5389,
+    "words": "Elfegus uoluit facere"
+   },
+   "speaker": "Eadmer, reporting Lanfranc's question and Anselm's answer",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Lanfranc doubts that Elphege died for Christ. Anselm answers that he died rather than wrong his people, so for justice, and so for Christ. Lanfranc accepts this and has Elphege honoured as a martyr.",
+   "limit": "Eadmer's report of a talk between two churchmen about one death. Eadmer adds that Elphege was also killed for resisting pagans. The scan mixes the columns."
+  },
+  {
+   "id": "p6",
+   "label": "Anselm's death, anointing and burial",
+   "ref": "Eadmer, Life of Anselm, Book II",
+   "lines": [
+    8322,
+    8513
+   ],
+   "anchor": {
+    "line": 8363,
+    "words": "Manducabat lamcn nalurx"
+   },
+   "speaker": "Eadmer, who was present",
+   "questions": [
+    "C12.S5",
+    "C13.S3"
+   ],
+   "establishes": "Anselm weakens, blesses those round him, dies on sackcloth and ashes among his monks, and is anointed and buried; Eadmer reports balsam multiplying.",
+   "limit": "A devoted companion's account of his master. The wonders are his testimony. The scan mixes its columns, so the order of lines is confused."
+  },
+  {
+   "id": "p7",
+   "label": "A sinner's prayer to Mary",
+   "ref": "Prayers, no. 50 (old 49), to the Virgin Mary",
+   "lines": [
+    68379,
+    68524
+   ],
+   "anchor": {
+    "line": 68387,
+    "words": "Sancia, ei intcrsanctnsposlDcum"
+   },
+   "speaker": "The person praying, in a prayer printed among Anselm's",
+   "questions": [
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "The one praying calls Mary holiest after God and begs her to heal a soul sick with sins, too ashamed to show them.",
+   "limit": "A written prayer. The editors think it one of the longer prayers Anselm mentions writing before he was abbot. These lines do not show how widely it was used."
+  }
+ ]
+}

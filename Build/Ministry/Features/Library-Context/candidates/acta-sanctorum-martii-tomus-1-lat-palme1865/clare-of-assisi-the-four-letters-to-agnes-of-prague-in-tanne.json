@@ -10,7 +10,7 @@
   136341,
   136832
  ],
- "in_brief": "Four letters in Clare's name to Agnes, a king's daughter of Bohemia who chose poverty over an imperial marriage. They praise poverty, urge her to hold her course, teach meditation on Christ and answer a question about fasting. This printing is Joannes Tanner's Latin rendering.",
+ "in_brief": "Four letters in Clare's name to Agnes, a king's daughter of Bohemia who chose poverty over an imperial marriage. They praise poverty, urge her to hold her course, teach meditation on Christ and answer a question about fasting. This printing is Joannes Tanner's Latin rendering. An editor in 1915 thought them genuine, but one critic denied it.",
  "claims": [
   {
    "id": "c1",
@@ -87,20 +87,36 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The second letter urges Agnes to follow Brother Elias, Minister General of the order, so it was written while he held that office.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "Seton (1915) tentatively dates the first letter before Agnes entered her convent in 1234, the second before Elias was deposed in 1239, the third before May 1238, the fourth shortly before Clare's death in 1253.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 136541,
-     "words": "les viam mandatorum Dei, sequarisque consilia"
+     "file": "agnes-prague_some-new-sources-for-the-life-of-blessed-agnes-of-bohemia_seton1915.txt",
+     "line": 2944,
+     "words": "The  first  Letter  may  be  assigned  to  the  period  preceding"
+    },
+    {
+     "file": "agnes-prague_some-new-sources-for-the-life-of-blessed-agnes-of-bohemia_seton1915.txt",
+     "line": 2970,
+     "words": "It  is  known  that  Elias  of  Cortona  was  deposed"
+    },
+    {
+     "file": "agnes-prague_some-new-sources-for-the-life-of-blessed-agnes-of-bohemia_seton1915.txt",
+     "line": 3005,
+     "words": "If  it  be  so,  then  it  appears  likely  that  the  Letter  was"
+    },
+    {
+     "file": "agnes-prague_some-new-sources-for-the-life-of-blessed-agnes-of-bohemia_seton1915.txt",
+     "line": 3053,
+     "words": "was  written  within  a  very  short  period  before  Saint  Clare's"
     }
    ]
   },
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "Clare writes as a poor sister to a royal one, from inside the same vowed life: she fasts daily herself and speaks of Francis as their father.",
+   "statement": "Clare writes as a poor sister to a royal one, from inside a vowed life: she and her healthy sisters fast daily, and she speaks of Francis as their father.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -117,7 +133,7 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "This printing is Latin made by Joannes Tanner, a Jesuit, and sent to the editors. It is a translation, so its phrases are not Clare's own words.",
+   "statement": "This printing is Latin made by Joannes Tanner, a Jesuit, and sent to the editors. It is a translator's rendering, so its phrases should not be quoted as Clare's own words.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -186,8 +202,8 @@
    "id": "c11",
    "field": "caution",
    "statement": "The text here is a machine scan of the Latin, with misread letters and marginal notes running into the lines. Check wording against the page before quoting.",
-   "basis": "text",
-   "confidence": "Documented",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 136689,
@@ -198,12 +214,73 @@
      "words": "Mihijam gratia Dei constat certo, quod dighissima"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Authorship has been questioned. Seton in 1915 saw little reason to doubt the letters and says critics generally accepted them, but reports that Van Ortroy denied their authenticity altogether.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "agnes-prague_some-new-sources-for-the-life-of-blessed-agnes-of-bohemia_seton1915.txt",
+     "line": 2928,
+     "words": "There  appears  little  reason  to  doubt  the  authenticity"
+    },
+    {
+     "file": "agnes-prague_some-new-sources-for-the-life-of-blessed-agnes-of-bohemia_seton1915.txt",
+     "line": 2931,
+     "words": "although  Pere  Van  Ortroy  now  denies"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Seton says the Bollandists first printed the letters, in 1668. He found five manuscripts of them in German, the oldest from the fourteenth century, and before that only the first letter was known in manuscript.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "agnes-prague_some-new-sources-for-the-life-of-blessed-agnes-of-bohemia_seton1915.txt",
+     "line": 2903,
+     "words": "letters  were  first  published  by  the  Bollandists"
+    },
+    {
+     "file": "agnes-prague_some-new-sources-for-the-life-of-blessed-agnes-of-bohemia_seton1915.txt",
+     "line": 1228,
+     "words": "five  contain  the  Letters  from  Saint  Clare  to  Blessed  Agnes"
+    },
+    {
+     "file": "agnes-prague_some-new-sources-for-the-life-of-blessed-agnes-of-bohemia_seton1915.txt",
+     "line": 2925,
+     "words": "version  of  the  text,  viz.  that  contained  in  the  fourteenth"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The end of the fourth letter differs between copies. Here Agnes of Bohemia is addressed as \"our sister Agnes\"; in the German manuscripts Clare's own sister Agnes sends greetings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136823,
+     "words": "exardesco. Filiabus tuis me, et filias meas"
+    },
+    {
+     "file": "agnes-prague_some-new-sources-for-the-life-of-blessed-agnes-of-bohemia_seton1915.txt",
+     "line": 3035,
+     "words": "Blessed  Agnes.  In  the  Bollandist  version  the"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "date",
-   "looked_in": "a year for any of the four letters: the letters, lines 136341-136832, and the commentary before them, lines 135360-135866"
+   "looked_in": "a year stated in the letters themselves: lines 136341-136832"
   },
   {
    "field": "language",
@@ -234,7 +311,7 @@
     "C8.S1"
    ],
    "establishes": "Clare praises Agnes for choosing Christ and poverty over the emperor, holds that the kingdom is promised to the poor, and cites the camel and the needle.",
-   "limit": "One abbess's encouragement to a sister under vows, not a rule for all Christians. A translator's Latin."
+   "limit": "Clare's encouragement to one royal woman who had chosen this life, not a rule for all Christians. A translator's Latin."
   },
   {
    "id": "p2",
@@ -253,7 +330,8 @@
     "C8.S1"
    ],
    "establishes": "Agnes is told to remember her calling, to set Brother Elias's counsel above other advice, to refuse anyone who would turn her aside, and to share the crucified Christ's suffering.",
-   "limit": "Advice to one woman about one contested choice; the letter does not name who might dissuade her. A translator's Latin."
+   "limit": "Advice to one woman; the letter does not name who might dissuade her. A translator's Latin.",
+   "read_with": "The words \"of the whole order\" after Elias's title are lacking in the German manuscripts (Seton 1915, introduction, p. 53, note)."
   },
   {
    "id": "p3",
@@ -293,8 +371,8 @@
     "C8.S5",
     "C12.S1"
    ],
-   "establishes": "The healthy eat Lenten food and fast daily, with stated exceptions; the weak may eat anything. Clare asks Agnes to give up excessive abstinence, since their bodies are not bronze or stone.",
-   "limit": "The practice of these sisters only. The wording of Francis's admonition reaches us here through Clare and then a translator."
+   "establishes": "The healthy eat Lenten food and fast daily, with stated exceptions; the weak may eat anything. Clare asks Agnes to give up excessive abstinence, since their bodies are weak and lack the strength of stone.",
+   "limit": "The practice of these sisters only, reaching us through Clare and a translator. The scan has \"cereum\" (of wax) where the German version has a body not \"of bronze\"."
   },
   {
    "id": "p5",

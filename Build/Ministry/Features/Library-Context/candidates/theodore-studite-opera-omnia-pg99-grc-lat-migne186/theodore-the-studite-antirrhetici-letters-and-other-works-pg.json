@@ -214,9 +214,9 @@
   {
    "id": "c12",
    "field": "place",
-   "statement": "The first letter in the collection, to Plato, was written in exile after the writer and companions had reached Thessalonica.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The printed Latin places the first letter in the collection, to Plato, at Thessalonica in exile; the city's name stands there in the editor's brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 76371,
@@ -251,6 +251,40 @@
     {
      "line": 8,
      "words": "OCR quality: fair: two columns"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "A notice reprinted in the volume puts Theodore's birth in 759 and his death in 826, which bounds the works that are truly his.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 354,
+     "words": "in eadem urbe est a. C. 759"
+    },
+    {
+     "line": 367,
+     "words": "Sancti Tryphonis obiit a. 826"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The volume prints a hymn for the restoration of images among Theodore's works, but its own notice reports Baronius's judgement that it was written years after his death.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 311,
+     "words": "Canon epinicius in erectione SS. imaginum"
+    },
+    {
+     "line": 679,
+     "words": "Sed monet doctissimus cardinalis"
     }
    ]
   }
@@ -300,7 +334,7 @@
     "C6.S2",
     "C6.S3"
    ],
-   "establishes": "Secular cases belong to the emperor, divine doctrine to the apostles' successors, listed as five sees with Rome first; a union needs all five.",
+   "establishes": "Secular cases belong to the emperor, divine doctrine to the apostles' successors, listed as five sees with Rome first. Reunion needs the five to agree; failing that, both sides should send to Rome.",
    "limit": "One abbot's argument in a live dispute, pressed on an official. It states what he holds should happen, not settled practice."
   },
   {
@@ -340,13 +374,13 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "The writers call the pope keeper of the keys and rock of the faith, describe persecution over images, and ask him to condemn the opposing synod.",
+   "establishes": "The writers call the pope keeper of the keys and rock of the faith, describe persecution over images, and ask him to condemn by synod those responsible.",
    "limit": "A joint petition from persecuted monks, in the high language of appeal. It is not Theodore alone, nor the whole eastern church."
   },
   {
    "id": "p5",
    "label": "What to do after a man has hanged himself",
-   "ref": "Letters II, 42, to Laurentius",
+   "ref": "Letters II, 153, to Laurentius (the scan misprints the number as XLII)",
    "lines": [
     123658,
     123906
@@ -365,7 +399,7 @@
   {
    "id": "p6",
    "label": "Theodore's confession of faith, images and relics",
-   "ref": "Testament, sections II onward",
+   "ref": "Testament, section II",
    "lines": [
     154796,
     155110
@@ -400,7 +434,7 @@
     "C10.S3",
     "C6.S1"
    ],
-   "establishes": "Theodore names a superior, then one the brothers agree on; the abbot is to own nothing, hold no slave, who bears God's image, and keep goods common.",
+   "establishes": "Theodore names a superior, then one the brothers agree on. The abbot is to own nothing, keep goods common, and hold no slave, since a human being is made in God's image.",
    "limit": "A rule for monks: the same line says slaveholding, like marriage, is allowed to people in the world. It is not a general abolition."
   }
  ]

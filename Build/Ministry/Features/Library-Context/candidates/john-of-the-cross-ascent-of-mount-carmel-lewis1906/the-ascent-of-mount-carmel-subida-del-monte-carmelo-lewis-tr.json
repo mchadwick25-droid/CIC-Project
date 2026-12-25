@@ -1,0 +1,416 @@
+{
+ "schema_version": 1,
+ "work_key": "john-of-the-cross-ascent-of-mount-carmel-lewis1906/the-ascent-of-mount-carmel-subida-del-monte-carmelo-lewis-tr",
+ "file": "john-of-the-cross_ascent-of-mount-carmel_lewis1906.txt",
+ "title": "The Ascent of Mount Carmel",
+ "row_ids": [
+  "john-of-the-cross_ascent-of-mount-carmel_lewis1906--ascent"
+ ],
+ "work_lines": [
+  100,
+  18061
+ ],
+ "in_brief": "John of the Cross takes his poem 'In a dark night' as the ground of a treatise on the way to union with God. He wrote at the request of friars and nuns of his order. The 1906 editor says the book is unfinished.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names St. John of the Cross as author, David Lewis as translator, and Benedict Zimmerman as corrector and author of a prefatory essay.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "ASCENT OF MOUNT CARMEL"
+    },
+    {
+     "line": 115,
+     "words": "THE DEVELOPMENT OF MYSTICISM"
+    },
+    {
+     "line": 1611,
+     "words": "Fr. BENEDICT ZIMMERMAN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1906 editor says John wrote the Ascent and the Obscure Night in 1578.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1199,
+     "words": "namely, the 'Ascent of Mount Carmel' and the 'Obscure"
+    },
+    {
+     "line": 1211,
+     "words": "Night of the Soul,' in 1578; an explanation of the"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "John says his chief aim is to address friars and nuns of the primitive observance of his Carmelite order, who asked him for the work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1998,
+     "words": "all, but only to certain persons of our holy order of Mount"
+    },
+    {
+     "line": 2001,
+     "words": "their request I have undertaken my"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He says many souls fail to advance into divine union because they lack fit and wise directors, and some confessors, lacking experience, harm them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1799,
+     "words": "great necessities of many souls"
+    },
+    {
+     "line": 1860,
+     "words": "Some confessors and spiritual directors, because they"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The book is a prose treatise built on John's poem 'In a dark night'. He promises to take each line in turn; the 1906 editor notes that he drops the poem early in Book II.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1654,
+     "words": "together, because that which I have to say is founded"
+    },
+    {
+     "line": 1656,
+     "words": "may be comprehended at once. I shall also transcribe"
+    },
+    {
+     "line": 1386,
+     "words": "chapter of the second book, dropped it altogether."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "John says he trusts solely to Scripture as a guide that cannot mislead, while accepting help from experience and learning. He submits himself to the Catholic Church's judgment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1784,
+     "words": "both may mislead me ; but solely to the Holy"
+    },
+    {
+     "line": 1790,
+     "words": "holy mother the Catholic Church. I resign myself"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "John wrote in Spanish. The editor says his works were first published in Spanish in 1619, and this is David Lewis's English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1590,
+     "words": "XXI. The works of S. John of the Cross were first"
+    },
+    {
+     "line": 1591,
+     "words": "published in Spanish in 1619."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The 1906 editor calls this volume a reprint of Lewis's 1888 second edition with a few printer's errors corrected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1605,
+     "words": "In the second edition (Thomas Baker, 1888)"
+    },
+    {
+     "line": 1607,
+     "words": "The present volume is"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor says John planned four books but did not even finish the third, which breaks off in the treatment of the sources of joy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1386,
+     "words": "first intended to complete his work in four books"
+    },
+    {
+     "line": 1389,
+     "words": "the third book, breaking off in the middle of the treatise"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The editor says the whole work rests on Thomas Aquinas's account of the soul and virtues, and that John does not seem to have studied the Fathers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1414,
+     "words": "already been stated the whole work is based upon the view"
+    },
+    {
+     "line": 1227,
+     "words": "or at least, allegorical in the extreme. He does not seem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editor notes that John was Teresa of Avila's confessor and director at the Incarnation, and argues he had read her three main works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1263,
+     "words": "whose writings he was thoroughly familiar: S. Teresa."
+    },
+    {
+     "line": 1276,
+     "words": "works. But it can also be proved that S. John,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Zimmerman's prefatory essay comes first and is the editor's own voice, not John's. The page is a scan, with running heads and damaged words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1611,
+     "words": "Fr. BENEDICT ZIMMERMAN"
+    },
+    {
+     "line": 1643,
+     "words": "ASCENT OF MOUNT CARMEL"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "David Lewis's Life of John says the Ascent and the Obscure Night were written in the Monastery of Mount Calvary, where he began to write on mystical theology.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "john-of-the-cross_life_lewis1873.txt",
+     "line": 6034,
+     "words": "In the Monastery of Mount Calvary, the saint"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editor pairs this book with the 'Obscure Night'. The Ascent treats purgation as far as human effort under grace can go; the other treats what God does where effort fails.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1403,
+     "words": "deals with the active purgation of the senses, the intellect"
+    },
+    {
+     "line": 1408,
+     "words": "'Obscure Night' treats of the passive purgation of the"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The night of purgation and confessors who misread it",
+   "ref": "Prologue",
+   "lines": [
+    1768,
+    2012
+   ],
+   "anchor": {
+    "line": 1874,
+    "words": "and dryness, such"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C14.S2"
+   ],
+   "establishes": "John says souls in dryness may be told that melancholy or secret sin causes it, and that this deepens their pain when God is purifying them.",
+   "limit": "His counsel to directors and those under direction. He also warns that some trouble really is imperfection."
+  },
+  {
+   "id": "p2",
+   "label": "The narrow way and self-denial",
+   "ref": "Book II, chapter 7",
+   "lines": [
+    5322,
+    5650
+   ],
+   "anchor": {
+    "line": 5389,
+    "words": "any man will follow Me, let him deny himself"
+   },
+   "speaker": "John of the Cross",
+   "questions": [],
+   "establishes": "He reads the narrow gate and the cross as detachment from sense and spiritual things, and faults those who seek sweetness in God.",
+   "limit": "Teaching aimed at those seeking union. It is one friar's reading of Scripture."
+  },
+  {
+   "id": "p3",
+   "label": "Three signs for leaving meditation",
+   "ref": "Book II, chapter 13",
+   "lines": [
+    6756,
+    6891
+   ],
+   "anchor": {
+    "line": 6790,
+    "words": "clear the way of all other low forms and images,"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He gives three signs, all needed together, for passing from meditation to contemplation, and warns that melancholy can also stop a person meditating.",
+   "limit": "Spiritual direction for contemplatives. It is not a general rule of prayer."
+  },
+  {
+   "id": "p4",
+   "label": "Nothing further to be sought beyond Christ",
+   "ref": "Book II, chapter 22",
+   "lines": [
+    9569,
+    10154
+   ],
+   "anchor": {
+    "line": 9650,
+    "words": "the evangelical law promulgated in this day"
+   },
+   "speaker": "John of the Cross, partly voicing God in his own words",
+   "questions": [
+    "C2.S4",
+    "C13.S3"
+   ],
+   "establishes": "He argues God has spoken all in his Son, so seeking new revelations is wrong, and what seems revealed should be submitted to a director.",
+   "limit": "John's argument. The words put in God's mouth are his own composition, built from Scripture."
+  },
+  {
+   "id": "p5",
+   "label": "Visions through the senses are to be refused",
+   "ref": "Book II, chapter 11",
+   "lines": [
+    6075,
+    6466
+   ],
+   "anchor": {
+    "line": 6123,
+    "words": "2. Still, though all these may happen to the bodily"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C13.S3",
+    "C13.S1"
+   ],
+   "establishes": "He says sights, voices, scents and sweetness may come from God or the devil, and should not be relied on or sought, since they hinder faith.",
+   "limit": "A director's caution. He allows that some come from God and still counsels rejecting them, with rare exceptions after an experienced director has examined them."
+  },
+  {
+   "id": "p6",
+   "label": "Images, pilgrimage and marvels",
+   "ref": "Book III, chapters 35-36",
+   "lines": [
+    16895,
+    17146
+   ],
+   "anchor": {
+    "line": 16901,
+    "words": "much to say of the ignorance of some people with"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C2.S8",
+    "C7.S4",
+    "C13.S5"
+   ],
+   "establishes": "He accepts church images and miracles at them but rebukes trusting one image over another and urges moving from the image to what it represents.",
+   "limit": "A Catholic friar's counsel that takes church use of images as given. It addresses devotional abuse."
+  },
+  {
+   "id": "p7",
+   "label": "Ceremonies and the Lord's Prayer",
+   "ref": "Book III, chapters 42-43",
+   "lines": [
+    17658,
+    17905
+   ],
+   "anchor": {
+    "line": 17830,
+    "words": "6. As to vocal prayer and other devotions, let no"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He condemns trust in fixed numbers, hours and gestures in prayer and says the Lord's Prayer contains all we need to ask.",
+   "limit": "He approves the church's prayers and set days such as novenas; his target is reliance on self-made rules."
+  },
+  {
+   "id": "p8",
+   "label": "Freedom from joy in temporal goods",
+   "ref": "Book III, chapter 19",
+   "lines": [
+    14565,
+    14737
+   ],
+   "anchor": {
+    "line": 14571,
+    "words": "The spiritual man, then, must be very careful of the"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "He advises quenching attachment to riches early and says detachment brings generosity, liberty of spirit and truer joy in created things.",
+   "limit": "Counsel to those seeking union. It concerns attachment to goods, not whether owning them is sin."
+  }
+ ]
+}

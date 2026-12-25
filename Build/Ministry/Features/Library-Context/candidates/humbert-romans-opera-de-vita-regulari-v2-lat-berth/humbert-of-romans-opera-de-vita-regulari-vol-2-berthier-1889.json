@@ -1,0 +1,373 @@
+{
+ "schema_version": 1,
+ "work_key": "humbert-romans-opera-de-vita-regulari-v2-lat-berth/humbert-of-romans-opera-de-vita-regulari-vol-2-berthier-1889",
+ "file": "humbert-romans_opera-de-vita-regulari-v2-lat_berthier1889.txt",
+ "title": "Humbert of Romans on the religious life, volume 2: constitutions, offices, preaching and letters (Berthier 1889)",
+ "row_ids": [
+  "humbert-romans_opera-de-vita-regulari-v2-lat_berthier1889--humbert-of-romans-opera-de-vita-regulari-vol-2-berthier-1889"
+ ],
+ "work_lines": [
+  1,
+  41759
+ ],
+ "in_brief": "Latin writings on running the Dominican order: notes on its constitutions, duties of each officer, a book on preaching, letters to the friars, and a novices' handbook. They show the order's ideals and rules as its leader set them out, more than daily practice.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume holds an exposition of the Preachers' constitutions, instructions on the order's offices, a book on training preachers, and encyclical letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "Expositio in Constitutiones Instructiones dc Officiis Ordinis"
+    },
+    {
+     "line": 28874,
+     "words": "Epistolas Humberti encydicas e Capitulis Generalibus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The headings give the constitutions exposition and the preaching book to Humbert, the latter calling him fifth Master of the Order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 168,
+     "words": "MAGISTRI HUMBERTI"
+    },
+    {
+     "line": 35179,
+     "words": "compilatus a venerabili fratre patre et egregio praedicatore"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The novices' treatise is headed as compiled in the Paris convent by a friar whose name is left out. Berthier's note assigns it to Humbert's time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35827,
+     "words": "compilatus et ordinatus in conventu Parlsiensi per fratrem"
+    },
+    {
+     "line": 31197,
+     "words": "Quapropter R. Humbcrti icmpoukms assignandum est"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The first letter is written to all the friars of the province of France, and the exposition is meant for friars who have questions about what they vowed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28858,
+     "words": "in Filio Dei charissiuiis fratribus universis Ordinis"
+    },
+    {
+     "line": 188,
+     "words": "secundum quae vivere voverunt, et circa haec quaerunt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The exposition's prologue says its explanations bind no one by force of the writing, and that friars need not read or accept them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 186,
+     "words": "sunt auctoritatis tantae quod aliquem obligent"
+    },
+    {
+     "line": 188,
+     "words": "Proinde qui legere noluerit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The compiler says he examined the statutes of various older approved orders, and the instructions on offices likewise look to earlier orders' constitutions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 220,
+     "words": "Sciendum autem quod compilator hujus opusculi diligenter"
+    },
+    {
+     "line": 10624,
+     "words": "religionum diligenter perlectis vidimus, distinxerunt antiqui"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "A 1255 letter from Milan says Pope Alexander had urged action on many prelates' complaints against the order, so rules were set with the general chapter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28951,
+     "words": "Noverit vestra dilectio quod cum Dominus Papa Alexander"
+    },
+    {
+     "line": 29091,
+     "words": "Datum Mediolani, in Capitulo Generali"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The printed letters are dated from 1254, after the chapter at Budapest, to the Bologna chapter of 1262, several of them at general chapters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28919,
+     "words": "Datum post Generale Capitulum Budae celebratum"
+    },
+    {
+     "line": 31112,
+     "words": "Datum Bononiae, in Capitulo Generali, anno Domini mcclxii"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Berthier says the constitutions exposition appeared in Humbert's last years, and that death kept him from finishing it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "humbert-romans_opera-de-vita-regulari-v1-lat_berthier1888.txt",
+     "line": 1227,
+     "words": "Expositio in Constitutiones prodiit in ultimis"
+    },
+    {
+     "file": "humbert-romans_opera-de-vita-regulari-v1-lat_berthier1888.txt",
+     "line": 1152,
+     "words": "quin operi manum ultimam admovisset"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Berthier dates the preaching book to Humbert's years at Lyon, before 1240. A printed heading of the work calls him Master of the Order, an office he took later.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "humbert-romans_opera-de-vita-regulari-v1-lat_berthier1888.txt",
+     "line": 1235,
+     "words": "Liber de eruditione praedicatorum conscriptus exiit Lug"
+    },
+    {
+     "line": 35180,
+     "words": "Humberto de Romanis Magistro Ordinis Praedicatorum quinto"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Humbert writes as head of the order and holds that it was founded especially for preaching and the salvation of souls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2285,
+     "words": "Ordo noster specialiter ob praedicationem et animarum"
+    },
+    {
+     "line": 28866,
+     "words": "posuerunt me custodem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2285,
+     "words": "Ordo noster specialiter ob praedicationem"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Berthier's second volume was printed in Rome by Befani in 1889. It ends with a subject index to both volumes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1889"
+    },
+    {
+     "line": 35978,
+     "words": "RERUM PRAECIPUARUM"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan with damaged headings, and footnotes run into the Latin. Check any wording against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    },
+    {
+     "line": 22429,
+     "words": "PATRE ET EGREGIO PRAEDICATORE"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title leaves, lines 100-170; prologues of the exposition and instructions, lines 168-230 and 10605-10660; heading of the preaching book, lines 22429-22480"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the Order of Preachers was founded",
+   "ref": "Exposition of the Constitutions, on the order's purpose",
+   "lines": [
+    2283,
+    2345
+   ],
+   "anchor": {
+    "line": 2285,
+    "words": "Ordo noster specialiter ob praedicationem et animarum"
+   },
+   "speaker": "Humbert, explaining the constitutions",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "He says defence of the faith first prompted the order, but once the Church approved it the aim widened to preaching and the salvation of others' souls.",
+   "limit": "A later Master's account of his own order's beginnings. It is the order's self-understanding."
+  },
+  {
+   "id": "p2",
+   "label": "Who may preach: not women, not lay people",
+   "ref": "Book on training preachers, on the preacher's person",
+   "lines": [
+    24335,
+    24440
+   ],
+   "anchor": {
+    "line": 24347,
+    "words": "Circa personam est notandum quod debet esse sexus"
+   },
+   "speaker": "Humbert, on the qualities a preacher needs",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "He holds that a preacher must be male, giving four reasons drawn from claims about women, and that preaching does not belong to lay people.",
+   "limit": "One thirteenth-century Dominican leader's teaching. His reasons about women are his and his sources'. It does not show what women actually did."
+  },
+  {
+   "id": "p3",
+   "label": "Using other people's sermons, and a story about Innocent III",
+   "ref": "Book on training preachers, faults in choosing what to say",
+   "lines": [
+    23795,
+    23850
+   ],
+   "anchor": {
+    "line": 23825,
+    "words": "non quem ipsi confecerunt, sed per alios jam"
+   },
+   "speaker": "Humbert, advising preachers",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He faults preachers too proud to use others' material, and reports hearing that Innocent III once preached Gregory's homily word for word in the common tongue.",
+   "limit": "Advice to preachers. The story about the pope is hearsay, introduced by 'I have heard'."
+  },
+  {
+   "id": "p4",
+   "label": "Hearing confessions and setting penances",
+   "ref": "Instructions on offices, the confessor",
+   "lines": [
+    21561,
+    22070
+   ],
+   "anchor": {
+    "line": 21920,
+    "words": "Circa injunctiones poenitentiarum similiter oportet"
+   },
+   "speaker": "Humbert, instructing friars who hear confessions",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Confessors need proper authority, should give light penances, avoid penances that cause scandal, receive people kindly, and follow a set form of absolution.",
+   "limit": "Instruction for Dominican confessors. It states how they should act, not how they did."
+  },
+  {
+   "id": "p5",
+   "label": "The almoner and the poor at the gate",
+   "ref": "Instructions on offices, the almoner",
+   "lines": [
+    17010,
+    17162
+   ],
+   "anchor": {
+    "line": 17022,
+    "words": "verba aedificatoria simplicia interdum dicere"
+   },
+   "speaker": "Humbert, instructing the officer in charge of alms",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "The almoner gathers leftovers for the poor, gives patiently without harsh words, gives the sick and most wretched more, and urges giving in famine.",
+   "limit": "A rule for one officer in a Dominican house. It sets a standard and does not measure how much was given."
+  },
+  {
+   "id": "p6",
+   "label": "Answering clergy complaints against the friars",
+   "ref": "Encyclical letter from the chapter at Milan, 1255",
+   "lines": [
+    28944,
+    29095
+   ],
+   "anchor": {
+    "line": 28959,
+    "words": "Una quaeri monia est quod aliqui dant"
+   },
+   "speaker": "Humbert, with the general chapter's advice",
+   "questions": [],
+   "establishes": "It lists complaints that friars drew people, offerings, bequests and burials from parishes, and orders limits on preaching, confessions, sacraments and burials.",
+   "limit": "An order's own response under papal pressure. The complaints are reported by the accused side, and rules do not prove they were obeyed."
+  }
+ ]
+}

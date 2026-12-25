@@ -278,7 +278,7 @@
   {
    "id": "c16",
    "field": "date",
-   "statement": "Writers disagree on the year Robert died. The editor rejects dates before 1105 from charters he signed, and says he did not live past 1112.",
+   "statement": "Writers disagree on the year Robert died. The editor rejects 1098 and the years just after, because Robert signed charters in 1104 and 1105, and says Robert did not live past 1112.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -419,7 +419,7 @@
     "C13.S5"
    ],
    "establishes": "Witnesses swear to cures linked with Robert's tomb and to mockers punished. Bishops and abbots report this to the pope, who allows veneration at Molesme only, finding his lifetime miracles not fully proven.",
-   "limit": "Testimony gathered to support sainthood. It shows what was reported and believed, not what happened."
+   "limit": "Testimony from an inquiry the pope ordered after Molesme and the Cistercian abbots asked for Robert's canonisation. It shows what was reported and believed, not what happened."
   },
   {
    "id": "p7",

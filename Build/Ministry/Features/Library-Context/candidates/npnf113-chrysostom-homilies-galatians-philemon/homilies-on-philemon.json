@@ -194,7 +194,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "This is the Oxford translation as edited by Schaff. The 1843 preface credits James Tweed, chiefly using the new Paris text, with a Venice manuscript collated for Philemon.",
+   "statement": "This is the Oxford translation, edited by Schaff. The 1843 preface credits James Tweed, and says the new Paris text was chiefly used, with a Venice manuscript collated for Philemon.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -253,7 +253,7 @@
    "questions": [
     "C8.S3"
    ],
-   "establishes": "He draws lessons: do not give up on slaves; do not withdraw them from their masters' service, lest Christianity be blamed for overturning everything.",
+   "establishes": "Lessons: do not give up on slaves; do not withdraw them from masters, lest Christianity be blamed for overturning everything. He takes Paul's words on becoming free (1 Corinthians 7:21) to mean stay a slave.",
    "limit": "One preacher's reading of one letter. It gives his counsel on slaves, not what slaves thought or how owners acted. The bracketed note that follows is a modern editor's."
   },
   {
@@ -331,7 +331,7 @@
     "C8.S3"
    ],
    "establishes": "Onesimus returns for ever, as slave and brother. Masters should pardon servants, not be ashamed of them, and share all things with good ones.",
-   "limit": "He speaks of having Onesimus back as a slave who will not run away again; nothing in these lines asks for his release."
+   "limit": "One preacher's reading. He calls Onesimus no longer a slave but more honourable, yet also speaks of Philemon having a slave who will stay."
   },
   {
    "id": "p6",
