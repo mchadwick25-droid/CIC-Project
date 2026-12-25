@@ -1,6 +1,6 @@
 {
  "workstream": "review",
- "updated_utc": "2026-12-25T06:53Z",
+ "updated_utc": "2026-12-25T07:29Z",
  "done": [
   "all 89 blocking findings pushed so far in W1a, W1b, W1c, W4 and W4b",
   "W1a second pass: every major, fault-rate sample of 35 records, recheck of 17 corrected texts",
@@ -8,15 +8,16 @@
   "W4: all majors; W4b: 26 of 52 majors, 16 clean stories",
   "W1c: sampled majors",
   "worker controls, unflagged records and stories, broad claim, source-ownership test",
-  "W1b fault rates: 56 records sampled in don, lpc and gallic"
+  "W1b fault rates: 56 records sampled in don, lpc and gallic",
+  "dropped-guard check on all 290 W1a and W1b drafts with an original; W1a rechecked at 033605a3"
  ],
  "in_progress": [],
  "remaining": [
-  "16:32 UTC pass: any newer push in W1a, W1b, W4, and the corrected texts of W1c-007, 017 and 041"
+  "nothing more in this review. Unreviewed: most minor findings; W1b corrections not yet made; W1c-007, 017 and 041 are with the second reviewer"
  ],
  "blockers": [],
  "reviewed_commits": {
-  "W1a": "fc52ec6e",
+  "W1a": "033605a3",
   "W1b": "9a7e582d",
   "W1c": "1e136645",
   "W4": "607f76f1",
@@ -31,6 +32,7 @@
   "verdicts.jsonl",
   "controls.jsonl",
   "sample.md",
-  "SUMMARY.md"
+  "SUMMARY.md",
+  "dropped-guards.md"
  ]
 }

@@ -1,6 +1,6 @@
 # Independent review: summary
 
-Reviewed at W1a `fc52ec6e`, W1b `9a7e582d`, W1c `1e136645`, W4 `607f76f1`, W4b `df954cac`. W3 is not covered. A second reviewer has W2, W4c and the rest of W1c; a third now has W4b's newer work. Nothing here is approved.
+Reviewed at W1a `033605a3`, W1b `9a7e582d`, W1c `1e136645`, W4 `607f76f1`, W4b `df954cac`. W3 is not covered. A second reviewer has W2, W4c and the rest of W1c; a third now has W4b's newer work. Nothing here is approved.
 
 **The workers' findings are reliable. Their replacement texts need a careful edit before use.** I have given verdicts on 333 findings: all 89 graded blocking, every major in W1a, W1b and W4, half of W4b's and a sample of W1c's. One is a false alarm (W1a-044, now withdrawn). One could not be settled (W4-036).
 
@@ -71,8 +71,9 @@ The common cause in W1 is one sentence type: "we have nothing on this". The sear
 
 - **W1a corrected its texts after both reviews**, and I rechecked them. All are answered. On W1a-051 I accept the wider years, with one change: "though not against them" is a new untested claim. Three wait on the date of the Teaching of the Apostles (W1a-018, 071, 072).
 - **Must not be used as they stand:** W1b-092 still says "only four" texts survive in the Donatists' own voice, beside new lines that disprove it. W1c-007 still says "the altar stayed removed" in its meaning field. W1c-017 still forbids the ruling it now tells. W1c-041 says Calvin had Servetus recognized; his letter says he acted afterwards.
-- **Wrong detail in the new wording:** W4b-039 (the man was a bishop, not a cleric), W4b-030 (Aba taught in Arzon, not Nisibis), W4b-096 (nobody "sent" the metropolitan), W1b-106 (not "his" faithful), W1b-093 (a formal letter, not "among ourselves"), W1a-090 ("some of" the names).
-- **A safety guard dropped:** W1a-105. Keep the rule against presenting the martyr as one who seeks death.
+- **Wrong detail in the new wording:** W4b-039 (the man was a bishop, not a cleric), W4b-030 (Aba taught in Arzon, not Nisibis), W4b-096 (nobody "sent" the metropolitan), W1b-106 (not "his" faithful), W1b-093 (a formal letter, not "among ourselves").
+- **Dropped safety guards** (`dropped-guards.md`): I compared all 290 W1a and W1b drafts that have an original. Four W1a drafts had lost a guard that is still needed. W1a has fixed those and every other point I raised. I found none missing in W1b.
+- **W1b's drafts are not yet corrected.** Its last push is `9a7e582d`, so every W1b text change listed here is still to be made.
 - **A report told as plain fact:** W1b-104, 105, 117 and 120. Name Augustine.
 - **An untested claim of absence:** W1b-002 ("Of pagans we can show you no answer").
 - **A preacher's answer overstated:** W1b-067. He leaves the reason to God.
