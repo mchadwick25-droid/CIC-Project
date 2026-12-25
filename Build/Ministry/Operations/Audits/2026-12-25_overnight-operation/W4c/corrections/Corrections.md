@@ -2,6 +2,259 @@
 
 Proposed wording for Mark’s review. Nothing live was changed. Each entry gives the words as they stand, what the source says, and words to put in their place. “Blocking” means the present text is false, invented or misleading in a way that changes the meaning.
 
+## Era 6
+
+### What Gost Radin Left, and to Whom
+`the-bosnian-church#0`
+
+**W4c-137, blocking** (text). The will leaves 5,640 ducats in all, nearly all to his family, friends and servants: 2,000 to one niece by marriage and her sons, 1,000 to a nephew. The poor get 600. Half of that goes through a fellow gost to people of his own church and to “meat-eating people”. The other half goes through two Catholic nobles to the sick, lame, orphaned, widowed and old. The list of feasts names some thirteen days.
+
+- Now: “It leaves five thousand ducats to be distributed, on the four great feasts, to ‘the poor, the blind, the lame, the hungry and the thirsty’”
+- Replace with: “It disposes of 5,640 ducats, most of it to his family, friends and servants. Six hundred are for the good of his soul: half to be given on a long list of feast days to the baptized of ‘the true apostolic faith’ and to other people, and half to the lame, the orphaned, the widowed and the old of Dubrovnik”
+- Source: `cic/texts/truhelka_testamenat-gosta-radina-hrv_glasnik-zemaljskog-muzeja1911.txt`, lines 636-645; 706-716; 838-850; 885-895; 1068-1074: “Ukupna svota … iznosila je 5640 dukata … 600 dukata namijenio je na zadušnine … „ni štetnim, hromim, sirotam, udovicam, starim, ubogim i nevolnim“”
+- Confidence: Documented
+
+**W4c-138, major** (text). The editor describes candles to be lit for his soul “in the temples of God”, and argues that these must be Catholic churches, because two Dubrovnik nobles were to see to it. No bequest for masses is described.
+
+- Now: “and it provides for masses to be said for his soul in the Catholic churches of Dubrovnik, whose authorities had received him”
+- Replace with: “and it asks for candles to be lit for his soul ‘in the temples of God’, which its editor took to mean the Catholic churches of Dubrovnik, whose authorities had received him”
+- Source: `cic/texts/truhelka_testamenat-gosta-radina-hrv_glasnik-zemaljskog-muzeja1911.txt`, lines 1078-1092: “„i da se imaju svjeće žeći za dušu gosta Radina u hramovjeh božjeh“”
+- Still uncertain: The will’s own text, in old Cyrillic, is badly scanned and could not be read through. The teaser (“for masses in the Catholic cathedral”) and the “icons” and the “chapel” need checking there.
+- Confidence: Documented
+
+### Tovma Metsopetsi Brings the Catholicosate Home
+`armenian-cilicia-after-the-kingdom#0`
+
+**W4c-139, blocking** (text). Nève, who studied Tovma’s book, says the reverse. Kirakos was abbot of Virap and known for good sense and learning. Tovma gave him his help, and in his book defended him against the bishops who slandered and deposed him in 1443.
+
+- Now: “elected Kirakos of Virap, a monk from the monastery of Khor Virap, whom Tovma describes with visible disappointment as pious and unlettered”
+- Replace with: “elected Kirakos, abbot of Khor Virap. Tovma supported him, and when other bishops deposed him two years later, Tovma defended him in writing against their charges”
+- Source: `cic/texts/neve_etude-sur-thomas-de-medzoph-fra_journal-asiatique1855.txt`, lines 808-822; 2636-2645: “abbé du monastère de Virab, renommé pour sa prudence et son savoir … Thomas lui prêta son concours … il défend le catholicos Cyriaque … et il le venge des calomnies”
+- Still uncertain: Tovma’s own text is not held, only this study and its extracts. The teaser, the last sentence and the caveat (“his disappointment”) rest on the same claim and should wait until the text is read.
+- Confidence: Documented
+
+**W4c-140, minor** (text). Nève gives seven hundred.
+
+- Now: “some three hundred bishops, abbots and vardapets met at Vagharshapat”
+- Replace with: “a great gathering of bishops, abbots and teachers, three hundred by one count and seven hundred by another, met at Vagharshapat”
+- Source: `cic/texts/neve_etude-sur-thomas-de-medzoph-fra_journal-asiatique1855.txt`, lines 806-811: “une foule d’évêques, de prêtres et de religieux, au nombre de sept cents”
+- Confidence: Contested
+
+### William Thorpe Argues with the Archbishop
+`lollardy#0`
+
+**W4c-118, major** (text). No such words were found in the printed Examination. It shows the opposite: Arundel threatens to have him stripped of the priesthood and burned at Smithfield like William Sawtry, and Thorpe thinks he “thirsted yet after more shedding out of innocent blood”.
+
+- Now: “He also describes Arundel saying, wearily, that he had been too soft with such men in the past.”
+- Replace with: “He also describes Arundel threatening to send him to the fire at Smithfield, where another Lollard priest had been burned six years before.”
+- Source: `cic/texts/pollard_fifteenth-century-prose-and-verse_1903.txt`, lines 6972-6998: “either thou quickly consent to mine ordinance … or, by Saint Thomas! thou shalt be disgraded, and follow thy fellow in Smithfield!”
+- Still uncertain: The text was searched and read in large part, not word for word.
+- Confidence: Documented
+
+**W4c-119, minor** (text). Arundel offers grace if Thorpe submits. On preaching he says that no bishop will ever admit him to it. It is Thorpe who raises the licence, to say that it could be had only by an unlawful oath.
+
+- Now: “offers Thorpe the chance to submit and be sent to preach with a license”
+- Replace with: “offers Thorpe grace if he will swear to submit”
+- Source: `cic/texts/pollard_fifteenth-century-prose-and-verse_1903.txt`, lines 6598-6612; 7485-7510: “thy venomous doctrine is so known throughout England, that no Bishop will admit thee for to preach”
+- Confidence: Documented
+
+### Salome Sticken Refuses to Be Called Holy
+`devotio-moderna-brethren-of-the-common-life#1`
+
+**W4c-122, major** (text). The sister-book tells a better story. She entered Master Geert’s House young, was soon chosen to lead it, and led it for eighteen years against her will. She came to Diepenveen in 1408, by breaking her leave on purpose so that she would lose her place.
+
+- Now: “It records that she had come as a young woman from Master Geert’s House at Deventer, where she had been noticed for taking the dirtiest work”
+- Replace with: “It records that she had led Master Geert’s House at Deventer for eighteen years, longing to be an ordinary sister, and that she got free in 1408 by overstaying a leave until her place was forfeit”
+- Source: `cic/texts/diepenveen_het-klooster-van-diepenveen-dum_opzoomer1886.txt`, lines 700-745; 821-866: “Ende sie bleef wal XVIII iaer meystersche, daer sij mennigen druck van hadde”
+- Confidence: Documented
+
+**W4c-123, major** (text). The held text gives old age and weakness as the reason, and dates her release to September 1446. She sat with her eyes closed in prayer; it does not say that she was blind.
+
+- Now: “She went blind in old age, resigned, and was tended by the sisters she had trained.”
+- Replace with: “Old and weak, she was allowed to resign in 1446, asked to sit among the youngest sisters, and was tended by the sisters she had trained.”
+- Source: `cic/texts/diepenveen_het-klooster-van-diepenveen-dum_opzoomer1886.txt`, lines 1927-1945; 2036-2050; 2105-2125: “Mer hoer oeltheit ende cranckheit eyschedet … dat sie sat myt gevoelden handen ende myt beslaten ogen”
+- Still uncertain: Another manuscript, printed in 1904, is the edition the story names. It may differ.
+- Confidence: Documented
+
+**W4c-124, minor** (text). This anecdote was not found in the life of Salome in the held edition. It does say that she took in poor and rich alike, tested them first, and set them to the lowest tasks.
+
+- Now: “and once told a noblewoman who wished to enter that the convent had enough ladies and needed washerwomen”
+- Replace with: “and made newcomers, poor or rich, prove themselves at the lowest work before she let them in”
+- Source: `cic/texts/diepenveen_het-klooster-van-diepenveen-dum_opzoomer1886.txt`, lines 1270-1290: “sie weren arm of rijke, daer sie onsen lieven Heren in voelde te wesen, die nam sie in”
+- Still uncertain: Middle Dutch in an uneven scan; the other edition was not seen.
+- Confidence: Documented
+
+### Alice Chester Pays for the Rood Loft
+`late-medieval-lay-parish-piety#0`
+
+**W4c-125, major** (text). The Church Book describes other images: twenty-two in all, the chief ones a Trinity in the middle, Christopher on the north side and Michael on the south. It gives no cost, only that she paid it. The crucifix with Mary and John was elsewhere, by the rood altar and on a silver cross.
+
+- Now: “She had a new rood loft built across the chancel arch, with images of the Crucifixion, Mary and John, and twenty-two other figures, ‘carved and gilded’, at a cost the wardens record”
+- Replace with: “She had a new rood loft built, carved with twenty-two images, the chief of them a Trinity in the middle, Saint Christopher on the north side and Saint Michael on the south, ‘at her own proper cost’”
+- Source: `cic/texts/all-saints-bristol_pre-reformation-records-part1_burgess1995.txt`, lines 3434-3450: “of the which images, three are principal — a Trinity in the middle, a Christopher in the north side, and a Michael in the south side”
+- Still uncertain: The scan prints the number as “722”; the first figure is a mark for the abbreviation or an error for 22.
+- Confidence: Documented
+
+**W4c-126, major** (text). The crane was new, not rebuilt, and it was not the church’s. She had it set up where there had never been one, for the merchants, and its rent went to the town.
+
+- Now: “she paid for the church’s crane on the quay — the parish owned property — to be rebuilt, ‘for the common profit of the town’”
+- Replace with: “she paid more than £41 for a crane on the quay, ‘where was never none before’, for the good of the town’s merchants, and its rent went to the town”
+- Source: `cic/texts/all-saints-bristol_pre-reformation-records-part1_burgess1995.txt`, lines 3470-3479: “she let made at her own costs and charges a crane upon the Back by the Marsh Gate, where was never none before that time; the which cost her £41 and odd money … a fair rent comes and rests yearly unto the Common Chamber of this town”
+- Confidence: Documented
+
+**W4c-127, minor** (text). The quotation was not found in the entry. The book says that she consulted the leading people of the parish and those skilled in carving.
+
+- Now: “The book records that she did these things ‘in her lifetime, with her own hands’, so that the parish would see them done.”
+- Replace with: “The book records that she did these things while she lived, after taking advice from the leading people of the parish and from those who understood carving.”
+- Source: `cic/texts/all-saints-bristol_pre-reformation-records-part1_burgess1995.txt`, lines 3344-3482: “she, taking to her counsel the worshipful of this parish with others having best understanding”
+- Confidence: Documented
+
+### The Brethren at Kunvald Elect Their Own Priests by Lot
+`the-hussite-and-bohemian-brethren-movement#1`
+
+**W4c-130, major** (text). The Brethren’s own first account, of 1468, says that sixty were present and that the lot fell on three, but does not describe the drawing. The slips and the young man come from a hostile Prague professor, Koranda, some ten years or more later. In his version nine slips said “is not” and three said “is”.
+
+- Now: “Their own account of the day survives. Nine men were chosen as candidates; twelve slips of paper were prepared, nine blank and three marked ‘jest’ — ‘it is’ — and a boy drew them”
+- Replace with: “Their own account of the next year says that sixty were present and that the lot fell on three men. A later writer hostile to them adds how it was done: twelve slips of paper, nine marked ‘it is not’ and three ‘it is’, given out by a young man to the candidates”
+- Source: `cic/texts/goll_quellen-bohmische-bruder-v1-deu_1878.txt`, lines 1226-1240; 1610-1632: “Die Losewahl selbst wird nicht im einzelnen beschrieben, und erst spätere Berichte ergänzen darin den ersten … neun mit den Worten „ist nicht“ und drei durch „ist“ bezeichnete Zettel, die ein Jüngling unter die Candidaten vertheilte”
+- Confidence: Contested
+
+### The Council of Debre Mitmaq Concedes the Sabbath
+`the-ethiopian-monastic-flowering#1`
+
+**W4c-131, major** (text). The held chronicle was searched for a council, for bishops and for the followers of Ewostatewos in this matter. It names the church of Debre Mitmaq, and it says that the king taught both Sabbaths from the canons of the apostles. It does not report a council there or say anything about bishops being persuaded.
+
+- Now: “The bishops were persuaded — the chronicle implies commanded — to accept the observance of both Sabbaths, and the Ewostathians were readmitted and their monks ordained”
+- Replace with: “The bishops accepted the observance of both Sabbaths, and the Ewostathians were readmitted and their monks ordained. The royal chronicle reports only the king’s teaching on the two Sabbaths; the council is known from his own writings”
+- Source: `cic/texts/zara-yaqob_chroniques-zara-yaeqob-baeda-maryam-gez-fra_perruchon1893.txt`, lines 1639; 1843-1880; 7037-7050; 7316-7365; 7740: “enseigna que l’on devait observer l’ancien sabbat aussi religieusement que le dimanche, ainsi que l’ont écrit les apôtres dans leurs constitutions”
+- Still uncertain: The French translation was searched, not read through. The Book of Light is not held.
+- Confidence: Documented
+
+### Bernardino Tells the Women of Siena to Stop Talking
+`observant-reform-and-popular-preaching#0`
+
+**W4c-132, major** (text). In the sermon two women are burned in Rome after his preaching, the second alive. He asks the people of Siena to do the same: “a little incense to the Lord God here in Siena”. The story understates it.
+
+- Now: “and he boasted of having had one burned in Rome”
+- Replace with: “and he told how two women had been burned in Rome after his preaching there, and urged Siena to do the same”
+- Source: `cic/texts/bernardino-of-siena_prediche-volgari-1427-v3-ita_banchi.txt`, lines 5495-5560; 5650-5670: “Infine costei fu condennata al fuoco, e fu arsa … Anco ne fu presa un’ altra … e fu condennata pure al fuoco”
+- Confidence: Documented
+
+**W4c-134, major** (text). These words were not found. A real rebuke is close at hand: he tells the women that during Mass they make a noise like a mountain of bones, one calling Giovanna, another Caterina, another Francesca.
+
+- Now: “‘Women, keep quiet over there, or I will stop — you, I mean, over there, chattering.’”
+- Replace with: “‘O women, what a shame it is! While I say Mass you make such a noise that I seem to hear a mountain of bones. One says, Giovanna! Another calls, Caterina! Another, Francesca!’”
+- Source: `cic/texts/bernardino-of-siena_prediche-volgari-1427-v2-ita_banchi1884.txt`, lines 5085-5095: “O donne, oh che vergogna è egli la vostra … L’una dice: Giovanna! L’altra chiama Caterina! L’altra: Francesca!”
+- Still uncertain: Three volumes in old Tuscan were searched with several patterns, not read through.
+- Confidence: Documented
+
+**W4c-133, minor** (text). The prologue says that he wrote on wax tablets with a stylus during the sermon, and copied it all on paper in his shop afterwards. It speaks of no shorthand he had taught himself.
+
+- Now: “who had taught himself a shorthand”
+- Replace with: “who wrote on wax tablets while the friar spoke”
+- Source: `cic/texts/bernardino-of-siena_prediche-volgari-1427-v1-ita_banchi1880.txt`, lines 600-612; 1251-1265: “scriveva in tavole di cera collo stile; e detta la predica, tornava a la sua buttiga e scriveva in foglio tutto quello”
+- Confidence: Documented
+
+### ‘Flee to the Mountains’: The Five Cities and the Date That Passed
+`taborite-radicalism#0`
+
+**W4c-135, major** (text). Lawrence reports the teaching and says that they wrote letters about it through the kingdom. In the passage on the five cities he does not copy a letter, and he gives no date in February. The letter and the date must come from another source.
+
+- Now: “Their letter survives in his chronicle.”
+- Replace with: “His chronicle reports what they taught and says that they sent letters about it across the kingdom.”
+- Source: `cic/texts/laurentius-de-brezova_historia-hussitica-lat-ces_goll1893.txt`, lines 38290-38325: “insuper et literas per regnum Bohemie materiam premissam continentes scribebant”
+- Still uncertain: The chronicle was searched for a February date and for Shrovetide; the scan is uneven. The caveat (“quotes the priests’ letter”) and the teaser’s dates need a source.
+- Confidence: Documented
+
+### The Cave of the Val Louise
+`waldensians-in-the-alps#0`
+
+**W4c-136, major** (text). Perrin, the first of the later accounts, gives far more. He says four hundred infants were found smothered in their cradles or in their mothers’ arms, and that more than three thousand people of the valley died.
+
+- Now: “later accounts give the dead as a few hundred, including women and children”
+- Replace with: “Perrin, writing in 1619, says that four hundred infants were found smothered and that more than three thousand people died; historians think the number far too high”
+- Source: `cic/texts/perrin_histoire-des-vaudois-fra_1619.txt`, lines 10912-10925: “quatre cens petits enfans estouffés en leurs berceaux … il mourut alors plus de trois mille personnes de ladite vallee”
+- Confidence: Contested
+
+### Four Bishops Write Home from Malabar
+`st-thomas-christians-1300-1517#0`
+
+**W4c-141, major** (text). The quoted words are not in the letter. It says that the Christians have begun to build new churches, are prosperous in every way, and live in peace and security. It does not mention a headman.
+
+- Now: “‘rich and honoured’, with their own headman, living among Hindus and Muslims under Hindu rulers”
+- Replace with: “who were building new churches and living, they wrote, ‘in peace and security’ among pagans and Muslims”
+- Source: `cic/texts/mingana_early-spread-of-christianity-in-india_mingana1926.txt`, lines 1903-1935: “They have begun to build new churches, are prosperous in every respect, and living in peace and security”
+- Confidence: Documented
+
+**W4c-142, minor** (text). The letter speaks of priests, not a bishop. The Portuguese never travelled without priests; at Cannanore one of them said Mass before the Syriac bishops did.
+
+- Now: “whose people were Christians and had a bishop with them, who had received the Syriac bishops kindly”
+- Replace with: “whose people were Christians and had priests with them. They had received the Syriac bishops kindly”
+- Source: `cic/texts/mingana_early-spread-of-christianity-in-india_mingana1926.txt`, lines 1962-1966; 2005-2025: “they do not travel anywhere without priests”
+- Confidence: Documented
+
+**W4c-143, minor** (teaser). When these four came, a bishop was already there. Mar John, sent about 1490, met them “still alive and hale”. The long time without a bishop was before him.
+
+- Now: “Sent from Mesopotamia to a church that had been without a bishop for decades”
+- Replace with: “Sent from Mesopotamia to join the one bishop in Malabar”
+- Source: `cic/texts/mingana_early-spread-of-christianity-in-india_mingana1926.txt`, lines 1800-1835; 1865-1900: “our Father Mar John is still alive and hale and sends thee his greetings”
+- Confidence: Documented
+
+**W4c-144, minor** (text). The letter was written in 1504 or so.
+
+- Now: “it is also the only description of the Malabar church by its own bishops before 1500”
+- Replace with: “it is also one of the very few descriptions of the Malabar church by its own bishops before the Portuguese took control”
+- Source: `cic/texts/mingana_early-spread-of-christianity-in-india_mingana1926.txt`, lines 1785-1800; 1880-1890: “we arrived in these Indian countries (1504)”
+- Confidence: Documented
+
+### Julian Asks for the Sickness, and Gets It
+`the-english-mystics-and-devout#1`
+
+**W4c-117, minor** (text). The mother comes later. In the Short Text the priest arrives first, the visions begin, and then, while Julian lies looking, her mother lifts a hand to close her eyes, thinking her dead.
+
+- Now: “by the third day after that she was numb from the waist down, and her mother, standing by, and the others thought her dead. The curate came and set a crucifix before her face”
+- Replace with: “by the third day after that she was numb from the waist down, and those with her thought she was dying. The curate came and set a crucifix before her face”
+- Source: `cic/texts/julian-of-norwich_comfortable-words-for-christs-lovers_harford1911.txt`, lines 658-680; 1650-1655: “My mother, that stood amongst others and beheld me, lifted up her hand before my face to lock mine eyes, for she thought I had been dead”
+- Still uncertain: The mother’s gesture could be added after the first vision, where it belongs.
+- Confidence: Documented
+
+### ‘I May Err, but I Cannot Be a Heretic’
+`rhineland-mysticism-and-the-friends-of-god#0`
+
+**W4c-120, minor** (text). The order is reversed. He read the declaration at Cologne on 13 February 1327, before the journey to Avignon.
+
+- Now: “went to Avignon in 1327 to answer in person, and read a public declaration in the Dominican church at Cologne that he would revoke anything shown to be false”
+- Replace with: “read a public declaration in the Dominican church at Cologne that he would revoke anything shown to be false, and then went to Avignon in 1327 to answer in person”
+- Source: `cic/texts/eckhart_meister-eckhart-vol1_evans1924.txt`, lines 512-518: “on 13 Feb. following made his public Declaration of orthodoxy in the Dominican Church at Cologne”
+- Confidence: Documented
+
+### Elsbeth Stagel Steals the Servant’s Story
+`rhineland-mysticism-and-the-friends-of-god#1`
+
+**W4c-121, minor** (text). The prologue says only that much good teaching was added by him after her death, “in her name”. It does not say that he wrote the later chapters.
+
+- Now: “He then took what survived, corrected it, added the later chapters himself”
+- Replace with: “He kept what survived, mostly as she had written it, and after her death added further teaching in her name”
+- Source: `cic/texts/suso_life-of-blessed-henry-suso_knox1865.txt`, lines 555-560: “Many good instructions were also added to it by him, after her death, in her name.”
+- Confidence: Documented
+
+### The Sixth of July at Constance
+`the-hussite-and-bohemian-brethren-movement#0`
+
+**W4c-128, minor** (teaser). Nothing in the account says when it was written. Its last lines look forward to a lasting memory, and scholars place the work later.
+
+- Now: “and writes it down the same week”
+- Replace with: “and writes down what he saw and heard”
+- Source: `cic/texts/palacky_documenta-mag-joannis-hus-lat-ces_1869.txt`, lines 17408-17425: “perstrinxi planissime … quem tam ex visis quamque auditis clare didici”
+- Confidence: Documented
+
+**W4c-129, minor** (text). The bishops quarrelled over whether to use a razor or scissors, and cut his hair with scissors in four places, like a cross. Hus remarked that they could not even agree in their insults. The real scene is stronger.
+
+- Now: “scraping his tonsure”
+- Replace with: “cutting his tonsure with scissors after an argument about whether to use a razor”
+- Source: `cic/texts/palacky_documenta-mag-joannis-hus-lat-ces_1869.txt`, lines 17276-17292: “Ecce adhuc nesciunt isti episcopi in hac blasphemia concordare!”
+- Confidence: Documented
+
 ## Era 7
 
 ### Margaret Clitherow Refuses to Plead
@@ -597,6 +850,16 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Still uncertain: The manuscript roll was not seen. Its location should be cited before this wording is used.
 - Confidence: Documented
 
+### The Burnings, and the Archpriest’s Blessing
+`the-old-believers#2`
+
+**W4c-108, minor** (text). Avvakum’s sentence is real but the words are not exact. He wrote that people who gathered in houses with their wives and children and burned themselves had made “a blessed choice in the Lord”, and that they gave their souls into God’s hands.
+
+- Now: “‘Blessed is this deed; they took their bodies and went to God.’”
+- Replace with: “‘Blessed is this choice in the Lord,’ he wrote; they ‘burned their bodies and gave their souls into the hands of God.’”
+- Source: `cic/texts/subbotin_materialy-dlia-istorii-raskola-v8-avvakum-zhitie-morozovoi-rus_1887.txt`, lines 3630-3645: “сожигахуся огнем своею волею: блажен извол сей о Господе … и сожегше своя телеса, душа же в руце Божии предаша”
+- Confidence: Documented
+
 ## Era 9
 
 ### New Lebanon, 1827: The Old Revivalists Try to Stop the New
@@ -996,4 +1259,81 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Replace with: “The courier was caught within days of its writing, about the start of November.”
 - Source: `cic/texts/dallet_histoire-de-l-eglise-de-coree-t1-fra_1874.txt`, lines 24355-24378: “Elle était datée du 27 octobre; le 2 novembre, Thomas Hoang fut arrêté.”
 - Still uncertain: The source gives 27 and 29 October for the letter. September may be a slip for the ninth lunar month. The “when” line also needs the change.
+- Confidence: Documented
+
+## Era 10
+
+### My Soul Belongs to God
+`the-georgian-orthodox-church-restored#1`
+
+**W4c-109, blocking** (text). These words were in print in August 1923, seven months before the trial. A Georgian account of Ambrosi’s life in The Christian East says he spoke them to the head of the Cheka, the secret police, under questioning. In October 1922 the same journal had given nearly the same words to Metropolitan Benjamin of Petrograd at his death sentence.
+
+- Now: “Asked to recant, he made a statement the church has preserved: that his soul belonged to God, his heart to his country, and that his body the judges might do with as they pleased.”
+- Replace with: “While he was still under arrest and being questioned by the secret police, a story spread through Georgia. Threatened by the head of the Cheka, he was said to have answered that his soul belonged to God, his heart to the Georgian people, and that with his body they could do what they liked.”
+- Source: `cic/texts/christian-east_v4-no3-august-1923.txt`, lines 1555-1570: “The President of the Cheka … began loudly to threaten him, the Catholicos very quietly answered him, “My soul belongs to God Almighty, my heart to the Georgian people, and as to my body, with that you can do what you like.””
+- Against: The Christian East, October 1922 (christian-east_v3-no3-october-1922.txt, lines 2636-2645), gives “My soul belongs to God, my heart to the Russian people, and with my mortal body do what you will” to Metropolitan Benjamin.
+- Still uncertain: He may have repeated the words at the trial; the trial record was not seen. The title and the teaser (“tells the court”) depend on this scene.
+- Confidence: Contested
+
+**W4c-110, minor** (text). The 1923 account says that the council made him locum tenens in 1921, after Leonid died, and that a church congress at Gelati elected him Catholicos-Patriarch in 1923. He already used the title in the Genoa appeal of 1922.
+
+- Now: “elected Catholicos-Patriarch in 1921”
+- Replace with: “chosen to lead the church in 1921 after the death of Catholicos Leonid”
+- Source: `cic/texts/christian-east_v4-no3-august-1923.txt`, lines 1535-1545: “elected Ambrosios as locum-tenens of the Catholicosal Throne. The Church Congress, held in 1923, in the Gélati Monastery, elected Metropolitan Ambrosios, Catholicos-Patriarch”
+- Confidence: Contested
+
+### Shall This Nation Die?
+`the-sayfo-and-the-syriac-diaspora#0`
+
+**W4c-111, major** (text). The book tells it differently. He fled Urfa dressed as a Bedouin before he could be arrested. From Aleppo he went to Constantinople and became chaplain, with Turkish leave gained by the Pope, to Allied prisoners of war at Afion-Kara-Hissar. There the camp commandant beat him and put him in prison. He offered to interpret for a doctor in that camp, not at the Allied lines.
+
+- Now: “Naayem himself was arrested, released, and escaped the city in disguise, reaching Aleppo and eventually the Allied lines, where he served as an interpreter.”
+- Replace with: “Naayem himself escaped the city disguised as a Bedouin and reached Aleppo. He then served as chaplain to Allied prisoners of war in a Turkish camp at Afion-Kara-Hissar, where the commandant had him beaten and imprisoned.”
+- Source: `cic/texts/naayem_shall-this-nation-die_1921.txt`, lines 668-682; 1606-1840; 1948-1975; 2179-2190; 2269-2331: “I offered my services as interpreter … the concentration camp of the Allied prisoners of war at Afion-Kara-Hissar, to which I had been appointed Chaplain by the Turkish Government at the request of the Holy See”
+- Confidence: Documented
+
+### Bryan on the Lawn
+`fundamentalism-1910-1970s#0`
+
+**W4c-112, minor** (teaser). The transcript does not say that the floor cracked. The judge had warned that it was heavily loaded, and moved the court outside because he was “afraid of the building”.
+
+- Now: “with the courtroom floor cracking under the crowd”
+- Replace with: “with the judge afraid that the crowded building will not hold”
+- Source: `cic/texts/scopes-trial_worlds-most-famous-court-trial-tennessee-evolution-case-3e_1925.txt`, lines 23298-23306; 33598-33604: “I think the court should adjourn downstairs. I am afraid of the building. The court will convene down in the yard.”
+- Still uncertain: Newspapers may have reported cracks in the ceiling below; none was opened.
+- Confidence: Documented
+
+### St Louis, October 1916
+`oneness-pentecostalism#0`
+
+**W4c-113, minor** (text). In the minutes of 1916 the articles run to seventeen. The sixteen are a later form.
+
+- Now: “a Statement of Fundamental Truths in sixteen articles”
+- Replace with: “a Statement of Fundamental Truths in seventeen articles”
+- Source: `cic/texts/assemblies-of-god_minutes-of-the-general-council-st-louis_1916.txt`, lines 359-575: “17. THE NEW HEAVENS AND NEW EARTH”
+- Confidence: Documented
+
+**W4c-114, minor** (caveat). The printed minutes were searched for 156 and 585. Neither number was found in them, and they do not describe a walk-out. The Statement’s own preface says that it is “not intended as a creed”, which the story should tell the reader.
+
+- Now: “The council's minutes, the Statement and the roll are the Assemblies' own records and the numbers are theirs”
+- Replace with: “The council’s minutes and the Statement are the Assemblies’ own records; the numbers come from comparing its lists of ministers, as later historians have done”
+- Source: `cic/texts/assemblies-of-god_minutes-of-the-general-council-st-louis_1916.txt`, lines 100-240; 355-365: “This Statement of Fundamental Truths is not intended as a creed for the Church, nor as a basis of fellowship among Christians, but only as a basis of unity for the ministry alone”
+- Still uncertain: The scan is poor, so the numbers could be misread in it.
+- Confidence: Documented
+
+### The Inaugural That Went to Trial
+`the-mainline-century-liberal-and-neo-orthodox#1`
+
+**W4c-115, minor** (teaser). The presbytery of New York heard the case twice. It dismissed it in 1891 and acquitted him in January 1893. The Assembly tried him once, on appeal, in May and June 1893.
+
+- Now: “The General Assembly vetoes his chair, tries him twice, and suspends him”
+- Replace with: “The General Assembly vetoes his chair, overturns his acquittal, and suspends him”
+- Source: `cic/texts/briggs-trial_case-against-professor-briggs-pt3_1893.txt`, lines 245-260; 425-440; 193: “an Appeal from the final judgment in this case, rendered by the Presbytery of New York on the ninth day of January, 1893”
+- Confidence: Documented
+
+**W4c-116, minor** (text). The final judgment of the presbytery is dated 9 January 1893.
+
+- Now: “acquitted him in 1892”
+- Replace with: “acquitted him, in a judgment dated 9 January 1893”
+- Source: `cic/texts/briggs-trial_case-against-professor-briggs-pt3_1893.txt`, lines 245-250: “rendered by the Presbytery of New York on the ninth day of January, 1893”
 - Confidence: Documented
