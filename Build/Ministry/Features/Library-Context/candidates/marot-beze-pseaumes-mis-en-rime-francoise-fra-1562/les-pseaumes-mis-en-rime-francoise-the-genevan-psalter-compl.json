@@ -287,9 +287,9 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "Marot put thirty psalms into French, then twenty more after fleeing to Geneva, the Reformed church history says. A 1911 editor adds that a 1542 Geneva edition held five by Calvin.",
+   "statement": "The Reformed church history says Marot put thirty psalms into French, then twenty more at Geneva. A 1911 editor also counts fifty; Crespin's martyr history counts forty-nine.",
    "basis": "other_source",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt",
@@ -303,8 +303,13 @@
     },
     {
      "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
-     "line": 31180,
-     "words": "It  contained  Marot's  thirty  psalms,  with  five  others  by  Calvin"
+     "line": 31181,
+     "words": "Marot  published  twenty  more,  fifty  in  all"
+    },
+    {
+     "file": "crespin_histoire-des-martyrs-t1-fra_benoit-lelievre1885.txt",
+     "line": 57235,
+     "words": "François  de  49.  Pfeaumes  de  Dauid"
     }
    ]
   },
@@ -403,7 +408,7 @@
     "C9.S2"
    ],
    "establishes": "Beza sees fires burning, a wolf with three crowns, and a troop crossing the sea to a king who receives them. He urges prisoners facing cruel death to sing as witness before God.",
-   "limit": "Poetry of exhortation by one author. Its pictures of suffering are vivid but general, not a report of particular events."
+   "limit": "Poetry of exhortation by one author, vivid rather than a dated report. It also addresses one king, praised for surpassing great hopes in childhood; do not supply his name from these lines."
   },
   {
    "id": "p4",
@@ -480,7 +485,7 @@
     "C7.S1",
     "C4.S5"
    ],
-   "establishes": "Children are brought on Sunday at catechism time or other gatherings, baptism is explained as forgiveness and new birth, and added ceremonies such as chrism and lights are rejected.",
+   "establishes": "Children are brought before the assembly, on Sunday at catechism time or another time the damaged scan obscures. Baptism is explained as forgiveness and new birth; added ceremonies such as chrism and lights are rejected.",
    "limit": "A set Reformed form with its own defence against other practice. It shows the order laid down for bringing infants, not how each baptism was carried out."
   },
   {
@@ -500,7 +505,7 @@
     "C7.S3"
    ],
    "establishes": "The speaker calls captivity under Antichrist a just punishment, confesses fearing human threats more than God's voice, and asks for a way out to serve God freely.",
-   "limit": "A model prayer, not one person's record. It speaks of a servitude borne on souls, so do not assume a jail. The same prayer also stands earlier, after the visiting of the sick."
+   "limit": "A model prayer, also printed earlier, after the visiting of the sick. It speaks of servitude borne on souls, yet also of leaving \"this accursed prison\"; whether a real jail is meant is left open."
   }
  ]
 }

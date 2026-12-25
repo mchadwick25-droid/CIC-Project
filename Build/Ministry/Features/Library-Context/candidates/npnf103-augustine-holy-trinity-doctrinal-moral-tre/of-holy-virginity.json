@@ -49,30 +49,40 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The preface to On the Good of Marriage puts that work about 401; this book was written after it. The preface gives the year for the earlier work only.",
+   "statement": "The editors differ slightly. The preface to On the Good of Marriage puts that earlier work about 401; the prolegomena to volume 1 of the same series dates it 400 and this book 401.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 32385,
      "words": "This work we learn to have been finished about the year 401"
     },
     {
-     "line": 33806,
-     "words": "lately put forth a book"
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2595,
+     "words": "bono conjugali adv. Jovinianum"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2595,
+     "words": "De virginitate"
     }
    ]
   },
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "That preface says both treatises answered what remained of Jovinian's heresy, and quotes Augustine: Jovinian faulted Catholics for preferring holy virginity to marriage.",
+   "statement": "The preface to On the Good of Marriage says both treatises answered what remained of Jovinian's heresy, and quotes Augustine: Jovinian said Catholics favoured the Manichaeans because they preferred holy virginity to marriage.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 32365,
      "words": "This treatise, and the following, were written against somewhat"
+    },
+    {
+     "line": 32370,
+     "words": "that the Catholics favored the Manichæans, because in opposition"
     },
     {
      "line": 32371,
@@ -109,8 +119,8 @@
      "words": "the more excellent and divine it is, the more doth it warn"
     },
     {
-     "line": 35606,
-     "words": "This is now not to write of virginity, but of humility"
+     "line": 34795,
+     "words": "also concerning safest humility"
     }
    ]
   },

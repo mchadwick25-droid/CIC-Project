@@ -43,15 +43,15 @@
     },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
-     "line": 24287,
-     "words": "translated in the"
+     "line": 24288,
+     "words": "which is the production of a later writer"
     }
    ]
   },
   {
    "id": "c3",
    "field": "relationship",
-   "statement": "Eusebius credits Justin with a work on God's sole rule drawn from scripture and Greek books. The 1890 note denies this is that work; Maran argued it is.",
+   "statement": "Eusebius credits Justin with a work on God's sole rule, from scripture and Greek books in the 1890 translation. Its note denies this is that work; Maran affirms it, reading Eusebius as excluding scripture.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -69,6 +69,11 @@
      "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
      "line": 11427,
      "words": "totum hunc librum Iustino vindicat"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 11437,
+     "words": "non modo non ex sacris apud nos Scripturis, sed etiam ex"
     }
    ]
   },
@@ -177,7 +182,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Editors' footnotes question who wrote several of the quoted lines, assigning some to other poets, calling some possibly spurious, and noting corrupt manuscripts.",
+   "statement": "Footnotes report doubts about who wrote several quoted lines: Clement of Alexandria and others give some to different poets, and some call one passage spurious. One note calls the manuscripts corrupt in the Plato quotation.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -339,7 +344,7 @@
     "C11.S3"
    ],
    "establishes": "He offers verses on a fire that will consume all things, two roads to Hades and a seat of judgment, as pagan witness that God will judge.",
-   "limit": "The verses carry disputed names, as the footnotes show. They prove what this author quoted, not what those poets held."
+   "limit": "Footnotes report that others give the lines under Philemon's and Euripides' names to Diphilus. The verses prove what this author quoted, not what those poets held."
   },
   {
    "id": "p3",

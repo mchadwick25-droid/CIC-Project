@@ -221,9 +221,9 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "The letter stayed disputed. Zachariah's chronicle, hostile to it, says Dioscorus and Timothy censured many of its headings, and gives a petition in which bishops of Asia condemn it with Chalcedon's decrees.",
+   "statement": "The letter stayed disputed. Zachariah's hostile chronicle says Dioscorus and Timothy censured it, and gives Asian bishops' petition condemning it; in Evagrius they later say they signed the circular against it under compulsion.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "zachariah-rhetor_chronicle_hamiltonbrooks1899.txt",
@@ -234,6 +234,16 @@
      "file": "zachariah-rhetor_chronicle_hamiltonbrooks1899.txt",
      "line": 5453,
      "words": "matised and we do anathematise the Tome of Leo and the"
+    },
+    {
+     "file": "evagrius-scholasticus_ecclesiastical-history_walford1846.txt",
+     "line": 5460,
+     "words": "the so-called tome of Leo"
+    },
+    {
+     "file": "evagrius-scholasticus_ecclesiastical-history_walford1846.txt",
+     "line": 5793,
+     "words": "we subscribed, not designedly but of necessity"
     }
    ]
   },
@@ -257,15 +267,20 @@
   },
   {
    "id": "c16",
-   "field": "caution",
-   "statement": "The NPNF editor of Leo says Leo later wrote to Palestine to clear up misconceptions that an inaccurate Greek version of the Tome may possibly have caused.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "field": "authorship",
+   "statement": "Gennadius credits the letter to Flavian to Leo, but also reports that Leo's letters against Eutyches were thought to have been dictated by Prosper of Aquitaine.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "file": "npnf212_leo-great-gregory-great.xml",
-     "line": 832,
-     "words": "inaccuracy of the Greek version of the Tome may possibly have"
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43410,
+     "words": "of Rome, wrote a letter to"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43673,
+     "words": "Epistles of Pope Leo against Eutyches"
     }
    ]
   }

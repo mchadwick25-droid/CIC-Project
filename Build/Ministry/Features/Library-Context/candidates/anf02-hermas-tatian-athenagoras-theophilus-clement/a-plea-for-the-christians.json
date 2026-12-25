@@ -10,7 +10,7 @@
   11404,
   13437
  ],
- "in_brief": "Athenagoras, an Athenian Christian philosopher, petitions Marcus Aurelius and Commodus. He asks that Christians be judged by their deeds, answers charges of atheism, cannibalism and incest, and describes their teaching and conduct. The older notice dates it about 177.",
+ "in_brief": "Athenagoras, an Athenian Christian philosopher, petitions Marcus Aurelius and Commodus. He asks that Christians be judged by their deeds, answers charges of atheism, cannibalism and incest, and describes their teaching and conduct. The older notice dates it about 177, but editors disagree.",
  "claims": [
   {
    "id": "c1",
@@ -49,9 +49,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The older notice dates the plea about A.D. 177. Goodspeed, in 1914, places it between 177 and 180.",
+   "statement": "The older notice dates the plea about 177; Goodspeed (1914) between 177 and 180. Maran, reprinted in 1872, argues for 176 and reports others who chose 166 or 168.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 11366,
@@ -61,6 +61,16 @@
      "line": 15576,
      "words": "Athenagoras, ein Athenienser, hat zwischen 177 und",
      "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    },
+    {
+     "line": 15344,
+     "words": "Contra Labbaeus, Pagius et Dodwellus",
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt"
+    },
+    {
+     "line": 15435,
+     "words": "Sed illius ad annum 176 referendae necessitatem",
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt"
     }
    ]
   },
@@ -253,23 +263,33 @@
   {
    "id": "c14",
    "field": "place",
-   "statement": "Goodspeed, in 1914, thinks the plea was probably written at Rome, pointing to chapter 16.",
+   "statement": "Goodspeed (1914) thinks it was probably written at Rome, pointing to chapter 16. Maran thinks it was offered during the emperor's eastern journey of 176, not at Rome the next year.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 15577,
      "words": "wahrscheinlich zu Rom (c. 16)",
      "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    },
+    {
+     "line": 15437,
+     "words": "Sive enim Athenis vixerit",
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt"
+    },
+    {
+     "line": 15442,
+     "words": "Romam anno sequenti venisse",
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt"
     }
    ]
   },
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "Goodspeed says all other manuscripts of Athenagoras's two works go back to one, copied by Baanes in 914 and corrected by Arethas, now in Paris.",
+   "statement": "Goodspeed says all other manuscripts of the two works go back to one copied in 914. An 1890 note instead has the works reappear under Athenagoras's name in the eleventh century.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 15581,
@@ -280,6 +300,11 @@
      "line": 15583,
      "words": "Alle anderen Handschriften der beiden Schriften",
      "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    },
+    {
+     "line": 24257,
+     "words": "first appear again under his name in the eleventh century",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   },
@@ -381,7 +406,7 @@
     "C8.S5"
    ],
    "establishes": "He says Christians marry to have children, that many men and women grow old unmarried, and that remarriage, even after a wife's death, is disguised adultery.",
-   "limit": "One apologist's strict statement to rulers. The editor's note in these lines says Callistus of Rome allowed even third marriages among clergy."
+   "limit": "One apologist's strict statement to rulers. The editor's note in these lines, citing Hippolytus, a hostile witness, says Callistus of Rome allowed even third marriages among clergy."
   },
   {
    "id": "p5",

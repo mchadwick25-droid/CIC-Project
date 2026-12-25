@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The council met on the first of September. This volume dates it 257, an ANF editorial heading 258, and a note on Augustine 256.",
+   "statement": "The council met on the first of September. This volume dates it 257. An ANF heading says 258, but a note in the same ANF volume says 256, as does a note on Augustine.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -65,6 +65,11 @@
      "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
      "line": 56838,
      "words": "258, This Third"
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 49316,
+     "words": "[In the Council of Carthage, <span class=\"sc\" id=\"iv.v.xi.i-p6.1\">a.d.</span> 256, a"
     },
     {
      "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
@@ -201,10 +206,10 @@
   },
   {
    "id": "c11",
-   "field": "uncertainty",
-   "statement": "Counts differ: Zonaras, quoted here, says above eighty-four bishops; the editor speaks of eighty-six sets of remarks; the Latin heading and ANF give eighty-seven.",
-   "basis": "editor",
-   "confidence": "Contested",
+   "field": "caution",
+   "statement": "The Latin heading and ANF count eighty-seven bishops. The editor leaves out the remarks of eighty-six and prints only Cyprian's. Zonaras, quoted here, says only \"above eighty-four\".",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 37658,
@@ -218,6 +223,11 @@
      "file": "cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt",
      "line": 105,
      "words": "NVMERO LXXXVII"
+    },
+    {
+     "file": "cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt",
+     "line": 1514,
+     "words": "Cyprianus a Cartagine dixit"
     },
     {
      "file": "anf05_hippolytus-cyprian-caius-novatian.xml",

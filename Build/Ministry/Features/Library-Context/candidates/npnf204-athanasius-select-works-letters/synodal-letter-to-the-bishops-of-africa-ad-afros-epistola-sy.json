@@ -198,9 +198,9 @@
   {
    "id": "c11",
    "field": "language",
-   "statement": "The letter was written in Greek: the editor's notes cite Greek manuscripts, and he says section 4 turns on the Greek words ousia and hypostasis.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The letter appears to have been written in Greek: the editor drops a Greek word on the evidence of most manuscripts, and says section 4 turns on the Greek terms ousia and hypostasis.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 60471,

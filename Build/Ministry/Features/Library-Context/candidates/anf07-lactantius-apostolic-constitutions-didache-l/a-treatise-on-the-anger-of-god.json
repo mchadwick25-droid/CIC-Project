@@ -271,13 +271,33 @@
      "words": "believing that God is without anger, destroy all religion"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Held scholars disagree. Harnack (1904) argues for the end of 305 at latest, if its Donatus is the later-imprisoned confessor; Monceaux (1905) for 310 or early 311; Schanz's handbook (1922) lists 313/14.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 23927,
+     "words": "Also ist De ira spätestens",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
+    },
+    {
+     "line": 25940,
+     "words": "il a dû être écrit en 310 ou au commence",
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt"
+    },
+    {
+     "line": 1650,
+     "words": "313/14 Laetantius „de ira dei“",
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "date",
-   "looked_in": "the translator's and editor's notices, lines 418-520, the treatise's opening and ending, and Jerome's chapter on Lactantius"
-  },
   {
    "field": "place",
    "looked_in": "the introductory notices, lines 418-520, and the treatise's opening and ending"
@@ -359,7 +379,7 @@
     "C2.S2"
    ],
    "establishes": "He separates vengeful rage from just anger, which restrains faults in slaves, children, wives and pupils, and argues that God must likewise be angry at offences.",
-   "limit": "An argument about anger that takes a master's power over a household for granted. It is an illustration, not teaching on family or slavery."
+   "limit": "His argument about God's anger takes a master's power over a household for granted. He says those under one's power ought to be restrained, but to argue about God, not to set household rules."
   },
   {
    "id": "p5",

@@ -10,12 +10,12 @@
   68126,
   70417
  ],
- "in_brief": "A long religious address in Constantine's name, given at the feast of the Passion and appended by Eusebius to his Life of Constantine. It argues for one God and for Christ, and treats persecutors as punished. Its authenticity has been doubted.",
+ "in_brief": "A long religious address in Constantine's name for the day of the Passion, handed down after Eusebius's Life of Constantine. It argues for one God and for Christ, and treats persecutors as punished. Editors disagree on whether it is genuine.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Eusebius says he annexes one of the emperor's translated discourses, the one Constantine inscribed to the assembly of the saints.",
+   "statement": "Eusebius says he intends to annex one of the emperor's translated discourses, the one Constantine inscribed to the assembly of the saints.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "uncertainty",
-   "statement": "Richardson reports that its authenticity has been doubted and the work ascribed to Eusebius or another Christian writer, but judges the doubt insufficiently grounded.",
+   "statement": "Richardson (1890) judges the doubts about its authenticity insufficiently grounded. Heikel (1902) concludes that neither Constantine nor Eusebius wrote it and calls it a forgery; he reports that Seeck found no internal grounds against it.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -43,6 +43,16 @@
     {
      "line": 60200,
      "words": "but without sufficient reason"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5417,
+     "words": "Wenn also die Rede weder von Constantin, noch von Eusebius"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5064,
+     "words": "keine inneren Gründe gegen die Echtheit der Oratio gefunden"
     }
    ]
   },
@@ -83,13 +93,18 @@
   {
    "id": "c5",
    "field": "language",
-   "statement": "Eusebius says Constantine wrote his orations in Latin and interpreters appointed for the purpose turned them into Greek, this one among them.",
+   "statement": "Eusebius says Constantine wrote his orations in Latin and interpreters put them into Greek. Heikel (1902) argues that the Virgil section here cannot come from a Latin original.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 66969,
      "words": "The emperor was in the habit of composing his orations"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5335,
+     "words": "sondern von Anfang an diese Form gehabt habe"
     }
    ]
   },
@@ -130,13 +145,18 @@
   {
    "id": "c8",
    "field": "occasion",
-   "statement": "Eusebius appends it as a sample of the emperor's eloquence, so that no one may think his praise of it empty.",
+   "statement": "Eusebius says he intends to annex a speech of this title as a sample, so that no one may think his praise empty. Heikel (1902) argues he never did so.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 66974,
      "words": "that no one may have"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5413,
+     "words": "nicht dazu, seine Absicht, die Rede Constantins ihr anzuschliessen"
     }
    ]
   },
@@ -177,7 +197,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The speech itself notes that many who accept the Sibyl as a prophetess think these verses a forgery by a Christian; it rejects that.",
+   "statement": "The speech itself notes that many who accept the Sibyl as a prophetess think these verses a forgery by a Christian; it rejects that, but the Bagster note here calls the acrostic a pious fiction.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -188,6 +208,10 @@
     {
      "line": 69741,
      "words": "composed after the advent and condemnation of Christ"
+    },
+    {
+     "line": 69564,
+     "words": "be regarded as the pious fiction of some writer"
     }
    ]
   },
@@ -248,6 +272,25 @@
     {
      "line": 54319,
      "words": "care has been taken so far as possible not to destroy"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Heikel (1902) dates the speech after the Life of Constantine and, from the last strophe of its Sibylline acrostic, probably after the first half of the fifth century.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5563,
+     "words": "Jedenfalls nach dem"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5570,
+     "words": "in die Zeit nach der ersten Hälfte des 5. Jahrhunderts"
     }
    ]
   }
@@ -334,7 +377,7 @@
     "C16.S2"
    ],
    "establishes": "The speaker quotes Sibylline verses about judgment and the cross as inspired, defends them against the charge of Christian forgery, and begins reading Virgil the same way.",
-   "limit": "His defence is a claim about the verses, not proof of their age. The charge of forgery is reported in order to be refuted.",
+   "limit": "The speaker's defence of the verses is no proof of their age. The Bagster notes call the acrostic a pious fiction and say the Cicero passage he cites does not refer to it.",
    "read_with": "Chapters XX-XXI, lines 69849-70184"
   },
   {
@@ -373,7 +416,7 @@
     "C9.S1"
    ],
    "establishes": "Decius, Valerian and Aurelian are said to have met miserable ends for persecuting, and Diocletian to have lived in dread of lightning. The speaker claims to have witnessed the fire at Nicomedia.",
-   "limit": "A providential reading of recent history by a ruler on the winning side, not a neutral account of those reigns."
+   "limit": "A providential reading in a victorious ruler's voice, not a neutral account. Heikel (1902) denies that Constantine wrote it and calls its account of Diocletian's last years and the Nicomedia fire free invention."
   }
  ]
 }

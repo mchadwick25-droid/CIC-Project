@@ -53,9 +53,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The letter gives no date. McGiffert thinks it probably belongs around Origen's second visit to Athens, which Eusebius would place under Gordian (238-244).",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "The letter gives no date, and later scholars disagree. Huet reports that Petavius chose 222; Tillemont preferred 228; Huet himself and, more tentatively, McGiffert put it under Gordian (238-244); Harnack about 240.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -66,13 +66,38 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 36854,
      "words": "reign of Gordian (238–244)"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 11107,
+     "words": "annum Christi 222."
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 11110,
+     "words": "imperium: tenente Gordiano"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 11182,
+     "words": "Tillemontius potius primo"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 11205,
+     "words": "nere, id est anno 228."
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 3246,
+     "words": "Verfaßt  in  Nikomedien  c.  240"
     }
    ]
   },
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "Origen had used the Susanna story from Daniel in a discussion with Bassus, and Africanus wrote objecting that this part of the book was spurious.",
+   "statement": "Origen had used the Susanna story in a discussion, and Africanus wrote objecting that this part of Daniel was spurious. Origen names the other party as Bassus; Africanus's letter, as printed here, says Agnomon.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -87,13 +112,17 @@
     {
      "line": 35153,
      "words": "did this as if it had escaped me that this part of the book was"
+    },
+    {
+     "line": 35070,
+     "words": "sacred discussion with Agnomon"
     }
    ]
   },
   {
    "id": "c5",
    "field": "audience",
-   "statement": "It answers Africanus, who had written that the Susanna passage in Daniel, used in the churches, was a forgery.",
+   "statement": "It answers Africanus, who had written that the Susanna passage in Daniel was a modern forgery. Origen describes the passage as used in the churches.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -108,6 +137,10 @@
     {
      "line": 35134,
      "words": "of the Susanna in the Book of Daniel, which is used in the Churches,"
+    },
+    {
+     "line": 35155,
+     "words": "written, but find fault with it as a more modern composition, and a"
     }
    ]
   },
@@ -277,9 +310,9 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "The volume's Life of Origen says only two of his many letters survive entire: this one and the letter to Gregory, which it suspects may be a fragment.",
+   "statement": "Editors here agree that this letter survives entire. The volume's Life of Origen counts only one other, to Gregory, and suspects it may be a fragment; McGiffert calls both complete.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 22019,
@@ -288,6 +321,11 @@
     {
      "line": 22023,
      "words": "philosophy in the explanation of Scripture, although, from the"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 37211,
+     "words": "Only two epistles are"
     }
    ]
   },
@@ -307,14 +345,23 @@
      "words": "However, since the Churches use"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c16",
    "field": "language",
-   "looked_in": "the letter, lines 35126-35732; the Life of Origen in the same volume, lines 22000-22045 and 22136-22142"
+   "statement": "Huet, an older editor, says many handwritten Greek copies of both Africanus's letter and Origen's reply were in circulation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 10859,
+     "words": "Plurima utriusque circumferuntur"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",

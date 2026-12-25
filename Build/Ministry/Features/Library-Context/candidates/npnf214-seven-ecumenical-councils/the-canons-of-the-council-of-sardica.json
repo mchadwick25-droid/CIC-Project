@@ -10,12 +10,12 @@
   30409,
   32146
  ],
- "in_brief": "Canons from the council of Sardica, 343 or 344, mostly proposed by Hosius of Cordova and approved by the bishops. They limit bishops moving sees or going to court, and allow an appeal to the bishop of Rome. Greek and Latin texts differ.",
+ "in_brief": "Canons from the council of Sardica, which the editor dates 343 or 344, mostly proposed by Hosius of Cordova and approved by the bishops. They limit bishops moving sees or going to court, and allow an appeal to the bishop of Rome. Greek and Latin texts differ.",
  "claims": [
   {
    "id": "c1",
    "field": "date",
-   "statement": "The editor's heading gives 343 or 344. Hefele, quoted here, rejects the 347 of the historians Socrates and Sozomen, using Athanasius's Festal Letters.",
+   "statement": "The editor's heading gives 343 or 344. Hefele, quoted here, rejects the 347 of Socrates and Sozomen, using Athanasius's Festal Letters. Duchesne hesitates between 342 and 343.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -30,6 +30,11 @@
     {
      "line": 30474,
      "words": "by Athanasius’ own testimony"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome2-fra_3e-ed1907.txt",
+     "line": 8237,
+     "words": "On  peut  hésiter  entre  les  années  342  et  343"
     }
    ]
   },
@@ -78,9 +83,9 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "The two emperors and Julius of Rome meant to call a general council, says Hefele. The editor says Western insistence on seating Athanasius split it, and the Easterners met at Philippopolis.",
+   "statement": "The emperors and Julius of Rome meant a general council, says Hefele. Percival says Western insistence on seating Athanasius split it; Hefele blames the Easterners, who separated themselves and met at Philippopolis.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 32044,
@@ -93,15 +98,19 @@
     {
      "line": 32033,
      "words": "Easterns met at Philippopolis and confirmed"
+    },
+    {
+     "line": 32052,
+     "words": "acting in a better mind in union with the orthodox, they separated"
     }
    ]
   },
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "These are the acts of the party that stayed at Sardica. Hefele, quoted here, counts fewer than a hundred bishops, with the Eastern church poorly represented.",
+   "statement": "These are the acts of the party that stayed at Sardica. Hefele, quoted here, counts fewer than a hundred bishops, with the Eastern church poorly represented; Theodoret says 250 assembled.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 32053,
@@ -114,6 +123,11 @@
     {
      "line": 32060,
      "words": "entire number of bishops present did not even amount"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 8625,
+     "words": "hundred and fifty bishops assembled at Sardica"
     }
    ]
   },
@@ -264,7 +278,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Greek and Latin number the canons differently. Greek Canons XVIII and XIX are missing from the Latin, and Latin Canon XII from the Greek, so check which numbering a citation uses.",
+   "statement": "Greek and Latin number the canons differently. Greek Canons XVIII and XIX are missing from the Latin, and Latin Canons XII and XVIII from the Greek, so check which numbering a citation uses.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -279,6 +293,10 @@
     {
      "line": 31776,
      "words": "This is Canon XXI. of the Latin and the last"
+    },
+    {
+     "line": 31673,
+     "words": "discovered a difference between this canon and the exclusively Latin"
     }
    ]
   }
@@ -360,7 +378,7 @@
     "C6.S1"
    ],
    "establishes": "A rich man or advocate sought as bishop must first serve as reader, deacon and presbyter for no short time, so that faith and character are tested.",
-   "limit": "It speaks of such candidates in particular."
+   "limit": "The step-by-step rule is framed for rich men and advocates (the Latin adds ex-officials). The canon also forbids hasty ordination of any bishop, presbyter or deacon. It is a rule, not proof of practice."
   },
   {
    "id": "p5",
@@ -380,7 +398,7 @@
     "C6.S8"
    ],
    "establishes": "Bishops are not to go to court unless the emperor summons them, but should still help widows, orphans and the condemned, sending petitions by a deacon.",
-   "limit": "The complaint against African bishops is Hosius's report, citing Gratus. It does not show how widespread the practice was."
+   "limit": "The complaint against African bishops is Hosius's report; in the Greek he has it from Gratus, in the Latin it is Gratus's counsels they spurn. It does not show how widespread the practice was."
   },
   {
    "id": "p6",

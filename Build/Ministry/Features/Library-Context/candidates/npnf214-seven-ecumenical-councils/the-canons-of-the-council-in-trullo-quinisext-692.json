@@ -71,8 +71,8 @@
      "words": "dome of the palace called in Latin Trullus"
     },
     {
-     "line": 26647,
-     "words": "assembled in this imperial city"
+     "line": 26823,
+     "words": "those who are under the throne of this"
     }
    ]
   },
@@ -121,7 +121,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The council corrects other churches by its own custom: it orders the Roman church to stop fasting on Lenten Saturdays and forbids Lenten eggs and cheese eaten in Armenia and elsewhere.",
+   "statement": "The council corrects other churches: citing tradition and an older canon, it orders Rome to stop fasting on Lenten Saturdays, one occasion excepted, and forbids Lenten eggs and cheese eaten in Armenia and elsewhere.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -185,9 +185,9 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "The editor says Pope Sergius refused to sign the canons, and later popes accepted them in part or, in Hadrian I's letter, wholly.",
+   "statement": "Pope Sergius refused to sign the canons. Percival says Hadrian I later recognised them all; Hefele reads the same letter as approving only those rightly made.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 26462,
@@ -196,6 +196,11 @@
     {
      "line": 26474,
      "words": "All the holy six synods I receive with all their canons"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v5-626-787_clark1896.txt",
+     "line": 12001,
+     "words": "would  not  approve  of  all  the  Trullan  canons"
     }
    ]
   },
@@ -232,10 +237,14 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "The editor doubts whether any Patriarch but Paul of Constantinople was certainly present, though he judges their presence probable.",
+   "statement": "Fleury says four Patriarchs attended. The editor finds only Paul of Constantinople's presence quite certain, though he judges the others' presence probable.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 26388,
+     "words": "the four Patriarchs, Paul of Constantinople"
+    },
     {
      "line": 26446,
      "words": "It is not quite certain whether any of the Patriarchs"
@@ -287,7 +296,7 @@
     "line": 26718,
     "words": "holy Council, that the eighty-five canons"
    },
-   "speaker": "The council",
+   "speaker": "The council, with later commentators' notes between the two canons",
    "questions": [
     "C6.S3",
     "C6.S5"
@@ -307,7 +316,7 @@
     "line": 27470,
     "words": "down as a rule of the Roman Church that those"
    },
-   "speaker": "The council",
+   "speaker": "The council, with later commentators' notes between the two canons",
    "questions": [
     "C6.S6"
    ],
@@ -339,7 +348,7 @@
    "ref": "Canons LV-LVI",
    "lines": [
     29013,
-    29070
+    29071
    ],
    "anchor": {
     "line": 29018,
@@ -350,7 +359,7 @@
     "C7.S5",
     "C7.S6"
    ],
-   "establishes": "It forbids Saturday fasting in Rome's Lent and eating eggs and cheese on Lenten weekends in Armenia and elsewhere.",
+   "establishes": "It forbids Saturday fasting in Rome's Lent, one occasion excepted, and eating eggs and cheese on Lenten weekends in Armenia and elsewhere.",
    "limit": "Shows rules and the practices they opposed. The notes say Rome did not receive canon LV."
   },
   {

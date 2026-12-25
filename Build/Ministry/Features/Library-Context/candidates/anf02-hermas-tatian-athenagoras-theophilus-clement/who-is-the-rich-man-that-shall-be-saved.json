@@ -215,9 +215,9 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "A note on Segaar reports that only one manuscript, in the Vatican, carries the work, and that an edition of 1623 wrongly credited it to Origen.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "A note reports a single manuscript, in the Vatican, and says Ghisler's 1623 edition credited the work to Origen. Huet says Ghisler denied it was Origen's, despite the manuscript's title, and later recognised Clement's tract.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 57445,
@@ -226,6 +226,11 @@
     {
      "line": 57447,
      "words": "from which it is derived"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 12416,
+     "words": "indicaret titulus, nequaquam tamen ad Origenem"
     }
    ]
   },
@@ -266,9 +271,9 @@
   {
    "id": "c16",
    "field": "uncertainty",
-   "statement": "Poschmann (1928) reads the \"man of God\" in chapter 41 as a spiritual guide of a kind long known in the East, and keeps this apart from formal church penance.",
+   "statement": "Scholars differ on chapter 41. Poschmann (1928) sees its \"man of God\" as a guide of souls, apart from formal church penance; Morison (1912) cites it for confession heard by people other than priests.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "poschmann_abendlaendische-kirchenbusse-deu_1928.txt",
@@ -279,6 +284,16 @@
      "file": "poschmann_abendlaendische-kirchenbusse-deu_1928.txt",
      "line": 11797,
      "words": "Alexandrien betrachtet sie"
+    },
+    {
+     "file": "morison_st-basil-and-his-rule_1912.txt",
+     "line": 5118,
+     "words": "the power of hearing confessions to the priesthood"
+    },
+    {
+     "file": "morison_st-basil-and-his-rule_1912.txt",
+     "line": 5134,
+     "words": "Quis dives salvetur, c. 41"
     }
    ]
   }

@@ -71,13 +71,18 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The edition reports that Johnson says Dionysius wrote in about the year 247.",
+   "statement": "Percival reports Johnson's date of about 247. Feltoe (1904) calls the date uncertain, reports a dating as late as 262, and thinks an earlier one possible.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 43109,
      "words": "wrote in about"
+    },
+    {
+     "file": "dionysius-alexandria_letters-and-other-remains-grc_feltoe1904.txt",
+     "line": 9475,
+     "words": "The date of the letter is uncertain though it has"
     }
    ]
   },
@@ -128,9 +133,9 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "Canon II differs. The summary bars menstruating women from churches; the fuller translation calls that question superfluous, expects them to keep from the holy table, and calls prayer blameless.",
+   "statement": "Canon II's wording varies. The summary bars menstruating women from churches; the fuller translation bars anyone impure from the holy of holies. Feltoe reads the Greek as naming both nave and sanctuary.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 43125,
@@ -138,18 +143,13 @@
     },
     {
      "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
-     "line": 9719,
-     "words": "The question touching women in the time of their"
+     "line": 9734,
+     "words": "approaching the holy of holies."
     },
     {
-     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
-     "line": 9731,
-     "words": "are exercises altogether blameless."
-    },
-    {
-     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
-     "line": 9722,
-     "words": "do not think that, if they are believing and pious women"
+     "file": "dionysius-alexandria_letters-and-other-remains-grc_feltoe1904.txt",
+     "line": 10662,
+     "words": "corresponds to the nave"
     }
    ]
   },
@@ -169,13 +169,17 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "Canon II of the Council in Trullo names the canons, or decretal letters, of Dionysius among those it seals.",
+   "statement": "Canon II of the Council in Trullo names the canons of Dionysius, formerly Archbishop of Alexandria, among those it seals; the edition glosses these as his decretal letters.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 26742,
+     "words": "Likewise too the Canons [i.e. the"
+    },
+    {
      "line": 26743,
-     "words": "decretal letters] of Dionysius"
+     "words": "decretal letters] of Dionysius, formerly Archbishop"
     }
    ]
   },
@@ -231,6 +235,30 @@
      "words": "the captions to all these non-conciliar canons the Greek text of"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In the fuller translation, Canon II calls the question of menstruating women entering the house of God superfluous, expects believing women to keep from the holy table, and calls prayer blameless.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 9719,
+     "words": "The question touching women in the time of their"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 9731,
+     "words": "are exercises altogether blameless."
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 9722,
+     "words": "do not think that, if they are believing and pious women"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -252,7 +280,7 @@
     "C7.S6",
     "C7.S5"
    ],
-   "establishes": "The hour of the Resurrection is not certain from the Gospels, so fasting practice before Easter varies and those who fasted six days may stop after midnight.",
+   "establishes": "The Gospels leave the Resurrection hour uncertain. Fasting only Friday and Saturday is no great thing; those who fasted all six days are not blamed for stopping after midnight. Some fast none of them.",
    "limit": "A condensed summary of one bishop's opinion; the fuller translation gives his reasoning.",
    "read_with": "The fuller translation in volume six of the Ante-Nicene Fathers, Canon I, which reports Rome and Basilides's own region ending the fast at different hours."
   },
@@ -273,7 +301,8 @@
     "C7.S2"
    ],
    "establishes": "As summarised, the canon keeps menstruating women from the Holy Table and the churches, and tells them to pray elsewhere; the note gives Balsamon's explanation.",
-   "limit": "The summary's ban on entering churches differs from the fuller translation; the note is Balsamon's, not Dionysius's."
+   "limit": "A condensed summary. The fuller translation names only the holy of holies in its closing ban; Feltoe reads the Greek as covering the nave too. The note is Balsamon's, not Dionysius's.",
+   "read_with": "Canon II in volume six of the Ante-Nicene Fathers, and Feltoe's 1904 Greek text and notes."
   },
   {
    "id": "p3",
@@ -292,8 +321,8 @@
     "C7.S2",
     "C8.S5"
    ],
-   "establishes": "Those who are aged and able to contain judge abstinence for themselves, and those with night emissions use their own discretion about communion.",
-   "limit": "Dionysius offers opinion for Basilides to weigh, not a command. Percival says the Canon III summary gives the meaning as Greek commentators understood it."
+   "establishes": "As summarised, those who are aged and able to contain judge abstinence for themselves, and those with night emissions use their own discretion about communion.",
+   "limit": "Dionysius offers opinion, not a command. Percival says the Canon III summary gives the meaning as Greek commentators understood it. Feltoe's 1904 Greek text reads \"the married\" where this summary has \"aged\"."
   }
  ]
 }

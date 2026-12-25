@@ -54,7 +54,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "The work answers the papal bull Exsurge Domine, a warning rather than an excommunication, which condemns forty-one points from Luther's writings as errors and calls on him to recant within sixty days.",
+   "statement": "The work answers the papal bull Exsurge Domine, which condemns forty-one points from Luther's writings and demands he recant within sixty days or face excommunication. The editor calls it an admonition, not strictly an excommunication.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -125,7 +125,7 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "The work is Luther's German version of his Latin Assertio, begun while the Latin was in press; the editor quotes it as smoother and simpler than the Latin.",
+   "statement": "The work is Luther's German version of his Latin Assertio, begun while the Latin was in press; the editor quotes Luther's own letter calling it smoother and simpler than the Latin.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -136,6 +136,10 @@
     {
      "line": 318,
      "words": "smoother and simpler"
+    },
+    {
+     "line": 347,
+     "words": "Luther to Spalatin, Jan. 16th, 1521"
     },
     {
      "line": 176,
@@ -323,7 +327,7 @@
     "C4.S2",
     "C4.S5"
    ],
-   "establishes": "Luther argues from Paul that inherited evil desire stays in baptised saints until death, though the Spirit fights it.",
+   "establishes": "Luther argues from Paul that inherited evil desire stays in baptised saints until death, at war with their own spirit.",
    "limit": "Luther's reading of Romans and Galatians against the bull; one side of a disputed point."
   },
   {

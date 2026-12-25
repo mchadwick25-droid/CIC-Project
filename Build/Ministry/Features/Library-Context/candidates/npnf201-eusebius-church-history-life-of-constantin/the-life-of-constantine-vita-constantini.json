@@ -45,7 +45,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Richardson dates it between 337 and 340. He mentions, and finds more ingenious than probable, Meyer's idea that much was written in Constantine's lifetime.",
+   "statement": "Richardson dates it between 337 and 340. He reports Meyer's idea that it was perhaps written mainly in Constantine's lifetime and at his suggestion, but finds it more ingenious than probable.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -331,8 +331,9 @@
     "C6.S7",
     "C2.S5"
    ],
-   "establishes": "More than two hundred and fifty bishops meet. Constantine enters in splendour, urges peace, listens and argues with each side, and the council agrees a faith and an Easter date, signed by all.",
-   "limit": "An admirer's picture. These chapters report agreement but give neither the creed's wording nor the arguments made for each side."
+   "establishes": "Eusebius counts over 250 bishops. Constantine enters in splendour, urges peace, and listens and argues with each side. Eusebius says all agreed on the faith and an Easter date, and every member signed.",
+   "limit": "An admirer's picture. Socrates says five bishops would not receive the creed, and Richardson doubts the surviving signatures. These chapters give neither the creed's wording nor each side's arguments.",
+   "read_with": "Socrates, Church History I.8, on the five who refused (npnf202_socrates-sozomen-ecclesiastical-histories.xml, from line 2948)"
   },
   {
    "id": "p4",

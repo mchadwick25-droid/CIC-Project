@@ -10,7 +10,7 @@
   43492,
   44581
  ],
- "in_brief": "Augustine answers Paulinus, a fellow bishop, who asked whether burial beside a saint helps the dead. He holds that prayer, sacrifice and alms can help some of the departed, and burial itself does not. He also discusses dreams of the dead and leaves open how martyrs help the living.",
+ "in_brief": "Augustine answers Paulinus, a fellow bishop, who asked whether burial beside a saint helps the dead. He holds that prayer, sacrifice and alms can help some of the departed. Burial itself does not, though he thinks burial by the martyrs profits so far as it increases prayer for the dead person. He also discusses dreams of the dead and leaves open how martyrs help the living.",
  "claims": [
   {
    "id": "c1",
@@ -28,7 +28,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "An editor's note conjectures the date from the order of the Retractations: the book is listed just after the Enchiridion, which was not finished before 421.",
+   "statement": "A note taken from the Benedictine edition conjectures the date from the order of the Retractations: the book is listed just after the Enchiridion, which was not finished before 421.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -164,7 +164,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The editor notes that Augustine later quotes the first two paragraphs of this treatise in his book On Eight Questions of Dulcitius.",
+   "statement": "A note taken from the Benedictine edition says that Augustine quotes the first two paragraphs of this treatise in his book On Eight Questions of Dulcitius.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -226,6 +226,23 @@
     {
      "line": 44548,
      "words": "is no aid of salvation, but an office of humanity"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He thinks burial at the martyrs' memorials profits the dead person so far as it increases the prayer made for them, while also commending them to the martyrs' patronage.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44556,
+     "words": "that a person is buried at the memorials of the Martyrs"
+    },
+    {
+     "line": 44558,
+     "words": "the affection of supplication on his behalf is increased"
     }
    ]
   }
@@ -373,7 +390,7 @@
     "C12.S5",
     "C13.S5"
    ],
-   "establishes": "Offerings at the altar, prayers and alms should be made for all the reborn dead; burial is an act of humanity and no aid to salvation.",
+   "establishes": "Altar offerings, prayers and alms should be made for all the reborn dead. Burial is no aid to salvation; Augustine thinks burial by the martyrs profits so far as it increases prayer for the dead.",
    "limit": "The conclusion of one treatise, in Augustine's words. It describes what he commends, not how widely it was done."
   }
  ]

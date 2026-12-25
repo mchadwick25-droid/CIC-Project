@@ -61,8 +61,23 @@
     },
     {
      "file": "anf03_tertullian.xml",
+     "line": 1074,
+     "words": "De Cult. Fem. ii."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1143,
+     "words": "III. Montanist (probably)."
+    },
+    {
+     "file": "anf03_tertullian.xml",
      "line": 1151,
      "words": "31. De Cultu Feminarum i."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1152,
+     "words": "32. De Cultu Feminarum ii."
     }
    ]
   },
@@ -205,13 +220,23 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The 1885 editor holds that Enoch is apocryphal and says that of the Fathers only Tertullian pays it the respect due to Scripture. That is the editor's judgment.",
+   "statement": "The 1885 editor calls Enoch apocryphal and says only Tertullian among the Fathers respects it as Scripture. The held Epistle of Barnabas also cites Enoch with 'it is written', though its Latin reads 'Daniel'.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 2649,
      "words": "Although the book is referred to frequently in the Patrologia"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 12085,
+     "words": "it is written, as Enoch"
+    },
+    {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 12086,
+     "words": "The Latin reads, “Daniel” instead of “Enoch;”"
     }
    ]
   },
@@ -341,9 +366,7 @@
     "words": "As if I were speaking to Gentiles"
    },
    "speaker": "Tertullian",
-   "questions": [
-    "C12.S2"
-   ],
+   "questions": [],
    "establishes": "Christian women should not invite desire, should not glory in beauty, and need not adorn themselves to keep a husband, whether believer or not.",
    "limit": "A strict writer's counsel. The reaction of husbands he describes is his argument, not observed fact."
   },

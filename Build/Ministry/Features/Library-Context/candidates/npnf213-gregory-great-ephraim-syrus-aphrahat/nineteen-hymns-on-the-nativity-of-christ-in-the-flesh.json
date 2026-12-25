@@ -231,7 +231,7 @@
   {
    "id": "c13",
    "field": "occasion",
-   "statement": "The third hymn sets Christ's birth in winter, in a month the English gives as December. The fifteenth puts his conception in Nisan and his birth in Conun.",
+   "statement": "Hymn III sets Christ's birth in winter, in December (note: \"Conum\"). Hymn IV puts it on the thirteenth day of lengthening sunlight. Hymn XV puts his conception in Nisan and his birth in Conun.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -242,6 +242,10 @@
     {
      "line": 18063,
      "words": "In December when the nights are long"
+    },
+    {
+     "line": 18239,
+     "words": "It was twelve days since it had gone"
     },
     {
      "line": 19343,
@@ -314,7 +318,7 @@
    "ref": "Hymn III",
    "lines": [
     18018,
-    18042
+    18043
    ],
    "anchor": {
     "line": 18033,

@@ -236,14 +236,26 @@
      "words": "for whose instruction Augustin composed the two following treatises"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c14",
    "field": "place",
-   "looked_in": "the Retractations extract and the two letters, lines 18356-18556, and the treatise's opening and close, lines 18575-18593 and 19777-19794"
+   "statement": "Benjamin Warfield relates that monks from Adrumetum travelled to Augustine at Hippo, and that when they were ready to leave he gave them this treatise, composed for their use.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1609,
+     "words": "permitted to journey to Hippo"
+    },
+    {
+     "line": 1617,
+     "words": "placed in their hands a treatise composed for their especial use"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -383,7 +395,7 @@
     "C2.S7"
    ],
    "establishes": "God turns wills toward good in mercy or toward evil in just judgment; wickedness was not made by God but came from Adam or was increased by people's own will.",
-   "limit": "A summary of the preceding Bible examples; it leaves the reasons to God's hidden judgment."
+   "limit": "Augustine's conclusion from the preceding Bible examples. He holds that those hardened had first deserved it, and says God's judgment is sometimes plain and sometimes secret, but always righteous."
   },
   {
    "id": "p8",

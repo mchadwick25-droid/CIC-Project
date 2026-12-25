@@ -138,13 +138,23 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The volume's editor says Victorinus flourished towards the end of the third century and died in persecution in 304.",
+   "statement": "The volume's editor says Victorinus flourished towards the end of the third century and died in persecution in 304. Haussleiter holds the martyrdom under Diocletian certain but the year uncertain, with 304 likely.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 11421,
      "words": "flourished towards the end of the third century"
+    },
+    {
+     "line": 331,
+     "words": "martyrio  coronatum  esse  certum  est;  incertum  autem,  quo",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 338,
+     "words": "consecutum  esse  uerisimile  est",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
     }
    ]
   },
@@ -305,13 +315,18 @@
      "words": "if, indeed, it be the work of Caius Marius Victorinus"
     },
     {
-     "line": 1,
-     "words": "Commentarii in Apocalypsin editio Victorini",
+     "line": 118,
+     "words": "EPISCOPI  PETAVIONENSIS",
      "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
     },
     {
-     "line": 909,
-     "words": "eum  chiliastam  fuisse  iam  saepius",
+     "line": 804,
+     "words": "atque  in  contrarium  redacta  nota  non  erat,  genuinus",
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
+    },
+    {
+     "line": 4240,
+     "words": "EDITIO  VICTORINI",
      "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt"
     }
    ]

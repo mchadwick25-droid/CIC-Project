@@ -13,19 +13,6 @@
  "in_brief": "A book of visions, commandments and parables told by a man named Hermas, set at Rome and calling Christians to repent while there is time. Who wrote it and when are disputed in the volume itself. Some early writers treated it as inspired; Tertullian rejected it.",
  "claims": [
   {
-   "id": "c1",
-   "field": "authorship",
-   "statement": "The narrator is addressed as Hermas in his own visions.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 682,
-     "words": "from the sky, and saying, “Hail, Hermas!”"
-    }
-   ]
-  },
-  {
    "id": "c2",
    "field": "authorship",
    "statement": "The translator reports that the most widespread ancient view made the author the Hermas named in Romans, a view Origen states and Eusebius and Jerome repeat.",
@@ -96,17 +83,17 @@
   {
    "id": "c6",
    "field": "place",
-   "statement": "The story places Hermas at Rome and the Tiber; the translator says the Greek work bears traces of having been written in Italy.",
+   "statement": "The story places Hermas at Rome and by the river Tiber.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 653,
-     "words": "I began to love her as a sister. Some"
+     "line": 649,
+     "words": "brought me up, sold me to one Rhode in Rome."
     },
     {
-     "line": 567,
-     "words": "Yet the work bears traces of having been written"
+     "line": 654,
+     "words": "time after, I saw her bathe in the river Tiber;"
     }
    ]
   },
@@ -202,24 +189,32 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The translator describes differing Latin, Greek and Ethiopic witnesses, with many small differences but, he judges, scarcely any of importance.",
+   "statement": "The translator lists Latin, Greek and Ethiopic witnesses, one Latin version differing widely from the common one. He still judges the Greek and Latin forms substantially the same, with scarcely any differences of importance.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 586,
-     "words": "critic arrives, the general reader does not gain or lose much."
+     "line": 574,
+     "words": "A Latin translation has been edited, widely differing from the common"
+    },
+    {
+     "line": 580,
+     "words": "to all these, there is an Æthiopic translation."
+    },
+    {
+     "line": 587,
+     "words": "the Greek and Latin forms the Pastor of Hermas is substantially the"
     },
     {
      "line": 588,
-     "words": "There are many minute differences"
+     "words": "There are many minute differences; but there are scarcely any of"
     }
    ]
   },
   {
    "id": "c13",
    "field": "edition",
-   "statement": "This English version, translated by F. Crombie, follows Hilgenfeld's text based on the Sinaitic Codex, with variant readings in the footnotes.",
+   "statement": "F. Crombie's translation follows Hilgenfeld's text, which he says is based on the Sinaitic Codex. A note in the held Eusebius volume says it has only the Visions and a small part of the Commandments.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -230,16 +225,25 @@
     {
      "line": 591,
      "words": "In this translation the text of Hilgenfeld, which is"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 14828,
+     "words": "unfortunately it contains only the Visions and a small part of"
     }
    ]
   },
   {
    "id": "c14",
    "field": "perspective",
-   "statement": "The book speaks as revelation: a young man tells Hermas in his sleep that the old woman who gave him the book is the Church.",
+   "statement": "The narrator, addressed as Hermas, presents it as revelation: a young man tells him in his sleep that the old woman who gave him the book is the Church.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 682,
+     "words": "from the sky, and saying, “Hail, Hermas!”"
+    },
     {
      "line": 993,
      "words": "Now a revelation was given to me, my brethren,"
@@ -253,13 +257,21 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "The translator says Irenaeus quotes it as Scripture, Clement and Origen speak of it as inspired, and Tertullian rejects it. Eusebius, he says, reports both dispute about it and public reading in churches.",
+   "statement": "The translator says Irenaeus quotes it as Scripture, Clement says it speaks “divinely”, Origen calls it divinely inspired (some see doubt there), and Tertullian rejects it; Eusebius reports both dispute and public reading in churches.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 518,
-     "words": "that it was really inspired."
+     "words": "Irenæus quotes it as Scripture;"
+    },
+    {
+     "line": 519,
+     "words": "Clemens Alexandrinus speaks of it as making its statements"
+    },
+    {
+     "line": 521,
+     "words": "and Origen, though a few of"
     },
     {
      "line": 525,
@@ -278,7 +290,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The bracketed footnotes and closing Elucidations are the American editor's own arguments, including his theory of authorship and purpose; keep them apart from the work.",
+   "statement": "The Introductory Note before the translator's notice, the bracketed footnotes and the closing Elucidations are the American editor's own, including his theory of authorship and purpose; keep them apart from the work.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -287,8 +299,25 @@
      "words": "and elucidations. Relying upon the invaluable aid of Dr."
     },
     {
+     "line": 496,
+     "words": "But the reader will now be eager to examine the"
+    },
+    {
      "line": 5480,
      "words": "The American editor has devoted more than his usual"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "place",
+   "statement": "The translator says the work bears traces of having been written in Italy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 567,
+     "words": "Yet the work bears traces of having been written"
     }
    ]
   }
@@ -332,8 +361,8 @@
     "C6.S1",
     "C10.S1"
    ],
-   "establishes": "The fitted stones are apostles, bishops, teachers and deacons who lived in purity; others suffered for the Lord. Rejected sinners may yet repent. Rich believers are unfit until their riches are cut down.",
-   "limit": "Allegory in a vision. It lists kinds of members, not a church's organisation."
+   "establishes": "The fitted stones are godly apostles, bishops, teachers and deacons; others suffered for the Lord. Sinners near the tower may be used if they repent in time. Rich believers must have their riches cut down.",
+   "limit": "Allegory in a vision. It lists kinds of members, not a church's organisation. Repentance is open only while the tower is being built; those cut down and thrown far away are not saved."
   },
   {
    "id": "p3",

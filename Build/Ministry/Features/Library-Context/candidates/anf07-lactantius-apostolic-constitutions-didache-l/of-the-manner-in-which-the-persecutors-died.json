@@ -62,9 +62,9 @@
   {
    "id": "c3",
    "field": "transmission",
-   "statement": "The handbook reports one surviving manuscript, of the ninth century, headed as a book of Lucius Cecilius to the confessor Donatus, first published by Baluze in 1679.",
+   "statement": "One manuscript survives, headed as a book of Lucius Cecilius to the confessor Donatus. The 1922 handbook dates it to the ninth century; Monceaux (1905), as scanned, the eleventh. Baluze first published it in 1679.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
@@ -80,13 +80,18 @@
      "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
      "line": 40411,
      "words": "Erstausgabe von St. Baluzius"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 28640,
+     "words": "Fonds latin, n. 2627 (xie siè"
     }
    ]
   },
   {
    "id": "c4",
    "field": "date",
-   "statement": "It was written after peace came. The handbook is sure only that Licinius had not begun persecuting; it weighs before October 314 against 317 or later, depending on when Diocletian died.",
+   "statement": "Written after peace came. The 1922 handbook weighs before October 314 against 317 or later, but certainly before Licinius's persecution. Monceaux (1905) says about the end of 314 or some following year, before 320.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -108,6 +113,11 @@
      "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
      "line": 40398,
      "words": "Sicher ist nur, daß die licinisehe Verfolgung noch nicht"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 28759,
+     "words": "fin de 314, soit dans l"
     }
    ]
   },

@@ -10,7 +10,7 @@
   6811,
   8272
  ],
- "in_brief": "Augustine's reply, dated 415, to a book by Pelagius sent to him by two young men, Timasius and Jacobus. He quotes it and answers it, arguing that human nature is damaged by sin and needs Christ's grace, not only God's gift of creation.",
+ "in_brief": "Augustine's reply, dated 415, to a book by Pelagius sent to him by Timasius and Jacobus. He quotes it and answers it, arguing that human nature is damaged by sin and needs Christ's grace, not only God's gift of creation.",
  "claims": [
   {
    "id": "c1",
@@ -79,7 +79,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a single book of argument that quotes the other writer's statements and answers them, ending with that writer's quotations from Catholic authors.",
+   "statement": "It is a single book of argument that quotes the other writer's statements and answers them, taking up near the end that writer's quotations from Catholic authors, and closing on love.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -90,13 +90,17 @@
     {
      "line": 7993,
      "words": "with respect also to the passages which he has adduced"
+    },
+    {
+     "line": 8262,
+     "words": "Inchoate love, therefore, is inchoate holiness"
     }
    ]
   },
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "This is Augustine's side of a dispute. He grants the other writer's zeal against excusing sin, but fears his case makes the cross of Christ of no effect.",
+   "statement": "This is Augustine's side of a dispute. He grants the other writer's zeal against excusing sin, but says his book makes the cross of Christ of no effect, unknowingly, as he believes.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -107,6 +111,10 @@
     {
      "line": 6992,
      "words": "attempts to render the cross of Christ of none effect"
+    },
+    {
+     "line": 6993,
+     "words": "This is actually done in the book to which I refer"
     }
    ]
   },
@@ -176,13 +184,23 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Augustine later found that sayings he treats as the Roman bishop Xystus's were by Sextus, a pagan philosopher.",
+   "statement": "Augustine later decided the sayings he treats as Bishop Xystus's were by the philosopher Sextus, whom this translation calls heathen. Editors of two other held volumes think their present form is Christian, one only probably.",
    "basis": "text",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 6835,
      "words": "Sextus the heathen philosopher, and not Xystus the Christian bishop"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 44706,
+     "words": "they are in their present form the writings of a Christian"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 27866,
+     "words": "production of an early Christian philosopher working up heathen"
     }
    ]
   },
@@ -394,8 +412,8 @@
    },
    "speaker": "Augustine, answering a list of holy people",
    "questions": [],
-   "establishes": "He declines to raise any question of sin about Mary, out of honour to the Lord, and says all the other holy people listed would confess they had sin.",
-   "limit": "Augustine's wording is reserved: he raises no question about Mary. It should not be read as a later, fuller doctrine about her."
+   "establishes": "Out of honour to the Lord he raises no question of sin about Mary, saying she received abundant grace to overcome it in every particular. The others listed, he says, would confess sin.",
+   "limit": "Augustine declines to raise the question of sin about Mary, and points to the grace given her. It should not be read as a later, fuller doctrine about her."
   },
   {
    "id": "p6",

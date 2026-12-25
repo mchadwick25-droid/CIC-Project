@@ -60,7 +60,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "If Felix is the bishop of Nantes, the poem falls within his episcopate, which held translators of Gregory of Tours end in 582 or 583.",
+   "statement": "Brandt and Leo take Felix to be the bishop of Nantes. The poem then falls within his episcopate, which held translators of Gregory of Tours date from 549 (Brehaut) to 582 or 583.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -78,6 +78,11 @@
      "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
      "line": 51647,
      "words": "dala iid eum carmina"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 1425,
+     "words": "quibus quoniam Felix episßopus Namneticus' eelebratur"
     }
    ]
   },
@@ -122,7 +127,7 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "The poet praises one bishop: Felix is shown drawing in people who wander in Gentile error, guarding the fold and taming the fierce Saxons.",
+   "statement": "The poet praises one bishop: Felix is shown drawing in people who wander in Gentile error, guarding the fold of God and winning rustic hearts by mild conversation.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -132,11 +137,7 @@
     },
     {
      "line": 11192,
-     "words": "a crop is produced from a briar"
-    },
-    {
-     "line": 11192,
-     "words": "The Saxon, a fierce nation"
+     "words": "By cultivating rustic hearts with mild conversations, a crop is produced from a briar"
     }
    ]
   },
@@ -209,7 +210,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "A note in this volume links the poem's Saxons to converts in Kent. The poem addresses Felix, whom the Latin editor places at Nantes, so the Kent link is doubtful.",
+   "statement": "A note in this volume links the Saxons of its English version to Kent. That is doubtful: the Latin editor places Felix at Nantes and prints saxo, not the people-name.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -225,6 +226,34 @@
      "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
      "line": 51647,
      "words": "dala iid eum carmina"
+    },
+    {
+     "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+     "line": 6737,
+     "words": "aspera gens, saxo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "This English version names the Saxons as a fierce nation Felix tamed. Leo's Latin prints lower-case saxo, apparently a people living on rock, and his index does not list the verse under Saxons.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11192,
+     "words": "The Saxon, a fierce nation"
+    },
+    {
+     "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+     "line": 6737,
+     "words": "aspera gens, saxo"
+    },
+    {
+     "file": "venantius-fortunatus_opera-mgh-aa-4-lat_leo-krusch1881.txt",
+     "line": 54343,
+     "words": "Saxonia VII, 16, 47. Saxo VI"
     }
    ]
   }
@@ -261,7 +290,7 @@
    "ref": "'O Christ, Thou Saviour of the world'",
    "lines": [
     11140,
-    11182
+    11184
    ],
    "anchor": {
     "line": 11142,

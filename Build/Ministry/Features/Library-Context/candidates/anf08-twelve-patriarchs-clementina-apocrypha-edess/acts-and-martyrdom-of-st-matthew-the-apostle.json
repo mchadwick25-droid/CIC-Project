@@ -186,7 +186,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The story approves compulsion: the converted king orders every idol destroyed and says anyone found serving or hiding idols shall be punished by the sword.",
+   "statement": "The story shows compulsion: the converted king orders every idol destroyed, with the sword for anyone found serving or hiding idols, and all obey rejoicing.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -197,6 +197,10 @@
     {
      "line": 51691,
      "words": "concealing them, let such an one be subjected"
+    },
+    {
+     "line": 51693,
+     "words": "And when this order was given out, all, rejoicing and"
     }
    ]
   },
@@ -233,6 +237,23 @@
      "words": "that the writer did not know the meaning"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "audience",
+   "statement": "The translator says the Apocryphal Acts as a group appeal more to the \"Academia\", where the Apocryphal Gospels suited the common people; he says this of the group, not of this book.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 36191,
+     "words": "Apocryphal Gospels were suited to the"
+    },
+    {
+     "line": 36193,
+     "words": "appeal more to the"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -242,7 +263,7 @@
   },
   {
    "field": "audience",
-   "looked_in": "the opening and ending of the work, lines 51143-51180 and 51660-51727, and the translator's notice, lines 36334-36345"
+   "looked_in": "readers of this book in particular: the opening and ending of the work, lines 51143-51180 and 51660-51727, and the translator's notice, lines 36334-36345; the general introduction to the Apocryphal Acts, lines 36180-36193, speaks of the group"
   },
   {
    "field": "occasion",

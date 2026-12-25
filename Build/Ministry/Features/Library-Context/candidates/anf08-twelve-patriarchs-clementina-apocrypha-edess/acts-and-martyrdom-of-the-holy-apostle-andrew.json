@@ -256,6 +256,20 @@
      "words": "beheld with our eyes"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "A note to the English Eusebius differs on Leucius. It calls him a fictitious character, the legendary author of a whole class of Gnostic literature, to whom Acts including Andrew's were commonly ascribed.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18310,
+     "words": "ascribed to Leucius, a fictitious character",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -357,7 +371,7 @@
     "C8.S4"
    ],
    "establishes": "Maximilla prepares the body with spices and lays it in her own tomb. She had parted from Aegeates over his brutality and lawless conduct, choosing a holy, quiet life; he falls to his death.",
-   "limit": "A story's portrait of one woman. A note says one manuscript calls her the proconsul's wife."
+   "limit": "A story's portrait of one woman. A note says one manuscript calls her the proconsul's wife, as Pseudo-Abdias does, but adds that the Greek manuscripts Tischendorf collated do not."
   }
  ]
 }

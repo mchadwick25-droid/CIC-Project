@@ -116,13 +116,25 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The first letter on Easter, to bishop Petronius, is headed in this edition as written in AD 525, in the consulship of Probus.",
+   "statement": "The first Easter letter, to bishop Petronius, is headed here as written in AD 525. Editors printed in this volume defend 525 for his cycle against writers who gave 526 or 527.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1099,
      "words": "SCRIPTA ANNO CIRISTI 525. PROBO CONSULE"
+    },
+    {
+     "line": 10931,
+     "words": "ut scribit Marianus Scotus in Chronico ann. 527"
+    },
+    {
+     "line": 10933,
+     "words": "hoc est anno. Christi 525, ut ipse Dionysius testatur"
+    },
+    {
+     "line": 36498,
+     "words": "guum an. 526 Cyclum suum"
     }
    ]
   },
@@ -163,7 +175,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "He writes as a partisan of Cyril: his preface calls Nestorius's teaching a stain and a perfidy that troubles the peace of the catholic church.",
+   "statement": "He writes as a partisan of Cyril: his preface calls Nestorius's teaching a stain that keeps slipping in perfidy and strives to disturb the peace of the catholic church.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -174,6 +186,14 @@
     {
      "line": 563,
      "words": "errore tranquillitatem"
+    },
+    {
+     "line": 561,
+     "words": "qux sub pretextu fidei perfidiam"
+    },
+    {
+     "line": 564,
+     "words": "turbare contendit"
     }
    ]
   },
@@ -252,13 +272,17 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The volume warns that the Latin of Gregory of Nyssa's work on the making of man, copied from a Paris manuscript, swarms with faults, often past mending.",
+   "statement": "The volume warns that the Latin of Gregory of Nyssa's work on the making of man, copied from a Royal Library manuscript, swarms with faults, often past mending.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 397,
      "words": "interpretationem Dionysianam lihri de Opificio hominis"
+    },
+    {
+     "line": 397,
+     "words": "a nobis ex Bibliotheez Regiz"
     },
     {
      "line": 400,
@@ -336,7 +360,7 @@
    "ref": "Canons of the Apostles, opening canons",
    "lines": [
     11210,
-    11465
+    11471
    ],
    "anchor": {
     "line": 11261,

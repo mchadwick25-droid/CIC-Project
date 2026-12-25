@@ -28,7 +28,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editors date it about the end of 415. The preface argues it was written before the Carthage council of 418, probably not long after a letter of 414.",
+   "statement": "Warfield's introduction dates it about the end of 415. The preface places it between a letter of 414 and the 418 Carthage council, probably soon after the paper it answers was sent, before midsummer 415.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -43,6 +43,10 @@
     {
      "line": 8297,
      "words": "was written not long after the above-mentioned epistle"
+    },
+    {
+     "line": 8299,
+     "words": "soon afterwards wrote back to Eutropius and Paulus"
     }
    ]
   },
@@ -168,13 +172,17 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The preface says all manuscripts open it with a letter's greeting, yet it has been received as a treatise. It suggests this is why Augustine's Retractations omit it.",
+   "statement": "The preface says all manuscripts open it with a letter's greeting, though it is received as a treatise. It thinks Augustine's Retractations omit it because it belonged with his letters.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 8287,
      "words": "Augustin has made no mention of this treatise in his book of Retractations"
+    },
+    {
+     "line": 8287,
+     "words": "for the reason, no doubt, that it belonged to the collection of the"
     },
     {
      "line": 8287,

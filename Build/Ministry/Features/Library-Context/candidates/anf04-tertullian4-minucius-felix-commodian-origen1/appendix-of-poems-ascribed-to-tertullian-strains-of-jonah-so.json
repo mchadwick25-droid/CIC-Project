@@ -11,7 +11,7 @@
   11874,
   17033
  ],
- "in_brief": "Five Latin Christian poems in English verse, printed after Tertullian's works: on Jonah, Sodom, Genesis, the Judgment, and five books against Marcion. The volume's editor denies they are Tertullian's. In 1905 Monceaux placed them in the fourth and fifth centuries. The translator often altered a damaged Latin text.",
+ "in_brief": "Five Latin Christian poems in English verse, printed after Tertullian's works: on Jonah, Sodom, Genesis, the Judgment, and five books against Marcion. The volume's editor denies they are Tertullian's. In 1905 Monceaux placed them in the fourth and fifth centuries; others disagreed. The translator often altered a damaged Latin text.",
  "claims": [
   {
    "id": "c1",
@@ -163,7 +163,7 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "Thelwall says it was impossible to note the changes he had to make in the Latin text.",
+   "statement": "Thelwall says it was impossible to note the changes he made in the Latin. In parts of Book IV against Marcion the text is so bad that his renderings are little better than guesswork.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -174,16 +174,7 @@
     {
      "line": 16943,
      "words": "Latin.  In some cases they will suggest themselves"
-    }
-   ]
-  },
-  {
-   "id": "c9",
-   "field": "caution",
-   "statement": "The translator says the text of Book IV against Marcion is in places so bad that his renderings are little better than guesswork.",
-   "basis": "editor",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 15685,
      "words": "IV.—Of Marcion’s Antitheses. The state of the text"
@@ -199,9 +190,33 @@
    ]
   },
   {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Monceaux says the Judgment poem was dedicated to a Flavius Felix. Hartel's edition of Cyprian also lists it under a title addressed to him.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40522,
+     "words": "le Flavius Félix, à qui il a dédié son ouvrage"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40680,
+     "words": "rectione mortuorum, appelé autrefois De"
+    },
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 41937,
+     "words": "Ad Flauium Felicem de resurrectione mortuo"
+    }
+   ]
+  },
+  {
    "id": "c10",
    "field": "place",
-   "statement": "The translator notes that the writer of the Judgment poem is, or pretends to be, an African. Monceaux (1905) thinks that poem and the one against Marcion come from Africa.",
+   "statement": "The translator notes that the Judgment poet is, or feigns to be, African. Monceaux (1905) thinks only that poem and Against Marcion seem African. Rigault thought all but Against Marcion seemed written at Carthage.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -213,13 +228,18 @@
      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
      "line": 40796,
      "words": "ou de Cyprien, deux seulement paraissent être d’origine"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1389,
+     "words": "seem to have been written at Carthage, at an age not far removed from"
     }
    ]
   },
   {
    "id": "c11",
    "field": "date",
-   "statement": "Monceaux (1905) dates Genesis to the late fourth century, and Sodom and Jonah probably to the same time. He thinks the Judgment poem probably belongs to the end of the fifth.",
+   "statement": "Monceaux (1905) dates Genesis, and probably Sodom and Jonah, to the late fourth century, the Judgment probably to the late fifth. Rigault thought them near Tertullian's age; Allix named fifth- and sixth-century authors for two.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -237,6 +257,26 @@
      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
      "line": 40677,
      "words": "tullien ou de Cyprien, et qui paraît avoir"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 40521,
+     "words": "Il vivait probablement à la"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1389,
+     "words": "seem to have been written at Carthage, at an age not far removed from"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1396,
+     "words": "some confidence to Salvian, a presbyter of Marseilles, whose"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1409,
+     "words": "would ascribe the poem to the former, thinking that he finds an"
     }
    ]
   },
@@ -267,10 +307,15 @@
   {
    "id": "c13",
    "field": "authorship",
-   "statement": "Monceaux says nothing at all is known of who wrote the poem against Marcion. He reports proposals for Tertullian, Marius Victorinus, Victorinus of Pettau and Commodian.",
+   "statement": "Who wrote the poem against Marcion is disputed. Harnack (1904) thinks probably Commodian, or else a pupil and imitator. Monceaux (1905) says nothing is known, and reports Tertullian and two Victorinuses among past proposals.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24973,
+     "words": "das  ist  das  Wahrscheinliche"
+    },
     {
      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
      "line": 40800,
@@ -391,7 +436,7 @@
     "C3.S2"
    ],
    "establishes": "The poem pictures the wicked hurled into fire and endless punishment, with repentance then too late.",
-   "limit": "A poet's picture, by an uncertain author, placed by Monceaux at the end of the fifth century. It is not a church ruling on hell."
+   "limit": "A poet's picture, by an uncertain author, probably of the late fifth century in Monceaux's view. It is not a church ruling on hell."
   },
   {
    "id": "p3",

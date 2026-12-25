@@ -165,7 +165,7 @@
   {
    "id": "c9",
    "field": "genre",
-   "statement": "It is a polemical letter-treatise. It takes John's defence piece by piece and tests it against eight heads of charge, which Jerome connects with Origen's On First Principles.",
+   "statement": "It is a polemical letter-treatise. It takes John's defence piece by piece and tests it against eight heads of charge, which Jerome connects with Origen's On First Principles and other works.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -180,6 +180,10 @@
     {
      "line": 40785,
      "words": "shall presently show, under eight heads. You touch only three"
+    },
+    {
+     "line": 40823,
+     "words": "explanation of the first Psalm, and in many other of his treatises"
     }
    ]
   },

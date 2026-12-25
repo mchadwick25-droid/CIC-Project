@@ -32,22 +32,32 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Budge says Palladius composed the Paradise in the year 420 at the request of Lausus.",
+   "statement": "Budge in 1907 says Palladius composed the Paradise in 420 at Lausus' request; his 1893 note gives between 414 and 420, and Clarke's 1918 note points to 419-420.",
    "basis": "editor",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 101,
      "words": "composed by Palladius in the year 420"
+    },
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 8380,
+     "words": "been composed between the years 414 and 420"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 657,
+     "words": "I.e. 419-420"
     }
    ]
   },
   {
    "id": "c3",
    "field": "transmission",
-   "statement": "Budge translates the Syriac version arranged by Anan-Isho, a Mesopotamian monk, probably early in the seventh century.",
+   "statement": "Budge translates the Syriac version arranged by Anan-Isho. In 1907 he dates it probably early in the seventh century, but his 1893 edition of Thomas of Marga says Patriarch George (661-680) requested it.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 105,
@@ -56,6 +66,25 @@
     {
      "line": 45,
      "words": "probably early in the seventh century"
+    },
+    {
+     "line": 115,
+     "words": "an order which he received from the Patriarch"
+    },
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 8444,
+     "words": "at the request of George the Patriarch"
+    },
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 7858,
+     "words": "he succeeded his friend"
+    },
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 7859,
+     "words": "and sat until 680"
     }
    ]
   },
@@ -79,6 +108,10 @@
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
+    {
+     "line": 105,
+     "words": "are made from the fullest Syriac versions of these works known to us"
+    },
     {
      "line": 103,
      "words": "the original Greek text of the work"

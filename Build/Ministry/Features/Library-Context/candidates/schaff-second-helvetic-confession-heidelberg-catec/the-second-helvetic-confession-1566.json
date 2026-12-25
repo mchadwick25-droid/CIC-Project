@@ -32,17 +32,36 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Schaff says Bullinger wrote it in Latin in 1562 for his own use, enlarged it two years later in a time of plague, and it appeared on 12 March 1566.",
+   "statement": "Schaff dates the Latin text to 1562, enlarged two years later. Müller (1903) calls that revision only possible. Niemeyer (1840) accepts 1562 but reports rival datings, one of 1564. It appeared on 12 March 1566.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 193,
      "words": "Bullinger composed the Second Helvetic Confession in 1562"
     },
     {
+     "line": 197,
+     "words": "Two years afterwards he elaborated"
+    },
+    {
      "line": 242,
      "words": "The new Confession appeared at Zurich, March 12, 1566"
+    },
+    {
+     "file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
+     "line": 1652,
+     "words": "Möglicherweise   hat  die  Arbeit"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 3134,
+     "words": "anno 1562., Hellingero"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 3144,
+     "words": "eam anno 1564., quo gravis"
     }
    ]
   },
@@ -168,9 +187,9 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The file header names Volume III, but this section sends readers to Volume III for the Latin, and a page signature reads \"Vol. I\". The pages seem to come from Volume I.",
+   "statement": "The file header names Volume III, but these pages are from Volume I: they send readers to Volume III for the Latin, and Volume III sends readers to \"the first volume\" for this summary.",
    "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 6,
@@ -181,8 +200,9 @@
      "words": "The full Latin text will be found in Vol. III."
     },
     {
-     "line": 2909,
-     "words": "Vol. I.— N"
+     "file": "schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt",
+     "line": 20332,
+     "words": "referring  the  reader  to  the  summary  given  in  the  first  volume"
     }
    ]
   },
@@ -223,7 +243,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "By Schaff's note, a bracketed passage in chapter 17 is Bullinger's marginal replacement for a sharper attack on the pope, which he wanted cancelled. Other brackets, as in chapter 16, hold summary notes.",
+   "statement": "By Schaff's note, a bracketed passage in chapter 17 is Bullinger's own replacement for a sharper attack on the pope, which he wanted cancelled. Other brackets, as in chapter 16, hold summary notes.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -396,7 +416,7 @@
     "C6.S1"
    ],
    "establishes": "Christ alone heads one catholic church, so no vicar is needed; ministers are called, ordained by elders, and equal in power.",
-   "limit": "A confessional argument against Rome. A bracketed passage here is Bullinger's marginal substitution, as Schaff's note explains."
+   "limit": "A confessional argument against Rome. A bracketed passage here is Bullinger's own substitution, as Schaff's note explains."
   },
   {
    "id": "p6",

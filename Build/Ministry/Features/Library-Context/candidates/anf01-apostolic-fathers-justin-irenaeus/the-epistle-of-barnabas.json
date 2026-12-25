@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Ancient writers who mention it attribute it to Barnabas of Cyprus, but the translators say internal evidence is now generally held to rule him out.",
+   "statement": "The translators say the ancient writers who mention it all attribute it to Barnabas of Cyprus, but that internal evidence is now generally held to rule him out.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -79,7 +79,7 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "It greets \"sons and daughters\" whom the writer says he spoke among. The translators say the author's region and the first readers are unknown.",
+   "statement": "It greets \"sons and daughters\" whom the writer says he spoke among.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -90,10 +90,6 @@
     {
      "line": 11939,
      "words": "mind, that since I began to speak among you"
-    },
-    {
-     "line": 11876,
-     "words": "We know nothing certain of the region in which the author"
     }
    ]
   },
@@ -210,7 +206,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "Clement of Alexandria quotes it as the apostle Barnabas, and Origen calls it a Catholic Epistle. Eusebius places it among the rejected or spurious writings.",
+   "statement": "Clement of Alexandria quotes it as the apostle Barnabas, and Origen calls it a Catholic Epistle. Eusebius lists it once among the rejected writings and elsewhere among the disputed ones.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -231,6 +227,16 @@
     {
      "line": 18031,
      "words": "Among the rejected writings",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 34129,
+     "words": "works of testimonies from the disputed Scriptures",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+     "line": 34147,
+     "words": "and those of Barnabas,",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
@@ -300,6 +306,24 @@
     {
      "line": 12164,
      "words": "this is the first example"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The translators say nothing certain is known of where the author lived or where the first readers were. Eusebius's editor thinks it quite probable that the author lived in Alexandria.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11876,
+     "words": "We know nothing certain of the region in which the author"
+    },
+    {
+     "line": 18074,
+     "words": "That the author lived in",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   }
@@ -446,7 +470,7 @@
     "C11.S1"
    ],
    "establishes": "Says hope in the building was vain, speaks of its destruction by enemies, and says God now dwells in forgiven believers.",
-   "limit": "Polemical about Jewish worship. The sentence on rebuilding is obscure, and the notes record a manuscript variant nearby."
+   "limit": "Polemical about Jewish worship. Coxe thinks the words on rebuilding seem to point to Hadrian's plan to rebuild the city; a note says Codex Sinaiticus omits \"It has so happened\" just before them."
   },
   {
    "id": "p8",

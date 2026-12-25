@@ -91,7 +91,7 @@
   {
    "id": "c4",
    "field": "uncertainty",
-   "statement": "The Cirta meeting is headed 305 but dated 303 in another introduction. Its minutes read 4 March, where Optatus gives 13 May.",
+   "statement": "The Cirta meeting is headed 305, but its minutes name the consuls of 303, and another introduction dates it 303. The minutes read 4 March, where Optatus gives 13 May.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -105,11 +105,16 @@
     },
     {
      "line": 7238,
-     "words": "on March 4, after Secundus"
+     "words": "When Diocletian was Consul for the eighth"
     },
     {
      "line": 183,
      "words": "gathered together on the thirteenth of"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 25524,
+     "words": "Maximian.  VII  =  ann.  303"
     }
    ]
   },
@@ -259,7 +264,7 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "The translator reports objections to the letters to Aelafius and to the Catholic bishops. He holds the first genuine; the second, he allows, a secretary may have touched up.",
+   "statement": "The translator reports objections to the letters to Aelafius and to the Catholic bishops. He holds the first genuine and the second Constantine's in substance, though perhaps touched up by a secretary.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -278,6 +283,10 @@
     {
      "line": 7130,
      "words": "touched up by an ecclesiastical secretary"
+    },
+    {
+     "line": 7130,
+     "words": "its substance is certainly his"
     }
    ]
   },
@@ -374,7 +383,7 @@
  "passages": [
   {
    "id": "p1",
-   "label": "A magistrate's letter about Felix is found to be falsified",
+   "label": "A magistrate's letter to Felix is found to be falsified",
    "ref": "Appendix I",
    "lines": [
     5531,
@@ -388,7 +397,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Caecilianus recalls seeing scriptures burnt in other towns under the emperor's decree. Ingentius, racked and threatened, admits adding to Caecilianus's letter. The proconsul declares Felix clear.",
+   "establishes": "Caecilianus recalls seeing scriptures burnt in other towns under the emperor's decree. Ingentius, hung on the rack and threatened with torture but not tortured, admits adding to Caecilianus's letter. The proconsul declares Felix clear.",
    "limit": "A Roman court on one charge against one bishop, in a damaged record. Caecilianus here is a town magistrate, not the bishop."
   },
   {
@@ -451,7 +460,8 @@
     "C6.S8"
    ],
    "establishes": "Several bishops are charged with handing over scriptures, and one with killing his sister's sons. Secundus, accused in turn and warned of a schism, leaves the matter to God.",
-   "limit": "Translated from Augustine's quotation, a Catholic disputant's copy. The translator says it is almost, not quite, entire."
+   "limit": "Translated from Augustine's quotation, a Catholic disputant's copy; the translator calls it almost, not quite, entire. Augustine reports that the Donatists called these minutes false at the conference of 411; the Catholics defended them.",
+   "read_with": "Augustine's summary of the conference of 411 (augustine_scripta-contra-donatistas-opera-omnia-t9-lat_migne-pl43.txt, lines 42364-42475), where the minutes are challenged and defended."
   },
   {
    "id": "p5",
@@ -494,7 +504,7 @@
     "C6.S3"
    ],
    "establishes": "He says bishops' judgement should be regarded as the Lord's own, condemns the appeal to his court, and orders the offenders brought to him.",
-   "limit": "An emperor's letter favouring one side; its authenticity has been questioned, and the translator allows a secretary may have touched it up."
+   "limit": "An emperor's letter favouring one side. Its authenticity has been questioned; the translator allows a secretary may have touched it up but holds the substance Constantine's."
   },
   {
    "id": "p7",

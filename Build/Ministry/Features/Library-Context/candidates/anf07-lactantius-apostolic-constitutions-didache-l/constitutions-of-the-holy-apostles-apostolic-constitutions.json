@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "dependency",
-   "statement": "The 1903 translator of the Didascalia, an older church order, calls the Apostolic Constitutions an amplification of it.",
+   "statement": "The 1903 translator of the Didascalia, an older church order, calls the Apostolic Constitutions an amplification of it. Duchesne, quoted in another held volume, makes the Didascalia the basis of the first six books.",
    "basis": "other_source",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -78,13 +78,18 @@
     {
      "line": 13278,
      "words": "he enlarged and adapted the Didascalia of the third"
+    },
+    {
+     "line": 11512,
+     "words": "the first six books of the Apostolical Constitutions",
+     "file": "npnf214_seven-ecumenical-councils.xml"
     }
    ]
   },
   {
    "id": "c5",
    "field": "date",
-   "statement": "Dates proposed in the held editions range from the third century to the fifth for parts. The 1886 annotator holds the whole no later than the fourth, the eighth book latest.",
+   "statement": "Reported dates run from the apostolic age to the fifth century. The 1886 annotator says no later than the fourth, book eight latest; Funk, quoted elsewhere, implies the early fifth for the last two books.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -103,13 +108,22 @@
     {
      "line": 13276,
      "words": "the second half of the third century"
+    },
+    {
+     "line": 13298,
+     "words": "inclined to assign them to the apostolic age"
+    },
+    {
+     "line": 42574,
+     "words": "the two last books of the Constitution, hence not before the beginning",
+     "file": "npnf214_seven-ecumenical-councils.xml"
     }
    ]
   },
   {
    "id": "c6",
    "field": "place",
-   "statement": "Place is disputed. One scholar cited thinks the first six books mainly Syrian; Bunsen thinks Asia Minor probable and denies they belong to Antioch or Alexandria.",
+   "statement": "Place is disputed. Von Drey thinks the first six books mainly Syrian; Duchesne, quoted in another held volume, places the compiler at or near Antioch; Bunsen thinks Asia Minor probable and denies Antioch and Alexandria.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -120,6 +134,11 @@
     {
      "line": 13312,
      "words": "that they belong neither to Antioch nor to Alexandria"
+    },
+    {
+     "line": 11519,
+     "words": "He lived at Antioch in Syria",
+     "file": "npnf214_seven-ecumenical-councils.xml"
     }
    ]
   },
@@ -207,7 +226,7 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "Ante-Nicene Fathers volume 7 gives James Donaldson's edition, a considerably altered form of Whiston's translation, with notes mostly by M. B. Riddle.",
+   "statement": "Ante-Nicene Fathers volume 7 gives James Donaldson's edition, a considerably altered form of Whiston's translation, with the Edinburgh notes and added American notes in brackets, mostly by M. B. Riddle.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -226,6 +245,10 @@
     {
      "line": 13256,
      "words": "task of annotation almost exclusively to another"
+    },
+    {
+     "line": 12505,
+     "words": "are bracketed when they illustrate"
     }
    ]
   },
@@ -313,7 +336,7 @@
    "ref": "Book VIII, ch. 4-5",
    "lines": [
     16690,
-    16720
+    16715
    ],
    "anchor": {
     "line": 16698,
@@ -426,7 +449,7 @@
     "C12.S5"
    ],
    "establishes": "The church asks God to forgive the departed believer and give rest; set days are kept with psalms and alms; such gifts are said not to help the ungodly.",
-   "limit": "Prayers and rules from the latest book. They show what one church order prescribes, not a full doctrine of the state after death."
+   "limit": "Prayers and rules from the eighth book, which the 1886 annotator thinks the latest. They show what one church order prescribes, not a full doctrine of the state after death."
   },
   {
    "id": "p7",

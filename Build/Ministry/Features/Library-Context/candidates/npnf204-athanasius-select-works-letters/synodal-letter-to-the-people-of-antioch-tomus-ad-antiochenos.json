@@ -201,17 +201,21 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "The editor says five bishops carried the Tome to Antioch, where Paulinus and Karterius signed it; how Meletius's friends received it is known only by inference.",
+   "statement": "The Tome says Eusebius and Asterius were sent to Antioch, and the editor's Prolegomena says they carried it. His introduction says all five addressees did. Paulinus and Karterius signed it there.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 59877,
      "words": "The Tome was carried to Antioch by the five"
     },
     {
-     "line": 59879,
-     "words": "As to its effect among the friends"
+     "line": 6783,
+     "words": "Asterius of Petra carried the letter to Antioch"
+    },
+    {
+     "line": 59964,
+     "words": "and Asterius, to go to you in our stead"
     }
    ]
   },
@@ -273,9 +277,9 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "It tells the recipients to stop the reading of a paper said to be a creed from the council of Sardica, saying that council refused to draft any creed beyond Nicaea.",
+   "statement": "It tells the recipients to stop the reading of a paper said to be Sardica's creed, saying that council refused to draft one. Sozomen says Hosius's side there did compile a fuller statement.",
    "basis": "text",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 60021,
@@ -284,6 +288,24 @@
     {
      "line": 60029,
      "words": "was indignant, and decreed that no statement of faith should be"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 31554,
+     "words": "They likewise compiled another"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The editor says that what is known of the Tome's effect among the friends of Meletius is only inferential.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59879,
+     "words": "As to its effect among the friends"
     }
    ]
   }
@@ -307,7 +329,7 @@
     "C6.S5",
     "C2.S5"
    ],
-   "establishes": "Those leaving the Arians are welcome if they condemn Arianism, confess the Nicene faith and condemn calling the Spirit a creature. All are also to condemn Sabellius, Paul of Samosata and others.",
+   "establishes": "All who want peace, especially the Old Church congregation and those leaving the Arians, are welcome if they condemn Arianism, confess Nicaea and condemn calling the Spirit a creature. All must condemn Sabellius and others.",
    "limit": "Terms proposed by one council for one divided city. They are instructions, not a report of what followed."
   },
   {

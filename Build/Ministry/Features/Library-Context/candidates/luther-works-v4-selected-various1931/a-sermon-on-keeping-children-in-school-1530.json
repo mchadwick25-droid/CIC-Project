@@ -36,9 +36,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Jacobs, the 1931 introducer, says the start date is unknown, the work was finished on July 15, 1530, and it was first printed on August 1, 1530.",
+   "statement": "Jacobs says the start date is unknown, the work was finished July 15, 1530, and printed August 1. In a postscript its editor dates to about August 22, Luther has received part of it.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 6237,
@@ -47,6 +47,11 @@
     {
      "line": 6238,
      "words": "it was completed July 15th and the first edition came from the press August 1st"
+    },
+    {
+     "file": "luther_briefe-sendschreiben-und-bedenken-theil-4-lat-deu_de-wette1827.txt",
+     "line": 9000,
+     "words": "Menii et sermonis mei de scholis"
     }
    ]
   },
@@ -125,7 +130,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "It is an exhortation in sermon form, giving preachers material. Luther says it grew almost into a book; he also says he has preached it more than once.",
+   "statement": "It is an exhortation in sermon form. Luther says it grew almost into a book; he also says he has preached it more than once.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -395,7 +400,7 @@
    "ref": "Second part",
    "lines": [
     8190,
-    8219
+    8232
    ],
    "anchor": {
     "line": 8193,
@@ -406,7 +411,7 @@
     "C12.S3"
    ],
    "establishes": "Luther says that as a schoolboy he got bread at house doors, especially at Eisenach, and that his father later kept him at Erfurt university.",
-   "limit": "His own brief recollection, told to persuade; the sense of the nickname is given in a note."
+   "limit": "His own brief recollection, told to persuade. The editor's note says the nickname possibly means 'crumb-horse', a schoolboy who sang in the streets for bread."
   },
   {
    "id": "p7",
@@ -424,7 +429,7 @@
    "questions": [
     "C8.S7"
    ],
-   "establishes": "Luther says a faithful schoolmaster can never be repaid enough, and ranks teaching boys next to preaching.",
+   "establishes": "Luther says a faithful schoolmaster can never be repaid enough. He ranks teaching boys next to preaching, then says he scarcely knows which of the two is better.",
    "limit": "Personal judgement in an exhortation; 'boys' is the word the translation uses."
   },
   {

@@ -125,24 +125,34 @@
   {
    "id": "c7",
    "field": "relationship",
-   "statement": "An editorial footnote identifies the teacher in Irenaeus's report as Justin Martyr.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "A footnote takes 'his teacher' in item IV as Justin Martyr. The full Irenaeus translation instead reads 'the thought of being a teacher', though it too calls Tatian Justin's hearer.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 7529,
      "words": "i.e., Justin Martyr."
     },
     {
-     "line": 7527,
-     "words": "Seceding from the Church"
+     "line": 7528,
+     "words": "up by a conceit of his teacher"
+    },
+    {
+     "line": 33664,
+     "words": "He was a hearer of Justin",
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml"
+    },
+    {
+     "line": 33666,
+     "words": "excited and puffed up by the thought of",
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml"
     }
    ]
   },
   {
    "id": "c8",
    "field": "uncertainty",
-   "statement": "Item II names nobody, though Otto (1851) reports Olshausen's view that only Tatian can be meant. In item VI, 'He said' rests on an editor's correction.",
+   "statement": "Item II names nobody, though Otto (1851) accepts Olshausen's view that only Tatian can be meant. In item VI, 'He said' rests on an editor's correction.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -343,8 +353,8 @@
    "questions": [
     "C8.S5"
    ],
-   "establishes": "Jerome says Tatian rejected marriage and also meats God created, and that perhaps he built on Amos to forbid wine.",
-   "limit": "A later opponent's report; the link between Amos and Tatian's ban on wine is offered with 'perhaps'."
+   "establishes": "Jerome says Tatian rejected marriage and also meats God created, and that he tried to build his ban on wine on a verse of Amos.",
+   "limit": "A later opponent's report. This English version has 'perhaps' before the link to Amos; the Latin in Otto's 1851 edition has no such word."
   }
  ]
 }

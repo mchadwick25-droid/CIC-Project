@@ -11,7 +11,7 @@
   68714,
   68829
  ],
- "in_brief": "Part of Athanasius's Easter letter for 367. Worried that simple believers may read apocryphal books, he lists the Old and New Testament books, names a second group for newcomers to read, and rejects apocryphal writings as heretics' inventions.",
+ "in_brief": "Part of Athanasius's Easter letter, which this edition dates to 367. Worried that simple believers may read apocryphal books, he lists the Old and New Testament books, names a second group for newcomers to read, and rejects apocryphal writings as heretics' inventions.",
  "claims": [
   {
    "id": "c1",
@@ -33,9 +33,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition assigns the letter to Easter 367.",
+   "statement": "The edition assigns the letter to Easter 367, and the Index to the Festal Letters puts his canon letter in 366-7. A note in the held Cyril of Jerusalem volume dates it 373.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 8444,
@@ -44,6 +44,24 @@
     {
      "line": 68717,
      "words": "(For 367.) Of the particular books and their"
+    },
+    {
+     "line": 64472,
+     "words": "XXXIX. (366–7.) In this year, Easter-day"
+    },
+    {
+     "line": 64482,
+     "words": "forming a Canon of the Holy"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 8429,
+     "words": "List agrees with that of Athanasius"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 8430,
+     "words": "Festal Epistle"
     }
    ]
   },
@@ -152,13 +170,21 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "Section 1 comes from a Coptic Life of Theodore. The rest is known in Greek through Theodorus Balsamon.",
+   "statement": "Section 1 is a fragment from a Coptic Life of Theodore. The editor identifies it as part of this letter, though elsewhere he says only \"probably\". The rest is known in Greek through Theodorus Balsamon.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 68724,
      "words": "section is preserved in the Coptic"
+    },
+    {
+     "line": 68726,
+     "words": "appear decisive for its"
+    },
+    {
+     "line": 70570,
+     "words": "probably belonging to Letter 39"
     },
     {
      "line": 68746,
@@ -169,7 +195,7 @@
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "The Coptic Life says Theodore received this letter before his death. The editor dates that death to 364 and thinks the biographer composed the speech, without doubting the fragment.",
+   "statement": "The Coptic Life says Theodore received the letter this fragment comes from before his death. The editor dates that death to 364 and thinks the biographer composed the speech, without doubting the fragment.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -190,7 +216,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "The volume's translation of the Festal Letters is Miss Payne Smith's revision of the Oxford Library of the Fathers version, in Robertson's 1892 series volume.",
+   "statement": "The translation of the Festal Letters is, for the most part, Miss Payne Smith's revision of the Oxford Library of the Fathers version. The editor's preface is dated 1891.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -201,13 +227,25 @@
     {
      "line": 62178,
      "words": "Library of the Fathers"
+    },
+    {
+     "line": 1055,
+     "words": "Miss Payne Smith"
+    },
+    {
+     "line": 1057,
+     "words": "revised the Oxford translation of the bulk of the"
+    },
+    {
+     "line": 1065,
+     "words": "The University, Durham, 1891."
     }
    ]
   },
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "The 1892 editor notes that the New Testament list has all the books received in his own day, and that the Old Testament list matches Melito's earlier one except in order.",
+   "statement": "The editor, writing in 1891, notes that the New Testament list has all the books received in his own day.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -216,21 +254,47 @@
      "words": "Canon comprises"
     },
     {
-     "line": 8459,
-     "words": "brings Athanasius into"
+     "line": 1065,
+     "words": "The University, Durham, 1891."
     }
    ]
   },
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The editor reports that Athanasius elsewhere quotes several of the second group as Scripture, Wisdom repeatedly. So the grouping is not a full guide to his own practice.",
+   "statement": "The editor reports that Athanasius elsewhere quotes as Scripture several of the books he here sets outside the Canon, Wisdom repeatedly. So the grouping is not a full guide to his practice.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 8484,
      "words": "however, he quotes several of the latter as"
+    },
+    {
+     "line": 68818,
+     "words": "there are other books besides these not"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The editor judges the Old Testament list the same as Melito's earlier one except in order. Yet Melito's list, as Eusebius gives it, names only Jeremiah where Athanasius adds Baruch, Lamentations and the Epistle.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8463,
+     "words": "This Canon agrees with that of Athanasius except"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 25967,
+     "words": "of Prophets, Isaiah, Jeremiah"
+    },
+    {
+     "line": 68792,
+     "words": "Jeremiah with Baruch"
     }
    ]
   }
@@ -278,7 +342,7 @@
     "C5.S1a"
    ],
    "establishes": "He names twenty-two Old Testament books, with Baruch, Lamentations and the Epistle joined to Jeremiah, and a New Testament of Gospels, Acts, seven Catholic Epistles, fourteen of Paul and Revelation.",
-   "limit": "One Alexandrian bishop's list in 367, as translated here. It does not show what every church then read."
+   "limit": "One Alexandrian bishop's list, dated 367 in this edition, as translated here. It does not show what every church then read."
   },
   {
    "id": "p3",

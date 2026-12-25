@@ -198,13 +198,21 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The poem takes Abgar's message to Christ as given. The translator's notice holds it inconceivable that anything written by Christ stayed unknown until Eusebius, and casts doubt on Abgar's conversion.",
+   "statement": "The poem assumes Abgar's message to Christ. The translator rejects the letters and doubts Abgar's conversion. He also reports Cureton's view: the letters were genuine, and the evidence for the conversion seemed sufficient.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 61322,
      "words": "by the hands of Abgar the"
+    },
+    {
+     "line": 60869,
+     "words": "among them of the king himself"
+    },
+    {
+     "line": 60876,
+     "words": "of the genuineness of the Epistles attributed to Abgar"
     },
     {
      "line": 60889,
@@ -240,7 +248,7 @@
     "line": 61300,
     "words": "Let the much-desired Bridegroom kiss me"
    },
-   "speaker": "Edessa, personified in the poet's voice",
+   "speaker": "The poet narrates first (lines 61283-61299, with one short plea quoted from Edessa); Edessa, personified, speaks from line 61300",
    "questions": [
     "C5.S2c",
     "C11.S1"

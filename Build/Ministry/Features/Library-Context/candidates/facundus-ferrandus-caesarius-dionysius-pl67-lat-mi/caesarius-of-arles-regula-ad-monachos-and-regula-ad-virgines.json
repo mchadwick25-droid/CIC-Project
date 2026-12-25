@@ -49,9 +49,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The editor reads Tetradius's words as showing the monks' rule was dictated before Caesarius became bishop, while he was still abbot.",
+   "statement": "The editor reads Tetradius's words as placing the monks' rule before Caesarius became bishop. Warren (1895) dates it about 527; Dalton (1927) has him issue rules for monasteries and nunneries as bishop.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 84547,
@@ -60,13 +60,23 @@
     {
      "line": 84548,
      "words": "scopatum, adeoque quando S. Caesarius adhuc erat"
+    },
+    {
+     "file": "antiphonary-of-bangor-pt2-lat_warren1895.txt",
+     "line": 9408,
+     "words": "according to the Rule of St. Caesarius of Arles (c. A.D."
+    },
+    {
+     "file": "gregory-tours_history-of-the-franks-v2_dalton1927.txt",
+     "line": 29534,
+     "words": "from this point of vantage issued Rules for"
     }
    ]
   },
   {
    "id": "c4",
    "field": "date",
-   "statement": "The editor reports a signed note in one manuscript, dated under the consul Paulinus, which a scholar uses to date the virgins' rule; the year reads 554 in this scan.",
+   "statement": "The editor reports a signed manuscript note under the consul Paulinus, used to date the virgins' rule. The scan's 554 cannot stand: he puts Caesarius's death in 542. Krusch (1896) dates the last edition 534.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -77,6 +87,15 @@
     {
      "line": 76943,
      "words": "anno nimirum 554, sub consulatu Paulini"
+    },
+    {
+     "line": 76784,
+     "words": "die 27 Augusti anno 542"
+    },
+    {
+     "file": "passiones-vitaeque-sanctorum-merovingici-mgh-srm-3-lat_krusch1896.txt",
+     "line": 39622,
+     "words": "Novissimam regulae editionem Caesarius a. 534. instituerat"
     }
    ]
   },
@@ -151,7 +170,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "These are a founder's and superior's commands, stating how life ought to be lived. They do not record how far the communities kept them.",
+   "statement": "These are a founder's and superior's commands, stating how life ought to be lived. Caesarius says he revised the virgins' rule many times, testing what the sisters could fulfil.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -162,6 +181,10 @@
     {
      "line": 84598,
      "words": "XII. Lites inter vos non habeatis"
+    },
+    {
+     "line": 85846,
+     "words": "vicibus ibi aliquid addidimus vel"
     }
    ]
   },
@@ -219,7 +242,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "The editor says the Bollandist collection gives the virgins' rule in a very different arrangement, with two long chapters on the office and fasting not found here.",
+   "statement": "The editor says the Bollandist collection arranges the virgins' rule very differently, with two extra long chapters, on the office and on fasting. The text here has a shorter fasting chapter (Recapitulation XV).",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -234,6 +257,10 @@
     {
      "line": 85041,
      "words": "prolixa capita eam dividens, addensque insuper duo"
+    },
+    {
+     "line": 86115,
+     "words": "XV. Jejunium a Pentecoste usque ad"
     }
    ]
   },
@@ -310,7 +337,7 @@
     "C14.S5"
    ],
    "establishes": "An entrant stays until death, disposes of property and shares everything. Lying, oaths and quarrels are forbidden, and the angry must seek pardon before prayer and communion.",
-   "limit": "One short rule for monks; it states what is required, not what was done."
+   "limit": "One short rule, stating requirements, not practice. The scan interleaves two columns: chapter I continues at line 84606, chapter XIII at 84649; the end of chapter IX stands at 84567 and 84587."
   },
   {
    "id": "p2",
@@ -352,7 +379,7 @@
     "C8.S1",
     "C8.S7"
    ],
-   "establishes": "Entry is for life, after a trial year the superior may adjust. Widows give up goods; even the abbess has no maidservant. Girls enter from six or seven, never just for raising or teaching.",
+   "establishes": "Lifelong entry after an adjustable trial year. Widows, women who left husbands and virgins surrender goods, minors at maturity. Not even abbesses have maids. Girls from six or seven, never just for raising or teaching.",
    "limit": "A man's rule for one women's community; the women do not speak here."
   },
   {
@@ -414,7 +441,7 @@
     "C8.S1"
    ],
    "establishes": "No secret gifts from family; plain clothes and bedding; silver only for the oratory; embroidery only on napkins and towels; no painted panels or wall pictures.",
-   "limit": "A rule of monastic simplicity; it does not speak about pictures in the town's churches."
+   "limit": "A rule of plainness for one monastery. The same chapter lets donated ornaments be sold or passed to the basilica of St Mary, so it is not evidence that churches were kept plain."
   },
   {
    "id": "p7",
@@ -433,8 +460,8 @@
     "C6.S1",
     "C8.S1"
    ],
-   "establishes": "The sisters are to choose a new abbess together, without favour for birth; they may resist an abbess who tries to loosen the rule or submit to the city's bishop.",
-   "limit": "Power given within this one rule, not a general practice of the church in Gaul."
+   "establishes": "The sisters are to choose a new abbess together, without favour for birth; they are to resist, respectfully, an abbess who tries to loosen the rule or submit to the city's bishop.",
+   "limit": "One founder's instruction to one house, which he also rests on a letter of the pope. It cannot show what other monasteries in Gaul did. The scan is damaged in these lines."
   }
  ]
 }

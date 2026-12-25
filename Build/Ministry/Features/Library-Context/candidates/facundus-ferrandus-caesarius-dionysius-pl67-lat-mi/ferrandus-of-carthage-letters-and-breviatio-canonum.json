@@ -15,9 +15,9 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The editor's notice makes Fulgentius Ferrandus a disciple of Fulgentius of Ruspe who followed him into exile in Sardinia and later became a deacon of Carthage.",
+   "statement": "The editor's notice calls Ferrandus a disciple of Fulgentius of Ruspe. It quotes Noris that he shared the Sardinian exile and became deacon of Carthage; the exile rests on the Life, whose authorship is disputed.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 67842,
@@ -26,16 +26,37 @@
     {
      "line": 67848,
      "words": "persuadet, Inter discipulos saneti Fulgentii eminuit"
+    },
+    {
+     "line": 67852,
+     "words": "scopos in Sardiniam"
+    },
+    {
+     "line": 67864,
+     "words": "diaconus inauguratus"
+    },
+    {
+     "line": 68659,
+     "words": "ea enim nuspiam alibi legas"
+    },
+    {
+     "file": "fulgentius-ruspe_opera-contra-arianos-pl65-lat_migne1847.txt",
+     "line": 7964,
+     "words": "Alios tamen hx non con"
     }
    ]
   },
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor argues he had died before Facundus wrote, since Facundus speaks of Ferrandus as of praiseworthy memory in Christ.",
-   "basis": "other_source",
-   "confidence": "Documented",
+   "statement": "The editor argues he was dead by 547, when Facundus wrote of him as of praiseworthy memory; he rejects two scholars who had him alive until 548.",
+   "basis": "editor",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "line": 67895,
+     "words": "dum usque ad annum 548 asserunt"
+    },
     {
      "line": 49121,
      "words": "sia Dei gerentes, laudabilis in Christo memori"
@@ -253,13 +274,17 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Whether Ferrandus wrote the Life of Fulgentius, which is not printed here, is disputed: the editor and Chifflet say yes, Noris and others say no.",
+   "statement": "Whether Ferrandus wrote the Life of Fulgentius, not printed here, is disputed: the editor and Chifflet say yes; Noris and others said no, though the editor thinks Noris later changed his mind.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 68594,
      "words": "Hane Vitam quie hactenus"
+    },
+    {
+     "line": 68651,
+     "words": "sententiam mutasse"
     },
     {
      "line": 68678,
@@ -374,7 +399,7 @@
     "C6.S4",
     "C5.S1d"
    ],
-   "establishes": "Reopening Chalcedon would endanger every council; councils stand second after scripture, and the dead who lay in peace cannot now be condemned by human judgement.",
+   "establishes": "Reopening Chalcedon would endanger every council; councils stand second after scripture, and someone accused, acquitted and dead in the church's peace cannot be condemned by human judgement.",
    "limit": "One side of the Three Chapters dispute, argued for Roman deacons who had asked."
   },
   {
@@ -412,7 +437,7 @@
    "questions": [
     "C9.S4"
    ],
-   "establishes": "Even when duty compels the sword, the commander is to judge without anger or excess, striking the fault, not the person. He must shun lust and, where an oath is unavoidable, perjury.",
+   "establishes": "When duty compels the sword, the commander must punish without anger or excess, strike mercifully, and wish to destroy the vice, not the man, though the guilty man perishes. He must shun lust and perjury.",
    "limit": "A moral ideal for an officer with power over offenders, not a record of practice."
   },
   {
@@ -444,8 +469,8 @@
     74106
    ],
    "anchor": {
-    "line": 74011,
-    "words": "Ut Christiani eum. muleribus lavaerà"
+    "line": 74062,
+    "words": "Ut mulieres qux» apud Grecos"
    },
    "speaker": "Ferrandus, summarising council canons",
    "questions": [
@@ -453,7 +478,7 @@
     "C8.S2",
     "C7.S4"
    ],
-   "establishes": "No weddings or martyr feasts in Lent; only scripture and, on their feasts, martyrs' passions are read; older widows are not to be set up as if ordained, nor may women approach the altar.",
+   "establishes": "No Lent weddings; only scripture and, on their feasts, martyrs' passions are read; women the Greeks call presbyterae, Africans older widows, may not be set up as if ordained, nor may women approach the altar.",
    "limit": "Short headings drawn from several councils, including eastern ones; the fuller canons are not quoted."
   }
  ]

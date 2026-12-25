@@ -146,7 +146,7 @@
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "On Novatian clergy who join the church, he appeals to the decree of the great synod at Nicaea and orders upright ones to be ordained.",
+   "statement": "Citing the great synod at Nicaea as having decreed it, he orders upright Novatian clergy who join the church to be ordained.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -166,6 +166,27 @@
     {
      "line": 26749,
      "words": "Theophilus, Archbishop of the same great city"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Nicaea's Canon VIII, as printed in this volume, says such clergy continue as they are. The volume's notes report disagreement over whether a new laying on of hands or a re-ordination was meant.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3771,
+     "words": "the great and holy Synod decrees that they who are ordained"
+    },
+    {
+     "line": 3851,
+     "words": "Zonaras, Balsamon, Beveridge and Van Espen, are of"
+    },
+    {
+     "line": 3865,
+     "words": "supposes that this eighth canon orders a"
     }
    ]
   }
@@ -242,7 +263,8 @@
     "C8.S4"
    ],
    "establishes": "Leftover offerings go to clergy and communicants; a steward manages church goods; widows, poor and travellers are not to be disturbed; an unlawful marriage, a barred woman and Novatian clergy are ruled on.",
-   "limit": "Orders on particular local cases, known here in summary. They show what was ordered, not what was done."
+   "limit": "Orders on particular local cases, known here in summary. They show what was ordered, not what was done.",
+   "read_with": "Nicaea, Canon VIII and its notes, lines 3769-3866, on whether Novatian clergy were to be ordained again."
   }
  ]
 }

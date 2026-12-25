@@ -69,7 +69,7 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "Section VII is not safely Zwingli's. Jackson gives its Advice on the Pope to Erasmus and its Defence of Luther to Thomas Blarer. The older editors, Schuler and Schulthess, took both as Zwingli's.",
+   "statement": "Section VII's authorship is disputed. Jackson gives its Advice to Erasmus and its Defence to Thomas Blarer; Schuler and Schulthess gave Zwingli both. Erasmus's editor Allen (1922) thinks John Faber and Erasmus shared the Advice.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -84,6 +84,16 @@
     {
      "line": 421,
      "words": "The grounds for its inclusion by Schuler and"
+    },
+    {
+     "file": "erasmus_opus-epistolarum-t4-1519-1521-lat_allen1922.txt",
+     "line": 36766,
+     "words": "and that Erasmus expressly ascribes the document to him in Ep. 1217"
+    },
+    {
+     "file": "erasmus_opus-epistolarum-t4-1519-1521-lat_allen1922.txt",
+     "line": 36770,
+     "words": "so that the Consilium as finally launched was"
     }
    ]
   },
@@ -166,7 +176,7 @@
   {
    "id": "c8",
    "field": "occasion",
-   "statement": "The warning to Schwyz followed a painful military loss there. The editor identifies it as the defeat at Bicocca, where Swiss soldiers fought for hire in the French army.",
+   "statement": "The warning to Schwyz followed what Zwingli calls a sad and painful loss to its people. The editor identifies it as the defeat at Bicocca in Italy, where Swiss mercenaries served the French.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -208,7 +218,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Other voices speak inside Zwingli's pieces. The letter to Fabricius gives the bishop's delegate's speech from Zwingli's notes, the Archeteles reprints the bishop's admonition, and its closing verses are Conrad Grebel's.",
+   "statement": "Other voices speak inside Zwingli's pieces. The letter to Fabricius gives the main headings of the bishop's delegate's speech from Zwingli's notes, the Archeteles reprints the bishop's admonition, and its closing verses are Conrad Grebel's.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

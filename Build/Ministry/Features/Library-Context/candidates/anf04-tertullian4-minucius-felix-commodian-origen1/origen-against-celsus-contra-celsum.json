@@ -150,13 +150,17 @@
   {
    "id": "c8",
    "field": "uncertainty",
-   "statement": "Origen calls Celsus an Epicurean hiding his views. This volume's introduction notes that others have thought him a Platonist, and Eusebius's editor says the work is clearly not an Epicurean's.",
+   "statement": "Origen calls Celsus a hidden Epicurean, but Book IV leaves open that he only shares the name. The introduction reports others thought him a Platonist; Eusebius's editor says the work is clearly not an Epicurean's.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 36304,
      "words": "other treatises of his it is ascertained that he was an Epicurean"
+    },
+    {
+     "line": 48838,
+     "words": "has nothing in common save the name, with Celsus,"
     },
     {
      "line": 22151,
@@ -202,13 +206,21 @@
   {
    "id": "c11",
    "field": "perspective",
-   "statement": "It is Origen's own side of the argument: Celsus is heard only in what Origen chose to quote and answer.",
+   "statement": "It is Origen's own side of the argument. He says he tries to answer every charge, but Celsus is heard only through Origen's quotations.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 35946,
      "words": "we have endeavoured, to the best of our ability, to suggest"
+    },
+    {
+     "line": 57759,
+     "words": "have as far as possible passed over nothing"
+    },
+    {
+     "line": 22148,
+     "words": "we know nothing, except from the"
     }
    ]
   },

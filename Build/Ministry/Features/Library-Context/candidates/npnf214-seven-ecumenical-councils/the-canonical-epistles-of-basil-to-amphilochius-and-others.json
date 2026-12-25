@@ -10,7 +10,7 @@
   43410,
   43989
  ],
- "in_brief": "Numbered church rules drawn from Basil of Caesarea's letters, mostly to Amphilochius of Iconium. They cover baptism, marriage, killing, vows, penance, ordination and unwritten tradition. This is Johnson's condensed summary, reprinted by Percival, so fuller translations should be checked for exact wording.",
+ "in_brief": "Numbered church rules drawn from Basil of Caesarea's letters, mostly to Amphilochius of Iconium, and from his book on the Holy Spirit. They cover baptism, marriage, killing, vows, penance, ordination and unwritten tradition. This is Johnson's condensed summary, reprinted by Percival, so fuller translations should be checked for exact wording.",
  "claims": [
   {
    "id": "c1",
@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "audience",
-   "statement": "Besides Amphilochius, pieces are addressed to Diodorus of Tarsus, the presbyter Gregory, chorepiscopi, bishops under Basil and the Nicopolitans.",
+   "statement": "Besides Amphilochius, this edition addresses pieces to Diodorus of Tarsus, the presbyter Gregory, chorepiscopi, Basil's suffragans and the Nicopolitans. Volume eight heads the suffragans' letter \"To the Chorepiscopi\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -72,6 +72,11 @@
     {
      "line": 43982,
      "words": "inserted an epistle of St. Basil the"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 27496,
+     "words": "To the Chorepiscopi"
     }
    ]
   },
@@ -90,25 +95,21 @@
    ]
   },
   {
-   "id": "c5",
+   "id": "c6",
    "field": "date",
-   "statement": "The edition reports that Johnson dates these canons later than the year 370.",
-   "basis": "editor",
+   "statement": "Johnson dates these canons after 370. Volume eight reports Maran's end of 374 for the first letter, though another note prints 347, apparently a slip, and places the second and third in 375.",
+   "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 43417,
      "words": "Johnson gives the date of these"
-    }
-   ]
-  },
-  {
-   "id": "c6",
-   "field": "date",
-   "statement": "The editor of Basil's letters in the same series reports Maran's date for the first letter, the end of 374, and places the second and third in 375.",
-   "basis": "other_source",
-   "confidence": "Inferential-Thin",
-   "anchors": [
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 34733,
+     "words": "Placed in 347."
+    },
     {
      "file": "npnf208_basil-letters-select-works.xml",
      "line": 34743,
@@ -230,7 +231,7 @@
    "id": "c12",
    "field": "caution",
    "statement": "Not everything numbered is a disciplinary ruling: the edition says Canons XV and XVI explain Scripture, and that neither Balsamon nor Aristenus regards them as canons.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -302,6 +303,20 @@
      "words": "the captions to all these non-conciliar canons the Greek text of"
     }
    ]
+  },
+  {
+   "id": "c17",
+   "field": "uncertainty",
+   "statement": "Volume eight's editor reports that Erasmus doubted the latter part of Basil's book on the Holy Spirit, the source of Canons XCII and XCIII, and that Casaubon and Johnston defended it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 13753,
+     "words": "genuineness of this latter portion of the Treatise was objected to"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -329,7 +344,7 @@
    ],
    "establishes": "Basil distinguishes heresy from schism and weighs when baptism from outside the church is accepted, with custom differing by region.",
    "limit": "One bishop's ruling in a condensed summary; the full letter in volume eight should be read for exact wording.",
-   "read_with": "Canon XLVII, lines 43696-43707, where Basil says of Encratites and Novatians, \"We re-baptize them all\", though Rome forbids it."
+   "read_with": "Canon XLVII, lines 43696-43707: the summary puts Encratites in the same case as Novatians, \"We re-baptize them all\", though Rome forbids it. The full letter in volume eight (npnf208, lines 36537-36565) says they \"are not regarded in the same manner as Novatians\", and speaks of re-baptism being forbidden \"among you\"."
   },
   {
    "id": "p2",
@@ -349,7 +364,8 @@
     "C8.S4"
    ],
    "establishes": "Basil assigns penance for abortion and repeated marriage, sorts wilful from unintended killing, and notes that custom treats husbands and wives unequally.",
-   "limit": "One bishop's penalties, summarised; they show a rule, not how often it was broken or enforced. The full letter adds that treatment after abortion should depend on repentance, not on time alone."
+   "limit": "One bishop's penalties, summarised; they show a rule, not its enforcement. The full letter makes treatment after abortion depend on repentance, not time alone, and disagrees with the summary on Canon IX.",
+   "read_with": "The full Canon IX in volume eight (npnf208, lines 35171-35222). The summary is positive that a woman who takes a husband deserted for adultery is guilty of adultery. The letter doubts she can properly be called an adulteress, and says the woman who lives with an abandoned man is not condemned."
   },
   {
    "id": "p3",
@@ -447,7 +463,7 @@
     "C10.S6"
    ],
    "establishes": "Basil complains of unexamined ordinations in villages, demands lists and re-examination, and forbids bishops under him to take money for orders.",
-   "limit": "Johnson's summary of two disciplinary letters; it shows the abuses as Basil complained of them."
+   "limit": "Johnson's summary of two disciplinary letters; it shows the abuses as Basil complained of them. Volume eight heads the letter on money \"To the Chorepiscopi\"."
   },
   {
    "id": "p8",
@@ -468,7 +484,7 @@
     "C5.S1d"
    ],
    "establishes": "Basil holds written teaching and unwritten apostolic tradition equally forceful, naming the sign of the cross, eastward prayer and triple immersion.",
-   "limit": "Basil's claim that these go back to the apostles is his argument, not proof of it; the text is summarised."
+   "limit": "Basil's claim that these go back to the apostles is his argument, not proof of it; the text is summarised. Erasmus doubted this part of the book; volume eight's editor reports the defence."
   }
  ]
 }

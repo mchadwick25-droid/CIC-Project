@@ -11,7 +11,7 @@
   826,
   10409
  ],
- "in_brief": "A selection in English from Books IX to XIV of Gregory's letters as bishop of Rome, to bishops, rulers, abbots and officials. A few letters are by other people, and the editor doubts some. They show his government and his claims for Rome.",
+ "in_brief": "A selection in English from Books IX to XIV of Gregory's letters as bishop of Rome, to bishops, rulers, abbots and officials. A few letters are by other people, and the genuineness of some is doubted. They show his government and his claims for Rome.",
  "claims": [
   {
    "id": "c1",
@@ -37,7 +37,7 @@
   {
    "id": "c2",
    "field": "caution",
-   "statement": "The editor considers Reccared's letter doubtful, and the letter to Felix of Messana open to grave suspicion, possibly an imitation of Gregory's style.",
+   "statement": "The editor reports that Reccared's letter is considered doubtful and may be a forgery. He calls the letter to Felix of Messana open to grave suspicion, like an unskilful imitation of Gregory's style.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -84,8 +84,8 @@
      "words": "To Leontia, Empress"
     },
     {
-     "line": 9206,
-     "words": "to govern the"
+     "line": 1646,
+     "words": "this present second indiction the patrimony of the holy Roman Church"
     }
    ]
   },
@@ -238,7 +238,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The editor reports that three letters giving privileges to Queen Brunechild's foundations at Autun are disputed, as forged or altered, and that the Benedictine editors defend them.",
+   "statement": "Three letters giving privileges to Queen Brunechild's foundations at Autun are disputed as forged or altered. Barmby notes the Benedictine editors defend them; the 1895 Latin editor also judges them genuine.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -249,6 +249,30 @@
     {
      "line": 9133,
      "words": "Queen Brunechild at Augustodunum"
+    },
+    {
+     "file": "gregory-great_registrum-epistolarum-t2-pars2-libri-10-14-lat_ewald-hartmann1895.txt",
+     "line": 15606,
+     "words": "quin  genuina  sint"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The 1895 Latin edition says the genuineness of the Answers to Augustine is often disputed; its editor judges them genuine.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "gregory-great_registrum-epistolarum-t2-pars2-libri-10-14-lat_ewald-hartmann1895.txt",
+     "line": 12643,
+     "words": "an  genuina  sit"
+    },
+    {
+     "file": "gregory-great_registrum-epistolarum-t2-pars2-libri-10-14-lat_ewald-hartmann1895.txt",
+     "line": 12704,
+     "words": "quin  genuina  sit"
     }
    ]
   }

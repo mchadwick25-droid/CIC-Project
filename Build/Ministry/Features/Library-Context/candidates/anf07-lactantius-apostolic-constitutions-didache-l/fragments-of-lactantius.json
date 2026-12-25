@@ -82,7 +82,7 @@
   {
    "id": "c4",
    "field": "relationship",
-   "statement": "Jerome's list of Lactantius' works includes four books of letters to Probus, two to Severus and two to his pupil Demetrius.",
+   "statement": "Jerome's list of Lactantius' works includes four books of letters to Probus, two to Severus and two to his pupil Demetrianus (the English translation of Jerome prints 'Demetrius').",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -95,13 +95,22 @@
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
      "line": 41048,
      "words": "two books of"
+    },
+    {
+     "line": 9302,
+     "words": "A Treatise Addressed to His Pupil Demetrianus"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 11223,
+     "words": "auditorem suum epistularum libros duos"
     }
    ]
   },
   {
    "id": "c5",
    "field": "edition",
-   "statement": "Brandt's Latin edition prints two further fragments from Jerome. In them Lactantius takes the Holy Spirit as a name for Father or Son and denies his distinct substance. These four numbered pieces omit them.",
+   "statement": "Brandt's edition prints two further fragments from Jerome, who reports, with disapproval, that Lactantius took the Holy Spirit as a name for Father or Son and denied the Spirit's substance. The four pieces omit them.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -317,7 +326,7 @@
    "speaker": "Christ, as voiced by an unknown poet",
    "questions": [],
    "establishes": "The poem has Christ retell his life and death and urge the hearer to adore the cross and turn from worldly goods.",
-   "limit": "Not evidence for Lactantius or his time: Brandt dates it about 1500, and the volume's note rejects the attribution.",
+   "limit": "Not safe evidence for Lactantius or his time: the volume's note rejects the attribution and Brandt dates the poem about 1500, though he reports that Manitius still thought it the work of an ancient poet.",
    "read_with": "The volume's General Note, lines 11046-11048."
   }
  ]

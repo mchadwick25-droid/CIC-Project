@@ -10,7 +10,7 @@
   13454,
   14703
  ],
- "in_brief": "A treatise by Athenagoras on the resurrection of the dead. It first answers disbelief and doubt, including an objection about bodies that have been eaten, and then argues that the resurrection is true. Its exact date is not known.",
+ "in_brief": "A treatise on the resurrection of the dead, headed as the work of Athenagoras, though some scholars question this. It first answers disbelief and doubt, including an objection about bodies that have been eaten, and then argues that the resurrection is true. Its exact date is not known.",
  "claims": [
   {
    "id": "c1",
@@ -113,9 +113,9 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "He speaks of 'those who have assembled' and suits his arguments to 'those present', which suggests a spoken discourse to a gathering, though others who may attend are also in view.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "He speaks to 'those who have assembled' and 'those present', as if to a gathering. The older editor Maranus holds that the discourse was written, not delivered, and only speaks as if to hearers.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 14598,
@@ -128,6 +128,11 @@
     {
      "line": 14616,
      "words": "those present, therefore, and of others who may pay attention to this"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
+     "line": 15519,
+     "words": "minime dubiam sit quin haec disputatio non"
     }
    ]
   },
@@ -168,7 +173,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "His answer in chapters 5 to 8 rests on an account of how food is digested and joined to the body. The American editor traces the work's faults to the defective science of its age.",
+   "statement": "His answer in chapters 5 to 8 rests on an account of digestion. The American editor traces the work's faults to the age's defective science and its habits of thought and teaching.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -235,6 +240,29 @@
     {
      "line": 13465,
      "words": "He does not address himself to believers, but to sceptics"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "The catalogue note on the held Greek copy says many hold the work to be by Athenagoras but some scholars question it; the old notice printed here treats it as his.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "athenagoras_de-resurrectione-grc_otto1857.txt",
+     "line": 2,
+     "words": "the authorship of this work is disputed by some scholars"
+    },
+    {
+     "file": "athenagoras_de-resurrectione-grc_otto1857.txt",
+     "line": 9,
+     "words": "Attribution to Athenagoras is held by many but questioned by some"
+    },
+    {
+     "line": 11367,
+     "words": "the only other production"
     }
    ]
   }

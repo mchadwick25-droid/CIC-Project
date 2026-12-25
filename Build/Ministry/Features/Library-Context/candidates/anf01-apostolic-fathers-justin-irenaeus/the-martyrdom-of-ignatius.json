@@ -106,14 +106,23 @@
   {
    "id": "c6",
    "field": "uncertainty",
-   "statement": "An editor's note calls the regnal year uncertain, the choice lying between 107 and 116. Jerome puts the death in Trajan's eleventh year.",
+   "statement": "An editor's note calls the regnal year uncertain, the choice lying between the ninth and nineteenth, that is A.D. 107 or 116.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 11467,
      "words": "The numeral is"
-    },
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "date",
+   "statement": "Jerome says Ignatius was put to death in the eleventh year of Trajan.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
     {
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
      "line": 39830,
@@ -241,19 +250,6 @@
    ]
   },
   {
-   "id": "c14",
-   "field": "relationship",
-   "statement": "It calls Ignatius and Polycarp former fellow-disciples of the apostle John.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 11544,
-     "words": "they had both, in old times, been disciples of St. John the Apostle"
-    }
-   ]
-  },
-  {
    "id": "c15",
    "field": "transmission",
    "statement": "The translators note that Usher and Grabe judged the latter part spurious; they themselves think it must be accepted or rejected as a whole.",
@@ -269,7 +265,7 @@
   {
    "id": "c16",
    "field": "authorship",
-   "statement": "Delehaye, in 1921, includes those who claim to have been present at Ignatius's death in his discussion of false eyewitnesses, a literary device of martyr stories.",
+   "statement": "Delehaye, in 1921, lists unnamed people said to have attended Ignatius's execution among false eyewitnesses, a literary device of martyr stories. He does not say there which Acts of Ignatius he means.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -330,8 +326,8 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "Ignatius is shown eager to suffer, met by church leaders of Asia, writing to Rome so that no one would hinder his martyrdom.",
-   "limit": "The account praises his eagerness. It does not show how widely others shared or approved it."
+   "establishes": "Ignatius is shown eager to suffer, met by church leaders of Asia, writing to Rome so that no one would hinder his martyrdom. The narrator calls him and Polycarp former fellow-disciples of the apostle John.",
+   "limit": "The account praises his eagerness. It also says some brethren at Rome were unwilling and his companions mourned, but only as this admiring writer tells it."
   },
   {
    "id": "p3",

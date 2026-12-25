@@ -38,18 +38,32 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The date rests on the author's life. The volume's note places Victorinus toward the end of the third century and says he died in the persecution of 304.",
+   "statement": "The date rests on the author's life. The volume's note puts him late in the third century and his death in 304. Haussleiter calls the year uncertain but 304 likely; another editor, probably about 303.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 11421,
      "words": "who flourished towards the end of the third century"
     },
     {
-     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
-     "line": 40945,
-     "words": "Bishop of Pettau 303, died 304"
+     "line": 11421,
+     "words": "He died in the persecution"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 331,
+     "words": "martyrio coronatum esse certum est; incertum autem"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 337,
+     "words": "Martii a. 304. eodeni anno Victorinum quoque"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1353,
+     "words": "Victorinus fell a martyr in the Diocletian persecution, probably about"
     }
    ]
   },
@@ -137,7 +151,7 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "It was written in Latin. Jerome says Victorinus was not equally familiar with Latin and Greek, so his works are noble in thought but inferior in style.",
+   "statement": "It was written in Latin. Jerome says Victorinus knew Latin less well than Greek, so his works are noble in thought but inferior in style.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -145,6 +159,11 @@
      "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
      "line": 3767,
      "words": "fabrica mundi istius, in quo clausi teneraur"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 177,
+     "words": "non aeque latine ut graece nouerat"
     },
     {
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
@@ -272,15 +291,33 @@
   {
    "id": "c14",
    "field": "perspective",
-   "statement": "Haussleiter counts Victorinus a believer in Christ's thousand-year reign. He adds that Victorinus drew no line between the pre-existent Christ and the Holy Spirit, and dates his theology before Nicaea.",
+   "statement": "Haussleiter counts Victorinus a believer in Christ's thousand-year reign. Jerome too lists him among those who held that the Lord will reign in the flesh with the saints.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
      "line": 909,
      "words": "eum  chiliastam  fuisse"
     },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 39884,
+     "words": "Victorinus of Petau and"
+    },
+    {
+     "line": 11459,
+     "words": "when Christ with His elect shall reign"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Haussleiter says Victorinus drew no line between the pre-existent Christ and the Holy Spirit, and that other points show his theology arose before the Council of Nicaea.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
     {
      "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
      "line": 910,
@@ -290,6 +327,25 @@
      "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
      "line": 912,
      "words": "theologiam  eius  ante  tempora"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Haussleiter thinks this piece was written before Victorinus's commentary on the Apocalypse, because the commentary's Latin is purer and freer of Greek words.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 1049,
+     "words": "tractatus autem ante commentarium"
+    },
+    {
+     "file": "victorinus_opera-lat_haussleiter-csel49-1916.txt",
+     "line": 1051,
+     "words": "sermo purior atque"
     }
    ]
   }
@@ -305,7 +361,7 @@
   },
   {
    "field": "date",
-   "looked_in": "a date for this piece itself, apart from the author's life: the text and footnote, lines 11415-11530; Haussleiter's prolegomena, lines 895-960"
+   "looked_in": "a calendar date for this piece itself, apart from the author's life: the text and footnote, lines 11415-11530; Haussleiter's prolegomena, lines 895-1058"
   }
  ],
  "passages": [

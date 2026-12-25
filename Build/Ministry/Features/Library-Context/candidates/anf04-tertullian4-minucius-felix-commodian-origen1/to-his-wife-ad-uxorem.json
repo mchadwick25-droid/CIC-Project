@@ -50,7 +50,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Neander and Kaye, as tabled in volume 3, place both books before Tertullian turned Montanist; Kaye marks that group as probable. Harnack in 1904 agrees, and says they cannot be dated more closely.",
+   "statement": "Neander and Kaye, tabled in volume 3, place both books before Tertullian turned Montanist, Kaye only as probable. Harnack in 1904 agrees and lists them among writings of 198 to 202/3, before this edition's 207.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -71,8 +71,13 @@
     },
     {
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
-     "line": 15342,
-     "words": "sich die Schrift nicht datieren"
+     "line": 16558,
+     "words": "198— 202 '3. De spect. lat. u. gr."
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 16575,
+     "words": "Ad uxor. I. II"
     }
    ]
   },
@@ -390,7 +395,7 @@
    "questions": [
     "C8.S4"
    ],
-   "establishes": "He limits 1 Corinthians 7 to marriages made before conversion, insists that 'only in the Lord' means only to a Christian, and calls mixed marriage fornication.",
+   "establishes": "He limits 1 Corinthians 7:12-14 to marriages made before conversion, insists that 'only in the Lord' means only to a Christian, and calls mixed marriage fornication.",
    "limit": "One side of a disagreement. He supposes that women who marry pagans, or their advisers, lean on Paul's words, and answers that reading; their own case is not heard here."
   },
   {
@@ -414,7 +419,7 @@
     "C10.S4",
     "C11.S2"
    ],
-   "establishes": "In listing what a pagan husband would hinder or suspect, he names fasts, visiting poorer brethren, the all-night Easter rite, the Lord's Supper, prison visits, night prayer and bread taken before food.",
+   "establishes": "He says a pagan husband would hinder or suspect fasts, visiting poor brethren and prisoners, Easter night, the Lord's Supper, night prayer and bread before food, and she would face pagan festivals, clubs and taverns.",
    "limit": "A hostile portrait of the pagan husband, drawn to deter. The practices are mentioned in passing, not explained."
   },
   {

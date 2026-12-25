@@ -10,7 +10,7 @@
   30411,
   33600
  ],
- "in_brief": "A life of the Egyptian ascetic Antony, written as a letter to monks abroad who wished to imitate him. It tells of his giving up property, fights with demons, teaching and death. The editor accepts Athanasius as author, though that was disputed, and says not every detail need be true.",
+ "in_brief": "A life of the Egyptian ascetic Antony, written as a letter to monks abroad who wished to imitate him. It tells of his giving up property, fights with demons, teaching and death. The editor accepts Athanasius as author, though that was disputed, and says not every less edifying detail need be true.",
  "claims": [
   {
    "id": "c1",
@@ -36,13 +36,17 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor's heading dates it between 356 and 362, resting mainly on section 82. He says it cannot be later than Athanasius's lifetime, against Gwatkin, who puts it in the next generation.",
+   "statement": "The editor dates it 356 to 362, queried in his list of writings, mainly from section 82, and not after Athanasius's lifetime. Gwatkin, he says, concedes its antiquity yet elsewhere puts it a generation later.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 30421,
      "words": "Written between 356"
+    },
+    {
+     "line": 7299,
+     "words": "(13) 356–362?"
     },
     {
      "line": 30981,
@@ -159,7 +163,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The editor says that even if Athanasius wrote it, not all its details need be true, nor its portrait free of the writer's own view.",
+   "statement": "The editor says that even if Athanasius wrote it, not all its less edifying details need be true, nor its portrait free of the writer's own view.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

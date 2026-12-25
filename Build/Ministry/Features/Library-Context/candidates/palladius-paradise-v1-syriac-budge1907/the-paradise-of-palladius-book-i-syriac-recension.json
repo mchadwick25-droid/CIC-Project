@@ -126,7 +126,7 @@
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "Palladius says he belonged to the followers of Evagrius, tells of acting with \"the following of the blessed Origen\", and journeyed to Rome on behalf of the bishop John.",
+   "statement": "Palladius says he belonged to the followers of Evagrius and journeyed to Rome for the bishop John. The Syriac also sets him among \"the following of the blessed Origen\"; Clarke's Greek-based English there names Evagrius.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -141,6 +141,11 @@
     {
      "line": 1171,
      "words": "on our way to Rome on behalf of the blessed man John the Bishop"
+    },
+    {
+     "file": "palladius_lausiac-history_clarke1918.txt",
+     "line": 423,
+     "words": "myself and the blessed Evagrius and his companions"
     }
    ]
   },
@@ -169,7 +174,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "This is English from a Syriac version; Budge refers separately to the work's original Greek text.",
+   "statement": "This is English from a Syriac version, made from a copy of a Mosul manuscript Budge judged probably thirteenth or fourteenth century; he refers separately to the original Greek text.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -185,27 +190,36 @@
      "file": "palladius_lausiac-history_clarke1918.txt",
      "line": 8,
      "words": "Series I: Greek Texts"
+    },
+    {
+     "line": 43,
+     "words": "written probably in the thirteenth or fourteenth century"
     }
    ]
   },
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "Budge translates Anan-Isho's Syriac arrangement, made probably early in the seventh century. He worked from a copy of a Mosul manuscript that he judged probably thirteenth or fourteenth century.",
+   "statement": "Budge translates Anan-Isho's Syriac arrangement. In 1907 he dates it probably early in the seventh century. But Thomas of Marga says Patriarch George ordered it, and Budge's 1893 notes put George in office 661-680.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 45,
      "words": "probably early in the seventh century"
     },
     {
-     "line": 43,
-     "words": "written probably in the thirteenth or fourteenth century"
-    },
-    {
      "line": 105,
      "words": "namely, those which we owe to Rabban"
+    },
+    {
+     "line": 115,
+     "words": "an order which he received from the Patriarch"
+    },
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 7859,
+     "words": "and sat until 680"
     }
    ]
   },

@@ -174,13 +174,17 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "Augustine leaves some cases open. On whether a false charge of lust may be told, even with consent, to shield another, he calls it a great question.",
+   "statement": "In section 16 Augustine calls it a great question whether a man, even consenting, may be falsely charged with lust to shield another. His conclusion in section 42 forbids every kind of lie.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 37795,
      "words": "of foul lusts, in order that lust may be averted"
+    },
+    {
+     "line": 38752,
+     "words": "that we must never at all tell a lie"
     }
    ]
   },

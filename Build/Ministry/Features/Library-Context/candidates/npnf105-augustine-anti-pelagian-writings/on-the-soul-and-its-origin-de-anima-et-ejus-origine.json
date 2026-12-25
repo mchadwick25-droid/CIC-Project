@@ -223,31 +223,45 @@
   },
   {
    "id": "c14",
-   "field": "uncertainty",
-   "statement": "The printed preface calls Peter a presbyter of Spain. Augustine's review says Victor found the little work with Peter in Mauritania Caesariensis. This record does not settle where Peter belonged.",
-   "basis": "editor",
-   "confidence": "Contested",
+   "field": "relationship",
+   "statement": "Augustine's review, in its Latin text, calls Peter a Spanish presbyter and says Victor found the little work with him in Mauritania Caesariensis. The English translation here leaves out \"Spanish\".",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 14203,
-     "words": "a presbyter of Spain, against Augustin on this subject"
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13115,
+     "words": "apud Hispanum quendam presbyterum"
     },
     {
      "line": 14186,
      "words": "a certain presbyter called Peter, in Mauritania"
+    },
+    {
+     "line": 14203,
+     "words": "a presbyter of Spain, against Augustin on this subject"
     }
    ]
   },
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "Augustine's later review says Victor wrote back to him, and that he accepted the account Victor gave of his conduct.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The Latin of Augustine's later review says he received from Victor writings of his correction. This translation says he accepted Victor's account of his conduct. Holmes's preface says Victor abjured all his errors.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13167,
+     "words": "tionis eius accepi"
+    },
     {
      "line": 14188,
      "words": "I accepted the account of his conduct which"
+    },
+    {
+     "line": 2135,
+     "words": "Victor in time abjured all his errors"
     }
    ]
   }

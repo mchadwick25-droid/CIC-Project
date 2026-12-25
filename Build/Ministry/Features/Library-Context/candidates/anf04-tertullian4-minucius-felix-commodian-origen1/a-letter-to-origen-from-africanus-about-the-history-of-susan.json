@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "occasion",
-   "statement": "In a discussion with Agnomon, Origen had quoted the prophecy of the young Daniel. Africanus accepted it then, and now writes that this part of the book is spurious.",
+   "statement": "Africanus says that in a discussion with 'Agnomon' (Origen's reply names Bassus) Origen used the prophecy of the young Daniel. Africanus accepted it then, and now writes that this part is spurious.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -47,6 +47,10 @@
     {
      "line": 35073,
      "words": "escaped you that this part of the book is spurious."
+    },
+    {
+     "line": 35151,
+     "words": "discussion with our friend Bassus"
     }
    ]
   },
@@ -104,10 +108,15 @@
   {
    "id": "c6",
    "field": "relationship",
-   "statement": "A later editor, McGiffert, says Africanus was present when Origen quoted Susanna, and judges that Origen's reply shows weaker critical judgment than the letter.",
+   "statement": "A later editor, McGiffert, says it seems that Africanus was present when Origen quoted Susanna, and judges that Origen's reply shows weaker critical judgment than the letter.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 36736,
+     "words": "It seems that Origen, in a discussion"
+    },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 36737,
@@ -128,9 +137,9 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "The letter gives no date. McGiffert thinks Origen's answer, written from Nicomedia, probably belongs around a second visit to Athens, which Eusebius would place under Gordian (238-244).",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "The letter gives no date. McGiffert links Origen's answer, probably, to a second Athens visit, perhaps under Gordian (238-244); Harnack puts the exchange about 240; Tillemont, as de la Rue reports, preferred 228.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
@@ -151,6 +160,21 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 36854,
      "words": "reign of Gordian (238–244)"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5568,
+     "words": "stammt  aus  der  Zeit  um  240"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 11182,
+     "words": "Tillemontius potius primo iti"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 11205,
+     "words": "id est anno 228"
     }
    ]
   },
@@ -294,13 +318,28 @@
      "words": "Susanna, which is found in every Church of Christ in that Greek copy"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "Huet's Origeniana, reprinted in 1846, says many handwritten Greek copies of both letters, this one and Origen's reply, were in circulation.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 10859,
+     "words": "Plurima utriusque circumferuntur"
+    },
+    {
+     "file": "pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+     "line": 10859,
+     "words": "manu exarata"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "language",
-   "looked_in": "the letter, lines 35052-35123; the volume 6 notice of Africanus, lines 12840-12940; Eusebius VI.31 and its note in npnf201"
-  },
   {
    "field": "place",
    "looked_in": "the letter, lines 35052-35123; McGiffert's note on Eusebius VI.31 in npnf201"

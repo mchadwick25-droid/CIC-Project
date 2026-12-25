@@ -10,7 +10,7 @@
   73262,
   78602
  ],
- "in_brief": "Augustine's two Latin books answering Gaudentius, a Donatist bishop who threatened to burn himself and followers in their church rather than give way to imperial law. Augustine quotes him passage by passage and replies, defending state pressure for unity.",
+ "in_brief": "Augustine's two Latin books answering Gaudentius, a Donatist bishop who threatened to burn himself and followers in their church rather than give way to imperial law. Book one quotes his two letters passage by passage and answers them; book two answers his reply. Augustine defends state pressure for unity.",
  "claims": [
   {
    "id": "c1",
@@ -83,13 +83,17 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "Book one is shaped so that even slower readers will not doubt every point has been answered. Book two speaks to Gaudentius directly.",
+   "statement": "Both books address Gaudentius directly. Book one is also shaped so that even slower readers will not doubt every point has been answered.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 73586,
      "words": "ut etiam qui sunt ingenio tardiores ad omnia me"
+    },
+    {
+     "line": 73673,
+     "words": "considera quid loquaris"
     },
     {
      "line": 77169,
@@ -266,7 +270,7 @@
    "ref": "Book I, ch. 1",
    "lines": [
     73575,
-    73610
+    73621
    ],
    "anchor": {
     "line": 73577,
@@ -392,8 +396,8 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "Gaudentius says persecution makes his people's faith most welcome to them, since Christ called the persecuted blessed. Augustine answers that this blessing belongs to those who suffer for righteousness, which he denies them.",
-   "limit": "One side's judgement on whose suffering counts. Most of this chapter is missing from the one manuscript and rests on printed editions."
+   "establishes": "Gaudentius appeals to Christ's calling the persecuted blessed, and says this was meant for all believers, not only apostles. Augustine answers that the blessing belongs to those who suffer for righteousness, which he denies them.",
+   "limit": "One side's judgement. Most of the chapter rests on printed editions, not the one manuscript. 'Most welcome' (gratissimam, line 74888) is the editor's conjecture; those editions read 'most weighty' (grauissimam)."
   }
  ]
 }

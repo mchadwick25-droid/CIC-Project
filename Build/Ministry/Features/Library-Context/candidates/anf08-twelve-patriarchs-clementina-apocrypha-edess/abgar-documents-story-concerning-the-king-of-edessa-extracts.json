@@ -193,7 +193,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "The pilgrim Egeria records that Edessa's bishop showed her Abgar's palace and read her the letters, telling her the Lord's letter had driven off Persian besiegers.",
+   "statement": "The pilgrim Egeria records that Edessa's bishop showed her Abgar's palace and read her the letters, telling her that darkness kept Persian attackers out when Abgar held up the Lord's letter.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -277,10 +277,14 @@
   {
    "id": "c15",
    "field": "edition",
-   "statement": "This is Pratten's English translation, made with Cureton's version in sight. The translator says notes marked Tr. are his; others, unless indicated, are in substance Cureton's.",
+   "statement": "This is Pratten's English translation, made with Cureton's version in sight, though he says it may fairly be considered independent. Notes marked Tr. are his; others, unless otherwise indicated, are in substance Cureton's.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 60770,
+     "words": "Translated by the Rev. B. P. Pratten"
+    },
     {
      "line": 60941,
      "words": "The translation of the Syriac portions"

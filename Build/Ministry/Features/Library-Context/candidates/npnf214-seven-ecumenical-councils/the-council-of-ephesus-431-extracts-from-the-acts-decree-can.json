@@ -207,7 +207,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "Collections differ on the canons: some hold only six, others add two decrees as seventh and eighth, and the Roman collection of Dionysius Exiguus has none.",
+   "statement": "Collections differ, by the notes Percival prints. The Roman editors of 1608 found six canons in some books and eight in others; Labbe found none in Dionysius Exiguus. Photius counted seven.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -218,6 +218,10 @@
     {
      "line": 18144,
      "words": "for the Roman Church by Dionysius Exiguus, none of these canons are"
+    },
+    {
+     "line": 18456,
+     "words": "canons adopted by the Ephesine Synod, and in the first chapter of the"
     }
    ]
   },
@@ -365,8 +369,9 @@
     "C6.S5",
     "C6.S3"
    ],
-   "establishes": "The council deposed those who withdrew and stripped any metropolitan who joined them of authority over his province's bishops.",
-   "limit": "One of two rival meetings speaking about the other; by Hefele's account the other had declared Cyril and Memnon deposed."
+   "establishes": "The council cut off from communion those who withdrew, took away their priestly power, and stripped any metropolitan who joined them of authority over his province's bishops.",
+   "limit": "One of two rival meetings speaking about the other; by Hefele's account the other had declared Cyril and Memnon deposed. The council's letter to Celestine says the full penalty was reserved for his decision.",
+   "read_with": "Letter of the Synod to Pope Celestine, lines 18641-18735"
   },
   {
    "id": "p5",

@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "This volume dates the work to A.D. 248, before Cyprian became a bishop. Harnack, in 1904, thought no exact date provable, only that a time before 250 was likelier.",
+   "statement": "This volume dates it to A.D. 248, before Cyprian was bishop. Harnack (1904) calls that unprovable, though he finds a time before 250 likelier. Monceaux (1902) puts it early in his time as bishop.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -58,6 +58,11 @@
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
      "line": 20724,
      "words": "die Sammlung sei wahrscheinlicher vor jenem Jahre"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 14209,
+     "words": "a dû composer pour son usage au commencement de son épis"
     }
    ]
   },
@@ -285,7 +290,7 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "Jerome and Augustine both name Cyprian as author of the work to Quirinus, and each cites a heading from its third book. Augustine says Pelagius claimed to imitate it; Jerome says so of his opponent.",
+   "statement": "Augustine, and Atticus in Jerome's dialogue, name Cyprian as author of the work to Quirinus and cite a heading from its third book. Each says an opponent claimed to imitate it; Augustine's is Pelagius.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -298,6 +303,11 @@
      "file": "npnf105_augustine-anti-pelagian-writings.xml",
      "line": 18089,
      "words": "in his treatise addressed to Quirinus"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 43305,
+     "words": "My dear Atticus, your speech is really a clever"
     },
     {
      "file": "npnf206_jerome-principal-works.xml",

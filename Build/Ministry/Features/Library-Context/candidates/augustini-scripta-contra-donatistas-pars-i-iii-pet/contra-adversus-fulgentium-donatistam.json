@@ -254,14 +254,23 @@
      "words": "P. Monceaux, Un ouvrage de Donatiute"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c16",
    "field": "place",
-   "looked_in": "the appendix preface, lines 60842-60905, and the work itself, lines 78985-80227"
+   "statement": "The Louvain editors, printed in Migne, judged the unknown author an African from his rhyming style.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "augustine_scripta-contra-donatistas-opera-omnia-t9-lat_migne-pl43.txt",
+     "line": 50325,
+     "words": "Afrum fuisse"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -300,7 +309,7 @@
     "C9.S5",
     "C6.S4"
    ],
-   "establishes": "The Donatist claims the true church is persecuted; the reply says punishing the wicked is no sin, and suffering counts only when it is for righteousness.",
+   "establishes": "The Donatist claims the true church is persecuted; the reply says persecuting the wicked is no sin, and suffering counts only when it is for righteousness.",
    "limit": "A defence of coercion by an unknown author; the label Augustine is not proof he wrote it."
   },
   {

@@ -10,7 +10,7 @@
   22278,
   24524
  ],
- "in_brief": "Three Syriac homilies that the editor presents as Ephraim's: a long teaching on Christ's birth and victory over Death, moral counsel to a hearer, and a dramatic retelling of the sinful woman forgiven in Simon's house.",
+ "in_brief": "Three Syriac homilies that the editor presents as Ephraim's: a long teaching on Christ's birth and victory over Death, which also dwells on Simon the Pharisee, Saul and Simeon; moral counsel to a hearer; and a dramatic retelling of the sinful woman forgiven in Simon's house.",
  "claims": [
   {
    "id": "c1",
@@ -62,7 +62,7 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "The editor describes Ephraim's homilies as usually metrical, in lines of even length, and calls On Our Lord doctrinal and the sinful woman expository.",
+   "statement": "The editor calls On Our Lord doctrinal and the sinful woman expository. He says Ephraim's homilies in general are usually metrical, in lines of even length, which does not settle the form of these three.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -139,7 +139,7 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "A. E. Johnston translated these from Lamy's text of 1889. The editor, John Gwynn, says he made few changes but revised them throughout.",
+   "statement": "A. E. Johnston translated these from the first volume of Lamy's edition. The editor, John Gwynn, dates that volume 1889 in his preface, but gives 1882–1889 for the first two volumes together.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -148,8 +148,12 @@
      "words": "of Ephraim, which follow"
     },
     {
-     "line": 10503,
-     "words": "The versions of the Homilies and of the"
+     "line": 10498,
+     "words": "text (as above, Tom. I., 1889)"
+    },
+    {
+     "line": 12856,
+     "words": "Tom. II., cc. 427–504), 1882–1889"
     }
    ]
   },
@@ -232,6 +236,67 @@
      "words": "thy sins are forgiven thee"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Gwynn says the homilies' versions, all by the same translator, needed few and trivial changes, but that he revised them throughout.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10503,
+     "words": "The versions of the Homilies and of the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "On Our Lord also dwells at length on Simon the Pharisee and the sinful woman, on Christ's words to Saul the persecutor, and on Simeon presenting the child.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22664,
+     "words": "Now the Pharisee made great preparations"
+    },
+    {
+     "line": 22945,
+     "words": "Saul, Saul, why persecutest thou"
+    },
+    {
+     "line": 23375,
+     "words": "Our Lord then saw that Simon the Pharisee did"
+    },
+    {
+     "line": 23645,
+     "words": "Now Simeon the priest"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "Gwynn names manuscript 14654 for a fragment of these homilies. Wright's 1872 catalogue lists, in that manuscript, a discourse on Simon the Pharisee and the sinful woman among Ephraim's prose writings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "wright_catalogue-of-syriac-manuscripts-in-the-british-museum-pt3-eng-syr_london1872.txt",
+     "line": 7558,
+     "words": "Selections  from  the  prose  writings  of"
+    },
+    {
+     "file": "wright_catalogue-of-syriac-manuscripts-in-the-british-museum-pt3-eng-syr_london1872.txt",
+     "line": 7630,
+     "words": "[Add.  14,654.]"
+    },
+    {
+     "line": 12857,
+     "words": "and a fragment from"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -282,11 +347,11 @@
     "C7.S3"
    ],
    "establishes": "Anger at a neighbour is anger at God, and prayer offered while angry profits nothing; rage must be left before praying.",
-   "limit": "Moral counsel to a hearer; it is one teacher's advice."
+   "limit": "Moral counsel to a hearer; it is one teacher's advice. He allows anger at the wicked; what he condemns is anger at a neighbour or brother."
   },
   {
    "id": "p3",
-   "label": "Lending, the sick, the dead and private prayer",
+   "label": "Spells, surety, the sick, the dead and private prayer",
    "ref": "On Admonition and Repentance, sections 13-14",
    "lines": [
     24063,
@@ -302,7 +367,7 @@
     "C13.S6",
     "C7.S3"
    ],
-   "establishes": "He warns against spells and divinations, asks care for the sick and repentant, offerings and prayer for the dead's rest, and prayer for enemies.",
+   "establishes": "He warns against spells and divinations and against standing surety for a loan, asks care for the sick and repentant, offerings and prayer for the dead's rest, and prayer for enemies.",
    "limit": "A brief list of duties; it does not explain what the offerings were or how prayer helps the dead."
   },
   {

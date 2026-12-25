@@ -111,13 +111,28 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The Ante-Nicene edition's note gives an approximate date: written, say, circa A.D. 208.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "The date is disputed. The Ante-Nicene edition's note says circa A.D. 208; Monceaux (1901) argues for 213; Harnack (1904) prefers 211 or 212 and calls 208 unlikely.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 10987,
      "words": "[Written, say, circa a.d. 208.]"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 16635,
+     "words": "211  oder  212.    De  fuga."
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 15737,
+     "words": "Auch  208  ist  unwahrscheinlich"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 17001,
+     "words": "Donc le traité en question a été composé dans"
     }
    ]
   },

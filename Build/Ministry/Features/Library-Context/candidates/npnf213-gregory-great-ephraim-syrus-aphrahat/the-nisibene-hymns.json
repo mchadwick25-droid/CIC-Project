@@ -10,7 +10,7 @@
   13699,
   17504
  ],
- "in_brief": "Syriac hymns that the editor gives to Ephraim: first on Nisibis under siege and its bishops, then contests in which Death and Satan speak. This edition prints 46 of an original 77, and the editor dates the Nisibis hymns from 350 to about 363.",
+ "in_brief": "Syriac hymns that the editor gives to Ephraim: first on Nisibis under siege and its bishops, then contests in which Death and Satan speak. The editor counts 46 of an original 77 here, one of them lost, and dates the Nisibis hymns from 350 to about 363.",
  "claims": [
   {
    "id": "c1",
@@ -165,7 +165,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "This volume prints 46 of an original 77 hymns, from Bickell's 1866 text. The preface credits the first twenty-one to J. T. S. Stopford; the title page names him for all. The editor revised them.",
+   "statement": "The editor counts 46 of an original 77 hymns here, including lost hymn VIII, from Bickell's 1866 text. The preface credits I-XXI to J. T. S. Stopford; the title page names him for all.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -178,8 +178,8 @@
      "words": "The translation of these is the work of the Rev. Joseph T."
     },
     {
-     "line": 10482,
-     "words": "I have carefully revised and in parts rewritten"
+     "line": 14450,
+     "words": "[Hymn VIII. is wanting, as also the earlier"
     },
     {
      "line": 13705,
@@ -235,6 +235,19 @@
     {
      "line": 17427,
      "words": "the heralds of their doings"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The editor says he revised the translations of the hymns in this volume and rewrote parts of them, chiefly to bring three translators' work closer to one style.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10482,
+     "words": "I have carefully revised and in parts rewritten"
     }
    ]
   }

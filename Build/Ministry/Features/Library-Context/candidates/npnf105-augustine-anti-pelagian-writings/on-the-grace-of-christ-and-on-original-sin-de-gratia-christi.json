@@ -197,21 +197,22 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "The 1887 introduction says Pinianus and Melania, husband and wife, had been Augustine's friends in Africa before moving to Palestine. The older Edinburgh preface says the addressees were not personally known to him.",
-   "basis": "editor",
-   "confidence": "Contested",
+   "statement": "The Edinburgh preface says the addressees were not personally known to Augustine. But in his Letter 126 Pinianus swears an oath in his presence, and the 1887 introduction calls Pinianus and Melania his friends.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 1340,
-     "words": "Pinianus and Melania, the daughter of Albina, were husband and wife"
+     "line": 2126,
+     "words": "who were not personally known to the author"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 44632,
+     "words": "our holy son Pinianus took his oath in my presence"
     },
     {
      "line": 1341,
      "words": "in the enjoyment of the friendship and instruction of Augustin"
-    },
-    {
-     "line": 2126,
-     "words": "who were not personally known to the author"
     }
    ]
   },
@@ -290,7 +291,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Augustine describes Pope Zosimus as treating Coelestius gently before the sentence was carried out. The Edinburgh preface says Zosimus had at first shown Pelagius and Coelestius some favour.",
+   "statement": "Augustine describes Pope Zosimus as treating Coelestius gently before the sentence was carried out. The 1887 introduction says Zosimus had first declared both Pelagius and Coelestius orthodox and rebuked the Africans.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -299,8 +300,8 @@
      "words": "Thus the man was treated with gentle remedies"
     },
     {
-     "line": 2117,
-     "words": "who had at first shown some favour to them"
+     "line": 924,
+     "words": "to be orthodox, and severely rebuked the"
     }
    ]
   }
@@ -394,7 +395,7 @@
     "line": 11548,
     "words": "Let what follows be recited"
    },
-   "speaker": "The record of the Carthage hearing, as Augustine copies it",
+   "speaker": "Augustine (ch. 2), then the record of the Carthage hearing as he copies it (ch. 3)",
    "questions": [
     "C4.S2",
     "C6.S5"

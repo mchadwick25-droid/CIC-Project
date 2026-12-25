@@ -10,7 +10,7 @@
   10467,
   13200
  ],
- "in_brief": "Short church rules from a synod at Laodicea in Phrygia, on clergy, worship, baptism, Lent and dealings with heretics and Jews. Its date is debated between 343 and 381. The closing list of Bible books is of doubtful genuineness.",
+ "in_brief": "Short church rules from a synod at Laodicea in Phrygia, on clergy, worship, baptism, Lent and dealings with heretics and Jews. Its date is debated between 343 and 381. Older scholars dispute whether the closing list of Bible books is genuine.",
  "claims": [
   {
    "id": "c1",
@@ -133,13 +133,18 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "The printed canons are English. The editor's notes cite the Greek wording behind them, for example the word translated as multitude in Canon XIII.",
-   "basis": "editor",
+   "statement": "The printed canons are English. Hefele says they were composed in Greek and survive in it. Notes here cite the Greek, as Van Espen does for 'multitude' in Canon XIII.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 11042,
      "words": "The word in the Greek to which"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 18276,
+     "words": "The sixty canons of the Synod of Laodicea were composed"
     }
    ]
   },
@@ -159,8 +164,16 @@
      "words": "Balsamon also compares Apostolic Canon"
     },
     {
-     "line": 10634,
-     "words": "This rule is laid down in the Second Nicene canon"
+     "line": 10569,
+     "words": "little but follow Van Espen"
+    },
+    {
+     "line": 10676,
+     "words": "Zonaras also agrees that election is here intended"
+    },
+    {
+     "line": 10677,
+     "words": "Aristenus dissents and makes the reference"
     }
    ]
   },
@@ -201,7 +214,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "Canon LX, listing the biblical books, is marked of most questionable genuineness. Spittler and others reject it, while Ffoulkes defends it. The note judges his defence can hardly be accepted.",
+   "statement": "Canon LX, listing the biblical books, is marked of most questionable genuineness. Spittler rejects it; Ffoulkes defends it, though this volume's note doubts his case. Hefele, in his own history, finds Spittler's arguments insufficient.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -216,6 +229,11 @@
     {
      "line": 13192,
      "words": "at length attempts to refute all objections"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 19962,
+     "words": "opinion sufficient to outweigh the many manuscripts"
     }
    ]
   },
@@ -239,7 +257,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The editor notes that Canon VII contradicts the council held at Carthage under Cyprian, yet the Council in Trullo accepted both. He infers that such canons were received as a block, not in every detail.",
+   "statement": "The editor notes that Canon VII contradicts the council held at Carthage in Cyprian's time, yet the Council in Trullo accepted both. He infers such canons were received as a block, not in every detail.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -257,7 +275,7 @@
  "gaps": [
   {
    "field": "occasion",
-   "looked_in": "historical introduction and preface, lines 10487-10549"
+   "looked_in": "historical introduction and preface, lines 10487-10549; Hefele's History of the Councils, vol. 2, lines 18079-18283"
   }
  ],
  "passages": [
@@ -307,19 +325,19 @@
    "ref": "Canon XIX",
    "lines": [
     11378,
-    11398
+    11412
    ],
    "anchor": {
     "line": 11380,
     "words": "After the sermons of the"
    },
-   "speaker": "The synod's canon",
+   "speaker": "The synod's canon, with an epitome and a note on the commentators",
    "questions": [
     "C7.S4",
     "C7.S2"
    ],
    "establishes": "Sermons, then prayers for catechumens and penitents, who leave, then the faithful's prayers, peace and offering; only the priesthood communicates at the altar.",
-   "limit": "A rule for the order of service under this synod's authority. It does not show that every church worshipped this way."
+   "limit": "This synod's rule; it does not show that every church worshipped this way. Van Espen and Hefele disagree on whether the penitents said their own prayer or were prayed over."
   },
   {
    "id": "p4",
@@ -419,7 +437,7 @@
     "C7.S4"
    ],
    "establishes": "Privately composed psalms and uncanonical books are barred from reading in church; Canon LX lists Old and New Testament books, without Revelation.",
-   "limit": "Canon LX is of doubtful genuineness, so its list should not be quoted as the synod's without saying so."
+   "limit": "This volume's editor doubts Canon LX is genuine and Hefele defends it, so its list should not be quoted as the synod's without saying so."
   }
  ]
 }

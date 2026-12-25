@@ -37,9 +37,9 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Schodde judges the three parts different in origin and date. He holds the first authentic enough, if not verbatim from Pachomius' pen.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "Schodde judges the parts different in origin and date, and holds the first authentic enough. Ladeuze (1898) derives it from Palladius and denies that the angel's rule is the first form of Pachomius' rule.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 162,
@@ -48,14 +48,24 @@
     {
      "line": 162,
      "words": "if not verbatim from his pen, are yet authentic enough"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14439,
+     "words": "sur l'œuvre de Pallade"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14634,
+     "words": "ne représente pas la forme primitive de la"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "Schodde says the first part's form reaches up almost to Pachomius' days. He thinks Dillmann probably right that the third is later; Mangold, he reports, finds an ancient character in it.",
-   "basis": "editor",
+   "statement": "Schodde says the first part's form reaches almost to Pachomius' days and thinks the third probably later. He reports Mangold finding it ancient; Basset, quoted by Ladeuze (1898), calls it the latest, composed in Ethiopia.",
+   "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
@@ -73,6 +83,11 @@
     {
      "line": 162,
      "words": "Dillmann's opinion concerning its age is probably correct"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14750,
+     "words": "plus récente (2), et même qu'elle a été composée en Ethiopie"
     }
    ]
   },
@@ -247,17 +262,27 @@
   {
    "id": "c13",
    "field": "dependency",
-   "statement": "Relying on Mangold's statements, not on the Latin itself, Schodde concludes that the long Latin rules are enlarged forms of the shorter list found in Palladius and Sozomen.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "Schodde, relying on Mangold, thinks the long Latin rules enlarge the shorter list in Palladius and Sozomen. Ladeuze (1898) denies that list was the first form and calls Jerome's Latin the fullest, most faithful recension.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 146,
-     "words": "The translator has not been able to consult these rules"
+     "words": "from the statements of Prof. Mangold"
     },
     {
      "line": 146,
      "words": "they are evidently enlarged forms of the shorter list"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14634,
+     "words": "ne représente pas la forme primitive de la"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14970,
+     "words": "la recension la plus complète et la"
     }
    ]
   },

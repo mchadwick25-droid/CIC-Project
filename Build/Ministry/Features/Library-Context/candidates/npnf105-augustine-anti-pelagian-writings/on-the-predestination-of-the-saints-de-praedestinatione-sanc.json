@@ -32,9 +32,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The printed heading dates the first book to 428 or 429, and Warfield says the two books were written in those years.",
+   "statement": "The heading and Warfield give 428 or 429. The editor of the Confessions volume lists this book under 428 but has Augustine answering the letters in 429; Cassian's editor dates the letters 429.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 20795,
@@ -43,6 +43,21 @@
     {
      "line": 1707,
      "words": "These books were written in 428–429"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2485,
+     "words": "On the Predestination of the Saints</i> (428)"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 3312,
+     "words": "Answers the Epistles of"
+    },
+    {
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+     "line": 15726,
+     "words": "This fixes the date of the correspondence as 429"
     }
    ]
   },
@@ -126,7 +141,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "This is Augustine's side. The other position reaches us through what Prosper and Hilary wrote to him, as he restates and answers it.",
+   "statement": "This is Augustine's side. In this work the other position appears only through what Prosper and Hilary wrote to him, as he restates and answers it.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -240,10 +255,14 @@
   {
    "id": "c14",
    "field": "edition",
-   "statement": "The English is by Robert Wallis, revised for the 1887 American volume with Benjamin Warfield, as the asterisk and note in the contents show.",
+   "statement": "The contents mark this treatise as translated by Dr. Wallis. The title page says Benjamin Warfield revised the translation, and the American preface is dated 1887.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 662,
+     "words": "on the predestination of the saints"
+    },
     {
      "line": 670,
      "words": "were translated by Dr. Wallis"
@@ -251,6 +270,14 @@
     {
      "line": 514,
      "words": "THE TRANSLATION REVISED"
+    },
+    {
+     "line": 516,
+     "words": "BENJAMIN B. WARFIELD"
+    },
+    {
+     "line": 702,
+     "words": "New York, September, 1887"
     }
    ]
   }
@@ -333,7 +360,7 @@
     "C4.S6",
     "C11.S5"
    ],
-   "establishes": "Augustine quotes his earlier answer: Christ was preached where he foreknew some would believe, and other nations may have had believers before. He now adds that worthiness comes from divine grace or predestination.",
+   "establishes": "Augustine quotes his earlier answer: those never told of the faith were foreknown as unbelieving, though other nations before Christ may have had believers. He now adds that worthiness comes from divine grace or predestination.",
    "limit": "The quoted answer was written earlier and, as he says, left the question of grace aside. Read it with his gloss."
   },
   {

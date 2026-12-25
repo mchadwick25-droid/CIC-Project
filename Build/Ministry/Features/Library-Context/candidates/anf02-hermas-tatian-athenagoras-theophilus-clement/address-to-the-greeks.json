@@ -118,23 +118,34 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The older notice infers that Tatian flourished about the mid-second century. An 1890 note dates the speech about 152; Goodspeed, in 1914, gives 152 to 155.",
-   "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "statement": "The date is disputed. An 1890 note, following Harnack, gives about 152 to 153; Goodspeed (1914) 152 to 155. Otto (1851) says shortly after Justin's death. A 1903 review reports Puech's case for about 170.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 5636,
-     "words": "that he flourished about the middle of the second"
-    },
-    {
-     "line": 26215,
-     "words": "already in middle life at the time when he wrote it",
+     "line": 26494,
+     "words": "We may follow Harnack (p. 196) in fixing upon 152 to 153 as",
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     },
     {
      "line": 13364,
      "words": "Bald darnach (152",
      "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    },
+    {
+     "line": 1374,
+     "words": "Tatianus in exordio Orationis suae, paullo post",
+     "file": "tatian_oratio-ad-graecos-grc-lat_otto1851.txt"
+    },
+    {
+     "line": 1375,
+     "words": "Iustini Martyris mortem in urbe Roma compositae",
+     "file": "tatian_oratio-ad-graecos-grc-lat_otto1851.txt"
+    },
+    {
+     "line": 21092,
+     "words": "Tatien ; elle daterait environ de 170, peu",
+     "file": "psellos_accusation-de-michel-cerulaire-pt1-in-revue-des-etudes-grecques-16-grc-fra_brehier1903.txt"
     }
    ]
   },

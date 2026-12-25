@@ -11,7 +11,7 @@
   32147,
   37489
  ],
- "in_brief": "The collected church law of Roman Africa, confirmed at Carthage in 419 under Aurelius. It covers clergy, scripture, the Donatists, grace and appeals to Rome. Percival translated it from a damaged Latin text.",
+ "in_brief": "The collected church law of Roman Africa, most of it confirmed again at Carthage in 419 under Aurelius, with some new canons. It covers clergy, scripture, the Donatists, grace and appeals to Rome. Percival translated it from a damaged Latin text.",
  "claims": [
   {
    "id": "c1",
@@ -46,7 +46,7 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "It is a collection of church law: canons of earlier African councils, read and confirmed again in 419, together with minutes, speeches and letters.",
+   "statement": "It is a collection of church law: canons of earlier African councils, most of them confirmed again in 419, with some new canons, minutes, speeches and letters.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -57,13 +57,17 @@
     {
      "line": 32240,
      "words": "again confirmed by the authority of the synod"
+    },
+    {
+     "line": 37021,
+     "words": "were original, viz. numbers 128, 129, 130, 131, 132 and"
     }
    ]
   },
   {
    "id": "c4",
    "field": "dependency",
-   "statement": "The editor, following Hefele, assigns the canons to earlier councils, mostly at Carthage, with Hippo and Milevis, from 345-348 onward.",
+   "statement": "The editor, following Hefele, assigns most of the canons to earlier councils, mostly at Carthage, with Hippo and Milevis, from 345-348 onward; canons 128-133 he calls original to 419.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -74,6 +78,10 @@
     {
      "line": 32276,
      "words": "Carthage (under Gratus)"
+    },
+    {
+     "line": 37021,
+     "words": "were original, viz. numbers 128, 129, 130, 131, 132 and"
     }
    ]
   },
@@ -97,13 +105,21 @@
   {
    "id": "c6",
    "field": "caution",
-   "statement": "The canon quoted to the council as Nicene on bishops' appeals is, the edition notes, Canon V of Sardica.",
+   "statement": "The canon quoted to the council as Nicene on bishops' appeals is, the edition notes, Canon V of Sardica (VII in the Latin numbering, used at Canon CXXXIV).",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 32410,
      "words": "Here follows verbatim Canon v. of"
+    },
+    {
+     "line": 37216,
+     "words": "Here follows Canon vii."
+    },
+    {
+     "line": 5651,
+     "words": "it was the fifth canon of the Council of Sardica (the seventh"
     }
    ]
   },
@@ -229,7 +245,7 @@
   {
    "id": "c14",
    "field": "relationship",
-   "statement": "The closing letter to Celestine calls Boniface his predecessor and reports a later case against the presbyter Apiarius, so it follows the 419 sessions.",
+   "statement": "The closing letter to Celestine calls Boniface his predecessor, says the eastern copies had earlier been sent to him, and reports a further case against the presbyter Apiarius.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -377,7 +393,7 @@
    "ref": "Canons LVIII-LXI",
    "lines": [
     34658,
-    34760
+    34773
    ],
    "anchor": {
     "line": 34716,
@@ -390,7 +406,7 @@
     "C12.S1"
    ],
    "establishes": "The bishops ask the Emperors to remove remaining idols and out-of-the-way temples, ban pagan feasts, and move theatrical shows off Sundays and holy days.",
-   "limit": "Requests to the state by one side. Their account of pagan feasts is hostile, and the passage does not show what was granted."
+   "limit": "Requests to the state by one side, hostile to pagan feasts; the passage does not show what was granted. Canon LXI's closing reason, on free will and fear, is in the Latin only."
   },
   {
    "id": "p6",
@@ -430,7 +446,7 @@
     "C3.S7"
    ],
    "establishes": "They condemn denying original sin in infants, and teach that without grace no one can fulfil God's commands and all have sin. A bracketed paragraph denies unbaptized infants happiness and puts them with the devil.",
-   "limit": "African doctrine stated as anathemas, traced by the edition to a council of 418. The bracketed paragraph on unbaptized infants is missing from the Greek and Dionysius."
+   "limit": "African anathemas, traced by the edition to a council of 418. The bracketed paragraph is disputed: in a very ancient codex, not in the Greek or Dionysius; Hefele calls the Ballerini's defence very successful."
   },
   {
    "id": "p8",

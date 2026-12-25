@@ -244,7 +244,7 @@
    "ref": "Book I, chapters 1-3",
    "lines": [
     41800,
-    41990
+    41969
    ],
    "anchor": {
     "line": 41859,
@@ -293,7 +293,8 @@
     "C14.S6"
    ],
    "establishes": "He says circumcellion violence led to old laws being revived and new ones made, and tells of attacks on Catholic bishops, among them Possidius, and of a convert, Restitutus, seized and beaten.",
-   "limit": "Accusations by one side in a live quarrel. They show what Augustine charged, not an independent account."
+   "limit": "Accusations by one side in a live quarrel. They show what Augustine charged, not an independent account.",
+   "read_with": "lines 49161-49317, a second scan of the end of chapter 46 to chapter 48; page 458 is badly garbled at 48883-48920 and clearer there"
   },
   {
    "id": "p4",

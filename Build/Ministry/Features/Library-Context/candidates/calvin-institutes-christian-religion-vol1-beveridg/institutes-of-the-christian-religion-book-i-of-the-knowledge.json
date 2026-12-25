@@ -282,6 +282,31 @@
      "words": "in libros quatuor nunc primum digesta"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Calvin's address to Francis I says he first meant only to teach religion's rudiments, chiefly to his French countrymen; when persecution grew, he made the work also a confession of faith for the king.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4745,
+     "words": "only to furnish a kind of rudiments, by which those who feel"
+    },
+    {
+     "line": 4747,
+     "words": "And I toiled at the task chiefly for the sake of my"
+    },
+    {
+     "line": 4755,
+     "words": "But when I perceived that the fury of certain bad men"
+    },
+    {
+     "line": 4769,
+     "words": "also lay before your Majesty a"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -423,7 +448,7 @@
    "questions": [
     "C14.S1"
    ],
-   "establishes": "Calvin counsels the believer to look to God in adversity, to keep using ordinary means and blame wrongdoers, and to find in providence relief from fear of chance.",
+   "establishes": "Calvin counsels believers to look to God in adversity rather than dwell on an enemy's malice, yet not to excuse human guilt or neglect ordinary means, and to find in providence relief from fear.",
    "limit": "Counsel built on Calvin's doctrine that nothing happens apart from God's appointment. Section 8 also calls all adversity God's curse and a call to repentance, which a sufferer may find harsh.",
    "read_with": "Chapter 16."
   },

@@ -4,7 +4,7 @@
 
 The Library now has a structured context record for 1,992 works. Every one of the 275 traditions whose own writings are in the Library has at least one. There is a tested search that reaches Latin and Greek from an English question, and a reliable starting line for 81,076 sections of 882 texts. Everything is a candidate on one branch. Nothing live, approved or canonical was changed.
 
-**The records are strong finding aids, not finished scholarship.** In the toughest audit, almost 1 record in 4 still held a serious error. Open the text before relying on a record.
+**The records are strong finding aids, not finished scholarship.** In the toughest audit, about 1 record in 5 still held a serious error, and those found were corrected. Open the text before relying on a record.
 
 ## What was made
 
@@ -25,7 +25,7 @@ Complete: the 631 own-voice works in texts the built worlds use, eras 1 to 3, tw
 |---|---|
 | Automatically validated: all 1,992 | A script found every quoted anchor at its line. |
 | Fully checked: all 1,992 | An Opus reader opened every item against the text. Points that reader added were read by another. |
-| Independently audited: 238 | A further Opus reader tried to refute every item. Errors found were corrected. |
+| Independently audited: 518 | A further Opus reader tried to refute every item. Errors found were corrected. |
 | Read by a person: none | |
 
 **Error rates, kept apart**
@@ -37,8 +37,9 @@ Complete: the 631 own-voice works in texts the built worlds use, eras 1 to 3, tw
 | After correction, first audits (174 records) | 12 in 3,885 items | 0.3% |
 | **After correction, tougher audit, era 7** (40 records) | 14 in 866 items; 10 of 40 records | **1.6%** |
 | **After correction, tougher audit, other eras** (24 records) | 6 in 493 items; 5 of 24 records | **1.2%** |
+| **After correction, tougher audit, works the built worlds use** (280 records) | 59 in 5,980 items; 49 of 280 records | **1.0%** |
 
-The tougher auditors were told where errors hide. Use their figures. They miss the 1% bar this run set, on small samples. By far the commonest fault left is a disputed point given as settled when another held text disagrees. Next come a wrong speaker and a damaged scan read as sense. The 1,754 unaudited records should be expected to hold the same.
+The tougher auditors were told where errors hide. Use their figures. They sit at or above the 1% bar this run set. In the largest group, 48 of the 59 serious errors were of one kind. The commonest fault left is a disputed point given as settled when another held text disagrees. Next come a wrong speaker and a damaged scan read as sense. Every error found was sent back and mended. The 1,474 unaudited records should be expected to hold the same.
 
 ## Search
 
@@ -70,12 +71,12 @@ Next step: draw date range, place, genre and source type from the claims already
 
 ## Cost
 
-About 560 million tokens in the record lanes that reported their use (one stopped lane did not), or roughly 280,000 a work with checks. No metered spend. The tougher audit costs about 280,000 more for each record.
+About 560 million tokens in the record lanes that reported their use (one stopped lane did not), or roughly 280,000 a work with checks. No metered spend. The tougher audit costs about 270,000 more for each record.
 
 | Projection | Estimate |
 |---|---|
 | The other 1,178 own-voice works, same method | about 330 million tokens. Mostly eras 7 to 10, so likely higher |
-| Tougher audit of the 1,754 unaudited records | about 490 million tokens |
+| Tougher audit of the 1,474 unaudited records | about 400 million tokens |
 | Vectors for the whole Library | 30 to 75 hours of ordinary computer time |
 
 ## Known faults and what was not done

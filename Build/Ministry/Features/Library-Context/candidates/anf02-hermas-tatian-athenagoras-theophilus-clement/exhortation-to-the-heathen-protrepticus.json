@@ -34,7 +34,7 @@
    "field": "date",
    "statement": "The older notice puts it shortly before the Instructor and Miscellanies, whose first part it dates about 194. Westcott dated it about 190; Harnack, in 1904, between 180 and 190.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 14983,
@@ -235,9 +235,9 @@
   {
    "id": "c13",
    "field": "place",
-   "statement": "The older notice says Clement's three great works could hardly have been written except near the library of Alexandria, because of their many quotations.",
+   "statement": "The older notice says Clement's three great works, full of quotations, could hardly have been written except near Alexandria's library. Harnack, in 1904, thought the last three books of the Miscellanies were written elsewhere.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 15002,
@@ -246,6 +246,11 @@
     {
      "line": 15003,
      "words": "hardly anywhere but in the vicinity of the famous library of"
+    },
+    {
+     "line": 30361,
+     "words": "die  drei  letzten  Bücher  der  Strom",
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt"
     }
    ]
   },
@@ -307,7 +312,7 @@
     "C11.S2"
    ],
    "establishes": "Clement says making likenesses is forbidden, calls pagan gods images of demons, and tells hearers to worship the maker, not sun or heavens.",
-   "limit": "Aimed at pagan cult images and nature worship; it is not by itself a ruling on all later Christian pictures."
+   "limit": "Argued against pagan cult images and nature worship, though Clement says \"we\" are forbidden \"a deceptive art\", and the American editor takes this to cover painters and sculptors. One teacher's view, not a church ruling."
   },
   {
    "id": "p3",
@@ -315,7 +320,7 @@
    "ref": "Ch. VI",
    "lines": [
     17068,
-    17170
+    17171
    ],
    "anchor": {
     "line": 17087,

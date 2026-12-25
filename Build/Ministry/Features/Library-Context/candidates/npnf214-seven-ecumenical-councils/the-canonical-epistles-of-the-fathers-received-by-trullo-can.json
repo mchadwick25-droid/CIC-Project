@@ -45,13 +45,21 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The volume's introduction to Trullo, quoting Fleury, places that council in the year 692.",
+   "statement": "The volume's introduction to Trullo quotes Fleury's date of 692, warns that the date is not so certain, and gives Hefele's conclusion that the council opened between September 691 and September 692.",
    "basis": "other_source",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 26385,
      "words": "that is to say, the year 692"
+    },
+    {
+     "line": 26409,
+     "words": "not so certain as would appear at first sight"
+    },
+    {
+     "line": 26437,
+     "words": "September 1, 691, and before September 1, 692"
     }
    ]
   },
@@ -111,7 +119,7 @@
    "id": "c7",
    "field": "caution",
    "statement": "Many entries are condensed reports; one note says Johnson gave a canon's meaning as Greek commentators understood it instead of translating it.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {

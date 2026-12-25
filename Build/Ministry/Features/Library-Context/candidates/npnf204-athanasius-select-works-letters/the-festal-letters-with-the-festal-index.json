@@ -15,7 +15,20 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The letters are Athanasius's. The Index, a yearly summary, is a different writing; the editor thinks it comes from the letters' original collector, but notes signs that it once belonged to another collection.",
+   "statement": "The letters are given as Athanasius's own; closing notes in the collection name him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64883,
+     "words": "Here endeth the first Festal Letter of holy"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "The Index, a yearly summary, is a different writing from the letters; the editor thinks it comes from their original collector, but notes signs that it once belonged to another collection.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -36,9 +49,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "They run through Athanasius's years as bishop. The editor counts 45 Easters, 329 to 373, as the full number of letters, though many are not preserved.",
+   "statement": "They run through Athanasius's years as bishop. The editor counts 45 as the full number, for the Easters of 329 to 373, many now missing; the Arabic History of the Patriarchs says forty-seven.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 62061,
@@ -51,6 +64,11 @@
     {
      "line": 62080,
      "words": "But we observe that many of the 45 Letters are"
+    },
+    {
+     "file": "severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt",
+     "line": 31204,
+     "words": "forty-seven Festal"
     }
    ]
   },
@@ -188,7 +206,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Letter 39, which lists the books of Scripture, came by another route: its main part survives in Greek through Theodore Balsamon, and its first section in a Coptic Life of Theodore.",
+   "statement": "Letter 39, which lists the books of Scripture, came by another route: its main part survives in Greek through Theodore Balsamon.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -201,10 +219,6 @@
      "words": "remainder of the thirty-ninth Letter has long been"
     },
     {
-     "line": 68724,
-     "words": "section is preserved in the Coptic"
-    },
-    {
      "line": 62058,
      "words": "while Letter 39, preserved by a different writer"
     }
@@ -213,7 +227,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "This is Miss Payne Smith's revision of the Oxford Library of the Fathers translation, in Nicene and Post-Nicene Fathers, series 2, volume 4.",
+   "statement": "This is Miss Payne Smith's revision of the Oxford Library of the Fathers translation, in Nicene and Post-Nicene Fathers, series 2, volume 4, edited by Archibald Robertson.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -228,6 +242,10 @@
     {
      "line": 880,
      "words": "ARchibald Robertson"
+    },
+    {
+     "line": 48,
+     "words": "NPNF2-04. Athanasius: Select Works and Letters"
     }
    ]
   },
@@ -461,8 +479,8 @@
     "C5.S1c",
     "C5.S1d"
    ],
-   "establishes": "He lists the Old and New Testament books as divine. He names others, Esther among them, as outside the Canon but read to newcomers, and rejects apocryphal writings as inventions of heretics.",
-   "limit": "One bishop's list for his churches in 367. He presents it as handed down, and writes because he fears some will read apocryphal books."
+   "establishes": "He lists the Old and New Testament books as divine. He names others, Esther among them, as outside the Canon but appointed to be read by newcomers, and rejects apocryphal writings as inventions of heretics.",
+   "limit": "One bishop's list, from 367, presented as handed down and written for fear some will read apocryphal books. The editor identifies an earlier section, not included here, in a Coptic Life of Theodore."
   }
  ]
 }

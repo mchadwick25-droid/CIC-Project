@@ -28,7 +28,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The 1915 volume dates it 1520; its introducer says Luther wrote it in late May and that it was completed on 26 June.",
+   "statement": "The 1915 volume dates it 1520; its introducer says Luther wrote it in the last two weeks of May, that it went to press that month, and that the book was completed on 26 June.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -143,7 +143,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "Luther says Paul was married, as were all the apostles; the translator notes that this cannot be substantiated.",
+   "statement": "Luther says Peter, Paul and all the apostles were married. The translator's note, set at Paul's name, says this cannot be substantiated, but points to commentaries on Acts 26:10.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -424,7 +424,7 @@
     "C6.S2",
     "C5.S1d"
    ],
-   "establishes": "He will endure the pope's authority if no new articles of faith are imposed and every decree is tested by Scripture.",
+   "establishes": "He will let the pope remain on two conditions: no one imposes new articles of faith or brands Christians as heretics merely for not being under him, and every papal decree is tested by Scripture.",
    "limit": "His stance in mid-1520, under explicit conditions. He calls the pope's power a work of God's wrathful providence, to be borne as if the Turk ruled."
   }
  ]

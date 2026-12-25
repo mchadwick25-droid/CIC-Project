@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The Ante-Nicene edition prints it among Tertullian's works, and its list of his writings, drawn from Neander and Kaye, includes it.",
+   "statement": "The Ante-Nicene edition prints it among Tertullian's works. The lists it takes from Neander and Kaye both include it, under the heading \"Montanist\"; Kaye's heading adds \"certainly\".",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -25,8 +25,18 @@
     },
     {
      "file": "anf03_tertullian.xml",
+     "line": 1075,
+     "words": "II. Montanist. 17–21. Adv. Marc."
+    },
+    {
+     "file": "anf03_tertullian.xml",
      "line": 1082,
      "words": "27. De Ex. Cast."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1108,
+     "words": "II. Montanist (certainly)."
     },
     {
      "file": "anf03_tertullian.xml",
@@ -38,7 +48,7 @@
   {
    "id": "c2",
    "field": "audience",
-   "statement": "It addresses a \"brother\" whose wife has died and who is seriously thinking, the writer says, about \"the end of your lone life\"; the Latin speaks of leaving the single state.",
+   "statement": "It addresses a \"brother\" whose wife has died and who is seriously thinking, the writer says, about \"the end of your lone life\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -49,11 +59,6 @@
     {
      "line": 4917,
      "words": "about the end of your lone life"
-    },
-    {
-     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
-     "line": 67414,
-     "words": "de exitu singularitatis cogitare"
     }
    ]
   },
@@ -239,13 +244,28 @@
   {
    "id": "c14",
    "field": "date",
-   "statement": "The edition's note gives an approximate date: written, possibly, circa A.D. 204.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "The Ante-Nicene note says possibly about 204. Harnack (1904) puts it between 204 and 206/7; Monceaux (1901) puts it in the years 207 to 212.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 4906,
      "words": "[Written, possibly, circa a.d. 204.]"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 16622,
+     "words": "De  exhort.  cast."
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 17249,
+     "words": "La troisième période (207-212)"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 17343,
+     "words": "Exhortation à la Chasteté"
     }
    ]
   },

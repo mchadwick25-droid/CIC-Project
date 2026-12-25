@@ -264,9 +264,9 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The text is uncorrected scan output. The old long s often reads as f, many words are broken or garbled, and quotations need checking against page images.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "Our file's header says the scan is uncorrected and reads the long s as f. Many words are also broken or garbled, so quotations need checking against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 42,
@@ -275,6 +275,10 @@
     {
      "line": 40,
      "words": "word, spelling, or punctuation has been altered"
+    },
+    {
+     "line": 11282,
+     "words": "the refmeElion of our bodyes"
     }
    ]
   },

@@ -150,22 +150,14 @@
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "Percival says the acts do not state that the third letter was read, though his own extract prints its opening as read. Petavius and Pusey say the letter was approved there.",
+   "statement": "Whether Ephesus approved the third letter is disputed. Petavius and Pusey say it did; the 1925 editors of Nestorius's Bazaar call formal approval of its anathemas doubtful. Percival thinks the surviving acts are incomplete.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 15858,
-     "words": "The letter was read which begins thus"
-    },
-    {
      "line": 458,
      "words": "approved. The Council in the account sent by them to the",
      "file": "cyril-alexandria_three-epistles-grc-eng_pusey1872.txt"
-    },
-    {
-     "line": 15897,
-     "words": "it is a fact that the Acts do not recite that this letter of"
     },
     {
      "line": 15931,
@@ -174,6 +166,11 @@
     {
      "line": 15940,
      "words": "letter was received and approved by the Ephesine Council there can be"
+    },
+    {
+     "line": 15277,
+     "words": "formally approved is doubtful, though the Easterns and the Chalcedonian",
+     "file": "nestorius_bazaar-of-heracleides_driver-hodgson1925.txt"
     }
    ]
   },
@@ -272,16 +269,26 @@
      "words": "Likewise the same Archdeacon"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Duchesne dates the letter printed first to the month of Mechir, 26 January to 24 February 430, from the second session of Chalcedon.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 12370,
+     "words": "chir  (26  janvier-24  février)  430.",
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
    "looked_in": "where Cyril wrote the first and last letters: lines 15684-15804 and 19418-19603"
-  },
-  {
-   "field": "date",
-   "looked_in": "a date for the letter printed first: its heading and text, lines 15684-15804"
   }
  ],
  "passages": [

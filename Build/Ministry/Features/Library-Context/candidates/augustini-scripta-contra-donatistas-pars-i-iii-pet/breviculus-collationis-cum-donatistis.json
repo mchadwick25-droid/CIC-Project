@@ -75,7 +75,7 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "Augustine meant it for readers who wished to learn quickly what was done, since the sheer length of the full record tires a reader.",
+   "statement": "Augustine meant it for any reader who wanted to know without toil what was done, or to look up a place in the full record, whose great length tires a reader.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -148,10 +148,14 @@
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "The editor's note says the record of the third day's hearing is lost for chapters 382 to 587, so for that stretch this digest cannot be checked against it.",
+   "statement": "The editor's note at Day 3, chapter 16 says the record of the conference survives only to that point; chapters 382 to 587 of the third hearing are lost.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 64292,
+     "words": "usgue ad hunc locum extant Gesta"
+    },
     {
      "line": 64293,
      "words": "interciderunt tertiae cognilionis capila 382"
@@ -174,7 +178,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The held file is uncorrected scan text with notes mixed in, and some pages appear twice, including the title and opening. Check wording against the page.",
+   "statement": "The held file is uncorrected scan text with notes mixed in. Pages repeat out of order: the opening, a block inside Day 3 (from about line 64786), and the last pages (from about line 66077).",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -189,16 +193,29 @@
     {
      "line": 63019,
      "words": "BREVICVLVS COLLATIONIS CVM DONATISTIS"
+    },
+    {
+     "line": 64833,
+     "words": "collationis III 9, 16—18"
+    },
+    {
+     "line": 66080,
+     "words": "VIII. Breuiculu"
     }
    ]
   },
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The NPNF editor warns that the digest is disconnected without the official record and gives a more one-sided idea of the conference than that record does.",
+   "statement": "Hartranft, in his introductory essay in the NPNF volume, warns that the digest is disconnected without the official record and gives a more one-sided idea of the conference than that record does.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+     "line": 10018,
+     "words": "By Rev. Chester D. Hartranft, D.D."
+    },
     {
      "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
      "line": 10468,
@@ -221,6 +238,25 @@
     {
      "line": 60623,
      "words": "Anno 411 mense hmio iussu Honorii"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Migne's edition of the conference record prints short numbered headings for the third hearing that run on past chapter 382, into the part whose full text is lost.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "pl11-zeno-optatus-collatio-carthaginiensis_migne.txt",
+     "line": 115657,
+     "words": "Caiholicorum prosecutio"
+    },
+    {
+     "file": "pl11-zeno-optatus-collatio-carthaginiensis_migne.txt",
+     "line": 116254,
+     "words": "Inierloculio , imperiale rescriplum"
     }
    ]
   }

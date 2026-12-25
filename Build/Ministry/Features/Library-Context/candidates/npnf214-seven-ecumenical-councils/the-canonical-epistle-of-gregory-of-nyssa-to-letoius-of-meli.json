@@ -203,14 +203,19 @@
   {
    "id": "c12",
    "field": "perspective",
-   "statement": "In the Greek letter, since earlier fathers passed over greed, Gregory thinks it enough to treat it through public teaching.",
-   "basis": "text",
+   "statement": "In the Greek letter Gregory says the Fathers passed over greed, so he thinks it enough to treat it through public teaching. The Pedalion notes that Gregory Thaumaturgus had already penalised the greedy.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "file": "gregory-nyssa_opera-omnia-pg45-grc-lat_migne1858.txt",
      "line": 16232,
      "words": "ἀρκεῖν ἡγούμεθα τῷ δημοτίῳ τῆς διδασχαλίας λόγῳ"
+    },
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 49318,
+     "words": "Κανόνι ὅτι ἀφῆκαν ἀθεράπευτον"
     }
    ]
   },
@@ -308,8 +313,8 @@
     "C10.S5",
     "C7.S5"
    ],
-   "establishes": "Usury and oppression are forbidden by Scripture though earlier fathers set no penance for them; a confessing pilferer must amend and give to the poor; robbing corpses carries the penance for fornication.",
-   "limit": "Gregory's view, briefly reported; the Greek letter leaves such greed to public teaching rather than a set penance."
+   "establishes": "Gregory says Scripture forbids usury and oppression, though the Fathers gave penance only for robbery, grave-digging and sacrilege; a confessing pilferer must amend and give to the poor; robbing corpses carries the penance for fornication.",
+   "limit": "Gregory's view, briefly reported; his Greek leaves greed to teaching. Other held texts disagree about the Fathers: Nicaea's canon 17 deposes clergy who take usury; Gregory Thaumaturgus calls the grasping excommunicate."
   }
  ]
 }

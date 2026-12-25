@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "date",
-   "statement": "The volume's heading dates the council to about 315. It adds that Hefele thinks it somewhat later, but before 325.",
+   "statement": "The volume's heading dates the council to about 315 and says Hefele thinks it somewhat later, but before 325. Elsewhere the volume quotes Hefele giving 314.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 7736,
      "words": "(Hefele thinks somewhat later, but"
+    },
+    {
+     "line": 4044,
+     "words": "in the year 314"
     }
    ]
   },
@@ -49,7 +53,7 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "The canons go out in the name of the assembled fathers. The prefixed note names Basil, bishop of Amasea and martyr, as one of them.",
+   "statement": "The heading, taken from the Paris edition of Zonaras, credits the canons to the fathers who assembled at Neocaesarea. The prefixed note names Basil, bishop of Amasea and martyr, as one of them.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -60,6 +64,10 @@
     {
      "line": 7760,
      "words": "The Canons of the Holy and Blessed Fathers Who Assembled at Neocæsarea"
+    },
+    {
+     "line": 7764,
+     "words": "This is the title in the Paris edition of Zonaras"
     }
    ]
   },
@@ -108,13 +116,13 @@
   {
    "id": "c6",
    "field": "language",
-   "statement": "The editor's apparatus treats Greek as the council's own wording, and sets it beside Latin versions such as Isidore's and that of Dionysius Exiguus.",
+   "statement": "The notes check Latin wording against a Greek text. On Canon I, words that Gratian took from Isidore are said to be missing from the Greek and from Dionysius Exiguus's version.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 8266,
-     "words": "The Greek of the council is"
+     "line": 7797,
+     "words": "which do not occur in the Greek"
     },
     {
      "line": 7798,
@@ -294,7 +302,7 @@
     "C8.S4"
    ],
    "establishes": "Presbyters may not attend second-wedding feasts. A proven adulteress's husband cannot enter ministry; an ordained one must dismiss her or lose his ministry. Presbyters who confess pre-ordination sexual sin may not offer the oblation.",
-   "limit": "Canon IX is obscure by the editor's own account. These are rules, not evidence of how often they were applied."
+   "limit": "A note on Canon IX, printed under Van Espen's name but possibly the editor's, finds the logic of its clauses hard to follow. These are rules, not evidence of how often they were applied."
   },
   {
    "id": "p4",

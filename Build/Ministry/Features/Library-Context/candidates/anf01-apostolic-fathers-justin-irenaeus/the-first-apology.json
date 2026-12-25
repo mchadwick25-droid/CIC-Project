@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "An address and petition: a defence of Christians that answers accusations, argues from prophecy and describes their rites, with documents appended.",
+   "statement": "An address and petition: a defence of Christians that answers accusations, argues from prophecy and describes their rites, with a copy of Hadrian's letter appended.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -279,7 +279,7 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "Justin reports a statue at Rome to Simon as a god. An ANF note says many think he misread a dedication to a Sabine deity; the note doubts this.",
+   "statement": "Justin reports a statue at Rome to Simon as a god. McGiffert thinks it highly probable he misread a dedication to a Sabine deity, and calls this the accepted view; an ANF note disputes it.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -294,6 +294,11 @@
     {
      "line": 14928,
      "words": "above. This has always seemed to us very slight evidence"
+    },
+    {
+     "line": 11480,
+     "words": "highly probable that Justin mistook this statue for a statue of Simon",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     }
    ]
   },

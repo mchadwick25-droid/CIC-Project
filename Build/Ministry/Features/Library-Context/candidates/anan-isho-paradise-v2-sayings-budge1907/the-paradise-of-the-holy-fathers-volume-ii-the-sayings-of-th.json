@@ -16,7 +16,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "E. A. Wallis Budge, the 1907 translator, says he worked from the Syriac version owed to Anan-Isho, a monk of northern Mesopotamia. He dates that version probably early in the seventh century.",
+   "statement": "E. A. Wallis Budge, the 1907 translator, says he worked from the Syriac version owed to Anan-Isho, a monk of northern Mesopotamia.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -29,11 +29,6 @@
      "file": "palladius_paradise-v1-syriac_budge1907.txt",
      "line": 105,
      "words": "a monk who flourished in Northern Mesopotamia"
-    },
-    {
-     "file": "palladius_paradise-v1-syriac_budge1907.txt",
-     "line": 45,
-     "words": "probably early in the seventh century"
     }
    ]
   },
@@ -119,9 +114,9 @@
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "Thomas of Marga says Anan-Isho arranged the book on an order from the Patriarch Mar George, after asking the prayers of the Catholicus and the old men of his community.",
+   "statement": "Thomas of Marga says the Patriarch Mar George ordered the book. Budge's 1893 note dates George's patriarchate 661 to 680; his 1907 preface puts the version probably early in the seventh century.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "palladius_paradise-v1-syriac_budge1907.txt",
@@ -130,8 +125,18 @@
     },
     {
      "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
-     "line": 8281,
-     "words": "And having asked for the prayers of"
+     "line": 7858,
+     "words": "the Nestorians; he succeeded his friend"
+    },
+    {
+     "file": "thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+     "line": 7859,
+     "words": "and sat until 680"
+    },
+    {
+     "file": "palladius_paradise-v1-syriac_budge1907.txt",
+     "line": 45,
+     "words": "probably early in the seventh century"
     }
    ]
   },
@@ -346,7 +351,7 @@
   },
   {
    "field": "date",
-   "looked_in": "an exact year for Anan-Isho's compilation: volume I introduction, lines 105-121; Thomas of Marga Book II, ch. 15, around lines 8255-8400"
+   "looked_in": "an exact year for Anan-Isho's compilation: volume I preface and introduction, lines 43-51 and 105-121; Thomas of Marga Book II, ch. 12, lines 7842-7860, and ch. 15, around lines 8255-8400"
   }
  ],
  "passages": [

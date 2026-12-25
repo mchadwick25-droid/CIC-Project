@@ -86,6 +86,20 @@
    ]
   },
   {
+   "id": "c16",
+   "field": "date",
+   "statement": "Monceaux, writing in 1901, dates the work to 209, taking the three emperors as Severus and his two sons and Geta as made Augustus only that year.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 16718,
+     "words": "en 209, paraît l'opuscule sur le Manteau"
+    }
+   ]
+  },
+  {
    "id": "c4",
    "field": "date",
    "statement": "The text itself speaks of the triple power of the existing empire and of God favouring so many Augusti, or emperors, united.",
@@ -158,7 +172,7 @@
    "field": "caution",
    "statement": "The translator says he kept all the author's extravagances, believing them intentional here. The work's playful exaggeration therefore needs care when it is used as evidence.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 1245,
@@ -233,7 +247,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "A note by Salmasius, printed in Oehler's 1853 edition, argues that the mantle was then the dress of presbyters only, not of all who professed Christianity.",
+   "statement": "A note by Salmasius in Oehler's 1853 edition, badly garbled in the held scan, argues that the mantle was then the dress of presbyters only, not of all who professed Christianity.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -281,7 +295,7 @@
  "gaps": [
   {
    "field": "date",
-   "looked_in": "a settled date: the work and its notes, lines 631-1461, and the introduction in anf03_tertullian.xml, lines 880-940"
+   "looked_in": "a settled date: the work and its notes, lines 631-1461; the introduction in anf03_tertullian.xml, lines 880-940; and Monceaux, monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt, lines 16718-16722"
   }
  ],
  "passages": [
@@ -325,7 +339,7 @@
   },
   {
    "id": "p3",
-   "label": "The mantle speaks: a life withdrawn from public business",
+   "label": "The mantle's ease, then the mantle speaks: a life withdrawn from public business",
    "ref": "ch. 5",
    "lines": [
     1212,
@@ -335,12 +349,12 @@
     "line": 1282,
     "words": "owe no duty to the forum"
    },
-   "speaker": "The mantle, personified by Tertullian",
+   "speaker": "Tertullian, answering an objector (to line 1281); then the mantle, personified by him (from line 1282)",
    "questions": [
     "C12.S2"
    ],
    "establishes": "The ease of wearing the mantle compared with the gown, then the mantle's claim to keep out of public life and to attack Roman luxury and cruelty.",
-   "limit": "A speech put in the mouth of a garment. It is not a plain rule for how Christians must live."
+   "limit": "The first half is the author's own plea and the second a speech put in the mouth of a garment. Neither is a plain rule for how Christians must live."
   },
   {
    "id": "p4",

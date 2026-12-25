@@ -157,7 +157,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The English heading names five martyrs, but the text also examines Euelpistus and Hierax. The Greek heading in Gebhardt names seven.",
+   "statement": "The English heading names five martyrs, but the text also examines Euelpistus and Hierax. Gebhardt's Greek heading names seven; Otto says both his manuscripts leave those two names out of the heading.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -178,6 +178,11 @@
      "file": "acta-martyrum-selecta_gebhardt1902.txt",
      "line": 1295,
      "words": "Ιέραχος, Παέωνος xal Πιβεριανοῦ"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 24949,
+     "words": "perperam omiserunt"
     }
    ]
   },
@@ -249,9 +254,9 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "Delehaye says in 1921 that older editions, Otto and Gebhardt included, rest on one very recent manuscript. Four others, of the ninth and tenth centuries, had since been collated or found.",
+   "statement": "Delehaye (1921) says Otto's and Gebhardt's editions rest on one recent manuscript, Vatican 655; four older ones were since collated or found. Otto (1879) cites two, thinking the Vatican one probably copied from the other.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
@@ -267,6 +272,16 @@
      "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
      "line": 5048,
      "words": "en ajouter un quatrième"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 1905,
+     "words": "Is Vaticanus non est idem"
+    },
+    {
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
+     "line": 1908,
+     "words": "eius apographon idque citeriore aetate"
     }
    ]
   },
@@ -324,7 +339,7 @@
     "C8.S3",
     "C8.S7"
    ],
-   "establishes": "Justin confesses one Creator and Christ, says Christians meet where each can, and knows only the gathering at his lodging. Euelpistus, Caesar's servant, says Christ freed him; he and Paeon learned the faith from parents.",
+   "establishes": "Justin confesses one Creator and Christ, says Christians meet where each can, and, living above Martinus, knows no meeting but his. Euelpistus, Caesar's servant, says Christ freed him; he and Paeon learned faith from parents.",
    "limit": "A trial account by sympathisers, answering a hostile questioner. It reports Justin's own circle and does not describe all Roman Christians. Delehaye thinks the words about his lodging were damaged in copying."
   },
   {

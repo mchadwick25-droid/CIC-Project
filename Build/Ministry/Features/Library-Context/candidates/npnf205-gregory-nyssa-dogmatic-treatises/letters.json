@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "audience",
-   "statement": "Recipients differ letter by letter, among them Eusebius, the city of Sebasteia, Libanius, the church at Nicomedia, three women and Flavian.",
+   "statement": "Recipients differ letter by letter, among them Eusebius, the city of Sebasteia, Ablabius, the church at Nicomedia, three women and Flavian.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -43,6 +43,10 @@
     {
      "line": 46985,
      "words": "Letter II.--To the City of Sebasteia"
+    },
+    {
+     "line": 47102,
+     "words": "Letter III.--To Ablabius"
     },
     {
      "line": 47683,
@@ -70,6 +74,10 @@
      "words": "is the letter itself, in which there is"
     },
     {
+     "line": 47008,
+     "words": "with our own lips a profession of our faith"
+    },
+    {
      "line": 47104,
      "words": "The Lord, as was meet and right, brought us safe through"
     },
@@ -80,6 +88,10 @@
     {
      "line": 47749,
      "words": "glorify God. To this end it is well, I think, to look out for high"
+    },
+    {
+     "line": 48055,
+     "words": "I write you this letter from the sacred Vanota"
     },
     {
      "line": 48189,
@@ -94,9 +106,9 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The letters come from different times. The volume's chronology, based on Heyns and Rupp, spreads those it dates from 360 (Letters X, XI and XV) to 393 (the letter to Flavian).",
+   "statement": "The letters come from different times. The volume's table, based on Heyns and Rupp, runs from 360 (Letters X, XI, XV) to 393 (to Flavian); its introduction puts Letter XV long after his monastery years.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 387,
@@ -109,6 +121,10 @@
     {
      "line": 439,
      "words": "393. Letter to Flavian."
+    },
+    {
+     "line": 667,
+     "words": "from the Letter to Adelphus, written long afterwards"
     }
    ]
   },
@@ -136,7 +152,7 @@
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "Letter II answers reports that Gregory opposed the faith of Nicaea and had received followers of Marcellus into communion without proper inquiry.",
+   "statement": "Letter II follows an earlier written defence against charges of opposing Nicaea and receiving Marcellus's followers without proper inquiry. Like-minded brethren had then asked the writer for a separate profession of faith.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -147,6 +163,14 @@
     {
      "line": 46996,
      "words": "under the name of Marcellus."
+    },
+    {
+     "line": 46998,
+     "words": "in another letter we made a sufficient defence against the"
+    },
+    {
+     "line": 47007,
+     "words": "the brethren who are of one mind with us begged us to make separately"
     }
    ]
   },
@@ -323,7 +347,7 @@
     "C7.S6"
    ],
    "establishes": "Reads the season of each feast as a sign. Christ appears in flesh when the nights begin to shorten; at Easter's equal days and full moon, the life of light is to prevail.",
-   "limit": "A festive letter offering one writer's symbolic reading of the calendar, not a history of how the dates were fixed."
+   "limit": "One writer's symbolic reading of the calendar, not a history of how the dates were fixed. A translator's note calls the bracketed words about the night of evil corrupt, with lines probably lost."
   },
   {
    "id": "p2",
@@ -343,7 +367,7 @@
     "C4.S5"
    ],
    "establishes": "States faith in Father, Son and Spirit from the baptismal command, anathematises talk of three Gods and Arian teaching, and counts those who agree as one with him.",
-   "limit": "A bishop's self-defence against charges of unsound teaching, written to answer them."
+   "limit": "One bishop's profession of faith, made at the request of like-minded brethren after he had already answered charges against him in another letter."
   },
   {
    "id": "p3",

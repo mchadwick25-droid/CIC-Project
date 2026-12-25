@@ -280,10 +280,15 @@
   {
    "id": "c14",
    "field": "date",
-   "statement": "Calvin's letters to Farel show the commentary under way in 1550. In August he hoped to finish its first three chapters; in November he had laid it aside for some time.",
+   "statement": "Calvin's 1550 letters to Farel follow the commentary's start. In July he had begun Genesis seven days before; in August he hoped to finish three chapters; by November he had laid it aside.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "calvin_letters-vol2_bonnet1858.txt",
+     "line": 12990,
+     "words": "I commenced Genesis seven days"
+    },
     {
      "file": "calvin_letters-vol2_bonnet1858.txt",
      "line": 13097,
@@ -338,7 +343,7 @@
  "gaps": [
   {
    "field": "date",
-   "looked_in": "how the 1554 list date relates to the 1563 dedication: volume one, translator's preface (lines 334-1060) and dedication (lines 2120-2650), and a search for Genesis in volumes 1, 2 and 4 of Calvin's letters"
+   "looked_in": "how the 1554 list date relates to the 1563 dedication: volume one, translator's preface (lines 334-1060) and dedication (lines 2120-2650), and a search for Genesis in volumes 1, 2 and 4 of Calvin's letters, where the editor's note (volume 1, lines 15400-15401) names a Latin folio printed at Geneva under Robert Etienne's care, but the scan gives its year as 1664, which cannot be right"
   }
  ],
  "passages": [

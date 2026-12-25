@@ -84,16 +84,24 @@
    "id": "c5",
    "field": "genre",
    "statement": "Seven verse hymns on faith, known also as The Pearl, that turn one image into a string of types of the Son, the Church and faith.",
-   "basis": "editor",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 10480,
-     "words": "is borrowed, like the thirteen"
+     "line": 10479,
+     "words": "The remaining series, of seven Hymns"
     },
     {
      "line": 21794,
      "words": "On a certain day a pearl did I take up, my"
+    },
+    {
+     "line": 21807,
+     "words": "the Church, and the Son within her"
+    },
+    {
+     "line": 22047,
+     "words": "Yet by thee is faith painted in types and emblems"
     }
    ]
   },
@@ -107,6 +115,10 @@
     {
      "line": 22162,
      "words": "Come, Thou Gift of Holy Church, stay, rest in"
+    },
+    {
+     "line": 22161,
+     "words": "Word it is which conquered both Jews and Heathens"
     }
    ]
   },
@@ -275,7 +287,7 @@
     "C6.S8"
    ],
    "establishes": "He blames disputes on Satan, including rivalry among priests for the throne, some seeking it by bribe or fraud.",
-   "limit": "A polemical picture in verse; it names no person or place."
+   "limit": "Ephraim's polemical picture in verse, laying the rivalry on Satan. It shows how he judged such contests, and is weak evidence for any particular one."
   },
   {
    "id": "p4",

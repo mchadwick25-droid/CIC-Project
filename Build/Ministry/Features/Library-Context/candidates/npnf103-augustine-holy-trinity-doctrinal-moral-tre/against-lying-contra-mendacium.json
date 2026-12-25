@@ -80,13 +80,21 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a long written reply that argues against lying and lays out three steps for refuting scriptural defences of it.",
+   "statement": "It is a long written reply arguing against lying, above all in religion. It lays out three steps for refuting scriptural defences of lying.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 39926,
      "words": "why this seems to me a tripartite method of disputing"
+    },
+    {
+     "line": 39934,
+     "words": "in doctrine of religion there must in no"
+    },
+    {
+     "line": 40644,
+     "words": "in divine religion it is at no"
     }
    ]
   },
@@ -123,7 +131,7 @@
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "Augustine works from writings Consentius sent, and discusses 'the Pound', a book by the bishop Dictinius that defended lying. He notes that Dictinius is held to have been corrected of that error.",
+   "statement": "Augustine answers writings Consentius sent, and discusses 'the Pound', a book by the bishop Dictinius that offers precedents for lying. Dictinius, he notes, is held to have been a Catholic, corrected of the Priscillianist error.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -134,6 +142,10 @@
     {
      "line": 39096,
      "words": "then speaking of Dictinius"
+    },
+    {
+     "line": 39082,
+     "words": "already perceived to be a Priscillianist; he begins with"
     },
     {
      "line": 39085,

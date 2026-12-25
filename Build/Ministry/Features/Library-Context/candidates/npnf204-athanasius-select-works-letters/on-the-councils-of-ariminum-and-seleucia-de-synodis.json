@@ -16,7 +16,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The edition gives this as Athanasius's work, one of the writings of his third exile. Its writer speaks in the first person and says he has gathered accounts of the councils.",
+   "statement": "The edition gives this as Athanasius's work, one of the writings of his third exile. Its writer speaks in the first person and says he is giving his own account of what happened.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -157,7 +157,7 @@
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "Robertson thinks Athanasius is probably mistaken in blaming the Acacian or Homoean side for wanting a great council; he says the Semi-Arians wanted it.",
+   "statement": "Robertson thinks Athanasius probably wrong to trace the great council to the Homoean side; the Semi-Arians wanted a settlement. Hefele reads him as blaming the Anomoeans only for its division into two synods.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -168,6 +168,11 @@
     {
      "line": 55997,
      "words": "were the persons who desired"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 15436,
+     "words": "contradict this supposition, for he only means that the"
     }
    ]
   },
@@ -364,7 +369,7 @@
     "C2.S5",
     "C1.S2"
    ],
-   "establishes": "Gives extracts from Arius's Thalia and the letter to Alexander confessing the Son as God's perfect creature, not eternal with the Father.",
+   "establishes": "Gives extracts from Arius's Thalia, and the letter to Alexander. The letter calls the Son \"perfect creature of God, but not as one of the creatures\", and says he is not eternal with the Father.",
    "limit": "Arius's side as chosen and framed by an opponent who calls it blasphemy; the extracts are not the whole of the Thalia."
   },
   {
@@ -412,7 +417,7 @@
    "ref": "section 41",
    "lines": [
     58852,
-    58912
+    58939
    ],
    "anchor": {
     "line": 58857,

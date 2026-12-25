@@ -54,7 +54,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "A protest within it names the Emperor Pius and the philosopher son of Caesar. Eusebius's editor also places the work under Antoninus Pius, with Ptolemaeus's death probably about 152.",
+   "statement": "A protest within it names \"the Emperor Pius\". Eusebius's editor dates it under Antoninus Pius, with Ptolemaeus's death probably about 152; Ruinart, following Eusebius, puts both under Marcus Aurelius.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -71,6 +71,16 @@
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 24141,
      "words": "written during the reign of Antoninus Pius"
+    },
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 11212,
+     "words": "Apologiam Marco oblatam fuisse"
+    },
+    {
+     "file": "ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt",
+     "line": 11218,
+     "words": "sub M. Aurelii principatu passos fuisse"
     }
    ]
   },
@@ -241,7 +251,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "A note says editors place the passage on Crescens differently: Grabe's text has it in chapter 8.",
+   "statement": "Editors place the passage on Crescens differently. It is chapter 3 here, but chapter 8 in Grabe's text and in the held 1911 Greek, whose chapters 3 to 7 are therefore 4 to 8 here.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -252,6 +262,16 @@
     {
      "line": 17049,
      "words": "comes in the passage about"
+    },
+    {
+     "file": "justin-martyr_second-apology-grc_rauschen1911.txt",
+     "line": 164,
+     "words": "Ὅπως δὲ μή τις εἴπη"
+    },
+    {
+     "file": "justin-martyr_second-apology-grc_rauschen1911.txt",
+     "line": 273,
+     "words": "Κἀγὼ οὖν προσδοκῶ"
     }
    ]
   },

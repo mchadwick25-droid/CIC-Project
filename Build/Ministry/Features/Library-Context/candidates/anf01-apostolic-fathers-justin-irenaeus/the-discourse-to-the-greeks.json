@@ -60,9 +60,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The notice on Justin's writings says the latest of the disputed treatises was probably not written later than the third century. No exact date is given there.",
+   "statement": "The notice on Justin's writings says the latest of the disputed treatises was probably not later than the third century. Otto reports critics who date one of them, the Epistle to Diognetus, later.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 13905,
@@ -71,6 +71,11 @@
     {
      "line": 13907,
      "words": "them, in all probability, was not written later than the third"
+    },
+    {
+     "line": 2574,
+     "words": "quarto quintove saeculo",
+     "file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt"
     }
    ]
   },
@@ -283,8 +288,7 @@
    },
    "speaker": "The unnamed or disputed author, addressing Greeks",
    "questions": [
-    "C11.S2",
-    "C11.S3"
+    "C11.S2"
    ],
    "establishes": "Argues that Homer, Hesiod and the tragedies show gods and heroes guilty of lust, violence and folly, so the writer will not learn virtue there.",
    "limit": "A hostile reading of Greek stories by one Christian convert, of disputed authorship; not a balanced account of Greek religion."

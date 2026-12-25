@@ -11,7 +11,7 @@
   4260,
   9301
  ],
- "in_brief": "Augustine's reply in thirty-three books, dated about 400, to a volume by the Manichaean teacher Faustus, whom he quotes and then answers. Much of the dispute is over the Old Testament, Christ's birth and which scriptures are genuine. Faustus is heard here only through his opponent.",
+ "in_brief": "Augustine's reply in thirty-three books, dated by its edition about 400, to a volume by the Manichaean teacher Faustus, whom he quotes and then answers. Much of the dispute is over the Old Testament, Christ's birth and which scriptures are genuine. Faustus is heard here only through his opponent.",
  "claims": [
   {
    "id": "c1",
@@ -46,26 +46,36 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The edition says the work was written about the year 400.",
+   "statement": "This edition says the work was written about the year 400. Schaff's list in the first volume of the series gives 400-404.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 4292,
      "words": "Written about the year 400"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2389,
+     "words": "in thirty-three books"
     }
    ]
   },
   {
    "id": "c4",
    "field": "genre",
-   "statement": "Augustine sets out Faustus' opinions as if Faustus himself were speaking and follows them with his replies. The edition counts thirty-three books.",
+   "statement": "Augustine sets Faustus' words under Faustus' name and his own replies under his. The English has \"opinions ... as if stated by himself\"; the Latin has \"his words\". The edition counts thirty-three books.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 4312,
      "words": "I will give the opinions of Faustus as if stated by himself"
+    },
+    {
+     "file": "augustine_arian-sermon-collatio-maximinum-pl42-lat_migne1886.txt",
+     "line": 15469,
+     "words": "sub ejus nomine verba ejus"
     },
     {
      "line": 628,

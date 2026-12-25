@@ -67,7 +67,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The editor leaves the year undetermined between 325 and 381. Dates he reports run from a traditional place before the Council of Antioch, through 358 and the 360s, to after 376.",
+   "statement": "The editor leaves the year undetermined between 325 and 381. He reports Pagi and Ffoulkes for 358, the Ballerini for 362-370 and Ceillier for after 376. Lauchert reports Braun's date of 343.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -76,16 +76,25 @@
      "words": "With regard to the date, there can be no doubt"
     },
     {
-     "line": 8389,
-     "words": "But in the old collections of canons"
-    },
-    {
      "line": 8380,
      "words": "seems to argue from St. Basil"
     },
     {
+     "line": 8382,
+     "words": "theory has been urged by the Ballerini"
+    },
+    {
+     "line": 8387,
+     "words": "with Pagi, at"
+    },
+    {
      "line": 8465,
      "words": "As all the proposed new dates involve more or less"
+    },
+    {
+     "file": "lauchert_kanones-altkirchlichen-concilien-lat-grc_1896.txt",
+     "line": 1106,
+     "words": "Braun setzt sie auf Grund einer Angabe"
     }
    ]
   },
@@ -109,9 +118,9 @@
   {
    "id": "c6",
    "field": "relationship",
-   "statement": "The historian Socrates also says a synod at Gangra condemned Eustathius of Sebaste, and lists practices close to those in the letter and canons.",
+   "statement": "Socrates says a synod at Gangra condemned Eustathius of Sebaste for practices close to those in the letter. Sozomen says many cleared Eustathius and blamed some of his disciples.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
@@ -122,6 +131,11 @@
      "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
      "line": 9691,
      "words": "Under the pretext of piety, he also"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 31865,
+     "words": "Many persons, however, justify him from this accusation"
     }
    ]
   },
@@ -187,7 +201,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "Percival's English volume prints a historical introduction, the letter, and each canon with the Ancient Epitome and notes from commentators.",
+   "statement": "Percival's English volume prints a historical introduction, the letter, and the canons with the Ancient Epitome and, for most of them, notes by the editor or earlier commentators.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

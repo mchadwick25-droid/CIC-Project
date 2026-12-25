@@ -134,7 +134,7 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "Both prefaces call the pope Antichrist or the pope's kingdom that of Antichrist. This is polemic against opponents, not neutral description.",
+   "statement": "Both prefaces call the pope Antichrist. The editor notes that Luther had repeatedly expressed this conviction long before 1545.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -145,6 +145,10 @@
     {
      "line": 408,
      "words": "and that the kingdom of his Vicar, the"
+    },
+    {
+     "line": 429,
+     "words": "Long before this Luther had repeatedly expressed the"
     }
    ]
   },
@@ -172,13 +176,21 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "This is the 1915 Philadelphia edition, volume I. Its contents credit the prefaces to C. M. Jacobs, and it takes its text from the Berlin edition.",
+   "statement": "This is the 1915 Philadelphia edition, volume I. Its contents credit the prefaces to C. M. Jacobs. Notes to both prefaces give the Berlin edition as their text, which the translators call modernized.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 49,
      "words": "LUTHER'S PREFACES (C. M. Jacobs)"
+    },
+    {
+     "line": 232,
+     "words": "The text of the _Berlin Edition_"
+    },
+    {
+     "line": 334,
+     "words": "[1] Text as given in the Berlin Edition"
     },
     {
      "line": 416,

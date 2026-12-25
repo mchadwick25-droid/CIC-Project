@@ -32,14 +32,22 @@
   },
   {
    "id": "c2",
-   "field": "authorship",
-   "statement": "He practised as an advocate: while writing, he says that Aquilinus is an advocate in the same court of justice as his own.",
-   "basis": "text",
-   "confidence": "Documented",
+   "field": "place",
+   "statement": "Valesius concludes from Sozomen's own words that he wrote the history while practising as an advocate in Constantinople. Hartranft also places him in practice there while writing Book II.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 28468,
      "words": "even at the present time residing with us, and who is an advocate in"
+    },
+    {
+     "line": 25917,
+     "words": "that he was an advocate in Constantinople, he wrote his Ecclesiastical"
+    },
+    {
+     "line": 22083,
+     "words": "while he is writing the second book of his history"
     }
    ]
   },
@@ -84,9 +92,9 @@
   {
    "id": "c5",
    "field": "caution",
-   "statement": "Sozomen proposed to reach the seventeenth consulship of Theodosius, 439. Hartranft judges the work unfinished: its continuous story stops with Honorius's death in 423 and Valentinian III's accession in 425.",
+   "statement": "Sozomen proposed to reach 439. Hartranft judges the work unfinished, its continuous story stopping at 423-425. The memoir and Valesius, also printed here, describe it as reaching 439.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 24822,
@@ -99,6 +107,14 @@
     {
      "line": 26189,
      "words": "and stretches to thy seventeenth consulship."
+    },
+    {
+     "line": 25956,
+     "words": "ending at the seventeenth"
+    },
+    {
+     "line": 26034,
+     "words": "It embraces a period of 117 years"
     }
    ]
   },
@@ -194,9 +210,9 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "Hartranft concludes that Sozomen took Socrates as his main guide, while consulting sources himself and adding much, and rejects calling him a mere plagiarist.",
+   "statement": "Hartranft says Sozomen took Socrates as his main guide but also consulted sources himself, and rejects calling him a plagiarist. Valesius, also printed here, suspects him of stealing from Socrates.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 24664,
@@ -205,6 +221,10 @@
     {
      "line": 24632,
      "words": "To assail Sozomen as if he were a deliberate thief"
+    },
+    {
+     "line": 25958,
+     "words": "them robbed the other"
     }
    ]
   },
@@ -286,12 +306,7 @@
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "place",
-   "looked_in": "a direct statement of where the history was written: Hartranft's introduction on his life, lines 21661-22140, the memoir, lines 25992-26056, and Book I, ch. 1"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -390,7 +405,7 @@
     "C8.S5"
    ],
    "establishes": "He praises their restraint of bodily desires, patience, poverty and help for those in need, and reports differing accounts of how this life began.",
-   "limit": "An idealised portrait by an admirer, not a description of any one community. His reading of Philo as describing Jews who had become Christians is his own conclusion."
+   "limit": "An admirer's idealised portrait, not of any one community. His reading of Philo as describing Jews who had become Christians is an inference, and an editor's note points to the same view in Eusebius."
   },
   {
    "id": "p6",

@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Some canons speak as the apostles themselves, using \"me Peter\", \"me Clemens\" and \"us the Apostles\".",
+   "statement": "Some canons speak in the first person as the apostles (\"me Peter\", \"us the Apostles\"), and the last also speaks as Clement (\"me Clemens\").",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -163,10 +163,14 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "Hefele, quoted here, says Pope Hormisdas declared the canons apocryphal, yet they, particularly the fifty mentioned by Dionysius Exiguus, came to be received in the West and gradually gained the force of law.",
+   "statement": "Hefele, quoted here, credits Pope Hormisdas, where Drey credited Gelasius, with declaring the canons apocryphal. Yet they, particularly the fifty Dionysius Exiguus mentioned, came to be received in the West and gradually gained legal force.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "line": 42432,
+     "words": "according to which Gelasius declared"
+    },
     {
      "line": 42454,
      "words": "Pope Hormisdas had already explicitly declared"
@@ -305,7 +309,7 @@
     "C7.S6"
    ],
    "establishes": "Clergy may not put away wives under pretence of religion, or keep Easter before the equinox with the Jews. Clergy not sharing the offering must explain; faithful who leave before Communion are excommunicated.",
-   "limit": "Rules show what was demanded, not how many obeyed. Other canons here bar twice-married men from clergy and let only readers and singers marry after admission."
+   "limit": "Rules show what was demanded, not how many obeyed. Other canons here bar men married twice after baptism from the clergy and let only readers and singers marry after admission."
   },
   {
    "id": "p2",

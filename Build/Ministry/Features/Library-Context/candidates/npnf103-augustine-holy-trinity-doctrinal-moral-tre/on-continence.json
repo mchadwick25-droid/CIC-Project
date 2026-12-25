@@ -212,6 +212,39 @@
      "words": "but the fault, whereby the flesh lusteth against"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Bardenhewer (1924) places the work at about 395.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 3188,
+     "words": "etwa aus dem Jahre 395"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Augustine names a work on Continence among books he sent to Darius in Letter 231, which its edition dates to 429.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 56519,
+     "words": "429.) To Darius, His Son"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 56746,
+     "words": "my works on Faith in Things Unseen, on Patience, on Continence"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -282,7 +315,7 @@
     "C13.S1"
    ],
    "establishes": "Augustine says even good fighters are wounded and pray daily for forgiveness; blaming stars, the devil or an evil substance is no substitute for true confession.",
-   "limit": "His exhortation and polemic. The confession meant is to God, in daily prayer. The views on fate and the devil are reported in order to be rejected."
+   "limit": "His exhortation and polemic. The confession meant is to God, in daily prayer. He rejects blaming fate, or putting the whole blame on the devil; he himself holds that the devil tempts by suggestion."
   },
   {
    "id": "p4",

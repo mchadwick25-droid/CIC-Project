@@ -11,7 +11,7 @@
   27250,
   54276
  ],
- "in_brief": "Clement's deliberately mixed collection of notes on faith, philosophy and the mature believer he calls the 'Gnostic'. It passes constantly from one subject to another and sets out rival teachings in order to oppose them. This edition gives Book III, on marriage, only in Latin; the beginning of Book I and the original Book VIII are missing.",
+ "in_brief": "Clement's deliberately mixed collection of notes on faith, philosophy and the mature believer he calls the 'Gnostic'. It passes constantly from one subject to another and sets out rival teachings in order to oppose them. This edition gives Book III, on marriage, only in Latin. The beginning of Book I is missing, and the text printed as Book VIII is a fragment whose place in the work is disputed.",
  "claims": [
   {
    "id": "c1",
@@ -220,9 +220,9 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "The opening of Book I is missing. The notice says the original eighth book is lost, the text now so called is unconnected, and the text of Clement's works greatly needs correction.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The opening of Book I is missing. On Book VIII editors disagree: the 1885 notice calls it lost; the Eusebius editor finds seven original books plausible; Harnack thinks it likelier Clement never published an eighth.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 27264,
@@ -233,21 +233,37 @@
      "words": "of eight books. The eighth book is lost;"
     },
     {
-     "line": 15080,
-     "words": "greatly needs to be expurgated and amended."
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 33894,
+     "words": "consisted originally of only seven books"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 1414,
+     "words": "8.  Buch  nie  veröffentlicht  hat"
     }
    ]
   },
   {
    "id": "c14",
    "field": "relationship",
-   "statement": "The editor reads the Stromata as leading to higher knowledge those whom the discipline of The Instructor had trained for it.",
+   "statement": "The 1885 editor reads the Stromata as leading on to higher knowledge those trained by The Instructor. Harnack (1904) holds that Books I-IV were written before The Instructor and are no continuation of it.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 14955,
      "words": "those who, by the discipline of the Pædagogus,"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 982,
+     "words": "aber  wird  die  Aufgabe  so  angefaßt,  daß  sie  in  keinem  Sinne  als"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 1040,
+     "words": "Pädagog,  Strom.  V— VII."
     }
    ]
   },
@@ -259,6 +275,11 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+     "line": 178,
+     "words": "he has bracketed all his own notes"
+    },
+    {
      "line": 54227,
      "words": "On the 18th of July, 1870, Pius the Ninth,"
     }
@@ -267,21 +288,27 @@
   {
    "id": "c16",
    "field": "date",
-   "statement": "The editor's notice reports Eusebius placing the work under Severus (193-211). It thinks the first part probably appeared about 194 and the whole likely before Clement left Alexandria in 202.",
+   "statement": "The 1885 notice thinks the first part probably appeared about 194 and the whole before Clement left Alexandria in 202. Harnack (1904) puts Books I-II hardly before 202 and V-VII after he left.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 14983,
      "words": "In all probability, the first part of it was given"
     },
     {
-     "line": 14989,
-     "words": "concludes that he wrote this work during the"
-    },
-    {
      "line": 14991,
      "words": "It is likely"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 1044,
+     "words": "können  (wie  m.  W.  alle  annehmen)  kaum  früher"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 1049,
+     "words": "und  ebenso  nicht  Strom.  V— VII."
     }
    ]
   }
@@ -408,7 +435,7 @@
    "questions": [
     "C7.S3"
    ],
-   "establishes": "Clement's mature believer honours God not only at set places or days but always and everywhere, praising while farming or sailing.",
+   "establishes": "Clement's mature believer honours God not in a set place or on appointed days but in every place and through his whole life, praising while farming and singing hymns while sailing.",
    "limit": "A portrait of an ideal, not a report of common practice. The footnote softening 'not' to 'not merely' is the editor's."
   },
   {

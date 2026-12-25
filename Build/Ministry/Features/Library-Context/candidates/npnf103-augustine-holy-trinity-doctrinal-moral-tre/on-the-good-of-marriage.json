@@ -197,13 +197,22 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The work is in Latin, under the title De Bono Conjugali.",
+   "statement": "Augustine wrote it in Latin, under the title De Bono Conjugali; the text held here is an English translation.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 32359,
      "words": "De Bono Conjugali."
+    },
+    {
+     "line": 32361,
+     "words": "Translated by Rev. C. L. Cornish"
+    },
+    {
+     "file": "augustine_de-bono-coniugali-lat_zycha1900-csel41-tei.txt",
+     "line": 108,
+     "words": "DE BONO CONIVGALI"
     }
    ]
   },
@@ -227,13 +236,21 @@
   {
    "id": "c14",
    "field": "dependency",
-   "statement": "The argument works through scripture, above all Paul's counsel on marriage and the unmarried.",
+   "statement": "The argument repeatedly cites Paul's counsel in 1 Corinthians 7 on marriage and the unmarried.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 32974,
      "words": "What therefore he says"
+    },
+    {
+     "line": 32581,
+     "words": "The woman hath not power of her own body"
+    },
+    {
+     "line": 33681,
+     "words": "But unto the sanctity of the"
     }
    ]
   }
@@ -323,7 +340,8 @@
     "C8.S4"
    ],
    "establishes": "A husband, as \"chief\", might once have several wives, but no wife several husbands. Many wives then and one now are signs; a twice-married man is not ordained, though remarriage was no sin.",
-   "limit": "A symbolic explanation; the rule on ordination is reported with a reference to some who apply it more strictly."
+   "limit": "A symbolic explanation. He favours the stricter view, that a second wife taken before baptism also bars ordination. The point was disputed: Jerome argued the other way.",
+   "read_with": "Jerome, Letter 69 to Oceanus (npnf206_jerome-principal-works.xml, from line 15833), which holds that a marriage before baptism is not counted."
   },
   {
    "id": "p5",

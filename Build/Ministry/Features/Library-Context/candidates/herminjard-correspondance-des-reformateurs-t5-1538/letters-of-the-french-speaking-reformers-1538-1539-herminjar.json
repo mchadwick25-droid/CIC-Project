@@ -45,6 +45,10 @@
      "words": "RECUEILLIE  ET  PUBLIEE"
     },
     {
+     "line": 783,
+     "words": "LE  CONSEIL  DE  BERNE"
+    },
+    {
      "line": 10451,
      "words": "LES  MINISTRES  DE  GENÈVE"
     },
@@ -103,9 +107,9 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Much of the correspondence follows the banishment of Farel and Calvin from Geneva on 23 April 1538, which the editor ties to their refusal to adopt Bern's ceremonies at once.",
+   "statement": "Much of the correspondence follows the banishment of Farel and Calvin from Geneva on 23 April 1538. Herminjard ties it to their refusing immediate adoption of Bern's ceremonies; Bonnet, to refusing communion at Easter.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 318,
@@ -114,6 +118,11 @@
     {
      "line": 319,
      "words": "pour  n'avoir  pas  voulu"
+    },
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 3337,
+     "words": "for having refused to administer the communion on Easter day"
     }
    ]
   },
@@ -254,13 +263,17 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "Number 785 is Marie Dentière's printed Epistle to Marguerite of Navarre, included among the letters in abridged form.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "Number 785 is the printed Epistle to Marguerite of Navarre, whose greeting gives only the initials M. D. The editor names Marie Dentière, quoting Froment's manuscripts, and prints the work abridged.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 14930,
      "words": "à  Marguerite  de  Navarre"
+    },
+    {
+     "line": 14967,
+     "words": "Marie  Dentière,  de  Tournay"
     },
     {
      "line": 15092,

@@ -53,9 +53,9 @@
   {
    "id": "c3",
    "field": "place",
-   "statement": "Eusebius says he delivered the tricennial oration in the city named for Constantine, in the imperial palace, with the emperor present.",
+   "statement": "Eusebius says he gave his tricennial oration in the palace at Constantinople. Heikel (1902) and Harnack (1904) limit that to chapters I-X and place XI-XVIII in Jerusalem.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 67404,
@@ -64,6 +64,16 @@
     {
      "line": 67405,
      "words": "delivered in the emperor"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5709,
+     "words": "anderswo als in Jerusalem schreiben"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 7001,
+     "words": "in  Jerusalem  gehalten"
     }
    ]
   },
@@ -121,13 +131,23 @@
   {
    "id": "c7",
    "field": "uncertainty",
-   "statement": "Richardson reports a hypothesis that this is two orations, chapters 1 to 10 praising the emperor and chapters 11 to 18 theological.",
+   "statement": "Richardson reports a hypothesis that this is two orations, chapters 1-10 panegyric and 11-18 theological. Heikel (1902) and Harnack (1904) hold that chapters 11-18 are a separate piece joined on.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 60227,
      "words": "According to this hypothesis the work consists of two separate"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5697,
+     "words": "eigentlich eine neue Schrift anhebt"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6997,
+     "words": "ein  anderes  Stück"
     }
    ]
   },
@@ -138,6 +158,10 @@
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 70692,
+     "words": "Our emperor, emulous of"
+    },
     {
      "line": 70785,
      "words": "invested as he is"
@@ -185,9 +209,9 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "Chapter VIII repeats, almost word for word, an account of stripped and destroyed temples in the Life of Constantine, Book III. McGiffert says large portions of the oration were later worked into the Life.",
+   "statement": "Chapter VIII matches Life of Constantine III.54-55 almost word for word. The Bagster note calls it a transcript of the Life; McGiffert says parts of the oration were later worked into the Life.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 71518,
@@ -200,23 +224,24 @@
     {
      "line": 4405,
      "words": "Large portions of it"
+    },
+    {
+     "line": 71507,
+     "words": "See the next chapter, which is mostly a transcript"
     }
    ]
   },
   {
    "id": "c12",
    "field": "language",
-   "statement": "It comes down in Greek: McGiffert lists it among the works printed in Heinichen's edition of Eusebius's Greek texts.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The oration is in Greek; the library also holds Heikel's 1902 edition of the Greek text.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 5121,
-     "words": "Eusebii Pamphili Scripta Historica"
-    },
-    {
-     "line": 5124,
-     "words": "the second volume contains the"
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 18322,
+     "words": "Πανήγυρις μὲν αὕτη βασιλέως μεγάλου"
     }
    ]
   },
@@ -253,7 +278,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "McGiffert says the oration is still found at the end of the manuscripts of the Life of Constantine, to which Eusebius had promised to append it.",
+   "statement": "McGiffert says the oration stands at the end of the manuscripts of the Life. Heikel (1902) finds that some manuscripts have only chapters I-X, lacking the prologue and XI-XVIII.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -264,6 +289,11 @@
     {
      "line": 4398,
      "words": "is still found at"
+    },
+    {
+     "file": "eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+     "line": 5651,
+     "words": "Die Überlieferung derselben ist zwiefach"
     }
    ]
   },

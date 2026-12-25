@@ -68,19 +68,6 @@
    ]
   },
   {
-   "id": "c4",
-   "field": "authorship",
-   "statement": "On the Public Shows speaks in Cyprian's name, greeting the congregation that stands fast in the Gospel.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 57748,
-     "words": "Cyprian to the congregation who stand"
-    }
-   ]
-  },
-  {
    "id": "c5",
    "field": "genre",
    "statement": "On the Public Shows is a letter of admonition, the Glory of Martyrdom a speech in praise, the chastity piece an address sent by letter, and the Exhortation to Repentance mainly a chain of quotations.",
@@ -138,10 +125,14 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "The chastity writer speaks as a bishop with pastoral charge, teaching the Gospels daily and writing to his flock in his absence.",
+   "statement": "On the Public Shows greets its readers in Cyprian's name. The chastity writer speaks as a bishop with pastoral charge, teaching the Gospels daily and writing to his flock in his absence.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 57748,
+     "words": "Cyprian to the congregation who stand"
+    },
     {
      "line": 58896,
      "words": "office of a bishop, than that, by the teaching"
@@ -155,9 +146,9 @@
   {
    "id": "c9",
    "field": "date",
-   "statement": "On the Glory of Martyrdom speaks of persecutors and of a new plague, so it was evidently written amid both. No firm year follows from this.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "On the Glory of Martyrdom speaks of persecutors and a new plague. Harnack, taking Novatian as author, dated it to December 249 or January 250; Monceaux dated it to 252 or 253.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 58300,
@@ -166,6 +157,16 @@
     {
      "line": 58459,
      "words": "cruel hands of the persecutors"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22923,
+     "words": "also im Dezember 249 oder Januar 250"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 5925,
+     "words": "a dû être composé en 252 ou"
     }
    ]
   },
@@ -297,10 +298,15 @@
   {
    "id": "c16",
    "field": "date",
-   "statement": "The Exhortation to Repentance has no firm date. Wunderer placed it in the late fourth or early fifth century from its Bible text; Harnack and Bardenhewer thought the evidence too weak to be sure.",
+   "statement": "The Exhortation to Repentance has no firm date. Wunderer placed it in the late fourth or early fifth century; Monceaux thought it very probably by a contemporary of Cyprian. Harnack and Bardenhewer found no certainty.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 5050,
+     "words": "elle est très probablement d'un contemporain"
+    },
     {
      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
      "line": 3312,
@@ -317,14 +323,43 @@
      "words": "Indessen läßt sich Bestimmteres nicht sagen"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c17",
    "field": "place",
-   "looked_in": "the translator's introduction and the openings and closings of the four pieces, lines 57670-57750, 58090-58130, 58885-58920 and 59270-59330"
+   "statement": "Harnack placed the Glory of Martyrdom in Rome and pointed to Italy, at Rome, for the Public Shows. Monceaux gave all four pieces to third-century Africa.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22878,
+     "words": "in Rom von einem Manne"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 22682,
+     "words": "Für Italien (Rom) als Ort der Abfassung"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 13942,
+     "words": "d'attribuer à l'Afrique du"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 13948,
+     "words": "le De bono pudicitiae"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 13955,
+     "words": "Un dernier ouvrage de ce groupe, le De laude martyrii"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -384,11 +419,11 @@
     "C9.S2"
    ],
    "establishes": "The writer says he knows from bystanders that a tortured Christian's steadfastness puzzled them. One said he believed the man had a wife and children, yet did not give way.",
-   "limit": "Speeches reported second-hand in highly rhetorical prose; the writer's authorship and date are uncertain."
+   "limit": "Bystanders' words as the writer reports them, in highly rhetorical prose. He claims to know the scene himself, but his name and date are uncertain."
   },
   {
    "id": "p4",
-   "label": "Gehenna for deniers, a garden for the faithful",
+   "label": "Gehenna for those who reject the Lord, a garden for the faithful",
    "ref": "On the Glory of Martyrdom, 20-21",
    "lines": [
     58611,
@@ -422,7 +457,7 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "The writer guards against being thought to place all salvation in martyrdom alone, citing the many dwellings in the Father's house.",
+   "establishes": "The writer guards against being thought to place all salvation in martyrdom alone. From the Lord's word about many dwellings he goes on to say that nothing is greater than the martyrs' glory.",
    "limit": "He still calls martyrdom the greatest glory; elsewhere in the piece it expiates sins."
   },
   {
@@ -482,7 +517,7 @@
    ],
    "establishes": "A heading states that every sin may be forgiven one who turns to God wholeheartedly; quotations from a psalm, Isaiah and Jeremiah are then set out to support it.",
    "limit": "Almost wholly quotation, often marked as from the Greek Old Testament. The view is seen in the heading and the choice of texts; compiler and date are uncertain.",
-   "read_with": "Cyprian, Testimonies III.28, whose heading says the Church cannot remit sin against God"
+   "read_with": "Cyprian, Testimonies III.28, whose heading in this edition says the Church cannot grant remission to one who has sinned against God (i.e., the Holy Ghost)"
   }
  ]
 }

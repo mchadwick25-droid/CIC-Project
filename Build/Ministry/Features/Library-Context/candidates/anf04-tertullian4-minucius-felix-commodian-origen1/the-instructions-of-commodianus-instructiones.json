@@ -32,21 +32,26 @@
   {
    "id": "c2",
    "field": "perspective",
-   "statement": "The writer says he once attended pagan shrines, his parents being ignorant, and left them through reading the law.",
+   "statement": "The writer says he long attended pagan shrines and left them through reading the law. This English calls his parents ignorant; Monceaux (1905) reads that they did not know he went.",
    "basis": "text",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 19638,
      "words": "in like manner have wandered for a long time"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 37983,
+     "words": "à l’insu même de"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "Held editors differ: this volume heads him A.D. 240; another puts his prime about 270, noting opinions from 250 to nearly a century later.",
-   "basis": "editor",
+   "statement": "Held scholars differ widely: this volume heads him A.D. 240; another editor puts his prime about 270; Monceaux (1905) argues for about 305 to 313; Brewer (1906) for 458 to 466.",
+   "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
@@ -57,19 +62,44 @@
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
      "line": 42424,
      "words": "Flourished about 270. There is wide variety of opinion"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 37770,
+     "words": "entre 305 et 31 3"
+    },
+    {
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt",
+     "line": 1614,
+     "words": "zwischen  458  und  466"
     }
    ]
   },
   {
    "id": "c4",
    "field": "place",
-   "statement": "The introducer says he seems to have been a North African bishop, known little except from his own writings.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "The introducer says he seems to have been a North African bishop; Brewer (1906) argues he was a layman who lived at Arles; Dombart (1887) says his birthplace and home are uncertain.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 19607,
      "words": "author seems to have been a North-African bishop"
+    },
+    {
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt",
+     "line": 264,
+     "words": "III.  Der  Aufenthalt  Kommodians  inArles"
+    },
+    {
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt",
+     "line": 272,
+     "words": "sondern  dem  Laienstande  an"
+    },
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 148,
+     "words": "Commodianus  ubi  natus  sit"
     }
    ]
   },
@@ -89,9 +119,9 @@
   {
    "id": "c6",
    "field": "relationship",
-   "statement": "Gennadius says Commodian came to faith from secular studies, followed Tertullian, Lactantius and Papias, and taught a voluntary love of poverty.",
+   "statement": "Gennadius says Commodian followed Tertullian, Lactantius and Papias and taught voluntary poverty. Dombart (1887) holds that Lactantius was later than Commodian; Monceaux (1905) that Commodian borrowed from Lactantius.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
@@ -102,6 +132,16 @@
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
      "line": 42436,
      "words": "Tertullian, Lactantius and Papias as authorities"
+    },
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 205,
+     "words": "At  Lactantium  aetate  non  prio"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 37764,
+     "words": "c’est donc Commodien qui est l’emprunteur"
     }
    ]
   },

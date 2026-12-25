@@ -38,7 +38,7 @@
   {
    "id": "c2",
    "field": "uncertainty",
-   "statement": "A Migne editor's note, badly scanned, reports disagreement: editors of Gregory gave the poem to him, while Combefis and many manuscripts give it to Amphilochius.",
+   "statement": "A Migne editor's note, badly scanned, reports that Combefis and many manuscripts give the poem to Amphilochius. The note itself appears to side with the editors who keep it for Gregory.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -51,6 +51,11 @@
      "file": "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857.txt",
      "line": 133521,
      "words": "σοπβγπιαὶ ρίωτὶπιονιπι εοάϊοιια"
+    },
+    {
+     "file": "gregory-nazianzen_epistulae-carmina-pg37-grc-lat_migne1857.txt",
+     "line": 133531,
+     "words": "Νιμῖ ἰσίίμτ ξαμδα ἐξὶ, σὰν Οτεφοτὶο"
     }
    ]
   },

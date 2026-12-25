@@ -10,12 +10,12 @@
   20447,
   20690
  ],
- "in_brief": "A short confession of faith in Father, Son and Spirit, with comment insisting the Son is not a creature. The edition gives it as Athanasius's, though the editor reports one scholar's doubt. Its date is uncertain; he would place it early, before the anti-Arian treatises.",
+ "in_brief": "A short confession of faith in Father, Son and Spirit, with comment insisting the Son is not a creature. The edition gives it as Athanasius's, but two other editors doubt or deny this. Its date is uncertain; the edition's editor would place it early, before the anti-Arian treatises.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The edition gives this as Athanasius's. It reports that Swainson doubted this; the editor, Robertson, finds no cogent reason for the doubt and argues the tract is genuine.",
+   "statement": "Robertson's edition gives and defends it as Athanasius's, against Swainson's doubts. Loofs (1924) denies this and places it in Eustathius's circle of tradition. The editor of Cyril calls its authenticity somewhat doubtful.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -26,6 +26,26 @@
     {
      "line": 20483,
      "words": "but without any cogent reason"
+    },
+    {
+     "file": "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt",
+     "line": 1131,
+     "words": "in der ,expositio fidei"
+    },
+    {
+     "file": "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt",
+     "line": 1135,
+     "words": "hier nicht Athanasius redet"
+    },
+    {
+     "file": "paul-samosata_paulus-von-samosata-fragmente-tu44-5-deu-grc_loofs1924.txt",
+     "line": 1146,
+     "words": "Traditionskreise des Eustathius an"
+    },
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 13358,
+     "words": "somewhat doubtful authenticity"
     }
    ]
   },
@@ -176,7 +196,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "It calls the Son \"like\" the Father. Robertson notes this word later became a rival party's watchword, and that Athanasius later rejected it as misleading.",
+   "statement": "It calls the Son \"like\" the Father, later the Acacian party's watchword. Robertson says Athanasius came to qualify this word, then reject it, though he adds \"Yet see\" with two further passages.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -187,6 +207,14 @@
     {
      "line": 20559,
      "words": "later still, rejected the Word"
+    },
+    {
+     "line": 20558,
+     "words": "would not use it without qualification"
+    },
+    {
+     "line": 20560,
+     "words": "note 9). Yet see"
     }
    ]
   },
@@ -210,7 +238,7 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "Robertson finds it close to the \"Longer Discourse on the Faith\" (Sermo Major de Fide), which he links with Athanasius's writings from before the Arian dispute.",
+   "statement": "Robertson finds it close to the \"Longer Discourse on the Faith\" (Sermo Major de Fide), which he links with Athanasius's pre-Arian treatises but also calls puzzling in many ways.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -221,6 +249,10 @@
     {
      "line": 20466,
      "words": "this Statement to the"
+    },
+    {
+     "line": 7444,
+     "words": "This is a puzzling document in many ways"
     }
    ]
   },
@@ -267,7 +299,7 @@
     "C1.S2"
    ],
    "establishes": "A compact confession: one God the Father; the Son begotten eternally, very God, who took humanity, died, rose and will judge; and the Holy Spirit.",
-   "limit": "One author's statement as translated, not a council's creed. Its date is uncertain, and it uses \"like\" language its author is said to have later dropped."
+   "limit": "One author's statement as translated, not a council's creed. Its date is uncertain, and it uses \"like\" language that Robertson says Athanasius later rejected."
   },
   {
    "id": "p2",

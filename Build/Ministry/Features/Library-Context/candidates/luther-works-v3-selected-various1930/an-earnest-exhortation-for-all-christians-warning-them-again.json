@@ -75,9 +75,9 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The editor thinks rumours of the disturbances in Wittenberg on 3 December 1521 reached Luther on his way there from the Wartburg and prompted the work.",
+   "statement": "This volume's editor thinks rumours of the Wittenberg disturbances, reaching Luther on his way there, prompted the work. The volume two introduction says he sensed the unrest during the visit itself.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 10474,
@@ -86,19 +86,28 @@
     {
      "line": 10475,
      "words": "For it seems impossible not to believe that rumors"
+    },
+    {
+     "file": "luther_works-v2-selected_jacobs-spaeth1916.txt",
+     "line": 14493,
+     "words": "sensed the unrest in Wittenberg and elsewhere"
     }
    ]
   },
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "The text itself says there seems danger of an insurrection in which clergy might be murdered or exiled unless they reform.",
+   "statement": "The text says there seems danger of an insurrection in which clergy might be murdered or exiled unless they reform, though Luther is confident no general one will come.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 10657,
      "words": "revealed and brought to shame. Now it seems probable"
+    },
+    {
+     "line": 10696,
+     "words": "But I feel quite confident, and have no fear"
     }
    ]
   },
@@ -287,7 +296,7 @@
    "speaker": "Luther",
    "questions": [],
    "establishes": "If rulers will not act, Christians should confess sin, pray and spread the gospel; Luther says words have already hurt the papacy more than arms.",
-   "limit": "His own estimate of his preaching's effect. The editor notes that he claims no form of inspiration, only to declare the truth of the gospel."
+   "limit": "His own estimate of his preaching's effect. Luther says his words are Christ's; the editor's note says he claims no form of inspiration, but the scan cuts that note off before its end."
   },
   {
    "id": "p4",
@@ -306,7 +315,7 @@
     "C6.S4"
    ],
    "establishes": "Luther rebukes rash followers and asks that no one take a party name from him, since Christ alone is master.",
-   "limit": "His wish in this text; it does not show how followers were actually named."
+   "limit": "His wish in this text. He also complains that some already want to be considered good Lutherans; that is his own report, and it does not show how widely the name was used."
   },
   {
    "id": "p5",

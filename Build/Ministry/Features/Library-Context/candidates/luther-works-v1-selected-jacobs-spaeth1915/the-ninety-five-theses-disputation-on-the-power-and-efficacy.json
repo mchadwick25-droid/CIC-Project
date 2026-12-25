@@ -2,7 +2,7 @@
  "schema_version": 1,
  "work_key": "luther-works-v1-selected-jacobs-spaeth1915/the-ninety-five-theses-disputation-on-the-power-and-efficacy",
  "file": "luther_works-v1-selected_jacobs-spaeth1915.txt",
- "title": "The Ninety-Five Theses on indulgences, with three covering letters",
+ "title": "The Ninety-Five Theses on indulgences, with three explanatory letters",
  "row_ids": [
   "luther_works-v1-selected_jacobs-spaeth1915--the-ninety-five-theses-disputation-on-the-power-and-efficacy"
  ],
@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The theses are put forward under the presidency of Martin Luther, lecturer at Wittenberg; the letters with them are signed by him.",
+   "statement": "The theses are put forward under the presidency of Martin Luther, lecturer at Wittenberg; the three letters with them carry his name as sender.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,13 +26,21 @@
     {
      "line": 1098,
      "words": "Brother Martin Luther."
+    },
+    {
+     "line": 1620,
+     "words": "Brother Martin Luther,"
+    },
+    {
+     "line": 1807,
+     "words": "Martin Luther,"
     }
    ]
   },
   {
    "id": "c2",
    "field": "date",
-   "statement": "The theses are headed 31 October 1517 and the archbishop's letter is dated the same eve. The letters to Staupitz and Leo X are dated 1518.",
+   "statement": "The theses are headed 31 October 1517 and the archbishop's letter is dated the same eve. The letters to Staupitz and Leo X, sent with Luther's later defence of the theses, are dated 1518.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -47,6 +55,14 @@
     {
      "line": 1744,
      "words": "Wittenberg, Day of the Holy Trinity, MDXVIII"
+    },
+    {
+     "line": 1797,
+     "words": "LETTER TO POPE LEO X, ACCOMPANYING THE \"RESOLUTIONS\" TO THE XCV"
+    },
+    {
+     "line": 800,
+     "words": "accompany the \"Resolutions,\" [36] an exhaustive explanation and"
     }
    ]
   },
@@ -117,7 +133,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The 1915 translator says Luther was then a devoted servant of the pope and aimed at abuses, not at the whole of Roman teaching.",
+   "statement": "The 1915 translator says Luther was then a devoted servant of the pope, attacking what he took to be mere abuses, and did not see how far he had already diverged from Roman teaching.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -128,6 +144,14 @@
     {
      "line": 515,
      "words": "remember that the Theses were no attempt at a searching"
+    },
+    {
+     "line": 513,
+     "words": "entirely without suspicion of the extent to which he had inwardly"
+    },
+    {
+     "line": 517,
+     "words": "but were directed against what Luther conceived to be merely"
     }
    ]
   },

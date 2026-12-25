@@ -17,9 +17,9 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Schaff says it was built on two Latin drafts by Ursinus and a German draft by Olevianus, and calls Ursinus its chief author.",
+   "statement": "Schaff says it was built on two Latin drafts by Ursinus, its chief author, and a German draft by Olevianus, and calls it a joint work. Nevin (1852) sees in it Ursinus's mind alone.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1938,
@@ -28,6 +28,15 @@
     {
      "line": 1854,
      "words": "the chief author of the Heidelberg"
+    },
+    {
+     "line": 1942,
+     "words": "produced a joint work which is far superior"
+    },
+    {
+     "line": 600,
+     "words": "Ursinus  and  of  no  one  besides",
+     "file": "ursinus_commentary-on-the-heidelberg-catechism_williard1852.txt"
     }
    ]
   },
@@ -178,9 +187,9 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Schaff reports three official editions in 1563. The first lacks Question 80, the second has part of it, the third gives it in full.",
+   "statement": "Schaff reports three official editions in 1563: the first lacks Question 80, the second has part, the third all of it. Nevin's older introduction (1852) says the first two lack its denunciation of the mass.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1964,
@@ -189,6 +198,11 @@
     {
      "line": 1975,
      "words": "In the first edition this question was"
+    },
+    {
+     "line": 715,
+     "words": "wanting  in  the  first  two  editions",
+     "file": "ursinus_commentary-on-the-heidelberg-catechism_williard1852.txt"
     }
    ]
   },
@@ -357,7 +371,7 @@
     "C4.S4"
    ],
    "establishes": "The believer's only comfort is belonging to Christ, who paid for sin and assures of eternal life; three things must be known: sin, deliverance, gratitude.",
-   "limit": "Only two questions. The German is badly scanned and the Latin has scan errors; the English versions differ, and all but the last follow the Latin."
+   "limit": "Two questions only; German and Latin scans are damaged. English versions differ: Schaff says all but the last follow the Latin, though the 1771 American version seems to have used the Dutch too."
   },
   {
    "id": "p4",

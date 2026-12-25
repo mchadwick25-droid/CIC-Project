@@ -28,7 +28,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The advertisement places Book I at the close of 418 or early 419, and judges that Book II must belong to 420.",
+   "statement": "The advertisement places Book I at the close of 418 or early 419 and Book II in 420; Warfield's introduction appears to date Book II late 420 or early 421.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -39,6 +39,14 @@
     {
      "line": 12353,
      "words": "must be assigned to the year 420"
+    },
+    {
+     "line": 1546,
+     "words": "wrote at once two treatises"
+    },
+    {
+     "line": 1575,
+     "words": "These books were written late in 420, or early in 421"
     }
    ]
   },
@@ -295,7 +303,7 @@
    "questions": [
     "C4.S6"
    ],
-   "establishes": "Faithfulness in unbelievers is a gift of God badly used; chastity not devoted to the true God he will not call true chastity.",
+   "establishes": "Unbelievers may keep faith with a spouse, a blessing of nature, but without faith they turn it to sin; chastity not devoted to the true God he will not call true chastity.",
    "limit": "A severe argument made in this controversy; it does not say such people do no outward good."
   },
   {
@@ -396,7 +404,7 @@
     "C4.S4",
     "C7.S5"
    ],
-   "establishes": "Baptism is given once; sins committed afterwards are still forgiven, with the Lord's Prayer as daily cleansing, and the church is not yet spotless.",
+   "establishes": "Baptism is given once, and through it sins committed before and after are pardoned; repentance, the Lord's Prayer as daily cleansing, and alms avail only the baptised. The church is not yet spotless.",
    "limit": "A brief account within the argument; it does not describe public penance."
   },
   {

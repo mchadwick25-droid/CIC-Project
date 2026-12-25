@@ -88,6 +88,11 @@
     {
      "line": 12319,
      "words": "some who preach and teach the word of God among you"
+    },
+    {
+     "line": 28529,
+     "words": "I am told that some among you who are catechists and",
+     "file": "npnf204_athanasius-select-works-letters.xml"
     }
    ]
   },
@@ -132,13 +137,18 @@
   {
    "id": "c8",
    "field": "date",
-   "statement": "The American editor gives Dionysius the years 259-269. The editor of Athanasius puts the complaint brought to Rome against the Alexandrian bishop at about 260.",
+   "statement": "The American editor gives Dionysius the years 259-269; the editor of Eusebius, following Lipsius, ends them in 268. The editor of Athanasius puts the complaint against the Alexandrian bishop at about 260.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 12276,
      "words": "259-269.] Dionysius"
+    },
+    {
+     "line": 41774,
+     "words": "According to Lipsius, then, he was bishop until",
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
     },
     {
      "line": 29228,
@@ -217,9 +227,9 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "He attacks dividing God into three separate hypostases. The editor of Athanasius notes that Dionysius of Alexandria insisted on three hypostases, in contrast to Rome's language, so the two did not use the word alike.",
+   "statement": "He attacks dividing God into three separate hypostases; Dionysius of Alexandria maintained three. Feltoe (1904) says they used the word differently. The Athanasius volume notes scholars divided on whether the two disputed this.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 12317,
@@ -228,6 +238,16 @@
     {
      "line": 30024,
      "words": "while Dionysius of Alexandria",
+     "file": "npnf204_athanasius-select-works-letters.xml"
+    },
+    {
+     "line": 17359,
+     "words": "the truth is that the two combatants were using the word",
+     "file": "dionysius-alexandria_letters-and-other-remains-grc_feltoe1904.txt"
+    },
+    {
+     "line": 20415,
+     "words": "acutely points out, though Maran and the President of Magdalen",
      "file": "npnf204_athanasius-select-works-letters.xml"
     }
    ]

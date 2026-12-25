@@ -10,7 +10,7 @@
   43239,
   43300
  ],
- "in_brief": "A summary of the canonical letter of Gregory, bishop of Neocaesarea, on Christians' conduct during a barbarian invasion: captives who ate with invaders, plunderers, informers and finders of goods. The held editors judge the last canon, on stages of penance, a later addition. A fuller translation is held elsewhere.",
+ "in_brief": "A summary of the canonical letter of Gregory, bishop of Neocaesarea, on Christians' conduct during a barbarian invasion: captives who ate with invaders, plunderers, informers and finders of goods. Several editors judge the last canon, on stages of penance, an addition; Balsamon treats it as Gregory's. A fuller translation is held elsewhere.",
  "claims": [
   {
    "id": "c1",
@@ -28,7 +28,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The held editors disagree. Johnson says about 240, under Gallienus; the other translation's editor says 258 or 262, and dates Gallienus's reign 259 to 267; the Pedalion reports 263.",
+   "statement": "Editors disagree. Johnson says about 240, under Gallienus; the other translation's editor says 258 or 262; the Pedalion reports 263; Harnack (1904) says only after 254, noting that 258 is usual.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -42,21 +42,26 @@
      "words": "There are scholia in Latin"
     },
     {
-     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
-     "line": 2260,
-     "words": "the days of Gallienus"
-    },
-    {
      "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
      "line": 49059,
      "words": "ταύτην ἔγραψε τὴν κανονικὴν ἐπιστολὴν ἐν ἔτει 263"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5891,
+     "words": "nähere  Bestimmung  als  nach  d.  J.  254"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5892,
+     "words": "Gewöhnlich  nennt  man  das  J.  258."
     }
    ]
   },
   {
    "id": "c3",
    "field": "audience",
-   "statement": "Johnson thinks it went to every bishop of Gregory's province; the other translation's editor calls the addressee unnamed, and supposes him bishop of the nearest apostolic see.",
+   "statement": "Editors disagree. Johnson: every bishop of Gregory's province; the other translation's editor: the bishop of the nearest apostolic see; the Pedalion: Dionysius of Alexandria or his successor Maximus; Harnack: probably the metropolitan of Pontus.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -68,6 +73,16 @@
      "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
      "line": 2257,
      "words": "bishop; one of his suffragans, some think. I suppose, rather, he"
+    },
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 49064,
+     "words": "πρὸς τὸν Μάξιμον τὸν διάδοχον τοῦ Διονυσίου"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5978,
+     "words": "richtet  sich  aber  wohl  an  den"
     }
    ]
   },
@@ -109,7 +124,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "It is a letter arranged as canons, setting who is excused and which stage of penance others must take.",
+   "statement": "It is a letter, here divided into canons, setting who is excused and which stage of penance others must take. Harnack (1904) says the division into canons is not original.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -120,15 +135,20 @@
     {
      "line": 43281,
      "words": "But if they discover themselves, and make restitution,"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 6009,
+     "words": "Einteilung  in  Canones  ist  nicht"
     }
    ]
   },
   {
    "id": "c7",
    "field": "uncertainty",
-   "statement": "Canon XI, on the stations of penitents, is judged not Gregory's by Johnson, by the other translation's editor and by the Pedalion's commentator.",
+   "statement": "Canon XI, on the stations of penitents, is judged not Gregory's by Johnson, the other translation's editor and the Pedalion's commentator; Balsamon, quoted in the other translation, treats it as his.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 43297,
@@ -143,6 +163,11 @@
      "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
      "line": 49662,
      "words": "ὁ Κανὼν οὗτος νὰ μὴ φαίνεται νὰ ἦναι γνήσιος"
+    },
+    {
+     "file": "anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+     "line": 1993,
+     "words": "saint has defined shortly five several positions for the penitent; but"
     }
    ]
   },
@@ -222,13 +247,18 @@
   {
    "id": "c12",
    "field": "perspective",
-   "statement": "Gregory writes as a bishop concerned with discipline; he leaves the case of informers and killers to a common decision of holy men gathered together.",
+   "statement": "The letter speaks in Gregory's name on discipline, leaving informers and killers to a common decision of holy men gathered together. Harnack (1904) thinks it seems to come from a synod.",
    "basis": "text",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 43278,
      "words": "hearers, till holy men assembled together do agree in common upon what"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5977,
+     "words": "Der  Brief  scheint"
     }
    ]
   },
@@ -276,7 +306,7 @@
     "C11.S2"
    ],
    "establishes": "Food eaten in captivity is not treated as idol food, especially as the invaders are reported not to sacrifice to idols; assaulted women are not guilty of fornication unless their earlier life was lewd.",
-   "limit": "A summary of one bishop's ruling for a particular invasion; the fuller translation gives his scriptural reasons."
+   "limit": "A summary of a ruling under one bishop's name for a particular invasion; the fuller translation gives his scriptural reasons."
   },
   {
    "id": "p2",
@@ -295,7 +325,7 @@
     "C7.S5"
    ],
    "establishes": "Plunderers are excommunicated, excuses about found or lost goods are refused, and those detaining escaped captives are to be investigated.",
-   "limit": "One region's crisis seen by its bishop, in a condensed form."
+   "limit": "One region's crisis, in a letter under its bishop's name and in a condensed form."
   },
   {
    "id": "p3",
@@ -309,14 +339,14 @@
     "line": 43293,
     "words": "The station of Mourners is without the gate of the"
    },
-   "speaker": "Gregory Thaumaturgus, condensed; Canon XI is judged a later addition",
+   "speaker": "Gregory Thaumaturgus, condensed; several editors judge Canon XI an addition",
    "questions": [
     "C7.S5",
     "C4.S4",
     "C7.S4"
    ],
    "establishes": "Those who helped the invaders are barred even from hearing until holy men meet and decide; restitution and confession bring lighter penance; the last canon places each penitent group.",
-   "limit": "Canon XI is judged not Gregory's, so it should not be quoted as his; Canon VIII loses its subject in this epitome."
+   "limit": "Several editors judge Canon XI not Gregory's, so it should not be quoted as his; Canon VIII loses its subject in this epitome."
   }
  ]
 }

@@ -282,10 +282,18 @@
   {
    "id": "c16",
    "field": "uncertainty",
-   "statement": "The introduction's dates for related works need checking: it dates the treatise on rebaptism 1538, yet later quotes it as Luther's fuller answer to an Anabaptist reaction of 1528.",
+   "statement": "Two dates in the introduction need checking: the Large Catechism is given as 1519, but 1529 elsewhere in this volume; the treatise on rebaptism as 1538, though tied to an Anabaptist reaction of 1528.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
+    {
+     "line": 1973,
+     "words": "Large Catechism (1519)"
+    },
+    {
+     "line": 6206,
+     "words": "_Large Catechism_ (1529)"
+    },
     {
      "line": 1974,
      "words": "_Von der Wiedertaufe_ (1538)"

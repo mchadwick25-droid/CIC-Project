@@ -15,10 +15,14 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The canons are a council's decrees, speaking as a synod. The editor says only about a dozen bishops attended, and the presiding bishop is uncertain.",
+   "statement": "The canons are a council's decrees, speaking as a synod. The editor says only about a dozen bishops attended; Hefele finds lists varying from twelve to eighteen. The presiding bishop is uncertain.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "line": 7366,
+     "words": "the holy Synod commands"
+    },
     {
      "line": 6737,
      "words": "Only about a dozen bishops were present"
@@ -26,6 +30,11 @@
     {
      "line": 6743,
      "words": "It is not certain whether Vitalis,"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt",
+     "line": 13122,
+     "words": "put down between twelve and eighteen"
     }
    ]
   },
@@ -177,7 +186,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "A later commentator notes that Trullo's sixth canon annuls Ancyra's tenth, which let deacons marry after ordination if they had declared this beforehand.",
+   "statement": "A later commentator notes that Trullo's sixth canon annuls Ancyra's tenth, which let deacons marry after ordination if they had declared this at their ordination.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -255,8 +264,8 @@
     "C4.S4",
     "C6.S8"
    ],
-   "establishes": "Presbyters and deacons who sacrificed but sincerely returned keep rank, not functions. Those forced while professing Christ and showing grief are guiltless; such laymen, if upright, may be ordained.",
-   "limit": "One council's rule. The notes beneath are by later writers, and canon III's Greek is called obscure."
+   "establishes": "Presbyters and deacons who sacrificed but sincerely returned keep rank, not functions; bishops may vary this for deacons. Those forced while professing Christ and showing grief are guiltless; such laymen, if upright, may be ordained.",
+   "limit": "One council's rule. The notes beneath are by later writers, and one phrase in canon III is called obscure."
   },
   {
    "id": "p2",
@@ -297,7 +306,7 @@
     "C6.S6",
     "C8.S4"
    ],
-   "establishes": "A deacon who declared at ordination he must marry may do so and serve; one who was silent loses the office. Betrothed girls carried off are restored to their betrothed, even if violated.",
+   "establishes": "A deacon who declared at ordination he must marry may do so and serve; one silent then who later marries loses the office. Betrothed girls carried off are restored to their betrothed, even if violated.",
    "limit": "Rules of this council. A later commentator, quoted elsewhere in the volume, says Trullo's sixth canon annulled the deacon rule."
   },
   {
@@ -318,7 +327,7 @@
     "C8.S4"
    ],
    "establishes": "Those who break professed virginity do the penance of the twice-married; adultery carries seven years. For women who destroy what they conceived in fornication, or make abortion drugs, exclusion until death becomes ten years.",
-   "limit": "One council's penance rules. The excursus on second marriages between canons XIX and XX is the editor's, and the notes dispute whom canon XX punishes."
+   "limit": "One council's penance rules. The excursus on second marriages between canons XIX and XX is the editor's, much of it quoted from J. M. Ludlow, and the notes dispute whom canon XX punishes."
   },
   {
    "id": "p5",
@@ -336,7 +345,7 @@
    "questions": [
     "C13.S6"
    ],
-   "establishes": "Wilful killers do penance until death; involuntary killing carries five years, divination and sorcery five; a seduction ending in suicide brings ten.",
+   "establishes": "Wilful killers do penance for life, with full communion at its end; involuntary killing carries five years, divination and sorcery five. The parties to a seduction ending in suicide join the co-standers after ten years.",
    "limit": "Penalties of one council; a note observes that penance for killing varied between churches. In canon XXIV \"of the heathen\" rests on the translator's chosen reading."
   }
  ]

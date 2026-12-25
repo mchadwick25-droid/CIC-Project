@@ -18,8 +18,8 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Socrates Scholasticus wrote it. The editor, A. C. Zenos, says he was born in Constantinople and always remained a resident there.",
-   "basis": "editor",
+   "statement": "Socrates Scholasticus wrote it. He says he was born and educated in Constantinople and is living there as he writes. The editor, A. C. Zenos, says he always remained a resident.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
@@ -27,8 +27,8 @@
      "words": "SOCRATES SCHOLASTICUS."
     },
     {
-     "line": 696,
-     "words": "He was born in Constantinople."
+     "line": 16777,
+     "words": "living at Constantinople, where I was born and"
     },
     {
      "line": 801,
@@ -328,12 +328,7 @@
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "place",
-   "looked_in": "a statement of where the history was written: the editor's introduction, lines 527-1822, and the openings and close of the books"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -371,7 +366,8 @@
     "C6.S6"
    ],
    "establishes": "In this account the bishops proposed forbidding already married clergy relations with their wives; Paphnutius opposed it, and the assembly left it to each husband.",
-   "limit": "A report written more than a century after the council. Paphnutius also upholds, as old tradition, that those already ordained should not marry."
+   "limit": "A report written more than a century after the council. Baronius and Valesius thought the story apocryphal; Hefele defends it. Paphnutius also upholds, as old tradition, that those already ordained should not marry.",
+   "read_with": "Hefele's discussion, quoted in npnf214_seven-ecumenical-councils.xml, lines 6206-6311"
   },
   {
    "id": "p3",

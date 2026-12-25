@@ -109,8 +109,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1645,
-     "words": "essentially the semi-Pelagian position"
+     "line": 1681,
+     "words": "until he could deal with semi-Pelagianism also"
     },
     {
      "line": 21808,
@@ -235,7 +235,7 @@
   {
    "id": "c13",
    "field": "language",
-   "statement": "Augustine wrote in Latin; the title is De dono perseverantiae. This volume gives an English translation revised against the Latin.",
+   "statement": "Augustine wrote in Latin; this volume gives the Latin title as De Dono Perseverantiae. It prints an English translation revised against the Latin.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -286,13 +286,23 @@
   {
    "id": "c16",
    "field": "uncertainty",
-   "statement": "The 1887 introduction thinks it probable, not certain, that the Hilary addressed here is the man who had written to Augustine from Sicily.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "Who this Hilary was is disputed. The 1887 introduction thinks him probably the man who wrote from Sicily; Ussher calls him Hilary of Arles; the Cassian volume's editor says he was not.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 1684,
      "words": "not certain that this is the same Hilary"
+    },
+    {
+     "file": "ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864.txt",
+     "line": 28530,
+     "words": "Hilarius Arelatensis"
+    },
+    {
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+     "line": 15694,
+     "words": "by one Hilary (a layman, not to"
     }
    ]
   }

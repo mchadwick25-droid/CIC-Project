@@ -28,13 +28,33 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "An editor's note says the Retractations list this work next after On the Good of Marriage, which belongs to the year 401.",
+   "statement": "An editor's note puts this work next after On the Good of Marriage, of 401. The held Latin Retractations list it just before that book, and another held introduction dates both to 400.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 40695,
      "words": "This work is placed in the Retractations next after"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 1295,
+     "words": "De opere monachorum liber"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 1296,
+     "words": "De bono coniugali liber"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2594,
+     "words": "against monastic idleness (400)"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 2595,
+     "words": "bono conjugali adv. Jovinianum (400)"
     }
    ]
   },
@@ -173,13 +193,29 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "Augustine does not claim to know what work Paul did or when he found time, only that the texts show he did bodily work.",
+   "statement": "Augustine first sets aside what work Paul did, then says scripture names it: tent-making. When Paul found time to work he calls hard to make out, though Paul says he worked day and night.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 41362,
      "words": "Suppose I do not know; nevertheless that he did bodily work"
+    },
+    {
+     "line": 41403,
+     "words": "hindered from preaching the Gospel, who can make out?"
+    },
+    {
+     "line": 41404,
+     "words": "that he wrought at hours of both day and night"
+    },
+    {
+     "line": 41753,
+     "words": "There also is said at"
+    },
+    {
+     "line": 41759,
+     "words": "of the same craft he abode with them, doing work"
     }
    ]
   },

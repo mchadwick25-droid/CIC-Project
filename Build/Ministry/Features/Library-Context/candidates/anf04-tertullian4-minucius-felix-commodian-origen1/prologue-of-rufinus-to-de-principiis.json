@@ -72,7 +72,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Held editors differ by a year: the editor of Jerome's letters dates the preface to A.D. 398, the editor of Rufinus's works to A.D. 397.",
+   "statement": "The editor of Jerome's letters dates the preface to A.D. 398. The volume of Rufinus's works heads it A.D. 397, but its life of Rufinus says it was published in Rome early in 398.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -85,6 +85,11 @@
      "line": 45693,
      "words": "Addressed to Macarius, at Pinetum",
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 44222,
+     "words": "published in Rome early in the year 398"
     }
    ]
   },

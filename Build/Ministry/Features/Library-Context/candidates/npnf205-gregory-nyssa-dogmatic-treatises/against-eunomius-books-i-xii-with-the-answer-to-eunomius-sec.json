@@ -54,9 +54,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The volume's chronology, based on Heyns and Rupp, dates Books I-XII to 382-3 and the Answer to Eunomius' Second Book to 384.",
+   "statement": "The volume's chronology, based on Heyns and Rupp, dates Books I-XII to 382-3 and the Answer to 384. A note in the same volume has an instalment of the twelve read at Constantinople in 381.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 427,
@@ -65,15 +65,19 @@
     {
      "line": 431,
      "words": "384. Answer to Eunomius' Second Book."
+    },
+    {
+     "line": 27861,
+     "words": "twelve books, of which an instalment only was read to Gregory the"
     }
    ]
   },
   {
    "id": "c4",
    "field": "dependency",
-   "statement": "The editor says the twelve books answer Eunomius's \"Apologia Apologiae\", itself a reply to Basil's Refutation, and that Gregory answered a further pamphlet later, in the Answer to the Second Book.",
+   "statement": "The NPNF editor says the twelve books answer Eunomius's \"Apologia Apologiae\" and the Answer to the Second Book came later. The Acta Sanctorum editor puts the Answer before Books III-XII, as numbered here.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 2830,
@@ -82,6 +86,25 @@
     {
      "line": 2832,
      "words": "during the composition of Gregory's 12 Books: and was afterwards"
+    },
+    {
+     "file": "acta-sanctorum_martii-tomus-2-lat_palme1865.txt",
+     "line": 15472,
+     "words": "cui succedunt"
+    },
+    {
+     "file": "acta-sanctorum_martii-tomus-2-lat_palme1865.txt",
+     "line": 15474,
+     "words": "tertius Gregorii labor adversus Eunomium"
+    },
+    {
+     "file": "acta-sanctorum_martii-tomus-2-lat_palme1865.txt",
+     "line": 15482,
+     "words": "Legitime decertantibus laborum"
+    },
+    {
+     "line": 12004,
+     "words": "If, when a man \"strives lawfully"
     }
    ]
   },
@@ -186,7 +209,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "Numbering varies. The Munich and Venice manuscripts call the last part an answer to Eunomius's second essay. The 1615 Paris edition heads it Essay XII; the 1638 edition numbers the preceding book XII.",
+   "statement": "Numbering varies. The Munich and Venice manuscripts call the last part an answer to Eunomius's second essay. Both Paris editions, 1615 and 1638, head it Essay XII, though 1638 also names the preceding book XII.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -310,7 +333,7 @@
     "C2.S3",
     "C2.S4"
    ],
-   "establishes": "Divides being into uncreated and created, puts Father, Son and Spirit together as uncreated, and names what distinguishes each.",
+   "establishes": "Divides being into what the mind grasps and what the senses grasp, then divides the unseen into uncreated and created. Puts Father, Son and Spirit together as uncreated, and names what distinguishes each.",
    "limit": "A technical argument against ranking the Persons; it is one theologian's exposition inside a controversy."
   },
   {
@@ -357,7 +380,7 @@
    "label": "Tradition handed down",
    "ref": "Book IV, §6",
    "lines": [
-    14509,
+    14505,
     14557
    ],
    "anchor": {

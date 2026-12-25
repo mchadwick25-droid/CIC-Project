@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The editor conjectures a date about 335, before Athanasius's first exile, while saying there is no conclusive evidence beyond the limit of 342.",
+   "statement": "The editor conjectures about 335, before Athanasius's first exile, but his list of writings gives 328-335 with a question mark. He finds no conclusive evidence beyond the limit of 342.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -60,6 +60,10 @@
     {
      "line": 20732,
      "words": "we may conjecturally place it about 335"
+    },
+    {
+     "line": 7293,
+     "words": "In Illud Omnia"
     }
    ]
   },
@@ -172,9 +176,9 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "The editor says Athanasius later dropped this reading: in Orations III.35 he explains the text to protect the Son's distinct existence against Sabellians.",
+   "statement": "The editor says Athanasius later dropped this reading for one against Sabellians (Orations III.35), conceding nothing to the Arians. Yet III.39 quotes the saying and refers what the Son received to his flesh.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 20719,
@@ -183,6 +187,18 @@
     {
      "line": 20721,
      "words": "he explains it of the Son, as safeguarding"
+    },
+    {
+     "line": 20723,
+     "words": "does not involve any concession to the Arian use"
+    },
+    {
+     "line": 52776,
+     "words": "mentions, not for His own sake, but for the flesh"
+    },
+    {
+     "line": 52780,
+     "words": "He asked then glory, yet He had said, ‘All things"
     }
    ]
   },
@@ -290,7 +306,7 @@
     "C1.S3"
    ],
    "establishes": "He describes the fall's ruin and says all was delivered to the Word made man, as to a physician, to restore it, bear the judgment and abolish death.",
-   "limit": "One account within an argument about a single verse, not a full treatment of salvation."
+   "limit": "One account within an argument about a single verse, not a full treatment of salvation. The editor notes that the scene of the Son offering to be sent stands alone in Athanasius's writings."
   },
   {
    "id": "p3",

@@ -62,8 +62,8 @@
   {
    "id": "c4",
    "field": "uncertainty",
-   "statement": "The writer calls its issuer 'bishop of bishops' without a name. The editorial notes suggest Victor or his successor Zephyrinus.",
-   "basis": "editor",
+   "statement": "The writer calls its issuer 'bishop of bishops' without a name. The 1885 edition's notes suggest Victor or Zephyrinus; Koch (1930) holds it was Callistus of Rome; Benson (1897) thinks a bishop of Carthage.",
+   "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
@@ -73,6 +73,16 @@
     {
      "line": 7183,
      "words": "Zephyrinus (de Genoude): Zephyrinus or (his predecessor) Victor"
+    },
+    {
+     "file": "koch_cathedra-petri-deu_1930.txt",
+     "line": 796,
+     "words": "und zwar Kallist (217—222) gewesen sei"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 3665,
+     "words": "Pudicitia  was  addressed  to  the  then  bishop  of  Carthage"
     }
    ]
   },
@@ -258,9 +268,9 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The 1885 editor calls Tertullian's words against the Shepherd here 'rabid', and says he speaks of it respectfully in On Prayer.",
+   "statement": "The 1885 editor calls Tertullian's words against the Shepherd here 'rabid' but finds On Prayer respectful. The introduction to Hermas in volume 2 cites the same On Prayer chapter when saying he scorns the book.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 9668,
@@ -269,6 +279,16 @@
     {
      "line": 9670,
      "words": "where he speaks respectfully"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 532,
+     "words": "The only voice of antiquity decidedly opposed to"
+    },
+    {
+     "file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+     "line": 534,
+     "words": "c. xvi. and rejects it with scorn"
     }
    ]
   },

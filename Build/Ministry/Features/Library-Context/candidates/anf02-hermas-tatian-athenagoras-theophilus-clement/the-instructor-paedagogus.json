@@ -10,7 +10,7 @@
   18645,
   27249
  ],
- "in_brief": "Clement of Alexandria's three books on Christ the Word as Instructor, who trains believers in conduct. The first presents the Instructor; the other two give rules for daily life, such as dress, food, drink and sleep. Clement exposes the luxury around him sternly and often with caustic wit. Much of one chapter is left in Latin in this edition.",
+ "in_brief": "Clement of Alexandria's three books on Christ the Word as Instructor, who trains believers in conduct. The first presents the Instructor; the other two give rules for daily life, such as dress, food, drink and sleep. The editor says Clement exposes the luxury around him sternly and often with caustic wit. Much of one chapter is left in Latin in this edition.",
  "claims": [
   {
    "id": "c1",
@@ -66,17 +66,26 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The editor holds that The Instructor came shortly after the Exhortation and shortly before the Stromata, and that all three were likely finished before Clement left Alexandria in 202.",
+   "statement": "The editor says The Instructor came shortly after the Exhortation and shortly before the Stromata, which he finds clear from Clement's own statements.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14994,
+     "words": "of the Pædagogus preceded by a short time that of the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The editor thinks it likely that the Stromata was complete before Clement left Alexandria in 202, which would put The Instructor earlier still.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 14991,
      "words": "It is likely"
-    },
-    {
-     "line": 14994,
-     "words": "of the Pædagogus preceded by a short time that of the"
     }
    ]
   },
@@ -171,6 +180,10 @@
     {
      "line": 26855,
      "words": "and for you to listen to the Teacher"
+    },
+    {
+     "line": 26856,
+     "words": "the instruction of those that are full-grown, as Clemens does in the"
     }
    ]
   },
@@ -211,7 +224,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The closing hymn's verse translation adds words for the sake of English verse; a literal translation follows it and is the safer one to quote.",
+   "statement": "The editor's note says the closing hymn's verse translation adds words for the sake of English verse; a literal translation is printed after it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -423,7 +436,7 @@
    "questions": [
     "C7.S4"
    ],
-   "establishes": "Clement asks men and women to go to church modestly and silently, women veiled; he complains that some carry on differently afterwards and make the churches resound with kissing.",
+   "establishes": "Clement asks men and women to go to church modestly and silently, women veiled. He complains that some change manners on leaving, and separately that some make churches resound with a kiss but lack love.",
    "limit": "Instruction and complaint from one teacher. The editor takes 'church' here to mean the place of worship."
   }
  ]

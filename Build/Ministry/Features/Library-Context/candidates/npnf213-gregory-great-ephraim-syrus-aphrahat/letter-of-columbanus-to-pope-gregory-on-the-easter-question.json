@@ -53,13 +53,18 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The editor reports that the Benedictines assign the letter to 598 or 599, and so placed it at the end of Book IX.",
+   "statement": "Barmby reports that the Benedictines assign the letter to 598 or 599, and so placed it at the end of Book IX. The 1899 editor of Gildas dates it between 595 and 600.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 4179,
      "words": "It is assigned by the"
+    },
+    {
+     "file": "gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899.txt",
+     "line": 23750,
+     "words": "to Pope Gregory I, written between 595 and 600"
     }
    ]
   },
@@ -273,18 +278,19 @@
   },
   {
    "id": "c16",
-   "field": "caution",
-   "statement": "The editor reads the letter as deferential to Rome yet unwilling to submit, with a vein of sarcasm. He notes that a Latin Easter canon published as Anatolius's work is of doubted genuineness.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "field": "uncertainty",
+   "statement": "Held editors disagree on the Latin Easter canon ascribed to Anatolius: Barmby says its genuineness is doubted; the editor of Eusebius thinks it an early translation of his genuine work.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
-    {
-     "line": 4201,
-     "words": "the utmost deference"
-    },
     {
      "line": 4328,
      "words": "genuineness is doubted"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 42778,
+     "words": "But there are the best of reasons for supposing it"
     }
    ]
   }
@@ -347,7 +353,7 @@
     "C6.S2"
    ],
    "establishes": "Columbanus grants that Gregory sits lawfully on Peter's seat, yet warns that whoever contradicts Jerome will be rejected as a heretic by the churches of the West.",
-   "limit": "One Irish monk's stance in one letter; it is not a statement of what the Western churches actually did. The editor takes the churches meant to be the Celtic ones."
+   "limit": "One Irish monk's stance, not a statement of what the Western churches did. The editor takes them to be the Celtic churches, and finds the letter deferential but sarcastic and unwilling to submit."
   },
   {
    "id": "p4",
@@ -377,12 +383,12 @@
     4595
    ],
    "anchor": {
-    "line": 4561,
-    "words": "I have read thy book containing the Pastoral Rule"
+    "line": 4563,
+    "words": "the works on Ezekiel"
    },
    "speaker": "Columbanus, to Gregory",
    "questions": [],
-   "establishes": "Weak health and care of his fellow pilgrims keep him from Rome; he has read the Pastoral Rule and asks for Gregory's works on Ezekiel, the Song of Songs and Zechariah.",
+   "establishes": "Weak health and care of fellow pilgrims keep him from Rome. He asks for Gregory's work on Ezekiel, comments by Gregory or others on part of the Song of Songs, and an explanation of Zechariah.",
    "limit": "One writer's circumstances and wishes, in the polite and elaborate style of the letter."
   }
  ]

@@ -191,7 +191,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "In sections 5 to 7 the first-person voice is often the Church personified, addressing the unbeliever; it is Augustine's device, not a second author.",
+   "statement": "In section 5 and at the opening of section 7 the Church, personified, speaks to the unbeliever in the first person; it is Augustine's device, not a second author.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -259,7 +259,7 @@
     "line": 28327,
     "words": "The Church herself addresses you out of the mouth of a mother"
    },
-   "speaker": "Augustine, largely in the voice of the Church",
+   "speaker": "Augustine, partly in the voice of the Church",
    "questions": [
     "C5.S2c"
    ],
@@ -303,7 +303,7 @@
     "C1.S2"
    ],
    "establishes": "Idols abandoned, a crucified man's unlearned disciples preaching, and endurance unto death are offered as reasons to believe; he asks how the Crucified could prevail had he not been God.",
-   "limit": "A persuasive summary made after the Church had grown large, not a history of how individuals were converted. It mentions broken images and overthrown temples without saying who did this."
+   "limit": "A persuasive summary, not a history of individual conversions. Section 7 says peoples of the nations left, cast away or broke their idols; the preface links section 10 to Honorius's laws of 399."
   },
   {
    "id": "p5",

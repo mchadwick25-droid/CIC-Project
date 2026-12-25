@@ -231,7 +231,7 @@
   {
    "id": "c13",
    "field": "language",
-   "statement": "The surviving text is Latin. In one place the editor explains an odd Latin word in the quoted Anomoean statement by a Greek one.",
+   "statement": "The surviving text is Latin. Hefele calls it a Latin translation of an old Alexandrian chronicle; the 1892 editor explains one odd Latin word in it by a Greek one.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -242,13 +242,18 @@
     {
      "line": 61815,
      "words": "without beginning"
+    },
+    {
+     "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
+     "line": 5595,
+     "words": "the learned Scipio Maffei discovered at"
     }
    ]
   },
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "The held texts differ on Athanasius's death: this chronicle's date is 3 May 373, the Festal Index's 2 May. The editor calls 2 May doubtless right, but suggests he perhaps died in the night between.",
+   "statement": "The held texts differ on Athanasius's death: this chronicle has 3 May 373, the Festal Index 2 May, Socrates the consulate of 371. The 1892 editor accepts 373 and suggests the night of 2–3 May.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -259,6 +264,15 @@
     {
      "line": 61517,
      "words": "our annalist gives May 3"
+    },
+    {
+     "line": 9614,
+     "words": "But no one any longer questions the date of May 2"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 13312,
+     "words": "departed this life in the second consulate"
     }
    ]
   }
@@ -278,7 +292,7 @@
   },
   {
    "field": "language",
-   "looked_in": "the original language of the chronicle: introduction, lines 61035-61055, and Prolegomena notice, lines 1225-1234"
+   "looked_in": "the original language of the chronicle: introduction, lines 61035-61055, and Prolegomena notice, lines 1225-1234; Hefele, History of the Councils, vol. 2 (hefele_history-of-the-councils-v2-326-429_oxenham1876.txt), lines 5594-5598"
   }
  ],
  "passages": [
@@ -316,7 +330,8 @@
    "speaker": "The annalist",
    "questions": [],
    "establishes": "He records that on news of Constantius's death George was jailed, then led out by nearly all the townspeople and killed with an official, and their bodies burnt.",
-   "limit": "A short dated entry; it calls those responsible citizens of Alexandria and people of the town."
+   "limit": "A short dated entry by an anti-Arian writer. It blames citizens of Alexandria and people of the town in general; Sozomen says Arians blamed Athanasius's followers, while he thinks pagans did it.",
+   "read_with": "Sozomen, Ecclesiastical History V.7; Socrates, Ecclesiastical History III.2-3 (npnf202)"
   },
   {
    "id": "p3",

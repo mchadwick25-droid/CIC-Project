@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor of this volume and Hefele's 1876 history of the councils both date the discourse to 393, the year of the council at Hippo Regius.",
+   "statement": "The introductory notice to this translation and Hefele's history of the councils (English, 1876) both date the discourse to 393, the year of the council at Hippo Regius.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -315,7 +315,7 @@
   },
   {
    "id": "p5",
-   "label": "The whole human nature taken from a woman",
+   "label": "The whole human nature taken in the Virgin's womb",
    "ref": "Chapter 4, sections 8-10",
    "lines": [
     27367,
@@ -330,7 +330,7 @@
     "C1.S2",
     "C11.S7"
    ],
-   "establishes": "The Word took body, soul and spirit from the Virgin; both sexes are honoured; birth from a woman could not defile him.",
+   "establishes": "The Word took the whole human nature, body, soul and spirit, in the Virgin's womb; both sexes are honoured; birth from a woman could not defile him.",
    "limit": "Polemic. The naming of the Manichaeans comes from the footnotes, not from the body of the text."
   },
   {
@@ -357,7 +357,7 @@
    "label": "The rising of this visible flesh",
    "ref": "Chapter 10, sections 23-24",
    "lines": [
-    28028,
+    28024,
     28121
    ],
    "anchor": {

@@ -10,7 +10,7 @@
   37853,
   42287
  ],
- "in_brief": "Percival gives imperial letters, extracts from the sessions, a summary of the iconoclast definition of 754, the decree restoring images, the canons and the synod's letter. The iconoclast case appears here as it was read out beside its refutation. Percival's introduction and essays argue for the council's standing.",
+ "in_brief": "Percival gives imperial letters, extracts from the sessions, a summary of the iconoclast definition of 754, the decree restoring images, the canons and the synod's letter. The iconoclast definition was read out in Session VI beside its refutation; only an epitome of the definition is printed here. Percival's introduction and essays argue for the council's standing.",
  "claims": [
   {
    "id": "c1",
@@ -58,13 +58,17 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "The imperial letter says Patriarch Paul's deathbed distress over the attack on images, then the request of his successor Tarasius amid schism, led to the council.",
+   "statement": "The imperial letter says Patriarch Paul's dying distress over the synod against images, then his successor Tarasius's demand for a council, taken up by assembled clergy, princes and people, led to the council.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 38462,
      "words": "a certain synod hath been held here in order"
+    },
+    {
+     "line": 38496,
+     "words": "by all:  and, moreover, I should demand that an Ecumenical Council"
     },
     {
      "line": 38503,
@@ -92,7 +96,7 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "The council speaks against the image-breakers. Its decree calls certain of them priests in name only, and its secretary Leo calls their definition blasphemy.",
+   "statement": "The council speaks against the image-breakers. Its decree calls certain of them priests in name only, and the secretary Leo, speaking in Session VI, calls their definition blasphemy.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -139,7 +143,7 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "Percival speaks of translating Greek acts and decree, and renders the word for veneration and the word for divine adoration consistently differently.",
+   "statement": "Percival translates Greek acts and decree. He says he uniformly uses \"venerate\" for proskyneo and \"adore\" for latreuo, but the decree as printed has \"reverence\" and \"true worship\".",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -150,6 +154,10 @@
     {
      "line": 38201,
      "words": "In the following translations I have uniformly"
+    },
+    {
+     "line": 39743,
+     "words": "due salutation and honourable reverence"
     }
    ]
   },
@@ -216,7 +224,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The patristic proofs in the 754 definition are largely summarised by Hefele, who calls one passage spurious. Do not quote them as the iconoclasts' wording.",
+   "statement": "The patristic proofs in the 754 definition are largely summarised by Hefele, who calls the Epiphanius passage spurious and another an insertion into Theodotus of Ancyra. Do not quote them as the iconoclasts' wording.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -229,7 +237,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Percival says Charlemagne's realm did not accept the council. The Caroline Books opposed it, and Hefele holds that Frankfort (794) did too; Binius disputed that about Frankfort.",
+   "statement": "Percival says Charlemagne's realm and the English Church did not accept the council. The Caroline Books opposed it; Hefele holds that Frankfort (794) did too, which Binius disputed.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -309,7 +317,7 @@
     "C2.S8",
     "C7.S2"
    ],
-   "establishes": "They argue that painting Christ either mixes or divides his natures, and that the only admissible figure of his humanity is the bread and wine of the Supper.",
+   "establishes": "They say painting Christ mixes or divides his natures. The only admissible figure of his humanity is the Supper's bread and wine; through the Spirit and the priest, the bread becomes his divine body.",
    "limit": "The opponents of 787, in epitome, read out to be refuted. Their view, not the seventh council's."
   },
   {
@@ -350,7 +358,7 @@
     "C13.S5"
    ],
    "establishes": "Basil asks to be received back, confesses that he venerates relics and images, asks the saints' intercession and anathematizes those who call images idols.",
-   "limit": "A recantation made before the council that received him. It shows the form required, not necessarily his private mind."
+   "limit": "A recantation made before the council that received him. It shows what Basil offered and the council accepted, not necessarily his private mind."
   },
   {
    "id": "p5",

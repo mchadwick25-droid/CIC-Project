@@ -32,9 +32,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Socrates says Peter of Alexandria appointed his brother Timothy to succeed him, and records Timothy's death; the editor's note gives the year as 385.",
+   "statement": "Socrates says Timothy succeeded his brother Peter at Alexandria, and records his death. The editor's note dates the death 385; the Pedalion puts it seven years after the council of 381.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
@@ -50,6 +50,11 @@
      "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
      "line": 15478,
      "words": "385 a.d. Timothy bishop of Alexandria"
+    },
+    {
+     "file": "nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+     "line": 56690,
+     "words": "Μετὰ δὲ ζ΄"
     }
    ]
   },
@@ -260,7 +265,7 @@
     "C7.S2",
     "C13.S2"
    ],
-   "establishes": "A catechumen who ate of the offering unknowingly is to be baptized; a possessed catechumen is baptized only at the hour of death; a possessed communicant may communicate at certain times.",
+   "establishes": "A catechumen who unknowingly ate of the offering should be baptized; a possessed catechumen only at the hour of death; a possessed communicant may communicate at certain times, unless he exposes or blasphemes the Mysteries.",
    "limit": "Short rulings under one Alexandrian bishop's name, in an English epitome; they give little reasoning."
   },
   {

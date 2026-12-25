@@ -401,7 +401,8 @@
     "C3.S2"
    ],
    "establishes": "He suggests that God's goodness may bring all creatures, subdued enemies included, to one end, through long discipline, and leaves the devil's order to the reader's judgment.",
-   "limit": "Offered as discussion rather than fixed decision, and passed on through a translator; it is not stated as the church's teaching."
+   "limit": "Discussion, not fixed decision, known here through Rufinus's Latin. Jerome's account lets demons regain angelic rank; in a letter he translates, Origen denies teaching that the devil can be saved.",
+   "read_with": "Jerome, Letter 124, section 3 (npnf206_jerome-principal-works.xml, lines 24700-24741), and Origen's letter in Jerome's Apology against Rufinus (npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 53735-53758)."
   },
   {
    "id": "p6",
@@ -422,7 +423,8 @@
     "C3.S6"
    ],
    "establishes": "He holds that bodies rise and that each sinner kindles his own fire from his sins. He compares God to a physician whose fire is meant to heal and restore souls.",
-   "limit": "His own interpretation of the church's threats of eternal fire, not the reading of all believers; he himself mentions others who read the resurrection differently."
+   "limit": "His own interpretation; he mentions believers who read the resurrection differently. Known here through Rufinus's Latin; Jerome quotes this second book as allowing that all bodies may finally be laid aside.",
+   "read_with": "Jerome, Letter 124, section 5 (npnf206_jerome-principal-works.xml, lines 24778-24827)."
   },
   {
    "id": "p7",

@@ -153,6 +153,10 @@
     {
      "line": 10305,
      "words": "Timasius and Jacobus send greeting"
+    },
+    {
+     "line": 10577,
+     "words": "which bears no title of its author, but is commonly reported to be the work of"
     }
    ]
   },
@@ -307,8 +311,9 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "The synod accepted Pelagius's spoken explanation that knowing the law helps against sin. Augustine says the Greek-speaking judges heard through an interpreter and did not examine his book.",
-   "limit": "Why the judges accepted the answer is Augustine's explanation. The exchange is quoted from a record he had and we read through him."
+   "establishes": "The synod accepted Pelagius's spoken explanation that knowing the law helps against sin. Augustine says the judges, who knew no Latin, needed an interpreter for his book and did not examine its words.",
+   "limit": "Why the judges accepted the answer is Augustine's explanation. The exchange is quoted from a record he had and we read through him.",
+   "read_with": "Chapter 4, where Augustine says Pelagius's own reply was given in Greek and understood"
   },
   {
    "id": "p2",
@@ -327,7 +332,8 @@
     "C4.S1"
    ],
    "establishes": "Augustine says the bishops took 'grace' in the church's sense, while Pelagius had elsewhere defined it as the ability not to sin given with free will at creation.",
-   "limit": "Augustine's charge of ambiguity, from a book he says Pelagius's own followers gave him. It is not Pelagius's defence of himself."
+   "limit": "Augustine's charge of ambiguity, from a book he says former followers of Pelagius gave him to refute. It is not Pelagius's defence of himself.",
+   "read_with": "Chapter 31, where Augustine says Pelagius's later anathema removed this fear, and chapter 55, where he again says the bishops did not know Pelagius was speaking of nature"
   },
   {
    "id": "p3",

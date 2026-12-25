@@ -121,7 +121,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "The set is an alphabetical series of treatises in letter form, each beginning with the next letter of the Syriac alphabet.",
+   "statement": "The eight come from an alphabetical series of twenty-two treatises, each beginning with the next Syriac letter. The editor says the manuscripts call them Epistles and Demonstrations.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -132,6 +132,10 @@
     {
      "line": 28554,
      "words": "These twenty-two"
+    },
+    {
+     "line": 13208,
+     "words": "of his works, under the titles by which the"
     }
    ]
   },
@@ -155,7 +159,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "In the discourse on wars he holds that the kingdom of the children of Esau, which the editor's note reads as Rome, will not be conquered by the gathering forces.",
+   "statement": "In the discourse on wars he holds that the kingdom of the children of Esau, Rome in the editor's note, will not be conquered, yet allows that the forces may conquer as God's chastisement.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -166,19 +170,23 @@
     {
      "line": 25415,
      "words": "according to Rabinical doctrine, as descendants of"
+    },
+    {
+     "line": 25625,
+     "words": "For even if the forces shall go up and conquer, yet"
     }
    ]
   },
   {
    "id": "c10",
    "field": "language",
-   "statement": "The author wrote in Syriac, and the editor describes him as a Persian by nation.",
+   "statement": "The editor says the author wrote in Syriac.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 12978,
-     "words": "Persian, in an age when Zoroastrianism was the religion of Persia"
+     "line": 12979,
+     "words": "wrote in Syriac as a Christian theologian"
     }
    ]
   },
@@ -206,7 +214,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The editor reports three early Syriac manuscripts, of the fifth and sixth centuries, and an Armenian version containing nineteen of the discourses.",
+   "statement": "The editor reports three Syriac manuscripts of the fifth and sixth centuries. He supplies the lost opening of the inquirer's letter from an Armenian version of nineteen discourses, by way of Latin.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -217,19 +225,28 @@
     {
      "line": 13078,
      "words": "The oldest extant"
+    },
+    {
+     "line": 24554,
+     "words": "to this point is lost in the Syriac"
     }
    ]
   },
   {
    "id": "c13",
-   "field": "transmission",
-   "statement": "The opening of the inquirer's letter is lost in Syriac. The editor supplies it from the Armenian translation by way of a Latin version.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "field": "uncertainty",
+   "statement": "Gwynn, the editor, calls the author Persian by nationality. Parisot, the 1894 editor of the Syriac, says neither his title nor his Persian name proves it, since he writes Syriac like a native.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 24554,
-     "words": "to this point is lost in the Syriac"
+     "line": 13261,
+     "words": "That the author was of Persian nationality"
+    },
+    {
+     "file": "aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt",
+     "line": 762,
+     "words": "eruere  licet  eum  Persam  fuisse  genere"
     }
    ]
   },
@@ -328,7 +345,7 @@
     "C9.S3"
    ],
    "establishes": "He expects the kingdom of the children of Esau to be kept safe for Christ, and asks his reader to pray for peace for God's people.",
-   "limit": "His reading of Daniel in one crisis; he says nothing was revealed to him. Identifying Esau with Rome follows the editor's note.",
+   "limit": "His reading of Daniel in one crisis; he says nothing was revealed to him, and allows that the forces may conquer as a chastisement. Identifying Esau with Rome follows the editor's note.",
    "read_with": "Sections 1-6, lines 25019-25162"
   },
   {
