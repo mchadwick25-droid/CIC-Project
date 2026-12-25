@@ -1,28 +1,32 @@
 {
  "workstream": "review2",
- "updated_utc": "2026-12-25T06:23Z",
+ "updated_utc": "2026-12-25T06:29Z",
  "reviewed_commits": {
   "W1c": "1e136645",
-  "W2": "9eab2a42"
+  "W2": "9eab2a42",
+  "W4c": "fcff6d57"
  },
  "done": [
-  "W1c: 23 blocking, 10 of 39 major, 20 controls",
-  "W2: 40 passages, 6 findings, 8 controls"
+  "W1c: 23 blocking and 39 major, 20 controls, licence check",
+  "W2: 40 passages, 6 findings, 8 controls",
+  "W4c era 7: 8 blocking and 19 major, 8 stories called correct"
  ],
  "in_progress": [],
  "remaining": [
-  "W1c: 29 major and 7 minor findings not examined",
-  "W2: 104 passages matched by script only; anything pushed after 9eab2a42"
+  "W1c: 7 minor",
+  "W2: 104 passages matched by script only; pushes after 9eab2a42",
+  "W4c: 16 minor; anything after fcff6d57"
  ],
  "blockers": [],
  "counts": {
-  "independently_checked": 104,
+  "independently_checked": 168,
   "examined": 3,
   "screened": 104
  },
  "paths": [
   "Build/Ministry/Operations/Audits/2026-12-25_overnight-operation/review2/SUMMARY.md",
   "Build/Ministry/Operations/Audits/2026-12-25_overnight-operation/review2/sample.md",
+  "Build/Ministry/Operations/Audits/2026-12-25_overnight-operation/review2/licence-check.md",
   "Build/Ministry/Operations/Audits/2026-12-25_overnight-operation/review2/verdicts.jsonl",
   "Build/Ministry/Operations/Audits/2026-12-25_overnight-operation/review2/controls.jsonl"
  ]

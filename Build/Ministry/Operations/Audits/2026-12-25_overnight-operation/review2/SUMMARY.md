@@ -1,41 +1,51 @@
-# Second review: W1c and W2
+# Second review: W1c, W2 and W4c (era 7)
 
-Proposed work for Mark. Nothing here is approved. Reviewed: W1c at `1e136645`, W2 at `9eab2a42`. Details: `verdicts.jsonl`, `controls.jsonl`, `sample.md`.
+Proposed work for Mark. Nothing here is approved. Reviewed: W1c at `1e136645`, W2 at `9eab2a42`, W4c at `fcff6d57`. Details: `verdicts.jsonl`, `controls.jsonl`, `licence-check.md`, `sample.md`.
 
-**In short.** The faults W1c reports are nearly all real: the facts held in 32 of the 33 findings I checked. About a third of its severity labels on the blocking findings are too high, and 13 of the 33 candidate records need edits before use. W2's passages can be trusted: all 40 I read are exact, and 35 needed no change.
+| | Checked | Confirmed | With changes | Severity lowered | Not a defect | Cannot tell |
+|---|---|---|---|---|---|---|
+| W1c blocking | 23 of 23 | 9 | 5 | 9 | 0 | 0 |
+| W1c major | 39 of 39 | 18 | 14 | 5 | 2 | 0 |
+| W2 passages | 40 of 144 | 35 | 5 | 0 | 0 | 0 |
+| W2 findings | 6 of 14 | 5 | 1 | 0 | 0 | 0 |
+| W4c blocking | 8 of 8 | 3 | 4 | 1 | 0 | 0 |
+| W4c major | 19 of 19 | 14 | 1 | 2 | 1 | 1 |
 
-| | Checked | Confirmed | With changes | Severity lowered | Not a defect |
-|---|---|---|---|---|---|
-| W1c blocking | 23 of 23 | 9 | 6 | 8 (to major) | 0 |
-| W1c major | 10 of 39 | 4 | 4 | 1 (to minor) | 1 |
-| W2 passages | 40 of 144 | 35 | 5 | | |
-| W2 findings | 6 of 14 | 5 | 1 | | |
+## Era 7 stories: does 17 of 30 stand?
+Nearly. **I confirm a serious fault in 14 of the 30.** Two more have only minor faults (Dort, Trent). One cannot be judged, because neither book is in the Library (Servetus and Castellio). This is not a rate for all documented stories: the worker took sensitive ones first, and only those whose source is held.
 
-**Is "false silence" real?** Yes. In every "nothing held" case I checked, a source from the right world and time bears on the question, though not always squarely (004, 034). Barnabas, in the new record 063, is the one source from outside its world. But W1c mixes two things: records that say something false, and records that leave something out. The brief calls the second major, and most of my severity changes come from that.
+Correct these first, since they are live:
+1. **Brébeuf** (006, 007): one quotation is made up and another reverses him.
+2. **Margaret Clitherow** (001, 002): the court did look into her pregnancy, and her husband begged for her life.
+3. **Afonso of Kongo** (023): he did ask for the slave trade to end.
+4. **Jean Léger** (022): his wife and children lived.
+5. **The Humiliati** (016, 017): the number of plotters, the deaths and the money are wrong.
+6. **The emperor's Confession** (035, 036): its ending and its reason for the Sabbath are not in the text.
 
-**Most reliable findings.** Correct these first:
-1. `hal.demo.suffering`: denies to a grieving visitor what Jerome wrote (016).
-2. `hal.dw.marriage-ending` and its demo: deny a ruling that Letter 55 gives (017, 018).
-3. `pahc.demo.lament-suffering`: says no answer was ever given; Justin gives one (035).
-4. `ijc.demo.woman-authority`: denies any woman held church office (001).
-5. `rzg.term.predestination-election`: says the two cities never compared notes (042).
-6. `rzg.witness.defending-the-anabaptist-suppression`: says "civil force" and never says drowning (040). The fault is sure; its candidate needs work.
+## Do not apply
+- **W4c-039, Hermogenes.** The live words are in the chronicle the story names, at chapter 262. The worker read chapter 286.
+- **W1c-008, the circus at Thessalonica.** Rufinus, about 402, has it.
+- **W1c-005, Augustine's baptism.** This world is not licensed to use that chapter.
 
-**False alarm: do not apply.** W1c-008 would delete the circus from the massacre at Thessalonica. Rufinus, writing about 402, puts it there (*Church History* XI.18, Latin, in the Library). The record only lacks the citation.
+## May each world voice its new source?
+Mostly yes. Exceptions: Barnabas ch. 4 is barred (063). Chrysostom's Homilies VII and X on Romans are not licensed (006, 012). Three works are not mapped to the world (013, 023, 036). Augustine's *Confessions* may be pointed to but not claimed as "one of us", so I lowered W1c-004 to major and changed my note on `ijc.dw.room-for-hesitation`.
 
-**Errors the worker makes**
-- **Half-finished corrections.** New text, old `use_note` or position. I found seven: 003, 007, 017, 026, 044, 045, 056. The old line would still steer the voice.
-- **Sources used past their licence.** The new record on the Jews (063) rests on Barnabas ch. 4; this world licenses only chapters 18-20.
-- **Small additions the source does not give.** The Servetus story (041) says Calvin "had him recognized" and that Servetus had written "for years".
-- **Searching English volumes only.** That caused the false alarm.
-- **W2:** one wrong letter number (wsyr-001), one conditional order told as done (rcg-003), and labels that are "direct" for one sub-question but not for all those listed.
+## What the workers get wrong
+- **Half-finished corrections (W1c).** The text changes, but a `use_note` or position keeps the old claim: 003, 007, 010, 011, 017, 023, 026, 044, 045, 052, 056.
+- **Omission called falsehood (W1c).** This is why most of its blocking labels came down.
+- **One place read, not the whole source.** This caused both false alarms about real details.
+- **One wrong author (W4c-023).** Its "later acceptance" by Afonso is a Portuguese official's letter.
+- **W2** is the most reliable. Its faults are one letter number, one conditional order told as done, and a few labels.
 
-**Controls.** I agreed with all 18 items the workers called correct. Of 10 records nobody flagged, two carry faults W1c found elsewhere and missed here: `ijc.dw.room-for-hesitation` (says no private believer wrote down their doubt; Augustine did) and `rzg.witness.triple-refusal` ("civil force" again, with no mention of drowning).
+**Most reliable W1c findings:** 001, 016, 017, 018, 035, 042, and the fault in 040 (its candidate needs work). `rzg.witness.triple-refusal` has the same fault as 040, and W1c missed it.
 
-**Decisions for Mark**
-- 058: may the voice quote Luther's letters on banishing the Jews, given the ruling on the 1543 treatise?
-- 063, 065, 041: new records on the Jews (two) and on Servetus.
-- 040: does Servetus belong in the answer about the Anabaptists? I advise not.
-- 054 to 056: a standing rule in `witt.force.parishes-state-as-reported` must change with them.
+## For Mark to decide
+- W1c-058: may the voice quote Luther's letters on banishing the Jews, given the ruling on the 1543 treatise?
+- W1c-041, 063, 065: new records on Servetus and on the Jews.
+- W1c-040: I advise keeping Servetus out of the answer about the Anabaptists.
+- W1c-043: how plainly to state Calvin's teaching to someone who may be asking from dread.
+- W1c-054 to 056: a rule in `witt.force.parishes-state-as-reported` must change with them.
+- Whether to widen the licences named above.
 
-**Limits.** I checked 10 of 39 major findings, and none of the 7 minor ones. Of W2's 144 passages I read 40; a script matched the wording of the other 104. I saw each W1c claim and its line numbers before I opened the record, but read the worker's reasoning afterwards. For W2 I read the notes and the source side by side. Three controls were read as records only, without reopening a source.
+## Limits
+Not reviewed: 7 minor W1c findings, 16 minor W4c findings, 8 W2 findings, and 104 W2 passages whose wording was matched by script only. I saw each claim and its line numbers before opening the source. For the last 29 W1c majors and for W4c, I sometimes had the worker's reasoning open beside the source. I read passages in context, not whole books.

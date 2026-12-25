@@ -15,3 +15,9 @@ Seed: `20261225` (Python `random.Random`), used once for W1c and once for W2.
 - Findings F08, F09, F10, F11, F12 and F14, as the coordinator asked.
 - Controls: 8 October citations that W2 confirmed and that I had read in context. These were chosen by overlap, not by seed.
 - Screened by script only: the wording of all 144 passages against the cited lines. All match.
+
+**Added after the first report, at the coordinator's request**
+- W1c: the other 29 major findings, so all 39 are now reviewed.
+- W1c: a licence check of the sources behind the "nothing held" findings (`licence-check.md`). It changed W1c-004 and one control.
+- W4c era 7 (at `fcff6d57`): all 8 blocking and all 19 major findings. Ten majors were drawn by seed first; I then read the rest so that the fault rate could be tested.
+- W4c stories called correct: 8 were drawn by seed, but three of them also carry findings. I kept the other five and drew three more by the same seed from the 11 stories with no finding.
