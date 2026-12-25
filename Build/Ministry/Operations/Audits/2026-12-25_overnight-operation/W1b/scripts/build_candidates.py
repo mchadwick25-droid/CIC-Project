@@ -28,7 +28,8 @@ for path, (subs, sources, note) in C.items():
     except yaml.YAMLError as e: print('YAML', path, str(e)[:300]); bad += 1; continue
     assert d['status'] == 'draft', path
     w, name = path.split('/')[0], path.split('/')[-1]
-    (OUT/w).mkdir(parents=True, exist_ok=True)
+    dest = (OUT.parent/'held-for-mark'/w) if path in HELD else OUT/w
+    dest.mkdir(parents=True, exist_ok=True)
     body = body.lstrip('\n').rstrip('\n') + ('\n\n' + note if note else '') + '\n'
-    (OUT/w/name).write_text('---\n' + head + '\n---\n' + body, encoding='utf-8')
+    (dest/name).write_text('---\n' + head + '\n---\n' + body, encoding='utf-8')
 print(len(C), 'candidates;', bad, 'failed edits')

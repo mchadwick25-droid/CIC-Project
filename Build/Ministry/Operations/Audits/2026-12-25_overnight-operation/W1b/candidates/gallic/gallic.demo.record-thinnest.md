@@ -37,7 +37,7 @@ exchange:
     Among our women and our country people. The island is next. The churches came to that house for many of their bishops, and we see it only through men who loved it. The founder went unafraid onto an island shunned
     for its squalor and its serpents, carrying a psalm; the serpents gave way; a camp of God rose
     where no one would live. There, the sermon says, the priestly fillet caught its runaway, and he
-    was made a presbyter on the island. That is a disciple's funeral sermon, read only as far as its
+    was made a presbyter on the island. That is a disciple's sermon in memory of his master, read only as far as its
     words can be read. The same sermon gives a short picture of the common life. There was a church, and there were dwellings for the monks. Men came from many nations. Honoratus noticed who was sad, who was cold, and whose food did not suit him. Eucherius speaks of old men in separate cells, and of brethren quick to obey. Both wrote to praise, and neither gives us a rule. Vincent, who dwelt there in the seclusion of a monastery, wrote a
     remembrancer against his own forgetting, on the faith believed everywhere, always, by all, and
     left no story of himself, not even of the island he wrote it on. Other places are thinner. Not one woman of our houses left us her own word. What the brethren at Tours sang, and at what hours, our books do not say; they

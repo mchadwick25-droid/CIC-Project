@@ -204,6 +204,14 @@ for it,cl,li,pa in [('humility','"...or even of his thoughts from his senior"','
 f('gallic','gallic.force.synodal-commission','joins to it the obedience of labor\'s servant','In Faustus labor is itself the servant: grace is the patron and labor the attendant who never leaves. The record gives labor a servant of its own.','mistranslation','minor','cic/texts/faustus-riez_de-gratia-and-collected-works_engelbrecht1891.txt','3569-3576; 3602-3607','"qui oboedientiam famuli laboris adiungit, tamquam si patrono vel domino inseparabiliter pedisequus minister inhaereat" (OCR corrected)','"gratia alumna oboedientia inseparabili servitute conexa sit" (3606).','None.','Widely Accepted','Own rendering; needs a second Latin reader.')
 f('don','don.force.transmission-caecilianist-victory','A small remainder survives on its own [four texts named]','The twin of don.force.caecilianist-victory-selects-survivors, with the same omission.','omission','minor','cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt','129601-130040','"Januarianus et caeteri episcopi veritatis catholicae" (OCR corrected)','As W1b-089.','None.','Documented','The scan is very poor.',deps='W1b-089')
 f('gallic','gallic.voice.craft','No text of ours tells the island\'s day-to-day ... The rustics converted in crowds never speak','The voice\'s own instructions repeat two corrected claims, so the voice will say them whatever the other records say. This record is outside the 412 screened.','false claim of absence','blocking','cic/texts/hilary-arles_sermo-de-vita-sancti-honorati_migne-pl50.txt','725-746; 873-878; 887-902; 918-950','"hic alget, hic aegrotat; illi labor gravis est; huic haec esca non convenit" (OCR corrected)','npnf211, 1254-1258 and 4077-4083, for the rustics.','Hilary preached in praise of his master.','Documented','None.',deps='W1b-025; W1b-029')
+# sixth batch: random second look
+N3='cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml'
+f('lpc','lpc.force.transmission-asymmetric-span-133-year-silence','Penitential discipline and the confessor-versus-bishop tension are found only in the first phase ... Each of these limits rests on a positive check','Public penance is a settled practice in Augustine. He tells the people preparing for baptism about penitents they have seen, and says the church has fixed times for it.','false claim of absence','major',N3,'22136-22156; 30987-31005','"For those whom ye have seen doing penance have committed heinous things"; "those who govern the Church have rightly appointed times of penitence"','npnf101, 29963-29972 (Letter LIV) and 56243 (Letter CCXXVIII).','The crisis of the lapsed does belong to Cyprian\'s years.','Documented','None. I first judged this record correct; the random second look found the fault.')
+f('lpc','lpc.gravity.penitential-discipline','For Augustine\'s years ... It does not appear as this same concern under its own name','The careful point, that there was no second crisis like that of the lapsed, stands. But a hearer is left to think the practice stopped.','omission','major',N3,'22136-22156; 30987-31005','"For those whom ye have seen doing penance have committed heinous things"','As W1b-156.','The record admits that not all the sermons were read.','Documented','None.',deps='W1b-156')
+f('don','don.figure.majorinus','Nothing of his life before or after the see is recorded','Optatus says he had been a reader when Caecilian was archdeacon.','false claim of absence','minor','cic/texts/optatus_against-the-donatists.txt','229','"Majorinus, who had been lector when Caecilian was archdeacon"','The Latin note at 643.','None.','Documented','None.')
+f('don','don.dw.who-jesus-was-among-us','no one charged us with a different creed','Jerome did, in 392.','missing evidence that changes meaning','minor',J,'41238-41247','"including On the Holy Spirit, a work which is Arian in doctrine"','As W1b-006.','Jerome was hostile and the book is lost. Augustine says the creed was shared.','Documented','As W1b-006.',deps='W1b-006')
+f('don','don.dw.the-creed-we-shared','no one charged us with a different creed','Same sentence, same omission.','missing evidence that changes meaning','minor',J,'41238-41247','"a work which is Arian in doctrine"','As W1b-006.','The record already gives Augustine\'s remark that some called the Son inferior.','Documented','As W1b-006.',deps='W1b-006')
+f('gallic','gallic.story.paesius-and-john','The abbot said the sun had never seen him eat. The hermit said it had never seen him angry.','The two answers are swapped. In the Latin John the abbot asks, and Paesius the hermit answers that the sun never saw him eating; John replies "nor me angry". The record\'s lesson, that the hermit has the heart and the abbot the fast, is built on the swap. The English edition misled it.','mistranslation; reversed speakers','major','cic/texts/cassian_institutes-and-contra-nestorium_petschenig1888.txt','13296-13303','"cum senex Iohannes ... advenisset, et ab eodem velut antiquissimo sodali perquireret, quidnam ... egisset, numquam me sol, ait, reficientem vidit. et ille, nec me, inquit, iratum" (OCR corrected)','npnf211, 21070-21086, has "had been asked of him" and leaves the speakers unclear.','The English can be read as the record reads it.','Widely Accepted','Own reading of the Latin; needs a second Latin reader.')
 OK=[
 ('lpc.witness.constantine-did-not-corrupt','Constantine "no foe to the name of Christian"; decided "most justly on behalf of His unity"; Donatists had appealed to him',D,'17719-17723','All three correct in context.'),
 ('lpc.witness.apostolic-succession-of-bishops','The Roman list from Peter to Anastasius; "In this order of succession no Donatist bishop is found"; the presbyter\'s claimed succession',L,'29660-29712','Correct. The presbyter said an angel had ordered him; the record leaves that out without harm.'),
@@ -239,7 +247,6 @@ OK=[
 ('don.figure.donatus','The retort to the commissioners',OP,'1902-1930','Correct.'),
 ('don.figure.emeritus','Role at the conference','cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt','130230-130440','Correct in what was checked.'),
 ('don.figure.felix-of-aptungi','Consecrator, accused, cleared',OP,'5467-5780','Correct.'),
-('don.figure.majorinus','Household of Lucilla, consecrated against Caecilian',OP,'221-225','Correct.'),
 ('don.figure.marcellinus','The seats, the name Catholic, the rescript','cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt','122225-122240','Correct.'),
 ('don.figure.mensurius','The hidden deacon, the gold, the inventory',OP,'201-203','Correct. "Expecting exile" is a small guess; Optatus says only that he was summoned.'),
 ('don.figure.optatus-of-milevis','Seven books and the dossier',OP,'5467-7370','Correct.'),
@@ -253,8 +260,6 @@ OK=[
 ('don.figure.augustine','Works and dates',D,'15700-18160','Correct.'),
 ('don.contested.maximianist-reception','Cresconius\'s apologia and Augustine\'s use of the case',P,'32950-32985','Correct. This is the record that has the evidence others say is missing.'),
 ('don.contested.augustine-precipice-charge','Every locus in the Answer to Petilian and Letter 185',D,'16209-17715; 19454','Correct at every line cited. The report that Donatist councils forbade such deaths (W1b-071) would strengthen it.'),
-('don.dw.the-creed-we-shared','No difference of creed; heresy charged later',D,'17833','Correct in what was checked. Petilian complains of being called a heretic.'),
-('don.dw.who-jesus-was-among-us','The refused chair, Emeritus\'s verses, the martyr texts','cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt','122225-122240; 130230-130440','Correct. "279 by one count" is safely put.'),
 ('don.dw.the-books-they-came-for','Books surrendered and refused; burial inside the basilica',PL8,'528-540','Correct.'),
 ('don.dw.scripture-and-the-african-fathers','The council of 256 and the answer about Cyprian\'s authority',D,'10354; 11416','Correct.'),
 ('don.witness.boundary-is-doctrine','The party of Donatus; the word-play on catholic',PL8,'645-652','Correct.'),
@@ -302,7 +307,6 @@ OK=[
 ('gallic.story.the-angel-and-the-twelve-psalms','The dispute and the twelfth psalm',G,'17140-17225','Correct.'),
 ('gallic.story.the-three-lentil-beans','The steward and the penance',G,'19195-19255','Correct.'),
 ('gallic.story.discharge-before-caesar','The donative and the unarmed offer',G,'828-868','Correct.'),
-('gallic.story.paesius-and-john','The saying',G,'21070-21086','Correct word for word.'),
 ('gallic.story.bishop-archebius','The unwilling bishop',G,'36785-36835','Correct.'),
 ('gallic.story.raising-of-the-catechumen','The three days, the bolted door, two hours',G,'966-1012','Correct.'),
 #ok5
@@ -345,7 +349,6 @@ OK=[
 ('lpc.force.organized-carthaginian-church','A church with clergy, council and people before Cyprian',A,'32372; 34757','Correct.'),
 ('lpc.force.recurring-contest-failed-member','The lapsed and the traditors',A,'33453-33700; 44357','Correct.'),
 ('lpc.force.standing-legal-condition-unlicensed-religion','The legal condition behind the persecutions',A,'27603; 28163-28193','Correct as far as the cited trial shows. The record lists no source of its own.'),
-('lpc.force.transmission-asymmetric-span-133-year-silence','The gap between the two bishops','cic/texts/possidius_vita-augustini_weiskotten1919.txt','2142; 4146','Correct, and it names what was not read. The record lists no source of its own.'),
 ('lpc.force.transmission-institutionally-dominant-side','What survives is mostly the winning side\'s','cic/texts/augustine_retractationes-lat_knoll-csel36.txt','1512-1513','Correct, and hedged.'),
 ('lpc.force.valerianic-persecution','Cyprian\'s exile and death',A,'27603; 28054; 28163-28193','Correct.'),
 ('lpc.force.vandal-invasion-siege-of-hippo','The siege of 430','cic/texts/possidius_vita-augustini_weiskotten1919.txt','4146','Correct.'),
@@ -353,7 +356,6 @@ OK=[
 ('lpc.gravity.confessor-authority-vs-episcopal-peace','The letters of peace',A,'29767-29790; 30188-30204','Correct.'),
 ('lpc.gravity.grace-and-human-incapacity','Grace before effort','cic/texts/npnf105_augustine-anti-pelagian-writings.xml','10648-10661','Correct, and safely worded about Pelagius.'),
 ('lpc.gravity.pastoral-office-flock-keeping','The bishop and his people',A,'32372',"Correct."),
-('lpc.gravity.penitential-discipline','The graded road back',A,'33453-33700','Correct.'),
 ('lpc.gravity.sacramental-ordination-validity','Baptism outside the communion',D,'10827; 11302','Correct.'),
 ('lpc.term.bishop-of-bishops','The preface to the council of 256',A,'56854-56884','Correct.'),
 ('lpc.term.catechesis','The first instruction',N3,'24020; 30467','Correct.'),

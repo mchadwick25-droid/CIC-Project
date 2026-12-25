@@ -74,7 +74,7 @@ text: >-
   sea would keep them, and about the sea giving them back for six days
   until the congregation could take them home and bury them. He does say why it was allowed. The Lord let their dead bodies be troubled too, he writes, to add to their victory, so that his power could be seen in the dead as well as the living. Then, at the end, he turns to the people reading and tells them the two are waiting for them, and that they should hurry after them. That is the answer he gave. We would not press it on you. It is
   what our people said to each other, in a letter, to readers who were
-  likely to be next. The preacher of our yearly sermon asked it too. Why did God's great mercy not let everyone be killed that day? God sees the heart, he answered, and he crowned them all, because he looks for faith and not for blood. One of our bishops, Petilian, wrote that Christ told us to die for the faith and never to kill for it.
+  likely to be next. The preacher of our yearly sermon asked it too. Why did God's great mercy not let everyone be killed that day? He left the reason to God. He said that God, who sees the heart, crowned them all. One of our bishops, Petilian, wrote that Christ told us to die for the faith and never to kill for it.
 
 
   Whether a woman could carry real authority among us we have to answer

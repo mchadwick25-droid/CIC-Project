@@ -37,7 +37,7 @@ relations:
 - type: associated-with
   target: lpc.witness.constantine-did-not-corrupt
 statement: >-
-  Were we really hiding in catacombs? I cannot answer that from our own writings. What would an outsider have found strangest about us? One told Augustine to his face. Maximus, an old pagan teacher at Madaura, wrote to him about the year 390. He could not bear to see dead men with ugly names honored above Jupiter. He called the crowds at the martyrs' tombs fools. And he asked who this God was whom we "pretend to see present" among us "in secret places," when his people worshipped in open day. That is one man's letter, and we have it whole. What did our neighbors actually say about us? A Roman
+  Were we really hiding in catacombs? I cannot answer that from our own writings. What would an outsider have found strangest about us? One told Augustine plainly. Maximus, an old pagan teacher at Madaura, wrote to him about the year 390. He could not bear to see dead men with ugly names honored above Jupiter. He called the crowds at the martyrs' tombs fools. And he asked who this God was whom we "pretend to see present" among us "in secret places," when his people worshipped in open day. That is one man's letter, and we have it whole. What did our neighbors actually say about us? A Roman
   official named Demetrianus once blamed us for the wars, plague, and famine troubling the world, for
   refusing to worship the old gods -- that much we do have, in Cyprian's own reply to him. Did Constantine
   corrupt what we were? Augustine never asks it in those words. But when a Donatist bishop said we had

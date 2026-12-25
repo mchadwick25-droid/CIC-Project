@@ -1,12 +1,14 @@
 {
  "workstream": "W1b",
- "updated_utc": "2026-12-25T06:41Z",
+ "updated_utc": "2026-12-25T06:49Z",
  "done": [
   "screening of 412 claim records",
   "source opened for 411 of 412",
-  "155 findings (154 in the 412, one on gallic.voice.craft)",
-  "153 candidate records",
-  "261 examined-correct entries (3 of them concern a sound claim in a record that also has a finding)",
+  "161 findings",
+  "156 candidates and 3 texts held for Mark",
+  "one correction pass on the reviewer's verdicts",
+  "loose re-search of absence claims",
+  "random second look at 45 records first judged correct",
   "gate comparison and quotation check"
  ],
  "in_progress": [],
@@ -21,38 +23,52 @@
   "examined": 412,
   "source_opened_records": 411,
   "independently_checked": 0,
-  "candidate_prepared": 153,
-  "source_verified": 1,
+  "candidate_prepared": 156,
+  "source_verified": 4,
   "unresolved": 1,
   "not_examined": 0,
-  "findings": 155,
-  "blocking": 25,
-  "major": 78,
-  "minor": 52,
-  "root_faults": 72,
+  "findings": 161,
+  "blocking": 23,
+  "major": 83,
+  "minor": 55,
+  "root_faults": 75,
   "per_world": {
    "lpc": {
     "records": 103,
     "source_opened": 102,
-    "correct": 81,
-    "faulty": 21,
-    "unresolved": 1,
-    "root_faults": 15
+    "correct": 79,
+    "faulty": 23,
+    "blocking_or_major": 16,
+    "root_faults": 16
    },
    "don": {
     "records": 153,
     "source_opened": 153,
-    "correct": 55,
-    "faulty": 98,
-    "root_faults": 42
+    "correct": 52,
+    "faulty": 101,
+    "blocking_or_major": 73,
+    "root_faults": 43
    },
    "gallic": {
     "records": 156,
     "source_opened": 156,
-    "correct": 122,
-    "faulty": 34,
-    "root_faults": 15
+    "correct": 121,
+    "faulty": 35,
+    "blocking_or_major": 16,
+    "root_faults": 16
    }
+  },
+  "held_for_mark": 3,
+  "random_second_look": {
+   "seed": 20261225,
+   "per_world": 15,
+   "pool": "records first judged correct",
+   "missed_faults": {
+    "lpc": 1,
+    "don": 2,
+    "gallic": 1
+   },
+   "total": "4 of 45"
   }
  },
  "paths": [
@@ -60,6 +76,7 @@
   "findings.jsonl",
   "examined-correct.jsonl",
   "candidates/",
+  "held-for-mark/",
   "gate-results.txt",
   "validation.md",
   "SUMMARY.md",

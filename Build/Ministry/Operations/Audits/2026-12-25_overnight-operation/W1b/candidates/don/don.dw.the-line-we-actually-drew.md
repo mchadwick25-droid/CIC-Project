@@ -62,7 +62,7 @@ text: >-
   had been on him.
 
 
-  Did we think other people were going to hell? Of pagans we can show you no answer of ours. Of the rival
+  Did we think other people were going to hell? Of the rival
   church, our bishop Petilian did speak, and he spoke hard. He told them they "ought to be burned" with the
   tares "at the last judgment." He added that we do not utter curses, and that the sentence is God's. He
   ended by calling all the people to leave the company of the traditors, "if you would not also perish with

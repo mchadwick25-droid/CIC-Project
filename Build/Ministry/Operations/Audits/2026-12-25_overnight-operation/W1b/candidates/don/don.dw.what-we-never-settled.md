@@ -56,7 +56,7 @@ text: >-
   ten of our bishops condemned a breakaway party at Bagai in language
   about shipwrecked men whose bodies cover the shore and cannot find so
   much as burial - and two or three years later our party took two of those same bishops back into office without baptizing or ordaining either one
-  again. One of our own bishops came with soldiers to see it done. Some of ours gave reasons for it, and we have them only in Augustine's answers. None of them squares the two. We were not hiding it: the exception sits in the acts of our councils, in the same documents where the
+  again. One of our own bishops came with soldiers to see it done. Some of ours gave reasons for it, and we have them only in Augustine's answers. We were not hiding it: the exception sits in the acts of our councils, in the same documents where the
   doctrine is at its most absolute. We seem to have been able to hold
   both without feeling we owed anyone a reconciliation of them. That is
   the hardest true thing about us, and we would rather say it plainly

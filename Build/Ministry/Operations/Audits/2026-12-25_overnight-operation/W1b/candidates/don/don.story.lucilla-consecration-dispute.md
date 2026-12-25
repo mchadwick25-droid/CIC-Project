@@ -97,7 +97,7 @@ text: >-
   Caecilian's place, Optatus writes, "at her instigation, and through her
   bribes."
 absent_detail: Optatus's own characterization of personal spite as Lucilla's true motive is his own hostile
-  framing, not something anyone else tells. Our own side told a different story of why Caecilian was refused. In the acts of the martyrs of 304, as we kept them, he keeps food from the martyrs in prison.
+  framing, not something anyone else tells. The closing part of the acts of the martyrs of 304 tells a different story of why Caecilian was refused. There he keeps food from the martyrs in prison. Scholars dispute who wrote that part.
 modern_contrast: A modern reader tends to assume a church schism begins over abstract doctrine debated
   by theologians in a council hall. Optatus wants his reader to think this one began with a rebuke, a mishandled treasury and two men passed over for an office. That is an opponent's explanation. The Donatists gave another. The bishop who consecrated Caecilian had betrayed the scriptures, and Caecilian himself had wronged the martyrs.
 use_note:

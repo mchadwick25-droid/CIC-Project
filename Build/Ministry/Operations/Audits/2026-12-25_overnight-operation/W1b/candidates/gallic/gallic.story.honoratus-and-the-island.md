@@ -45,7 +45,7 @@ retrieval:
   - Representative needs the one story Lerins's own insiders tell of Lerins
   prefer_instead:
   - participant is asking about daily life at Lerins - this story does not describe it, and nothing in our evidence does
-  - participant wants Honoratus's later episcopate at Arles as history - the sermon is a disciple's funeral eulogy, and this story stops at the island
+  - participant wants Honoratus's later episcopate at Arles as history - the sermon is a disciple's eulogy, and this story stops at the island
   - "the participant asks for Martin's election (retrieve gallic.story.election-at-tours)"
   - "the participant asks about daily life at Lerins (retrieve gallic.limit.only-on-paper)"
 claim_guards:
@@ -67,7 +67,7 @@ narrative_tier: 3
 narrative_tier_justification: >-
   Tier 3 - Attributed Tradition - by the governing framework's own description: hagiographic narrative
   is a specific type within this tier, and the account of what a formed life looks like is itself
-  genuine formation evidence while the specific events claimed are not. This is a disciple's funeral
+  genuine formation evidence while the specific events claimed are not. This is a disciple's memorial
   sermon on his master, a genre that idealizes by design; its markers are all present - the founder who
   flees rank, the waste tamed by a psalm, the serpents that yield, a "camp of God" lit by "angelic
   offices," the office that overtakes the fugitive. Gennadius (ch. LXX) independently attests that

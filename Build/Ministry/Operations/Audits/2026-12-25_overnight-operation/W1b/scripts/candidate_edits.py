@@ -48,7 +48,7 @@ rec('lpc/honest_limit/lpc.limit.rural-punic-berber-life.md',
  (whole('lpc/honest_limit/lpc.limit.rural-punic-berber-life.md','statement','why_sources'), 'statement: '+F('''
 We know our own two cities well. We know far less of what lay beyond them. What we have of the country comes from Augustine's letters, and only in glimpses.
 
-Fussala was a small town forty miles from Hippo. Augustine wanted it to have its own bishop, and he looked for a man who knew the Punic language.
+One letter, which some scholars have doubted, tells of Fussala, a small town forty miles from Hippo. In it Augustine wanted it to have its own bishop, and he looked for a man who knew the Punic language.
 
 He wrote too about the Mappalians, country people on an estate that a Donatist bishop had bought. That bishop had them baptized again, and Augustine says it was done through fear. He asked that both sides' words be put into Punic, so that these people could hear them and choose for themselves.
 
@@ -169,7 +169,7 @@ rec('don/doctrinal_witness/don.dw.becoming-one-of-us.md',
 
 rec('don/doctrinal_witness/don.dw.the-line-we-actually-drew.md',
  ('''Whether we thought outsiders were going to hell, we will not say; we will not put words in our own mouths. What our bishop actually said is that a man who receives faith from the faithless receives not faith but guilt - which is a claim about what a rite does or fails to do, not a claim about where anyone ends up. All the argument of ours we can show stays on that ground: what the hand can give. No text of ours says what became of anyone baptized by the other party, and it would be easy and dishonest to slide the one into the other.''',
-  '''Did we think other people were going to hell? Of pagans we can show you no answer of ours. Of the rival
+  '''Did we think other people were going to hell? Of the rival
   church, our bishop Petilian did speak, and he spoke hard. He told them they "ought to be burned" with the
   tares "at the last judgment." He added that we do not utter curses, and that the sentence is God's. He
   ended by calling all the people to leave the company of the traditors, "if you would not also perish with
@@ -349,7 +349,7 @@ rec('don/doctrinal_witness/don.dw.what-we-never-settled.md',
  ("The men who would make a bishop's purity the test of whether a sacrament exists at all found that test unusable on themselves in that room.",
   "The men who would make a bishop's purity the test of whether a sacrament exists at all found that test unusable on themselves in that room. "+CIR),
  ("We can show you no line from anyone on our side explaining how those two acts fit together.",
-  "Some of ours gave reasons for it, and we have them only in Augustine's answers. None of them squares the two."),
+  "Some of ours gave reasons for it, and we have them only in Augustine's answers."),
  ("and afterwards took two of those same condemned bishops back into office", "and two or three years later our party took two of those same bishops back into office"),
  ("The third we can show you in our own handwriting, because a court read it out.", "The third comes from our own bishops' letters, because a court read them out."),
  sources=[('don.source.augustine-donatist-correspondence', 'Letter LXX, Clarentius on Felicianus of Musti; Latin at cic/texts/augustine_epistulae-1-123-lat_goldbacher-csel34.txt, lines 20184-20203')], note=NC)
@@ -381,12 +381,12 @@ HT=('gallic.source.hilary-arles-vita-honorati', f"sections 22-24, Hilary's own a
 rec('gallic/doctrinal_witness/gallic.dw.christ-in-the-beggar-and-the-guest.md',
  ("We have one story of coming to believe, and it is one man's. Martin,", "We have two stories of turning to God. One man tells his own. Martin,"),
  ("The one private word about Christ that we hold is Martin's. Alone in his cell, he told a Christ in purple that he would believe only in one who showed the wounds. Beyond that word, we hold what we did at the gate and at the hours.",
-  "Hilary of Arles tells his own story, in the sermon for his master Honoratus. He loved the world, he says, and he swore he would not come to the island. Honoratus prayed for him. For some days he was torn, willing and then not willing. Then he gave way. He thanks the good Jesus for breaking his chains. Martin left a private word too. Alone in his cell, he told a Christ in purple that he would believe only in one who showed the wounds."),
+  "Hilary of Arles tells his own story, in the sermon for his master Honoratus. It is not about first believing. It is about leaving the world to become a monk. He loved the world, he says, and he swore he would not come to the island. Honoratus prayed for him. For some days he was torn, willing and then not willing. Then he gave way. He thanks the good Jesus for breaking his chains. Martin left a private word too. Alone in his cell, he told a Christ in purple that he would believe only in one who showed the wounds."),
  ("- the one story of coming to believe is Martin's - a boy begging to be a catechumen, a soldier baptized after the cloak - told by another man, not by Martin",
   "- Martin's story is told by another man. As a boy he begged to be a catechumen, and he was baptized after the cloak. Hilary of Arles tells his own turning himself."),
  ('- "the one private word in our books is Martin\'s."', '- "two men left us a private word to Christ: Martin alone in his cell, and Hilary thanking him for broken chains."'),
  ("- no one among us wrote his own account of coming to believe; the one story is a hagiographer's, who had it partly from Martin and partly from those who lived with him",
-  "- Martin's story is a hagiographer's, who had it partly from Martin and partly from those who lived with him; Hilary's is his own, told in a funeral sermon, and it is about leaving the world for the island, not about first believing"),
+  "- Martin's story is a hagiographer's, who had it partly from Martin and partly from those who lived with him; Hilary's is his own, told in the sermon for Honoratus, and it is about leaving the world for the island, not about first believing"),
  ("with thin personal testimony.", "with one man's own story of his turning."),
  ("- \"a personal conversion testimony from anyone but Martin, or any claim about what guests said afterwards, which our books lack\"", "- \"Hilary's turning as a pagan's first belief, or any claim about what guests said afterwards, which our books lack\""),
  sources=[HT])
@@ -486,14 +486,14 @@ OWN="A Donatist telling does exist. The Acts of Saturninus and his companions, i
 ABIT=[('don.source.acta-saturnini-abitinian-martyrs', 'sections XVI-XX, the Donatist closing sections against Mensurius and Caecilian -- '+PL8A+', lines 2120-2350')]
 rec('don/story/don.story.lucilla-affair.md',
  ("Nor does any account of these events from our own side.",
-  "Our side did tell of these men, but not of her. The acts of the martyrs of 304, as we kept them, say that Mensurius gave up the scriptures. They say that Caecilian, his deacon, set men with whips at the prison door to keep food from the martyrs. Of the bone, the gold and the election, we have only Optatus."),
+  "Our side did tell of these men, but not of her. It is in the closing part of the acts of the martyrs of 304. Scholars dispute who wrote that part. It says that Mensurius gave up the scriptures. It says that Caecilian, his deacon, set men with whips at the prison door to keep food from the martyrs. Of the bone, the gold and the election, we have only Optatus."),
  ("No account of these events by anyone on our own side survives to set beside it.", "A Donatist account of Mensurius and Caecilian survives in the closing sections of the Acts of Saturninus; it does not mention Lucilla."),
  ("No proof was ever produced. What", "No proof was ever produced, Optatus says. What"),
  ("No proof was produced. Instead", "Optatus says no proof was produced. Instead"),
  sources=ABIT, note=OWN)
 rec('don/story/don.story.lucilla-consecration-dispute.md',
  ("not something anyone else tells; no account of ours tells these events, to back it or to set it right.",
-  "not something anyone else tells. Our own side told a different story of why Caecilian was refused. In the acts of the martyrs of 304, as we kept them, he keeps food from the martyrs in prison."),
+  "not something anyone else tells. The closing part of the acts of the martyrs of 304 tells a different story of why Caecilian was refused. There he keeps food from the martyrs in prison. Scholars dispute who wrote that part."),
  ("This world's own founding dispute began with a personal rebuke over an unauthorized relic-kiss, a mishandled treasury, and two men passed over for an office they wanted -- the doctrine came after, to explain a rupture that had already happened for entirely human reasons.",
   "Optatus wants his reader to think this one began with a rebuke, a mishandled treasury and two men passed over for an office. That is an opponent's explanation. The Donatists gave another. The bishop who consecrated Caecilian had betrayed the scriptures, and Caecilian himself had wronged the martyrs."),
  sources=ABIT, note=OWN)
@@ -606,7 +606,7 @@ rec('don/doctrinal_witness/don.dw.hypocrites-and-those-who-left.md',
   "He does say why it was allowed. The Lord let their dead bodies be troubled too, he writes, to add to their victory, so that his power could be seen in the dead as well as the living. Then, at the end, he turns"),
  ("to the people reading and tell them the two are waiting for them, and that they should hurry after them. That is the whole of the answer he gave.",
   "to the people reading and tells them the two are waiting for them, and that they should hurry after them. That is the answer he gave."),
- ("It was never a teaching about suffering that we worked out.", "The preacher of our yearly sermon asked it too. Why did God's great mercy not let everyone be killed that day? God sees the heart, he answered, and he crowned them all, because he looks for faith and not for blood. One of our bishops, Petilian, wrote that Christ told us to die for the faith and never to kill for it."),
+ ("It was never a teaching about suffering that we worked out.", "The preacher of our yearly sermon asked it too. Why did God's great mercy not let everyone be killed that day? He left the reason to God. He said that God, who sees the heart, crowned them all. One of our bishops, Petilian, wrote that Christ told us to die for the faith and never to kill for it."),
  ("- 'our texts answer suffering by narration rather than by argument: what was done, and that the same may yet be asked of the reader, with no explanation of why it was permitted'",
   "- our texts mostly tell what we suffered. When they give a reason, they say God allows it, to crown the faithful and to show his power"),
  ("- we produced no worked-out teaching about suffering at all, and the nearest thing to one is a pastoral letter written to people who expected to be next",
@@ -699,7 +699,7 @@ rec('don/doctrinal_witness/don.dw.the-word-catholic-and-no-door-today.md',
 MAX=('lpc.source.augustine-general-correspondence', f'Letter XVI, from Maximus of Madaura to Augustine (about 390): martyrs honored above the gods, crowds at tombs, a God worshipped "in secret places" -- {L}, lines 23369-23433')
 rec('lpc/honest_limit/lpc.limit.the-outsiders-own-view.md',
  ("Were we really hiding in catacombs, and what would an outsider have found strangest about us? On these two, I cannot answer from inside our own writings.",
-  "Were we really hiding in catacombs? I cannot answer that from our own writings. What would an outsider have found strangest about us? One told Augustine to his face. Maximus, an old pagan teacher at Madaura, wrote to him about the year 390. He could not bear to see dead men with ugly names honored above Jupiter. He called the crowds at the martyrs' tombs fools. And he asked who this God was whom we \"pretend to see present\" among us \"in secret places,\" when his people worshipped in open day. That is one man's letter, and we have it whole."),
+  "Were we really hiding in catacombs? I cannot answer that from our own writings. What would an outsider have found strangest about us? One told Augustine plainly. Maximus, an old pagan teacher at Madaura, wrote to him about the year 390. He could not bear to see dead men with ugly names honored above Jupiter. He called the crowds at the martyrs' tombs fools. And he asked who this God was whom we \"pretend to see present\" among us \"in secret places,\" when his people worshipped in open day. That is one man's letter, and we have it whole."),
  ("- a claim that we have an outsider's own words", "- a claim that Maximus speaks for every outsider"),
  ("Our writings cannot say if Christians hid in catacombs or what outsiders thought odd.", "Our writings cannot say if Christians hid in catacombs; one pagan teacher's letter tells Augustine what offended him."),
  ("neither states a position on catacombs or an outsider''s own strangeness-perception.", "neither states a position on catacombs. An outsider''s own view is in Augustine''s correspondence: Letter XVI from Maximus of Madaura, and later letters from Nectarius of Calama (XC, CIII)."),
@@ -1079,3 +1079,38 @@ rec('gallic/voice_craft/gallic.voice.craft.md',
   "Of the island we have the serpents that gave way before its founder, his departure to a see, and Vincent's rule. Hilary adds the church and dwellings built there, the monks from many nations, and Honoratus watching who was sad, cold or sick. Eucherius adds old men in separate cells."),
  ("None of us set down what an ordinary day on the island contained, and those rustics never speak in our writings.",
   "None of us set down the order of a whole day on the island. Those rustics speak only a line or two in our writings, as Sulpitius tells it."))
+redo_note="The sermon's own opening speaks of its day as one that will come round every year, so it may have been preached on an anniversary. 'Funeral sermon' is the Library editor's phrase, not the text's."
+more('gallic/demonstration/gallic.demo.record-thinnest.md', ("That is a disciple's funeral sermon,", "That is a disciple's sermon in memory of his master,"))
+more('gallic/story/gallic.story.honoratus-and-the-island.md', ("is a disciple's funeral eulogy,", "is a disciple's eulogy,"), ("This is a disciple's funeral", "This is a disciple's memorial"))
+HELD={'don/doctrinal_witness/don.dw.not-a-death-wish.md','don/honest_limit/don.limit.fate-of-those-who-end-their-own-lives.md','don/demonstration/don.demo.death-wish.md'}
+
+# ---------------------------------------------------------------- sixth batch: random second look at records first judged correct
+N3G='cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml'
+PEN2=[('lpc.source.augustine-the-enchiridion', f'chapter 65: "those who govern the Church have rightly appointed times of penitence" -- {N3G}, lines 22136-22156'),
+      ('lpc.source.augustine-creedal-catechetical-works', f'On the Creed (to the catechumens) 15-16: "those whom ye have seen doing penance", and penance as one of three ways sins are remitted -- {N3G}, lines 30987-31005'),
+      ('lpc.source.augustine-general-correspondence', f'Letter LIV, a person forbidden the altar by the bishop, appointed to do penance and restored by the same authority -- {L}, lines 29963-29972')]
+rec('lpc/force/lpc.force.transmission-asymmetric-span-133-year-silence.md',
+ ("Penitential discipline and the confessor-versus-bishop tension are found only in the first phase. The concern with grace and human incapacity shapes only the second. Each of these limits rests on a positive check, not on silence.",
+  "The confessor-versus-bishop tension is found only in the first phase. The concern with grace and human incapacity shapes only the second. Public penance runs through both. In Cyprian's years it was fought over. In Augustine's it was a settled practice, and he could point to people his hearers had seen doing it."),
+ sources=PEN2)
+rec('lpc/gravity/lpc.gravity.penitential-discipline.md',
+ ("It does not appear as this same concern under its own name.",
+  "The practice itself went on. Augustine told those preparing for baptism about people they had seen doing penance for grave sins. He wrote that the church had rightly fixed times for it, and that the bishop kept a person from the altar and restored them. What we do not find is the same crisis."),
+ sources=PEN2)
+rec('don/figure/don.figure.majorinus.md',
+ ("Nothing of his life before or after the see is recorded.", "Optatus says he had been a reader while Caecilian was archdeacon. Nothing else of his life before the see is recorded, and nothing after."),
+ sources=[('don.source.optatus-against-the-donatists', f'I.19, Majorinus "had been lector when Caecilian was archdeacon" -- {OP}, line 229')])
+JER="Jerome, On Illustrious Men 93 (392): Donatus wrote \"On the Holy Spirit, a work which is Arian in doctrine\" -- cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 41238-41247. No source record in this world covers Jerome yet."
+rec('don/doctrinal_witness/don.dw.who-jesus-was-among-us.md',
+ ("because no one charged us with a different creed. Then", "and our opponents in Africa granted that we held the same creed. One writer overseas, Jerome, did say in 392 that a lost book by our Donatus on the Holy Spirit was Arian. Then"), note=JER)
+rec('don/doctrinal_witness/don.dw.the-creed-we-shared.md',
+ ("because no one charged us with a different creed. By about 400", "and those in Africa granted that we held the same creed. One writer overseas, Jerome, did say in 392 that a lost book by our Donatus on the Holy Spirit was Arian. We cannot test it. By about 400"), note=JER)
+rec('gallic/story/gallic.story.paesius-and-john.md',
+ ("\"When the aged John, who was superior of a large monastery and of a quantity of brethren, had come to visit the aged Paesius, who was living in a vast desert, and had been asked of him as of a very old friend, what he had done in all the forty years in which he had been separated from him and had scarcely ever been disturbed in his solitude by the brethren: 'Never,' said he, 'has the sun seen me eating,' 'nor me angry,' said the other.\"",
+  "Old John ruled a large house with many brethren. He came to visit old Paesius, who lived alone in a vast desert. They were friends of long standing. John asked him what he had done in all the forty years since they parted, with hardly a brother to disturb him. \"The sun has never seen me eating,\" said Paesius. \"Nor me angry,\" said John."),
+ ("The abbot said the sun had never seen him eat. The hermit said it had never seen him angry.", "The hermit said the sun had never seen him eat. The abbot, who lived among many, said it had never seen him angry."),
+ ("the fast is what the abbot has to show; the heart is what the hermit has to show.", "the fast is what the hermit has to show; the heart is what the abbot has to show, after forty years among many brothers."),
+ ("the abbot of many says the sun has never seen him eating,", "the hermit says the sun has never seen him eating,"),
+ sources=[('gallic.source.cassian-institutes', 'V.27 in Latin: "ab eodem velut antiquissimo sodali perquireret quidnam ... in solitudine ... egisset, numquam me sol, ait, reficientem vidit. et ille, nec me, inquit, iratum" (OCR corrected) -- cic/texts/cassian_institutes-and-contra-nestorium_petschenig1888.txt, lines 13296-13303')],
+ note="The English of the exchange is this record's own rendering of Petschenig's Latin. Gibson's English has John \"asked\"; the Latin has him asking.")
+more('gallic/story/gallic.story.paesius-and-john.md', ("and the hermit answers, \"nor me angry.\"", "and the abbot of many answers, \"nor me angry.\""))

@@ -39,8 +39,9 @@ statement: >-
   We know our own two cities well. We know far less of what lay beyond them. What we have of the
   country comes from Augustine's letters, and only in glimpses.
 
-  Fussala was a small town forty miles from Hippo. Augustine wanted it to have its own bishop, and
-  he looked for a man who knew the Punic language.
+  One letter, which some scholars have doubted, tells of Fussala, a small town forty miles from
+  Hippo. In it Augustine wanted it to have its own bishop, and he looked for a man who knew the
+  Punic language.
 
   He wrote too about the Mappalians, country people on an estate that a Donatist bishop had
   bought. That bishop had them baptized again, and Augustine says it was done through fear. He

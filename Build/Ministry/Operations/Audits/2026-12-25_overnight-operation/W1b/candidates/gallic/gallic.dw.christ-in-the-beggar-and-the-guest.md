@@ -78,14 +78,14 @@ text: >-
   He stayed one for years, into the army, until the night of the cloak;
   then he went and was baptized. Cassian never told how he came to
   believe. Vincent tells only that he left the storms of worldly warfare
-  and cast anchor in the harbor of religion. Hilary of Arles tells his own story, in the sermon for his master Honoratus. He loved the world, he says, and he swore he would not come to the island. Honoratus prayed for him. For some days he was torn, willing and then not willing. Then he gave way. He thanks the good Jesus for breaking his chains. Martin left a private word too. Alone in his cell, he told a Christ in purple that he would believe only in one who showed the wounds.
+  and cast anchor in the harbor of religion. Hilary of Arles tells his own story, in the sermon for his master Honoratus. It is not about first believing. It is about leaving the world to become a monk. He loved the world, he says, and he swore he would not come to the island. Honoratus prayed for him. For some days he was torn, willing and then not willing. Then he gave way. He thanks the good Jesus for breaking his chains. Martin left a private word too. Alone in his cell, he told a Christ in purple that he would believe only in one who showed the wounds.
 positions:
 - Christ shows himself in the one no one pities - the beggar's half of the cloak at Tours; the guest received as Christ in Egypt's teaching, without being asked who he is
 - God's approach comes first - he calls the ignorant and unwilling and draws them; he wills all to be saved, and none perish by his will
 - Martin's story is told by another man. As a boy he begged to be a catechumen, and he was baptized after the cloak. Hilary of Arles tells his own turning himself.
 - "two men left us a private word to Christ: Martin alone in his cell, and Hilary thanking him for broken chains."
 tensions:
-- Martin's story is a hagiographer's, who had it partly from Martin and partly from those who lived with him; Hilary's is his own, told in a funeral sermon, and it is about leaving the world for the island, not about first believing
+- Martin's story is a hagiographer's, who had it partly from Martin and partly from those who lived with him; Hilary's is his own, told in the sermon for Honoratus, and it is about leaving the world for the island, not about first believing
 - the question to you, not to your church, asks for a voice our record does not keep - we are two households, not a diary
 - the guest-as-Christ teaching is Egypt's, received; whether a house in Gaul kept the fast broken for a guest, Cassian does not say
 - the grace sentences come from the Conference that was reported to Africa and Rome; we use only what neither side of that argument denied, and do not settle it
