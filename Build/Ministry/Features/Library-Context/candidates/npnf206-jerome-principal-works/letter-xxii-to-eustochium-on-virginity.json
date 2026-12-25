@@ -245,7 +245,7 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "About thirty years later Jerome wrote that this work had offended a great many, because everyone applied its attack on vices to himself. That sits uneasily with his earlier claim about marriage.",
+   "statement": "About thirty years later Jerome wrote that this work offended a great many, because everyone applied its attack on vices to himself. To Pammachius he had said nobody was offended by its language about marriage.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -256,6 +256,10 @@
     {
      "line": 27539,
      "words": "gave offence to a great many"
+    },
+    {
+     "line": 10119,
+     "words": "harsher language regarding marriage, and yet no one was offended at it."
     }
    ]
   },

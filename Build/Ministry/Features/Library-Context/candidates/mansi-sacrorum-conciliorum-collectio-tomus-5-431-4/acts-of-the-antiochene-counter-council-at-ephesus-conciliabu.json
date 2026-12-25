@@ -1,0 +1,347 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-5-431-4/acts-of-the-antiochene-counter-council-at-ephesus-conciliabu",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-5-431-441-lat_welter-facsimile1901.txt",
+ "title": "Acts of the Antiochene counter-council at Ephesus, 431 (as entered in Mansi, volume 5)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-5-431-441-lat_welter-facsimile1901--conciliabulum-ephesinum"
+ ],
+ "work_lines": [
+  46711,
+  46745
+ ],
+ "in_brief": "Mansi's volume 5 does not reprint these acts under their heading. It sends the reader to the previous volume, where they stand in Greek and Latin. The acts record John of Antioch's meeting deposing Cyril and Memnon. Volume 5 also carries further minutes inside the Synodicon.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "Under this heading, volume 5 gives a short note saying the counter-council's acts are printed in part 2 of the preceding volume, with a note by Severinus Binius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46711,
+     "words": "CONCILIABULUM EPHESINUM I"
+    },
+    {
+     "line": 46726,
+     "words": "Conciliabuli acta ponuntur parte 2."
+    },
+    {
+     "line": 46735,
+     "words": "Norm SEVERINI BrN11."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "Volume 4, also held, prints the counter-council's proceedings in Greek with a Latin version, under a heading about the Eastern bishops' acts against Cyril and Memnon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 110827,
+     "words": "Commentarii geftorum apud orientales epi-"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 110848,
+     "words": "corum comes Candidianus dixit: Optabam"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The acts are session minutes: speakers are named in turn, and a sentence of the meeting follows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 110848,
+     "words": "corum comes Candidianus dixit: Optabam"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 111448,
+     "words": "bus confirmato, Cyrilli quidem & Memno-"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The minutes give the words of several speakers, among them the imperial Count Candidianus, the assembled bishops and John of Antioch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 110848,
+     "words": "corum comes Candidianus dixit: Optabam"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 111357,
+     "words": "Joannes Deo dile&iffimus epifcopus dixit"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The acts give the side of John of Antioch and the Eastern bishops: they declare Cyril and Memnon deposed and the others who joined them excommunicated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 111448,
+     "words": "bus confirmato, Cyrilli quidem & Memno-"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 111519,
+     "words": "civitatis epifcope , {citote vos depofitos,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The Latin opening an editor quotes from the manuscripts dates the session to the sixth day before the Kalends of July (26 June), in Antiochus's consulship.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77074,
+     "words": "Antiocho confule VI. Kal. Jul. præfente in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Candidianus, as recorded, had asked that no partial synod meet before John of Antioch and his companions arrived; Cyril's gathering met nevertheless.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76798,
+     "words": "nondum veniente fancüffimo Epifcopo"
+    },
+    {
+     "line": 76800,
+     "words": "rogans ut id fieret quod dixi"
+    },
+    {
+     "line": 76804,
+     "words": "congregati effetis in fanctiffima"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Volume 4's contents list, under these acts, letters to the emperor and to the clergy, senate and people of Constantinople, and a report to the royal ladies.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 768,
+     "words": "Litera Conciliabuli ad"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 771,
+     "words": "Ad Populum CP."
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 772,
+     "words": "Relatio ad Reginas"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Binius, whose note Mansi prints, is hostile: he calls the meeting a gathering of Nestorians and Pelagians, and says it perversely approved the condemned Pelagian heresy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46733,
+     "words": "fo judicio approbatam effe"
+    },
+    {
+     "line": 45582,
+     "words": "conciliabulum ex Neftorianis & Pelagianis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Binius reports that the number of bishops in the counter-council varies in the records: forty-three, thirty-eight or thirty-one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45610,
+     "words": "Numerus epifcoporum variatur: alibi quadraginta tres"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "An editor's note says the manuscripts give these acts in a different Latin translation from the printed one; a damaged Vatican copy and no access to Cassino kept him from printing it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77083,
+     "words": "Sequuntur acia"
+    },
+    {
+     "line": 77085,
+     "words": "atia Epbhefima Greco-Latina, fed alterius"
+    },
+    {
+     "line": 77087,
+     "words": "mutilatus Vaticanus codex denega[fet; Caffinenfem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The Synodicon later in volume 5 carries further Latin minutes of the meeting John of Antioch held, headed as its second proceedings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77115,
+     "words": "Incipiunt fecunda commenta,"
+    },
+    {
+     "line": 73127,
+     "words": "Incipiunt fecunda commenta fynodi quz cum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan mixes the two printed columns of the heading note and misreads letters, so check the page image before quoting it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 46737,
+     "words": "s Concilisbulsm. Yn hoc conciliabulo3"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Binius says these acts were mixed into the acts of the other council by bad faith or copyists' carelessness, and that Pope Gregory found none of them in the Roman copy.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 45600,
+     "words": "dofynodi Ephe(inz, que vel dolo malo"
+    },
+    {
+     "line": 45603,
+     "words": "fex fuo tempore Romanum codicem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The marginal notes beside the acts in volume 4 are also hostile: they call Candidianus's and the bishops' charges false. They are the edition's voice, not part of the minutes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 111007,
+     "words": "Falfa quoque"
+    },
+    {
+     "file": "mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt",
+     "line": 111386,
+     "words": "Hae omnia vet"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The volume's entry: where the acts are",
+   "ref": "Volume 5, after the Council of Ephesus",
+   "lines": [
+    46711,
+    46745
+   ],
+   "anchor": {
+    "line": 46726,
+    "words": "Conciliabuli acta ponuntur parte 2."
+   },
+   "speaker": "The edition, with a note by Severinus Binius",
+   "questions": [],
+   "establishes": "Volume 5 refers the reader to the preceding volume for the acts and summarises, from a hostile side, that Cyril and Memnon were condemned there.",
+   "limit": "A damaged, two-column scan of an editorial note. It is not the acts themselves."
+  },
+  {
+   "id": "p2",
+   "label": "Binius's hostile account of the counter-council",
+   "ref": "Notes on the first session, third part",
+   "lines": [
+    45561,
+    45628
+   ],
+   "anchor": {
+    "line": 45582,
+    "words": "conciliabulum ex Neftorianis & Pelagianis"
+   },
+   "speaker": "Severinus Binius, an older editor",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "How a later opponent told it: the other council excommunicated John; John, with Candidian's help, held his own meeting and deposed Cyril and Memnon; its letters then harmed the other council's name in distant cities.",
+   "limit": "An editor's partisan narrative, not a record of the meeting. He cites Memnon's letter and Baronius."
+  },
+  {
+   "id": "p3",
+   "label": "Further minutes: Candidianus and the deposed bishops",
+   "ref": "Synodicon, chapter 12",
+   "lines": [
+    77115,
+    77275
+   ],
+   "anchor": {
+    "line": 77143,
+    "words": "praæfente fantia fynodo"
+   },
+   "speaker": "John of Antioch, the Eastern synod and Count Candidianus, as recorded",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "The Eastern synod had asked Candidianus to stop those it had deposed from celebrating. He says he wanted neither side to celebrate and asked Cyril's side to await the emperors' answer; they refused.",
+   "limit": "Minutes kept by one side, in a Latin version inside a later collection. It shows their claim of deposition, not its acceptance. The scan mixes in bishops' names from the facing column."
+  }
+ ]
+}

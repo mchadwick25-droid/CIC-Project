@@ -194,7 +194,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The editor credits the treatise with a new theory of the State and the first ethical defence of government. This is his own admiring judgment.",
+   "statement": "The editor credits the treatise with a new theory of the State and the first ethical defence of government against the view tracing all authority to the Church. This is his own admiring judgment.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -234,7 +234,7 @@
    "field": "language",
    "statement": "The work appears to have been written in German: the edition's notes explain words Luther uses, such as Maulaffen, from the German.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 13601,

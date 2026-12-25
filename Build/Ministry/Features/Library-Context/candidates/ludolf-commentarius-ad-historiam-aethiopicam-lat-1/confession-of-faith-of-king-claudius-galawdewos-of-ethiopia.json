@@ -10,7 +10,7 @@
   24072,
   24611
  ],
- "in_brief": "A short confession in which King Claudius states his creed and defends Ethiopian Sabbath keeping, circumcision and food custom. Ludolf prints it with a Latin version and judges it genuine. He links it to disputes with the Portuguese.",
+ "in_brief": "A short confession in which King Claudius states his creed and defends Ethiopian Sabbath keeping, circumcision and food custom. Ludolf prints it with a Latin version and judges it genuine, though one scholar had doubted it. He links it to disputes with the Portuguese.",
  "claims": [
   {
    "id": "c1",
@@ -32,17 +32,17 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The closing lines give 23 June at Damot. The year is damaged in this scan; Ludolf's discussion ties the date to Claudius's stay at Damot after disputes with the Portuguese.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The closing lines date it 23 June at Damot, in a year the damaged scan gives as 'MD-LF', which appears to be 1555.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 24608,
-     "words": "die X XIII. lunii"
+     "words": "MD-LF.tnnod notivitote Domini"
     },
     {
-     "line": 27611,
-     "words": "congruit ad intervallum"
+     "line": 24608,
+     "words": "die X XIII. lunii"
     }
    ]
   },
@@ -70,7 +70,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "Ludolf holds that Claudius wrote it to answer the charge, repeated in disputes with the Portuguese, that Ethiopians judaized through circumcision and food distinctions.",
+   "statement": "Ludolf holds that Claudius wrote it to answer the charge, repeated in disputes with the Portuguese, that Ethiopians judaized by keeping the Sabbath, circumcising and distinguishing foods.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -113,8 +113,8 @@
      "words": "CONFESSIO FIDEI"
     },
     {
-     "line": 27533,
-     "words": "Hanefupradenuototam"
+     "line": 6,
+     "words": "the Ge'ez script is not recovered by the OCR"
     }
    ]
   },
@@ -138,7 +138,7 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "It stands as number XXIX in Ludolf's Commentary on his Ethiopian History (Frankfurt, 1691); he says he had it printed again there with his notes.",
+   "statement": "It stands as number XXIX in Ludolf's Commentary on his Ethiopian History (Frankfurt, 1691). He says it was first printed in England with his Ethiopic lexicon and grammar, and reprinted here with his notes.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -149,6 +149,10 @@
     {
      "line": 27533,
      "words": "Hanefupradenuototam"
+    },
+    {
+     "line": 27535,
+     "words": "Lexicofif Grammatica mea"
     }
    ]
   },
@@ -157,7 +161,7 @@
    "field": "uncertainty",
    "statement": "Ludolf judges it genuine from its content and style. He reports that Andreas Müller Greiffenhagen alone had listed it among doubtful confessions.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 27549,
@@ -207,6 +211,57 @@
      "words": "In nomine Patris , & Filii"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Ludolf notes that the day, month and year are given by the years of Christ, not the Ethiopian era. He explains that the royal scribe wished to suit the Portuguese.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27573,
+     "words": "Dies quoque & menGs"
+    },
+    {
+     "line": 27581,
+     "words": "accommodare voluit LuGtanis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The king names Nicaea, Constantinople and Ephesus as his councils. Ludolf's note says Chalcedon is left out because Ethiopia did not receive it but rejected it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24222,
+     "words": "congregati fuerunt Nicea"
+    },
+    {
+     "line": 24248,
+     "words": "quia non receptum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Ludolf reports that the book holding the confession later reached Portugal, passed through private hands and then Jewish owners, and was sold to Edzard.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27615,
+     "words": "in Lufitaniam delatus"
+    },
+    {
+     "line": 27618,
+     "words": "Edzjrdo vendiderunt"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -217,7 +272,7 @@
    "ref": "Numerus XXIX, opening",
    "lines": [
     24072,
-    24232
+    24253
    ],
    "anchor": {
     "line": 24086,
@@ -226,6 +281,7 @@
    "speaker": "King Claudius",
    "questions": [
     "C1.S2",
+    "C2.S5",
     "C6.S3"
    ],
    "establishes": "One God, Father, Son and Spirit; the Son came without leaving his divine throne and became man; the Spirit proceeds from the Father. He follows the apostles and the councils of Nicaea, Constantinople, Ephesus.",
@@ -236,7 +292,7 @@
    "label": "Keeping the Sabbath and the Lord's day",
    "ref": "Numerus XXIX, on the Sabbath",
    "lines": [
-    24307,
+    24305,
     24330
    ],
    "anchor": {
@@ -245,10 +301,11 @@
    },
    "speaker": "King Claudius",
    "questions": [
-    "C7.S6"
+    "C7.S6",
+    "C11.S1"
    ],
-   "establishes": "The king says Ethiopians keep the Sabbath, not as Jews do, with Supper and love feasts, and do not keep it as they keep the first day, when the Lord rose.",
-   "limit": "The king's account of his church's custom, addressed against a charge of judaizing. It contains hostile language about Jews."
+   "establishes": "Ethiopians keep the Sabbath, the king says, not as Jews do, but with the Supper and love feasts, as the apostles taught. They keep it differently from the first day, when the Lord rose.",
+   "limit": "The king's account of his church's custom. That it answers a charge of judaizing is Ludolf's reading. It contains hostile language about Jews."
   },
   {
    "id": "p3",
@@ -267,8 +324,8 @@
     "C11.S1",
     "C12.S1"
    ],
-   "establishes": "Circumcision is described as a regional custom, not observance of Moses' law. Pork is not forbidden as for Jews: eaters are not scorned and abstainers not forced. The king closes by dating the confession.",
-   "limit": "The king's own explanation of practice, for outsiders who objected to it."
+   "establishes": "Circumcision is called a regional custom, like face-marking, not observance of Moses' law. Pork is not forbidden as for Jews: eaters are not scorned, abstainers not forced. The king closes by dating the confession.",
+   "limit": "The king's own explanation of practice; that it answers Portuguese critics is Ludolf's reading. Ludolf's footnotes stand among the lines."
   }
  ]
 }

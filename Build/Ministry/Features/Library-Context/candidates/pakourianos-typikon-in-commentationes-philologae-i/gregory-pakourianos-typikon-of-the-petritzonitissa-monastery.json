@@ -10,7 +10,7 @@
   7895,
   10783
  ],
- "in_brief": "Gregory Pakourianos, a Georgian general serving Byzantium, founds a monastery for Georgian monks and sets its rule, property and prayers. The Greek printed here is a later simplified version, edited by Musaeus from a copy, with a scan that has slips.",
+ "in_brief": "Gregory Pakourianos, a general serving Byzantium who claims Iberian (Georgian) stock, founds a monastery for Georgian monks and sets its rule, property and prayers. The Greek printed here is a later simplified version, edited by Musaeus from a copy, with a scan that has slips.",
  "claims": [
   {
    "id": "c1",
@@ -32,8 +32,8 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Its title dates it to December, seventh indiction, under Alexios Komnenos, the year the monastery was founded; the scan garbles the year number.",
-   "basis": "text",
+   "statement": "Its title dates it to December, seventh indiction, under Alexios Komnenos, the year the monastery was built. The scan garbles the year number; Musaeus, in 1890, gives the typikon's year as 1084.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -43,19 +43,23 @@
     {
      "line": 7901,
      "words": "μῆνα δεκέμβριον, κατὰ τὸ ὁποῖον ἔτος"
+    },
+    {
+     "line": 7316,
+     "words": "Τυπιπῷ τῷ 1084 πολλάκις ὁμολογεῖ"
     }
    ]
   },
   {
    "id": "c3",
-   "field": "date",
-   "statement": "Musaeus, editing in 1890, treats 1084 as the year of the typikon.",
-   "basis": "editor",
+   "field": "place",
+   "statement": "The title places the monastery in Thrace, in the province of Philippopolis.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 7316,
-     "words": "Τυπιπῷ τῷ 1084 πολλάκις ὁμολογεῖ"
+     "line": 7902,
+     "words": "ἡ ῥηϑεῖσα μονὴ κειμένη ἐν"
     }
    ]
   },
@@ -79,7 +83,7 @@
   {
    "id": "c5",
    "field": "edition",
-   "statement": "The Greek printed here is a later, simpler version. A copyist's note, as Musaeus reports it, places the change near the end of the eighteenth century.",
+   "statement": "The Greek printed here is a later, simpler version, which a copyist's note places near the end of the eighteenth century. Musaeus judges the modernizer not very learned; some footnotes are the translator's own.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -90,16 +94,7 @@
     {
      "line": 7416,
      "words": "κατὰ τὰ τέλη τῆς παρελθούσης"
-    }
-   ]
-  },
-  {
-   "id": "c6",
-   "field": "caution",
-   "statement": "Musaeus judges the modernizer not very learned, citing poor language and misreadings; notes marked as the translator's also stand within the text.",
-   "basis": "editor",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 7881,
      "words": "δοκεῖ μοι οὐ πάνυ πολυμαϑὴς γεγονέναι"
@@ -107,6 +102,24 @@
     {
      "line": 8398,
      "words": "Σχόλιον τοῦ μεταφραστοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "Sources differ on Gregory's origin. The typikon says he came of the Iberians; Anna Komnene says he came from an illustrious Armenian family.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7945,
+     "words": "τὸ λαμπρὸν γένος τῶν ᾿Ιβήρων"
+    },
+    {
+     "file": "anna-komnene_alexias-grc_reifferscheid1884.txt",
+     "line": 3859,
+     "words": "λαμπρού  εξ  Αρμενίων"
     }
    ]
   },
@@ -241,10 +254,14 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "The text ends with Gregory's signature and that of Euthymios, patriarch of Jerusalem, who had gone with him to Thessalonica to make peace.",
+   "statement": "Gregory says he signed in Armenian letters. Euthymios, patriarch of Jerusalem, signed too, having gone with him to Thessalonica to make peace with the Franks.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 10728,
+     "words": "μὲ γράμματα ἁρμενικά"
+    },
     {
      "line": 10729,
      "words": "ὑπεγράφη καὶ ἀπὸ τὸν μακαριώτατον πατριάρχην"
@@ -257,8 +274,8 @@
   },
   {
    "id": "c16",
-   "field": "perspective",
-   "statement": "The contents list bars admitting a 'Roman' (Byzantine) monk or priest as a member; the chapter itself has a printed gap.",
+   "field": "caution",
+   "statement": "A chapter heading bars admitting any 'Roman' (Byzantine) monk or priest as a member. The heading trails off in dots and no chapter text is printed, so the rule may be incomplete.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -269,14 +286,18 @@
     {
      "line": 8130,
      "words": "Ῥωμαῖον καλόγηρον ἢ πρεσβύτερον"
+    },
+    {
+     "line": 10053,
+     "words": "κανένα Ῥωμαῖον"
     }
    ]
   }
  ],
  "gaps": [
   {
-   "field": "place",
-   "looked_in": "title and preface of the typikon, lines 7895-8010, give Philippopolis province; where Gregory signed or wrote was not separately found"
+   "field": "transmission",
+   "looked_in": "for the Georgian and Armenian texts, or the older Greek wording: Musaeus's introduction, lines 7405-7460 and 7854-7886, and the typikon's ending, lines 10717-10781"
   }
  ],
  "passages": [
@@ -355,8 +376,8 @@
     "C7.S5",
     "C10.S4"
    ],
-   "establishes": "Sets fasting rules for three seasons and orders food given daily to the poor at the gate, because they are causes of the brothers' salvation.",
-   "limit": "A monastic rule; its food rules are not said to bind people outside."
+   "establishes": "Sets fasting rules for three seasons and orders food given daily to the poor at the gate, because, Gregory says, they are causes of our salvation.",
+   "limit": "A rule for the monks of one house; it states what is ordered, not what was done."
   },
   {
    "id": "p5",
@@ -381,7 +402,7 @@
    "ref": "Chapter 27",
    "lines": [
     10132,
-    10157
+    10152
    ],
    "anchor": {
     "line": 10141,
@@ -391,8 +412,8 @@
    "questions": [
     "C3.S5"
    ],
-   "establishes": "Liturgies are to be offered to make God merciful to departed brothers' souls; one priest serves for them and for donors, with a Saturday vigil.",
-   "limit": "Shows practice ordered and presented as received custom; it does not explain where the dead are."
+   "establishes": "Liturgies are to be offered to make God merciful to dead brothers' souls. One priest serves for them and for the dead who gave offerings, with a Saturday vigil.",
+   "limit": "Shows practice ordered and presented as received custom, in one monastery; it is not a full teaching on the state of the dead."
   },
   {
    "id": "p7",
@@ -410,7 +431,7 @@
    "questions": [
     "C10.S4"
    ],
-   "establishes": "Three hostels get fixed daily grain and wine, beds and winter fire; the sick may stay until recovered, and later abbots may not reduce the gifts.",
+   "establishes": "Three hostels get fixed daily grain and wine, and later abbots may not reduce the gifts. At Stenimachos there are to be beds and winter fire, and the sick may stay until recovered.",
    "limit": "An endowment rule; it records what the founder ordered, not how many were served."
   },
   {
@@ -430,7 +451,7 @@
     "C8.S7"
    ],
    "establishes": "At Saint Nicholas, apart from the main house, an elder priest teaches boys sacred letters and virtue; suitable ones are later ordained.",
-   "limit": "A small school for future priests of this community, not general schooling.",
+   "limit": "A small group, never fewer than six, trained as future priests of this community; not general schooling.",
    "read_with": "Chapter 17, from line 9537, keeps children out of the monastery itself."
   }
  ]

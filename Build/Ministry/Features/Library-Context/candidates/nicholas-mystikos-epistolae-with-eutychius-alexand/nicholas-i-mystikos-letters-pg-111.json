@@ -8,7 +8,7 @@
  ],
  "work_lines": [
   1131,
-  30760
+  29738
  ],
  "in_brief": "One hundred and sixty-three letters of a patriarch of Constantinople to rulers, the pope, bishops, officials and monks, on war, church splits and Muslim powers. Mai's Greek comes with a modern Latin translation. The Greek is badly garbled in this scan.",
  "claims": [
@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "uncertainty",
-   "statement": "The volume gives two death years. The reprinted life says 15 May 925; Angelo Mai's preface says 924.",
+   "statement": "The volume gives two death years: the reprinted life says 15 May 925, Angelo Mai's preface says 924. Duchesne in 1892 dated Nicholas's second term 912 to 925.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -64,6 +64,11 @@
     {
      "line": 665,
      "words": "donec anno 924 ohiit"
+    },
+    {
+     "file": "liber-pontificalis_texte-introduction-commentaire-t2-lat-fra_duchesne1892.txt",
+     "line": 120084,
+     "words": "patriarche  Nicolas  Mystique  (912-925)"
     }
    ]
   },
@@ -83,8 +88,8 @@
      "words": "triarcha ab ecelesia ejectus est"
     },
     {
-     "line": 862,
-     "words": "Propositum epistolæ est expostulatio"
+     "line": 1027,
+     "words": "de schismate tetragamie causa"
     }
    ]
   },
@@ -146,7 +151,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "Nicholas wrote in Greek. The Latin beside it is a modern editor's translation, not his own words.",
+   "statement": "The letters are in Greek. The Latin beside them is a translation the volume's contents list calls \"ours\", so it is a modern editor's wording, not the patriarch's.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -155,21 +160,25 @@
      "words": "Grece ex editione card. Ang. Maii, Latine ex interprela"
     },
     {
-     "line": 737,
-     "words": "presertim addita interpretatione Latina"
+     "line": 204,
+     "words": "tione nostra"
     }
    ]
   },
   {
    "id": "c9",
    "field": "edition",
-   "statement": "This is volume 111 of Migne's Greek Patrology (1863), taking Mai's Greek text and adding Latin. Eutychius of Alexandria's Annals follow in the same volume.",
+   "statement": "This is volume 111 of Migne's Greek Patrology (1863), taking Mai's Greek text and adding Latin. A rule for monks under Nicholas's name and Eutychius of Alexandria's Annals follow the letters.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 203,
      "words": "Grece ex editione card. Ang. Maii"
+    },
+    {
+     "line": 29761,
+     "words": "AD PRAPOSITUM SACRI MONTIS, UT TYPUM IN ORDINE VITA."
     },
     {
      "line": 9,
@@ -205,10 +214,14 @@
   {
    "id": "c11",
    "field": "perspective",
-   "statement": "These are one patriarch's letters, arguing his own side in church and state quarrels. To Symeon he presents himself as a father, whether Symeon wishes or not.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "These are one patriarch's letters, arguing his own side in church and state quarrels. Mai quotes him telling Symeon that he is his father, whether Symeon wishes it or not.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
+    {
+     "line": 868,
+     "words": "Multa pro sua sententia dicit Nicolaus"
+    },
     {
      "line": 828,
      "words": "Pater tuus ego zum, velis"
@@ -235,7 +248,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Mai, a cardinal, writes to defend Rome's primacy and judges one of Nicholas's complaints against Rome unjust. Read his summaries as a partisan guide, not as the letters themselves.",
+   "statement": "Mai, a cardinal, takes Rome's side at points: he calls one of Nicholas's complaints against Rome unjust because Nicholas admits Roman primacy. Read his summaries as a guide with a viewpoint.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -259,6 +272,27 @@
     {
      "line": 8,
      "words": "the Latin is readable, the Greek often garbled"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Mai notes that Nicholas's position softened. At first he argued that Leo should not have been allowed a fourth marriage even as an indulgence; later letters to Rome accept it for Leo alone.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 878,
+     "words": "Nicolaus quidem primo contendebat"
+    },
+    {
+     "line": 879,
+     "words": "eo demum devenit, ut Leoni"
+    },
+    {
+     "line": 18560,
+     "words": "Nicolaus satis retractat sententiam"
     }
    ]
   }
@@ -311,7 +345,7 @@
   {
    "id": "p3",
    "label": "Peace restored, and the pope's name",
-   "ref": "Letter to Pope John (numbered LI in this scan)",
+   "ref": "Letter LIII, to Pope John (the scan's Latin heading reads LI)",
    "lines": [
     18276,
     18645
@@ -324,8 +358,9 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "Nicholas reports his church reunited, condemns fourth marriages, and asks that the pope's name return to the diptychs, on the understanding that the emperor's marriage was only an indulgence.",
-   "limit": "His own side of a long quarrel. It shows what he asked of Rome, not Rome's answer."
+   "establishes": "Nicholas reports his church reunited and asks that the pope's name return to the diptychs, once both agree that the emperor's fourth marriage broke church law and was allowed only as an indulgence.",
+   "limit": "His own side of a long quarrel. It shows what he asked of Rome, not Rome's answer.",
+   "read_with": "c15"
   },
   {
    "id": "p4",
@@ -363,7 +398,7 @@
     "C11.S4",
     "C9.S5"
    ],
-   "establishes": "Answering a report, he denies that the Muslim prayer house in Constantinople was destroyed, or Muslims forced by order to give up faith, praises treatment of captives, and asks him to spare Christians.",
+   "establishes": "He denies that the Muslim prayer house in Constantinople was destroyed or Muslims forced by imperial order to change faith, praises Roman treatment of captives, and protests at killings of Christian captives.",
    "limit": "A patriarch's defence of his own side to a foreign ruler; its claims about treatment of captives are not independently checked here."
   },
   {
@@ -371,8 +406,8 @@
    "label": "Sending an archbishop for Khazaria",
    "ref": "Letter LXVIII",
    "lines": [
-    19930,
-    20030
+    19900,
+    19990
    ],
    "anchor": {
     "line": 19939,
@@ -380,8 +415,8 @@
    },
    "speaker": "Nicholas, patriarch of Constantinople",
    "questions": [],
-   "establishes": "Nicholas says men came from Khazaria asking for a bishop, so he sent the archbishop of Cherson to go there and then return to his own see.",
-   "limit": "A single reply about one mission, in a damaged two-column scan. It says nothing about results."
+   "establishes": "Nicholas says men came from Khazaria asking for a bishop to ordain presbyters and teach the faith, so he sent the archbishop of Cherson to go there and then return to his own see.",
+   "limit": "A single reply about one mission, in a damaged two-column scan. It shows what was planned, not how it turned out."
   }
  ]
 }

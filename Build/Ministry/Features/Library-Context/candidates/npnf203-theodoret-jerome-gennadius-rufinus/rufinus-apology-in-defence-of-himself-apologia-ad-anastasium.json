@@ -203,8 +203,8 @@
    "id": "c12",
    "field": "language",
    "statement": "The letter was written in Latin: the editor quotes Rufinus's word \"parentes\", and Jerome mocks the Latin phrase he used about the eternal fire.",
-   "basis": "other_source",
-   "confidence": "Documented",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 45950,

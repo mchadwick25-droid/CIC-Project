@@ -232,7 +232,7 @@
   {
    "id": "c14",
    "field": "perspective",
-   "statement": "Luther says the Words of Consecration must be kept uncorrupted, but other rites are free, must not be made law, and may differ between churches without judging.",
+   "statement": "Luther says the Words of Consecration must be kept uncorrupted, but other rites are free, must not be made law, and people who use different ones must not judge each other.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -266,7 +266,7 @@
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "The order did not stay fixed. Strodach says Luther later gave up the elevation and communing himself, both of which this order keeps.",
+   "statement": "The order did not stay fixed. Strodach says Luther finally ended the elevation at Wittenberg and seems to have stopped giving himself communion, both of which this order keeps.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

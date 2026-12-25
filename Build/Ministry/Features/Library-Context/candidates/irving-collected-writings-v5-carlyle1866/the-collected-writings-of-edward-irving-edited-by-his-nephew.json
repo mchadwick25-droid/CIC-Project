@@ -268,7 +268,7 @@
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "Miller says the Presbytery of Annan tried Irving on 13 March 1833 for heretical teaching on Christ's human nature, and sentenced him to be deposed.",
+   "statement": "Miller says the Presbytery of Annan tried Irving on 13 March 1833 for heretical teaching on Christ's human nature, condemned him, and expelled him from the ministry.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -283,8 +283,8 @@
      "file": "miller-edward_history-and-doctrines-of-irvingism-v1_1878.txt"
     },
     {
-     "line": 4034,
-     "words": "pronouncing  sentence  of  deposition",
+     "line": 4061,
+     "words": "thereupon  expelled  by  the",
      "file": "miller-edward_history-and-doctrines-of-irvingism-v1_1878.txt"
     }
    ]
@@ -454,8 +454,8 @@
    "questions": [
     "C13.S3"
    ],
-   "establishes": "Demons too can work wonders, so Irving tests a miracle by its goodness and by whether it frees people from sin's bondage. He denies there is ground to say the age of miracles is past.",
-   "limit": "One preacher's argument from Scripture. It reports no particular miracle, and the scan is damaged at the page edge."
+   "establishes": "Demons too work wonders, so Irving tests a miracle by its goodness and by whether it frees from sin's bondage. Unless God has stopped witnessing to Christ's work, he argues, miracles are not past.",
+   "limit": "One preacher's argument from Scripture, against a view he says is widespread. The scan is damaged at the page edge."
   }
  ]
 }

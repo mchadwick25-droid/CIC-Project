@@ -228,7 +228,7 @@
   {
    "id": "c13",
    "field": "occasion",
-   "statement": "Ambrose says he wrote Books III to V because opponents kept up their attacks and the emperor wanted more. He feared that stopping might look like doubt.",
+   "statement": "Opening Book III, Ambrose says he returns to the subject because opponents keep up their attacks and the emperor wants more. He does not want to seem to have dropped it in doubt.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -396,7 +396,7 @@
    "ref": "Book V, ch. 16",
    "lines": [
     31883,
-    31963
+    31973
    ],
    "anchor": {
     "line": 31887,

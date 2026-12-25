@@ -20,8 +20,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1,
-     "words": "Title: The Syrian Christians of Malabar"
+     "line": 59,
+     "words": "REV. EDAVALIKEL PHILIPOS,"
     },
     {
      "line": 2,
@@ -49,6 +49,10 @@
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 79,
+     "words": "JAMES PARKER AND CO. 1869."
+    },
     {
      "line": 92,
      "words": "to me more than two years ago for publication"
@@ -168,7 +172,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The account of the Portuguese and Menezes was written some two and a half centuries after the events. It shows how the community remembered them, not eyewitness testimony.",
+   "statement": "The account of the Portuguese and Menezes was written some two and a half centuries after the events. It shows how one priest of the community told them, not eyewitness testimony.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -228,14 +232,60 @@
      "words": "with much labour and abundant research, a Book concerning the History"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The charges of deceit and forgery against Bishop Athanasius Matthew come from his opponent. The text itself prints a Travancore government proclamation telling the Syrians to obey him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2218,
+     "words": "He is a native of Malabar, who, when a Deacon"
+    },
+    {
+     "line": 2286,
+     "words": "A. The Government, without minding the aforesaid letter"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The text dates the Syrian colony's landing under a Perumal king to 345. Howard's note reports a writer who placed that dynasty in the ninth century.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2108,
+     "words": "A.D. 345, when the king received them gladly"
+    },
+    {
+     "line": 2139,
+     "words": "The dynasty of the Perumals is thought by a writer"
+    }
+   ]
+  },
+  {
+   "id": "c16",
    "field": "transmission",
-   "looked_in": "editor's preface and postscript (lines 68-600), appendix note on the letters (from about line 2900), file header"
+   "statement": "The appendix gives, in English, letters from a metropolitan and from the Patriarch of Antioch. Howard received the originals as support for the author's statements about Athanasius Matthew.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2669,
+     "words": "NOTE. The two letters that follow were sent to me"
+    },
+    {
+     "line": 2670,
+     "words": "original form) in confirmation of the Author's statements"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -263,7 +313,7 @@
    "ref": "Q. 12-15",
    "lines": [
     989,
-    1100
+    1105
    ],
    "anchor": {
     "line": 1001,
@@ -274,7 +324,7 @@
     "C6.S2",
     "C2.S5"
    ],
-   "establishes": "He says Pope Leo mixed true faith with error, forced bishops to sign at Chalcedon, and that the Pope altered the Bible and the Creed.",
+   "establishes": "He says Pope Leo mixed true faith with error, forced bishops to sign at Chalcedon, and that the Pope altered the Creed and, it is said, words in the Bible.",
    "limit": "Jacobite polemic about events fourteen centuries earlier; its dates and charges are the author's, and the editor's footnotes dispute or qualify points.",
    "read_with": "p1"
   },
@@ -335,10 +385,10 @@
    "questions": [
     "C3.S7",
     "C3.S5",
-    "C2.S8"
+    "C6.S2"
    ],
-   "establishes": "Against what he says Catholics teach, God will save the baptised who believe rightly and keep the commandments; the Syrians reject purgatory and images, and view the Pope as Protestants do.",
-   "limit": "Short answers framed against Roman Catholic teaching for an English Protestant setting; a word may be missing in the salvation answer."
+   "establishes": "Unlike the Papists, he says, they believe God will save the baptised who believe rightly in the Trinity and keep the commandments. They reject purgatory and image-worship, and view the Pope as Protestants do.",
+   "limit": "Very short answers set against Roman Catholic teaching, in a tract translated for English readers; they state positions without arguing them."
   },
   {
    "id": "p6",
@@ -358,7 +408,7 @@
     "C3.S1"
    ],
    "establishes": "Saints' souls are supposed to wait in Paradise and the wicked in sorrow, fire and darkness, with heaven and hell given after judgment; saints also judge sinners.",
-   "limit": "Several answers say 'it is supposed', so the author states these with some reserve."
+   "limit": "Two of the answers say only 'it is supposed', so the author states those with some reserve; the place of the wicked is stated flatly."
   },
   {
    "id": "p7",
@@ -366,7 +416,7 @@
    "ref": "Q. 64-65, with the editor's note",
    "lines": [
     1940,
-    2011
+    2048
    ],
    "anchor": {
     "line": 1940,
@@ -377,7 +427,7 @@
     "C5.S1a"
    ],
    "establishes": "The answer lists an Old Testament including books such as Tobit, Judith and Maccabees, and a New Testament with Revelation, the Canons and the Liturgy.",
-   "limit": "Howard remarks that the list does not match the Vulgate, the Peshitta or Laodicea and asks where it comes from."
+   "limit": "One priest's list. Howard says it does not exactly match the Vulgate, asks its source, and thinks it looks compiled from the Church of England's Sixth Article; he is unsure about the Peshitta."
   },
   {
    "id": "p8",
@@ -397,7 +447,7 @@
     "C9.S5"
    ],
    "establishes": "The community's account: founded by Thomas, renewed from Antioch, forced into Rome's obedience by Menezes, with Bibles burned and married priests separated, then partly freed by a bishop from Antioch.",
-   "limit": "A later memory from one side of a divided community; its dates and details need checking against records from the time."
+   "limit": "A later memory from one side of a divided community; its dates and details need checking against records from the time, and Howard's notes question one of them."
   }
  ]
 }

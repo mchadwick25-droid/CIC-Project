@@ -1,0 +1,461 @@
+{
+ "schema_version": 1,
+ "work_key": "willibald-life-of-saint-boniface-robinson1916/willibald-life-of-boniface-english-robinson-1916",
+ "file": "willibald_life-of-saint-boniface_robinson1916.txt",
+ "title": "Willibald, The Life of Saint Boniface (English translation by George W. Robinson)",
+ "row_ids": [
+  "willibald_life-of-saint-boniface_robinson1916--willibald-life-of-boniface-english-robinson-1916"
+ ],
+ "work_lines": [
+  571,
+  3264
+ ],
+ "in_brief": "An eighth-century Latin life of Boniface, missionary and archbishop in Germany, by a priest named Willibald, written at two bishops' command. It admires its subject, draws on people who knew him and reports miracles. This is George W. Robinson's English translation of 1916.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer names himself Willibald, a priest, and addresses his work to the bishops Lul and Megingoz.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 579,
+     "words": "Lul and Megingoz colleagues in the episcopacy"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Robinson calls Willibald a priest of Anglo-Saxon origin, respectable for industry and truthfulness, and Levison's preface says later writers wrongly confused him with Willibald, bishop of Eichstatt.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 430,
+     "words": "Saxon origin"
+    },
+    {
+     "line": 212,
+     "words": "Posteriores auctorem cum Willihaldo confuderunt",
+     "file": "willibald_vitae-sancti-bonifatii-mgh-srg-57-lat_levison1905.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Willibald says Lul and Megingoz ordered him to write, after religious men in Tuscany, Gaul, Germany and Britain heard of Boniface's fame and miracles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 624,
+     "words": "For at the request of religious and Catholic men"
+    },
+    {
+     "line": 629,
+     "words": "ye have constrained me to write"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Besides the two bishops who commissioned it, the Life looks to present and later readers, for whom Boniface is to be a profitable example.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 661,
+     "words": "to this age and to the ages to come"
+    },
+    {
+     "line": 692,
+     "words": "an example that shall profit readers"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Robinson says the Life was written within a few years of Boniface's death (his latest year is damaged here). Levison's Latin preface argues for 755 to 768, while King Pippin was alive.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 424,
+     "words": "which  we  give,  w^sj^itteEL^thin"
+    },
+    {
+     "line": 427,
+     "words": "almost certainly"
+    },
+    {
+     "line": 383,
+     "words": "Vitamque Bonifatii vivo",
+     "file": "willibald_vitae-sancti-bonifatii-mgh-srg-57-lat_levison1905.txt"
+    },
+    {
+     "line": 384,
+     "words": "compositam esse efficitur",
+     "file": "willibald_vitae-sancti-bonifatii-mgh-srg-57-lat_levison1905.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "Levison thinks it likely that Willibald lived at Mainz. He gives no weight to a later Mainz writer's story that he wrote in a room at Saint Victor's church there.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "willibald_vitae-sancti-bonifatii-mgh-srg-57-lat_levison1905.txt",
+     "line": 253,
+     "words": "plura  de  Willihaldo  protulit"
+    },
+    {
+     "file": "willibald_vitae-sancti-bonifatii-mgh-srg-57-lat_levison1905.txt",
+     "line": 259,
+     "words": "auctoris  eiusdem  suhlesta  est^,  ita  haec  auctoritate  carent"
+    },
+    {
+     "file": "willibald_vitae-sancti-bonifatii-mgh-srg-57-lat_levison1905.txt",
+     "line": 261,
+     "words": "Willihaldum  Moguntiae  degisse  verisimile  est"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Willibald says he gathered Boniface's life from disciples who had long stayed with him, or from Lul and Megingoz themselves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 635,
+     "words": "from the narration of his disciples who had long"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "A saint's life in a prologue and nine chapters. Willibald compares his task to church histories and Gregory the Great's saints' lives, and Robinson notes borrowed wording.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 654,
+     "words": "memory, a man most learned"
+    },
+    {
+     "line": 678,
+     "words": "borrows words and"
+    },
+    {
+     "line": 3193,
+     "words": "How  IN  THE  PLACE  WHERE  THE  BLOOD  OF  MARTYRS  WAS"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Willibald writes as an admirer of Boniface. He calls Boniface's opponents heretics and false brothers, and presents miracles as God's witness to him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2144,
+     "words": "false brethren, seducing"
+    },
+    {
+     "line": 3173,
+     "words": "to glorify him by dazzling miracles"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Willibald wrote in Latin; this is an English translation made from Levison's 1905 Latin text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "first  English  translation  of  Willibald's"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "George W. Robinson's translation with introduction and notes (Harvard, 1916). Long footnotes break into the text, and scan noise garbles a few pages.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 43,
+     "words": "TRANSLATED  INTO  ENGLISH  FOR  THE  FIRST  TIME"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Robinson judges the style inflated and obscure, and the information on much of Boniface's later life scanty. He notes that Willibald leaves out Pope Zacharias, with whom Boniface often exchanged letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 432,
+     "words": "a style inflated and obscure"
+    },
+    {
+     "line": 434,
+     "words": "comparative scantiness"
+    },
+    {
+     "line": 455,
+     "words": "Boniface  had  a  copious  correspondence"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Willibald gives 755 as the year of Boniface's death. Robinson reports that the Fulda tradition and Tangl give 754; Tangl's case was very generally accepted, but Robinson finds it far from conclusive.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3175,
+     "words": "is reckoned of the incarnation of the Lord"
+    },
+    {
+     "line": 3184,
+     "words": "The Fulda tradition, supported by Tangl"
+    },
+    {
+     "line": 3185,
+     "words": "Tangl's  arguments,  though  they  have"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Willibald says the pope gave the name Boniface at the consecration in 722. Robinson calls this an error, since letters show the name already in use from 719.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1960,
+     "words": "episcopacy and of the name Boniface"
+    },
+    {
+     "line": 1967,
+     "words": "An error, as is shown by the occurrence of the name"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In the oak-felling scene Robinson reads two Latin words as woodcutting terms; he says earlier renderings were all unsatisfactory, and his depends on supposing a partly hollow tree.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2111,
+     "words": "This passage has been an inveterate stumbling-block"
+    },
+    {
+     "line": 2117,
+     "words": "the oak was to some extent hollow"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Levison reports that some scholars think the Life has not survived whole, since chapter eight begins abruptly and is loosely told. He finds the idea of deliberate cuts clever but quite uncertain.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "willibald_vitae-sancti-bonifatii-mgh-srg-57-lat_levison1905.txt",
+     "line": 507,
+     "words": "tutum  abrupte  incipit ;  ^inde  Vitam  non  integram  servatam"
+    },
+    {
+     "file": "willibald_vitae-sancti-bonifatii-mgh-srg-57-lat_levison1905.txt",
+     "line": 520,
+     "words": "iudicio  erasas  esse.  Quae  sententia  acuta  id  est,  tamen  satis"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Willibald wrote and where he got his facts",
+   "ref": "Prologue",
+   "lines": [
+    576,
+    696
+   ],
+   "anchor": {
+    "line": 635,
+    "words": "narration of his disciples who had long"
+   },
+   "speaker": "Willibald",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Shows the commission from two bishops, the reports of miracles behind it, and the writer's promise to inquire of Boniface's disciples.",
+   "limit": "A conventional, modest preface by an admirer; its sources are named in general, and the translator says parts borrow earlier wording."
+  },
+  {
+   "id": "p2",
+   "label": "How Boniface preached to rich, poor and slaves",
+   "ref": "Chapter III",
+   "lines": [
+    1073,
+    1128
+   ],
+   "anchor": {
+    "line": 1116,
+    "words": "he paraphrased and preached to the people"
+   },
+   "speaker": "Willibald",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Says Boniface paraphrased Scripture for the people with parables, and gave the same exhortation to the powerful, to free farmers and to slaves.",
+   "limit": "A portrait of an ideal preacher, placed before his ordination as priest but speaking of his habits in general; it is praise, not a record of particular sermons."
+  },
+  {
+   "id": "p3",
+   "label": "The felling of the oak at Gaesmere",
+   "ref": "Chapter VI",
+   "lines": [
+    2017,
+    2101
+   ],
+   "anchor": {
+    "line": 2056,
+    "words": "called  Gaesmere,2  while  the  servants"
+   },
+   "speaker": "Willibald",
+   "questions": [
+    "C11.S2",
+    "C9.S5",
+    "C13.S3"
+   ],
+   "establishes": "Among Hessians, some of whom still sacrificed to trees, Boniface cuts the Oak of Jupiter. It falls in four parts, pagans come to believe, and an oratory is built from it.",
+   "limit": "Told by an admirer as a divine sign. The pagans are heard only through his report of their curses and change of heart; the translator says the place is uncertain."
+  },
+  {
+   "id": "p4",
+   "label": "The pope examines Boniface's faith and makes him bishop",
+   "ref": "Chapter VI",
+   "lines": [
+    1895,
+    2006
+   ],
+   "anchor": {
+    "line": 1900,
+    "words": "questioned him concerning the creed"
+   },
+   "speaker": "Willibald",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Shows the pope questioning Boniface on the faith, receiving his written confession, and making him bishop with a book of church law.",
+   "limit": "Willibald's account of one consecration, told to show Boniface's sound faith and obedience; the pope's words are reported, not quoted from a record."
+  },
+  {
+   "id": "p5",
+   "label": "Frankish reform and the expulsion of Aldebert and Clemens",
+   "ref": "Chapter VII",
+   "lines": [
+    2387,
+    2463
+   ],
+   "anchor": {
+    "line": 2460,
+    "words": "expelled them from the unity of the church"
+   },
+   "speaker": "Willibald",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Says synods and church law were set up among the Franks at Boniface's suggestion and that, with the dukes' consent, he expelled Aldebert and Clemens from the church.",
+   "limit": "A hostile account in which the two men do not speak, and the scan is damaged at their names. A footnote quotes Levison: Boniface himself did not charge them with greed."
+  },
+  {
+   "id": "p6",
+   "label": "Boniface's death in Frisia",
+   "ref": "Chapter VIII",
+   "lines": [
+    2783,
+    2983
+   ],
+   "anchor": {
+    "line": 2854,
+    "words": "Stop fighting, lads"
+   },
+   "speaker": "Willibald, with speeches given to Boniface",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Boniface forbids his attendants to fight, urges his companions not to fear death, and they are killed. The raiders then fight each other over the spoil and find books, not gold.",
+   "limit": "A martyrdom told to honour him; the speeches are the author's presentation."
+  },
+  {
+   "id": "p7",
+   "label": "The Christian reprisal after the killing",
+   "ref": "Chapter VIII",
+   "lines": [
+    2982,
+    3044
+   ],
+   "anchor": {
+    "line": 3024,
+    "words": "prepared to take speedy"
+   },
+   "speaker": "Willibald",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Says Christians raided the pagans, killed many, took wives, children and servants as spoil, and that surviving neighbours, terrified, accepted the faith.",
+   "limit": "Willibald presents it as God's vengeance and approves it; this is one writer's judgement on one raid."
+  },
+  {
+   "id": "p8",
+   "label": "Healings at the tomb in Fulda",
+   "ref": "Chapter VIII",
+   "lines": [
+    3143,
+    3182
+   ],
+   "anchor": {
+    "line": 3146,
+    "words": "obtained healing"
+   },
+   "speaker": "Willibald",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Shows the belief that the sick, blind and troubled were healed where Boniface's body lay, through his prayers.",
+   "limit": "A general claim by an admiring writer, with no named cases."
+  }
+ ]
+}

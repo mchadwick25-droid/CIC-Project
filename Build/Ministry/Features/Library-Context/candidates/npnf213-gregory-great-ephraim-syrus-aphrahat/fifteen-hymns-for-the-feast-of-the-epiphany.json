@@ -155,7 +155,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "The voice belongs to a community with teachers and priests: one stanza calls the speaker its servant, asks its prayers for his pardon, and prays for author, teacher and priest.",
+   "statement": "In the sixth hymn the speaker calls himself servant of the community and hopes its prayers will win him pardon. He then prays for the author, the teacher and the priest who baptizes.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -219,7 +219,7 @@
   {
    "id": "c13",
    "field": "genre",
-   "statement": "The hymns explain the rite as they praise it: the third calls the anointing Christ's secret seal, and the sixth says the priest blots out offences in the water.",
+   "statement": "The hymns explain the rite as they praise it: the third says the chrism anoints visibly while Christ seals secretly, and the sixth says the priest blots out offences in the water.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

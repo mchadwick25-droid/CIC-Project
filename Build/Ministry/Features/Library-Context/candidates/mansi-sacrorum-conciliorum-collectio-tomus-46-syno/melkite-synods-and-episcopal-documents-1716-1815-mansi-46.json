@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "genre",
-   "statement": "A collection of documents set in date order as far as possible: papers of Roman congregations, synod acts, papal letters, and letters and professions of faith by Melkites and missionaries.",
+   "statement": "A collection of documents set in date order as far as possible: papers of Roman congregations, synod acts, papal letters, letters by missionaries, and letters and professions of faith by Melkites.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -277,7 +277,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The appendix to the 1729 congregations is a selection: the editors say there was no room for all the supporting papers and they chose some.",
+   "statement": "The appendix to the 1729 congregations is a selection: the editors say neither space nor the plan of their work allowed all the supporting papers, so they chose some.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

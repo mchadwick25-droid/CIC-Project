@@ -284,7 +284,7 @@
   {
    "id": "c13",
    "field": "language",
-   "statement": "The pieces are given in English. The notes discuss Latin readings for most, but quote Greek for the letter to Miltiades, which Eusebius preserves.",
+   "statement": "The pieces are given in English. The notes discuss Latin readings for most, but quote Greek for two letters Eusebius preserves: that to Miltiades and that to Anulinus on church property.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -295,6 +295,10 @@
     {
      "line": 7574,
      "words": "κολλήγων αὐτοῦ."
+    },
+    {
+     "line": 7596,
+     "words": "ἡ καθοσίωσις ἡ σή."
     }
    ]
   },

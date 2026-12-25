@@ -10,7 +10,7 @@
   57,
   756
  ],
- "in_brief": "The Russian publisher of the 1847 Optina edition tells how the Moldavian elder Paisius shaped Russian monasteries through disciples and translations. It names many heirs, including elders linked to Optina. It is a grateful, devotional account.",
+ "in_brief": "The Russian publisher of the 1847 Optina edition tells how the Moldavian elder Paisius shaped Russian monasteries through disciples and translations. It names many heirs, among them the elder Leonid of Optina. It is a grateful, devotional account.",
  "claims": [
   {
    "id": "c1",
@@ -40,10 +40,6 @@
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
-    {
-     "line": 8,
-     "words": "censor's permission dated 17 March 1847"
-    },
     {
      "line": 50,
      "words": "Марта 17 дня , 1847 года"
@@ -137,7 +133,7 @@
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "Paisius long hesitated to publish his Slavonic Dobrotolyubie, fearing self-confident readers would misuse it without guidance. His disciple Athanasius brought Metropolitan Gabriel the Greek original and the translation.",
+   "statement": "Paisius long hesitated to publish his Slavonic Dobrotolyubie, from humility and from fear that self-confident readers would misuse it without guidance. His disciple Athanasius brought Metropolitan Gabriel the Greek original and the translation.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -158,10 +154,14 @@
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "The preface says that revision of the Dobrotolyubie by a Greek teacher at the Trinity-Sergius Lavra is known from a tradition preserved there.",
+   "statement": "Teachers of the Alexander Nevsky Academy first examined the Dobrotolyubie. That a teacher of Greek at the Trinity-Sergius Lavra then corrected it is known, the preface says, from a tradition preserved there.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 122,
+     "words": "знающими Греческій языкъ учителями Александро"
+    },
     {
      "line": 124,
      "words": "изъ преданія, сохранившагося въ Троицкой Сергіевой"
@@ -226,7 +226,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The scan garbles some figures: it shows 1853 as a printing year in a book dated 1847. Check years and numbers against page images before citing them.",
+   "statement": "The scan garbles some figures: it shows 1853 as a printing year and 1851 as a death year in a book dated 1847. Check years and numbers against page images before citing them.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -235,8 +235,12 @@
      "words": "въ 1853 г."
     },
     {
-     "line": 8,
-     "words": "censor's permission dated 17 March 1847"
+     "line": 695,
+     "words": "въ 1851 году"
+    },
+    {
+     "line": 50,
+     "words": "Марта 17 дня , 1847 года"
     }
    ]
   },
@@ -254,6 +258,23 @@
     {
      "line": 737,
      "words": "Все сіе отъ многаго"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The preface points to a letter from Paisius to Archimandrite Theodosius, printed in the same book, answering his request for spiritual books for his brothers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "нему писано прилагаемое въ сей книгѣ письмо Стар"
+    },
+    {
+     "line": 188,
+     "words": "въ отвѣтъ на его просьбу о присылкѣ духовныхъ"
     }
    ]
   }
@@ -316,7 +337,7 @@
    "label": "The elder Philaret's open cell in Moscow",
    "ref": "Preface, footnote on Alexander and Philaret",
    "lines": [
-    434,
+    425,
     515
    ],
    "anchor": {
@@ -351,7 +372,7 @@
    "ref": "Preface, footnote on the monk Theophan",
    "lines": [
     623,
-    684
+    716
    ],
    "anchor": {
     "line": 659,
@@ -361,8 +382,8 @@
    "questions": [
     "C7.S5"
    ],
-   "establishes": "A disciple from Neamt, later at Optina, fasted severely, once taking no food through Great Lent, only warm water weekly, and later, keen to repeat it, fell ill from a chill.",
-   "limit": "One man's extreme practice, praised by the publisher; it is not presented as a rule for others."
+   "establishes": "A monk trained at Neamt, later at Optina, once took no food through Great Lent, only warm water weekly. Keen to repeat it, he fell ill from a chill, weakened and died in 1819.",
+   "limit": "One man's extreme practice, told by an admiring publisher, who calls the feat excessive in measure and does not present it as a rule. Main text and footnote are interleaved in the scan."
   }
  ]
 }

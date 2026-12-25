@@ -1,0 +1,330 @@
+{
+ "schema_version": 1,
+ "work_key": "calvin-opera-omnia-vol8-lat-fra-baum-cunitz1870/michaelis-serveti-epistolae-triginta-ad-ioannem-calvinum-app",
+ "file": "calvin_opera-omnia-vol8-lat-fra_baum-cunitz1870.txt",
+ "title": "Michael Servetus's thirty letters to John Calvin",
+ "row_ids": [
+  "calvin_opera-omnia-vol8-lat-fra_baum-cunitz1870--servetus-epistolae-triginta-ad-calvinum"
+ ],
+ "work_lines": [
+  42458,
+  47362
+ ],
+ "in_brief": "Servetus's thirty Latin letters to Calvin attack his teaching on the Trinity, the Son of God, justification and infant baptism, and end with sixty signs of Antichrist. They are printed here as an appendix to Calvin's defence against him. The scan text is damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editors print these as thirty letters of Michael Servetus to John Calvin, preacher of Geneva. Calvin calls them letters Servetus published as though written to him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "Appendix I. MichaeliB Beryeti epistolae triginta"
+    },
+    {
+     "line": 29671,
+     "words": "quas yelut ad"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editors say that nobody in their day would venture to fix when the letters were written or brought to Geneva.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1534,
+     "words": "quum quo tempore conscriptae sint"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The letters are headed to Calvin as preacher of the Genevans and address him directly, by name at times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42482,
+     "words": "AD lOANNEM CALVINUM GEBENNEN8IUM"
+    },
+    {
+     "line": 46952,
+     "words": "Cogitabis ergo, Calvine"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editors think Calvin probably learned of them not as separate posted letters but with Servetus's whole volume, while allowing that the two may have corresponded earlier.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1535,
+     "words": "eas non sing"
+    },
+    {
+     "line": 1540,
+     "words": "antea iam inter utrumque oommercium"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Thirty numbered theological letters disputing Calvin's teaching, followed by a list of sixty signs that the reign of Antichrist is present.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42482,
+     "words": "EPISTOLAE TRIGINTA AD lOANNEM CALVINUM"
+    },
+    {
+     "line": 46997,
+     "words": "SIGNA SEXAGINTA BEGNI ANTICKRISTI"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "This is Servetus's side of the quarrel, in sharp polemic. What it says Calvin holds is an opponent's report.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 42505,
+     "words": "Nihil tu ibi discemis"
+    },
+    {
+     "line": 44115,
+     "words": "Tu improbus d hlasphe"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The letters are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42630,
+     "words": "Sit teoum lesus Christus, ut ipsum bene cognoscas"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The editors reprint de Murr's text of Christianismi Restitutio, pages 577 to 664, which they call faulty, and give readings from a Paris manuscript copy in the margin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1552,
+     "words": "Textum simpliciter describimus ez Murriano"
+    },
+    {
+     "line": 1556,
+     "words": "codicis lectione in margine apposita"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editors report that the Paris manuscript has only twenty-seven letters complete and a few lines of the twenty-eighth, though its title promised thirty.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1561,
+     "words": "Adsunt tamen non"
+    },
+    {
+     "line": 1566,
+     "words": "Epistolas enim triginta in titulo promiserat"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Calvin refers to the letters often in his Defence against Servetus, and the editors judged it the best place to print them, as an appendix to it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1531,
+     "words": "quarum frequentem hic iniicit mentionem"
+    },
+    {
+     "line": 29671,
+     "words": "Nam ex triginta epistolis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held copy is uncorrected scan text with systematic misreadings, such as v read as y and capital C as O. Check the page image before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "v read as y"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jesus the true and natural Son of God",
+   "ref": "Epistola 1",
+   "lines": [
+    42488,
+    42634
+   ],
+   "anchor": {
+    "line": 42492,
+    "words": "hic homo sit jfUius Dei"
+   },
+   "speaker": "Michael Servetus, writing to Calvin",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Servetus charges that Calvin calls Jesus Son of God in name only, and argues that this man was truly begotten of God's substance.",
+   "limit": "Servetus's argument and his account of Calvin. The scan is damaged in places."
+  },
+  {
+   "id": "p2",
+   "label": "Against a threefold God",
+   "ref": "Epistola 3",
+   "lines": [
+    42763,
+    42815
+   ],
+   "anchor": {
+    "line": 42765,
+    "words": "ne iUud trium rerum"
+   },
+   "speaker": "Michael Servetus, writing to Calvin",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He warns Calvin against admitting a monster of three things in God, and answers the argument from God being called Father eternally.",
+   "limit": "One side of a dispute over the Trinity, in Servetus's own terms; scan text."
+  },
+  {
+   "id": "p3",
+   "label": "Good works and justification",
+   "ref": "Epistolae 11-12",
+   "lines": [
+    43964,
+    44190
+   ],
+   "anchor": {
+    "line": 44060,
+    "words": "Sola fides  Christi"
+   },
+   "speaker": "Michael Servetus, writing to Calvin",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Servetus holds that faith alone justifies the ungodly, yet insists that good works are truly good, increase righteousness and are rewarded with greater glory.",
+   "limit": "His reply to Calvin as he represents him. The scan is damaged in places."
+  },
+  {
+   "id": "p4",
+   "label": "Against infant baptism",
+   "ref": "Epistolae 15-16",
+   "lines": [
+    44402,
+    44744
+   ],
+   "anchor": {
+    "line": 44620,
+    "words": "Paedobaptismum aliis rationibus defendis"
+   },
+   "speaker": "Michael Servetus, writing to Calvin",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "He argues that baptism is new birth received by faith and repentance, so infants should not be baptised, and offers a prayer for them with laying on of hands.",
+   "limit": "Servetus's own position against Calvin's defence of infant baptism, not the practice of any church he reports."
+  },
+  {
+   "id": "p5",
+   "label": "Magistrates, war and the death penalty",
+   "ref": "Epistola 27",
+   "lines": [
+    46623,
+    46743
+   ],
+   "anchor": {
+    "line": 46626,
+    "words": "an homini christiano liceai magistraJtum"
+   },
+   "speaker": "Michael Servetus, writing to Calvin",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He holds that a Christian may rule and bear the sword, but that judges should prefer correction, such as exile, where there is hope of amendment.",
+   "limit": "He allows death for some obstinate wickedness. One writer's view; scan text, to be checked against the page."
+  },
+  {
+   "id": "p6",
+   "label": "Bishops, confession and forgiveness",
+   "ref": "Epistola 28",
+   "lines": [
+    46744,
+    46891
+   ],
+   "anchor": {
+    "line": 46748,
+    "words": "Aliquando iidem"
+   },
+   "speaker": "Michael Servetus, writing to Calvin",
+   "questions": [
+    "C6.S1",
+    "C7.S5"
+   ],
+   "establishes": "He says bishop and presbyter were sometimes the same, and describes confession to ministers before the Supper as left to the Christian's own choice.",
+   "limit": "His reading of the early church, argued to Calvin. It is a sixteenth-century claim, not early evidence."
+  },
+  {
+   "id": "p7",
+   "label": "Sixty signs that Antichrist reigns",
+   "ref": "Signa after Epistola 30",
+   "lines": [
+    46997,
+    47362
+   ],
+   "anchor": {
+    "line": 47353,
+    "words": "papam esse Antichristum"
+   },
+   "speaker": "Michael Servetus",
+   "questions": [
+    "C3.S8",
+    "C9.S3"
+   ],
+   "establishes": "He names the pope as Antichrist, dates that reign's establishment to Silvester and Constantine, and counts the Trinity and infant baptism among its corruptions.",
+   "limit": "A polemical reading of Daniel and Revelation. His account of fourth-century history is part of the argument."
+  }
+ ]
+}

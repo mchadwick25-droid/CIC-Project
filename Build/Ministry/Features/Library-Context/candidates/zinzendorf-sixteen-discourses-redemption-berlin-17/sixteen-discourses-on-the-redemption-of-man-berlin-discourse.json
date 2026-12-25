@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "work_key": "zinzendorf-sixteen-discourses-redemption-berlin-17/sixteen-discourses-on-the-redemption-of-man-berlin-discourse",
+ "file": "zinzendorf_sixteen-discourses-redemption-berlin_1740.txt",
+ "title": "Sixteen Discourses on the Redemption of Man by the Death of Christ (Zinzendorf, Berlin; English 1740)",
+ "row_ids": [
+  "zinzendorf_sixteen-discourses-redemption-berlin_1740--sixteen-discourses-on-the-redemption-of-man-berlin"
+ ],
+ "work_lines": [
+  74,
+  10178
+ ],
+ "in_brief": "Count Zinzendorf's Berlin addresses on Luther's explanation of the creed's second article, in an English translation. They speak of faith in Christ, his divinity and humanity, and redemption by his blood. His preface warns that most are notes taken by hearers, not full sermons.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the preacher as Count Zinzendorf, bishop of the Ancient Moravian Church, and his preface calls them discourses he delivered publicly at Berlin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "By the Right Reverend and moſt Illuſtrious Count ZINZENDORE"
+    },
+    {
+     "line": 365,
+     "words": "HE Subſtance of ſome Diſcourſes delivered publickly by me at Berlin,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "This is an English translation from High Dutch, here meaning German, published in London for James Hutton. The title page names no translator.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "Tranſlated from the High Dutch."
+    },
+    {
+     "line": 106,
+     "words": "LONDON: _— 1 for Jauzs Hurron,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Spangenberg's life of Zinzendorf says the Berlin discourses appeared in English in 1740, with a dedication to the English clergy.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14224,
+     "words": "Berlin Discourses also appeared in English in 1740, will]",
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "In the held German edition of 1757 the author's preface is dated Marienborn, 26 August 1738.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 304,
+     "words": "Marienborn, am 26. Auguſti 1738.",
+     "file": "zinzendorf_berlinische-reden-deu_clemens1757.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Spangenberg says Berlin clergy had agreed to keep Zinzendorf out of their pulpits, so he held meetings in his own house.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12617,
+     "words": "exclude him from their pulj^its, there was no alternative, except",
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Spangenberg says people of rank and the poor came to these meetings, and that with growing numbers Zinzendorf preached to men and women on separate days.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12630,
+     "words": "them, he divided his auditory, and preached to the men on",
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt"
+    },
+    {
+     "line": 12635,
+     "words": "Many persons of rank, however, attended, as well as the poor",
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The preface says only two or three discourses are given whole; the rest are minutes or chief heads, often lacking connections, which he chose not to supply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 376,
+     "words": "Not above two or three whole Diſccurſes are here lay'd down,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The preface says whole discourses with invented text and words had been published in Berlin under his name, which obliged him to set out his chief arguments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 417,
+     "words": "I have ſeen whole Diſcourſes publiſb'd at Berlin under my Name,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The work is a set of sixteen discourses on Luther's explanation of the second article of the Creed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 595,
+     "words": "SIXTEEN DISCOURSES, upon Luther's Explanation of the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Zinzendorf says he treated four points: Christ's eternal Godhead, his true humanity, forgiveness through the slain Lamb as the only way, and godly life as Christ's gift.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 428,
+     "words": "Firſt, The \"$ubtantial and eternal God-head"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The English dedication, signed by the editor, commends the discourses to Church of England leaders as a large explanation of chief points in that church's Articles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "a large Explanation of the chief"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Zinzendorf's footnote calls the discourse on the blood of Christ the weakest of all, printed only so that the set would appear as taken down.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7125,
+     "words": "meaneſt of all, neither would it have been publiſhed with"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "A German edition of the Berlin discourses, revised by Zinzendorf himself and published by Gottfried Clemens in 1757, is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Des Ordinarii Fratrum Berlinische Reden, nach dem vollständigen und von ihm selbst eigenhändig revidirten",
+     "file": "zinzendorf_berlinische-reden-deu_clemens1757.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held file is uncorrected OCR of a microfilm of the 1740 London printing; the opening pages are badly garbled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "British Library microfilm scan; the first pages are garbled,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Spangenberg says a student wrote down only short sentences as Zinzendorf spoke, and that Zinzendorf printed these, with Jablonsky's approval, without supplying the missing links.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12644,
+     "words": "not that he wrote down every thing, but only short",
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt"
+    },
+    {
+     "line": 12669,
+     "words": "supplying the connexion",
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt"
+    },
+    {
+     "line": 12671,
+     "words": "Jablonsky's approval",
+     "file": "spangenberg_life-of-zinzendorf_jackson1838.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "A second English edition of 1750 is also held. Its preface says the text was compared again with the original and mended where the author's sense had not been exactly given.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "comparing it throughout with the Original,",
+     "file": "zinzendorf_sixteen-discourses-on-jesus-christ_1750.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "title page, dedication and preface, lines 74-576"
+  },
+  {
+   "field": "audience",
+   "looked_in": "whether these sixteen were given to men, women or both: preface, lines 362-576, and Spangenberg lines 12555-12690"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How these discourses came into print",
+   "ref": "Preface",
+   "lines": [
+    359,
+    576
+   ],
+   "anchor": {
+    "line": 376,
+    "words": "Not above two or three whole Diſccurſes are"
+   },
+   "speaker": "Zinzendorf",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Hearers' notes underlie most of the text; false versions had circulated; he revised it so readers would see only what he had said.",
+   "limit": "The preacher's own account, in English translation. It shows the text is often an outline, not his full words."
+  },
+  {
+   "id": "p2",
+   "label": "Why Christ is confessed as God",
+   "ref": "The Fourth Discourse",
+   "lines": [
+    2436,
+    3009
+   ],
+   "anchor": {
+    "line": 2447,
+    "words": "EXE relate the moſt weighty and"
+   },
+   "speaker": "Zinzendorf",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He declines to prove Christ's divinity by argument: the Son of God is God as a man's child is man. Sayings that the Father is greater refer to Christ's state as servant.",
+   "limit": "One Moravian bishop's preaching, taken down in part. It states a conviction and a reading of texts; it is not a debate with opponents."
+  },
+  {
+   "id": "p3",
+   "label": "Faith as the one thing required",
+   "ref": "The First Discourse, closing part",
+   "lines": [
+    1050,
+    1338
+   ],
+   "anchor": {
+    "line": 1189,
+    "words": "We are by Nature all equally Sinners and"
+   },
+   "speaker": "Zinzendorf",
+   "questions": [
+    "C4.S1",
+    "C4.S6"
+   ],
+   "establishes": "Unbelief, more than particular sins, keeps people out; the respectable and the wicked alike need grace; no resolution to live well avails without Christ.",
+   "limit": "Zinzendorf's preaching to a Berlin audience. It argues for one side of a disputed matter; opponents do not speak in their own words."
+  },
+  {
+   "id": "p4",
+   "label": "Ransomed, purchased, won",
+   "ref": "The Eighth Discourse",
+   "lines": [
+    5044,
+    5938
+   ],
+   "anchor": {
+    "line": 5452,
+    "words": "Purchaſe is this: When a Man gains ſomething"
+   },
+   "speaker": "Zinzendorf",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Christ's claim on believers is threefold: a ransom paid by his blood, a purchase by his labour and suffering, and a victory won over the devil.",
+   "limit": "A preacher's exposition of Luther's wording. He defends the plain sense of 'ransom' against 'prejudiced Criticks'."
+  },
+  {
+   "id": "p5",
+   "label": "How the gospel takes away sin's strength",
+   "ref": "The Ninth Discourse",
+   "lines": [
+    5939,
+    6219
+   ],
+   "anchor": {
+    "line": 6092,
+    "words": "Ordinances to the Heart, to the Unction, to"
+   },
+   "speaker": "Zinzendorf",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Forbidding a thing stirs a desire for it, so the law gives sin its strength; the gospel takes away the law's force and turns the soul to grace received in forgiveness.",
+   "limit": "Zinzendorf's view of law and gospel, in a printed version that may be only his chief heads."
+  },
+  {
+   "id": "p6",
+   "label": "Assurance, and whether faith can be lost",
+   "ref": "The Sixteenth Discourse",
+   "lines": [
+    9632,
+    10178
+   ],
+   "anchor": {
+    "line": 10061,
+    "words": "once received Faith, could never fall from it."
+   },
+   "speaker": "Zinzendorf",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "He professes firm assurance, yet says a believer can fall away by his own will, though nothing outside can pluck him away. So every soul should ask itself daily whether it will remain in faith.",
+   "limit": "A sermon's statement of one Moravian leader's teaching. It does not show how ordinary members experienced assurance."
+  }
+ ]
+}

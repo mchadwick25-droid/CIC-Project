@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "He is the Germanos of Thyatira who came to London in 1922 as Exarch of the Ecumenical Patriarchate; both he and the letter's writer spoke at Cheltenham.",
+   "statement": "He is Germanos of Thyatira, who came to London in 1922 as Exarch of the Ecumenical Patriarchate. That Germanos spoke at the Cheltenham Congress, as this letter's writer says he himself did.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -40,6 +40,11 @@
      "file": "christian-east_v10-no1-spring-1929.txt",
      "line": 870,
      "words": "Archbishop Germanos is no stranger to us"
+    },
+    {
+     "file": "christian-east_v10-no1-spring-1929.txt",
+     "line": 1712,
+     "words": "METROPOLITAN OF"
     },
     {
      "file": "christian-east_v10-no1-spring-1929.txt",
@@ -212,8 +217,8 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The scanned text speaks of the \"sixteenth anniversary\" of the Council of Nicaea, marked in Westminster Abbey four years before; check the page before quoting the number.",
-   "basis": "text",
+   "statement": "The scanned text speaks of the \"sixteenth anniversary\" of the Council of Nicaea, marked in Westminster Abbey four years before. The same journal in June 1925 calls it the sixteenth centenary.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -223,13 +228,18 @@
     {
      "line": 121,
      "words": "sixteenth anniversary of the First"
+    },
+    {
+     "file": "christian-east_v6-no2-june-1925.txt",
+     "line": 4920,
+     "words": "Anglican Commemoration of the sixteenth centenary"
     }
    ]
   },
   {
    "id": "c13",
    "field": "edition",
-   "statement": "The Christian East, an Anglican quarterly, reprints the letter inside its Chronicle and follows it with a comment on the Anglo-Orthodox rapprochement.",
+   "statement": "The Christian East, an Anglican quarterly, reprints the letter inside its Chronicle and adds that the Anglo-Orthodox rapprochement is not a party affair within the Church of England.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -240,6 +250,31 @@
     {
      "line": 242,
      "words": "The opportunity may be taken to emphasize an important point"
+    },
+    {
+     "line": 245,
+     "words": "party affair within the Church of England"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Germanos reports that the Archbishop, his Jerusalem visit put off, visited Athens unofficially and received an official welcome from the Head of the Church of Greece and its Holy Synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "in spite of the postponement of his"
+    },
+    {
+     "line": 195,
+     "words": "received an official welcome from the Head of the"
+    },
+    {
+     "line": 221,
+     "words": "in spite of the unofficial nature of his"
     }
    ]
   }
@@ -266,7 +301,7 @@
    "speaker": "Metropolitan Germanos",
    "questions": [],
    "establishes": "Germanos says friendly meetings have not concealed doctrinal differences, and that outward hardship does not make a church \"degraded\".",
-   "limit": "One Orthodox representative's reply in a newspaper quarrel; it answers a hostile Anglican paper and does not list the differences."
+   "limit": "One Orthodox representative's reply in a newspaper quarrel. \"Degraded\" is the opposing paper's word, quoted to be answered."
   },
   {
    "id": "p2",
@@ -284,8 +319,8 @@
    "questions": [
     "C6.S4"
    ],
-   "establishes": "He rejects compromise, denies that talks were an Anglo-Catholic party affair, and asks whether error lies with those who kept the apostolic tradition unaltered or those who departed.",
-   "limit": "A claim for his own Church, asserted rather than argued; the words about \"erroneous and corrupt systems\" are the opposing paper's, quoted."
+   "establishes": "He rejects compromise and says recent talks were with officially appointed Anglican committees, not the Anglo-Catholic party. He asks whether error lies with the Church that kept apostolic tradition unaltered or one that allowed innovations.",
+   "limit": "A claim for his own Church. His charge of innovation is aimed at least at the section The English Churchman represents; \"erroneous and corrupt systems\" are that paper's words, quoted."
   },
   {
    "id": "p3",
@@ -301,8 +336,8 @@
    },
    "speaker": "Metropolitan Germanos",
    "questions": [],
-   "establishes": "The Archbishop of Canterbury was received by the Church of Greece in Athens, and Germanos hopes attacks will make both churches work for closer understanding.",
-   "limit": "His hope and report in 1929 print; lines from another page intrude in the scan near lines 207-216."
+   "establishes": "The Archbishop of Canterbury was officially welcomed in Athens, with prayers for reunion, and spoke hopefully of rapprochement. Germanos expects the paper's insults to make right-thinking members of both churches keener to work together.",
+   "limit": "Germanos's own report and expectation in 1929, not proof of what followed; lines from another page intrude in the scan near lines 207-216."
   }
  ]
 }

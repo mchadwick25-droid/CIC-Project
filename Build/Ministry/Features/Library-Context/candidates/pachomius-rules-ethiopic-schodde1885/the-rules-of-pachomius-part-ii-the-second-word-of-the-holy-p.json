@@ -100,6 +100,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 200,
+     "words": "And let no one go anywhere without the knowledge of the prior"
+    },
+    {
      "line": 204,
      "words": "And no one shall cut his hair without the knowledge of the prior"
     },

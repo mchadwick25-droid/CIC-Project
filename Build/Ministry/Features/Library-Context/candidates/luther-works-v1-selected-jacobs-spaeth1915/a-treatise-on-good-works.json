@@ -270,7 +270,7 @@
   {
    "id": "c16",
    "field": "genre",
-   "statement": "The introduction says the Third and Fourth Commandments fill nearly half the work: worship, prayer, fasting and rest, then duties to parents, church, rulers and masters.",
+   "statement": "The introduction says the Third and Fourth Commandments fill nearly half the work: worship, prayer, bodily discipline and rest, then the duties of children, parents, and those under church or civil superiors.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -283,8 +283,8 @@
      "words": "Luther discusses the Fourth Commandment as fully"
     },
     {
-     "line": 9768,
-     "words": "obedience of\nservants and workmen"
+     "line": 6533,
+     "words": "The exercise of faith, according to this Commandment, consists in"
     }
    ]
   }

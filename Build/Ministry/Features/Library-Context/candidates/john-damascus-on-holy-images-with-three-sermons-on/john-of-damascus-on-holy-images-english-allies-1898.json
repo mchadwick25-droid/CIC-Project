@@ -110,6 +110,11 @@
      "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
     },
     {
+     "line": 32114,
+     "words": "quo Germanus solio",
+     "file": "john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860.txt"
+    },
+    {
      "line": 2390,
      "words": "And now holy Germanus, shining by"
     }
@@ -213,7 +218,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The same introduction warns that some of the older writings John quotes carry false names and were rejected as spurious by scholars of its day, though many more come from approved authors.",
+   "statement": "The Latin introduction in Migne's volume warns that some of the older writings John quotes carry false names and were rejected as spurious by scholars of its day, though many more come from approved authors.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

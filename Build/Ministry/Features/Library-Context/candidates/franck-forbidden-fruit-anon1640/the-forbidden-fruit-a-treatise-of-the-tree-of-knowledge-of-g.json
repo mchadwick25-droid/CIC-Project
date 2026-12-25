@@ -1,0 +1,370 @@
+{
+ "schema_version": 1,
+ "work_key": "franck-forbidden-fruit-anon1640/the-forbidden-fruit-a-treatise-of-the-tree-of-knowledge-of-g",
+ "file": "franck_forbidden-fruit_anon1640.txt",
+ "title": "The Forbidden Fruit: a treatise on the Tree of Knowledge (English print, 1640)",
+ "row_ids": [
+  "franck-forbidden-fruit-anon1640-the-forbidden-fruit-a-treatise-of-the-tree-of-knowledge-of-good-and-evill-engl"
+ ],
+ "work_lines": [
+  10,
+  7750
+ ],
+ "in_brief": "An English treatise of 1640, translated from Latin, under the name August. Eluthenius; the library ascribes it to Sebastian Franck. It reads the forbidden tree as human will, knowledge and reason, and sets God's inward word above the written letter. The scan is badly damaged in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names the author as 'August. Eluthenius'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "By AUGUST: ELUTHENIUS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The library ascribes the work to Sebastian Franck, following the host catalogue and the pen name. The printed title page gives only the pen name, so treat the ascription with care.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "The attribution to Franck follows the host catalogue"
+    },
+    {
+     "line": 52,
+     "words": "By AUGUST: ELUTHENIUS"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "This English print is dated 1640 on its title page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "Printed in the yeare , 1640"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The title page says the work was translated out of Latin into English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "Translated out of Lot ine into Eoglish"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a treatise in numbered chapters on the Tree of Knowledge, going on to the Tree of Life and the nature of God's word.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4301,
+     "words": "Of the Tree of Life, vyhat it ?"
+    },
+    {
+     "line": 6549,
+     "words": "Of the Maiestie, of the free"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The author reads the forbidden tree inwardly, as our own will and knowledge, and cites the German Theology in support.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 247,
+     "words": "G Divinity alcents : Theologia Gore"
+    },
+    {
+     "line": 249,
+     "words": "is nothing clic but our owne will"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author holds that written letters are not properly God's word, yet says the Scriptures are not to be forsaken.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7197,
+     "words": "Letters are not the word of Gud"
+    },
+    {
+     "line": 6535,
+     "words": "they are not to be forsaken"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The author appeals to Tauler, the German Theology and a little book on the love of God by 'John Stapitius', as the scan reads the name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 163,
+     "words": "especially Tawlerm"
+    },
+    {
+     "line": 2426,
+     "words": "Taule u in many places"
+    },
+    {
+     "line": 2440,
+     "words": "For as John Stapi ius"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "This scan repeats page images, and the title page and opening come round again after the treatise ends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "By AUGUST: ELUTHENIUS"
+    },
+    {
+     "line": 7820,
+     "words": "By AUGUST: ELUTHENIUS"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held text is uncorrected machine reading of a microfilm scan of the 1640 print. It is badly garbled in places; check wording against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "an EEBO microfilm scan"
+    },
+    {
+     "line": 8,
+     "words": "check quotations against the page images"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "It says all people before rebirth may be called devils, and counts Jews, Turks and 'false Christians' under false religions. These are polemical judgements.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3526,
+     "words": "So all men borne of fl"
+    },
+    {
+     "line": 3558,
+     "words": "as of Jewes"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title page and opening (lines 10-200) and the close of the treatise (lines 7380-7750)"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "title page and opening (lines 10-200) and the close of the treatise (lines 7380-7750)"
+  },
+  {
+   "field": "date",
+   "looked_in": "date of first composition: file header, title page, and a search of cic/texts for 'Eluthenius' and 'arbore scientiae'"
+  },
+  {
+   "field": "place",
+   "looked_in": "title page (lines 10-60), which gives a year only"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The tree in Paradise and in Adam's heart",
+   "ref": "ch. 1",
+   "lines": [
+    63,
+    374
+   ],
+   "anchor": {
+    "line": 141,
+    "words": "to have bappened"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C5.S4",
+    "C5.S2b"
+   ],
+   "establishes": "The author allows the outward tree in Paradise but holds that the temptation also happened inwardly, in Adam's heart, where the tree is his own will and knowledge.",
+   "limit": "One spiritualist reading of Genesis, in damaged English translation; it is not a church's teaching."
+  },
+  {
+   "id": "p2",
+   "label": "How sin began in a creature God made",
+   "ref": "ch. 4",
+   "lines": [
+    1518,
+    1759
+   ],
+   "anchor": {
+    "line": 1539,
+    "words": "but God created him of nothing"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "Adam was made from nothing and left to his own choice; sin, in man and devil, is turning from the condition of their creation back toward vanity and nothing.",
+   "limit": "The author's own argument, partly garbled by the scan; it does not speak for other writers of the time."
+  },
+  {
+   "id": "p3",
+   "label": "The written letter cannot give faith",
+   "ref": "ch. 6",
+   "lines": [
+    2420,
+    2549
+   ],
+   "anchor": {
+    "line": 2460,
+    "words": "divine ; nay the Letter"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Knowledge of God and faith cannot be taught by one person to another or given by Scripture's letter; the Holy Spirit must teach the heart.",
+   "limit": "A spiritualist position stated by one author; read with what he says elsewhere about not forsaking Scripture.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p4",
+   "label": "The Beast is human reason; ceremonies as forbidden fruit",
+   "ref": "ch. 9",
+   "lines": [
+    3465,
+    3600
+   ],
+   "anchor": {
+    "line": 3560,
+    "words": "What are all Sacraments"
+   },
+   "speaker": "The treatise's author, asking and answering his own questions",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The author identifies the Beast and Antichrist with each person's carnal reason, and calls sacraments, assemblies and ceremonies an apple of the forbidden tree.",
+   "limit": "Sharp polemic by one author. The passage says these things look like the Tree of Life; read it in context before quoting."
+  },
+  {
+   "id": "p5",
+   "label": "God's word in all creatures and in upright Gentiles",
+   "ref": "ch. 13",
+   "lines": [
+    6548,
+    6600
+   ],
+   "anchor": {
+    "line": 6584,
+    "words": "Abel, Noab, Loth"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C4.S6"
+   ],
+   "establishes": "God's word shines in all creatures, more in faithful hearts, and at the beginning enlightened Adam, Abel and others, down to Plotinus, Cornelius and upright Gentiles.",
+   "limit": "It speaks of enlightenment, in these lines, rather than setting out who is saved; one author's view."
+  },
+  {
+   "id": "p6",
+   "label": "Outward word and inward word",
+   "ref": "ch. 13",
+   "lines": [
+    7090,
+    7222
+   ],
+   "anchor": {
+    "line": 7197,
+    "words": "Letters are not the word of Gud"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "The outward word is a figure that can deceive without the Spirit; the letters are called God's word, yet are not the whole or only word of God.",
+   "limit": "One spiritualist author's distinction; he grants a sense in which the letters are God's word."
+  },
+  {
+   "id": "p7",
+   "label": "Spirit and Scripture at the close",
+   "ref": "closing chapter",
+   "lines": [
+    7385,
+    7747
+   ],
+   "anchor": {
+    "line": 7697,
+    "words": "taine the masterie of the Spirit"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C5.S1d",
+    "C2.S4"
+   ],
+   "establishes": "Scripture is a rule for judging spiritual things, rightly read by the Spirit; God still speaks beyond what is written; readers without the Spirit breed sects.",
+   "limit": "The author's balance of Spirit and Scripture; an opponent's view is not given here."
+  },
+  {
+   "id": "p8",
+   "label": "Holding goods, family and life as God's",
+   "ref": "ch. 3",
+   "lines": [
+    627,
+    800
+   ],
+   "anchor": {
+    "line": 681,
+    "words": "the abule of all"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Possessions, spouse, children and life are abused when claimed as one's own; the reborn hold them freely in the Lord, ready to give them back.",
+   "limit": "Devotional teaching on inner detachment; in these lines it does not tell anyone to give property away."
+  }
+ ]
+}

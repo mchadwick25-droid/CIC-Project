@@ -1,0 +1,328 @@
+{
+ "schema_version": 1,
+ "work_key": "anchieta-jose-de-arte-de-grammatica-da-lingoa-mais/arte-de-grammatica-da-lingua-mais-usada-na-costa-do-brasil-p",
+ "file": "anchieta-jose-de_arte-de-grammatica-da-lingoa-mais-usada-na-costa-do-brasil-por-tup_platzmann1874.txt",
+ "title": "Grammar of the language most used on the coast of Brazil (Anchieta, Platzmann's issue)",
+ "row_ids": [
+  "anchieta-jose-de_arte-de-grammatica-da-lingoa-mais-usada-na-costa-do-brasil-por-tup_platzmann1874--arte-de-grammatica-da-lingua-mais-usada-na-costa-do-brasil"
+ ],
+ "work_lines": [
+  576,
+  4906
+ ],
+ "in_brief": "A Portuguese grammar of the language most used on the Brazilian coast, headed with Anchieta's name, in Platzmann's Leipzig issue. Other held books date it to Coimbra, 1595. It shows how the language sounded and worked, with a few examples touching religion.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The grammar's heading says it was made by Father Joseph de Anchieta, calling him a theologian and Provincial of the Society of Jesus in Brazil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 580,
+     "words": "Feita  pelo  P.  Joseph  de  Anchieta  Theologo   e  Provincial  que"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "This is a grammar of the language most used on the coast of Brazil. It begins with letters and sounds and gives its rules with examples in that language.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 578,
+     "words": "da  Lingua  mais  usada  na  Costa  do  Brasil."
+    },
+    {
+     "line": 585,
+     "words": "N'esta  lingua  do  Brasil  não  ha"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The explanations are in Portuguese, with some Latin, and the examples are in the coastal language. The added prologue calls that language Tupi.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 585,
+     "words": "N'esta  lingua  do  Brasil  não  ha"
+    },
+    {
+     "line": 597,
+     "words": "ha  alguma  differença  na  pronunciação"
+    },
+    {
+     "line": 335,
+     "words": "La  lengua  general  dei  Brasil  llamada  tupi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The grammar seems meant for learners from outside: it compares sounds with Portuguese and Castilian ones and notes what is heard especially in those not native to the language.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 665,
+     "words": "maxime  nos  que  não  são"
+    },
+    {
+     "line": 956,
+     "words": "um  o  pronuncia  mais  portuguez  ou  castelhano"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The book describes the language through the terms of school grammar: parts of speech, cases, tenses and moods, often with Latin glosses.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1426,
+     "words": "yandê  inclue  a  segunda  pessoa"
+    },
+    {
+     "line": 2460,
+     "words": "futuro  do  conjunctivo"
+    },
+    {
+     "line": 3974,
+     "words": "De  Sum,  Es,  Fui."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Gaffarel in 1878 lists this grammar as printed at Coimbra in 1595. Heimbucher in 1908 gives the same place and year.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "gaffarel-paul_histoire-du-bresil-francais-au-seizieme-siecle-fra_1878.txt",
+     "line": 13038,
+     "words": "Anchieta.  Arte  de  grammatica  da  fingoa  mais  usada"
+    },
+    {
+     "file": "gaffarel-paul_histoire-du-bresil-francais-au-seizieme-siecle-fra_1878.txt",
+     "line": 13039,
+     "words": "do  Brasil.  Coïmbre,  1595"
+    },
+    {
+     "file": "heimbucher_die-orden-und-kongregationen-der-katholischen-kirche-2-aufl-bd3-deu_schoeningh1908.txt",
+     "line": 9723,
+     "words": "Anchietas Grammatik erſchien in Coimbra 1595"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The held text is a new issue by Julius Platzmann, printed at Leipzig by B. G. Teubner; its title page reads 1874.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 304,
+     "words": "JÚLIO    PLATZMANN,"
+    },
+    {
+     "line": 318,
+     "words": "NA   OFFICINA  TYPOGRAPHICA"
+    },
+    {
+     "line": 318,
+     "words": "G.  TEUBNER.  1874."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Heimbucher speaks of a facsimile edition at Leipzig in 1876, while the held title page reads 1874. Whether these are one issue is not settled here.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "heimbucher_die-orden-und-kongregationen-der-katholischen-kirche-2-aufl-bd3-deu_schoeningh1908.txt",
+     "line": 9723,
+     "words": "1876 in einer fakſimilierten Ausgabe in Leipzig"
+    },
+    {
+     "line": 318,
+     "words": "G.  TEUBNER.  1874."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Before the grammar stands a prologue of extracts from other writers on the Tupi and Guarani languages, among them Hervás and Dobrizhoffer. These are later voices, not Anchieta's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 332,
+     "words": "Prolegomena."
+    },
+    {
+     "line": 388,
+     "words": "lecto guarani.  Hervás."
+    },
+    {
+     "line": 573,
+     "words": "Dobrizhoffer.     Historia   de  Abiponibus."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "In the prologue, Dobrizhoffer says Anchieta's grammar was of great use to him while he was learning Guarani.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 565,
+     "words": "Grammaticam  Brasilae  linguae  a  Sacerdote  nostro  Josepho"
+    },
+    {
+     "line": 571,
+     "words": "magno  usui  fuisse  lubens  fateor"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scanned text often garbles accents and marks on the Indian words. Check any form in that language against a page image before quoting it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 586,
+     "words": "nem  muta  cum  liquida"
+    },
+    {
+     "line": 596,
+     "words": "conjunctivo,  ha  alguma  differença"
+    },
+    {
+     "line": 605,
+     "words": "interpõem  i  áspero"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "title pages and grammar heading, lines 243-600; the ending, lines 4850-4906; searches of the grammar for religious and mission words"
+  },
+  {
+   "field": "place",
+   "looked_in": "title pages and grammar heading, lines 243-600; the ending, lines 4850-4906 (where the grammar was written)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sounds of the language and how they differ along the coast",
+   "ref": "Cap. I, Das Letras",
+   "lines": [
+    583,
+    661
+   ],
+   "anchor": {
+    "line": 601,
+    "words": "diversas  partes  do  Brasil  será  o  melhor  mestre"
+   },
+   "speaker": "The grammar, under Anchieta's name",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "The grammar reports that pronunciation differed between groups on the coast, naming the Pitiguares, the Tamoios and the Tupis of São Vicente, and says local usage is the best teacher.",
+   "limit": "A missionary grammarian's notes on sounds. They do not show what was spoken in any one household, and the Indian forms are damaged in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "Two words for 'we': with or without the person addressed",
+   "ref": "Cap. V, Dos Pronomes",
+   "lines": [
+    1412,
+    1435
+   ],
+   "anchor": {
+    "line": 1426,
+    "words": "yandê  inclue  a  segunda  pessoa"
+   },
+   "speaker": "The grammar, under Anchieta's name",
+   "questions": [],
+   "establishes": "The language had one 'we' that leaves out the person spoken to and another that includes that person.",
+   "limit": "A point of grammar only. These lines do not show how missionaries chose between the two in preaching or prayer."
+  },
+  {
+   "id": "p3",
+   "label": "Family words that depend on who is speaking",
+   "ref": "Cap. V, Dos Pronomes",
+   "lines": [
+    1650,
+    1672
+   ],
+   "anchor": {
+    "line": 1659,
+    "words": "0  macho  chama  á  irmã"
+   },
+   "speaker": "The grammar, under Anchieta's name",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "Words of address for relatives differed by the speaker's sex: a man, a woman, a sister to a brother, parents to a son, one woman to another.",
+   "limit": "A list of forms, partly garbled in the scan. It says nothing about family life beyond the words."
+  },
+  {
+   "id": "p4",
+   "label": "An example sentence: why do you not believe in God?",
+   "ref": "Cap. VII, Annotações na Conjugação",
+   "lines": [
+    2469,
+    2495
+   ],
+   "anchor": {
+    "line": 2478,
+    "words": "porque  não  crês  em  Deos?"
+   },
+   "speaker": "The grammar, under Anchieta's name",
+   "questions": [],
+   "establishes": "To show a verb form used in excuse, the grammar imagines someone asked why they do not believe in God, replying with an excuse about not having learned.",
+   "limit": "An invented grammar example, not a recorded conversation with any person."
+  },
+  {
+   "id": "p5",
+   "label": "Later praise of the language and of Anchieta's grammar",
+   "ref": "Prolegomena",
+   "lines": [
+    391,
+    465
+   ],
+   "anchor": {
+    "line": 395,
+    "words": "Veja-se  por  exemplo"
+   },
+   "speaker": "Writers quoted by Platzmann: Vasconcellos, Laet, a Portuguese dictionary's author",
+   "questions": [],
+   "establishes": "The extracts praise the language's richness; one says that, though its speakers had no religion but that of nature, it could express the Christian mysteries without borrowing.",
+   "limit": "Outsiders' judgments gathered by the editor, including the religious verdict on the speakers. None of it is Anchieta's own grammar or an Indian voice."
+  }
+ ]
+}

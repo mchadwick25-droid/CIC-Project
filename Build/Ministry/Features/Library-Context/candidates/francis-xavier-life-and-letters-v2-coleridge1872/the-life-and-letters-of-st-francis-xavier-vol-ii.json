@@ -22,8 +22,12 @@
       "confidence": "Widely Accepted",
       "anchors": [
         {
-          "line": 136,
-          "words": "comprise  the  whole  matter  within"
+          "line": 2128,
+          "words": "THE  RETURN  OF  FRANCIS  TO  INDIA"
+        },
+        {
+          "line": 21320,
+          "words": "FROM  THE  LAST  RETURN  OF  FRANCIS"
         },
         {
           "file": "francis-xavier_life-and-letters-v1_coleridge1872.txt",
@@ -69,21 +73,21 @@
     {
       "id": "c4",
       "field": "date",
-      "statement": "The letters from Japan and after run from Cagoxima in November 1549 to the island of San Chan in November 1552. Earlier letters in Book IV are from India and Malacca.",
+      "statement": "The letters in this volume run from Cochin in January 1548 to the island of San Chan in November 1552. The first from Japan is dated from Cagoxima in November 1549.",
       "basis": "text",
       "confidence": "Documented",
       "anchors": [
+        {
+          "line": 2847,
+          "words": "Cochin,  Jan.  20,  1548."
+        },
         {
           "line": 16087,
           "words": "Cagoxima,  Nov.  5,  1549."
         },
         {
-          "line": 29975,
-          "words": "Port  of  San  Chan,  November  12,  1552."
-        },
-        {
-          "line": 5856,
-          "words": "Cochin,  Jan.  14,  1549."
+          "line": 30498,
+          "words": "November  13,  1552."
         }
       ]
     },
@@ -115,13 +119,17 @@
     {
       "id": "c6",
       "field": "occasion",
-      "statement": "Coleridge reads the long first letter from Japan as also preparing companions to join Xavier there; it went with another letter summoning three Fathers.",
+      "statement": "Coleridge says the first long letter from Japan shows Xavier already thinking of calling companions there; another letter sent with it summoned three Fathers. Xavier wanted the first read in all India's missions.",
       "basis": "editor",
       "confidence": "Inferential-Thin",
       "anchors": [
         {
           "line": 13270,
           "words": "thinking  of  summoning  some  of  his  religious  brethren"
+        },
+        {
+          "line": 13278,
+          "words": "desires  it  to  be  sent  round  and  read  in  all  the  missions"
         }
       ]
     },
@@ -164,13 +172,36 @@
     {
       "id": "c9",
       "field": "language",
-      "statement": "The volume gives the letters in English. Footnotes sometimes quote a Latin wording labelled as the original; these lines do not settle what language each letter was first written in.",
-      "basis": "inference",
-      "confidence": "Inferential-Thin",
+      "statement": "The volume gives the letters in English. Coleridge says those that remain exist chiefly in a Latin translation, which he thinks faithful but unable to give all the fire of the originals.",
+      "basis": "editor",
+      "confidence": "Documented",
       "anchors": [
+        {
+          "file": "francis-xavier_life-and-letters-v1_coleridge1872.txt",
+          "line": 229,
+          "words": "Those which remain to us exist chiefly in a Latin translation"
+        },
         {
           "line": 18987,
           "words": "Lati  Orig.  In  inferno  nullam  esse  redemptionem."
+        }
+      ]
+    },
+    {
+      "id": "c15",
+      "field": "transmission",
+      "statement": "Coleridge reports that many of Xavier's letters are lost. A manuscript collection from Goa, then in Portugal, had, he was satisfied, already been examined and translated by Father Philippucci.",
+      "basis": "editor",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "file": "francis-xavier_life-and-letters-v1_coleridge1872.txt",
+          "line": 228,
+          "words": "large number of his letters have perished altogether"
+        },
+        {
+          "line": 171,
+          "words": "they  had  all  been  already  examined"
         }
       ]
     },
@@ -205,6 +236,10 @@
         {
           "line": 14695,
           "words": "darkness  of  their  superstitions  into  the"
+        },
+        {
+          "line": 19007,
+          "words": "They  are  a  set  of  men  who  have"
         }
       ]
     },
@@ -250,6 +285,19 @@
           "words": "Body text unaltered including its own OCR errors"
         }
       ]
+    },
+    {
+      "id": "c16",
+      "field": "caution",
+      "statement": "Coleridge warns that translations of Xavier's letters are likely to be less accurate in proper names than in other matters.",
+      "basis": "editor",
+      "confidence": "Documented",
+      "anchors": [
+        {
+          "line": 20951,
+          "words": "translations  of  letters  like  those  of"
+        }
+      ]
     }
   ],
   "gaps": [],
@@ -290,8 +338,8 @@
       },
       "speaker": "Francis Xavier, writing to Ignatius",
       "questions": [],
-      "establishes": "He reports a Franciscan's seminary at Cranganor, Christians in sixty villages nearby said to descend from St. Thomas's converts, two churches, and a request for indulgences.",
-      "limit": "A brief report by a newcomer to the community, passing on a Franciscan's wishes. It does not give the St. Thomas Christians' own account.",
+      "establishes": "He reports a Franciscan's seminary at Cranganor, Christians in sixty villages nearby whom he calls descendants of St. Thomas's converts, two churches, and a request for indulgences.",
+      "limit": "A brief report by an outsider to the community, passing on a Franciscan's wishes. It does not give the St. Thomas Christians' own account.",
       "read_with": "A second letter about Cranganor follows at about line 6580."
     },
     {
@@ -308,9 +356,9 @@
       },
       "speaker": "Francis Xavier, writing to the Society at Goa",
       "questions": [],
-      "establishes": "Paul's townspeople and the prince received them kindly; Paul brought family and friends to the faith, while Xavier and others could not yet speak the language.",
+      "establishes": "The townspeople received them kindly and the prince honoured Paul; Paul brought family and friends to the faith, while Xavier and others could not yet speak the language.",
       "limit": "An early, hopeful report after a few months. The prince later forbade conversion (Letter LXXXIV).",
-      "read_with": "The edict passage in Letter LXXXIV."
+      "read_with": "The prince receives Xavier himself at about line 14931. The edict passage is in Letter LXXXIV."
     },
     {
       "id": "p4",
@@ -337,7 +385,7 @@
       "label": "Preaching at Amanguchi",
       "ref": "Letter LXXXIV, to Goa",
       "lines": [
-        16813,
+        16810,
         17034
       ],
       "anchor": {
@@ -348,8 +396,8 @@
       "questions": [
         "C11.S6"
       ],
-      "establishes": "Street preaching, mockery, a king's hearing, a fruitless journey to Meaco, then permission, long disputes with bonzes and others, and his count of about five hundred baptised in two months.",
-      "limit": "The missionary's own account of his success, including the figure and the claim that opponents were silenced. No opponent speaks for himself here."
+      "establishes": "Street preaching, mockery, a king's hearing, a fruitless journey to Meaco, then permission, long disputes with bonzes and others, and his count of as many as five hundred who became Christians in two months.",
+      "limit": "Xavier's own account, including the figure and the claim that opponents were silenced. Coleridge suggests it may be only a draft, or written after incomplete news from Goa; he supplies the bracketed date."
     },
     {
       "id": "p6",
@@ -371,7 +419,8 @@
         "C4.S6"
       ],
       "establishes": "Hearers asked how a good God could make devils and an endless hell, and leave their ancestors without knowledge of him; Xavier records his answers, including a law written by nature.",
-      "limit": "The objections reach us only through Xavier, who says all were satisfied. It is one missionary's apologetic, not a settled teaching of the whole church."
+      "limit": "The objections reach us only through Xavier, who says all were satisfied. It is one missionary's apologetic, not a settled teaching of the whole church.",
+      "read_with": "Lines 18930 to 18956, where Xavier says no one can be rescued from hell."
     },
     {
       "id": "p7",
@@ -388,14 +437,14 @@
       "speaker": "Francis Xavier, writing to Ignatius",
       "questions": [],
       "establishes": "He asks for learned, tested men able to dispute with the bonzes, describes the hardships awaiting them, praises the Japanese, and states his hope to sail to China.",
-      "limit": "A request for personnel after about two years in Japan. Its judgments of Japanese, Chinese and European peoples are his own."
+      "limit": "A request for personnel after more than two years in Japan. Its judgments of Japanese, Chinese and European peoples are his own."
     },
     {
       "id": "p8",
       "label": "Waiting at San Chan to enter China",
       "ref": "Letter to Francesco Perez, October 1552",
       "lines": [
-        29421,
+        29416,
         29567
       ],
       "anchor": {
@@ -404,8 +453,8 @@
       },
       "speaker": "Francis Xavier, writing to Francesco Perez",
       "questions": [],
-      "establishes": "He describes his agreement with a Canton merchant to take him in secretly, the dangers of prison or death, and why he will still go.",
-      "limit": "A letter written before the outcome was known. The account of his death comes later in Coleridge's narrative, not from this letter."
+      "establishes": "He describes his agreement with a Canton merchant to take him in secretly, the dangers of being abandoned, drowned, tortured or enslaved, and why he will still go.",
+      "limit": "A letter written before the outcome was known; Coleridge tells of his last illness from about line 30512 and his death at about line 30589. The scan is badly damaged in places here."
     }
   ]
 }

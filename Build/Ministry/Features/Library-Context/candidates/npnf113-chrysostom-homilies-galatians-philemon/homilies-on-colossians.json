@@ -1,0 +1,317 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf113-chrysostom-homilies-galatians-philemon/homilies-on-colossians",
+ "file": "npnf113_chrysostom-homilies-galatians-philemon.xml",
+ "title": "John Chrysostom's homilies on Colossians",
+ "row_ids": [
+  "npnf113_chrysostom-homilies-galatians-philemon--homilies-on-colossians"
+ ],
+ "work_lines": [
+  25898,
+  32287
+ ],
+ "in_brief": "Twelve sermons by John Chrysostom on Colossians, which the Oxford preface places in his years as bishop at Constantinople. Their moral appeals take up the bishop's office, amulets for sick children, reading Scripture, baptism and wedding customs.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume gives these homilies as John Chrysostom's, under the title he held as archbishop of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25905,
+     "words": "homilies of St. John"
+    },
+    {
+     "line": 25908,
+     "words": "archbishop of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Twelve homilies expound Colossians in order, each moving from the text to a moral or practical appeal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25924,
+     "words": "Colossians i. 1, 2"
+    },
+    {
+     "line": 31956,
+     "words": "I have not spoken these things"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The Oxford preface says these sermons were delivered at Constantinople, and the preacher in Homily III speaks as bishop on his throne.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 18742,
+     "words": "The present Volume completes the commentaries"
+    },
+    {
+     "line": 27635,
+     "words": "then no more will I endure to impose commands. But so long"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The preface dates the sermons to his time presiding over the church, chiefly from such remarks; the close of Homily III is its clearest example.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 18749,
+     "words": "gathered. The end of Hom. ix."
+    },
+    {
+     "line": 18750,
+     "words": "The close of Hom. iii. on Colossians"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "In Homily III he claims the bishop's office as an embassy from God whose authority stands even when the man holding it is unworthy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27616,
+     "words": "Do not, I pray you, think that"
+    },
+    {
+     "line": 27652,
+     "words": "embassy, and we are come from God"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He addresses a church audience that includes people with wives and children, urging them in particular to read the Scriptures.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30195,
+     "words": "Hearken ye, as many as are worldly"
+    },
+    {
+     "line": 30196,
+     "words": "and have the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The American editor says the Constantinople sermons on these letters seem generally to have been left to shorthand reporters and later editors.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 421,
+     "words": "and seem to have been generally"
+    },
+    {
+     "line": 422,
+     "words": "left afterwards to the mercy of shorthand reporters"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The Oxford translation of Colossians, by J. Ashworth, was revised by John A. Broadus and conformed to Field's Greek text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18803,
+     "words": "for that of the Homilies on the Colossians"
+    },
+    {
+     "line": 18728,
+     "words": "rev. jOHN A. BROADUS,"
+    },
+    {
+     "line": 547,
+     "words": "as the rest, has been conformed to Field’s text"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The sermons are translated from Greek; the editor judged the text of Field and the 1529 Verona edition far better than the common printed one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 529,
+     "words": "of Chrysostom’s Homilies on the Epistles of Paul,"
+    },
+    {
+     "line": 544,
+     "words": "Colossians before he saw clearly that the Verona text"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The preface notes that Homily V goes further into typological interpretation than is usual with Chrysostom.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18763,
+     "words": "v. on Colossians goes farther"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the Oxford preface, lines 18735-18821, and the opening of Homily I, lines 25900-25960, for why the series was preached"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The bishop's peace and the bishop's office",
+   "ref": "Homily III on Colossians, end",
+   "lines": [
+    27538,
+    27669
+   ],
+   "anchor": {
+    "line": 27591,
+    "words": "Let none say then that I am"
+   },
+   "speaker": "Chrysostom, speaking as bishop",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "He rebukes feuds among people who exchange the peace, and says God's grace works through an unworthy bishop, whose office is to be heard.",
+   "limit": "The bishop's own case for his authority; it does not show how far hearers granted it."
+  },
+  {
+   "id": "p2",
+   "label": "A sick child and the amulet",
+   "ref": "Homily VIII on Colossians, moral",
+   "lines": [
+    29975,
+    30054
+   ],
+   "anchor": {
+    "line": 29991,
+    "words": "hath made no amulets."
+   },
+   "speaker": "Chrysostom, voicing those who use charms in order to answer them",
+   "questions": [
+    "C13.S6",
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "He counts it as martyrdom when a mother refuses amulets and gives thanks though her child dies, calls charms idolatry, and warns users.",
+   "limit": "A severe sermon word, not comfort for one grieving. It shows charms in use among some who counted as faithful."
+  },
+  {
+   "id": "p3",
+   "label": "Read the Scriptures and teach children psalms",
+   "ref": "Homily IX on Colossians 3:16",
+   "lines": [
+    30183,
+    30338
+   ],
+   "anchor": {
+    "line": 30248,
+    "words": "procure books that will be medicines"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C5.S6b",
+    "C5.S6",
+    "C8.S7",
+    "C7.S4"
+   ],
+   "establishes": "He urges married lay people to get at least the New Testament books, learn them, teach their households, and teach children psalms.",
+   "limit": "An exhortation; it assumes some could get books but does not show how many owned or read them."
+  },
+  {
+   "id": "p4",
+   "label": "Baptism as a new birth",
+   "ref": "Homily VI on Colossians, moral",
+   "lines": [
+    28854,
+    28959
+   ],
+   "anchor": {
+    "line": 28874,
+    "words": "as the priests of"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "He speaks of renouncing Satan, stripping, anointing all over, being formed anew in water by the Spirit, then praying the Our Father.",
+   "limit": "A preacher's reading of the rite; the editors note the passage is fanciful and obscure in places."
+  },
+  {
+   "id": "p5",
+   "label": "Husbands, wives and reciprocity",
+   "ref": "Homily X on Colossians 3:18-19",
+   "lines": [
+    30563,
+    30611
+   ],
+   "anchor": {
+    "line": 30586,
+    "words": "is the husband’s part, to yield pertains"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C8.S2",
+    "C8.S4"
+   ],
+   "establishes": "He gives love to the husband and yielding to the wife, rooted in nature and for God's sake, and forbids the husband to act as despot.",
+   "limit": "His exposition of two verses; it assumes the husband's authority throughout."
+  },
+  {
+   "id": "p6",
+   "label": "Weddings, dancing and hired women",
+   "ref": "Homily XII on Colossians, moral",
+   "lines": [
+    31956,
+    32285
+   ],
+   "anchor": {
+    "line": 31956,
+    "words": "I have not spoken these things"
+   },
+   "speaker": "Chrysostom, with objections he voices to answer them",
+   "questions": [
+    "C7.S7",
+    "C12.S1"
+   ],
+   "establishes": "He attacks the dancing and lewd performers at weddings, and asks for a sober feast, invitations to the poor and Christ as guest.",
+   "limit": "He is rebuking what he says was usual at weddings; the picture is drawn to condemn it."
+  }
+ ]
+}

@@ -286,13 +286,13 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The community was under attack over marriage. Noyes expects to 'take the thrashing of the whole world' for questioning marriage in pairs, so he speaks here in his own defence.",
+   "statement": "Noyes says others defend marriage by 'firing away at us', and expects his community to 'take the thrashing of the whole world' until it wins liberty to discuss marriage.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 13315,
-     "words": "produced by families in pairs, or by larger"
+     "line": 13294,
+     "words": "institution, firing away at us with ammunition"
     },
     {
      "line": 13356,

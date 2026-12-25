@@ -214,7 +214,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The second consul's name is printed here as Claudianus. Renier's conjecture, which Robinson accepts, was Condianus, consul with Praesens in 180.",
+   "statement": "The second consul's name is printed here as Claudianus. Renier conjectured Condianus, consul with Praesens in 180. Robinson (1891) accepts this, though he keeps Claudianus in his text because all his witnesses have it.",
    "basis": "other_source",
    "confidence": "Dominant Modern Reconstruction",
    "anchors": [
@@ -230,6 +230,11 @@
     {
      "line": 7148,
      "words": "conjecture of M. Renier has been completely",
+     "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
+    },
+    {
+     "line": 7348,
+     "words": "As to the second Consul, all our witnesses give",
      "file": "perpetua-scillitan-martyrs-lat-grc_robinson1891.txt"
     }
    ]

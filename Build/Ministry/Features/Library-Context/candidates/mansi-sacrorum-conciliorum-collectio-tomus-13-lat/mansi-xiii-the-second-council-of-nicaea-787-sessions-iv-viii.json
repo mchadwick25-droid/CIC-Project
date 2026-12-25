@@ -53,8 +53,8 @@
      "words": "verum etiam maximas gere"
     },
     {
-     "line": 36522,
-     "words": "OPO THE ATIAY METAAHSE TERMINUS"
+     "line": 37116,
+     "words": "Petrus indignus presbyter &"
     }
    ]
   },
@@ -86,10 +86,6 @@
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
-    {
-     "line": 36522,
-     "words": "OPO THE ATIAY METAAHSE TERMINUS"
-    },
     {
      "line": 36503,
      "words": "Refidentibufque ante ambonem"
@@ -175,7 +171,7 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "This is Welter's 1902 facsimile of the Zatta printing. A note says the older Latin version is printed after the Greek and Anastasius's Latin.",
+   "statement": "This is Welter's 1902 facsimile of the Zatta printing. Besides Anastasius's Latin beside the Greek, it prints a second Latin version of the council, headed as the common and old edition.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -184,12 +180,8 @@
      "words": "Expensis Antonii Zatta Veneti; reproduction en fac-similé pour H. Welter"
     },
     {
-     "line": 48931,
-     "words": "pendenti pre."
-    },
-    {
-     "line": 48932,
-     "words": "mific Regius"
+     "line": 48828,
+     "words": "VULGATA ET ANTIQUA EDITIQO.*"
     }
    ]
   },
@@ -290,6 +282,19 @@
      "words": "qui facras imagines idola vocant"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "A margin note on Hadrian's letter to Charles says that much in it, here and throughout, seems corrupt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82071,
+     "words": "Hie & in |."
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -321,7 +326,7 @@
    "ref": "Session VI, refutation",
    "lines": [
     25913,
-    26180
+    26480
    ],
    "anchor": {
     "line": 26075,
@@ -332,7 +337,7 @@
     "C7.S2",
     "C2.S8"
    ],
-   "establishes": "The quoted opponents call the consecrated bread the true image of Christ. The answer says no apostle or father called the offering an image of his body.",
+   "establishes": "The quoted opponents call the consecrated bread the true image of Christ. The answer says no apostle or father called the offering an image of his body: once consecrated, it is properly body and blood.",
    "limit": "Two sides in one passage: the first part is quoted to be rejected. The italics marking it are lost in the scan."
   },
   {
@@ -364,7 +369,7 @@
    "ref": "Session VIII, at the Magnaura palace",
    "lines": [
     40880,
-    41110
+    41165
    ],
    "anchor": {
     "line": 40971,
@@ -375,7 +380,7 @@
     "C6.S7",
     "C6.S3"
    ],
-   "establishes": "The rulers summon the bishops to the capital, preside, have the definition read, ask whether all agreed, and the bishops acclaim it.",
+   "establishes": "The rulers summon the bishops to the capital, preside, have the definition read, and ask whether all agreed. The bishops acclaim it; Irene signs, then has her son sign.",
    "limit": "The acts' own account of imperial approval. A note says Anastasius and the older Latin lack this account."
   },
   {
@@ -393,7 +398,8 @@
    "speaker": "The council's canons, in the Latin version headed as Anastasius's",
    "questions": [
     "C13.S5",
-    "C11.S1"
+    "C11.S1",
+    "C9.S5"
    ],
    "establishes": "Churches consecrated without relics are to receive them; Jews who only feign Christianity are not to be received; writings against images are to be surrendered.",
    "limit": "Church law as enacted. The canon on Jews states suspicion and restriction from the council's side; it does not show how it was applied."
@@ -403,7 +409,7 @@
    "label": "Why Hadrian accepted the council, and what he still wanted",
    "ref": "Hadrian I to Charles, end",
    "lines": [
-    82040,
+    82010,
     82165
    ],
    "anchor": {
@@ -415,7 +421,7 @@
     "C6.S2",
     "C6.S7"
    ],
-   "establishes": "He says he accepted it lest the Greeks relapse, has not yet answered the emperor, and proposes pressing him to restore Rome's dioceses and patrimonies.",
+   "establishes": "He says he accepted it lest the Greeks relapse, and has not yet answered the emperor. He proposes pressing him to restore Rome's dioceses and patrimonies, or be judged a heretic.",
    "limit": "One pope's private case to a Frankish ruler who objected. It gives his stated reasons, not the whole of Rome's policy."
   }
  ]

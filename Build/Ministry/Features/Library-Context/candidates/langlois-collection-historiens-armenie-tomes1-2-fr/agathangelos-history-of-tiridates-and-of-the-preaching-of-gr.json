@@ -10,7 +10,7 @@
   13559,
   27170
  ],
- "in_brief": "A Christian account, under the name Agathangelos, of how Gregory the Illuminator suffered under King Tiridates and then led Armenia's conversion. Its writer claims to have seen the events; Langlois rejects that claim. Its date and first language are disputed. The French here has cuts.",
+ "in_brief": "A Christian account, under the name Agathangelos, of how Gregory the Illuminator suffered under King Tiridates and then led Armenia's conversion. Its writer claims to have seen the events; Langlois's introduction rejects that claim. Its date and first language are disputed. The French here has cuts.",
  "claims": [
   {
    "id": "c1",
@@ -57,7 +57,7 @@
   {
    "id": "c3",
    "field": "caution",
-   "statement": "The same preface claims the writer saw the people himself. Langlois doubts the preface and rejects the eyewitness claim; Duchesne (1910) calls the claim to be Tiridates' secretary a forgery.",
+   "statement": "The preface and the closing claim the writer saw the people himself. Langlois's introduction rejects this; his footnote thinks the closing words probably survive from the original. Duchesne (1910) calls the work a literary forgery.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -66,17 +66,26 @@
      "words": "avoir vu nous-méême, de nos propres yeux"
     },
     {
-     "line": 13606,
-     "words": "passe pour ètre a»ocry"
+     "line": 25986,
+     "words": "mais ayant vu les personnages de nos"
     },
     {
      "line": 13743,
      "words": "ait pu dire qu’il fut témoin oculaire"
     },
     {
+     "line": 26072,
+     "words": "aura conservé cette phrase"
+    },
+    {
      "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
      "line": 19657,
      "words": "crétaire du roi Tiridate"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 19658,
+     "words": "ce  faux  littéraire"
     }
    ]
   },
@@ -104,7 +113,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "Langlois dates the rewriting to the early fifth century, but a footnote says emperor names show a text centuries later than the original. Duchesne: hardly older than the late 400s.",
+   "statement": "Langlois's introduction dates the rewriting to the early fifth century; a footnote points later, and his added note to the seventh. Duchesne (1910) puts the surviving forms hardly before the late 400s, the bulk earlier.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -117,16 +126,29 @@
      "words": "Le nom de Marcien, qui régna de l'an 450 à 457"
     },
     {
+     "line": 25108,
+     "words": "de plusieurs siècles à la rédaction"
+    },
+    {
+     "line": 14176,
+     "words": "mis en lumière au septième siècle seulement"
+    },
+    {
      "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
      "line": 19697,
      "words": "l'histoire  d'Agathange  remonte  à  peine  à  la  fin  du  V"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt",
+     "line": 19698,
+     "words": "il  convient  de  remonter  plus  haut"
     }
    ]
   },
   {
    "id": "c6",
    "field": "language",
-   "statement": "Langlois calls it proven that the Armenian is the source of the Greek. A late note in the same introduction reports that the surviving Armenian was itself translated from Greek in the seventh century.",
+   "statement": "Langlois and Lagarde (1887) hold it proven that the Greek was translated from the Armenian. Langlois's added note accepts Sukias Baron's finding that the surviving Armenian was itself translated from Greek in the seventh century.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -135,15 +157,28 @@
      "words": "démontré que le texte arménien a servi"
     },
     {
+     "file": "agathangelos_agathangelus-und-die-akten-gregors-von-armenien-grc-deu_lagarde1887.txt",
+     "line": 11303,
+     "words": "halte ich durch Vorstehendes für erbracht"
+    },
+    {
+     "line": 14151,
+     "words": "Le P. Sukias Baron"
+    },
+    {
      "line": 14156,
      "words": "parvenu est une traduction faite sur une version"
+    },
+    {
+     "line": 14169,
+     "words": "Mes doutes sur"
     }
    ]
   },
   {
    "id": "c7",
    "field": "edition",
-   "statement": "Langlois prints Stilting's Greek and Latin with a French translation of the Armenian, and says he cut purely religious passages, so the French is not the whole work.",
+   "statement": "Langlois prints Stilting's Greek and Latin with a French translation of the Armenian. He says he cut purely religious passages; the section numbers jump, for example, from 93 to 108.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -158,6 +193,10 @@
     {
      "line": 14062,
      "words": "ne portent que sur les passages purement religieux"
+    },
+    {
+     "line": 20727,
+     "words": "Et ayant dit cela"
     }
    ]
   },
@@ -175,6 +214,10 @@
     {
      "line": 26054,
      "words": "mais pour les rois"
+    },
+    {
+     "line": 26066,
+     "words": "le courage à leurs enfants spirituels"
     }
    ]
   },
@@ -243,7 +286,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "After the history, the volume prints an extract from Sebeos attributed there to Agathangelos. Langlois says Agathangelos cannot be its author, so do not quote it as his.",
+   "statement": "After the history, the volume prints an extract from Sebeos, who credits it to Agathangelos. Langlois says Agathangelos cannot be its author, so do not quote it as his.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -273,6 +316,75 @@
      "words": "cette préface, qui se trouve sculement dans deux"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Langlois says the preface stands in only two of seven Armenian manuscripts used, is absent from the Greek, and passes for apocryphal. Yet he notes that several older Armenian writers allude to it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14228,
+     "words": "Des sept manuscrits consultés"
+    },
+    {
+     "line": 13605,
+     "words": "cette préface, qui se trouve sculement dans deux"
+    },
+    {
+     "line": 14235,
+     "words": "auteurs y font allusion"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Harnack (1906) accepts Gutschmid's case that a connected Life of Gregory can be separated out of the history, and that its account of Armenia's conversion and the years just after is trustworthy.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt",
+     "line": 9522,
+     "words": "eine  große  zusammen"
+    },
+    {
+     "file": "harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt",
+     "line": 9525,
+     "words": "glaubwürdig  ist"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Harnack (1906) thinks the tradition that a vision led Gregory to make Vagharshapat the church's centre is probably later, meant to show independence from Caesarea. He says Gutschmid dated that part to the mid-fifth century.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt",
+     "line": 9629,
+     "words": "Gregor  die  alte  Königsstadt  Valarschapat"
+    },
+    {
+     "file": "harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt",
+     "line": 9630,
+     "words": "auf  Grund  einer  Christusvision  zum  kirchlichen"
+    },
+    {
+     "file": "harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt",
+     "line": 9633,
+     "words": "apokalyptisches  Stück  aus  der  Mitte  des  5."
+    },
+    {
+     "file": "harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906.txt",
+     "line": 9634,
+     "words": "wohl  eine  Teudenzlegende"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -300,11 +412,11 @@
     "C16.S4"
    ],
    "establishes": "How the book presents itself: written at Tiridates' order, from the writer's own sight of the people, and also from written records of his country.",
-   "limit": "A claim the book makes for itself. Langlois doubts the preface and rejects the eyewitness claim; do not treat it as proof of either."
+   "limit": "These are claims the book makes for itself. Langlois reports doubts about the preface, and his introduction rejects the eyewitness claim, so it does not prove who wrote the book or when."
   },
   {
    "id": "p2",
-   "label": "Gregory refuses to honour Anahit",
+   "label": "Gregory refuses to honour Anahid",
    "ref": "Chapters V-VI (sections 22-28)",
    "lines": [
     16923,
@@ -343,7 +455,7 @@
   },
   {
    "id": "p4",
-   "label": "Hripsime resists the king and is put to death",
+   "label": "Hripsime resists the king's assault and is put to death",
    "ref": "Sections 76-83",
    "lines": [
     19440,
@@ -357,13 +469,13 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "The book tells of Hripsime resisting the king, Gaiane urging her not to give up eternal life, and Hripsime's torture and death.",
+   "establishes": "The book tells how Hripsime fights off the king when he tries to force her, how Gaiane urges her not to give up eternal life, and how Hripsime is tortured and killed.",
    "limit": "A martyr story with heavenly and marvellous elements. It shows how the book honours endurance, not what can be checked as event."
   },
   {
    "id": "p5",
    "label": "The king and Gregory destroy the old temples",
-   "ref": "Chapter CVIII (sections 129-130)",
+   "ref": "Chapter CVIII (sections 129-131)",
    "lines": [
     22135,
     22310
@@ -378,7 +490,7 @@
     "C10.S6"
    ],
    "establishes": "In the story the king takes an army to tear down sanctuaries; temple treasure goes to the poor, and land, priests and their goods go to the church's service.",
-   "limit": "Told as a triumph, with demons fleeing. It shows how the writer justifies the destruction; it gives no voice to those who kept the old worship."
+   "limit": "Told as a triumph, with demons fleeing. It shows how the writer justifies the destruction; the only opponents given speech here are the demons."
   },
   {
    "id": "p6",
@@ -423,10 +535,10 @@
   {
    "id": "p8",
    "label": "The emperor calls the bishops to Nicaea",
-   "ref": "Sections 169-171",
+   "ref": "Chapter CXXVII (section 169)",
    "lines": [
-    25774,
-    25842
+    25720,
+    25838
    ],
    "anchor": {
     "line": 25777,
@@ -437,7 +549,7 @@
     "C6.S7",
     "C6.S3"
    ],
-   "establishes": "The book says Constantine ordered all bishops to Nicaea; Tiridates and Gregory sent Gregory's son, who brought back its canons, to which Gregory added some.",
+   "establishes": "The book says Constantine ordered all bishops to Nicaea. Tiridates and Gregory sent Rhesdagues, Gregory's son, who brought back its canons; Gregory, with the king, added some more.",
    "limit": "A brief Armenian retelling inside a legendary history, not a record of the council; Duchesne lists errors in the chapters just before."
   }
  ]

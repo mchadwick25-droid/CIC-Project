@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Gifford dates the course about 348. His evidence is Cyril's remark that Mani's error began seventy years before; Touttée decided for Lent 348, Tillemont for 347.",
+   "statement": "Gifford dates the course about 348. His clearest evidence is Cyril's remark that Mani's error began seventy years before; Touttée decided for Lent 348, Tillemont for 347.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -286,7 +286,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The editor quotes a later writer, Theophanes, who defends Cyril: the word 'homoousios' was rightly avoided before candidates, and Cyril taught the same belief in other words.",
+   "statement": "The editor quotes a later writer, Theophanes, who defends Cyril: it was right to avoid the word 'homoousios', which offended many and put off candidates, and Cyril taught the same belief in other words.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [

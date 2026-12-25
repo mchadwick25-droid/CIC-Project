@@ -265,13 +265,17 @@
   {
    "id": "c15",
    "field": "date",
-   "statement": "The volume's dates pull apart. Schaff puts Chrysostom's earliest writings in 374-381; the letters' introduction makes Theodore about 33 in 383, so under twenty only before about 370.",
+   "statement": "The volume's dates pull apart. Schaff's Prolegomena sets the letters among monastic writings of 374-381; the second letter's reader is under twenty, yet the introduction's Theodore, about 33 in 383, turned twenty about 370.",
    "basis": "inference",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 1116,
      "words": "In this period, from 374 to 381, Chrysostom"
+    },
+    {
+     "line": 1121,
+     "words": "have already been mentioned"
     },
     {
      "line": 6849,

@@ -1,0 +1,484 @@
+{
+ "schema_version": 1,
+ "work_key": "nestorius-livre-d-heraclide-de-damas-fra-nau1910/le-livre-d-h-raclide-de-damas-french-nau-1910-with-three-app",
+ "file": "nestorius_livre-d-heraclide-de-damas-fra_nau1910.txt",
+ "title": "The Book of Heraclides, Nestorius's defence, in Nau's French translation with appendices",
+ "row_ids": [
+  "nestorius_livre-d-heraclide-de-damas-fra_nau1910--livre-d-heraclide-antiochene"
+ ],
+ "work_lines": [
+  100,
+  19916
+ ],
+ "in_brief": "Nestorius, condemned at Ephesus, defends himself and his teaching on Christ and attacks Cyril's conduct. He wrote in Greek; this is Nau's French from the surviving Syriac. Appendices add other documents, not all by him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The main work is Nestorius's. The Syriac translator's preface says he put Heraclides of Damascus on the title, fearing his own hated name would keep people from reading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1459,
+     "words": "il parut bon à l'auteur de mettre"
+    },
+    {
+     "line": 1460,
+     "words": "Il craignait en effet que son propre nom,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Not all of the volume is by Nestorius. It also holds a translator's preface, a letter about him from supporters, and a list of gifts sent from Alexandria to the court.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1341,
+     "words": "AVERTISSEMENT DU TRADUCTEUR SYRIEN"
+    },
+    {
+     "line": 19086,
+     "words": "de la part de) Candidianus comte"
+    },
+    {
+     "line": 19439,
+     "words": "directorium hinc his qui illic sunt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "Nestorius wrote the book in Greek. It was turned into Syriac, and this volume gives a French translation of the Syriac.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1351,
+     "words": "s'apprête à traduire ce livre du grec en syriaque"
+    },
+    {
+     "line": 100,
+     "words": "TRADUIT EN FRANÇAIS"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Nau says Nestorius finished the book in 451, and places the Syriac translation in 539–540. The 1925 English edition quotes Bethune-Baker for 451 or 452, from its references to recent events.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 857,
+     "words": "a été composé en grec par"
+    },
+    {
+     "line": 858,
+     "words": "Nestorius et terminé en 451."
+    },
+    {
+     "file": "nestorius_bazaar-of-heracleides_driver-hodgson1925.txt",
+     "line": 315,
+     "words": "451 or 452, seeing that there are references to the death of"
+    },
+    {
+     "line": 865,
+     "words": "fut traduit sous le patriarche Paul"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Nestorius writes to answer his condemnation at Ephesus. He sets out to show from the council's own documents that there was no true trial or examination.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7064,
+     "words": "Il nous faut donc montrer"
+    },
+    {
+     "line": 7066,
+     "words": "qu'il n'y eut ni jugement ni"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is mainly a work of theological controversy, cast partly as a dialogue with one Sophronius. It surveys rival teachings, defends Nestorius at length, then follows later events.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 808,
+     "words": "C'est en somme un ouvrage de controverse"
+    },
+    {
+     "line": 842,
+     "words": "Dans l'appendice, qui est fort intéressant,"
+    },
+    {
+     "line": 5314,
+     "words": "SoPHRONius dit: Parce que donc"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Within the book Nestorius answers Sophronius, who reproaches him. The Syriac translator presents it as a remedy for people troubled by the church's split.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17627,
+     "words": "Mais puisque tu me blâmes"
+    },
+    {
+     "line": 1398,
+     "words": "d'écrire ce livre pour être un remède qui"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "This is a deposed bishop's own defence. He presents Cyril of Alexandria as an enemy who acted to escape accusations made against Cyril himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6001,
+     "words": "pour fuir devant tes accusateurs"
+    },
+    {
+     "line": 6010,
+     "words": "c'est que je ne t'ai pas aidé"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Nau says Nestorius had the acts of the council of Ephesus and comments on them. The book quotes letters of Cyril and the emperor, among others, and comments on those too.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 810,
+     "words": "Nestorius a reçu les Actes du concile d'Éphèse"
+    },
+    {
+     "line": 6017,
+     "words": "Lettre de Cyrille à Nestorius."
+    },
+    {
+     "line": 6312,
+     "words": "Afin que votre Piété se réunisse"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Nau reports only one known manuscript of the Syriac, at Kotchanes in Kurdistan. Bedjan edited the text from copies descended from it, and Nau translated Bedjan's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1015,
+     "words": "On ne connaît actuellement qu'un"
+    },
+    {
+     "line": 1115,
+     "words": "C'est en avril 1909 que le R. P."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The Syriac is faulty. Nau notes translation slips, many copying errors, illegible places and misordered leaves, but few gaps. The 1925 English edition quotes Bedjan that many pages are lost at three places.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1148,
+     "words": "beaucoup de fautes de copistes"
+    },
+    {
+     "line": 1158,
+     "words": "Nous croyons du moins, qu'en dehors"
+    },
+    {
+     "file": "nestorius_bazaar-of-heracleides_driver-hodgson1925.txt",
+     "line": 382,
+     "words": "at page 146 of my edition"
+    },
+    {
+     "line": 6110,
+     "words": "Ici un cahier a été arraché au manuscrit."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Nau judges that the closing prophecy, that Pope Leo would hand sacred vessels to barbarians, was probably added later by a copyist or translator.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 845,
+     "words": "prophétie » sur saint Léon qui devra remettre"
+    },
+    {
+     "line": 847,
+     "words": "a sans doute été ajoutée par un copiste"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Judgments differ. Nau reports Bethune-Baker's view that Nestorius was not Nestorian. Nau himself holds he would still have been condemned as a heretic.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "que Nestorius n'est pas nestorien"
+    },
+    {
+     "line": 1284,
+     "words": "Il est donc certain que, même après la présente apologie"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Appendix III gives Nestorius's letter to Constantinople, from Philoxenus's extracts and a London manuscript, with a gap. It had been thought a forgery; Nau argues it is genuine.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1230,
+     "words": "on la croyait apocryphe"
+    },
+    {
+     "line": 19750,
+     "words": "comme hérétique 5. [Lacune)"
+    },
+    {
+     "line": 19853,
+     "words": "lettre (1-20) est authentique."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is Nau's French translation, Paris 1910, with three Greek homilies by Nestorius and three appendices. In this scan the Greek is badly garbled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "DU TEXTE GREC DES TROIS HOMÉLIES"
+    },
+    {
+     "line": 17847,
+     "words": "HXtoç \\hky ù^kp"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The book closes by addressing the desert and exile. Nau says Nestorius was banished to the Oasis in Egypt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17665,
+     "words": "Réjouis-toi en moi, désert,"
+    },
+    {
+     "line": 329,
+     "words": "exilé en Egypte à l'Oasis"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Nestorius says he handled the Mother of God quarrel",
+   "ref": "Book I, part 2",
+   "lines": [
+    5787,
+    5839
+   ],
+   "anchor": {
+    "line": 5803,
+    "words": "Les factions du peuple qui combattaient"
+   },
+   "speaker": "Nestorius, answering Cyril",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "Rival groups came to him, he says; he found neither heretical, allowed both titles if neither godhead nor manhood was denied, otherwise urged gospel words and 'Mother of Christ', and they left content.",
+   "limit": "His own later account of his conduct, in French from Syriac. It is not a record made at the time, and his opponents' side is not heard."
+  },
+  {
+   "id": "p2",
+   "label": "Two natures, one person, and a truly human life",
+   "ref": "Book I, part 2",
+   "lines": [
+    5406,
+    5593
+   ],
+   "anchor": {
+    "line": 5511,
+    "words": "les Evangélistes mentionnent toutes les choses qui montrent"
+   },
+   "speaker": "Nestorius, setting out his view against others",
+   "questions": [
+    "C1.S2",
+    "C1.S6"
+   ],
+   "establishes": "Two natures, each keeping its properties, meet in one prosopon; the gospels record birth, growth, prayer and suffering to show a real human being.",
+   "limit": "One side of a fierce dispute, resting on technical terms. The opening view is introduced as what 'others say'; Nau's note identifies it as Nestorius's own. His report of what Cyril's side teaches is polemic."
+  },
+  {
+   "id": "p3",
+   "label": "The council opens before John of Antioch arrives",
+   "ref": "Book I, part 2",
+   "lines": [
+    6211,
+    6354
+   ],
+   "anchor": {
+    "line": 6247,
+    "words": "lorsqu'ils entendirent cela"
+   },
+   "speaker": "Nestorius, narrating; he also quotes a letter of the emperor",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "He says Cyril's party struck bishops sent to them, drove out Count Candidian and called themselves the general council. The quoted imperial letter tells Candidian to keep order but not join the inquiry into faith.",
+   "limit": "An accused man's account of his opponents. The emperor's letter is quoted by Nestorius, here in French from Syriac; Candidian's own protest follows on the next pages."
+  },
+  {
+   "id": "p4",
+   "label": "The emperor explains how Nestorius came to be bishop",
+   "ref": "Book II, part 1",
+   "lines": [
+    13272,
+    13438
+   ],
+   "anchor": {
+    "line": 13281,
+    "words": "d'accord avec vous tous que j'ai fait venir"
+   },
+   "speaker": "The emperor, answering the monk Dalmatius, in a speech as Nestorius writes it",
+   "questions": [
+    "C6.S1",
+    "C6.S7"
+   ],
+   "establishes": "Monks, clergy, bishops and people could not agree on a candidate and left the choice to the emperor, who fetched an outsider from Antioch.",
+   "limit": "A speech Nestorius gives the emperor; Nau's note says Nestorius composes a reply here. It defends Nestorius and ends with the emperor yielding."
+  },
+  {
+   "id": "p5",
+   "label": "Gifts to monasteries and crowds against him",
+   "ref": "Book II, part 1",
+   "lines": [
+    13890,
+    13915
+   ],
+   "anchor": {
+    "line": 13900,
+    "words": "A l'aide de ce que tu avais envoyé"
+   },
+   "speaker": "Nestorius, addressing Cyril",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "He charges that Cyril filled chosen monasteries with food, wine, oil and clothing as payment, so that monks would stir up disorder.",
+   "limit": "An accusation by Cyril's defeated opponent. It shows what Nestorius alleged, not what is proved.",
+   "read_with": "Appendix II, the list of presents sent from Alexandria to the imperial court (from line 19386)"
+  },
+  {
+   "id": "p6",
+   "label": "Why he did not write to Leo, and his farewell",
+   "ref": "Book II, part 2",
+   "lines": [
+    17544,
+    17668
+   ],
+   "anchor": {
+    "line": 17606,
+    "words": "Comme beaucoup me blâmaient de nombreuses fois"
+   },
+   "speaker": "Nestorius, to Sophronius, near the end of his life",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He argues that councils have condemned the faithful before, says he kept silent so as not to hinder Leo, and awaits death in exile.",
+   "limit": "His own defence of his silence. It includes a prophecy about Leo that Nau judges a later addition."
+  },
+  {
+   "id": "p7",
+   "label": "Complaints made against Nestorius, as his supporters tell them",
+   "ref": "Appendix I",
+   "lines": [
+    19146,
+    19224
+   ],
+   "anchor": {
+    "line": 19208,
+    "words": "en la grande fête de la Pâque"
+   },
+   "speaker": "Supporters of Nestorius writing to Cosmas of Antioch",
+   "questions": [
+    "C8.S2",
+    "C9.S5"
+   ],
+   "establishes": "They tell of his burning an Arian oratory, with bloodshed, and of his barring the empress Pulcheria from the holy of holies as not a priest.",
+   "limit": "A partisan letter, not by Nestorius; Nau holds it was later expanded. The sharp words exchanged are its authors' report."
+  },
+  {
+   "id": "p8",
+   "label": "Nestorius's letter praising Flavian and Leo",
+   "ref": "Appendix III",
+   "lines": [
+    19731,
+    19836
+   ],
+   "anchor": {
+    "line": 19745,
+    "words": "Sachez donc en vérité, vous aussi"
+   },
+   "speaker": "Nestorius, writing to supporters in Constantinople",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He rejects Eutyches, disowns sayings that make Jesus merely a man like others, says his teaching matches Flavian's and Leo's, and asks prayers for a general council.",
+   "limit": "His own reading of Flavian and Leo, from incomplete copies; Nau notes they kept condemning him. He quotes one-nature sayings under church fathers' names to reject them; Nau calls most of them heretical."
+  }
+ ]
+}

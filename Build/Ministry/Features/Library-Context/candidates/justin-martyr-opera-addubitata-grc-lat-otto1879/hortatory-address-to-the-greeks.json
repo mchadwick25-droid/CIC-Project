@@ -11,7 +11,7 @@
   4292,
   12561
  ],
- "in_brief": "A long appeal asking Greeks to leave their poets and philosophers for the prophets. It argues that Moses is far older and that Greek thinkers borrowed from him. Otto, McGiffert and Harnack deny it to Justin; Harnack dates it 221 to 302. This copy is readable only in Latin.",
+ "in_brief": "A long appeal asking Greeks to leave their poets and philosophers for the prophets. It argues that Moses is far older and that Greek thinkers borrowed from him. Otto, McGiffert and Harnack deny it to Justin; Harnack dates it probably 221 to 302. This copy is readable only in Latin.",
  "claims": [
   {
    "id": "c1",
@@ -302,6 +302,11 @@
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
      "line": 8820,
      "words": "Zwingend  ist  dieser"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 24275,
+     "words": "and are not to be identified with the two mentioned here"
     }
    ]
   }

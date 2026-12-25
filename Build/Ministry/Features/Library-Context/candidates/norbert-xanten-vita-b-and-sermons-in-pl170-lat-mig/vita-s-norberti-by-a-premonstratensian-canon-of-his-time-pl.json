@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "transmission",
-   "statement": "The commentator reports talk of another Life in France, written thirty years after Norbert's death. He does not believe it, and thinks the report was about this same Life.",
+   "statement": "The commentator reports talk of another Life in France, written thirty years after Norbert's death. He does not believe it, and thinks much of what it was said to hold is in this Life.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -155,7 +155,7 @@
   {
    "id": "c9",
    "field": "date",
-   "statement": "The close says the writer saw these things or heard them from truthful witnesses, who were still seeing when he wrote. Some things, it adds, he learned from Norbert himself.",
+   "statement": "The close says the writer saw these things, or heard them from truthful people who had seen them and still did when he wrote. Some things, it adds, he learned from Norbert himself.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -270,7 +270,7 @@
   {
    "id": "c16",
    "field": "audience",
-   "statement": "The prologue speaks of any faithful and devout reader. The close turns to the author's successors in the order and asks them to go on recording its deeds.",
+   "statement": "The prologue speaks of any faithful and devout mind that hears good of another. The close asks the author's successors to go on recording what Norbert and earlier brothers of the order did.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -440,7 +440,7 @@
    "questions": [
     "C16.S1"
    ],
-   "establishes": "He says he tells what trustworthy people reported to him about Norbert. Earlier accounts were incomplete, so people who had lived with Norbert from the start met and agreed how each thing should be written.",
+   "establishes": "He says he tells what trustworthy people reported to him about Norbert. Earlier accounts were incomplete, so some who had lived with Norbert from the start met, and each thing was written as most agreed.",
    "limit": "The author's own claim about his method. His words on things read and things seen are about holy people's examples in general. The two-column scan mixes in running heads."
   }
  ]

@@ -316,7 +316,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Lefebvre says Theodore was installed at Philae when paganism ended there under Justinian. John of Ephesus has him nearly fifty years a bishop when Longinus set out, consecrated by Timothy, Theodosius's predecessor.",
+   "statement": "Lefebvre lists Theodore's installing at Philae after the conversion under Justinian and the temple's change (577). John of Ephesus has him nearly fifty years a bishop, consecrated by Timothy, when Longinus left Nubia.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -334,7 +334,7 @@
   {
    "id": "c16",
    "field": "date",
-   "statement": "Lefebvre places Ibrim no. 632 after the Council of Nicaea, because it uses a metropolitan's title that, he says, does not appear in texts before that council.",
+   "statement": "Lefebvre places Ibrim no. 632 after Nicaea, because its metropolitan's title does not, he says, appear in earlier texts. He also says Nubia became Christian only in the sixth century.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -345,6 +345,10 @@
     {
      "line": 2342,
      "words": "n° 632 Ibrim"
+    },
+    {
+     "line": 1677,
+     "words": "que ces pays n'ont été chrétiens qu'au vi* siècle"
     }
    ]
   }

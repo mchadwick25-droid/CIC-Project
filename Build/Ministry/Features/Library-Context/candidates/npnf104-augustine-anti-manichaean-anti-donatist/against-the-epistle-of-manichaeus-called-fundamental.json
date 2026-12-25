@@ -83,7 +83,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Augustine takes up this letter because, he says, almost all that Manichaeans believe is in it. He recalls that when he read it with them they thought him enlightened.",
+   "statement": "Augustine takes up this letter because, he says, almost all that Manichaeans believe is in it. He recalls that when \"we\" read it, in what he calls that unhappy time, they counted \"us\" enlightened.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -247,7 +247,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "The editor thinks the Fundamental Epistle was a kind of handbook for Manichaean catechumens or Hearers. He offers this as what it seems to have been.",
+   "statement": "The editor thinks the Fundamental Epistle was a kind of handbook for Manichaean catechumens, or Auditors. He offers this as what it seems to have been.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [

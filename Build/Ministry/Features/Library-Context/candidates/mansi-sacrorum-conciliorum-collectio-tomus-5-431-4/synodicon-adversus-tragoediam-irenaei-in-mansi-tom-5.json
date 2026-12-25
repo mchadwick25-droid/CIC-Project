@@ -1,0 +1,412 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-5-431-4/synodicon-adversus-tragoediam-irenaei-in-mansi-tom-5",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-5-431-441-lat_welter-facsimile1901.txt",
+ "title": "Synodicon against the 'Tragedy' of Irenaeus (letters and documents on the quarrel after Ephesus)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-5-431-441-lat_welter-facsimile1901--synodicon-adversus-tragoediam-irenaei"
+ ],
+ "work_lines": [
+  72980,
+  100215
+ ],
+ "in_brief": "A Latin collection of letters and documents, many from the Eastern bishops who opposed Cyril after 431. A later compiler drew on a work Irenaeus called his Tragedy and added his own comments. He writes after Justinian's campaign against Theodore, Ibas and Theodoret, and defends Theodoret.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The collection is a long series of numbered chapters, chiefly letters, synod statements and imperial orders, many from the Eastern bishops who opposed Cyril, with some remarks by the compiler.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73127,
+     "words": "Incipiunt fecunda commenta fynodi quz cum"
+    },
+    {
+     "line": 94801,
+     "words": "Dis principe portentuofz culturz"
+    },
+    {
+     "line": 88616,
+     "words": "Malta inter bas abfluli que ex fua perfona in-"
+    },
+    {
+     "line": 77282,
+     "words": "fan&a fynodus orientalium & eorum qui"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Baluze judges the compiler a defender of the Three Chapters and, unless his guess fails, an African.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 73052,
+     "words": "defenforis przterea trium capituforum"
+    },
+    {
+     "line": 73053,
+     "words": "je&ura fallit, Africani."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The compiler looks back on some thirty years of efforts, through Justinian, to condemn writings of Theodore, Ibas and Theodoret. From this Baluze concludes that he wrote after Justinian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95184,
+     "words": "Nonne per Imperato"
+    },
+    {
+     "line": 73052,
+     "words": "Certum elt opus effe hominis poft Juftinianum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The compiler draws on a work by Irenaeus that he says Irenaeus named a tragedy, and quotes its comments on the documents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 76100,
+     "words": "Teflimonium quod Ireneus pofuit im opere fuo,"
+    },
+    {
+     "line": 88616,
+     "words": "abfluli que ex fua perfona in-"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The compiler, in his own voice, defends Theodoret against those who accuse him from documents Irenaeus set down under Theodoret's name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95153,
+     "words": "Qui tamquam de hbypocrifi accufant."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The compiler says he removed much that Irenaeus said in his own person among these letters, so those remarks survive here only in selection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88616,
+     "words": "Malta inter bas abfluli que ex fua perfona in-"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The edition says the compiler's own words are printed in italic. This plain scan loses italics, so check who is speaking before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 74991,
+     "words": "Quotiefcumque aliqua Italico charactere"
+    },
+    {
+     "line": 74992,
+     "words": "verba auctoris qui fcripfit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The text is Latin, and the compiler says he translated an item himself from an old manuscript of the Acoemete monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99300,
+     "words": "Similiter ex antiquo Acametenfi codice tranfluli ,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Lupus first published it from a Monte Cassino manuscript; Baluze reprinted Lupus's text because the monks would not give him access, and says Lupus omitted and changed things.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73039,
+     "words": "monaflerii Cafünenfis invefligari mandavit"
+    },
+    {
+     "line": 73043,
+     "words": "Emifit ergo non Ha pridem Lupus"
+    },
+    {
+     "line": 73045,
+     "words": "ab eo omiffa ac mutata fuiffe"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Mansi's edition, partly checked afresh against the Cassino manuscript, keeps a division into chapters that Lupus devised. Mansi warns that the printed order is not the manuscript's: Lupus picked unpublished items.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72986,
+     "words": "id nunc ex parte jam executioni"
+    },
+    {
+     "line": 72994,
+     "words": "documenta tantum numerentur"
+    },
+    {
+     "line": 73002,
+     "words": "Lupus hinc inde felegit"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Baluze says the compiler himself called the collection Synodicon. The rest of the title is Baluze's own, coined because he did not know the Cassino manuscript's heading.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73056,
+     "words": "Colle&ionem porro fuam infcripfit"
+    },
+    {
+     "line": 72992,
+     "words": "quem Baluzius de fuo marte procudit"
+    },
+    {
+     "line": 73059,
+     "words": "cum nefciremus quem titulum in codice Caffinen(i"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The last chapter argues against Eutyches and blames him for Bishop Flavian's death, so not everything here belongs to the quarrel of the 430s.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99847,
+     "words": "quem expofuit fcribendo ad"
+    },
+    {
+     "line": 99887,
+     "words": "dicatorem beatum occidit Epifcopum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "A letter here in Hypatia's name to Cyril is judged forged by a note in this edition: Hypatia was killed years before Nestorius's exile, which it mentions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99021,
+     "words": "Exemplar ab ^ Hypatia, que philofophiam"
+    },
+    {
+     "line": 99072,
+     "words": "effe notham ac fuppofititiam"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The compiler sides with the synodal definition of Christ as acknowledged in two lasting substances and one person, and thinks the accusers aim to weaken it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95224,
+     "words": "num nofirum Jef(urn Chriflum in duabus perpetuis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Baluze says the compiler wrote against the books that Irenaeus, a supporter of Nestorius, called a Tragedy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73056,
+     "words": "Scripfit autem"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Mansi says a Vatican manuscript was widely thought to hold the same collection. He consulted it and found that it stops in chapter 11, perhaps through lost leaves.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73005,
+     "words": "Pervulgatum efl extare in Vaticano"
+    },
+    {
+     "line": 73006,
+     "words": "fed a me con[ultum reperi definere"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "prefaces of Mansi and Baluze (lines 72980-73070), the italic notice (74988-74995), and the compiler's remarks at 88616, 95153-95222"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The editors' prefaces: who compiled it and how it survived",
+   "ref": "Prefaces before the list of chapters",
+   "lines": [
+    72980,
+    73068
+   ],
+   "anchor": {
+    "line": 73052,
+    "words": "Certum elt opus effe hominis poft Juftinianum"
+   },
+   "speaker": "Mansi and Baluze, editors",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The manuscript history, Lupus's first edition, the reasoning about the compiler's date and party, and the origin of the title.",
+   "limit": "Eighteenth-century and earlier editors' judgements; the African origin is offered as a conjecture."
+  },
+  {
+   "id": "p2",
+   "label": "Eutherius and Helladius appeal to Sixtus of Rome",
+   "ref": "Chapter 117",
+   "lines": [
+    88211,
+    88580
+   ],
+   "anchor": {
+    "line": 88296,
+    "words": "fecit veftra apoftolica fedes per univerfum"
+   },
+   "speaker": "Eutherius of Tyana and Helladius of Tarsus",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Two Eastern bishops who reject Cyril's twelve chapters ask Rome to act, saying the apostolic see has checked heresies before, and protest the bishop of Antioch's reconciliation with Cyril.",
+   "limit": "A plea by two dissenters to win Rome's help. It shows what they hoped of Rome, not what Rome did."
+  },
+  {
+   "id": "p3",
+   "label": "Alexander of Hierapolis will not be talked round",
+   "ref": "Chapter 178",
+   "lines": [
+    94155,
+    94256
+   ],
+   "anchor": {
+    "line": 94186,
+    "words": "Unde & talem mihi pofui legem ,"
+   },
+   "speaker": "Alexander of Hierapolis, writing to Meletius",
+   "questions": [],
+   "establishes": "After Meletius was driven out, Alexander praises his endurance and says he has made it his rule to avoid all who want to speak with him, since their talks are meant to trap him.",
+   "limit": "One bishop's private stand, in Latin translation. It does not speak for all the Eastern bishops."
+  },
+  {
+   "id": "p4",
+   "label": "The imperial order exiling Irenaeus",
+   "ref": "Chapters 188-189",
+   "lines": [
+    94793,
+    94910
+   ],
+   "anchor": {
+    "line": 94804,
+    "words": "Irenzum , qui maledi&um Neftorii cultum"
+   },
+   "speaker": "An imperial order, then an official order passing it on, both in Latin translation",
+   "questions": [
+    "C9.S5",
+    "C6.S7",
+    "C6.S5"
+   ],
+   "establishes": "The state strips Irenaeus of rank and property as a follower of Nestorius and exiles him, with Photius, to Petra.",
+   "limit": "The government's own hostile wording about these men. It shows the penalty ordered, not how it was carried out."
+  },
+  {
+   "id": "p5",
+   "label": "Bishops who left or were driven from their churches",
+   "ref": "Chapter 190",
+   "lines": [
+    94911,
+    95020
+   ],
+   "anchor": {
+    "line": 94914,
+    "words": "a fan&is Ecclefiis exierunt nolentes"
+   },
+   "speaker": "Irenaeus, as quoted by the compiler",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Fifteen numbered bishops who would not accept Cyril's acts: some resigned, some were ejected or exiled, one died still in his church, and one later returned to communion with Antioch.",
+   "limit": "A sympathiser's roll of his own side. Names are partly damaged in the scan, and the figures are not checked elsewhere here."
+  },
+  {
+   "id": "p6",
+   "label": "The compiler defends Theodoret",
+   "ref": "Chapters 192-193, with the compiler's remarks",
+   "lines": [
+    95093,
+    95297
+   ],
+   "anchor": {
+    "line": 95153,
+    "words": "Qui tamquam de hbypocrifi accufant."
+   },
+   "speaker": "Helladius and Cilician bishops; Helladius writing to Nestorius; then the compiler",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Cilician bishops tell the emperors they accept Nestorius's deposition. The compiler argues that Theodoret's accusers are inconsistent, since they stay silent about Helladius's letter to Nestorius, printed here too.",
+   "limit": "Several voices, mixed in the scan because the two columns run together. The remarks are a much later partisan's argument, not evidence from the 430s."
+  }
+ ]
+}

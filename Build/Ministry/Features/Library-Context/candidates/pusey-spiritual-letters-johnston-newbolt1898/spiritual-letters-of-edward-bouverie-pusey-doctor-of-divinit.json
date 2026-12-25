@@ -1,0 +1,450 @@
+{
+ "schema_version": 1,
+ "work_key": "pusey-spiritual-letters-johnston-newbolt1898/spiritual-letters-of-edward-bouverie-pusey-doctor-of-divinit",
+ "file": "pusey_spiritual-letters_johnston-newbolt1898.txt",
+ "title": "Spiritual Letters of Edward Bouverie Pusey",
+ "row_ids": [
+  "pusey_spiritual-letters_johnston-newbolt1898--spiritual-letters-of-edward-bouverie-pusey-doctor-of"
+ ],
+ "work_lines": [
+  40,
+  13685
+ ],
+ "in_brief": "A small selection of Pusey's letters, published in 1898 by two editors as a supplement to his biography. It gives counsel and sympathy, answers to doubts, and views on church questions, with much on the controversy with Rome. Marks identifying recipients were removed as far as possible.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are Pusey's letters on spiritual and church questions, edited after his death by J. O. Johnston and W. C. E. Newbolt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "EDWARD BOUVERIE PUSEY"
+    },
+    {
+     "line": 85,
+     "words": "REV. J. O. JOHNSTON, M.A."
+    },
+    {
+     "line": 90,
+     "words": "REV. W. C. E. NEWBOLT, M.A."
+    },
+    {
+     "line": 525,
+     "words": "Church, it was as a pall-bearer at Dr. Pusey's"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The book was published in 1898. The dated letters run from 1838 to 1882; many others carry bracketed or partial dates, or none.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1898"
+    },
+    {
+     "line": 1997,
+     "words": "August 20, 1838."
+    },
+    {
+     "line": 8851,
+     "words": "August 5, 1882."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A selected collection in four groups: counsel and sympathy, intellectual difficulties, theological and church subjects, and fragments of conversations and letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 563,
+     "words": "Letters of CoUxNsel and Sympathy"
+    },
+    {
+     "line": 567,
+     "words": "Letters on Intellectual Difficulties"
+    },
+    {
+     "line": 571,
+     "words": "Letters on Theological and Ecclesiastical"
+    },
+    {
+     "line": 577,
+     "words": "Fragments of Conversations and Letters"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editors issued it as a supplement to the Life of Pusey on which Liddon had long worked, where this work of guiding individuals had found no fitting room.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "by word of mouth or by letter, with the difficulties"
+    },
+    {
+     "line": 120,
+     "words": "therefore that a small collection of his Spiritual"
+    },
+    {
+     "line": 125,
+     "words": "perly a necessary supplement to the work on which"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The editors say only a comparatively small number of his letters reached Liddon, and they print a very small selection, partly as specimens of how he guided people.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "From the nature of the case only a comparatively"
+    },
+    {
+     "line": 153,
+     "words": "number thus reduced, only a very small selection is"
+    },
+    {
+     "line": 155,
+     "words": "for their own interest, partly as specimens of the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Each letter answered a particular correspondent, some unknown to him; marks identifying recipients were removed as far as possible. Many concern the revived Sisterhoods.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 160,
+     "words": "remembered that no applicant who seemed to need"
+    },
+    {
+     "line": 162,
+     "words": "longest letters were written to people utterly unknown"
+    },
+    {
+     "line": 470,
+     "words": "their subject and their writer, all marks that would"
+    },
+    {
+     "line": 475,
+     "words": "the early years of the restored work of Sisterhoods"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer speaks as a priest of the Church of England, who holds that it is part of the Church and defends it against Roman claims.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8608,
+     "words": "God consecrates by"
+    },
+    {
+     "line": 8615,
+     "words": "Therefore we are in the Church"
+    },
+    {
+     "line": 7413,
+     "words": "The Catholicity of the English Church"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The editors warn that the tone changes: letters of 1840 to 1850 frequently show a rugged severity, reflecting a time of trial for the Church of England; later ones show more peace and confidence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "writing between 1840 and 1850, he frequently"
+    },
+    {
+     "line": 193,
+     "words": "plays a rugged severity, which is to be accounted"
+    },
+    {
+     "line": 203,
+     "words": "his language reflects more the peace and confidence"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The style is often condensed and obscure, and Scripture is quoted freely from familiarity. The editors left both as he wrote them, mostly without notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 178,
+     "words": "is condensed and obscure to an extent unusual even"
+    },
+    {
+     "line": 182,
+     "words": "tures are written down with a freedom bred of an"
+    },
+    {
+     "line": 185,
+     "words": "thought best to leave, as a rule, all such obscurities"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The fourth group includes reported conversation: some passages speak of the speaker as \"he\", so they are another's record of his words.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11585,
+     "words": "And his own face would lighten up with love, while he"
+    },
+    {
+     "line": 11592,
+     "words": "He went on"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Few letters on intellectual difficulties are printed; the editors send readers to Pusey's University Sermons. The controversy with Rome is comparatively full here, though his Eirenicon treats it at length.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "fully set forth in the three volumes of his University"
+    },
+    {
+     "line": 264,
+     "words": "On the other hand, the controversy with the"
+    },
+    {
+     "line": 268,
+     "words": "of his ' Eirenicon ' : yet each of those volumes is"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The letters are in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 589,
+     "words": "To A Mother."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The edition is Longmans, Green, 1898. The held file is the unaltered scan text, with occasional misread characters and dates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7208,
+     "words": "April 16, 1S79."
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a single place of writing: the preface, lines 106-545, and the headings of the letters read"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Comfort after the death of a child",
+   "ref": "Letters of Counsel and Sympathy, Letter III",
+   "lines": [
+    935,
+    1049
+   ],
+   "anchor": {
+    "line": 947,
+    "words": "I bound myself, as our Lord bids us, to the day"
+   },
+   "speaker": "Pusey, to a bereaved mother",
+   "questions": [
+    "C14.S2",
+    "C14.S1"
+   ],
+   "establishes": "He recalls his own grief at his wife's death, advises living and giving thanks day by day, and reads heavy chastening as a sign of deeper love.",
+   "limit": "One pastor's letter to one grieving woman, who also had other troubles."
+  },
+  {
+   "id": "p2",
+   "label": "Doubts read as temptation",
+   "ref": "Letters XLIX to LI, Unbelieving Thoughts and Doubtings",
+   "lines": [
+    4158,
+    4348
+   ],
+   "anchor": {
+    "line": 4210,
+    "words": "Pascal's advice was, ' Take no notice of them"
+   },
+   "speaker": "Pusey, to a troubled correspondent",
+   "questions": [
+    "C14.S4",
+    "C13.S1"
+   ],
+   "establishes": "He treats intrusive thoughts against faith as the devil's assaults, to be met by brief acts of faith, prayer and ordinary duty rather than self-analysis.",
+   "limit": "Direction for particular souls in 1880 and 1881; it is not a treatment of intellectual objections."
+  },
+  {
+   "id": "p3",
+   "label": "Self-denial, simplicity and giving",
+   "ref": "Letters LIX and LX, 1841",
+   "lines": [
+    4715,
+    4873
+   ],
+   "anchor": {
+    "line": 4765,
+    "words": "handsome Chalices together. God or ourselves must be"
+   },
+   "speaker": "Pusey",
+   "questions": [
+    "C10.S2"
+   ],
+   "establishes": "He urges simpler living so as to give, in families and among servants, and warns against making the amount given the test of charity or flattering donors.",
+   "limit": "Two letters of 1841, from the years the editors call severe. They concern households with means and servants, not the poor themselves."
+  },
+  {
+   "id": "p4",
+   "label": "No change of state after death, yet cleansing at the Judgement",
+   "ref": "Letters on Theological Subjects, Letter V, After Death",
+   "lines": [
+    7116,
+    7147
+   ],
+   "anchor": {
+    "line": 7122,
+    "words": "Roman aUke, is, that there is no change from bad to"
+   },
+   "speaker": "Pusey",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "He says there is no passing between good and bad after death, but that the Day of Judgement may remove the soul's remaining dross.",
+   "limit": "A short letter. He gives the first point as the faith of the English and Roman churches; the cleansing at Judgement is his own argument, which he says Article XXII on purgatory does not touch."
+  },
+  {
+   "id": "p5",
+   "label": "Unbaptized infants and the burial service",
+   "ref": "Letters on Theological Subjects, Letter VII",
+   "lines": [
+    7205,
+    7411
+   ],
+   "anchor": {
+    "line": 7271,
+    "words": "I do not doubt, myself, that the children who die"
+   },
+   "speaker": "Pusey, to a correspondent about a proposal before Convocation",
+   "questions": [
+    "C3.S7"
+   ],
+   "establishes": "He holds that unbaptized and heathen children are happy in their degree but lack the vision of God, and opposes a burial service that might lessen baptisms.",
+   "limit": "His own opinion within a church dispute of 1879, not a defined teaching."
+  },
+  {
+   "id": "p6",
+   "label": "Answering doubts drawn toward Rome",
+   "ref": "Letter XVI, Roman Questions, 1882",
+   "lines": [
+    8564,
+    8719
+   ],
+   "anchor": {
+    "line": 8658,
+    "words": "To me the crux has always been the excessive cultus"
+   },
+   "speaker": "Pusey, to an unsettled correspondent",
+   "questions": [
+    "C6.S4",
+    "C6.S2",
+    "C7.S2",
+    "C7.S7"
+   ],
+   "establishes": "He takes the sacraments and their fruits as proof that the English Church is part of the Church, affirms Christ's sacramental Body and Blood, and objects to excessive Marian devotion and papal infallibility.",
+   "limit": "A controversial case for staying, by one side; its judgements of other churches are sharply partisan."
+  },
+  {
+   "id": "p7",
+   "label": "Conversion without felt assurance",
+   "ref": "Letters XXVII and XXVIII, Sudden Conversion and Assurance",
+   "lines": [
+    10079,
+    10296
+   ],
+   "anchor": {
+    "line": 10193,
+    "words": "A direct supernatural assurance is sometimes given"
+   },
+   "speaker": "Pusey",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Turning to God may be sudden or gradual and almost unnoticed. Direct assurance is sometimes given but is not promised in Scripture, and lacking it does not show a person is outside grace.",
+   "limit": "Undated counsel; the second letter is framed as questions that caution against making one's own experience a rule for others."
+  },
+  {
+   "id": "p8",
+   "label": "Confession as a gift, not a requirement",
+   "ref": "Letters XXXII and XXXIII, Confession",
+   "lines": [
+    10432,
+    10508
+   ],
+   "anchor": {
+    "line": 10445,
+    "words": "learned by experience. The best way probably for you"
+   },
+   "speaker": "Pusey, to enquirers",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "He advises reviewing one's whole life; he says the Church of England leaves confession free, and commends it as a means of grace.",
+   "limit": "His own pastoral view; he says the practice is left free and is not absolutely necessary."
+  }
+ ]
+}

@@ -186,7 +186,7 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "Steimle says this order's chief difference from the 1523 Formula is leaving out the Gloria. Reed reports another view: Luther thought it part of the Kyrie and took its use for granted.",
+   "statement": "Steimle says this order's chief difference from the 1523 Formula is leaving out the Gloria. Reed reports Rietschel's guess that Luther thought it part of the Kyrie and took it for granted.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -203,7 +203,7 @@
   {
    "id": "c13",
    "field": "perspective",
-   "statement": "Luther calls preaching and teaching God's Word the chief part of any service, and says the German service first needs a plain, simple catechism.",
+   "statement": "Luther calls preaching and teaching God's Word the chief aim of any service, and says the German service first needs a plain, simple catechism.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -345,7 +345,7 @@
    "questions": [
     "C7.S4"
    ],
-   "establishes": "Vestments, altar and candles stay for now; hymn or psalm, Kyrie, collect, sung readings, German Creed, then a sermon, which Luther would like read, wholly or partly, from a printed collection.",
+   "establishes": "Vestments, altar and candles stay for now; hymn or psalm, Kyrie, collect, sung readings, German Creed, sermon. Luther would have sermons read from a year's German collection, if there were one.",
    "limit": "A prescribed order, with a wish for the priest to face the people left to a later time."
   },
   {

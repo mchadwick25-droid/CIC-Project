@@ -10,18 +10,22 @@
   4225,
   15356
  ],
- "in_brief": "An Ethiopian book, translated by Budge in 1922, telling how the Queen of Sheba's son by Solomon brought the Tabernacle of Zion to Ethiopia. It glorifies Ethiopia's kings and is harshly hostile to Jews. Its date is disputed.",
+ "in_brief": "An Ethiopian book, translated by Budge in 1922. It tells how Zion, the Tabernacle of the Law, came from Jerusalem to Ethiopia, and how Ethiopia's kings descend from Solomon and the Queen of Sheba. It is harshly hostile to Jews. Its date is disputed.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Budge says the manuscripts give no definite information about who compiled the work, when or in what circumstances, though it is certainly a compilation.",
+   "statement": "Budge says the manuscripts give no definite information about who compiled the work, when or in what circumstances. He thinks its first compiler was probably a Coptic priest.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1397,
      "words": "Unfortunately, none of the Codices of the Kebra"
+    },
+    {
+     "line": 193,
+     "words": "probably a Coptic priest, for the books he used were"
     }
    ]
   },
@@ -155,13 +159,17 @@
   {
    "id": "c9",
    "field": "occasion",
-   "statement": "Budge holds its aim was to glorify Ethiopia: to tell how Zion came there from Jerusalem and that Ethiopia's king descends from Solomon.",
+   "statement": "Budge holds its aim was to glorify Ethiopia: to tell how Zion came there from Jerusalem, and that its kings descend from Solomon and, as he states the theme, the Queen of Sheba.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1580,
      "words": "The object of the author, or compiler, and the later"
+    },
+    {
+     "line": 1475,
+     "words": "i.e. the descent of the Kings of Ethiopia from Solomon,"
     }
    ]
   },
@@ -232,10 +240,18 @@
   {
    "id": "c14",
    "field": "edition",
-   "statement": "Budge translated Bezold's printed Ethiopic text, having compared much of it with a British Museum manuscript; the book was published in 1922.",
+   "statement": "Budge's 1922 translation follows Bezold's printed Ethiopic text, based on what Budge calls the oldest known manuscript. He compared much of that text with a British Museum copy.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 129,
+     "words": "LIVERPOOL, AND BOSTON, MASS., MCMXXII."
+    },
+    {
+     "line": 1384,
+     "words": "known Codex of the Kebra Nagast, and therefore"
+    },
     {
      "line": 1386,
      "words": "his edition of that work. I have collated the greater"
@@ -260,6 +276,10 @@
     {
      "line": 15221,
      "words": "determine that the Jews were no longer to live"
+    },
+    {
+     "line": 15186,
+     "words": "were to cut to pieces Jews at the end of this Cycle in"
     }
    ]
   },
@@ -327,7 +347,7 @@
    },
    "speaker": "The narrator, with Solomon and the queen",
    "questions": [],
-   "establishes": "Solomon traps the queen through an oath and her thirst and sleeps with her, dreams of a sun leaving Israel for Ethiopia, and gives her a ring.",
+   "establishes": "Solomon traps the queen through an oath and her thirst and sleeps with her. He dreams of a sun leaving Israel for Ethiopia, then a brighter one Israel rejects, and gives her a ring.",
    "limit": "A legendary narrative; the encounter follows a trick, after the queen had asked not to be taken by force."
   },
   {
@@ -361,8 +381,7 @@
    },
    "speaker": "The narrator, speaking as 'we'",
    "questions": [
-    "C2.S5",
-    "C6.S5"
+    "C2.S5"
    ],
    "establishes": "It blames Satan for heresy in Rome through Nestorius and Arius, confesses the Trinity and Christ's incarnation, and says Ethiopia kept the apostles' faith.",
    "limit": "A polemical church history from one side; it is not a fair account of those it names."
@@ -384,7 +403,7 @@
     "C11.S1",
     "C3.S1"
    ],
-   "establishes": "It foretells Zion's appearing at the end, Jews condemned as crucifiers to everlasting punishment, and baptized believers who have sinned judged by fire according to their sins.",
+   "establishes": "It foretells Zion's appearing at the end and Jews condemned as crucifiers to everlasting punishment. Baptized believers who sinned are judged by fire according to their sins, some only for an hour.",
    "limit": "Hostile teaching against Jews, voiced through a character; it shows this book's view, not the Jews' own."
   },
   {
@@ -403,7 +422,7 @@
    "questions": [
     "C11.S1"
    ],
-   "establishes": "It foretells that Justinus of Rome and Kaleb of Ethiopia will make war on the Jews, share the earth, settle the faith and decree that the Jews shall not live.",
+   "establishes": "It foretells that the kings of Rome and Ethiopia will make war on the Jews. Justinus and Kaleb are to divide the earth, establish the faith and decree that the Jews shall not live.",
    "limit": "Violent prophecy set in the book's own frame; do not read it as a record of events."
   },
   {
@@ -418,7 +437,7 @@
     "line": 15303,
     "words": "the throne of Mark the Evangelist, the teacher,"
    },
-   "speaker": "A quoted Arabic note, then Isaac the Ethiopian",
+   "speaker": "A quoted Arabic note, then Isaac, who asks for prayers",
    "questions": [
     "C16.S4"
    ],

@@ -360,11 +360,11 @@
   },
   {
    "id": "p7",
-   "label": "The feast of Christ's baptism, days after his birth",
+   "label": "The feast of Christ's baptism, soon after his birth is recalled",
    "ref": "early part",
    "lines": [
-    46255,
-    46296
+    46258,
+    46297
    ],
    "anchor": {
     "line": 46282,
@@ -374,8 +374,8 @@
    "questions": [
     "C7.S6"
    ],
-   "establishes": "On this feast the initiated and uninitiated gather, and the preacher speaks of Christ as born a few days ago and baptized by John today.",
-   "limit": "A passing remark in one sermon. It gives no calendar date; the editor's note, not the preacher, names the feast Epiphany."
+   "establishes": "On this feast the initiated and uninitiated gather, and the preacher says Christ was born, as it were, a few days ago and is baptized by John today.",
+   "limit": "One sermon's passing remark, which only hints that Christ's birth had lately been kept. It gives no calendar date; the editor's note, not the preacher, names the feast Epiphany."
   }
  ]
 }

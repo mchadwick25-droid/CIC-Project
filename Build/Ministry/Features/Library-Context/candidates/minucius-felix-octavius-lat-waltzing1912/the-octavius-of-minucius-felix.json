@@ -333,7 +333,7 @@
   {
    "id": "c15",
    "field": "date",
-   "statement": "Waltzing himself reads the Latin beside writers of the closing second century, an earlier setting than Harnack and Monceaux give it.",
+   "statement": "Waltzing says most of the manuscript's text can be understood once it is compared with writers of the closing second century. That remark is about its Latin; it bears on the date only indirectly.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -346,7 +346,7 @@
   {
    "id": "c16",
    "field": "dependency",
-   "statement": "Caecilius backs the incestuous-banquet story with a speech by a man of Cirta. Octavius replies that 'your Fronto' threw it out as an orator's abuse, not as a witness's testimony.",
+   "statement": "Caecilius backs the incestuous-banquet story with a speech by a man of Cirta. Octavius replies that 'your Fronto' did not testify to it as a witness, but flung it as an orator's insult.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -514,7 +514,7 @@
     "C14.S1",
     "C9.S2"
    ],
-   "establishes": "God foreknows and sets each person's fate by merit, yet the mind stays free; Christians called poor count it glory and scorn riches; hardship trains; even boys and women endure torture.",
+   "establishes": "God foreknows and sets each person's fate by merit, yet the mind stays free; most Christians are called poor, count it glory and scorn riches; hardship trains; even boys and women endure torture.",
    "limit": "Rhetorical praise from one speaker. It is no count of who the members were or of how many suffered. The editor's notes list many parallels in Seneca."
   },
   {

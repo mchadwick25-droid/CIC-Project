@@ -234,7 +234,7 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "This is Fremantle's English selection, with a preface dated 1892. He leaves out the exegetical letters and those to Augustine, and summarises the encyclicals and letters of Theophilus.",
+   "statement": "This is Fremantle's English selection, with a preface dated 1892. He says he did not translate the exegetical letters or those to Augustine. Short summaries stand in for letters to Augustine, such as Letter CXII.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -249,6 +249,10 @@
     {
      "line": 2035,
      "words": "omissions are (1) the exegetical letters"
+    },
+    {
+     "line": 22433,
+     "words": "On receiving Letter CIV."
     }
    ]
   },
@@ -294,7 +298,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "The editor says Jerome's works were on the whole well preserved, with few variations for so many manuscripts. The Letters were first printed at Rome in 1470.",
+   "statement": "The editor says Jerome's works were on the whole well preserved, with few variations for so many manuscripts. He says the first printed edition of the Letters appeared at Rome in 1470.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [

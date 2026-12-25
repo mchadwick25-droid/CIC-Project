@@ -123,7 +123,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "It is a teaching letter in ordered steps. It divides the law first by its three authors, then God's own part into three kinds, sums up, and turns again to Flora.",
+   "statement": "It is a teaching letter in ordered steps. It divides the law by its three authors, then God's own part into three kinds, sums up, asks who that God is, and turns again to Flora.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -134,6 +134,10 @@
     {
      "line": 34332,
      "words": "αὐτοῦ τοῦ ϑεοῦ νόμος, διαιρεῖται"
+    },
+    {
+     "line": 34630,
+     "words": "περιλείπεται δὲ ἡμῖν τίς ποτέ"
     },
     {
      "line": 34734,

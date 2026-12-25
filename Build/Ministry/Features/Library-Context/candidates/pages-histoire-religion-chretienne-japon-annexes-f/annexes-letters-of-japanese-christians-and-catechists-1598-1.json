@@ -272,9 +272,9 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "These letters come to us through missionaries' printed relations and Pages's own choice. They are a selected witness to steadfast Christians, not a cross-section of Japanese believers.",
+   "statement": "These letters come to us mostly through missionaries' relations, and through Pages's own choice. They are a selected witness to steadfast Christians, not a cross-section of Japanese believers.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 1595,

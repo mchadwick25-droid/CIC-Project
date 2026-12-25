@@ -187,7 +187,7 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "Delehaye (1921) reports that some critics saw this Passion as part of an artificial African genre modelled on Perpetua's. He admits literary influence but judges the account ancient and its visions not copied.",
+   "statement": "Delehaye (1921) reports that some critics saw this Passion as part of an artificial African genre shaped by Perpetua's. He allows some literary influence but judges the account ancient and its visions not copied.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -230,7 +230,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "Delehaye notes a late rock inscription near Cirta naming Marianus and James under 2 September. Read as marking their death there, it would contradict this account, which sets it near Lambaesis.",
+   "statement": "A late rock inscription near Cirta names Marianus and James under 2 September. Delehaye says it would contradict this account, which sets their death near Lambaesis, but he does not count it against the Passion.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -321,8 +321,7 @@
    },
    "speaker": "The companion, then Marianus telling his own dream",
    "questions": [
-    "C13.S7",
-    "C3.S6"
+    "C13.S7"
    ],
    "establishes": "A prisoner reports a dream of a high white tribunal where Cyprian sits beside the judge, then of a green, wooded place with a spring, where he drinks and gives thanks to God.",
    "limit": "One dream, reported by a companion; it shows hope among these prisoners, not a settled teaching about life after death."

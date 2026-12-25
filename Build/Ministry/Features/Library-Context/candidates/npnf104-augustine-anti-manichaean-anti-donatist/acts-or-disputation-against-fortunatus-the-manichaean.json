@@ -271,7 +271,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The volume's preface notes that Fortunatus wanted to discuss Manichaean conduct and that Augustine would not make good the charges, and urges caution over such charges elsewhere.",
+   "statement": "The volume's preface notes that Fortunatus wanted to discuss Manichaean conduct and Augustine would not make good the charges; its note is therefore cautious about Augustine's tract On the Morals of the Manichaeans.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -370,7 +370,7 @@
    ],
    "establishes": "The first man willed freely; after his sin his descendants fell into necessity. We still choose freely before a habit forms, Augustine says, but habit then binds us until God's grace sets us free.",
    "limit": "Augustine's argument in a debate in 392. It should not be read as the full form of anything he taught later.",
-   "read_with": "Augustine's later correction, Retractations on this work (claim c14)"
+   "read_with": "Augustine's later explanation, in the Retractations, of his words on sin and will in section 21 (claim c14)"
   },
   {
    "id": "p5",

@@ -248,7 +248,7 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "The attack on worshippers near the cemetery is hard to date. The editor places it in 357, following two early chronicles, though others put it in 356.",
+   "statement": "The editor is not consistent in dating the attack near the cemetery. His introduction, following two early chronicles, puts it in 357; his Prolegomena puts an Easter attack in 356 and another after Pentecost 357.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -259,6 +259,14 @@
     {
      "line": 34826,
      "words": "to place these in"
+    },
+    {
+     "line": 5989,
+     "words": "we hear of a violent dispersion of worshippers"
+    },
+    {
+     "line": 6126,
+     "words": "commandant Sebastian against a number of persons"
     }
    ]
   }

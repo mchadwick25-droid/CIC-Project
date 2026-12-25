@@ -1,0 +1,407 @@
+{
+ "schema_version": 1,
+ "work_key": "disselhoff-jubilate-denkschrift-kaiserswerth-deu-1/jubilate-denkschrift-zur-jubelfeier-der-erneuerung-des-apost",
+ "file": "disselhoff_jubilate-denkschrift-kaiserswerth-deu_1886.txt",
+ "title": "Jubilate! Jubilee memoir of the Kaiserswerth deaconess house (1886)",
+ "row_ids": [
+  "disselhoff_jubilate-denkschrift-kaiserswerth-deu_1886--jubilate-denkschrift-zur-jubelfeier-der-erneuerung-des"
+ ],
+ "work_lines": [
+  86,
+  40345
+ ],
+ "in_brief": "Julius Disselhoff's German jubilee book of 1886 for the Kaiserswerth deaconess house. It traces the office from the early church, names earlier advocates of its revival, retells the founding largely in Fliedner's words, and gives the house's principles and numbers. It is the house's own celebration.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Julius Disselhoff. A list of the governing board near the end gives Pastor Disselhoff as inspector and secretary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 206,
+     "words": "Julius Diſſelhoff."
+    },
+    {
+     "line": 40142,
+     "words": "Paſtor Diſſelhoff, Inſpektor und Sekretär."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Published in 1886 for the fiftieth year of the Kaiserswerth motherhouse; its figures on sisters run to the end of June 1886.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1886"
+    },
+    {
+     "line": 727,
+     "words": "Am 13. Oktober 1886 werden es fünfzig Jahre"
+    },
+    {
+     "line": 7433,
+     "words": "Ende Juni 1886 wurden rund 2600 Probeſchweſtern"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "It is a jubilee book for the renewal of the deaconess office and fifty years of the motherhouse, counted from 13 October 1836.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 727,
+     "words": "Am 13. Oktober 1886 werden es fünfzig Jahre"
+    },
+    {
+     "line": 7432,
+     "words": "Vom 13. Oktober 1836 bis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A commemorative history of the deaconess work and the house, with long first-person passages from Fliedner and tables of stations and numbers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2056,
+     "words": "„Die Beſchäftigung mit ihnen,“ erzählt Fliedner"
+    },
+    {
+     "line": 2815,
+     "words": "So weit Fliedner. Das Jubelfeſt, welches"
+    },
+    {
+     "line": 7430,
+     "words": "Den Schluß dieſer ſtatiſtiſchen Mitteilungen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "It speaks as the house itself, in the Protestant cause, and contrasts its deaconesses sharply with Roman Catholic sisters of mercy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3184,
+     "words": "Um uns an unſerem Jubelfeſt des echt evange—"
+    },
+    {
+     "line": 3203,
+     "words": "ebenſo durchſchlagend iſt auch der"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The book is in German, printed in a type the scan renders with long s.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 851,
+     "words": "Dieſem Worte folgend, blicken wir"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Published at Kaiserswerth by the deaconess house itself. The held scan is uncorrected, with junk at the start and rough headings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "Verlag der Diakoniſſen-Anſtalt."
+    },
+    {
+     "line": 8,
+     "words": "start of file has junk, text readable"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Fliedner, as quoted, points to Elizabeth Fry's prison visiting and to Mennonite deaconesses in Holland among the examples before him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2243,
+     "words": "nicht jetzt eine Eliſabeth Fry als ein herrliches Vor—"
+    },
+    {
+     "line": 1899,
+     "words": "holländiſchen Mennoniten) auch noch Diakoniſ—"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Much of the founding story reaches the reader as Fliedner's own words, quoted by Disselhoff; the narrator changes where the quotation ends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2056,
+     "words": "„Die Beſchäftigung mit ihnen,“ erzählt Fliedner"
+    },
+    {
+     "line": 2815,
+     "words": "So weit Fliedner. Das Jubelfeſt, welches"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "This is a jubilee memoir by the house's own officer. It does record that about half the probationers admitted proved unsuited, left, were dismissed or were called home.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7439,
+     "words": "Von dieſen war etwa"
+    },
+    {
+     "line": 7440,
+     "words": "die Hälfte aus äußeren oder inneren Gründen für"
+    },
+    {
+     "line": 40142,
+     "words": "Paſtor Diſſelhoff, Inſpektor und Sekretär."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "On early deaconesses Disselhoff says interpreters do not yet agree on some New Testament passages, and builds no conclusions on them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 905,
+     "words": "Aber weder auf dieſen Schluß, noch auf jene Stellen"
+    },
+    {
+     "line": 907,
+     "words": "die Ausleger noch nicht zu einer Übereinſtimmung"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Disselhoff says others called for deaconesses before Fliedner acted: Pastor Klönne in a work of 1820, and Count von der Recke, who published on them in 1835.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1465,
+     "words": "Über das Wiederaufleben"
+    },
+    {
+     "line": 1631,
+     "words": "Gleichzeitig mit Franz Klönne"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "For Fliedner's story Disselhoff's note points to the life by his son G. Fliedner (second edition, 1886). He says the letters to Klönne he prints came to him from Klönne's widow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39742,
+     "words": "Fliedners Leben, von deſſen Sohn"
+    },
+    {
+     "line": 39738,
+     "words": "Briefe an Klönne ſind durch"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title page and jubilee hymn (lines 204-295), opening pages (lines 697-850) and the jubilee statistics (lines 7420-7480) for a named readership"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The ancient deaconess office, as read in 1886",
+   "ref": "Section 1, early church",
+   "lines": [
+    855,
+    1086
+   ],
+   "anchor": {
+    "line": 915,
+    "words": "Für dieſe Thatſache beſitzen wir ein"
+   },
+   "speaker": "Disselhoff",
+   "questions": [
+    "C6.S6",
+    "C8.S2"
+   ],
+   "establishes": "He reads Phoebe, Pliny's two tortured women servants, the Apostolic Constitutions' ordination prayer and Chrysostom's deaconesses as one office that flourished and later faded.",
+   "limit": "A Protestant advocate's reading of antiquity; check the ancient texts themselves. Its dates are his."
+  },
+  {
+   "id": "p2",
+   "label": "The first refuge for released women prisoners",
+   "ref": "Section 2, the asylum at Kaiserswerth",
+   "lines": [
+    1938,
+    2092
+   ],
+   "anchor": {
+    "line": 2023,
+    "words": "kam am 17. Sept. 1833 der erſte Aſyls—"
+   },
+   "speaker": "Fliedner, quoted, with Disselhoff's linking sentences",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "A prisoners' society wanted a refuge for released women; Fliedner began one in a tiny garden house, where Minna arrived in September 1833.",
+   "limit": "The founder's own recollection, with his own view of the difficulties."
+  },
+  {
+   "id": "p3",
+   "label": "Why a deaconess house at Kaiserswerth",
+   "ref": "Section 2, Fliedner's account",
+   "lines": [
+    2201,
+    2330
+   ],
+   "anchor": {
+    "line": 2261,
+    "words": "Hatte die apoſtoliſche Kirche"
+   },
+   "speaker": "Fliedner, quoted",
+   "questions": [
+    "C10.S4",
+    "C6.S6"
+   ],
+   "establishes": "He tells how neglected sick people, women's wartime nursing, Elizabeth Fry and the early deaconesses moved him, and how other pastors declined, leaving the work to him.",
+   "limit": "His later account of his motives; a single founder's view. The scan jumbles the order of some lines."
+  },
+  {
+   "id": "p4",
+   "label": "Opening the hospital and the first deaconess",
+   "ref": "Section 2, Fliedner's account",
+   "lines": [
+    2336,
+    2815
+   ],
+   "anchor": {
+    "line": 2521,
+    "words": "Da ließ ſich endlich eine ältere, be—"
+   },
+   "speaker": "Fliedner, quoted",
+   "questions": [
+    "C10.S4",
+    "C6.S6"
+   ],
+   "establishes": "In 1836 a house is bought on borrowed money, townspeople and some Protestants object, the house opens on 13 October with no deaconess, and Gertrud Reichardt arrives on 20 October.",
+   "limit": "Fliedner's telling, told with providence in view; Disselhoff closes the quotation at its end. The scan jumbles the order of some lines."
+  },
+  {
+   "id": "p5",
+   "label": "Apostolic office, modern form",
+   "ref": "Section 3, principles",
+   "lines": [
+    2861,
+    3042
+   ],
+   "anchor": {
+    "line": 2910,
+    "words": "Der Kern des altchriſtlichen und"
+   },
+   "speaker": "Disselhoff, for the house",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "The house claims the apostolic deaconess office: love to the needy exercised as an ordered calling. The motherhouse is held necessary now, though not the only permissible form.",
+   "limit": "The house's own defence of its form against the objection that it differs from the early church."
+  },
+  {
+   "id": "p6",
+   "label": "No vows, no special holiness",
+   "ref": "Section 3, contrast with Catholic sisters",
+   "lines": [
+    3158,
+    3365
+   ],
+   "anchor": {
+    "line": 3302,
+    "words": "und auch für die Diakoniſſen Geſetz bleibt, daß in"
+   },
+   "speaker": "Disselhoff, for the house",
+   "questions": [
+    "C6.S6",
+    "C4.S1"
+   ],
+   "establishes": "Deaconesses promise to be faithful but take no vow; they may leave or marry; the office makes no one holier; only faith working through love counts; care reaches all confessions without seeking converts.",
+   "limit": "A polemical Protestant account of Catholic sisterhoods, though it quotes a Catholic church paper; read Catholic teaching from Catholic sources."
+  },
+  {
+   "id": "p7",
+   "label": "What became of fifty years of probationers",
+   "ref": "Section 4, statistics",
+   "lines": [
+    7430,
+    7478
+   ],
+   "anchor": {
+    "line": 7433,
+    "words": "Ende Juni 1886 wurden rund 2600 Probeſchweſtern"
+   },
+   "speaker": "Disselhoff",
+   "questions": [],
+   "establishes": "About 2600 probationers entered; about half proved unsuited, left, were dismissed or called home; 1171 were consecrated, and 540 of those then belonged.",
+   "limit": "The house's own count, to June 1886; 175 more were still in training."
+  },
+  {
+   "id": "p8",
+   "label": "Calls for deaconesses before Kaiserswerth",
+   "ref": "Section 1, Klönne and von der Recke",
+   "lines": [
+    1460,
+    1696
+   ],
+   "anchor": {
+    "line": 1482,
+    "words": "ſucht mit Ernſt und Eifer das Be"
+   },
+   "speaker": "Disselhoff, quoting letters to Klönne and the Prussian crown prince's letter to von der Recke",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Klönne, in print by 1820, urged reviving the biblical office and won friendly letters but little action. Von der Recke planned a foundation for 1835; the crown prince wanted church recognition first.",
+   "limit": "Disselhoff's selection, arranged to show that God used a poor pastor and not the powerful."
+  }
+ ]
+}

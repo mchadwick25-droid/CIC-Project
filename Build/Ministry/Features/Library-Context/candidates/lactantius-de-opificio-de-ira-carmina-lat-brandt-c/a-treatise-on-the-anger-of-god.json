@@ -10,7 +10,7 @@
   6768,
   10111
  ],
- "in_brief": "Lactantius argues to Donatus that God can rightly be angry, against people, some philosophers among them, who deny it. Without God's favour and anger, he holds, religion fails. He calls this anger a restraint of sins, not revenge. The date is disputed.",
+ "in_brief": "Lactantius argues to Donatus that God can rightly be angry, against people, some philosophers among them, who deny it. Take away God's favour or his anger, he holds, and religion fails. He calls this anger a restraint of sins, not revenge. The date is disputed.",
  "claims": [
   {
    "id": "c1",
@@ -263,7 +263,7 @@
   {
    "id": "c16",
    "field": "perspective",
-   "statement": "He argues that religion cannot stand if God shows neither favour nor anger, and defines anger as a movement of the mind rising to restrain sins, not a desire for revenge.",
+   "statement": "He argues that taking away God's favour, or his anger, or both, destroys religion. He defines just anger as a movement of the mind rising to restrain sins, not a desire for revenge.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

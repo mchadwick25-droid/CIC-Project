@@ -102,7 +102,7 @@
    "field": "perspective",
    "statement": "In Book X Augustine turns from what he was to what he now is. We conclude that the earlier books tell his past as he saw it when he wrote.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 14752,

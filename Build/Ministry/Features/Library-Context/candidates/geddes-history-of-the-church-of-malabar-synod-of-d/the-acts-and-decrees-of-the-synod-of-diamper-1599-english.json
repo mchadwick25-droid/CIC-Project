@@ -12,7 +12,7 @@
     8346,
     31071
   ],
-  "in_brief": "The record of the 1599 synod at which Archbishop Menezes of Goa bound the Christians of St. Thomas to Rome, in Geddes's 1694 English. It speaks for the reforming side. The community's earlier books and customs appear mostly in order to be condemned or corrected.",
+  "in_brief": "The record of the 1599 synod that Archbishop Menezes of Goa called among the Christians of St. Thomas, in Geddes's 1694 English. It speaks for Rome. The community's earlier books and customs appear mostly in order to be condemned or corrected.",
   "claims": [
     {
       "id": "c1",
@@ -68,7 +68,7 @@
     {
       "id": "c4",
       "field": "authorship",
-      "statement": "Geddes and Hough report that Menezes prepared the decrees beforehand, and that a small group of local priests and lay leaders went over them before the synod opened.",
+      "statement": "Geddes and Hough report that Menezes prepared the decrees beforehand. Eight priests, joined by four lay representatives for the decrees on conduct, went over them before the synod opened.",
       "basis": "other_source",
       "confidence": "Inferential-Thin",
       "anchors": [
@@ -91,7 +91,7 @@
     {
       "id": "c5",
       "field": "occasion",
-      "statement": "The summons says the Pope ordered Menezes, after Bishop Mar Abraham's death, to take charge of the diocese and let in no bishop from Babylon.",
+      "statement": "The summons says the Pope ordered Menezes, after Archbishop Mar Abraham's death, to take charge of the diocese and let in no bishop from Babylon.",
       "basis": "text",
       "confidence": "Documented",
       "anchors": [
@@ -142,13 +142,17 @@
     {
       "id": "c8",
       "field": "perspective",
-      "statement": "Geddes, an English churchman, published the decrees to show Protestants Roman methods, and argues that this church had rejected papal supremacy, transubstantiation and image worship.",
+      "statement": "Geddes, chancellor of the cathedral of Sarum, writes for Protestant readers. He argues from the synod that this church had rejected papal supremacy, transubstantiation and the adoration of images.",
       "basis": "editor",
       "confidence": "Documented",
       "anchors": [
         {
-          "line": 8363,
-          "words": "things that are fic for all Proteftants to know"
+          "line": 133,
+          "words": "By MICHAEL GEDDES, Chancellor"
+        },
+        {
+          "line": 8403,
+          "words": "will, by all Proteftants, and lovers of Truth"
         },
         {
           "line": 8385,
@@ -280,6 +284,30 @@
           "words": "Seven.} The DoSrine of"
         }
       ]
+    },
+    {
+      "id": "c16",
+      "field": "uncertainty",
+      "statement": "Hough, in 1839, says defenders of Rome disputed La Croze's abridgment of the acts, but holds the acts themselves authentic because Gouvea, close to Menezes, published them.",
+      "basis": "other_source",
+      "confidence": "Contested",
+      "anchors": [
+        {
+          "file": "hough_history-of-christianity-in-india-v2_1839.txt",
+          "line": 2701,
+          "words": "has given a fair and lucid abridgment"
+        },
+        {
+          "file": "hough_history-of-christianity-in-india-v2_1839.txt",
+          "line": 2711,
+          "words": "the authenticity of the acts of the synod"
+        },
+        {
+          "file": "hough_history-of-christianity-in-india-v2_1839.txt",
+          "line": 2753,
+          "words": "published by M. Gouvea, at the end of his History"
+        }
+      ]
     }
   ],
   "gaps": [],
@@ -299,7 +327,7 @@
       "speaker": "Aleixo de Menezes, Archbishop of Goa, in Geddes's English",
       "questions": [],
       "establishes": "The archbishop's own account: papal briefs, the death of Mar Abraham, resistance he met in the diocese, and the aims of the synod he summoned.",
-      "limit": "One side's account of a disputed takeover. Those who resisted are described only as in schism."
+      "limit": "One side's account of a disputed takeover. Those who resisted are described as in schism and stirred up by Satan."
     },
     {
       "id": "p2",
@@ -349,7 +377,7 @@
       "ref": "Action VII, decrees on married priests",
       "lines": [
         22636,
-        22935
+        23056
       ],
       "anchor": {
         "line": 22671,
@@ -359,8 +387,8 @@
       "questions": [
         "C6.S6"
       ],
-      "establishes": "The synod reports priests marrying after ordination, some more than once, forbids it, suspends married priests until they leave their wives, and cuts church income from wives who stay.",
-      "limit": "It is evidence of a custom and of Rome's ban on it. It does not show how many priests obeyed."
+      "establishes": "The synod reports priests marrying after ordination, some more than once. It forbids this, suspends married priests until they put away their wives, and cuts church income from wives who stay.",
+      "limit": "It is evidence of a custom and of the synod's ban on it. It does not show how many priests obeyed. The scan repeats some pages."
     },
     {
       "id": "p5",
@@ -368,7 +396,7 @@
       "ref": "Action V",
       "lines": [
         17030,
-        17300
+        17348
       ],
       "anchor": {
         "line": 17048,
@@ -376,19 +404,18 @@
       },
       "speaker": "The Synod of Diamper, in Geddes's English",
       "questions": [
-        "C7.S2",
-        "C7.S4"
+        "C7.S2"
       ],
-      "establishes": "The synod calls the Syrian Mass corrupted by bishops from Babylon and orders changes to its wording, including a phrase in the words over the cup.",
+      "establishes": "The synod says bishops from Babylon altered the Syrian Mass at will. It orders the mass books purged, and changes a phrase added to the words over the cup.",
       "limit": "A ruling by the reforming side. Geddes's long footnotes here argue against Rome and are not part of the decree."
     },
     {
       "id": "p6",
-      "label": "Caste, touching and purification",
+      "label": "Caste, touching, purification and a heathen feast",
       "ref": "Action IX, on the reformation of manners",
       "lines": [
         27644,
-        27885
+        27916
       ],
       "anchor": {
         "line": 27683,
@@ -398,8 +425,8 @@
       "questions": [
         "C11.S2"
       ],
-      "establishes": "Washings and rites called heathen are banned. Not touching lower castes is allowed where Nairs or their betters might learn of it, but punished elsewhere, as is purifying cisterns.",
-      "limit": "Rules for Christians living under Hindu rulers, as the synod judged their customs. The community's own reasons for them are not given."
+      "establishes": "Rites called heathen are banned. Not touching lower castes is allowed only where Nairs or their betters might learn of it. Washing after contact, purifying cisterns and joining the Ona feast are forbidden.",
+      "limit": "Rules for Christians living under rulers the synod calls infidel. The customs and the reasons for them are given as the synod reports them."
     },
     {
       "id": "p7",
@@ -407,7 +434,7 @@
       "ref": "Action IX, Decree VI and following",
       "lines": [
         28019,
-        28230
+        28222
       ],
       "anchor": {
         "line": 28022,
@@ -425,8 +452,8 @@
       "label": "Servants, children, courts, ordeals and daughters",
       "ref": "Action IX",
       "lines": [
-        28420,
-        29000
+        28418,
+        28974
       ],
       "anchor": {
         "line": 28420,
@@ -437,7 +464,7 @@
         "C8.S3",
         "C8.S7"
       ],
-      "establishes": "Masters must watch over slaves; selling children is forbidden; Hindu rulers' courts need the prelate's leave; ordeals are banned; daughters are to share inheritance equally with sons. Dress, drink and weights are also ruled.",
+      "establishes": "Masters must watch over slaves; selling children is forbidden; non-Christian rulers' courts need the prelate's leave; ordeals are banned; daughters are to share inheritance equally with sons. Dress, drink and weights are also ruled.",
       "limit": "Law as the synod laid it down in 1599. It allows slavery to continue and does not show what was enforced."
     }
   ]

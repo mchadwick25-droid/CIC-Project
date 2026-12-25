@@ -45,8 +45,8 @@
      "words": "археографическою экспедиціею"
     },
     {
-     "line": 122,
-     "words": "всѣмъ праюславныМъ крестьяномъ"
+     "line": 112,
+     "words": "Благословеніе великаго господина Іева"
     },
     {
      "line": 32958,
@@ -57,7 +57,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The documents seen run from March 1598 to January 1613, with a few added at the end from 1600 to 1605 and later. The title page's year range is garbled in the scan.",
+   "statement": "The dated headings run from March 1598 to January 1613, with a short supplement of papers from 1600 to after 1605. The title page's year range is garbled in the scan.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -76,13 +76,17 @@
     {
      "line": 46,
      "words": "і 398- І6І 5ф-"
+    },
+    {
+     "line": 38531,
+     "words": "225.— Послѣ 1603"
     }
    ]
   },
   {
    "id": "c4",
    "field": "edition",
-   "statement": "This is volume 2, printed in Saint Petersburg; a garbled title-page date is read as 1836. The body is arranged by reign, ending with the interregnum.",
+   "statement": "This is volume 2, printed in Saint Petersburg; the file header reads the garbled title-page date as 1836. The body is arranged by reign, ending with the interregnum, then a supplement.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -93,6 +97,10 @@
     {
      "line": 65,
      "words": "1 8 ^^ 6"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1836"
     },
     {
      "line": 101,
@@ -141,7 +149,7 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "Each document has its own addressee. Examples are a Kostroma monastery and its people, all the Russian people, and the Metropolitan and men of Kazan.",
+   "statement": "Each document has its own addressee. Examples are a Kostroma monastery with local clergy and people, Russians who had gone over to the pretender, and the Metropolitan and people of Kazan.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -150,8 +158,8 @@
      "words": "ріарха Московскаго и всеа Русіи, на Кострому"
     },
     {
-     "line": 28801,
-     "words": "Ермогена ко всему Русскому народу"
+     "line": 28847,
+     "words": "вы же, забывъ обѣщанія"
     },
     {
      "line": 33073,
@@ -264,6 +272,27 @@
      "words": "Сей прпгоеор'6 присоедпнеш т Стоглаву"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editors say their charter electing Tsar Boris (no. 7) differs in many significant ways from the text printed in 1788; that one, they say, is signed only by clergy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39219,
+     "words": "Къ № 7. Въ VII томѣ Древней Россійской"
+    },
+    {
+     "line": 39230,
+     "words": "подписана только духовенствомъ"
+    },
+    {
+     "line": 39233,
+     "words": "есть многія значительныя отмѣны"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -289,7 +318,7 @@
     "line": 309,
     "words": "рѣхъ, пѣли молебны по три дни"
    },
-   "speaker": "Patriarch Job of Moscow, writing to a Kostroma monastery and the people there",
+   "speaker": "Patriarch Job of Moscow, writing to a Kostroma monastery and the clergy and people there",
    "questions": [
     "C7.S3",
     "C9.S6"
@@ -314,7 +343,7 @@
     "C7.S5",
     "C9.S6"
    ],
-   "establishes": "In the Dormition cathedral the townspeople ask Job with tears for forgiveness; he absolves them of breaking their oaths, and warns them never to do it again.",
+   "establishes": "In the Dormition cathedral the townspeople tearfully ask Job's forgiveness for breaking their oaths to Boris and his son; he absolves them and warns them not to do it again.",
    "limit": "A government record of a public absolution arranged by Tsar Vasily; it shows how the ceremony was told, not what each person felt."
   },
   {
@@ -374,7 +403,7 @@
     "C9.S6"
    ],
    "establishes": "Kazan says it rejects Marina's son as tsar; Hermogenes's letter asks Nizhny to press the camps to reject him, stop robbery and drinking, and keep brotherhood.",
-   "limit": "Hermogenes's words come through a copy sent on by Kazan. It shows one instruction and Kazan's agreement, not wider obedience."
+   "limit": "Hermogenes's words come through copies passed from Nizhny to Kazan to Perm. The heading's 30 August is when Nizhny wrote to Kazan. It shows one instruction and Kazan's agreement, not wider obedience."
   },
   {
    "id": "p6",
@@ -382,7 +411,7 @@
    "ref": "No. 223, October 1604",
    "lines": [
     38002,
-    38270
+    38318
    ],
    "anchor": {
     "line": 38224,
@@ -394,8 +423,8 @@
     "C6.S8",
     "C10.S6"
    ],
-   "establishes": "After a complaint that hired priests brawl and serve early, Job orders elders to oversee clergy, processions and daily services, and caps the fee for hired liturgies.",
-   "limit": "A rule for Moscow clergy in 1604; the complaint is one official's. It shows what was ordered, not whether it was kept."
+   "establishes": "After a complaint that unattached priests brawl and priests serve too early, Job orders elders to oversee clergy, processions and daily services, and caps the fee for hired liturgies.",
+   "limit": "A rule for Moscow clergy in 1604; the complaint is one official's. It shows what was ordered, not whether it was kept. The scan prints the final column out of order."
   }
  ]
 }

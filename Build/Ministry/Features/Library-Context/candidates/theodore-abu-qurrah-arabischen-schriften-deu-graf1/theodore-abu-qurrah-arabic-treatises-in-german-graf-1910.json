@@ -1,0 +1,523 @@
+{
+ "schema_version": 1,
+ "work_key": "theodore-abu-qurrah-arabischen-schriften-deu-graf1/theodore-abu-qurrah-arabic-treatises-in-german-graf-1910",
+ "file": "theodore-abu-qurrah_arabischen-schriften-deu_graf1910.txt",
+ "title": "Theodore Abu Qurrah, Arabic treatises in German (Graf 1910)",
+ "row_ids": [
+  "theodore-abu-qurrah_arabischen-schriften-deu_graf1910--theodore-abu-qurrah-arabic-treatises-in-german-graf-1910"
+ ],
+ "work_lines": [
+  104,
+  16977
+ ],
+ "in_brief": "German translations of Arabic discourses and letters by Theodore Abu Qurrah, bishop of Harran, defending Christian and Chalcedonian teaching. Topics include scripture, the Trinity, salvation, free will and images. Graf's introduction gives his own view of the man and his writings.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume holds discourses (mimar) and two letters defending Christian and Chalcedonian teaching, on scripture, the Trinity, salvation, free will, Christ's natures and images, after Graf's long introduction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 216,
+     "words": "Leiden Christi und die"
+    },
+    {
+     "line": 228,
+     "words": "XI.  Mimar  (Brief)  über  die  Bilder"
+    },
+    {
+     "line": 12029,
+     "words": "Brief,  als  Antwort  auf  eine  Frage"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "All the headings carry Theodore's name, and most call him bishop of Harran. Graf argues one author wrote them all, from matching language, style and method and from references back to earlier pieces.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 667,
+     "words": "In  allen  arabischen,  mit  Ausnahme"
+    },
+    {
+     "line": 412,
+     "words": "denselben  Verfasser  haben"
+    },
+    {
+     "line": 415,
+     "words": "völligen Übereinstimmung"
+    },
+    {
+     "line": 418,
+     "words": "Rückverweise"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Graf puts Theodore's life at about 740 to 820 and part of his writing before 787, because even the defence of images never mentions the council of that year.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1157,
+     "words": "Seine  Lebenszeit  fällt"
+    },
+    {
+     "line": 478,
+     "words": "terminus  ante  quem"
+    },
+    {
+     "line": 483,
+     "words": "an  keiner  Stelle  erwähnt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Graf concludes Theodore was born at Edessa, came to the Mar Saba monastery near Jerusalem, became bishop of Harran, and around 813 worked to convert Armenians.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1148,
+     "words": "wurde  geboren"
+    },
+    {
+     "line": 1149,
+     "words": "Er  kam  in  das  Kloster  des  hl.  Sabas"
+    },
+    {
+     "line": 1153,
+     "words": "Seine  literarische  Tätigkeit  begann"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Graf finds close parallels with John of Damascus in subjects, opponents, arguments and Fathers cited, but says they show only general dependence, not that Theodore was his pupil.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 696,
+     "words": "die  Stoffe  und  die  Tendenz"
+    },
+    {
+     "line": 719,
+     "words": "ganz  allgemeine  Abhängigkeit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "A Jacobite contemporary, Abu Raita, wrote against Theodore, calling him wise and learned but also accusing him of deceit. Graf also identifies Theodore with a bishop whom the Syrian chronicler Michael describes with hostility.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 783,
+     "words": "Dieser  Zeitgenosse  ist  ein"
+    },
+    {
+     "line": 880,
+     "words": "redet  Abu  Räita  seinen  Gegner"
+    },
+    {
+     "line": 862,
+     "words": "seinerseits  Hinterlist"
+    },
+    {
+     "line": 987,
+     "words": "Angaben nur insoweit historischer Wert"
+    },
+    {
+     "line": 1058,
+     "words": "Die  Briefe  des  Abu  Räita"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Graf argues the Arabic texts are originals with strong Syriac colouring, not translations from Greek. The author says he also wrote three discourses in Syriac.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1259,
+     "words": "Original  und  nicht  als  Übersetzung"
+    },
+    {
+     "line": 1262,
+     "words": "Anlehnung  an  die  ursprüngliche"
+    },
+    {
+     "line": 10657,
+     "words": "die  wir  in  syrischer  Sprache"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Readers vary. One letter answers David, a Jacobite met in Jerusalem; the images piece answers a brother's report. A discourse seeks a path for both the learned and ordinary workers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12035,
+     "words": "0 unser Bruder"
+    },
+    {
+     "line": 14079,
+     "words": "Du  hast  mir,  o  unser  Bruder"
+    },
+    {
+     "line": 4977,
+     "words": "Straße,  welche  der  hoch  Gebildete"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The images piece was requested because opponents, especially people claiming a book revealed by God, mocked Christians as idolaters and many Christians gave up honouring images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14080,
+     "words": "viele  Christen  die  Verehrung"
+    },
+    {
+     "line": 14125,
+     "words": "namentlich diejenigen, welche vorgeben"
+    },
+    {
+     "line": 14130,
+     "words": "Du  hast  uns  ge"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The author writes as a defender of Chalcedon, treating Nestorians, Jacobites, Julianists, Maronites and others as heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4952,
+     "words": "Lehre  des  Chalcedonense"
+    },
+    {
+     "line": 4965,
+     "words": "alle  jene  Häre"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Graf says the author lives under Muslim rule and speaks guardedly of Muslim opponents, but attacks Jews harshly. He reads 'the strangers', called people of ruin and error, as Jews; Arendzen read them as Arabs.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 580,
+     "words": "mit  Invektiven  gegen  die  Juden"
+    },
+    {
+     "line": 594,
+     "words": "moslimischen  Gegner"
+    },
+    {
+     "line": 603,
+     "words": "unter  islamischer  Macht"
+    },
+    {
+     "line": 585,
+     "words": "und  nicht,  wie  Arendten"
+    },
+    {
+     "line": 14150,
+     "words": "Leute  des  Verderbens"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Graf says the defence of images survives in a British Museum manuscript of 877 from Mar Saba. Other discourses were printed from a later copy near Sidon going back to Mar Saba.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 369,
+     "words": "Verteidigungsschrift  zugunsten"
+    },
+    {
+     "line": 371,
+     "words": "Sabaskloster  bei  Jerusalem  stammt"
+    },
+    {
+     "line": 368,
+     "words": "auf  Grund  einer  im  Erlöser-"
+    },
+    {
+     "line": 377,
+     "words": "alte  Vorlage  im  Sabaskloster"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Graf's German translation of 1910. The section numbers are his; the images piece's chapters, he says, are the author's. Two texts already translated are redone to complete the set and correct faults.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4220,
+     "words": "Abschnitte  mit"
+    },
+    {
+     "line": 14091,
+     "words": "Die Einteilung in Kapitel"
+    },
+    {
+     "line": 118,
+     "words": "Wenn  zwei  bereits"
+    },
+    {
+     "line": 123,
+     "words": "ungenau  und  unzutreffend"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Disputations before a caliph or vizier circulated under Abu Qurra's name. Graf calls them falsely attributed; technical difficulties, he says, kept them out of this volume.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "die  fälschlich  unter"
+    },
+    {
+     "line": 137,
+     "words": "Technische  Schwierigkeiten"
+    },
+    {
+     "line": 3872,
+     "words": "ist  rundweg  zu  verneinen"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The file is uncorrected scan text. Footnotes, page heads and damaged words break into the translation, so quotations need checking against the page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Graf says the Arabic editor replaced the manuscript's word 'Maronites' with 'Monothelites' throughout, to spare Maronite feelings. Graf restores it, and takes the author as witness that Maronites were then counted heretics.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4988,
+     "words": "Das  in  der  Handschrift  sich  findende"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the individual pieces were written: Graf's biography section, lines 275-1158, and the openings of discourses I-V, lines 4191-8420"
+  },
+  {
+   "field": "date",
+   "looked_in": "dates for individual discourses apart from the 787 argument: Graf's introduction, lines 472-560, and 1143-1158"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who decides disputed meanings of scripture",
+   "ref": "Discourse I, sections 18-22",
+   "lines": [
+    5016,
+    5418
+   ],
+   "anchor": {
+    "line": 5279,
+    "words": "die  Christen  verschiedener  Meinung"
+   },
+   "speaker": "Theodore",
+   "questions": [
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "Scripture's sense divides Christians, so he argues from Moses' court of priests and the apostles' meeting in Acts that disputes go to a council, not individuals.",
+   "limit": "A Chalcedonian bishop's argument against rival churches. It gives his theory of authority, not how councils were in fact received."
+  },
+  {
+   "id": "p2",
+   "label": "Peter's office at Rome and the councils",
+   "ref": "Discourse I, sections 23-25",
+   "lines": [
+    5419,
+    5539
+   ],
+   "anchor": {
+    "line": 5443,
+    "words": "welche  in  Rom  ist"
+   },
+   "speaker": "Theodore",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Reads Christ's words to Peter as meant for those who hold his office at Rome and the apostles' offices, and says the councils against Arius and Macedonius met at the Roman bishop's command.",
+   "limit": "One eastern Arabic-writing author's claim; his account of who called those councils is part of his argument, not proof."
+  },
+  {
+   "id": "p3",
+   "label": "Why Christianity was not accepted for worldly reasons",
+   "ref": "Discourse II, sections 1-2",
+   "lines": [
+    6248,
+    6339
+   ],
+   "anchor": {
+    "line": 6255,
+    "words": "nicht  daraus  hervorgeht"
+   },
+   "speaker": "Theodore",
+   "questions": [],
+   "establishes": "Sets out four suspect motives (ease, status, partisanship, gullibility) and argues the gospel offers none, since it demands hardship and was accepted by nations from a hated people.",
+   "limit": "An apologetic argument. Its remark that Jews were hated is the author's own framing."
+  },
+  {
+   "id": "p4",
+   "label": "One God in three, shown by lamps, singers and gold",
+   "ref": "Discourse III, sections 13-16",
+   "lines": [
+    7198,
+    7355
+   ],
+   "anchor": {
+    "line": 7281,
+    "words": "drei  Lampen"
+   },
+   "speaker": "Theodore",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Explains why 'person' can be counted and 'God' not, with three lamps lighting one room, three men singing one poem and three pieces of one gold.",
+   "limit": "Analogies he offers within an argument; he says nothing created matches the unity of God."
+  },
+  {
+   "id": "p5",
+   "label": "Why only Christ's sufferings bring forgiveness",
+   "ref": "Discourse V, sections 4-6",
+   "lines": [
+    8474,
+    8746
+   ],
+   "anchor": {
+    "line": 8574,
+    "words": "Strafe  kam,  welche  ein  jeder"
+   },
+   "speaker": "Theodore, with a speech he gives to the Father",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "God cannot forgive without a just ground; the eternal Son took flesh and bore the punishment each deserved, so those who offer his sufferings are pardoned.",
+   "limit": "One author's theory of atonement, argued from law and prophets. The Father's speech is his own composition."
+  },
+  {
+   "id": "p6",
+   "label": "Human freedom against the claim of compulsion",
+   "ref": "Discourse IX, sections 3-6",
+   "lines": [
+    11271,
+    11415
+   ],
+   "anchor": {
+    "line": 11277,
+    "words": "Wenn  der  Mensch,"
+   },
+   "speaker": "Theodore, addressing an imagined opponent",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "If people were forced to do good or evil, God's commands and punishments would be unjust; courts and kings in every nation assume free will.",
+   "limit": "An argument against an opponent whose words the author states himself."
+  },
+  {
+   "id": "p7",
+   "label": "Christians abandoning images because of mockery",
+   "ref": "Images discourse, chapters I-II",
+   "lines": [
+    14062,
+    14266
+   ],
+   "anchor": {
+    "line": 14181,
+    "words": "Verehrung  der  Bilder"
+   },
+   "speaker": "Theodore",
+   "questions": [
+    "C2.S8",
+    "C7.S4",
+    "C11.S4"
+   ],
+   "establishes": "Reports that many gave up honouring images when accused of idolatry, and answers that the same critics also scorn the Trinity, incarnation, eucharist and baptism.",
+   "limit": "His side of a quarrel; the critics do not speak. Graf reads them as Muslims and Jews."
+  },
+  {
+   "id": "p8",
+   "label": "The king who put off his purple",
+   "ref": "Images discourse, chapter XXIV",
+   "lines": [
+    16799,
+    16964
+   ],
+   "anchor": {
+    "line": 16808,
+    "words": "Christus  eine  Wohltat"
+   },
+   "speaker": "Theodore, closing with a request for prayer",
+   "questions": [
+    "C7.S4",
+    "C2.S8"
+   ],
+   "establishes": "Images of the crucified Christ in churches are compared to friends honouring a humbled king; those who venerate them share his shame and reward.",
+   "limit": "A persuasive parable for one practice, urged on a reader; it shows the author's case, not how widely images were honoured."
+  }
+ ]
+}

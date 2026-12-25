@@ -212,13 +212,17 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Theodoret explains Eranistes as \"Beggar\", one fed by many people's charity. The editor thinks he rather meant a picker-up of scraps of heresy from different quarters.",
+   "statement": "Theodoret explains the name as \"Beggar\", one fed by many people's charity, and says such men patch doctrines together. The editor thinks this second idea, a picker-up of scraps of heresy, is the real sense.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 18617,
      "words": "man who is fed by the charity of many we commonly call"
+    },
+    {
+     "line": 18568,
+     "words": "for, after getting together from many unhappy"
     },
     {
      "line": 18522,

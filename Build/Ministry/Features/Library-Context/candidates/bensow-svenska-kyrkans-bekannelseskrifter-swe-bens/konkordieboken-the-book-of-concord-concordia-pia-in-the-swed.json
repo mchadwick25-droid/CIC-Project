@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Bensow's history names different hands: Melanchthon for the Augsburg Confession and Apology, Luther for the Schmalkald Articles and catechisms, and several theologians for the Formula of Concord.",
+   "statement": "Bensow's history names different hands: Melanchthon for the Augsburg Confession, Apology and treatise on the pope, Luther for the Schmalkald Articles and catechisms, and several theologians for the Formula of Concord.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -51,6 +51,10 @@
     {
      "line": 31473,
      "words": "kurfursten af Sachsen åt Luther att utarbeta"
+    },
+    {
+     "line": 31477,
+     "words": "Då Luther för tillfället var illa sjuk"
     },
     {
      "line": 31527,
@@ -103,7 +107,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The collection's own preface says strife and false teaching followed Luther's death, and that the signers wanted the disputed articles settled by God's word.",
+   "statement": "The collection's own preface says strife and false teaching followed Luther's death, and that theologians then set out to settle the disputed articles by God's word.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -114,6 +118,10 @@
     {
      "line": 233,
      "words": "död, samt huru under detta sorgliga tillstånd"
+    },
+    {
+     "line": 309,
+     "words": "därigenom att alla de omstridda artiklar"
     }
    ]
   },
@@ -264,7 +272,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The digital text runs page headers, footnote numbers and scanning errors into the body. Check a page image before quoting.",
+   "statement": "The digital text runs page headers, footnote numbers and scanning errors into the body, and prints some pages twice. Check a page image before quoting.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -277,8 +285,38 @@
      "words": "clen sålunda af Melanchton i"
     },
     {
-     "line": 31286,
-     "words": "lördagen clen 25 juni"
+     "line": 23555,
+     "words": "ELFTE ARTIKELN. Om Guds eviga förutvetande"
+    },
+    {
+     "line": 23598,
+     "words": "ELFTE ARTIKELN. Om Guds eviga förutvetande"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Bensow says the Formula of Concord differs from the other Lutheran confessions: it deals first with disagreements among Protestants, especially Lutherans, not with those between Rome and the Protestants.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31582,
+     "words": "Konkordieformeln skiljer sig från de öfriga lutherska"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Bensow says the article headings in the Augsburg Confession were added later; Melanchthon's own printing and the first editions of the Book of Concord lacked them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31351,
+     "words": "Såväl i Melanchtons ursprungliga tryck"
     }
    ]
   }
@@ -296,7 +334,7 @@
    "ref": "Augsburg Confession, arts. 4-6",
    "lines": [
     1048,
-    1094
+    1093
    ],
    "anchor": {
     "line": 1054,
@@ -325,9 +363,10 @@
    "questions": [
     "C7.S1",
     "C4.S5",
-    "C7.S2"
+    "C7.S2",
+    "C3.S7"
    ],
-   "establishes": "Baptism is called necessary for salvation and infants are to be baptised; Christ's body and blood are truly present in the Supper and given to those who eat.",
+   "establishes": "Baptism is called necessary for salvation and infants are to be baptised; the claim that children are saved without it is rejected. Christ's body and blood are truly present and given to those who eat.",
    "limit": "Very brief articles. Bensow's note 24 (line 31871) argues that the rejection of Anabaptists does not mean unbaptised children must be lost."
   },
   {
@@ -356,7 +395,7 @@
    "ref": "Apology, art. 9 (on Augsburg Confession art. 21)",
    "lines": [
     9888,
-    10265
+    10262
    ],
    "anchor": {
     "line": 9891,
@@ -367,7 +406,7 @@
     "C13.S5",
     "C7.S7"
    ],
-   "establishes": "Saints are to be honoured by thanks, strengthened faith and imitation, but not invoked: Scripture gives no command or promise, and their merits must not replace Christ.",
+   "establishes": "Saints are to be honoured by thanks, strengthened faith and imitation, but not invoked: Scripture gives no command or promise, and their merits must not replace Christ. Angels, it grants, pray for us.",
    "limit": "Controversial writing answering opponents, whose views and practices are described by their critic."
   },
   {
@@ -382,7 +421,7 @@
     "line": 14506,
     "words": "Vi vilja därför först ur evangelium visa, att den romerske biskopen"
    },
-   "speaker": "Theologians gathered at Schmalkalden, 1537",
+   "speaker": "A treatise issued in the name of the theologians at Schmalkalden, 1537; Bensow says Melanchthon wrote it",
    "questions": [
     "C6.S2",
     "C6.S1"
@@ -416,7 +455,7 @@
    "label": "God's foreknowledge and eternal election",
    "ref": "Formula of Concord, summary, art. 11",
    "lines": [
-    23560,
+    23598,
     23772
    ],
    "anchor": {
@@ -449,7 +488,7 @@
     "C6.S4"
    ],
    "establishes": "Old and New Testaments alone judge all teachers and teachings; creeds, Augsburg Confession, Apology, Schmalkald Articles and catechisms are accepted as summaries under Scripture.",
-   "limit": "A Lutheran statement of its own norm of teaching, 1580 collection; it does not argue the case against other views here."
+   "limit": "A Lutheran statement of its own norm of teaching, made while Lutherans disputed among themselves."
   }
  ]
 }

@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "regularis-concordia-de-consuetudine-monachorum-in/regularis-concordia-latin-with-old-english-gloss-logeman-ang",
+ "file": "regularis-concordia_de-consuetudine-monachorum-in-anglia-13-lat-ang_logeman1891.txt",
+ "title": "The Agreement of Rule for English monks and nuns (Regularis Concordia), Latin with Old English gloss",
+ "row_ids": [
+  "regularis-concordia_de-consuetudine-monachorum-in-anglia-13-lat-ang_logeman1891--regularis-concordia-latin-with-old-english-gloss-logeman"
+ ],
+ "work_lines": [
+  21579,
+  27320
+ ],
+ "in_brief": "A common custom for English monks and nuns, agreed after a Winchester council in King Edgar's reign. It is Latin with an Old English gloss. It sets out prayer, seasons, hospitality and care of the sick and dead. It shows what reformers required, not how far it was kept.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a rule of daily custom for the monks and nuns of the English nation: hours, seasons, care of guests and the poor, the sick and the dead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21583,
+     "words": "REGULARIS  CONCORDIE  ANGLICAE"
+    },
+    {
+     "line": 22224,
+     "words": "Qualiter   diurnis   siue   nocturnis    horis"
+    },
+    {
+     "line": 26170,
+     "words": "reus existat; QUOMODO CIRCA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The preface says King Edgar restored ruined religious houses, and that, to stop differing customs under one rule, a council at Winchester was called to agree common practice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21632,
+     "words": "sui    regiminis  locis       diruta"
+    },
+    {
+     "line": 21701,
+     "words": "le  conciliura  .  uuintonie  fieri"
+    },
+    {
+     "line": 21719,
+     "words": "unius  patrie       usus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "It was drawn up in King Edgar's reign, following a council at Winchester that the preface reports.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21589,
+     "words": "EADGAR  CHRISTI"
+    },
+    {
+     "line": 21701,
+     "words": "le  conciliura  .  uuintonie  fieri"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The preface speaks as \"we\" of an agreed body of customs and tells how Archbishop Dunstan added a provision to strengthen the council's decision.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21853,
+     "words": "afflatus    sp/ri/u  ad [  corroborandum"
+    },
+    {
+     "line": 21851,
+     "words": "egregius  liuius  patrie  archi episcopus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Stubbs, editing Dunstan in 1874, holds that it cannot be ascribed to Dunstan, though it might easily be taken for his, and conjecturally refers it to Abbot Aelfric.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "dunstan_memorials-of-saint-dunstan-rolls-series-63-lat_stubbs1874.txt",
+     "line": 7285,
+     "words": "to  Dunstan,  who  is  mentioned  in  it"
+    },
+    {
+     "file": "dunstan_memorials-of-saint-dunstan-rolls-series-63-lat_stubbs1874.txt",
+     "line": 7288,
+     "words": "mistake,  be  regarded  as  his  work"
+    },
+    {
+     "file": "dunstan_memorials-of-saint-dunstan-rolls-series-63-lat_stubbs1874.txt",
+     "line": 7293,
+     "words": "It  may  conjecturally"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "It takes the Rule of Saint Benedict as its norm and gathers good customs from monks of Fleury and Ghent; it also recalls Gregory's counsel to Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21683,
+     "words": "sancii  patris  benedicti"
+    },
+    {
+     "line": 21762,
+     "words": "accitis  florensis"
+    },
+    {
+     "line": 21769,
+     "words": "gent  nuneupatur  uocabulo"
+    },
+    {
+     "line": 21756,
+     "words": "Gregorii  documenta  quibus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The text is Latin, with an Old English translation written word by word between the lines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: deu, eng, lat, ang"
+    },
+    {
+     "line": 9,
+     "words": "with its Old English gloss"
+    },
+    {
+     "line": 21603,
+     "words": "quodam    assiduo       monente"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "W. S. Logeman printed it in the journal Anglia, volume 13 (1891), from the British Museum manuscript Cotton Tiberius A. III.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "from Cotton Tiberius A. III"
+    },
+    {
+     "line": 21580,
+     "words": "Cotton.  Tib.  A.  III."
+    },
+    {
+     "line": 224,
+     "words": "W.  S.  Logeman  in"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Logeman's glossary ends with a note that introduction and notes are to follow in the next volume of Anglia; they are not part of this text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27311,
+     "words": "Introduetion  and  notes  in  the  following  volume"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Stubbs says the work had been printed at least twice before 1874, and was translated into Anglo-Saxon before the Norman conquest.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "dunstan_memorials-of-saint-dunstan-rolls-series-63-lat_stubbs1874.txt",
+     "line": 7232,
+     "words": "which  has  been  at  least  twice  printed"
+    },
+    {
+     "file": "dunstan_memorials-of-saint-dunstan-rolls-series-63-lat_stubbs1874.txt",
+     "line": 7283,
+     "words": "translated  into  Anglo-Saxon  before"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "It is addressed to English monasteries of men and women, with rulings for abbots, abbesses, monks and nuns alike.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21583,
+     "words": "REGULARIS  CONCORDIE  ANGLICAE"
+    },
+    {
+     "line": 21685,
+     "words": "tarn  abbates  pe/-plurimi"
+    },
+    {
+     "line": 21971,
+     "words": "ut  abbatum  .  ac  abbatissarum  eleetio"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "It gives the reformers' and the king's view: it praises Edgar, keeps protection of houses to king and queen, and calls the removed clergy negligent.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21641,
+     "words": "neglegentium  clericorum  spurcitius"
+    },
+    {
+     "line": 22043,
+     "words": "tantummodo  ac  reg-ine  dominium"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "A customary states what should be done. It does not show how far any house kept it.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21938,
+     "words": "munis  monasterii  regula  uel    maiorum"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In the held scan the Old English gloss and Latin lines are interleaved, with footnotes and misread letters. Check any quotation against a page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21603,
+     "words": "quodam    assiduo       monente"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Stubbs, writing in 1874, says it was written very shortly after the monastic revival.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "dunstan_memorials-of-saint-dunstan-rolls-series-63-lat_stubbs1874.txt",
+     "line": 7280,
+     "words": "interesting  and  valuable  work,  written"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the text was written down and where this copy was made: the proem, lines 21579-22220, the header and the glossary's end"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "a named compiler within the work itself: the proem, lines 21579-22220, and the closing address, lines 26497-26586"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "King Edgar's reform and the council of Winchester",
+   "ref": "Proem, opening",
+   "lines": [
+    21579,
+    21825
+   ],
+   "anchor": {
+    "line": 21701,
+    "words": "le  conciliura  .  uuintonie  fieri"
+   },
+   "speaker": "The preface's collective voice",
+   "questions": [],
+   "establishes": "Edgar, taught by an abbot, restores monasteries, removes clergy judged negligent, sets up monks and nuns, and calls a council so that houses under one rule share one practice.",
+   "limit": "The reformers' own account of a royal reform. It does not give the removed clergy's side."
+  },
+  {
+   "id": "p2",
+   "label": "Elections, lay lords and nunneries",
+   "ref": "Proem, middle",
+   "lines": [
+    21849,
+    22066
+   ],
+   "anchor": {
+    "line": 21971,
+    "words": "ut  abbatum  .  ac  abbatissarum  eleetio"
+   },
+   "speaker": "The assembled leaders, with Dunstan's added ruling",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Men may not intrude into nuns' private places; abbots and abbesses are chosen with the king's consent; houses refuse secular lordship, accepting the king's and queen's protection.",
+   "limit": "Rules set out for English houses in one reign. They tie these communities closely to the crown."
+  },
+  {
+   "id": "p3",
+   "label": "Guarding boys in the monastery",
+   "ref": "Proem, near the end",
+   "lines": [
+    22095,
+    22135
+   ],
+   "anchor": {
+    "line": 22103,
+    "words": "adolescentes  uel  puerulos  non  bracliiis"
+   },
+   "speaker": "The assembled leaders",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Abbots and brothers must not embrace or kiss youths or boys, or take one aside alone; a third person must be present, and the guardian keeps constant watch.",
+   "limit": "A rule for monasteries. It shows what was required, not what happened."
+  },
+  {
+   "id": "p4",
+   "label": "Confession and daily communion",
+   "ref": "Sunday customs",
+   "lines": [
+    22860,
+    23040
+   ],
+   "anchor": {
+    "line": 22993,
+    "words": "non  annotinum  sed  cotidianum  deposci"
+   },
+   "speaker": "The customary, citing Augustine",
+   "questions": [
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "On Sundays brothers and boys confess to a spiritual father or his deputy; brothers not guilty of serious fault or weakness of the flesh should not refuse the Eucharist, which is commended daily.",
+   "limit": "Monastic practice as prescribed, not the practice of lay Christians. Read the Latin lines; the gloss lines are interleaved."
+  },
+  {
+   "id": "p5",
+   "label": "Washing the feet of the poor each day",
+   "ref": "Chapter X",
+   "lines": [
+    25968,
+    26105
+   ],
+   "anchor": {
+    "line": 25982,
+    "words": "in quibus Xpc adoret"
+   },
+   "speaker": "The customary",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Each house keeps a place to receive the poor, in whom Christ is adored; three of the poor kept there are chosen daily for the foot-washing, and the abbot performs it for arriving strangers.",
+   "limit": "The prescribed rite and hospitality of monasteries. It shows what was ordered, not how fully it was done."
+  },
+  {
+   "id": "p6",
+   "label": "Care of a sick brother and burial of the dead",
+   "ref": "Chapter XII",
+   "lines": [
+    26170,
+    26495
+   ],
+   "anchor": {
+    "line": 26197,
+    "words": "pt'rgrauari     ita    ut iam"
+   },
+   "speaker": "The customary",
+   "questions": [
+    "C12.S5",
+    "C7.S7"
+   ],
+   "establishes": "A very sick brother moves to the infirmary, is visited daily with communion and anointed on the first day; at death all gather; the body is washed, clothed, watched with psalms and buried.",
+   "limit": "Care and rites ordered for members of the house. It is not evidence for how lay people died or were buried."
+  },
+  {
+   "id": "p7",
+   "label": "No treasure for heads of houses",
+   "ref": "Closing address",
+   "lines": [
+    26497,
+    26586
+   ],
+   "anchor": {
+    "line": 26553,
+    "words": "per  mauus  pauperum  incelestes"
+   },
+   "speaker": "The customary, reporting the king's command",
+   "questions": [
+    "C10.S2",
+    "C10.S6"
+   ],
+   "establishes": "The king forbade abbots and abbesses to hoard money for death payments as lay magnates did; surplus goes through the poor, and a successor uses goods for the community and poor.",
+   "limit": "A royal prohibition as the text reports it. The Latin is printed with damage and editorial corrections."
+  }
+ ]
+}

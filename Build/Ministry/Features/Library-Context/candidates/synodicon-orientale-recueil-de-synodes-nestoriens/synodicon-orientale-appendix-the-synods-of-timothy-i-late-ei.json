@@ -1,0 +1,375 @@
+{
+ "schema_version": 1,
+ "work_key": "synodicon-orientale-recueil-de-synodes-nestoriens/synodicon-orientale-appendix-the-synods-of-timothy-i-late-ei",
+ "file": "synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+ "title": "The synod of Timothy I (790), appendix to the Synodicon Orientale",
+ "row_ids": [
+  "synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902--appendix-synods-of-timothy-i"
+ ],
+ "work_lines": [
+  39909,
+  40681
+ ],
+ "in_brief": "A letter with four canons from the patriarch Timothy I to the metropolitan and church of Elam, dated 790 by Chabot. It follows a quarrel over Timothy's election and gives his side. It is printed in Syriac with Chabot's French.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Appendix IV is one synod of the patriarch Timothy I: decisions, or some of them, sent as a letter with four canons to the metropolitan of Elam and his bishops.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39913,
+     "words": "a ajouté à la collection le texte d'un synode"
+    },
+    {
+     "line": 39915,
+     "words": "sous forme de Lettre"
+    },
+    {
+     "line": 40229,
+     "words": "NOUS ÉCRIVONS LE PREMIER"
+    },
+    {
+     "line": 40523,
+     "words": "Tout évêque, moine ou fidèle qui est accusé"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The letter speaks in the name of Timothy, catholicos and patriarch, with the bishops of the great patriarchal province and the priests and faithful of the 'catholic Cities'. Twelve signatures follow, the last an archdeacon's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40251,
+     "words": "les miséricordes de Dieu notre vivificateur"
+    },
+    {
+     "line": 40554,
+     "words": "par la grâce, catholicos, patriarche"
+    },
+    {
+     "line": 40600,
+     "words": "prétre et archidiacre du Catholicos"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to Ephrem, metropolitan of Beit Laphat, and to the bishops, priests and faithful of the province of Elam.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40306,
+     "words": "métropolitain de Beit Laphat"
+    },
+    {
+     "line": 40307,
+     "words": "prêtres et aux fidèles qui appartiennent"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Chabot's heading dates the synod to 790. He calls the Paris copyist's note giving 786 an error, doubtless caused by a faulty translation of Assemani's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39909,
+     "words": "SYNODE DE TIMOTHÉE"
+    },
+    {
+     "line": 39953,
+     "words": "bré en 786"
+    },
+    {
+     "line": 39958,
+     "words": "fautive d'Assemani"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The letter replies to one from Elam. It recalls that bishops who had not come to the patriarch's ordination left his communion for about two years, and seeks to prevent another schism.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40315,
+     "words": "que vous nous avez envoy"
+    },
+    {
+     "line": 40414,
+     "words": "vous vous êtes séparés vous-mêmes de"
+    },
+    {
+     "line": 40417,
+     "words": "quelque chose de semblable n'arrive"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Chabot says Timothy was enthroned in 780 after eight months of dispute, and that Ephrem, himself a candidate, rejected the ordination. He reports a rumour that Timothy won bishops by promises.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40259,
+     "words": "contestations"
+    },
+    {
+     "line": 40262,
+     "words": "dit-on, séduits par ses promesses"
+    },
+    {
+     "line": 40263,
+     "words": "qui était lui-même candi"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The letter gives the patriarch's side. It lays the break on the absent bishops' own negligence, though it also warns of schism from 'the haste of others'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40413,
+     "words": "qui, par négligence, n'étiez"
+    },
+    {
+     "line": 40414,
+     "words": "vous vous êtes séparés vous-mêmes de"
+    },
+    {
+     "line": 40418,
+     "words": "par la négligence des uns ou la précipitation des autres"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The synod is printed in Syriac and then in Chabot's French, which he calls as literal as possible. The Syriac scan has many misread letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1836,
+     "words": "traduction aussi Hittérale que possible du texte"
+    },
+    {
+     "line": 6,
+     "words": "the Syriac has many misread letters"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Chabot's 1902 text of this appendix rests on two copies: the Paris manuscript and the collection of Timothy's letters in Borgia manuscript K VI 3.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39916,
+     "words": "Ce document se retrouve dans"
+    },
+    {
+     "line": 39919,
+     "words": "Le texte que nous donnons ici est établi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The Paris copyist added this synod from other manuscripts. The Paris manuscript copy was finished in January 1895; Chabot thinks the copyist probably took the synod from Timothy's letter collection.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1583,
+     "words": "le copiste a ajouté"
+    },
+    {
+     "line": 1590,
+     "words": "Les premières nous apprennent que ce manuscrit a été achevé"
+    },
+    {
+     "line": 39918,
+     "words": "même probable que notre copiste"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Chabot reasons that the synodal collection was compiled between 775 and 790, since Timothy's important decisions of 790 are not in it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1669,
+     "words": "les décisions synodales fort importantes"
+    },
+    {
+     "line": 1671,
+     "words": "C'est donc entre l'an 775"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Chabot says Ebedjesus records two synods of Timothy, in Arab years beginning in 790 and 804, and that this letter perhaps gives only part of the first synod's decisions.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 40283,
+     "words": "D'après Ébedjésus"
+    },
+    {
+     "line": 40286,
+     "words": "en l'an 189"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The letter rests its rulings on earlier canons, above all Mar Aba's sixth letter, called Practica, and quotes a canon of his. Chabot prints only its opening here and points back to his page 554.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40398,
+     "words": "sur les canons et les dé"
+    },
+    {
+     "line": 40529,
+     "words": "insérées dans sa sixième lettre"
+    },
+    {
+     "line": 40560,
+     "words": "Suit le texte inséré plus haut"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The first canon as Ebedjesus quotes it adds Nisibis after Elam. Chabot says no manuscript has these words, and that Ebedjesus was claiming second place for his own see.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40491,
+     "words": "bedjésus ajoute ici ces mots"
+    },
+    {
+     "line": 40494,
+     "words": "pour son propre siège"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the synod met: Chabot's note and the letter, lines 39909-40681"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A patriarch answers Elam after a schism",
+   "ref": "The synodal letter, opening",
+   "lines": [
+    40229,
+    40423
+   ],
+   "anchor": {
+    "line": 40402,
+    "words": "Après que Mar Henanitô"
+   },
+   "speaker": "Timothy I, writing with bishops, priests and faithful",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He thanks Elam for its letter, praises its zeal for the canons, recounts the disputed ordination and two-year break, and states his aim of preventing schism.",
+   "limit": "The patriarch's account of a quarrel over his own election. Chabot's footnote says Ephrem of Elam, himself a candidate, contested its validity."
+  },
+  {
+   "id": "p2",
+   "label": "Who must be called before a new patriarch is chosen",
+   "ref": "Canon I",
+   "lines": [
+    40424,
+    40461
+   ],
+   "anchor": {
+    "line": 40424,
+    "words": "Quand le patriarche quitte"
+   },
+   "speaker": "Timothy I's synod",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Kashkar's bishop and provincial bishops come to the Cities and write to Elam and other metropolitans. None may elect before these arrive or consent; those who neglect to do so are cast out too.",
+   "limit": "A rule made after one contested election. It states what was required, not how later elections went."
+  },
+  {
+   "id": "p3",
+   "label": "No gifts for a patriarch's election, and who is unfit",
+   "ref": "Canons II and III",
+   "lines": [
+    40462,
+    40522
+   ],
+   "anchor": {
+    "line": 40462,
+    "words": "demander, con"
+   },
+   "speaker": "Timothy I's synod",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "Bishops may not ask sees, monasteries or gifts, nor city laity gifts, from the man to be set over them; the unworthy may not be elected.",
+   "limit": "Church law. Chabot thinks canon II answers the Elamites' charge that Timothy won by presents; that is the editor's view."
+  },
+  {
+   "id": "p4",
+   "label": "Heresy, further canons, and rebuilding churches",
+   "ref": "Canon IV and closing",
+   "lines": [
+    40523,
+    40553
+   ],
+   "anchor": {
+    "line": 40544,
+    "words": "reconstruction des églises"
+   },
+   "speaker": "Timothy I and his synod",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Anyone accused of Messalian or other heresy must renounce it in writing; Timothy explains he could not visit because of rebuilding churches, going six times before the king about it.",
+   "limit": "The letter calls him only 'the king'. Chabot's footnote quotes a report in Mari that Rashid had churches destroyed; that link is the editor's."
+  }
+ ]
+}

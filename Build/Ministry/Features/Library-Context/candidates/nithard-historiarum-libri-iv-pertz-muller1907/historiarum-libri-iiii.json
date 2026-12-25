@@ -10,7 +10,7 @@
   667,
   3534
  ],
- "in_brief": "Nithard, a grandson of Charlemagne, tells in Latin how the sons of Louis the Pious fought over the empire, up to 843. He served Charles and writes from inside that camp. The book holds the Strasbourg oaths and shows bishops judging the war's outcome.",
+ "in_brief": "Nithard, a grandson of Charlemagne, tells in Latin how the sons of Louis the Pious fought over the empire. He served Charles, wrote at his order and took part in the battle. The history records the Strasbourg oaths in Romance and German. One manuscript preserves it.",
  "claims": [
   {
    "id": "c1",
@@ -129,25 +129,25 @@
   },
   {
    "id": "c8",
-   "field": "relationship",
-   "statement": "He records that Bernard of Septimania, three leagues off, helped neither side in the battle, then sent his son William to Charles, to commend himself if granted certain honours.",
-   "basis": "text",
+   "field": "transmission",
+   "statement": "The editor notes blank lines in the manuscript where the kings' shares of Lothar's realm should stand. A sixteenth-century hand filled them with words taken from an account of the later treaty of Verdun.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 2302,
-     "words": "Nam Bernardus dux Septimaniae"
+     "line": 3027,
+     "words": "trium linearum"
     },
     {
-     "line": 2305,
-     "words": "filium suum Willelmum ad illum"
+     "line": 3028,
+     "words": "loeum quo de pacto Virdunensi agitur"
     }
    ]
   },
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "The editor reports that Nithard retired to Saint-Riquier, his father's monastery, ruled it briefly as lay abbot, and was soon killed fighting.",
+   "statement": "The editor reports that Nithard retired to Saint-Riquier, the monastery his father had restored, ruled it briefly as lay abbot, and was soon killed fighting.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -325,7 +325,7 @@
     "C9.S6"
    ],
    "establishes": "He says Lothar's party brought in Pope Gregory for his authority; Louis was captured, the pope went home regretting it, and Louis was later restored with bishops and clergy.",
-   "limit": "Told years later from the side opposed to Lothar; the editor says Nithard confuses the order of these risings."
+   "limit": "Told years later from the side opposed to Lothar. The editor says Nithard runs together what followed the risings of 830 and 833."
   },
   {
    "id": "p3",
@@ -344,7 +344,7 @@
     "C9.S4",
     "C7.S5"
    ],
-   "establishes": "After the victory the kings bury friend and foe, offer pardon, and the bishops judge it God's verdict, calling for private confession of wrong motives and a three-day fast.",
+   "establishes": "After the victory the kings bury friend and foe and offer pardon. The bishops call it God's verdict, hold those who took part blameless, but ask secret confession of wrong motives. A three-day fast follows.",
    "limit": "A participant on the winning side; he reports the bishops' judgment as the victors received it."
   },
   {
@@ -402,7 +402,7 @@
     "C9.S6"
    ],
    "establishes": "At Aachen the bishops judged Lothar's wrongs, declared that God had cast him out, asked the brothers to rule by God's will, and told them to.",
-   "limit": "The clergy of one side, reported by a man chosen among Charles's twelve dividers."
+   "limit": "The clergy of one side, reported by one of the men chosen to divide the kingdom. The editor thinks a scribe added the words calling Aachen the chief seat."
   },
   {
    "id": "p7",
@@ -418,7 +418,7 @@
    },
    "speaker": "Nithard",
    "questions": [],
-   "establishes": "He says Lothar offered Saxon freemen and serfs the law of their idol-worshipping forefathers, and let Northmen plunder Christians; Louis feared for the Christian religion.",
+   "establishes": "He says Lothar offered the Saxon free and servile classes the law of their idol-worshipping forefathers, and let Northmen plunder Christians; Louis feared for the Christian religion.",
    "limit": "A hostile account of Lothar; the rebels' own aims are not heard."
   },
   {
@@ -435,7 +435,7 @@
    },
    "speaker": "Nithard",
    "questions": [],
-   "establishes": "He says Charles married Ermentrude to win support through Adalhard, who had squandered public goods, and contrasts Charlemagne's peace with present greed, quarrels and bad weather.",
+   "establishes": "He says Charles married Ermentrude to win support through Adalhard, who had led Louis to give away public goods, and contrasts Charlemagne's peace with present greed, quarrels and bad weather.",
    "limit": "A disillusioned moral reading of 842-843, linking public wrongs with signs in nature."
   }
  ]

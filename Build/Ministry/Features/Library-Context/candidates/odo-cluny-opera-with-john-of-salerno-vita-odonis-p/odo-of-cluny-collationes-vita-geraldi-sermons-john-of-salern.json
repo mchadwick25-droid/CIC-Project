@@ -10,12 +10,12 @@
   2783,
   65925
  ],
- "in_brief": "Latin works of Odo, abbot of Cluny, with a Life by his disciple John, in Migne's 1853 printing. Odo explains why he wrote on Scripture, questions witnesses before praising the count Gerald, and preaches on a burned church. A later Life and doubtful items also appear.",
+ "in_brief": "Latin works of Odo, abbot of Cluny, with a Life by his disciple John, in Migne's 1853 printing. Odo writes for a bishop in troubled times, questions witnesses before praising the lay count Gerald, and preaches on a burned church. A later Life and items of doubtful authorship also appear.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "The range holds John's Life of Odo and a later Life by Nalgod, then Odo's abridgement of Gregory on Job, his Collationes, his Life of Gerald, sermons and music writings.",
+   "statement": "The range holds John's Life of Odo and a later Life by Nalgod, then Odo's abridgement of Gregory on Job, hymns, his Collationes, his Life of Gerald, sermons and music writings.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -32,12 +32,24 @@
      "words": "Cum juxta capacitatem parwitalis mez"
     },
     {
+     "line": 40107,
+     "words": "ODONIS HYMNI"
+    },
+    {
+     "line": 40384,
+     "words": "Collationum libri tres"
+    },
+    {
      "line": 49553,
      "words": "DE VITA SANCTI GERALDI"
     },
     {
      "line": 55732,
      "words": "IN CATHEDRA SANCT3 PETRI"
+    },
+    {
+     "line": 59140,
+     "words": "OPUSCULA DE MUSICA"
     }
    ]
   },
@@ -55,32 +67,52 @@
     {
      "line": 2800,
      "words": "Dominis et in Christo"
+    },
+    {
+     "line": 2959,
+     "words": "me miserum lerrenis irretitum nexibus"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "An editor places John's writing not long after Odo's death on 18 November 942.",
+   "statement": "Oudin's notice, reprinted in the volume, says John began writing the Life not long after Odo's death on 18 November 942.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 69515,
      "words": "anno 942, die 18 Novembris"
+    },
+    {
+     "line": 69516,
+     "words": "tempore hanec abbatis sni Vitam scribere"
     }
    ]
   },
   {
    "id": "c4",
    "field": "caution",
-   "statement": "Nalgod's Life, printed after John's, is headed as a work of the twelfth century. It is a later retelling, not a witness from Odo's time.",
+   "statement": "The second Life is no independent witness. Nalgod says he found John's account confused and recast it. Its heading puts him in the twelfth century; Oudin says about 1120.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 6669,
      "words": "Auctore NaLcono Cluniacensi monacho 8@culi xn"
+    },
+    {
+     "line": 6686,
+     "words": "Joannem qui de"
+    },
+    {
+     "line": 6689,
+     "words": "Tania exat verborum conſusio"
+    },
+    {
+     "line": 69518,
+     "words": "Odonis Vitam circa, annum 1120"
     }
    ]
   },
@@ -104,7 +136,7 @@
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "Odo says Turpio asked for extracts from the Fathers to console him in troubled times, and that the abbot gave him fifteen days to begin.",
+   "statement": "Odo says Turpio asked for extracts from the Fathers to console him in troubled times, and that the abbot gave him fifteen days to do it.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -155,9 +187,9 @@
   {
    "id": "c9",
    "field": "date",
-   "statement": "A later editor holds that the sermon on the burning of Saint Martin's church was preached after the fire of 903.",
+   "statement": "An editor's note argues that the sermon on the burning of Saint Martin's church was preached after the fire of 903, not the earlier or later fires.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 57271,
@@ -230,6 +262,48 @@
     {
      "line": 2791,
      "words": "Apud Mabill., Acta SS"
+    },
+    {
+     "line": 49560,
+     "words": "edente D. Marrier, pag. 63."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Odo's authorship of the music dialogue is doubted. The reprinted introduction reports manuscripts and scholars who give it to him, but suggests another Odo, a monk, wrote it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 59149,
+     "words": "Celebris est 81ub O.lonis nomine dialogus"
+    },
+    {
+     "line": 59291,
+     "words": "sic confundi duos auctores"
+    },
+    {
+     "line": 59326,
+     "words": "alterius Odonis librum De"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The title Collationes is not fixed. The editor's note says manuscripts disagree, and that one from Souvigny calls the same work Odo's Occupationes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40384,
+     "words": "Collationum libri tres. Non conveniunt ms."
+    },
+    {
+     "line": 40394,
+     "words": "Silviniacensi cenobio, qui luculenter ipsum"
     }
    ]
   }
@@ -270,7 +344,7 @@
    "ref": "John, Life of Odo, Book II, ch. 4",
    "lines": [
     4468,
-    4520
+    4540
    ],
    "anchor": {
     "line": 4475,
@@ -281,7 +355,7 @@
     "C10.S4",
     "C10.S2"
    ],
-   "establishes": "John says Odo always found something for the poor, repaid gifts from needy givers twofold, and answered John's worry about the house's poverty with a story.",
+   "establishes": "John says Odo always found something for the poor, paid needy givers double what their gift was worth, and answered John's worry about the house's poverty with a story.",
    "limit": "A follower's praise of his abbot. It shows one house's ideal of giving."
   },
   {
@@ -321,7 +395,7 @@
     "C10.S1"
    ],
    "establishes": "Odo says failing to defend the poor is grave sin, and harming them strikes God himself; he warns the rich with prophets and James.",
-   "limit": "Moral preaching to the powerful and the religious. It does not report how anyone behaved."
+   "limit": "Moral preaching about the powerful and rich, built from scripture. It does not report how any named person behaved."
   },
   {
    "id": "p5",
@@ -368,7 +442,7 @@
    "ref": "Odo, sermon on the burning of Saint Martin's church",
    "lines": [
     57179,
-    57760
+    57885
    ],
    "anchor": {
     "line": 57537,
@@ -379,7 +453,7 @@
     "C13.S5",
     "C14.S1"
    ],
-   "establishes": "Some said Martin could not save his church. Odo answers that the community's sins, lax ways and pride brought God's judgment.",
+   "establishes": "Some said Martin could not save his church. Odo answers that the community's sins, lax ways and pride brought God's judgment, and that Abel, Job and John also suffered.",
    "limit": "A preacher's reading of one disaster. The complaints are reported in order to be answered."
   }
  ]

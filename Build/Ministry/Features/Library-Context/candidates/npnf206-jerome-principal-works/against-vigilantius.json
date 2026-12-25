@@ -10,7 +10,7 @@
   39844,
   40425
  ],
- "in_brief": "Jerome's sharp reply to Vigilantius, dated 406 by its introduction and 409 by another note in the edition. Vigilantius objected to honouring relics, night vigils, sending alms to Jerusalem and high praise of virginity. The work is heavy with insult, and Vigilantius is heard only through Jerome.",
+ "in_brief": "Jerome's sharp reply to Vigilantius, dated 406 by the edition's table of works and 409 by another note in the edition. Vigilantius objected to honouring relics, night vigils, sending alms to Jerusalem and high praise of virginity. The work is heavy with insult, and Vigilantius is heard only through Jerome.",
  "claims": [
   {
    "id": "c1",
@@ -28,13 +28,13 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition's introduction and table of works date it to 406, but its introduction to Against Jovinianus gives 409 as the date of this work.",
+   "statement": "The edition's table of works dates it to 406, the year its introduction says Jerome received Vigilantius's book. The introduction to Against Jovinianus gives 409.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 39873,
-     "words": "The work of Vigilantius which drew from Jerome"
+     "line": 39891,
+     "words": "in detail if the work of Vigilantius were sent to him. In 406 he"
     },
     {
      "line": 1865,

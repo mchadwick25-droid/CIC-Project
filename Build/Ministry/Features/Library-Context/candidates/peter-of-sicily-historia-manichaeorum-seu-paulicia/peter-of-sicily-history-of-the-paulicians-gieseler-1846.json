@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "occasion",
-   "statement": "Peter says the emperor sent him to Tephrike to exchange captives early in Basil's reign, and that he often talked with the Paulicians there.",
+   "statement": "Peter says the emperor sent him to Tephrike to exchange captives early in Basil's reign, that he stayed nine months, and that he often talked with the Paulicians there.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -44,6 +44,10 @@
     {
      "line": 794,
      "words": "Imperata nobis erat captivorum permutatio"
+    },
+    {
+     "line": 3829,
+     "words": "novem menses commoratus"
     }
    ]
   },
@@ -226,6 +230,19 @@
      "words": "Manem et asseclas ejus"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "In closing he says he set the account down at the command of the emperors, whom he calls holy and orthodox.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3832,
+     "words": "divino mandato ipsorum sanctorum et orthodoxorum magnorum Imperato"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -266,7 +283,6 @@
    },
    "speaker": "Peter of Sicily",
    "questions": [
-    "C6.S5",
     "C11.S7"
    ],
    "establishes": "Peter tells simple believers to avoid disputing with them, and says they affirm orthodox words while meaning something else.",
@@ -290,8 +306,8 @@
     "C7.S2",
     "C5.S1a"
    ],
-   "establishes": "Lists two gods, rejection of Mary's honour, of the eucharist, of the cross, of the Old Testament, and of presbyters, with books accepted.",
-   "limit": "A hostile summary, not a Paulician statement; Gieseler's margin notes and damaged print need care."
+   "establishes": "Lists two gods, contempt for Mary, a symbolic reading of the supper, insult to the cross, rejection of the Old Testament and Peter's letters, and rejection of presbyters. It also names the books they accept.",
+   "limit": "A hostile summary, not a Paulician statement. A note by a later hand in the manuscript, printed below the text, gives a different list of their books."
   },
   {
    "id": "p4",
@@ -315,7 +331,7 @@
    "label": "Symeon, the stoning of Constantine and later burnings",
    "ref": "on Symeon-Titus",
    "lines": [
-    2578,
+    2538,
     2772
    ],
    "anchor": {
@@ -327,7 +343,7 @@
     "C9.S5",
     "C6.S5"
    ],
-   "establishes": "An imperial official had Constantine stoned; Symeon later led the sect; an emperor had those who persisted burned.",
+   "establishes": "Symeon, the official sent to have Constantine stoned, later took over the sect himself. An emperor then had those who persisted burned.",
    "limit": "Peter approves the punishments; the telling is his, from the side of the state."
   },
   {
@@ -374,7 +390,7 @@
    "ref": "after Sergius's death",
    "lines": [
     3624,
-    3832
+    3856
    ],
    "anchor": {
     "line": 3686,

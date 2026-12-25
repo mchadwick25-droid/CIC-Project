@@ -270,14 +270,14 @@
   {
    "id": "c15",
    "field": "date",
-   "statement": "Krusch holds that Gregory finished the second book of Martin's miracles before 581 and the third by 587, and that death stopped him finishing the fourth.",
+   "statement": "Krusch puts the finishing of the second book of Martin's miracles in 581, not earlier, and the third in 587 or before. He holds that death stopped Gregory finishing the fourth.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt",
-     "line": 35366,
-     "words": "581. liber secundus"
+     "line": 35345,
+     "words": "a. 581, lihro altero confecto"
     },
     {
      "file": "gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt",
@@ -456,7 +456,7 @@
    "questions": [
     "C8.S4"
    ],
-   "establishes": "A wife whose husband beat her and kept concubines left with his goods and married another man. A synod ordered fourfold repayment and declared her later children illegitimate, but let her enjoy her father's property.",
+   "establishes": "A wife whose husband beat her and kept concubines took his goods and married another. A synod ordered fourfold repayment, declared her later children illegitimate, but let her enjoy her father's property if she paid.",
    "limit": "One case and one synod, where leading men sat with the bishops. Gregory tells the husband's crimes at length but reports the ruling briefly. Tetradia was represented by a man named Agyn."
   },
   {

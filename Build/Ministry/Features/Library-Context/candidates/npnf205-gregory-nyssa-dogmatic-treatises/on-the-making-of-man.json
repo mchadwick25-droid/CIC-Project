@@ -185,7 +185,7 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "Chapter numbers differ between copies. From chapter 15 on, the notes give another number, one higher, and other titles from an Oxford manuscript of the Latin version.",
+   "statement": "Chapter numbers differ between copies. From chapter 15 on, the notes give another number, one higher. They also give other chapter titles from a Bodleian manuscript of the Latin version.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -294,7 +294,7 @@
    "ref": "On the Making of Man, chs. 26-27",
    "lines": [
     36969,
-    37107
+    37120
    ],
    "anchor": {
     "line": 37010,
@@ -305,7 +305,7 @@
     "C3.S6"
    ],
    "establishes": "Answers those who point to bodies burnt or eaten: nothing leaves the world God holds, and the soul knows its own elements by the form stamped on them, as by a seal.",
-   "limit": "An argument that resurrection is possible and likely, built on comparisons such as herds, seals, quicksilver and seeds. It rests on his view of the body's elements."
+   "limit": "An argument that resurrection is possible and not beyond probability, built on comparisons such as herds, seals, quicksilver and seeds. It rests on his view of the body's elements."
   }
  ]
 }

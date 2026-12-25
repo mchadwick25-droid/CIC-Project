@@ -284,7 +284,7 @@
   {
    "id": "c14",
    "field": "perspective",
-   "statement": "In the reply she tells of a love of learning from early childhood. She argues that private study, writing and teaching are open to suitable women, though public lecturing and preaching are not.",
+   "statement": "She tells of a love of learning from early childhood. She backs Dr Arce's ruling that women may not lecture or preach publicly, but that private study, writing and teaching are open to gifted women.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -295,16 +295,24 @@
     {
      "line": 7521,
      "words": "te en  las  Cathedras,jy  predicar  en  los  Pulpitos"
+    },
+    {
+     "line": 7547,
+     "words": "y efto  es  can  juftó,  que  no  íoló  á las  mugeresf"
     }
    ]
   },
   {
    "id": "c15",
    "field": "occasion",
-   "statement": "The heading over the profession of faith says she wrote it in her own blood when giving up human learning to follow the path of perfection. That is the volume's wording, not hers.",
+   "statement": "The volume's contents list says she wrote and signed the profession of faith in her blood. Its heading says she made it when giving up human studies to follow the path of perfection.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 14680,
+     "words": "Proteflacion  de  la  Fe,  que  dexb  ejcriía  ,y  firmada"
+    },
     {
      "line": 10616,
      "words": "al  tiempo  de  abandonar  los  Efludios  hu"

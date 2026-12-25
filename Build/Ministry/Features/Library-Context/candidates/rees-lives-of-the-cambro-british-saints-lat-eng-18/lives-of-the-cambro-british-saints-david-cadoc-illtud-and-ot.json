@@ -75,17 +75,17 @@
   {
    "id": "c4",
    "field": "authorship",
-   "statement": "A closing verse in the Life of Cadoc asks pardon for one named Lifris, who wrote a Life with faults. With Ricemarchus, this points to more than one writer behind the volume.",
+   "statement": "A closing Latin verse asks Christ to pardon the writer of Cadoc's Life, \"named Lifris\". Rees's English has him write \"a Life with faults\"; the Latin can be read as pardon for his faults.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 16815,
-     "words": "To him, who wrote a Life with faults, named Lifris."
+     "line": 4235,
+     "words": "Det veniam Christus, terrarum conditor orbis"
     },
     {
-     "line": 19891,
-     "words": "with respect to myself, who am named Bicemarchus"
+     "line": 16815,
+     "words": "To him, who wrote a Life with faults, named Lifris."
     }
    ]
   },
@@ -271,6 +271,23 @@
      "words": "Themalice of enemies"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "The editor links the Lives to descendants of the Norman invaders, who wished to draw the British and Roman churches closer and win over the Welsh by writing favourably of their saints.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 324,
+     "words": "the descendants of the Norman invaders were desirous to"
+    },
+    {
+     "line": 326,
+     "words": "the British and Roman Churches, and to conciliate the Welsh"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -378,8 +395,8 @@
     "C10.S6",
     "C4.S7"
    ],
-   "establishes": "One man gives land and yearly ale to God and Cadoc on account of killing his cousin; a king gives fields for his soul and his sister's.",
-   "limit": "Grant memoranda kept within a saint's Life, serving the house that received them. Their dates and genuineness are not settled here."
+   "establishes": "One man gives land, with yearly ale, to God and Cadoc on account of killing his cousin; a king gives parts of fields for his soul and his sister's.",
+   "limit": "Grant records inside a saint's Life, serving the house that received them. A footnote says another book has the same man giving the first land to Berthgwyn for the same reason."
   },
   {
    "id": "p6",

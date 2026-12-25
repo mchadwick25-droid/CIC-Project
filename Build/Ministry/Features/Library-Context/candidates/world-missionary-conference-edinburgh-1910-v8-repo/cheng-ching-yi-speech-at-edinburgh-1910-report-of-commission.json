@@ -1,0 +1,284 @@
+{
+ "schema_version": 1,
+ "work_key": "world-missionary-conference-edinburgh-1910-v8-repo/cheng-ching-yi-speech-at-edinburgh-1910-report-of-commission",
+ "file": "world-missionary-conference_edinburgh-1910-v8-report-of-commission-8_1910.txt",
+ "title": "Cheng Ching-yi's speech on church unity at Edinburgh, 1910",
+ "row_ids": [
+  "world-missionary-conference_edinburgh-1910-v8-report-of-commission-8_1910--cheng-ching-yi-speech-at-edinburgh-1910-report-of-commission"
+ ],
+ "work_lines": [
+  10565,
+  10664
+ ],
+ "in_brief": "A short speech to the World Missionary Conference on 21 June 1910. Speaking for the Chinese Church, Cheng hopes to see a united Christian Church without denominational distinctions, and asks that Chinese leaders be consulted. The printed text is shortened, and speakers could not revise it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The report gives the speech to Mr. Chang Ching-Yi of the London Missionary Society, China. Another volume spells him Cheng Ching-Yi and lists him among that society's official delegates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10565,
+     "words": "Mr.  Chang  Ching-Yi  (London  Missionary  Society,  China)"
+    },
+    {
+     "file": "world-missionary-conference_edinburgh-1910-v9-history-and-records_1910.txt",
+     "line": 2399,
+     "words": "22.    LONDON   MISSIONARY  SOCIETY."
+    },
+    {
+     "file": "world-missionary-conference_edinburgh-1910-v9-history-and-records_1910.txt",
+     "line": 2414,
+     "words": "Mr.  Cheng  Ching-Yi."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The discussion in which the speech stands took place on Tuesday, 21 June 1910.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10076,
+     "words": "At  the  Meeting  of  the  Conference,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Cheng spoke in the conference's discussion of its eighth Commission's report, on co-operation and the promotion of unity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10092,
+     "words": "PRESENTATION  AND  DISCUSSION  OF"
+    },
+    {
+     "line": 10097,
+     "words": "I  rise  to  present  the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A speech in a timed debate. The conference history says speakers other than those presenting a report were held to seven minutes.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "world-missionary-conference_edinburgh-1910-v9-history-and-records_1910.txt",
+     "line": 1160,
+     "words": "hour  to  the  Chairman  or  other  representatives"
+    },
+    {
+     "file": "world-missionary-conference_edinburgh-1910-v9-history-and-records_1910.txt",
+     "line": 1162,
+     "words": "all  other  speakers  to  seven  minutes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The editors say speeches were abbreviated for space, some were not well reported so that sentences were left out, and speakers could not revise them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10081,
+     "words": "Considerations  of  space  have  made  it  necessary"
+    },
+    {
+     "line": 10085,
+     "words": "some  instances  the  speeches  have  not  been  well  reported"
+    },
+    {
+     "line": 10088,
+     "words": "has  not  been  found  possible  to  send  the  report"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Cheng says he speaks as a representative of the Chinese Church, entirely from the Chinese standpoint, and allows that not all may agree.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10573,
+     "words": "representative  of  the  Chinese  Church  I  speak  entirely"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "He addresses the conference, speaking of \"our Western friends\" and warning listeners that without the Chinese standpoint the Chinese will stay a mystery to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10592,
+     "words": "This  may  seem  somewhat  peculiar  to"
+    },
+    {
+     "line": 10618,
+     "words": "will  be  due  to  our  Western  friends"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The report prints the speech in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10565,
+     "words": "I \ncount  as  one  of  the  most  gracious  blessings"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is the 1910 report of Commission VIII, published for the World Missionary Conference, with the discussion printed as a supplement. The held text is a scan reading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28,
+     "words": "With  Supplement :  Presentation"
+    },
+    {
+     "line": 33,
+     "words": "PUBLISHED    FOR    THE    WORLD    MISSIONARY   CONFERENCE"
+    },
+    {
+     "line": 6,
+     "words": "full text from the item's own djvu.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Cheng asked that the coming Continuation Committee consult Chinese leaders. The conference history lists Mr. Cheng Ching-Yi, from China, among the members recommended for that committee and adopted.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10649,
+     "words": "that  this  Conference  will  recommend  that  the  Continuation"
+    },
+    {
+     "file": "world-missionary-conference_edinburgh-1910-v9-history-and-records_1910.txt",
+     "line": 6411,
+     "words": "recommend  that  the  following  be  the  members"
+    },
+    {
+     "file": "world-missionary-conference_edinburgh-1910-v9-history-and-records_1910.txt",
+     "line": 6497,
+     "words": "Mr.  Cheng  Ching-Yi."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "A 1914 article by a self-described Roman Catholic quotes the speech from Gairdner's account of the conference, welcomes the longing, and judges union unlikely in the near future.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "international-review-of-missions_v3_1914.txt",
+     "line": 31940,
+     "words": "At the Edinburgh Conference a Chinese delegate"
+    },
+    {
+     "file": "international-review-of-missions_v3_1914.txt",
+     "line": 31960,
+     "words": "passionately expressed by"
+    },
+    {
+     "file": "international-review-of-missions_v3_1914.txt",
+     "line": 31962,
+     "words": "regard the prospect of a union of the Christian Churches"
+    },
+    {
+     "file": "international-review-of-missions_v3_1914.txt",
+     "line": 32065,
+     "words": "I should like to say that we Roman"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Read the claims about what Chinese Christians think as one delegate's account of \"the mind of the Chinese Church\", given in brief to a largely foreign missionary gathering.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10575,
+     "words": "but  I \nfeel  it  my  duty  to  present  before  you  the  mind"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "uncertainty",
+   "looked_in": "whether the printed words match what was spoken, beyond the editors' note: lines 10070-10090 and the speech, lines 10565-10664"
+  },
+  {
+   "field": "language",
+   "looked_in": "the language in which the speech was delivered: the speech, lines 10565-10664, and the editors' note, lines 10081-10090"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The hope for a church without denominational distinctions",
+   "ref": "Discussion, pp. 195-196",
+   "lines": [
+    10565,
+    10595
+   ],
+   "anchor": {
+    "line": 10590,
+    "words": "they  will  not  be  disappointed.  Speaking  plainly  we  hope  to  see,"
+   },
+   "speaker": "Mr. Cheng, London Missionary Society, China",
+   "questions": [],
+   "establishes": "Cheng welcomes a spirit of unity in China, reports that churches have joined in work, notably in four provinces, and says they hope to see soon a united church without denominations.",
+   "limit": "One delegate speaking for the Chinese Church, as shortened by the editors. It reports a hope, not an existing union."
+  },
+  {
+   "id": "p2",
+   "label": "Seven questions about a united church in China",
+   "ref": "Discussion, pp. 196-197",
+   "lines": [
+    10597,
+    10664
+   ],
+   "anchor": {
+    "line": 10609,
+    "words": "Speaking  generally,  denominationalism  has  never  interested  the"
+   },
+   "speaker": "Mr. Cheng, London Missionary Society, China",
+   "questions": [],
+   "establishes": "He argues union is needed, possible, desirable and timely, admits he does not know if it would last, and asks that Chinese pastors and leaders be consulted.",
+   "limit": "His own answers, given briefly. Statements about \"the Chinese mind\" are his judgement, not a survey."
+  }
+ ]
+}

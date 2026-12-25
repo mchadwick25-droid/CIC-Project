@@ -202,7 +202,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The introduction fills out Luther's view from his later writings against rebaptism, his Large Catechism and a sermon; those quotations are not part of this treatise.",
+   "statement": "The introduction fills out Luther's view from other writings of his: the treatise on rebaptism, the Large Catechism and a sermon. Those quotations are not part of this treatise.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -213,6 +213,10 @@
     {
      "line": 2163,
      "words": "Thus the Large Catechism declares"
+    },
+    {
+     "line": 2167,
+     "words": "explicit is a sermon on the Third Sunday after Epiphany"
     }
    ]
   },
@@ -278,7 +282,7 @@
   {
    "id": "c16",
    "field": "uncertainty",
-   "statement": "The introduction's dates for related works need checking: it dates the treatise on rebaptism 1538 in one place, and places the same controversy in 1528 in another.",
+   "statement": "The introduction's dates for related works need checking: it dates the treatise on rebaptism 1538, yet later quotes it as Luther's fuller answer to an Anabaptist reaction of 1528.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [

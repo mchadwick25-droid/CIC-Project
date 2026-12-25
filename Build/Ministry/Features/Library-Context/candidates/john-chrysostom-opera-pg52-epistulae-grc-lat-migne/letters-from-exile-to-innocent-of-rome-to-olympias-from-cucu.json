@@ -1,0 +1,490 @@
+{
+ "schema_version": 1,
+ "work_key": "john-chrysostom-opera-pg52-epistulae-grc-lat-migne/letters-from-exile-to-innocent-of-rome-to-olympias-from-cucu",
+ "file": "john-chrysostom_opera-pg52-epistulae-grc-lat_migne1862.txt",
+ "title": "John Chrysostom's sermons of 399-404 and letters from exile (Greek, Migne volume 52)",
+ "row_ids": [
+  "john-chrysostom_opera-pg52-epistulae-grc-lat_migne1862--letters-from-exile-and-homilies-of-399-404-greek-pg-52",
+  "john-chrysostom_opera-pg52-epistulae-grc-lat_migne1862--letters-from-exile-and-homilies-of-399-404-greek-pg-52-2"
+ ],
+ "work_lines": [
+  249,
+  64685
+ ],
+ "in_brief": "Greek sermons and letters of John Chrysostom, bishop of Constantinople, from before and during his exile. He tells Innocent of Rome how he was deposed, consoles Olympias and reports hardships. The volume also prints letters by others and pieces whose authorship is doubted, and this scan needs checking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter to Innocent and the first letter to Olympias open with John's own name, John writing to Innocent as bishop of Rome and to Olympias as a deaconess.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17844,
+     "words": "ἐπισκόπῳ Ἱνγοκεντίῳ ᾿Ιωάνγης"
+    },
+    {
+     "line": 20079,
+     "words": "διακόνῳ Ὀϊυμπιάδι, ἸΙωάργης ἐπίσκοπος"
+    },
+    {
+     "line": 18791,
+     "words": "ἘΠΙΣΚΟΠΩ -ῬΩΜΗΣ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Not every letter is John's. The volume prints letters of Innocent, and some headed as the presbyter Constantius's. The note on those, badly scanned, appears to reject Fronto Ducaeus's view that their style is John's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18933,
+     "words": "ΤῸ ΑΓΑΠΗΤΩ ΑΔΕΛΦΩ ἸΩΏΑΝΝῊ ἹΝΝΟΚΕΝΤΙΟΣ"
+    },
+    {
+     "line": 47239,
+     "words": "ΚΩΝΣΤΑΝΤΙΟΥ ΠΡΕΣΒΥΤΈΡΟΥ ΠΡΟΣ ΤῊΝ ΜΗΤΕΡΑ"
+    },
+    {
+     "line": 47236,
+     "words": "ἃ ΟΠ γυβοβίοπιὶ ἀϊοοπαάϊ σοπεγο"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Some later pieces in the volume are questioned. Damaged running heads appear to read 'Spuria', and an editorial note there raises suspicion of false authorship. Check each piece before quoting it as John's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 52711,
+     "words": "ΦΡΌΒΙΑ. [110] ΜΟΝΙΤΌΜ."
+    },
+    {
+     "line": 52730,
+     "words": "βιυκρίοϊοης νοθείας"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The Latin note before the sermon preached before exile judges its two halves separately and appears to reject the second, which begins at section 4. The scan is damaged, so check the page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4955,
+     "words": "ΜΟΝΙΤΌΜ ΙΝ ΒΕΟΕΝΤΕΜ ΟΕΠΒΥΒΟΘΤΟΜΙ ΟΒΑΤΙΟΝΕΜ"
+    },
+    {
+     "line": 4973,
+     "words": "Ῥοϑίογίογιῃ Υ6ΓῸ ρδγίθῃ"
+    },
+    {
+     "line": 5508,
+     "words": "δρῶ τοῖς ἐμαυτοῦ δόγμασί τινας"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The English translator puts the first letter to Innocent soon after Easter 404, shortly before John left for final exile. Socrates' history, in the held translation, dates that departure to the same year.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+     "line": 21758,
+     "words": "The first letter of St. Chrysostom seems to have"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 18501,
+     "words": "20th of June, under the sixth consulate of Honorius"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 18502,
+     "words": "conjunction with Aristænetus. 404 a.d."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "In a second letter to Innocent, John says this is the third year he has spent in exile, amid hunger, plague, war, sieges and Isaurian swords.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18879,
+     "words": "τρίτον ἕτος τοῦτο"
+    },
+    {
+     "line": 18881,
+     "words": "θανάτῳ χαθημερινῷ, μαχαέραις"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "place",
+   "statement": "A letter to Olympias says John has at last reached Cucusus and is writing from there, after battling fevers for some thirty days or more on the road.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28445,
+     "words": "Μόλις ποτὲ ἀνεπνεύσαμεν εἰς τὴν Κουχουσὸν"
+    },
+    {
+     "line": 28451,
+     "words": "χοντᾶ γὰρ σχεδὸν ἣ χαὶ πλείους ἡμέρας πυρετοῖς"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The first letter to Innocent was sent with bishops and deacons to report the lawless acts in Constantinople and to ask Rome to act to stop them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17861,
+     "words": "εὐλαθεστάτους ἐπισκόπους Δημήτριον"
+    },
+    {
+     "line": 18434,
+     "words": "ἐπιστεῖλαι παραχλήθητε"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The editor's note from Palladius's copy says the letter to Innocent was also sent to Venerius, bishop of Milan, and Chromatius, bishop of Aquileia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18788,
+     "words": "Μεδιολάνον, χαὶ Χρωμάτιον ἐπίσχοπον"
+    },
+    {
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt",
+     "line": 2408,
+     "words": "to Venerius, Bishop of Milan, and to Chromatius"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "The volume holds sermons and letters of John as archbishop of Constantinople. His many correspondents include Olympias, a group of Gothic monks and the presbyter Acacius.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 255,
+     "words": "ἈΡΧΙΕΠΙΣΚΟΠΟΥ ΚΩΝΣΤΑΝΤΙΝΟΥΠΟΛΕΩΣ"
+    },
+    {
+     "line": 5048,
+     "words": "ΟΜΙΛΙΑ ΠΡῸ ΤῊΣ ΕΞΟΡΙΑΣ."
+    },
+    {
+     "line": 44987,
+     "words": "Τοῖς μονάζουσι Γότθοις"
+    },
+    {
+     "line": 45333,
+     "words": "Ἁχακχίῳ πρεσδυτέρῳ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "In the letter to Innocent John writes as the deposed party: he protests that he was judged in his absence, without seeing charges or accusers, and asks for a fair court.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18446,
+     "words": "ὑπομνημάτων ἡμῖν οὐ δοθέντων"
+    },
+    {
+     "line": 18435,
+     "words": "παρανόμως γεγενημένα ἀπόντων ἡμῶν"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "John's text here is in Greek. The parallel Latin column, prefaces and running heads are garbled in this scan, and the Greek itself needs checking against the page image before quotation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Greek column recovered: 1.97 million Greek characters"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is volume 52 of Migne's Patrologia Graeca, printed in Paris after the Maurist edition of Montfaucon; the archive catalogue dates it 1862.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "after the Maurist edition of Bernard de Montfaucon"
+    },
+    {
+     "line": 4,
+     "words": "1862 (archive.org catalogue date"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The Nicene and Post-Nicene Fathers volume of John's works holds English translations of some letters to Olympias, of the correspondence with Innocent, and of the sermon on Eutropius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+     "line": 20253,
+     "words": "Chrysostom to Olympias"
+    },
+    {
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+     "line": 21818,
+     "words": "Innocent, Bishop of Rome"
+    },
+    {
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+     "line": 17589,
+     "words": "On Eutropius, the eunuch, Patrician and Consul"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "One letter, headed to Diogenes, concerns mission in Phoenicia: it praises his generosity to those instructing pagans and building churches there, and his sending a man to encourage them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32272,
+     "words": "Διογένει. Τὸ γνήσιόν σου τῆς ἀγάπης"
+    },
+    {
+     "line": 32323,
+     "words": "τῆς εἰς τὴν Φοινίχην"
+    },
+    {
+     "line": 32326,
+     "words": "περὶ τοὺς ἕν Φοινίχῃ χαττηχοῦντας τοὺς Ἕλληνας"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The English translator thinks Innocent's letters were probably written in Latin and later put into Greek, and calls the Greek version clumsy and obscure in several passages.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf109_chrysostom-priesthood-ascetic-homilies-statutes.xml",
+     "line": 21811,
+     "words": "The letters of Innocent were probably written in"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "letter to Innocent, lines 17800-19050; letters to Olympias and from exile sampled, lines 20079-32340; sermons sampled, lines 645-760 and 5048-5220"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Condemned in his absence and put on a ship at night",
+   "ref": "Letter to Innocent, on the hearing and first expulsion",
+   "lines": [
+    18186,
+    18257
+   ],
+   "anchor": {
+    "line": 18238,
+    "words": "ἐσμεν χαὶ ἐχατὸν χαὶ χιλίων ἐπισχόπων παρόντων"
+   },
+   "speaker": "John, in his letter to Innocent of Rome",
+   "questions": [
+    "C6.S3",
+    "C6.S8"
+   ],
+   "establishes": "John says he refused Theophilus as an open enemy, offered to answer before a hundred or a thousand bishops, was judged in his absence and was shipped from the city.",
+   "limit": "John's own account of his case, written to win support; it is not a neutral record of the hearing or of Theophilus's reasons."
+  },
+  {
+   "id": "p2",
+   "label": "Soldiers break in at Easter eve baptisms",
+   "ref": "Letter to Innocent, on the great Sabbath",
+   "lines": [
+    18320,
+    18399
+   ],
+   "anchor": {
+    "line": 18337,
+    "words": "αὐτῷ τῷ μεγάλῳ σαδθάτῳ, πρὸς ἑσπέραν"
+   },
+   "speaker": "John, in his letter to Innocent of Rome",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C7.S6",
+    "C9.S5"
+   ],
+   "establishes": "John says soldiers drove clergy out on Easter eve, women undressed for baptism fled, Christ's \"most holy blood\" was spilled on soldiers' clothes, forty and more bishops were expelled, and people kept the feast outdoors.",
+   "limit": "One side's account of a violent night. John says it was done against the emperor's will and blames bishops. Baptism, eucharist and Easter appear only in passing, not explained."
+  },
+  {
+   "id": "p3",
+   "label": "John asks Rome to declare the proceedings void",
+   "ref": "Letter to Innocent, closing appeal",
+   "lines": [
+    18412,
+    18451
+   ],
+   "anchor": {
+    "line": 18426,
+    "words": "Εἰ γὰρ τοῦτο χρατήσειε τὸ ἔθος"
+   },
+   "speaker": "John, in his letter to Innocent of Rome",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "John warns that if bishops may invade distant sees all order is lost, and asks Innocent to write that acts done in his absence have no force.",
+   "limit": "An appeal from an injured party, who also offers to stand trial. The editor's note says copies went to Milan and Aquileia, so it does not by itself show Rome's sole authority."
+  },
+  {
+   "id": "p4",
+   "label": "Innocent answers John's church: follow Nicaea, wait for a synod",
+   "ref": "Innocent to the clergy and people of Constantinople",
+   "lines": [
+    18958,
+    19048
+   ],
+   "anchor": {
+    "line": 19009,
+    "words": "οἵτινες ἐν Νιχαίᾳ εἰσὶν ὡρισμένοι"
+   },
+   "speaker": "Innocent, bishop of Rome",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Innocent writes that John was removed unheard, that no one may be ordained in a living bishop's place, that only Nicaea's canons bind, and that a synod is needed.",
+   "limit": "One bishop of Rome's letter in this dispute, printed among John's in a Greek version. It urges patience and a council; it does not show what followed."
+  },
+  {
+   "id": "p5",
+   "label": "To Olympias: only sin is to be feared",
+   "ref": "Letter 1 to Olympias",
+   "lines": [
+    20079,
+    20181
+   ],
+   "anchor": {
+    "line": 20121,
+    "words": "Ἕν γὰρ μόνον ἐστὶν, Ὀλυμπιὰς, φοθερὸν"
+   },
+   "speaker": "John, writing to Olympias",
+   "questions": [
+    "C14.S1",
+    "C14.S2"
+   ],
+   "establishes": "John tells a despondent Olympias that only sin is fearful and that exile and slander pass. If she has prayed and nothing changed, he says, God often waits until troubles peak.",
+   "limit": "Pastoral consolation to one woman in a particular crisis. It is John's counsel, not a general account of how Christians then bore suffering."
+  },
+  {
+   "id": "p6",
+   "label": "Fever at Caesarea and an attack by monks",
+   "ref": "Letter 14 to Olympias",
+   "lines": [
+    28895,
+    29002
+   ],
+   "anchor": {
+    "line": 28959,
+    "words": "ἀθρόον ὑπὸ τὴν ἕω δροῦγγος"
+   },
+   "speaker": "John, writing to Olympias",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "John says he reached Caesarea gravely ill and was well cared for, until monks threatened to burn the house where he stayed. The presbyters, he reports, said this was done by bishop Pharetrius's will.",
+   "limit": "John's version, sent with a request for secrecy just before these lines. Further on he says he only suspects Pharetrius's motive. Pharetrius's side is not given here."
+  },
+  {
+   "id": "p7",
+   "label": "Before exile: the church stands on the rock",
+   "ref": "Homily before exile, opening",
+   "lines": [
+    5048,
+    5230
+   ],
+   "anchor": {
+    "line": 5051,
+    "words": "Πολλὰ τὰ χύματα χαὶ χαλεπὸν τὸ χλυδώνιον"
+   },
+   "speaker": "John (in the sermon attributed to him), to his congregation",
+   "questions": [
+    "C14.S1",
+    "C6.S2"
+   ],
+   "establishes": "The preacher says waves cannot break the rock or sink Jesus' ship, names death, exile and confiscation as no cause for fear, and calls his hearers his fathers.",
+   "limit": "The editor's doubt appears to concern a later part of this sermon, not these lines. The rock verse is applied here to the church's endurance under attack."
+  },
+  {
+   "id": "p8",
+   "label": "Vanity of vanities: the fallen Eutropius",
+   "ref": "Homily on Eutropius, opening",
+   "lines": [
+    645,
+    726
+   ],
+   "anchor": {
+    "line": 658,
+    "words": "Λεὶ μὲν, μάλιστα δὲ νῦν εὔχαιρον εἰπεῖν"
+   },
+   "speaker": "John, preaching about Eutropius and speaking to him",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "John points to a fallen consul to show how rank and flatterers vanish, calls wealth a runaway, an ungrateful servant and a murderer, and says the church Eutropius opposed has now received him.",
+   "limit": "A sermon on one man's fall, in vivid rhetoric; its words on wealth come from that occasion, not a full teaching on property."
+  }
+ ]
+}

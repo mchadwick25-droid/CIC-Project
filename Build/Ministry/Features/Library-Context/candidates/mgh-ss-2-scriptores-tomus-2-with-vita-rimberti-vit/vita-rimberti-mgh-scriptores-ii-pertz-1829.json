@@ -76,7 +76,7 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "The author speaks to readers and offers Rimbert's virtues for their profit and imitation. He prints a letter to nuns so that it may edify other consecrated virgins.",
+   "statement": "The author speaks to readers and offers Rimbert's virtues for their profit and imitation. He includes a letter to nuns so that it may edify other consecrated virgins.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -147,6 +147,18 @@
     {
      "line": 64098,
      "words": "de transitu domni"
+    },
+    {
+     "line": 64245,
+     "words": "iuxta beatum Hieronimum"
+    },
+    {
+     "line": 64225,
+     "words": "omnia gesta eius dictaque"
+    },
+    {
+     "line": 64275,
+     "words": "iuxla admonitioncm beati Gregorii"
     }
    ]
   },
@@ -183,7 +195,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "Pertz built his text mostly on the codex of Vicelin, using earlier printed editions, among them Philippus Caesar's of 1642 and the Bollandists'.",
+   "statement": "Pertz mostly followed the codex of Vicelin and also used earlier printed editions. Waitz warned in 1884 that this sole surviving codex is not reliable enough to make the text certain.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -194,6 +206,11 @@
     {
      "line": 63718,
      "words": "Editio Philippi Caesaris"
+    },
+    {
+     "line": 4438,
+     "words": "iam non satis de genuina",
+     "file": "rimbert_vita-anskarii-accedit-vita-rimberti-lat_waitz1884.txt"
     }
    ]
   },
@@ -226,6 +243,50 @@
      "words": "Editionis nostrae subsidia fuerunt"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Chapter 1 lists northern peoples, Iceland and Greenland among them, for Hamburg's mission. Pertz defends the list from charters. Waitz in 1884 holds it was added later, and calls those charters spurious.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 63772,
+     "words": "Gronlandan, Islandan, Scridivindan"
+    },
+    {
+     "line": 63798,
+     "words": "sititiis habet Henscb"
+    },
+    {
+     "line": 4444,
+     "words": "post interpolata esse, nunc satis constat",
+     "file": "rimbert_vita-anskarii-accedit-vita-rimberti-lat_waitz1884.txt"
+    },
+    {
+     "line": 4481,
+     "words": "ad ea tutanda",
+     "file": "rimbert_vita-anskarii-accedit-vita-rimberti-lat_waitz1884.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Chapter 11 says King Louis gave Rimbert his see with the pastoral staff. The earlier editor Henschen thought these words a later insertion; Pertz rejects that as having no probable ground.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 64182,
+     "words": "cum pontificalis baculi iuxta morem commendatione"
+    },
+    {
+     "line": 63736,
+     "words": "sed refutando Henschenio inservire possunt"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -247,13 +308,13 @@
     "line": 64037,
     "words": "presbiter Arnulfus iam diu defunctus"
    },
-   "speaker": "The anonymous author, reporting visions told of Rimbert and a paralysed woman",
+   "speaker": "The anonymous author, reporting a vision to Rimbert and another to a paralysed woman",
    "questions": [
     "C3.S5",
     "C13.S7",
     "C7.S5"
    ],
-   "establishes": "A dead priest asks Rimbert to fast forty days on bread and water for him; afterwards a sick woman sees him, saying this opened the way to God.",
+   "establishes": "A dead priest asks Rimbert to fast forty days on bread, salt and water for him; afterwards a sick woman sees him, saying this opened the way to God.",
    "limit": "A vision story told to honour Rimbert. It shows that the author expected a living person's penance to help the dead, not how widely this was held."
   },
   {
@@ -270,11 +331,10 @@
    },
    "speaker": "The anonymous author, with words of Anskar and Rimbert",
    "questions": [
-    "C6.S1",
-    "C6.S7"
+    "C6.S1"
    ],
    "establishes": "Anskar names Rimbert privately; clergy and people elect him; King Louis gives him office with the pastoral staff; the archbishop of Mainz and two suffragans consecrate him.",
-   "limit": "One see in a special case, with no suffragan bishops of its own. It is the admiring author's account."
+   "limit": "One see in a special case, with no suffragan bishops of its own. It is the admiring author's account, and one early editor doubted the words about the king's staff."
   },
   {
    "id": "p3",
@@ -317,7 +377,7 @@
   },
   {
    "id": "p5",
-   "label": "Selling altar vessels to free captives",
+   "label": "Spending altar vessels to free captives",
    "ref": "Chapters 16-18",
    "lines": [
     64361,
@@ -329,11 +389,10 @@
    },
    "speaker": "The anonymous author, quoting Rimbert's answer to a questioner",
    "questions": [
-    "C10.S4",
-    "C10.S6"
+    "C10.S4"
    ],
    "establishes": "Rimbert spends nearly all, even altar vessels, to ransom Christian captives, and gives his own horse to free a nun at Schleswig.",
-   "limit": "The author's praise, with a broken chain told as a miracle. It shows one defence of selling church goods, which the author says some questioned."
+   "limit": "The author's praise, with a broken chain told as a miracle. It shows one defence of spending church goods, which the author says some questioned."
   },
   {
    "id": "p6",
@@ -360,7 +419,7 @@
    "ref": "Chapters 23-24",
    "lines": [
     64518,
-    64575
+    64582
    ],
    "anchor": {
     "line": 64538,
@@ -371,7 +430,7 @@
     "C7.S7",
     "C12.S5"
    ],
-   "establishes": "Rimbert is anointed with holy oil, takes communion daily until death, seeks and grants pardon, and at his wish is buried outside the church.",
+   "establishes": "Seven days before death Rimbert is anointed with holy oil, and he receives this with communion daily to the end. He seeks and grants pardon and, at his order, is buried outside the church.",
    "limit": "The death of an archbishop told as a model. It does not show what ordinary believers received when dying."
   }
  ]

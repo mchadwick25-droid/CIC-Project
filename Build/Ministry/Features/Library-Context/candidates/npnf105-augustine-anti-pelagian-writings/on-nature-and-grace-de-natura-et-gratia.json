@@ -114,7 +114,7 @@
    "id": "c7",
    "field": "caution",
    "statement": "Augustine says elsewhere that he kept Pelagius's name out of this work, hoping to stay on friendly terms. The chapter headings that name Pelagius are the edition's.",
-   "basis": "text",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -261,7 +261,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The volume's editor says Augustine did not yet strongly resist the opinion that some live without sin, and warned against it as an error after the Council of Carthage of 418.",
+   "statement": "The preface to the next treatise says Augustine does not yet strongly resist, in this work, the opinion that some live without sin. After the Carthage council of 418 he called it an error.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -279,7 +279,7 @@
    "id": "c16",
    "field": "relationship",
    "statement": "Augustine later copied out the thanks of Timasius and Jacobus. They say his teaching had already freed them from Pelagius's errors, which they once believed.",
-   "basis": "text",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {

@@ -68,7 +68,7 @@
    "field": "date",
    "statement": "Gregory visited Macrina after a synod at Antioch, in the ninth month or a little longer after Basil's death. The 1916 translator dates Basil's death to 1 January 379 and the synod to that September.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 184,
@@ -83,7 +83,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "From Gregory's arrival at the monastery the style turns plain. The translator calls this convincing proof of a true account written soon after the events; it is an argument from style alone.",
+   "statement": "The translator says the style turns plain from Gregory's arrival at the monastery. He calls this convincing proof of a true account written soon after the events; it is an argument from style alone.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -289,7 +289,7 @@
    "field": "place",
    "statement": "The translator places Macrina's community at Annesi in Pontus, on the family estate by the Iris. He describes a double monastery, with Macrina over the women and Peter over the men.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 52,

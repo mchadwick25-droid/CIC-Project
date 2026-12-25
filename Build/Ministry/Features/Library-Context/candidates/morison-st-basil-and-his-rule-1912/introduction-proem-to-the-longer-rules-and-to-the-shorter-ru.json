@@ -316,13 +316,17 @@
   {
    "id": "c16",
    "field": "uncertainty",
-   "statement": "Morison takes \"woe is unto me, if I preach not the Gospel\" in the Longer preface as a sign Basil was already ordained. Clarke answers that a familiar scripture quotation must not be pressed.",
+   "statement": "Morison cites \"woe is unto me, if I preach not the Gospel\" (Longer preface) when saying Basil revised those Rules as priest or bishop. Clarke says it suggests a bishop, but must not be pressed.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 9616,
      "words": "necessity is laid upon me, and woe is unto me, if I preach"
+    },
+    {
+     "line": 1434,
+     "words": "Pontus when the author was in either priest's or bishop's"
     },
     {
      "line": 1470,

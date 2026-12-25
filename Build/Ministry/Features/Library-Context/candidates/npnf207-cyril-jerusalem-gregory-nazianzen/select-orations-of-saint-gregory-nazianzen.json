@@ -270,13 +270,17 @@
   {
    "id": "c15",
    "field": "dependency",
-   "statement": "The introduction to the last Easter sermon quotes Benoît: two of its passages are taken word for word from Gregory's Nativity sermon at Constantinople.",
+   "statement": "The introduction to the last Easter sermon quotes Benoît: two passages repeat Gregory's Nativity sermon at Constantinople word for word. The Benedictine editors could not say whether he or a copyist did this.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 43358,
      "words": "Two passages are"
+    },
+    {
+     "line": 43364,
+     "words": "determine whether this repetition is due to S. Gregory himself"
     }
    ]
   }
@@ -350,13 +354,13 @@
    "ref": "Oration XVI, secs. 4-6",
    "lines": [
     27639,
-    27750
+    27760
    ],
    "anchor": {
     "line": 27678,
     "words": "Tell us whence come such blows and scourges"
    },
-   "speaker": "Gregory, asking his father to explain the disaster to a stricken congregation",
+   "speaker": "Gregory, asking his father to explain the disaster, then warning the congregation himself",
    "questions": [
     "C14.S1"
    ],

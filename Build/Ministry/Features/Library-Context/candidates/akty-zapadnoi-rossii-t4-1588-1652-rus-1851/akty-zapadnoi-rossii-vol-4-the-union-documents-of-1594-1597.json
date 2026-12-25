@@ -10,7 +10,7 @@
   6587,
   16946
  ],
- "in_brief": "Letters, synod acts, royal grants and reports on the Ruthenian bishops' union with Rome and the split at Brest, 1594 to 1597. Both sides speak, in texts printed by a Russian imperial commission with headings that lean Orthodox.",
+ "in_brief": "Letters, synod acts, royal grants and reports of 1594 to 1597, many of them on the Ruthenian bishops' union with Rome and the split at Brest. Both sides speak, in texts printed by a Russian commission whose framing leans Orthodox.",
  "claims": [
   {
    "id": "c1",
@@ -108,7 +108,7 @@
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "The documents arise from the move by the Kyiv metropolitan and bishops to unite with Rome, and from the rival gatherings at Brest in October 1596.",
+   "statement": "Many documents arise from the Kyiv metropolitan's and bishops' move to unite with Rome, and the rival gatherings at Brest in 1596. Others, like number 47 on divorce, are ordinary church business.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -119,13 +119,17 @@
     {
      "line": 14278,
      "words": "бывшихъ на Брестскомъ Соборѣ"
+    },
+    {
+     "line": 6590,
+     "words": "о  воспрещеніи  чинить  самовольные"
     }
    ]
   },
   {
    "id": "c7",
    "field": "audience",
-   "statement": "Readers differ by document: the pope, the king's officials, leading nobles, and Orthodox clergy and laity at large. Each piece argues for its own reader.",
+   "statement": "Readers differ by document: among them the pope, the king's officials, leading nobles, and Orthodox clergy and laity at large.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -146,7 +150,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "The commission's headings are in Russian, while the texts keep older usage. The editors describe one, Potij's letter to Ostrozky, as written in the West Russian dialect.",
+   "statement": "The commission's headings are in Russian, while the texts keep older usage. The editors describe one source, the old printed book that holds Potij's letter to Ostrozky, as written in the West Russian dialect.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -263,10 +267,23 @@
     {
      "line": 14476,
      "words": "конца недостаетъ"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editors think number 104, the Orthodox act deposing the metropolitan, is a summary of a synod decree with the marks of translation from Greek. They report another historian's date of 10 October.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 53444,
+     "words": "Напечатанная  здѣсь  Соборная  грамота,  кажется"
     },
     {
-     "line": 14008,
-     "words": "1596 Октября 8, или позже."
+     "line": 53449,
+     "words": "слишкомъ  замѣтенъ  характеръ  Греческой"
     }
    ]
   }
@@ -381,7 +398,7 @@
   {
    "id": "p6",
    "label": "Union proclaimed; the metropolitan deposed",
-   "ref": "Nos. 103-104, 8 October 1596",
+   "ref": "Nos. 103-104, 8 October 1596 (no. 104: \"or later\")",
    "lines": [
     13795,
     14100
@@ -393,10 +410,10 @@
    "speaker": "Union metropolitan and bishops (no. 103); Orthodox church authorities (no. 104)",
    "questions": [
     "C6.S2",
-    "C6.S1"
+    "C6.S3"
    ],
    "establishes": "No. 103 grounds union in Peter's headship and Florence and reports obedience given to Clement VIII. No. 104 strips the metropolitan and his bishops of office as apostates.",
-   "limit": "Two opposed acts, each claiming to speak for the Church. No. 104 is damaged, with gaps, and unsigned in this copy.",
+   "limit": "Two opposed acts, each claiming to speak for the Church. No. 104 is damaged and unsigned in this copy, and the editors take it for a summary.",
    "read_with": "Nos. 105 and 107-109"
   },
   {

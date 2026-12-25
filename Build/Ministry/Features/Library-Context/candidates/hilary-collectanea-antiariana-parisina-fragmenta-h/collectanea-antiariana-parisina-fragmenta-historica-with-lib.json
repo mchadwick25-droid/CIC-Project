@@ -95,7 +95,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Hilary says he is bringing a grave and tangled affair to public notice. Corrupting gospel truth would have kept him comfort, royal favour and power, and he would not.",
+   "statement": "Hilary says he is bringing a grave and tangled affair to public notice. Corrupting gospel truth could have brought him comfort, royal favour and power, and he would not.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -486,8 +486,8 @@
    "label": "A letter in Liberius's name giving up Athanasius",
    "ref": "Series B VII, 'Pro deifico'",
    "lines": [
-    14060,
-    14188
+    14026,
+    14189
    ],
    "anchor": {
     "line": 14074,

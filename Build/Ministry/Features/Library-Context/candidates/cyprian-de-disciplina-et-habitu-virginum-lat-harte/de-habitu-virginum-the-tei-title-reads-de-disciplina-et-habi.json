@@ -256,7 +256,7 @@
   {
    "id": "c14",
    "field": "genre",
-   "statement": "It says showy ornament and clothing suit prostitutes, condemns virgins' going to mixed baths, and tells a rich virgin to let the poor feel her wealth.",
+   "statement": "It says showy ornament and clothing suit only prostitutes and shameless women, condemns virgins' going to mixed baths, and tells a rich virgin to let the poor feel her wealth.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -277,7 +277,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Scholars differ on section 2, 'no pardon' for sin after knowing God. Koch reports Haussleiter's view that Cyprian then thought sins of the flesh beyond church forgiveness; Koch says 'pardon' is not technical here.",
+   "statement": "Scholars differ on section 2's 'no pardon' for sin after knowing God. Koch reports Haussleiter's view that before Decius's persecution Cyprian thought sins of the flesh beyond church forgiveness; Koch finds 'pardon' non-technical here.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [

@@ -140,7 +140,7 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "An editor's footnote calls Paulinus an Arian. The next note counts him with Antioch's divided Catholics, and Socrates says the later split there was not over faith. Treat the label with caution.",
+   "statement": "A footnote calls a Paulinus an Arian. If it means Paulinus of Antioch, the next note counts him with that city's divided Catholics, and Socrates makes him head of one of two Homoousian parties there.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -154,8 +154,8 @@
     },
     {
      "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
-     "line": 15240,
-     "words": "Antiochian church was divided into rival factions, not grounded on any"
+     "line": 12268,
+     "words": "divided into two parties, of one of which Paulinus was chief"
     }
    ]
   },

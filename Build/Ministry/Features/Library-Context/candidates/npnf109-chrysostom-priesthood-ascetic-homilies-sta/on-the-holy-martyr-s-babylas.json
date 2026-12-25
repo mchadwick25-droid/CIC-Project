@@ -270,9 +270,9 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Schaff also mentions a 'book on the martyr Babylas' that Chrysostom wrote at Antioch. This short festival sermon should not be taken for that book.",
+   "statement": "Schaff also mentions a 'book on the martyr Babylas' that Chrysostom wrote at Antioch. This short festival sermon is probably a different work.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 1283,

@@ -1,325 +1,325 @@
 {
-  "schema_version": 1,
-  "work_key": "dias-manuel-tang-jingjiao-beisong-zhengquan-lzh-sh/1625-in-shanghai-1878",
-  "file": "dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt",
-  "title": "Li Zhizao, After Reading the Stele of the Luminous Teaching (1625)",
-  "row_ids": [
-    "dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878--li-zhizao-du-jingjiao-bei-shuhou"
-  ],
-  "work_lines": [
+ "schema_version": 1,
+ "work_key": "dias-manuel-tang-jingjiao-beisong-zhengquan-lzh-sh/1625-in-shanghai-1878",
+ "file": "dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt",
+ "title": "Li Zhizao, After Reading the Stele of the Luminous Teaching (1625)",
+ "row_ids": [
+  "dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878--li-zhizao-du-jingjiao-bei-shuhou"
+ ],
+ "work_lines": [
+  32,
+  38
+ ],
+ "in_brief": "A short Chinese essay of 1625 by Li Zhizao, written after a friend sent him a rubbing of the newly found Tang stele. He reads it as the same teaching Ricci had brought, and urges doubting scholars that it is not new in China.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The essay is signed by the Layman of Liang'an, Li Wocun. Dias's preface in the same volume calls this man Li Zhizao (李我存李公之藻), who received a rubbing of the stele.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "凉菴居士。李我存。盥手謹識"
+    },
+    {
+     "line": 15,
+     "words": "讀竟踴躍。卽遺同志我存李公之藻"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The essay is dated to the fifth year of Tianqi, 1625. Havret, writing around 1900, converts its full date line to 21 May 1625.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "天啟五年。歲在旃蒙赤奮若"
+    },
+    {
+     "line": 2936,
+     "words": "21  Mai  1625",
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Li writes that he was living at a place he calls 靈竺 when the rubbing came. Havret takes this as near two monasteries outside Hangzhou, and has Li date the essay at Hangzhou.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "廬居靈竺閒。岐陽同志張賡虞"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 2960,
+     "words": "proximiW  del  mona*tdrea"
+    },
+    {
+     "line": 3969,
+     "words": "datait  a Ilang-tcheou  du  21",
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Li says a like-minded friend, Zhang Gengyu, sent him a rubbing of a Tang stele newly dug up at Chang'an, asking whether this was the teaching Ricci brought. Li judged it was.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "惠寄唐碑一幅曰。邇者長安中掘地所得"
+    },
+    {
+     "line": 34,
+     "words": "其卽利氏西泰所傳聖教乎。余讀之良然"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a shuhou (書後), a piece written after reading the stele. It identifies the stele's phrases with Christian doctrine and then argues with fellow scholars. In the 1878 volume it stands before Dias's commentary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "讀景教碑書後\n\n廬居靈竺閒"
+    },
+    {
+     "line": 2928,
+     "words": "du  Dr  !.6on  ont  M ins^r^es",
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Li writes as a believer in the teaching Ricci brought. He says the stele's words mean the Lord of Heaven, the Trinity, the incarnation of the Son and his birth from the virgin Mary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "衆聖元尊眞主。非皇皇天主。疇能當此"
+    },
+    {
+     "line": 34,
+     "words": "云室女誕聖於大秦。卽以天主性接人性"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Havret quotes the Jesuit historian Bartoli: a Zhouzhi scholar who grasped its meaning sent the rubbing to his old friend Doctor Leon, a Christian, at Hangzhou, as Leon recounted.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2913,
+     "words": "Ldon  a Hanceu",
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
+    },
+    {
+     "line": 2917,
+     "words": "Dr.  Leon  lui-m^me,  qui  vint  tout  joyeux",
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
+    },
+    {
+     "line": 2703,
+     "words": "Le  Pere  D.  Bartoli",
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Li addresses Chinese literati, speaking of 'our gentry' who had known Western teachers for over thirty years: all, he says, admired them, yet many called the teaching new.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "三十餘載以來。我中土紳士。習見習聞"
+    },
+    {
+     "line": 34,
+     "words": "然而疑信相叅。詫為新說者。亦繁有焉"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The essay is in Literary Chinese. It keeps transliterated foreign terms, setting the current 陡斯 (Deus) beside the stele's 阿羅訶, and the stele's 娑殫 beside today's name for the great devil.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "而今云陡斯。碑云阿羅訶。今云大傲魔魁"
+    },
+    {
+     "line": 34,
+     "words": "碑云娑殫。則皆如德亞國古經語"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held text is a proofread Wikisource transcription of the Shanghai Cimutang re-cut of 1878. Its header says quotations are still to be checked against the scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "a re-cut edition, '光緒四年歲次戊寅重鐫"
+    },
+    {
+     "line": 9,
+     "words": "A proofread transcription; quotations are still checked against the scan"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Dias's preface of 1641 puts the stele's finding in 1623. Havret doubts that a find early in 1625 left time for a Hangzhou printing by May, and calls 1623 not absolutely improbable.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "大明天啟三年。關中官命啟土"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 3963,
+     "words": "posilifs  pour  confirmer  avec  une"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 4014,
+     "words": "diHicile  qu'un  si  court  espace"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 4308,
+     "words": "improbable  la  date  de  1623  t'ournie"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The essay reads a text of 781 through the teaching Ricci brought, to show they agree. It is evidence for Chinese Christian thought of 1625, not an independent witness to the Tang church.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "悉與利氏西來傳述。規程脗合"
+    },
+    {
+     "line": 34,
+     "words": "詎知九百九十年前。此教流行已久"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Li calls the sender, Zhang Gengyu, 同志, 'of like mind'. Havret, using Semedo's account, says Zhang was still a pagan when he sent the rubbing and was a Christian by 1638.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "岐陽同志張賡虞。惠寄唐碑一幅曰"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 5481,
+     "words": "ami  d’un  chrotien  mandarin"
+    },
+    {
+     "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
+     "line": 6413,
+     "words": "encore  paien,  avait  le"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Li calls the stele's word 僧, 'monk', a Chinese misnaming, because the men of that country all shaved their heads. He compares Ricci, taken for a monk until he grew his hair as a scholar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "則緣彼國無分道俗。男子皆髠。華人强指為僧"
+    },
+    {
+     "line": 34,
+     "words": "後遇瞿太素氏。乃辨非僧。然後蓄髮稱儒"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Reading the stele as the teaching Ricci brought",
+   "ref": "讀景教碑書後, opening to the account of the stele",
+   "lines": [
     32,
     38
-  ],
-  "in_brief": "A short Chinese essay of 1625 by Li Zhizao, written after a friend sent him a rubbing of the newly found Tang stele. He reads it as the same teaching Ricci had brought, and urges doubting scholars that it is not new in China.",
-  "claims": [
-    {
-      "id": "c1",
-      "field": "authorship",
-      "statement": "The essay is signed by the Layman of Liang'an, Li Wocun. Dias's preface in the same volume calls this man Li Zhizao (李我存李公之藻), who received a rubbing of the stele.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 38,
-          "words": "凉菴居士。李我存。盥手謹識"
-        },
-        {
-          "line": 15,
-          "words": "讀竟踴躍。卽遺同志我存李公之藻"
-        }
-      ]
-    },
-    {
-      "id": "c2",
-      "field": "date",
-      "statement": "The essay is dated to the fifth year of Tianqi, 1625. Havret, writing around 1900, converts its full date line to 21 May 1625.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 36,
-          "words": "天啟五年。歲在旃蒙赤奮若"
-        },
-        {
-          "line": 2936,
-          "words": "21  Mai  1625",
-          "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
-        }
-      ]
-    },
-    {
-      "id": "c3",
-      "field": "place",
-      "statement": "Li writes that he was living at a place he calls 靈竺 when the rubbing came. Havret takes this as near two monasteries outside Hangzhou, and has Li date the essay at Hangzhou.",
-      "basis": "other_source",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 34,
-          "words": "廬居靈竺閒。岐陽同志張賡虞"
-        },
-        {
-          "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
-          "line": 2960,
-          "words": "proximiW  del  mona*tdrea"
-        },
-        {
-          "line": 3969,
-          "words": "datait  a Ilang-tcheou  du  21",
-          "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
-        }
-      ]
-    },
-    {
-      "id": "c4",
-      "field": "occasion",
-      "statement": "Li says a like-minded friend, Zhang Gengyu, sent him a rubbing of a Tang stele newly dug up at Chang'an, asking whether this was the teaching Ricci brought. Li judged it was.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 34,
-          "words": "惠寄唐碑一幅曰。邇者長安中掘地所得"
-        },
-        {
-          "line": 34,
-          "words": "其卽利氏西泰所傳聖教乎。余讀之良然"
-        }
-      ]
-    },
-    {
-      "id": "c5",
-      "field": "genre",
-      "statement": "It is a shuhou (書後), a piece written after reading the stele. It identifies the stele's phrases with Christian doctrine and then argues with fellow scholars. In the 1878 volume it stands before Dias's commentary.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 32,
-          "words": "讀景教碑書後\n\n廬居靈竺閒"
-        },
-        {
-          "line": 2928,
-          "words": "du  Dr  !.6on  ont  M ins^r^es",
-          "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
-        }
-      ]
-    },
-    {
-      "id": "c6",
-      "field": "perspective",
-      "statement": "Li writes as a believer in the teaching Ricci brought. He says the stele's words mean the Lord of Heaven, the Trinity, the incarnation of the Son and his birth from the virgin Mary.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 34,
-          "words": "衆聖元尊眞主。非皇皇天主。疇能當此"
-        },
-        {
-          "line": 34,
-          "words": "云室女誕聖於大秦。卽以天主性接人性"
-        }
-      ]
-    },
-    {
-      "id": "c7",
-      "field": "relationship",
-      "statement": "Havret quotes the Jesuit historian Bartoli: a Zhouzhi scholar who grasped its meaning sent the rubbing to his old friend Doctor Leon, a Christian, at Hangzhou, as Leon recounted.",
-      "basis": "other_source",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 2913,
-          "words": "Ldon  a Hanceu",
-          "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
-        },
-        {
-          "line": 2917,
-          "words": "Dr.  Leon  lui-m^me,  qui  vint  tout  joyeux",
-          "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
-        },
-        {
-          "line": 2703,
-          "words": "Le  Pere  D.  Bartoli",
-          "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt"
-        }
-      ]
-    },
-    {
-      "id": "c8",
-      "field": "audience",
-      "statement": "Li addresses Chinese literati, speaking of 'our gentry' who had known Western teachers for over thirty years: all, he says, admired them, yet many called the teaching new.",
-      "basis": "inference",
-      "confidence": "Widely Accepted",
-      "anchors": [
-        {
-          "line": 34,
-          "words": "三十餘載以來。我中土紳士。習見習聞"
-        },
-        {
-          "line": 34,
-          "words": "然而疑信相叅。詫為新說者。亦繁有焉"
-        }
-      ]
-    },
-    {
-      "id": "c9",
-      "field": "language",
-      "statement": "The essay is in Literary Chinese. It keeps transliterated foreign terms, setting the current 陡斯 (Deus) beside the stele's 阿羅訶, and the stele's 娑殫 beside today's name for the great devil.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 34,
-          "words": "而今云陡斯。碑云阿羅訶。今云大傲魔魁"
-        },
-        {
-          "line": 34,
-          "words": "碑云娑殫。則皆如德亞國古經語"
-        }
-      ]
-    },
-    {
-      "id": "c10",
-      "field": "edition",
-      "statement": "The held text is a proofread Wikisource transcription of the Shanghai Cimutang re-cut of 1878. Its header says quotations are still to be checked against the scan.",
-      "basis": "editor",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 3,
-          "words": "a re-cut edition, '光緒四年歲次戊寅重鐫"
-        },
-        {
-          "line": 9,
-          "words": "A proofread transcription; quotations are still checked against the scan"
-        }
-      ]
-    },
-    {
-      "id": "c11",
-      "field": "uncertainty",
-      "statement": "Dias's preface of 1641 puts the stele's finding in 1623. Havret doubts that a find early in 1625 left time for a Hangzhou printing by May, and calls 1623 not absolutely improbable.",
-      "basis": "other_source",
-      "confidence": "Contested",
-      "anchors": [
-        {
-          "line": 15,
-          "words": "大明天啟三年。關中官命啟土"
-        },
-        {
-          "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
-          "line": 3963,
-          "words": "posilifs  pour  confirmer  avec  une"
-        },
-        {
-          "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
-          "line": 4014,
-          "words": "diHicile  qu'un  si  court  espace"
-        },
-        {
-          "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
-          "line": 4308,
-          "words": "improbable  la  date  de  1623  t'ournie"
-        }
-      ]
-    },
-    {
-      "id": "c12",
-      "field": "caution",
-      "statement": "The essay reads a text of 781 through the teaching Ricci brought, to show they agree. It is evidence for Chinese Christian thought of 1625, not an independent witness to the Tang church.",
-      "basis": "inference",
-      "confidence": "Widely Accepted",
-      "anchors": [
-        {
-          "line": 34,
-          "words": "悉與利氏西來傳述。規程脗合"
-        },
-        {
-          "line": 34,
-          "words": "詎知九百九十年前。此教流行已久"
-        }
-      ]
-    },
-    {
-      "id": "c13",
-      "field": "uncertainty",
-      "statement": "Li calls the sender, Zhang Gengyu, 同志, 'of like mind'. Havret, using Semedo's account, says Zhang was still a pagan when he sent the rubbing and was a Christian by 1638.",
-      "basis": "other_source",
-      "confidence": "Contested",
-      "anchors": [
-        {
-          "line": 34,
-          "words": "岐陽同志張賡虞。惠寄唐碑一幅曰"
-        },
-        {
-          "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
-          "line": 5481,
-          "words": "ami  d’un  chrotien  mandarin"
-        },
-        {
-          "file": "havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt",
-          "line": 6413,
-          "words": "encore  paien,  avait  le"
-        }
-      ]
-    },
-    {
-      "id": "c14",
-      "field": "perspective",
-      "statement": "Li explains the stele's word 僧, 'monk', as a Chinese misnaming, because the men of that country all shaved their heads. He compares Ricci, who mixed among monks until he grew his hair and was called a scholar.",
-      "basis": "text",
-      "confidence": "Documented",
-      "anchors": [
-        {
-          "line": 34,
-          "words": "則緣彼國無分道俗。男子皆髠。華人强指為僧"
-        },
-        {
-          "line": 34,
-          "words": "後遇瞿太素氏。乃辨非僧。然後蓄髮稱儒"
-        }
-      ]
-    }
-  ],
-  "gaps": [],
-  "passages": [
-    {
-      "id": "p1",
-      "label": "Reading the stele as the teaching Ricci brought",
-      "ref": "讀景教碑書後, opening to the account of the stele",
-      "lines": [
-        32,
-        38
-      ],
-      "anchor": {
-        "line": 34,
-        "words": "余讀之良然。所云先先無元。後後妙有"
-      },
-      "speaker": "Li Zhizao (signed Li Wocun)",
-      "questions": [
-        "C6.S9"
-      ],
-      "establishes": "How one Chinese scholar in 1625 matched the stele's words to Trinity, incarnation, baptism and worship, and retold the teaching's arrival in 635 and its fortunes under the Tang.",
-      "limit": "One Chinese scholar's interpretation and history. Its matches with Jesuit practice and its account of Tang events are his claims, not tested here."
-    },
-    {
-      "id": "p2",
-      "label": "Not a new teaching: an appeal to doubting scholars",
-      "ref": "讀景教碑書後, closing argument",
-      "lines": [
-        32,
-        38
-      ],
-      "anchor": {
-        "line": 34,
-        "words": "質諸往聖曩所問官問禮。何隔華夷"
-      },
-      "speaker": "Li Zhizao (signed Li Wocun)",
-      "questions": [],
-      "establishes": "Li argues that the teaching was in China 990 years earlier, that learning from foreigners has precedent among the sages, and that doubting it goes against Confucius and Mencius on knowing and serving Heaven.",
-      "limit": "An apologist's argument to his own class in 1625. It shows how he defended the teaching, not how his readers received it."
-    }
-  ]
+   ],
+   "anchor": {
+    "line": 34,
+    "words": "余讀之良然。所云先先無元。後後妙有"
+   },
+   "speaker": "Li Zhizao (signed Li Wocun)",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "How one Chinese scholar in 1625 matched the stele's words to Trinity, incarnation, baptism and worship, and retold the teaching's arrival in 635 and its fortunes under the Tang.",
+   "limit": "One Chinese scholar's interpretation and history. Its matches with Jesuit practice and its account of Tang events are his claims, not tested here."
+  },
+  {
+   "id": "p2",
+   "label": "Not a new teaching: an appeal to doubting scholars",
+   "ref": "讀景教碑書後, closing argument",
+   "lines": [
+    32,
+    38
+   ],
+   "anchor": {
+    "line": 34,
+    "words": "質諸往聖曩所問官問禮。何隔華夷"
+   },
+   "speaker": "Li Zhizao (signed Li Wocun)",
+   "questions": [],
+   "establishes": "Li argues that the teaching was in China 990 years earlier, that learning from foreigners has precedent among the sages, and that doubting it goes against Confucius and Mencius on knowing and serving Heaven.",
+   "limit": "An apologist's argument to his own class in 1625. It shows how he defended the teaching, not how his readers received it."
+  }
+ ]
 }

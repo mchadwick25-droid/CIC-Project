@@ -1,0 +1,392 @@
+{
+ "schema_version": 1,
+ "work_key": "actus-beati-francisci-actus-beati-francisci-et-soc/actus-beati-francisci-et-sociorum-eius-edited-by-paul-sabati",
+ "file": "actus-beati-francisci_actus-beati-francisci-et-sociorum-eius-lat_sabatier1902.txt",
+ "title": "The Deeds of blessed Francis and his companions (Actus), edited by Paul Sabatier",
+ "row_ids": [
+  "actus-beati-francisci_actus-beati-francisci-et-sociorum-eius-lat_sabatier1902--actus-beati-francisci-et-sociorum-eius-edited-by-paul"
+ ],
+ "work_lines": [
+  5904,
+  16030
+ ],
+ "in_brief": "A Latin collection of stories about Francis of Assisi and his companions, edited provisionally by Sabatier in 1902. He judges Brother Hugolino its main compiler, puts the latest chapters before 1328, and sees the early stories and the later ones as very different in character.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work opens by calling itself notable things and wonderful deeds of Francis and his companions that were left out of his Legends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5911,
+     "words": "Hic scripta sunt quaedam notabilia de beato"
+    },
+    {
+     "line": 5913,
+     "words": "eorumdem mirabiles, quae in legendis ejus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Sabatier in 1902 judged Brother Hugolino of Monte Giorgio the principal compiler, probably the only author, though an unnamed writer also appears and little is known of Hugolino.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1187,
+     "words": "Il parait probable que fr. Hugolin de Monte Giorgio"
+    },
+    {
+     "line": 1196,
+     "words": "a été le principal compilateur des Actus."
+    },
+    {
+     "line": 1132,
+     "words": "« scriptor » énigmatique sur le rôle duquel"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "One chapter states its own chain: James of Massa had the story from Brother Leo, Hugolino from James, and the writer from Hugolino.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7670,
+     "words": "71. Hanc historiam habuit frater Jacobus de Massa"
+    },
+    {
+     "line": 7673,
+     "words": "ore fratris Ilugolini viri per omnia fide digni."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Sabatier argues that the latest chapters, on Anthony of Padua, John of La Verna and the friars of the March, are older than 1328.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1100,
+     "words": "amenés de proche en proche à fixer entre 1322 et 1328"
+    },
+    {
+     "line": 1104,
+     "words": "seraient donc antérieurs à 1328"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Sabatier finds two layers: lively stories of Francis and his first companions, resting on Brother Leo, and more uniform, visionary accounts of the friars of the March.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 450,
+     "words": "deux mains très différentes ont travaillé aux Actus."
+    },
+    {
+     "line": 605,
+     "words": "qu*à travers Jacques de Massa fr. Hugolin dépend de"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "If Sabatier's identification is right, Hugolino belonged to the zealot party: Boniface VIII annulled his election as a bishop in 1295.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1201,
+     "words": "cassa l'élection de fr. Hugolin Brunforte"
+    },
+    {
+     "line": 1217,
+     "words": "fr. Hugolin se raltachail au parti des zélateurs."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Sabatier warns that legend and marvel stand beside historical matter, and that the historian must be very wary of Hugolino's account of John of La Verna.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 793,
+     "words": "dant pas faire perdre de vue les éléments légendaires"
+    },
+    {
+     "line": 1006,
+     "words": "rendre l'historien singulièrement circonspect."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Sabatier's Paris edition of 1902 reproduces the text of the two best manuscripts he could study. He calls it provisional, not a critical edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 304,
+     "words": "puleuse exactitude celui des deux meilleurs manuscrits"
+    },
+    {
+     "line": 328,
+     "words": "donner un texte provisoire"
+    },
+    {
+     "line": 329,
+     "words": "ment établi, et qui pourra tout au moins servir de base"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Sabatier holds that the Actus are in substance the original of the Italian Fioretti, whose compiler must have had a longer collection before him.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 313,
+     "words": "Tels qu'on les trouvera ici, les Actus peuvent être"
+    },
+    {
+     "line": 316,
+     "words": "avoir sous les yeux une compilation plus longue."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is Latin with French preface and notes. One appendix chapter has only an Italian title, because Sabatier could not find its Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15276,
+     "words": "Corne Gesù Gristo benedetto, a priego di santo"
+    },
+    {
+     "line": 15300,
+     "words": "Il ne nous a pas été possible de retrouver le texte latin"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Sabatier suggests some stories may answer later quarrels in the order: he asks whether chapter 3 is a protest by friars loyal to the old spirit.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 867,
+     "words": "ne serait pas une sorte de protestation des frères restés fidèles"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The opening calls the collection very useful and devout, and the stories end in praise of God; it reads as edifying matter for religious readers.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5914,
+     "words": "praetermissa sunt, quae etiam sunt valde"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This is an uncorrected scan: the Latin reads fairly well but carries footnote marks and manuscript variants in the lines. Check exact wording against the page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the French introduction has scattered letter errors."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "An angel's question about eating meat",
+   "ref": "Actus, ch. 3",
+   "lines": [
+    6374,
+    6615
+   ],
+   "anchor": {
+    "line": 6489,
+    "words": "21. Tune frater Helias dixit"
+   },
+   "speaker": "The compiler's story; an angel, Brother Elias and Francis",
+   "questions": [
+    "C12.S1",
+    "C7.S5"
+   ],
+   "establishes": "An angel asks whether followers of the Gospel may eat what is set before them; Elias, shown as proud and as having banned meat, shuts the door and is rebuked by Francis.",
+   "limit": "A story hostile to Elias, told long after. It shows how this circle remembered the quarrel, not independent evidence of what Elias decreed."
+  },
+  {
+   "id": "p2",
+   "label": "Where perfect joy is found",
+   "ref": "Actus, ch. 7",
+   "lines": [
+    6985,
+    7122
+   ],
+   "anchor": {
+    "line": 7079,
+    "words": "scribe quia ibi est perfecta lœtitia. 13."
+   },
+   "speaker": "Francis to Brother Leo, as the compiler tells it",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "Francis says perfect joy lies not in miracles, learning or preaching, but in bearing insult, cold and blows at the friary door patiently for Christ.",
+   "limit": "A teaching story. Sabatier's note calls the chapter largely a development of one of Francis's Admonitions."
+  },
+  {
+   "id": "p3",
+   "label": "How a story reached the writer",
+   "ref": "Actus, ch. 9",
+   "lines": [
+    7495,
+    7674
+   ],
+   "anchor": {
+    "line": 7670,
+    "words": "71. Hanc historiam habuit frater Jacobus de Massa"
+   },
+   "speaker": "The compiler or his scribe, naming sources",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "Leo overhears Francis at prayer, Francis explains, the stigmata are told, and then the chain: Leo to James of Massa, to Hugolino, to the writer.",
+   "limit": "The writer's own claim for one chapter only; it cannot be extended to every story in the book."
+  },
+  {
+   "id": "p4",
+   "label": "The wolf of Gubbio",
+   "ref": "Actus, ch. 23",
+   "lines": [
+    9424,
+    9627
+   ],
+   "anchor": {
+    "line": 9498,
+    "words": "Frater lupe, tu facis multa damna"
+   },
+   "speaker": "The compiler's narrative; Francis speaking to wolf and townspeople",
+   "questions": [
+    "C13.S3",
+    "C3.S1"
+   ],
+   "establishes": "Francis tames a man-eating wolf, preaches that hell's fire is far worse than the wolf, and makes a peace: the town feeds it and it harms no one.",
+   "limit": "A miracle story. Sabatier notes some critics sought a real event behind it; he finds nothing that lets us affirm this."
+  },
+  {
+   "id": "p5",
+   "label": "Francis before the Sultan",
+   "ref": "Actus, ch. 27",
+   "lines": [
+    9964,
+    10128
+   ],
+   "anchor": {
+    "line": 10002,
+    "words": "banc probare se obtulit."
+   },
+   "speaker": "The compiler's narrative; Francis and the Sultan",
+   "questions": [
+    "C11.S4",
+    "C11.S6"
+   ],
+   "establishes": "Francis preaches to the Sultan, offers trial by fire and wins leave to preach; after Francis's death the Sultan is baptised on his deathbed by two friars.",
+   "limit": "The order's own story of a hoped-for conversion; it is hagiography, not evidence of what a Muslim ruler believed."
+  },
+  {
+   "id": "p6",
+   "label": "Washing a man with leprosy",
+   "ref": "Actus, ch. 28",
+   "lines": [
+    10129,
+    10304
+   ],
+   "anchor": {
+    "line": 10220,
+    "words": "ego volo servire tibi,"
+   },
+   "speaker": "The compiler's narrative; Francis and a sick man",
+   "questions": [
+    "C10.S4",
+    "C12.S4",
+    "C13.S3"
+   ],
+   "establishes": "Friars serving lepers want to abandon a violent, blaspheming patient; Francis washes him himself, and he is healed in body, repents and dies soon after.",
+   "limit": "Care of lepers framed as a miracle story; it does not describe ordinary outcomes of that care."
+  },
+  {
+   "id": "p7",
+   "label": "Francis curses a house of study",
+   "ref": "Actus, ch. 61",
+   "lines": [
+    14314,
+    14362
+   ],
+   "anchor": {
+    "line": 14352,
+    "words": "Tu vis destruere ordinem meum"
+   },
+   "speaker": "The compiler's narrative; Francis to the minister of Bologna",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Francis rebukes a learned minister for founding a study house without leave, wishing friars to pray more than read, and refuses to lift his curse; the minister dies horribly.",
+   "limit": "A sharp partisan story about learning in the order. Sabatier's note records another form of it."
+  },
+  {
+   "id": "p8",
+   "label": "A foretold time of trouble for the order",
+   "ref": "Actus, ch. 65",
+   "lines": [
+    14588,
+    14640
+   ],
+   "anchor": {
+    "line": 14620,
+    "words": "recedet a me"
+   },
+   "speaker": "Conrad's report, from Leo, of Christ answering Francis",
+   "questions": [],
+   "establishes": "Christ tells Francis the order will one day fall away, suffer scandals and expulsion, and be rebuilt in its first perfect state by friars fed in the desert.",
+   "limit": "A prophecy passed on in the order. It reads as the voice of friars troubled by the order's direction; these lines name no party."
+  }
+ ]
+}

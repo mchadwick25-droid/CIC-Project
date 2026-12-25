@@ -256,7 +256,7 @@
   {
    "id": "c15",
    "field": "perspective",
-   "statement": "Augustine argues that Christ always gives the faith received in baptism, that the Donatists are separated from the communion of the whole world, and that kings serve God by laws against such wrongs.",
+   "statement": "Augustine argues that Christ always gives the faith received in baptism, that the Donatists are separated from the communion of the whole world, and that kings can serve God by decrees defending Catholic unity.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -271,6 +271,10 @@
     {
      "line": 17781,
      "words": "have a service which they can render to the Lord"
+    },
+    {
+     "line": 17792,
+     "words": "when Christian kings make any decree against you in defence of Catholic unity"
     }
    ]
   },
@@ -379,7 +383,7 @@
     "C9.S5"
    ],
    "establishes": "Petilian says Christianity has found only envy in kings, and that Catholics incite them. Augustine answers that kings can serve God as no private person can, commanding against idols, blasphemy and schism.",
-   "limit": "Two rival readings of the same biblical kings. It shows what each argued, not what the emperors decided or did."
+   "limit": "Two opponents arguing over biblical kings and Roman emperors. It is polemic: what each side says about the emperors, Constantine and Julian among them, is a party's account, not an imperial record."
   },
   {
    "id": "p5",

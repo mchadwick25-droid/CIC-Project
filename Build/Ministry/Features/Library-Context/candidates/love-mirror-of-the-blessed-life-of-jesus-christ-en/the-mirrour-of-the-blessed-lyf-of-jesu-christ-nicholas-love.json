@@ -265,7 +265,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The scan prints the old long s as f throughout, so 'said' appears as 'faide'. Check spellings against the page image before quoting.",
+   "statement": "The note at the head of the held file says the scan reads the old long s as f throughout, so 'said' appears as 'faide'. Check spellings against the page image before quoting.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -305,8 +305,8 @@
    "label": "The Lord's Prayer before private prayers",
    "ref": "Sermon on the mount, on prayer",
    "lines": [
-    6820,
-    6935
+    6796,
+    6927
    ],
    "anchor": {
     "line": 6841,
@@ -316,7 +316,7 @@
    "questions": [
     "C7.S3"
    ],
-   "establishes": "The Lord's Prayer pleases God most and helps people most. Other devout prayers are good if they do not crowd it out; trusting them for worldly gain without right living is folly.",
+   "establishes": "The Lord's Prayer pleases God most and helps people most. Other devout prayers are good if they do not crowd it out; trusting them for bodily safety without right living is folly.",
    "limit": "One writer's counsel to his readers. It shows a practice he wished to correct, not how widespread it was."
   },
   {

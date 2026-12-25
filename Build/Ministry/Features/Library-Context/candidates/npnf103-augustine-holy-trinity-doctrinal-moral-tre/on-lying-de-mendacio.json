@@ -187,7 +187,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Long stretches weigh the case for and against lying. Section 15 ends by saying one who lies to avoid defilement does not sin, which the conclusion overturns.",
+   "statement": "Long stretches weigh the case for and against lying. Section 15 ends by saying one who lies to avoid bodily defilement does not sin, which the conclusion overturns.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -202,6 +202,10 @@
     {
      "line": 37760,
      "words": "Whoever therefore,"
+    },
+    {
+     "line": 38792,
+     "words": "eighth sort must there be lying"
     }
    ]
   },

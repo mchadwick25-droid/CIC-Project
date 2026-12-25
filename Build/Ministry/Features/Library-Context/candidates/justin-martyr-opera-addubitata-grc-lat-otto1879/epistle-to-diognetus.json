@@ -297,7 +297,7 @@
   {
    "id": "c16",
    "field": "dependency",
-   "statement": "Robinson, writing in 1893, noted many parallels with the Apology of Aristides and proposed that both writers drew on a lost work, the Preaching of Peter.",
+   "statement": "Robinson, in a book of 1893, noted many parallels with the Apology of Aristides and proposed that both writers drew on a lost work, the Preaching of Peter.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -472,7 +472,7 @@
    "questions": [
     "C6.S4"
    ],
-   "establishes": "The writer calls himself a disciple of apostles and teacher of gentiles, says the apostles' tradition is kept in the church, and reads Eden's trees as knowledge joined to life.",
+   "establishes": "The writer calls himself a disciple of apostles and teacher of gentiles, says the apostles' tradition is kept and the church's grace rejoices, and reads Eden's trees as knowledge joined to life.",
    "limit": "Otto brackets these chapters as not part of the letter, so they should not be quoted as the letter author's own words."
   }
  ]

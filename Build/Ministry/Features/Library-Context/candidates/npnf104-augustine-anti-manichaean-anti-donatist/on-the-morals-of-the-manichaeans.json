@@ -148,7 +148,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The preface to these writings says Mani's teaching is known only through hostile adversaries. The American editor's essay in the same volume disagrees in practice, building its account on the Arabic Fihrist.",
+   "statement": "The preface says Mani's teaching is known only from quotations and hostile criticism in his adversaries' writings. The American editor's essay in this volume rests its account chiefly on the Arabic Fihrist.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -229,7 +229,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Augustine wrote here that fallen things are ordered until they return to where they fell from. A note quotes his later correction: not all things return, as Origen believed.",
+   "statement": "Augustine wrote here that fallen things are ordered until they return to where they fell from. A note quotes his later explanation: he did not mean, as Origen believed, that all things return.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

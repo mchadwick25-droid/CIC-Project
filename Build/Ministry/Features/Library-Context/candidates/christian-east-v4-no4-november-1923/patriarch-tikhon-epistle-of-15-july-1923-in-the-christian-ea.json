@@ -1,0 +1,413 @@
+{
+ "schema_version": 1,
+ "work_key": "christian-east-v4-no4-november-1923/patriarch-tikhon-epistle-of-15-july-1923-in-the-christian-ea",
+ "file": "christian-east_v4-no4-november-1923.txt",
+ "title": "Patriarch Tikhon's epistle of 15 July 1923 on returning to office",
+ "row_ids": [
+  "christian-east_v4-no4-november-1923--patriarch-tikhon-epistle-of-15-july-1923-in-the-christian"
+ ],
+ "work_lines": [
+  1359,
+  1629
+ ],
+ "in_brief": "Released from captivity, Tikhon tells the Russian church that he takes back the leadership, denies he handed it to a rival administration, and declares its acts void. It is one side of a live split. The held English is a damaged scan, and another English version is held for comparison.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The epistle speaks as Tikhon, Patriarch of Moscow and All Russia, and the print says the original was signed by him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1362,
+     "words": "by the grace of God Patriarch of Moscow"
+    },
+    {
+     "line": 1623,
+     "words": "The original signed by"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It is dated July 15th, 1923, at the Donskoi Monastery in Moscow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1626,
+     "words": "Donskoi Monastery, Moscow."
+    },
+    {
+     "line": 1629,
+     "words": "July 15th, 1923."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to the bishops, priests, monks and all the faithful of the Russian Orthodox Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1363,
+     "words": "unto all right reverend Bishops"
+    },
+    {
+     "line": 1364,
+     "words": "Priests, worthy monks and to all the faithful of the Russian"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Released from captivity after more than a year unable to act, Tikhon declares that he takes back the primacy he had passed for that time to Metropolitan Agathangel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1368,
+     "words": "For over a year, through circumstances known to all"
+    },
+    {
+     "line": 1573,
+     "words": "having been released from captivity and become fully acquainted"
+    },
+    {
+     "line": 1574,
+     "words": "re-assume our primacy"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a public letter to the church: an account of events, a ruling that the rival administration's acts are void, a call to return through penance, and a blessing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1493,
+     "words": "we Solemnly and publicly declare"
+    },
+    {
+     "line": 1557,
+     "words": "Accordingly, all the orders of"
+    },
+    {
+     "line": 1592,
+     "words": "we implore to confess their"
+    },
+    {
+     "line": 1597,
+     "words": "The blessing of Our Lord be with you all"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is one side of a live split. Tikhon calls the men who formed the rival Church government ambitious usurpers who falsely claimed his consent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1385,
+     "words": "by ambitious and unscrupulous"
+    },
+    {
+     "line": 1498,
+     "words": "nothing but deceit and falsehood"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The other side disputed his right. Antonin, in a statement reported by a pro-Tikhon paper in 1923, argues that a deposed Patriarch could not restore himself, even if the synod had sentenced him uncanonically.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1415,
+     "words": "the official organ of the Acting Holy of",
+     "file": "christian-east_v5-no1-february-1924.txt"
+    },
+    {
+     "line": 1568,
+     "words": "An Explanation of the Return",
+     "file": "christian-east_v5-no1-february-1924.txt"
+    },
+    {
+     "line": 1567,
+     "words": "Ex-bishop Antonin, alarmed by the actions",
+     "file": "christian-east_v5-no1-february-1924.txt"
+    },
+    {
+     "line": 1572,
+     "words": "A Patmarch having been deposed has not the mghkt",
+     "file": "christian-east_v5-no1-february-1924.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "A Pan-Orthodox Conference at Constantinople, printed in the same issue, had regretted a Moscow assembly's decree degrading Tikhon while he was held in prison.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 922,
+     "words": "has issued a decree of degradation against his Beatitude",
+     "file": "christian-east_v4-no4-november-1923.txt"
+    },
+    {
+     "line": 923,
+     "words": "he being held in prison",
+     "file": "christian-east_v4-no4-november-1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The journal's August 1923 issue warned readers against press reports of a recantation. It said Tikhon had agreed not to take part in counter-revolutionary action, and expected he had recanted nothing.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2826,
+     "words": "cantation of the Patriarch Tikhon",
+     "file": "christian-east_v4-no3-august-1923.txt"
+    },
+    {
+     "line": 2828,
+     "words": "that the Patriarch has come to an",
+     "file": "christian-east_v4-no3-august-1923.txt"
+    },
+    {
+     "line": 2829,
+     "words": "ment with the Soviet not to take part in counter-revolutionary action",
+     "file": "christian-east_v4-no3-august-1923.txt"
+    },
+    {
+     "line": 2831,
+     "words": "believe, be found to be the case that he has recanted nothing",
+     "file": "christian-east_v4-no3-august-1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Spinka, writing in 1927, prints a declaration in which Tikhon repents of acts against the government before his release. Some called it forged or forced; Spinka says Tikhon himself later acknowledged it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11198,
+     "words": "forming to the clauses of the criminal code, I repent",
+     "file": "spinka_church-and-the-russian-revolution_1927.txt"
+    },
+    {
+     "line": 11225,
+     "words": "were made to explain the patriarch’s “confession” as",
+     "file": "spinka_church-and-the-russian-revolution_1927.txt"
+    },
+    {
+     "line": 11231,
+     "words": "down before the simple, unequivocal acknowledgment",
+     "file": "spinka_church-and-the-russian-revolution_1927.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The held text is the one printed in The Christian East, November 1923, headed 'The Epistle of the Patriarch Tikhon'. The file's header notes that no translator is named.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "NOVEMBER, 1923]"
+    },
+    {
+     "line": 1359,
+     "words": "THE EPISTLE OF THE PATRIARCH TIKHON."
+    },
+    {
+     "line": 8,
+     "words": "no translator is named"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is damaged around the account of the priests' visit: a line is displaced, junk interrupts the page, and words are misread. Check wording against a page image before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1396,
+     "words": "that, in view of the existing conditions"
+    },
+    {
+     "line": 1406,
+     "words": "presented us with a document in rsh complained"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The held text is English, evidently a translation. Spinka's 1927 book prints another English version and points to a Russian printing of July 1923.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1364,
+     "words": "to all the faithful of the Russian"
+    },
+    {
+     "line": 11626,
+     "words": "Reprinted in the American Orthodox Messenger",
+     "file": "spinka_church-and-the-russian-revolution_1927.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The two English versions differ in places. Spinka's has a sentence saying the church judges such usurpers severely. Its Izvestia date and number, and its issue number for The Living Church, are also different.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1498,
+     "words": "nothing but deceit and falsehood. These persons"
+    },
+    {
+     "line": 1491,
+     "words": "Szvestia, June 16th, 1922, No. 132"
+    },
+    {
+     "line": 11518,
+     "words": "church pronounces a severe judgment",
+     "file": "spinka_church-and-the-russian-revolution_1927.txt"
+    },
+    {
+     "line": 11499,
+     "words": "lzvestiya, April 16, 1922; No. 182",
+     "file": "spinka_church-and-the-russian-revolution_1927.txt"
+    },
+    {
+     "line": 1479,
+     "words": "The Living Church, Nos. 4-6, p. 9"
+    },
+    {
+     "line": 11490,
+     "words": "The Living Church, 4-5, p. 9",
+     "file": "spinka_church-and-the-russian-revolution_1927.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the English version was made or received: the file header and the epistle, lines 1-10 and 1359-1630"
+  },
+  {
+   "field": "language",
+   "looked_in": "who made the English version: the file header and the epistle, lines 1-10 and 1359-1630"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Stepping aside, and the men who moved in",
+   "ref": "Epistle, opening section",
+   "lines": [
+    1362,
+    1388
+   ],
+   "anchor": {
+    "line": 1376,
+    "words": "to transmit full spiritual authority to the"
+   },
+   "speaker": "Patriarch Tikhon",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Tikhon says he passed his authority to Metropolitan Agathangel, on condition of a new council; Agathangel could not act, and others seized the leadership.",
+   "limit": "Tikhon's own account of events, written in a dispute. It says why he acted and whom he blames; it is not a neutral record.",
+   "read_with": "Spinka's 1927 history (spinka_church-and-the-russian-revolution_1927.txt), lines 9216-9260, gives rival accounts of why Agathangel did not come."
+  },
+  {
+   "id": "p2",
+   "label": "Denying that he handed over the Church",
+   "ref": "Epistle, on the priests' visit and after",
+   "lines": [
+    1390,
+    1519
+   ],
+   "anchor": {
+    "line": 1466,
+    "words": "this our resolution could not sanction, because the powers pertaining to"
+   },
+   "speaker": "Patriarch Tikhon, quoting his earlier resolution and his opponents' claims",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He argues that the priests were only empowered to collect papers and pass them on, that bishops' powers cannot pass to presbyters, and that old canons strip those who seized authority of their rank.",
+   "limit": "The quoted claims of consent are his opponents' words, cited to be rejected. The scan is damaged in places.",
+   "read_with": "The other English version in spinka_church-and-the-russian-revolution_1927.txt, lines 11440-11533, where this scan is broken."
+  },
+  {
+   "id": "p3",
+   "label": "The rival administration declared void",
+   "ref": "Epistle, on the usurpers",
+   "lines": [
+    1545,
+    1563
+   ],
+   "anchor": {
+    "line": 1558,
+    "words": "these authorities, who govern the Church illegally and are bereft of"
+   },
+   "speaker": "Patriarch Tikhon",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He holds that orders given by the rival authorities are null, their sacraments without grace, and that faithful who share in them incur condemnation.",
+   "limit": "One side's judgement on its opponents, in July 1923. The other side rejected his standing."
+  },
+  {
+   "id": "p4",
+   "label": "A call to the faithful and to those who wavered",
+   "ref": "Epistle, close",
+   "lines": [
+    1565,
+    1629
+   ],
+   "anchor": {
+    "line": 1592,
+    "words": "we implore to confess their"
+   },
+   "speaker": "Patriarch Tikhon",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "He takes up office again, asks the loyal to help restore peace, and begs those who accepted the other leaders to confess and return through penance.",
+   "limit": "A pastoral appeal tied to this split. The return it asks is on his terms."
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+{
+ "schema_version": 1,
+ "work_key": "mari-ibn-sulayman-de-patriarchis-nestorianorum-com/de-patriarchis-nestorianorum-commentaria-mari-the-lives-of-t",
+ "file": "mari-ibn-sulayman_de-patriarchis-nestorianorum-commentaria-pars-prior-ara-lat_gismondi1899.txt",
+ "title": "Lives of the patriarchs of the Church of the East, by Mari (Latin version)",
+ "row_ids": [
+  "mari-ibn-sulayman_de-patriarchis-nestorianorum-commentaria-pars-prior-ara-lat_gismondi1899--lives-of-the-catholicoi-latin-version"
+ ],
+ "work_lines": [
+  9485,
+  16224
+ ],
+ "in_brief": "Lives of the heads of the Church of the East from Addai into the twelfth century, part of the Book of the Tower, here in Gismondi's Latin. It takes Nestorius's side. The editor warns of a corrupt text and historical errors, and Labourt (1904) gives its earliest lists no authority. The scan's pages run backwards.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer names himself in the text, in the first person, as the sinner Mari Ibn Sulaiman, one of the community of the faithful, reporting what he heard about two patriarchs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9581,
+     "words": "Porro  audivi  ego  peccator  miser"
+    },
+    {
+     "line": 9930,
+     "words": "Audivi  ego  qui  haec"
+    },
+    {
+     "line": 9931,
+     "words": "Mare  Ibn  Sulaiman"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "This is one section, on the patriarchs of the Church of the East, of a larger work called the Book of the Tower: chapter five, section five.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16174,
+     "words": "EX    LIBRO     TVRRIS    CAP.  V,    SECT.  V."
+    },
+    {
+     "line": 9222,
+     "words": "commentaria,  quae  in  suo  Libro  Turris"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The volume prints Mari's Arabic text and Gismondi's Latin version of it as separate parts. This record rests on the Latin alone.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9265,
+     "words": "MARIS  TEXTUS  ARABICUS"
+    },
+    {
+     "line": 16247,
+     "words": "MARIS    VERSIO    LATINA"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Gismondi's 1899 edition is based on Vatican manuscript 109. He also used a Paris manuscript (190), copied from the same model, and a Mosul copy that altered the text freely.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9222,
+     "words": "typis  vulgare  ex  codice  vaticano  CIX"
+    },
+    {
+     "line": 9189,
+     "words": "Et  Parisiensis  quideni  codcx  ab  eodem"
+    },
+    {
+     "line": 9196,
+     "words": "licentia  tamen  proditur"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Gismondi says the text is corrupt throughout, its style often almost impenetrable, and the few surviving copies all faulty. He more than once meant to give up.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9226,
+     "words": "tum  perpetua  textus  vitiositas"
+    },
+    {
+     "line": 9227,
+     "words": "a  proposito  desistendi  haud  semel"
+    },
+    {
+     "line": 9205,
+     "words": "repertorum  exemplariura  paucitas"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "Gismondi did not correct the work's anachronisms and other historical errors, judging them too serious to escape a learned reader.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9162,
+     "words": "Anachronismos"
+    },
+    {
+     "line": 9163,
+     "words": "castigandos  non  censui,  graviores  enim  sunt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "In 1899 Gismondi thought it too early to say what sources the author drew on. He expected that some reports might prove to rest on Mari's word alone.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9164,
+     "words": "De  fontibus  autem  unde  tam"
+    },
+    {
+     "line": 9169,
+     "words": "at  non  pauca  forte  unius  eius  fidei"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The last dated event met in the closing pages is a patriarch's death on 25 November, year 1459 of the Greeks (about 1147 by our conversion).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9487,
+     "words": "diem  clausit  feria  tertia"
+    },
+    {
+     "line": 9488,
+     "words": "vigesimaquinta  novembris  anni  graecorum  1459"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "Scher (1907) and Bardy (1923), both citing Duval, call Mari a twelfth-century Nestorian author. The century in Labourt's 1904 book is damaged in our scan.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 583,
+     "words": "composé par Mari Bar Soleiman, auteur nestorien du xn e siècle",
+     "file": "scher_notice-manuscrits-syriaques-patriarcat-chaldeen-mossoul-fra_1907.txt"
+    },
+    {
+     "line": 8282,
+     "words": "un auteur nestorien du XII",
+     "file": "paul-samosata_paul-de-samosate-etude-historique-fra-grc_bardy1923.txt"
+    },
+    {
+     "line": 1362,
+     "words": "Mare ibn Suleyman {xr° siècle)",
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "A copyist's note, which Gismondi gives from the Vatican manuscript's last page, dates that copying to year 610 by one reckoning, 1525 of Alexander, September.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16210,
+     "words": "Haec  in  postrema  Vaticani  codicis  pagina"
+    },
+    {
+     "line": 16216,
+     "words": "anno  610:  nempe  mensis  septembris"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A bracketed note closes the lives: here ends what was found, and the history of three later patriarchs follows, the last one named as then on the throne.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9498,
+     "words": "[Hic  explicit  quod  inventum  est"
+    },
+    {
+     "line": 9501,
+     "words": "post  ipsum  Mar  Jaballaliae  nunc  in"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Gismondi (1896) reports the accepted view that Amr reworked Mari's work. Labourt (1904) says Amr and Sliba copied Mari's list of early patriarchs. Scher (1907) calls Sliba's 1332 book an abridged recension.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6436,
+     "words": "Salomonis suo libro Turris intexuit",
+     "file": "amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897.txt"
+    },
+    {
+     "line": 6437,
+     "words": "nec non illud Amri opus Slibam",
+     "file": "amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897.txt"
+    },
+    {
+     "line": 583,
+     "words": "Recension abrégée du Livre de la Tour",
+     "file": "scher_notice-manuscrits-syriaques-patriarcat-chaldeen-mossoul-fra_1907.txt"
+    },
+    {
+     "line": 1368,
+     "words": "ont copié Mare ibn Suleyman",
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "It tells the quarrel over Nestorius firmly from his side: Cyril, it says, envied Nestorius for his learning and character, and won support with gifts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14768,
+     "words": "Cyi'illus  quoquo  Noslorio  invidebat"
+    },
+    {
+     "line": 14778,
+     "words": "ac  auxilium  a  sor.jre  imperatoris"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Of wonder stories about Makkikha, the author says he has not fully established their truth, and tells them so that dissenters will revere the fathers and not resist them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9871,
+     "words": "Et  liaec  quidem  audivi,  haud"
+    },
+    {
+     "line": 9872,
+     "words": "lamen  de  elsdem  veritateni  plane  assecutus"
+    },
+    {
+     "line": 9874,
+     "words": "ut  dissidentes"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In this scan the Latin pages run backwards. The work opens, with Addai, near the end of the file and closes near line 9500, so read pages from the bottom up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16176,
+     "words": "Cod.  Vat. \nAddaeiis  apostolus"
+    },
+    {
+     "line": 9498,
+     "words": "[Hic  explicit  quod  inventum  est"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Labourt (1904) gives the lists of the earliest bishops no authority. He quotes Westphal, who judged the lives of Abres, Abraham and James legendary, filling a gap between Mari and Papa.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt",
+     "line": 1710,
+     "words": "tout est sûrement légendaire"
+    },
+    {
+     "file": "labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt",
+     "line": 1717,
+     "words": "de nos listes épiscopales est nulle"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Gismondi's prefaces, lines 9157-9240; the opening, lines 16163-16204; the closing pages, lines 9485-9502; the passages cited"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "Gismondi's prefaces, lines 9157-9240; the opening, lines 16163-16204; the closing pages, lines 9485-9502; the passages cited"
+  },
+  {
+   "field": "place",
+   "looked_in": "Gismondi's prefaces, lines 9157-9240; the first-person passages at lines 9575-9595 and 9929-9970; the closing pages, lines 9485-9502"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Addai, Abgar and the first mission to the East",
+   "ref": "Latin pp. 1-2 (read lines 16174-16204, then 16115-16160)",
+   "lines": [
+    16115,
+    16204
+   ],
+   "anchor": {
+    "line": 16177,
+    "words": "Addaeiis  apostolus,  gente  hehraeus"
+   },
+   "speaker": "Mari, the compiler, narrating (Gismondi's Latin)",
+   "questions": [
+    "C6.S9",
+    "C11.S1",
+    "C2.S8"
+   ],
+   "establishes": "How this account traces the Eastern church to Addai, Mari and others; it tells of Abgar's healing, a cloth bearing Jesus' face, and Abgar urging Tiberius to kill Jews, who complied.",
+   "limit": "Legend told much later, not first-century evidence. Addai answers Abgar's first wish to kill Jews with God's plan, yet the later killing is told as fact; handle with care."
+  },
+  {
+   "id": "p2",
+   "label": "Mar Mari's mission in Babylonia and beyond",
+   "ref": "Latin pp. 3-4 (read lines 16074-16112, then 16019-16052)",
+   "lines": [
+    16019,
+    16112
+   ],
+   "anchor": {
+    "line": 16074,
+    "words": "M^r  Mares  apostolus,  cuius  prcces"
+   },
+   "speaker": "Mari, the compiler, narrating (Gismondi's Latin)",
+   "questions": [
+    "C6.S9",
+    "C7.S4"
+   ],
+   "establishes": "How this church remembered its apostle: conversions through shared religious feasts, healings, churches and monasteries founded, and images of the Virgin and saints, besides the Lord's, set up in churches.",
+   "limit": "Founding legend written about a thousand years later. The practice of images is the account's claim about Mari, not proof of first-century practice. The scan is rough."
+  },
+  {
+   "id": "p3",
+   "label": "Papa, Miles and the Eastern primate's independence",
+   "ref": "Latin life of Papa (read lines 15879-15918, then 15827-15830)",
+   "lines": [
+    15827,
+    15918
+   ],
+   "anchor": {
+    "line": 15912,
+    "words": "confirmarunt  quod  scripserant  decrefum"
+   },
+   "speaker": "Mari, the compiler, narrating (Gismondi's Latin)",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "The church's account that bishops including Miles opposed Papa; that Nicaea confirmed the Easterners' right to empower their own primate; and that western fathers ruled him answerable to Christ alone, not his own people.",
+   "limit": "A later church's claim for its own head's authority. Labourt (1904) calls the western fathers' letter on which such claims rested apocryphal. Lines 15828-15862 turn to other matters.",
+   "read_with": "The same pages' account of Papa's defence before the king, lines 15864-15871 and 15779-15782"
+  },
+  {
+   "id": "p4",
+   "label": "Simeon bar Sabbae under Shapur",
+   "ref": "Latin life of Simeon (read lines 15564-15583, 15486-15531, then 15436-15454)",
+   "lines": [
+    15436,
+    15583
+   ],
+   "anchor": {
+    "line": 15497,
+    "words": "Simeonem  familiares  ac  iudaei"
+   },
+   "speaker": "Mari, the compiler, narrating (Gismondi's Latin)",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C7.S4",
+    "C8.S2"
+   ],
+   "establishes": "How the tradition remembered the persecution: Simeon accused, refusing to worship the sun, Kustazad falling and returning, and Simeon's rules on two-choir prayer, which barred women from singing hymns and from praying mixed with men.",
+   "limit": "Martyr memory written centuries later, with large numbers and blame placed on courtiers and Jews that the passage asserts and does not test. Lines between the pages in this range treat other matters."
+  },
+  {
+   "id": "p5",
+   "label": "Marutha, Qayyuma and the patriarch Isaac",
+   "ref": "Latin lives of Qayyuma and Isaac (read lines 15028-15041, 14945-14992, then 14895-14916)",
+   "lines": [
+    14895,
+    15041
+   ],
+   "anchor": {
+    "line": 15036,
+    "words": "qui  ad  eum  misit  episcopum  Mayyafariqin"
+   },
+   "speaker": "Mari, the compiler, narrating (Gismondi's Latin)",
+   "questions": [
+    "C6.S1",
+    "C6.S3"
+   ],
+   "establishes": "The account of a western bishop-physician winning the Persian king's permission to build churches, the aged patriarch Qayyuma sharing office with Isaac, and western decrees being taken up.",
+   "limit": "A much later account; do not use it alone for the synod of 410. It includes a wonder story of a speaking fire. Lines 14997-15026 concern another figure."
+  },
+  {
+   "id": "p6",
+   "label": "Babowai executed; Barsauma and clergy marriage",
+   "ref": "Latin life of Babowai (read lines 14406-14451, then 14356-14400)",
+   "lines": [
+    14354,
+    14451
+   ],
+   "anchor": {
+    "line": 14438,
+    "words": "Barsaumas  vero  metropolita  Nisibis"
+   },
+   "speaker": "Mari, the compiler, narrating (Gismondi's Latin)",
+   "questions": [
+    "C6.S6",
+    "C6.S8",
+    "C9.S2"
+   ],
+   "establishes": "That this account tells of charges of bought ordinations against Babowai, a quarrel with Barsauma, marriage allowed to priests and monks, and Babowai put to death after his letter to Zeno was intercepted.",
+   "limit": "Told centuries later, partly as report ('they say'), as when Barsauma regrets his act and blames the letter's interpreter. Labourt (1904) thinks the writer's goodwill made him Barsauma's apologist here."
+  },
+  {
+   "id": "p7",
+   "label": "Ishoyahb II and the first Muslim rulers",
+   "ref": "Latin life of Ishoyahb (read lines 13531-13559, then 13459-13464)",
+   "lines": [
+    13459,
+    13559
+   ],
+   "anchor": {
+    "line": 13553,
+    "words": "Lileras  vero  hic  patriarcha  ad  auctorem"
+   },
+   "speaker": "Mari, the compiler, narrating (Gismondi's Latin)",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "That the church remembered its patriarch writing and sending gifts to the founder of Islam, asking protection for his people, and later receiving a protection document from Umar.",
+   "limit": "The church's own memory, written centuries later; a claim about documents, not the documents. Labourt (1904) doubts the patriarch's supposed treaty with the Arabs and sees a forced submission. Other material fills the lines between."
+  },
+  {
+   "id": "p8",
+   "label": "Stories the author heard about Makkikha",
+   "ref": "Appendix to the life of Makkikha (read lines 9930-9971, then 9871-9875)",
+   "lines": [
+    9869,
+    9971
+   ],
+   "anchor": {
+    "line": 9930,
+    "words": "Audivi  ego  qui  haec"
+   },
+   "speaker": "Mari, the compiler, narrating (Gismondi's Latin)",
+   "questions": [
+    "C16.S1",
+    "C16.S2",
+    "C13.S3"
+   ],
+   "establishes": "How the compiler gathered wonder stories from a named presbyter, told in his own voice, and then said he had not fully established their truth and why he included them.",
+   "limit": "Shows his practice in this late section only, about a patriarch near his own time; it does not show how he handled earlier centuries."
+  }
+ ]
+}

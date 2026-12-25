@@ -1,0 +1,426 @@
+{
+ "schema_version": 1,
+ "work_key": "prudentius-troyes-annales-bertiniani-waitz1883/annales-bertiniani",
+ "file": "prudentius-troyes_annales-bertiniani_waitz1883.txt",
+ "title": "The Annals of St Bertin (Annales Bertiniani), Waitz's 1883 edition",
+ "row_ids": [
+  "prudentius-troyes_annales-bertiniani_waitz1883--annales-bertiniani"
+ ],
+ "work_lines": [
+  388,
+  9105
+ ],
+ "in_brief": "Year-by-year Latin annals of the Frankish kingdoms. The edition's preface assigns them to several hands: older annals copied to 829, an unknown writer to 835, Prudentius of Troyes, then Hincmar of Rheims from 861. It rates them highly but asks for more care with Hincmar on his own affairs.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The preface says years 741 to 829 copy the older Lorsch annals with few additions, and that an unknown writer composed 830 to 835.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "Annis 741 — 829. annales Laurissenses"
+    },
+    {
+     "line": 104,
+     "words": "historiam medias inter res praesens composuit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The next part is credited to Prudentius, bishop of Troyes, on the strength of Hincmar's letter to Archbishop Egilo naming his entry under 859.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "Secundam operis partem Prudentio"
+    },
+    {
+     "line": 144,
+     "words": "Ipsum autem annale"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The edition gives the part from 861 to Hincmar, archbishop of Rheims, in its heading and its preface. That part opens by reporting Prudentius's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3530,
+     "words": "AUCTORE HINCMARO ARCHIEPISCOPO"
+    },
+    {
+     "line": 3532,
+     "words": "Galindo cognomento Prudentius"
+    },
+    {
+     "line": 218,
+     "words": "Richerus Remensis lucidento testimonio"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The preface argues that Prudentius, who died in 861, could not have carried his work beyond the start of that year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "Prudentius anno 861, ut ibi"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are annals arranged by years of the Lord, recording kings, assemblies, raids, church events, eclipses, weather and disasters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 987,
+     "words": "anno ab incarnatione Domini"
+    },
+    {
+     "line": 1071,
+     "words": "Anno ab incarnatione Domini"
+    },
+    {
+     "line": 3505,
+     "words": "4. Kalendas Aprilis luna 14. post horam noctis octavam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Whether the annals were kept by public authority under Louis and Charles was disputed: the editor records that some asserted it and others doubted it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 253,
+     "words": "auctoritate susceptorum continuarent"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Hincmar wrote that the king had a copy of Prudentius's annals, which Hincmar had borrowed and returned.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 144,
+     "words": "Ipsum autem annale"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Hincmar says Prudentius first resisted Gottschalk, then turned bitterly to defend that heresy against certain bishops. This is Hincmar's judgement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3532,
+     "words": "Galindo cognomento Prudentius"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The preface reports scholars' view that Prudentius could not have written the Gottschalk entry under 849 as it stands. It argues that Hincmar altered it in his own copy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2496,
+     "words": "hunc de Gothescalco locum ab Hincmaro interpolatum"
+    },
+    {
+     "line": 222,
+     "words": "de Gothescalco , quem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The preface grants the annals great authority in general, but says Hincmar should be read more cautiously, especially on his own affairs.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "Quodsi de operis fide quaerimus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editor counts two surviving manuscripts: one at Saint-Omer, formerly of Saint-Bertin, and a chronicle at Douai that absorbed much of the annals but now keeps only 830 to 844.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 279,
+     "words": "numquam transgressus est, et duo tantum"
+    },
+    {
+     "line": 282,
+     "words": "Audomarensis nr. 706"
+    },
+    {
+     "line": 354,
+     "words": "Codex Chronici Vedastini"
+    },
+    {
+     "line": 357,
+     "words": "nunc vero, quaternione evulso, anni 830"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The annals are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 952,
+     "words": "ANNALES BERTINIANI AUCTORE PRUDENTIO"
+    },
+    {
+     "line": 1322,
+     "words": "Interea lacrimabile nimiumque cunctis catholicae"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Georg Waitz's 1883 edition uses Heller's collation of the Saint-Bertin manuscript and checks readings against later writers who copied the annals.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "RECENSUIT G. WAITZ"
+    },
+    {
+     "line": 314,
+     "words": "in usus nostros accuratissime contulit"
+    },
+    {
+     "line": 371,
+     "words": "Ad codicum vero lectionem emendendam"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Waitz doubts that the annals were kept at court. He thinks Hincmar held the book himself, continued it almost to his death, and was not so devoted to kings as to bend events for them.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 257,
+     "words": "et praesertim Hincmarum Remensem minime regibus ita"
+    },
+    {
+     "line": 260,
+     "words": "hos annales in aula ser"
+    },
+    {
+     "line": 262,
+     "words": "codicem secum habuisse"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the preface, lines 60-387, and the opening of the Prudentius part, lines 969-1000"
+  },
+  {
+   "field": "place",
+   "looked_in": "the preface, lines 60-387, which argues where the writers lived only from their entries"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The deacon Bodo becomes a Jew",
+   "ref": "a. 839",
+   "lines": [
+    1322,
+    1352
+   ],
+   "anchor": {
+    "line": 1322,
+    "words": "Interea lacrimabile nimiumque cunctis catholicae"
+   },
+   "speaker": "Prudentius",
+   "questions": [
+    "C14.S7",
+    "C11.S1"
+   ],
+   "establishes": "Reports with grief that a deacon schooled at the palace asked leave to go to Rome, then turned to Judaism, was circumcised, took the name Eleazar and married. His nephew was made to convert too.",
+   "limit": "A Christian court bishop's hostile account; Bodo's own reasons are not given in his words."
+  },
+  {
+   "id": "p2",
+   "label": "Bodo urges pressure on Christians in Muslim Spain",
+   "ref": "a. 847",
+   "lines": [
+    2311,
+    2337
+   ],
+   "anchor": {
+    "line": 2333,
+    "words": "Super quo omnium illius regni"
+   },
+   "speaker": "Prudentius",
+   "questions": [
+    "C11.S1",
+    "C11.S4"
+   ],
+   "establishes": "Reports that Bodo stirred up king and people in Spain to make Christians convert or be killed, and that Christians there asked Charles to have him handed back.",
+   "limit": "One annalist's report of an appeal; not checked here against any Spanish witness."
+  },
+  {
+   "id": "p3",
+   "label": "Gottschalk condemned, flogged, made to burn his books",
+   "ref": "a. 849",
+   "lines": [
+    2428,
+    2458
+   ],
+   "anchor": {
+    "line": 2428,
+    "words": "Godesscalcus Gallus quidam"
+   },
+   "speaker": "Entry under Prudentius's heading, possibly reworked by Hincmar",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Says Gottschalk taught harmful things under the name of predestination, was convicted before a council, sent to Rheims, publicly flogged and forced to burn his books.",
+   "limit": "Hostile wording; Lebeuf suspected interpolation, so it may not show Prudentius's own judgement."
+  },
+  {
+   "id": "p4",
+   "label": "The four chapters of Quierzy",
+   "ref": "a. 853",
+   "lines": [
+    2815,
+    2826
+   ],
+   "anchor": {
+    "line": 2815,
+    "words": "Karolus inde ad Carisiacum veniens"
+   },
+   "speaker": "Prudentius, summarizing chapters Charles issued",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "Summarizes four points: God predestines no one to punishment; Christ's grace restores free will; God wills all to be saved, though not all are; Christ's blood was shed for all, though not all are redeemed.",
+   "limit": "A short summary of one side's statement in a live quarrel; not the whole church's settled teaching."
+  },
+  {
+   "id": "p5",
+   "label": "Saxon rising crushed by Louis",
+   "ref": "a. 842",
+   "lines": [
+    1942,
+    1952
+   ],
+   "anchor": {
+    "line": 1944,
+    "words": "omnibus auctoribus1\" tantae impietatis"
+   },
+   "speaker": "Prudentius",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Says Louis put down those who had nearly abandoned the Christian faith, beheading 140, hanging 14 and maiming many.",
+   "limit": "A court view that joins revolt and apostasy; the rebels' side is not heard here."
+  },
+  {
+   "id": "p6",
+   "label": "The emperor's say over who becomes pope",
+   "ref": "a. 844",
+   "lines": [
+    2055,
+    2065
+   ],
+   "anchor": {
+    "line": 2055,
+    "words": "Gregorius Romanae aecclesiae pontifex decessit"
+   },
+   "speaker": "Prudentius",
+   "questions": [
+    "C6.S2",
+    "C6.S1"
+   ],
+   "establishes": "After Sergius was made pope, Lothar sent his son to Rome so that no future pope would be ordained without his order and his envoys present. Sergius anointed the son king.",
+   "limit": "A brief notice of what was done and intended, without the arguments on either side."
+  },
+  {
+   "id": "p7",
+   "label": "Hincmar's notice of Prudentius's death",
+   "ref": "a. 861",
+   "lines": [
+    3532,
+    3539
+   ],
+   "anchor": {
+    "line": 3532,
+    "words": "Galindo cognomento Prudentius"
+   },
+   "speaker": "Hincmar",
+   "questions": [],
+   "establishes": "Calls Prudentius a learned Spaniard who opposed Gottschalk, then turned to defend the same teaching until death.",
+   "limit": "An opponent's obituary inside the same annals; weigh the word heresy as Hincmar's."
+  },
+  {
+   "id": "p8",
+   "label": "Pope Nicholas annuls a synod over King Lothar's marriage",
+   "ref": "a. 863",
+   "lines": [
+    3936,
+    4058
+   ],
+   "anchor": {
+    "line": 3942,
+    "words": "In qua synodo praefati missi, corrupti muneribus"
+   },
+   "speaker": "Hincmar, then a letter of Pope Nicholas that he copies",
+   "questions": [
+    "C6.S2",
+    "C8.S4"
+   ],
+   "establishes": "Says papal envoys were bribed at Metz, where the case of Lothar, Theutberga and Waldrada was heard. Nicholas's letter annuls that synod and deposes the archbishops of Trier and Cologne.",
+   "limit": "One royal case, told by an archbishop who takes sides, and the pope's own statement of his authority. It does not show how ordinary marriages were judged."
+  }
+ ]
+}

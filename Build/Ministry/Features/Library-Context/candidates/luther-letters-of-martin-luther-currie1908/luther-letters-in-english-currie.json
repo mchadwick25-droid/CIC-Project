@@ -10,7 +10,7 @@
   31,
   26882
  ],
- "in_brief": "Margaret Currie's 1908 English selection of Luther's letters, from 1507 to 1546, to friends, rulers and family. She names De Wette's edition as her text-book and says she shortened a few very long letters; at least three others are also shorter than De Wette's text. The notes above the letters are hers, not Luther's.",
+ "in_brief": "Margaret Currie's 1908 English selection of Luther's letters, from 1507 to 1546, to friends, rulers and family. She names De Wette's edition as her text-book and says she shortened a few very long letters; at least three are shorter than De Wette's text without a mark at the cuts. The notes above the letters are hers, not Luther's.",
  "claims": [
   {
    "id": "c1",
@@ -185,7 +185,7 @@
   {
    "id": "c11",
    "field": "perspective",
-   "statement": "These are Luther's own letters, so another person's side reaches the reader through his words, as when he answers Melanchthon's letter from the Augsburg talks in June 1530.",
+   "statement": "These are Luther's own letters, so another person's side usually reaches the reader through his words or Currie's notes, as when he answers Melanchthon's letter from the Augsburg talks in June 1530.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [

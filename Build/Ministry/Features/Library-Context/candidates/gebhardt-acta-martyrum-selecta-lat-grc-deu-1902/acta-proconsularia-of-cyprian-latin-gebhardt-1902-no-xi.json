@@ -227,7 +227,7 @@
    "field": "caution",
    "statement": "Harnack (1904) calls the acts an authentic document, and Monceaux says their full authenticity had never been doubted. Monceaux's reserve is only about how the piece was put together.",
    "basis": "other_source",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
@@ -356,7 +356,7 @@
     "C9.S1"
    ],
    "establishes": "Brothers follow Cyprian; cloths are laid before him; he orders gold for the executioner. His body, first laid nearby because of pagan curiosity, is carried by night with candles, prayer and great triumph.",
-   "limit": "One bishop's death and burial. These lines give no reason for the cloths; that they were to catch his blood is Monceaux's reading."
+   "limit": "One bishop's death and burial, told by a Christian narrator. That the cloths were to catch his blood is Monceaux's reading, not the wording of these lines."
   }
  ]
 }

@@ -113,7 +113,7 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The English translation's American editor cites Gibbon for two probable original editions and a dedication to Constantine between 306 and 311. Brandt rejects the addresses and the second-edition theory.",
+   "statement": "The English translation's American editor cites Gibbon, who thought two original editions probable and was almost convinced of a dedication to Constantine between 306 and 311. Brandt rejects the addresses and the second-edition theory.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -126,6 +126,11 @@
      "file": "anf07_lactantius-apostolic-constitutions-didache-liturgies.xml",
      "line": 9930,
      "words": "to the sovereign of Gaul at a time when"
+    },
+    {
+     "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "line": 3213,
+     "words": "non Lactantii, sed falsarii esse"
     },
     {
      "file": "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",

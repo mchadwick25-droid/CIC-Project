@@ -1,0 +1,294 @@
+{
+ "schema_version": 1,
+ "work_key": "pacific-garden-mission-thirty-first-annual-report/pacific-garden-mission-thirty-first-annual-report-1908",
+ "file": "pacific-garden-mission_thirty-first-annual-report_1908.txt",
+ "title": "Pacific Garden Mission, thirty-first annual report (1908)",
+ "row_ids": [
+  "pacific-garden-mission_thirty-first-annual-report_1908--pacific-garden-mission-thirty-first-annual-report"
+ ],
+ "work_lines": [
+  16,
+  958
+ ],
+ "in_brief": "A Chicago rescue mission's report for its thirty-first year, 1908. It describes wagon preaching, jail work and a new home for girls, prints converts' testimonies, lists gifts and accounts, and asks for money. It is the Mission's own account of its success.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Pacific Garden Mission issues the report; the closing thanks are signed by Sarah D. Clark (elsewhere printed Clarke), superintendent, and Harry Monroe, assistant. Several testimonies carry converts' names.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 950,
+     "words": "SARAH D. CLARK, Supt."
+    },
+    {
+     "line": 952,
+     "words": "HARRY MONROE, Asst."
+    },
+    {
+     "line": 426,
+     "words": "Mr. S. M. Connor"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It reports on the year marked by September 15, 1908, the thirty-first of the Mission's work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "stand on the threshold of another year. September 15,"
+    },
+    {
+     "line": 68,
+     "words": "1908, marks the most eventful in the history of this work."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The opening is addressed to contributors, helpers and friends.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "To O ur Contributors, Helpers and Friends"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A yearly report that joins news of the work, converts' testimonies, lists of gifts, a treasurer's account and appeals for money.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "To O ur Contributors, Helpers and Friends"
+    },
+    {
+     "line": 465,
+     "words": "Contributions"
+    },
+    {
+     "line": 881,
+     "words": "Pacific Garden Mission in Account with"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The report announces a home for homeless girls added during the year and an effort to raise a hundred-thousand-dollar endowment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "important auxiliary has been added to the Mission during the past year"
+    },
+    {
+     "line": 826,
+     "words": "For some months our friends have been organizing an effort to raise an endowment"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writers set the Mission's conversions against scepticism, infidelity and higher criticism, and hold that the Bible has not lost its power.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "While scepticism, infidelity, higher criticism"
+    },
+    {
+     "line": 94,
+     "words": "The Old Book is still demonstrating it has not lost its power"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The report is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "To O ur Contributors, Helpers and Friends"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The held text is the uncorrected scan of a printed report from Chicago. The header notes that lists of names and sums run together.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "100 E. Van Suren St, Chicago"
+    },
+    {
+     "line": 8,
+     "words": "the lists of names and sums run together"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The testimonies and results are printed by the Mission itself, in a report that also asks for gifts. It calls the full extent of the work unknowable.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "The magnitude of this work will never be known"
+    },
+    {
+     "line": 139,
+     "words": "trusting its merits will commend it to your favorable consideration and any contribution"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The report thanks the Moody Bible Institute for co-operation, and lists Rev. W. A. Sunday among those on the endowment committee and the trustees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 946,
+     "words": "We are especially indebted to the Moody Bible Institute"
+    },
+    {
+     "line": 858,
+     "words": "Rev. W. A. Sunday"
+    },
+    {
+     "line": 932,
+     "words": "Rev. W. A. Sunday"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The endowment was still only an effort: pledges bound no one unless the full sum was subscribed by January 1, 1910.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 833,
+     "words": "Subscriptions are being taken on conditi on that none are binding unless the full"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The accounts give total contributions of $6,729.91, of which $1,234.22 stands against Sarah D. Clarke's own name. The same total is shown spent on rent, salaries, relief, light, printing and repairs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 807,
+     "words": "Sarah D. Clarke, Supt"
+    },
+    {
+     "line": 810,
+     "words": "Total Contributions"
+    },
+    {
+     "line": 888,
+     "words": "Rent of Mission Hall, Salaries and Relief Fund"
+    },
+    {
+     "line": 894,
+     "words": "Electric Light, Printing and Mission Repairs"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "header lines 1-12 and the cover and title lines 13-55 for how the copy was preserved before scanning"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A home for homeless girls",
+   "ref": "A Great Need",
+   "lines": [
+    108,
+    142
+   ],
+   "anchor": {
+    "line": 114,
+    "words": "The great need of a Christian home where girls homeless, friendless and"
+   },
+   "speaker": "The Mission's report",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "The Mission presents a new home for homeless girls, warns of men who betray them, tells of a lonely lodger moved by a woman visitor's embrace, and welcomes gifts.",
+   "limit": "The Mission's own appeal. The lodger is unnamed, and her story comes from house visiting, not from the home itself."
+  },
+  {
+   "id": "p2",
+   "label": "Gospel Wagon and jail work",
+   "ref": "Does Prison Work Pay?; How we reach the Masses",
+   "lines": [
+    175,
+    294
+   ],
+   "anchor": {
+    "line": 286,
+    "words": "What a sight follows"
+   },
+   "speaker": "The Mission's report, quoting unnamed prisoners",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "Workers visit prisoners and preach from a wagon on the streets; men kneel on the sidewalk, seekers get New Testaments, and prisoners' words tell of remorse and change.",
+   "limit": "Chosen by the Mission as evidence that the work pays; the prisoners are unnamed and the street results are its own report. Scan and page layout scramble parts."
+  },
+  {
+   "id": "p3",
+   "label": "Four converts tell their stories",
+   "ref": "He Has Fought a Good Fight; A Brand Plucked from the Burning; Dinganan; Connor",
+   "lines": [
+    318,
+    459
+   ],
+   "anchor": {
+    "line": 367,
+    "words": "I bowed at Jesus's feet and raised the cry that"
+   },
+   "speaker": "Converts, one of them unnamed, in testimonies the report prints; one is partly introduced by another writer",
+   "questions": [
+    "C4.S1",
+    "C4.S4"
+   ],
+   "establishes": "The testimonies tell of drink or ruin, a turning at the Mission, prayer for mercy, and being kept since through trials.",
+   "limit": "Success stories selected by the Mission; they do not show how many who came did not stay."
+  }
+ ]
+}

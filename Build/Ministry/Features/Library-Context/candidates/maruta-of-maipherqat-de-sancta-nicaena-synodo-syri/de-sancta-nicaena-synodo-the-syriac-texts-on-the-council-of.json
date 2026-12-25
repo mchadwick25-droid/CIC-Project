@@ -307,7 +307,7 @@
   {
    "id": "c16",
    "field": "uncertainty",
-   "statement": "Before Braun's find, Hefele explained the 73 canons differently: Marutha probably translated a manuscript in which later canons already passed as Nicene by a copying mistake.",
+   "statement": "Before Braun's find, Hefele explained the 73 canons differently: Marutha probably translated a manuscript in which other councils' canons already passed as Nicene, because copyists, by accident or on purpose, omitted the councils' names.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -388,7 +388,7 @@
     "C6.S5",
     "C11.S7"
    ],
-   "establishes": "Marcionites, Manichaeans and others are counted with pagans and need baptism. Arians, still counted Christian, are anointed and their clergy drop one grade; Audians, Cathars and Timotheans need only prayer and absolution.",
+   "establishes": "Marcionites, Manichaeans and others are counted with pagans and need baptism. Arians and Eunomians renounce heresy and are anointed; their clergy drop one grade; Audians, Cathars and Timotheans need only prayer and absolution.",
    "limit": "Presented as Nicaea's will, but Braun calls these canons not genuine. The footnotes report other versions that differ."
   },
   {

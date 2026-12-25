@@ -83,7 +83,7 @@
   {
    "id": "c16",
    "field": "date",
-   "statement": "The Benedictine editors conjecture it was preached before 420, since it leaves unanswered an argument Donatists then began using. They add that Augustine usually named the Pelagians openly from 418.",
+   "statement": "The Benedictine editors conjecture it was preached before 420, since it leaves unanswered an argument Donatists began using that year. They add that it still withholds the Pelagians' name, which Augustine usually gave from 418.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -94,7 +94,12 @@
     },
     {
      "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt",
-     "line": 41294,
+     "line": 41295,
+     "words": "parcitur adhuc Pelagianorum"
+    },
+    {
+     "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt",
+     "line": 41295,
      "words": "quos quidem ab anno"
     }
    ]
@@ -353,7 +358,7 @@
    "ref": "ch. 11",
    "lines": [
     42996,
-    43016
+    43017
    ],
    "anchor": {
     "line": 43006,
@@ -364,7 +369,7 @@
     "C14.S1"
    ],
    "establishes": "God tests and chastens those he receives as children. Humanity was driven from Paradise for doing evil and is brought back by humbly suffering evil for the sake of righteousness.",
-   "limit": "An exhortation to believers, built on scripture. It is one author's account of what suffering is for, not a word to someone in grief."
+   "limit": "An exhortation to believers, built on scripture. It is one author's account of what suffering is for."
   },
   {
    "id": "p4",

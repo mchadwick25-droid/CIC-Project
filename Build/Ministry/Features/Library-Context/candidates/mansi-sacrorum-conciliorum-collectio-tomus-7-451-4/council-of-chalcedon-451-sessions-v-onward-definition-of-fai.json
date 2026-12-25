@@ -1,0 +1,498 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-7-451-4/council-of-chalcedon-451-sessions-v-onward-definition-of-fai",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-7-451-492-lat_welter-facsimile1901.txt",
+ "title": "Council of Chalcedon from session five: Definition of Faith, canons and letters (in Mansi, volume 7)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-7-451-492-lat_welter-facsimile1901--chalcedon-sessions-v-onward"
+ ],
+ "work_lines": [
+  9189,
+  51121
+ ],
+ "in_brief": "The record of the Council of Chalcedon from its fifth session, with the Definition of Faith, canons, addresses, imperial laws and letters. Many speakers appear. Roman legates disputed the canon raising Constantinople's rank. The scan recovers the Greek only in part.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "From session five on, the volume gives Chalcedon's acts: debate, the Definition of Faith, later sessions, canons in several versions, then addresses, imperial edicts and letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9189,
+     "words": "ACTIO QUINTA"
+    },
+    {
+     "line": 36478,
+     "words": "CANONES CHALCEDONENSES"
+    },
+    {
+     "line": 46583,
+     "words": "Relatio fanche fynodi"
+    },
+    {
+     "line": 46737,
+     "words": "Editum * Valentiniani"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Many voices speak: bishops, the Roman legates, imperial judges and officials. The emperor's address and laws are also printed. Each speech needs its speaker checked.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10047,
+     "words": "contradicunt, Romam"
+    },
+    {
+     "line": 9605,
+     "words": "Pafchafinus & Lucentius"
+    },
+    {
+     "line": 12608,
+     "words": "Adlocutio Marciani"
+    },
+    {
+     "line": 50775,
+     "words": "MARCIANI I M"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Session five is dated 22 October. The session on Constantinople's rank is printed as 28 October, though a footnote says the Roman editors thought that numeral corrupt and proposed 1 November.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9198,
+     "words": "a xj Kalendas Novembris"
+    },
+    {
+     "line": 41555,
+     "words": "quinto Kalend. Novembris"
+    },
+    {
+     "line": 41665,
+     "words": "numerum videri corruptum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The heading to Severinus Binius's notes, reprinted later in this volume, gives the year of the council as 451.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62709,
+     "words": "anno domini 451"
+    },
+    {
+     "line": 62713,
+     "words": "NOTÆ SEVERINI BINII"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "At session five a first draft definition met objection, and the Roman legates threatened to leave unless Leo's letter was accepted. A committee then drew up the text that was read.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9427,
+     "words": "Non bene habet de-"
+    },
+    {
+     "line": 9609,
+     "words": "jubere nobis"
+    },
+    {
+     "line": 10158,
+     "words": "* Et P rogati"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The council's Definition claims to follow the fathers, confesses one Christ in two natures, and forbids anyone to put forward another creed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10861,
+     "words": "Sequentes igitur fangos"
+    },
+    {
+     "line": 10902,
+     "words": "in duabus naturis inconfu"
+    },
+    {
+     "line": 10940,
+     "words": "alteram fidem nulli licere"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The later pieces address different readers: the council writes to Marcian and to Leo, and the emperors issue a law to the people of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44712,
+     "words": "fis concilii, ad Marcianum"
+    },
+    {
+     "line": 46583,
+     "words": "Relatio fanche fynodi"
+    },
+    {
+     "line": 46741,
+     "words": "a Imperatores Cafares"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The file's header says the volume prints Latin with the Greek of the acts in parallel, and that the scan recovers the Greek only in part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "with the Greek of the conciliar acts printed in parallel"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "A footnote says the Roman editors' margin proposed 'from two natures', but defends 'in two natures' from Rusticus and others. The damaged Greek column appears to read 'from two'.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11028,
+     "words": "Editores Romani annotarunt in margine legendum effe ex duabus"
+    },
+    {
+     "line": 10914,
+     "words": "vidy, XUE , povoyu"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Mansi's collection, volume seven, in a 1901 Welter facsimile of the Zatta edition. Its footnotes report readings from older manuscripts and editions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "Editio iterata ad Editionis principis exemplum"
+    },
+    {
+     "line": 10305,
+     "words": "definivit fubter adnexa"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The Latin acts reached print through correctors. The Roman deacon Rusticus's collation notes stand in the footnotes, and a later heading says he corrected the acts from Latin and Greek copies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46609,
+     "words": "verba Ruflici S. R.E. diaconi"
+    },
+    {
+     "line": 18619,
+     "words": "Annotatio Ruftici. Contuli die Kal"
+    },
+    {
+     "line": 68839,
+     "words": "RUSTICUS'EX LATINIS ET GRAECIS EXEMPLARIBUS"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A note of the Roman editors says the canons after the twenty-seventh were missing from their Greek and Latin manuscripts and from two Latin collections. It thinks fraud by Anatolius of Constantinople the likely cause.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 36244,
+     "words": "Canones qui fequuntur, non extant"
+    },
+    {
+     "line": 36245,
+     "words": "qvia Anatolii"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Binius's note argues that what was decided on Constantinople's rank, with the Roman legates absent, was rejected by papal authority and does not deserve the council's name.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 63296,
+     "words": "abfentibus legatis fedis pontificie"
+    },
+    {
+     "line": 63298,
+     "words": "verum etiam concilii nomine indignum eft"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The record itself shows a dispute over the decision on Constantinople's rank: the legate Lucentius said bishops were forced to sign, and the bishops answered that nobody was forced.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43580,
+     "words": "quia circumventione cum"
+    },
+    {
+     "line": 43587,
+     "words": "reverendiffhimi epiícopi clamaverunt : Nemo"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The acts quote Ibas's letter to Maris, which attacks Cyril. It is a document under examination, not the council's own statement; the Roman legates afterwards judged Ibas orthodox.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24237,
+     "words": "rim Perfam ."
+    },
+    {
+     "line": 24256,
+     "words": "libros Neftorii volens deftruere"
+    },
+    {
+     "line": 26194,
+     "words": "agnovimus eum"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Here the council's report to Leo and several of Leo's later letters appear only as headings or opening words, with a reference to where his letters print them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46605,
+     "words": "Efl inter Leon."
+    },
+    {
+     "line": 50709,
+     "words": "XVI EPISTOLA LEONIS PAPE"
+    },
+    {
+     "line": 50742,
+     "words": "XVII EJUSDEM EPISTOLA AD"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The quarrel before the Definition",
+   "ref": "Session V, opening debate",
+   "lines": [
+    9414,
+    10199
+   ],
+   "anchor": {
+    "line": 9427,
+    "words": "Non bene habet de-"
+   },
+   "speaker": "Bishops, Roman legates and imperial judges, as recorded in the acts",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C6.S2"
+   ],
+   "establishes": "A draft was challenged; bishops shouted for it, the legates threatened to leave, and the judges pressed for a committee and for Leo's two natures to be added.",
+   "limit": "Conciliar minutes with shouted acclamations. The acts say the first draft was not included. Latin, Greek and footnotes are mixed in the scan, so check who speaks.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p2",
+   "label": "The Definition of Faith",
+   "ref": "Session V, the Definition",
+   "lines": [
+    10200,
+    11113
+   ],
+   "anchor": {
+    "line": 10861,
+    "words": "Sequentes igitur fangos"
+   },
+   "speaker": "The council's text, read by the archdeacon Aetius",
+   "questions": [
+    "C1.S2",
+    "C6.S3"
+   ],
+   "establishes": "The Definition as printed: it receives earlier creeds and letters, confesses one Christ, God and man, in two natures, and forbids another creed.",
+   "limit": "The Latin has 'in two natures' while the damaged Greek column appears to read 'from two'; a footnote defends the Latin. It is the council's formal statement, not a record of how all believers thought.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p3",
+   "label": "Theodoret is made to anathematize Nestorius",
+   "ref": "Session VIII, 26 October",
+   "lines": [
+    18645,
+    19458
+   ],
+   "anchor": {
+    "line": 18854,
+    "words": "Theodoreius reverendifsimus epifcopus tran-"
+   },
+   "speaker": "Theodoret, shouting bishops, the Roman legates and the judges, as recorded",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "Theodoret wished to explain his faith first; bishops shouted for a plain anathema of Nestorius; he gave it and was then restored.",
+   "limit": "One bishop's case. The acclamations are the record of a crowded assembly, not a measured judgement."
+  },
+  {
+   "id": "p4",
+   "label": "Rules on monks, slaves, deaconesses and marriage",
+   "ref": "Canons, Latin version of Dionysius Exiguus",
+   "lines": [
+    36681,
+    37103
+   ],
+   "anchor": {
+    "line": 36702,
+    "words": "Nullum veroreci-"
+   },
+   "speaker": "The canons, as given in Dionysius's Latin",
+   "questions": [
+    "C8.S3",
+    "C8.S2",
+    "C6.S6",
+    "C8.S4"
+   ],
+   "establishes": "These canons bar monasteries from receiving slaves as monks without the owner's knowledge, set forty as the lowest age for a deaconess, and forbid readers and singers to marry outside the orthodox faith.",
+   "limit": "Rules show what bishops ordered, not what was practised. This is one of several Latin versions, with variant notes."
+  },
+  {
+   "id": "p5",
+   "label": "The canon on Constantinople's rank",
+   "ref": "Session XVI, canon read",
+   "lines": [
+    41754,
+    42060
+   ],
+   "anchor": {
+    "line": 41956,
+    "words": "Dei amantiffimi epifcopi"
+   },
+   "speaker": "The decision, read out by the secretary Beronicianus from a document handed in by Archdeacon Aetius of Constantinople",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "It grants New Rome privileges equal to old Rome's, because it is the imperial city, and ranks it second after Rome. Its archbishop is to ordain the metropolitans of Pontus, Asia and Thrace.",
+   "limit": "The text of a disputed canon. Roman editors and legates reject it; read it with the protest.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p6",
+   "label": "The Roman legates protest",
+   "ref": "Session XVI, objection and ruling",
+   "lines": [
+    43578,
+    44600
+   ],
+   "anchor": {
+    "line": 43580,
+    "words": "quia circumventione cum"
+   },
+   "speaker": "The Roman legates Lucentius, Boniface and Paschasinus, the bishops, and the imperial judges",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "The legates said signatures were forced; the bishops denied it. Two differing texts of Nicaea's sixth canon were read. The judges kept first honour for Rome but gave Constantinople equal privileges. Lucentius protested again.",
+   "limit": "Conciliar minutes of one disputed session. Mansi's note just after says a Greek manuscript in Venice gives a much shorter account of it.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p7",
+   "label": "Why the council said Leo's letter was no innovation",
+   "ref": "Address to Marcian",
+   "lines": [
+    44702,
+    45173
+   ],
+   "anchor": {
+    "line": 44938,
+    "words": "conftat effe declaratum"
+   },
+   "speaker": "The council, addressing the emperor",
+   "questions": [
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "The council defends Leo's letter as no innovation: the creed would suffice, but those who attack the faith must be answered.",
+   "limit": "The opening part of the council's own defence, addressed to the emperor. The scan is mixed with Greek and footnotes."
+  },
+  {
+   "id": "p8",
+   "label": "A law against public disputes about the faith",
+   "ref": "Edict of Valentinian and Marcian",
+   "lines": [
+    46737,
+    46994
+   ],
+   "anchor": {
+    "line": 46737,
+    "words": "Editum * Valentiniani"
+   },
+   "speaker": "The emperors Valentinian and Marcian",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "The emperors forbid public argument about the faith after the council, with penalties that differ for clergy, soldiers and others.",
+   "limit": "An imperial law addressed to the citizens of Constantinople. It shows what was ordered, not how far it was enforced; a footnote argues from another manuscript that it was sent to all peoples."
+  }
+ ]
+}

@@ -10,12 +10,12 @@
   262,
   31160
  ],
- "in_brief": "Greek sermons by John Chrysostom on Matthew, probably preached at Antioch while he was a presbyter. Each comments on the Gospel and then presses hearers, often about the poor, the Lord's table and conduct. Field's 1839 text is held as a scan; check quotations against page images.",
+ "in_brief": "Greek sermons by John Chrysostom on Matthew, preached at Antioch, probably late in his years as a presbyter there. Each works through the Gospel and usually ends by pressing a virtue on the hearers. Field's 1839 text is held as a scan; check quotations against page images.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The Greek title page names John Chrysostom, there styled archbishop of Constantinople, as author of this commentary on Matthew.",
+   "statement": "The Greek heading over Homily 45 names John Chrysostom, there styled archbishop of Constantinople, as author of this commentary on Matthew.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "place",
-   "statement": "The series was preached at Antioch: Homily 7 calls the hearers' city the first to take the Christian name, and the 1851 preface agrees it was Antioch.",
+   "statement": "The series was preached at Antioch: Homily 7 calls the hearers' city the first to take the Christian name, and the 1851 preface says Antioch without doubt.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -45,10 +45,6 @@
      "file": "npnf110_chrysostom-homilies-matthew.xml",
      "line": 535,
      "words": "on St. Matthew were undoubtedly delivered at Antioch"
-    },
-    {
-     "line": 16249,
-     "words": "Καὶ γὰρ αὕτη"
     }
    ]
   },
@@ -135,6 +131,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 6105,
+     "words": "καὶ ὁμοούσιον δῆλον"
+    },
+    {
      "line": 6161,
      "words": "βουλομένους τοῦ νϊοῦ τὴν ἀξίαν"
     },
@@ -211,7 +211,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The 1851 preface says Field's use of existing manuscript copies much improved on earlier editions. An 1888 American editor says few patristic works have better textual security.",
+   "statement": "The 1851 preface calls Field's edition a safe basis and hopes the text now comes very close to the author's own. The 1888 American editor says few patristic works have better textual security.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -219,6 +219,11 @@
      "file": "npnf110_chrysostom-homilies-matthew.xml",
      "line": 576,
      "words": "affording a safe basis for the Translation"
+    },
+    {
+     "file": "npnf110_chrysostom-homilies-matthew.xml",
+     "line": 579,
+     "words": "It may now at last be hoped"
     },
     {
      "file": "npnf110_chrysostom-homilies-matthew.xml",
@@ -230,20 +235,24 @@
   {
    "id": "c13",
    "field": "dependency",
-   "statement": "He reads Matthew beside the other Gospels. Homily 45 uses Mark to show that the disciples asked Jesus privately.",
+   "statement": "He reads Matthew beside the other Gospels. Homily 45 uses Mark to show that the disciples asked Jesus privately; Homily 54 compares Nathanael's confession, found in John, with Peter's.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 291,
      "words": "Καὶ ὅτι οὐ στοχασμὸς τὸ εἰρημένον"
+    },
+    {
+     "line": 6066,
+     "words": "σὺ εἶ ὁ βασιλεὺς"
     }
    ]
   },
   {
    "id": "c14",
    "field": "relationship",
-   "statement": "The English translation of these homilies held here was made from Field's Greek text.",
+   "statement": "The English translation held here was made from Field's Greek. Its American editor says the translator sometimes misjudged the authorities behind variant readings.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -256,6 +265,30 @@
      "file": "npnf110_chrysostom-homilies-matthew.xml",
      "line": 449,
      "words": "Greek text of Mr. Frederick Field"
+    },
+    {
+     "file": "npnf110_chrysostom-homilies-matthew.xml",
+     "line": 453,
+     "words": "occasionally failed to estimate aright"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The 1851 editor says the sermons contain very little to fix their date. He finds an argument from a mention of past church quarrels not very conclusive.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf110_chrysostom-homilies-matthew.xml",
+     "line": 542,
+     "words": "contain very little to mark the period"
+    },
+    {
+     "file": "npnf110_chrysostom-homilies-matthew.xml",
+     "line": 545,
+     "words": "is not very conclusive"
     }
    ]
   }
@@ -276,8 +309,8 @@
    "label": "The Lord's table is the same supper",
    "ref": "Homily 50, closing exhortation",
    "lines": [
-    3662,
-    3790
+    3665,
+    3771
    ],
    "anchor": {
     "line": 3691,
@@ -287,7 +320,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "He tells hearers this is that same supper: Christ himself acts, not merely the priest, as in baptism. Communicants must come with faith, free of greed and enmity.",
+   "establishes": "This is that same supper, he says: Christ himself acts, not merely the priest, as in baptism. It recalls God's gift almost daily. Communicants must come with faith, free of greed and enmity.",
    "limit": "One preacher's exhortation at Antioch. It urges belief and fit conduct; it is not a worked-out theory of how the presence happens.",
    "read_with": "p2"
   },
@@ -296,8 +329,8 @@
    "label": "Honour Christ's body by clothing the poor",
    "ref": "Homily 50, closing exhortation",
    "lines": [
-    3788,
-    3937
+    3769,
+    3925
    ],
    "anchor": {
     "line": 3805,
@@ -310,8 +343,8 @@
     "C10.S2",
     "C4.S7"
    ],
-   "establishes": "Gold vessels and silk coverings profit nothing while Christ goes hungry and naked in the poor. He does not forbid such gifts, but puts alms first; alms cleanses sins.",
-   "limit": "A sermon's appeal. It shows that costly church furnishings were being given and what this preacher urged, not how hearers responded.",
+   "establishes": "A gold cup will not save one who strips widows and orphans. Gold vessels profit nothing while Christ hungers in the poor. Such gifts are allowed, but alms come first and cleanse sin.",
+   "limit": "A sermon's appeal. It suggests that costly church furnishings were being given and shows what this preacher urged, not how hearers responded.",
    "read_with": "p1"
   },
   {
@@ -319,8 +352,8 @@
    "label": "The rock is the faith Peter confessed",
    "ref": "Homily 54, on Peter's confession",
    "lines": [
-    6072,
-    6206
+    6070,
+    6211
    ],
    "anchor": {
     "line": 6115,
@@ -331,7 +364,7 @@
     "C6.S2",
     "C1.S2"
    ],
-   "establishes": "He reads the rock as the faith of Peter's confession, says Christ makes Peter a shepherd and gives him the keys, and argues from this that the Son equals the Father.",
+   "establishes": "He reads the rock as the faith of Peter's confession. Christ makes Peter a shepherd over the whole world and gives him the keys; so, he argues, the Son is not less than the Father.",
    "limit": "One preacher's exegesis, shaped by argument against those who lower the Son. These lines treat Peter himself; they do not by themselves settle claims about later Roman bishops."
   },
   {
@@ -339,8 +372,8 @@
    "label": "What the church's income does for the poor",
    "ref": "Homily 66, on almsgiving",
    "lines": [
-    15580,
-    15712
+    15581,
+    15663
    ],
    "anchor": {
     "line": 15624,
@@ -352,16 +385,16 @@
     "C10.S2",
     "C10.S6"
    ],
-   "establishes": "He says the church, with a modest rich man's income, daily helps widows and virgins listed at three thousand, besides the sick, travellers and others; ten such givers would end poverty.",
-   "limit": "A preacher's figures, used to shame hearers; his tenth-rich, tenth-destitute split is offered as an example. One word in the list is damaged in the scan."
+   "establishes": "The church, with one lesser rich man's income, daily helps some three thousand widows and virgins, besides the sick, travellers and those serving the altar. He urges giving a half, a third, even a tenth.",
+   "limit": "A preacher's figures, used to shame hearers; his tenth-rich, tenth-destitute split is offered as an example. One word in the list of those helped is damaged in the scan."
   },
   {
    "id": "p5",
-   "label": "The monks' morning in the hills",
+   "label": "The monks' morning in the mountains",
    "ref": "Homily 68, closing exhortation",
    "lines": [
-    16842,
-    16985
+    16843,
+    16992
    ],
    "anchor": {
     "line": 16931,
@@ -380,8 +413,8 @@
    "label": "Keep the unworthy from the cup",
    "ref": "Homily 82, closing exhortation",
    "lines": [
-    26395,
-    26634
+    26392,
+    26635
    ],
    "anchor": {
     "line": 26561,
@@ -391,7 +424,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Believers touch and eat Christ himself, he says. Those serving must turn away anyone known to be wicked, even a general or emperor, or bring the case to him.",
+   "establishes": "Believers touch and eat Christ himself. Those serving must turn away anyone known to be wicked, even a general or emperor, or bring the case to him; the aim is also to correct and restore.",
    "limit": "One preacher's charge to his own communicants and those serving. It states what he demanded, not how often anyone was in fact refused."
   },
   {
@@ -400,7 +433,7 @@
    "ref": "Homily 90, on the guards' report",
    "lines": [
     30637,
-    30800
+    30805
    ],
    "anchor": {
     "line": 30688,
@@ -412,6 +445,25 @@
    ],
    "establishes": "He argues theft was implausible: timid, poor men; a sealed tomb, guards and a heavy stone; grave cloths stuck fast with myrrh. The theft story itself admits the body was gone.",
    "limit": "An argument built on the Gospel accounts, not on outside evidence. It is polemic and speaks harshly of Jews."
+  },
+  {
+   "id": "p8",
+   "label": "The crowd's cry before Pilate",
+   "ref": "Homily 86, on Matthew 27:22-26",
+   "lines": [
+    28488,
+    28594
+   ],
+   "anchor": {
+    "line": 28548,
+    "words": "ὁ φιλάνθρωπος, τοσαύτη μανίᾳ χρησαμένων"
+   },
+   "speaker": "John Chrysostom, preaching",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He calls the crowd's cry madness and Pilate weak. Yet he says Christ did not confirm the curse on them or their children, but received those who repented, Paul among them.",
+   "limit": "One preacher's reading of the Gospel scene, hostile in tone. He adds that any who remained as they were must blame themselves for their punishment. In places \"the Jews\" is set apart from the crowd."
   }
  ]
 }

@@ -1,0 +1,494 @@
+{
+ "schema_version": 1,
+ "work_key": "theodore-abu-qurrah-opuscula-with-andrew-crete-mal/theodore-abu-qurrah-greek-opuscula-pg-97-cols-1445ff",
+ "file": "theodore-abu-qurrah_opuscula-with-andrew-crete-malalas-pg97-grc-lat_migne1860.txt",
+ "title": "Theodore Abu Qurrah, short Greek tracts and dialogues (Migne, PG 97)",
+ "row_ids": [
+  "theodore-abu-qurrah_opuscula-with-andrew-crete-malalas-pg97-grc-lat_migne1860--theodore-abu-qurrah-greek-opuscula-pg-97-cols-1445ff"
+ ],
+ "work_lines": [
+  122403,
+  135790
+ ],
+ "in_brief": "Short dialogues and tracts under Theodore Abu Qurrah's name, defending Chalcedonian Christian belief against Muslims and rival Christians. At least one was first dictated in Arabic. Some pieces also circulated under other names, and the author's date and see are disputed. Read the Latin; much of this scan's Greek is garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Migne prints these tracts as the works of Theodore Abucara, styled bishop \"Carum\", against heretics, Jews and Saracens.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122403,
+     "words": "THEODORI ABU CARE"
+    },
+    {
+     "line": 122406,
+     "words": "CARUM EPISCOPE"
+    },
+    {
+     "line": 122407,
+     "words": "CONTRA HARETECOS, JUDE0S ET SARACENOS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The front notice reports that one Bavarian manuscript gives one tract to Theodore of Raithu, wrongly in its view, and that Canisius printed three under the name of Theodore of Hagiopolis.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 121948,
+     "words": "In altero codice Bavarico"
+    },
+    {
+     "line": 121656,
+     "words": "vero sub Theodori Hagiopolitani nomine Latine"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Notices reprinted here call him a pupil of John of Damascus, active about 770. Gretser, in 1606, preferred the bishop of Caria who first backed Photius and was pardoned at the council of 869.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 122201,
+     "words": "Discipulus et auditor"
+    },
+    {
+     "line": 122203,
+     "words": "Floruit circa annum 770"
+    },
+    {
+     "line": 122317,
+     "words": "Arbitror enim Theodorum nostrum"
+    },
+    {
+     "line": 122332,
+     "words": "mihi persnadeam alium harum digsertationnnm"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The tract on the eucharist (Opusculum XXII) also circulated, the front notice says, under the name of Samonas of Gaza, as the first part of a debate said to have been held in 1050.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121925,
+     "words": "priorem Visceptationis, quam diu post cum Ahmede"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "His see is disputed. Notices here weigh Caria, Harran in Mesopotamia and a town beyond the Jordan. Arendzen, in 1897, rejects Caria and argues for Harran in Mesopotamia.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 121474,
+     "words": "incertum an Carz in Palestina"
+    },
+    {
+     "file": "theodore-abu-qurrah_de-cultu-imaginum-ara-lat_arendzen1897.txt",
+     "line": 702,
+     "words": "Ergo sententia quam Ittigius"
+    },
+    {
+     "file": "theodore-abu-qurrah_de-cultu-imaginum-ara-lat_arendzen1897.txt",
+     "line": 797,
+     "words": "Theodorum fuisse episcopum Harran in Mesopotamia"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "A footnote suspects the letter to Armenia was composed in Arabic some time before Thomas, patriarch no earlier than 802, had it put into Greek and sent.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 121576,
+     "words": "patriarchatum haud obtinuit ante a. C. 802"
+    },
+    {
+     "line": 121577,
+     "words": "ex inscriptione opusculi quarti Abucarz potius"
+    },
+    {
+     "line": 121580,
+     "words": "deinde vero ob solidam succinctamque"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The heading of the letter to Armenia says Theodore dictated it in Arabic and the presbyter Michael translated it into Greek and delivered it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126173,
+     "words": "Arabice dictata a Theo"
+    },
+    {
+     "line": 126176,
+     "words": "a Michaele presbytero et syncello"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "That letter is sent in the name of Thomas, patriarch of Jerusalem, to those in Armenia whom it calls heretics, urging the faith of Chalcedon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 126172,
+     "words": "missa a bealo Thoma patriarcha Hierosolymitano"
+    },
+    {
+     "line": 126456,
+     "words": "synodi Chalcedonensis recte traetat"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The author writes as a Chalcedonian Christian, disputing with Muslims, Nestorians, Jacobites and Origenists.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 126456,
+     "words": "synodi Chalcedonensis recte traetat"
+    },
+    {
+     "line": 132834,
+     "words": "Theodori Abucare Dialogus cum Nestoriano"
+    },
+    {
+     "line": 129276,
+     "words": "Consuetudine receptum est apud Saracenorum"
+    },
+    {
+     "line": 121970,
+     "words": "Disputatio cum Jacobita"
+    },
+    {
+     "line": 132677,
+     "words": "quam Origenista fideli proposuit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "Many of the pieces are short question-and-answer dialogues, in which a Christian answers an unbeliever, a Muslim or a rival Christian.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 122435,
+     "words": "A. Christianus. B Infidelis."
+    },
+    {
+     "line": 129006,
+     "words": "Questio ab infideli Abucare"
+    },
+    {
+     "line": 130033,
+     "words": "Age, episcope, quare vos sacerdotes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "One dialogue is framed as a challenge: a learned Muslim summons the bishop before leading men, expecting to defeat him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129656,
+     "words": "Quidam ex peritis Saracenis cum audisset de"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "One tract's title says Theodore took it from the mouth of John of Damascus; this volume leaves it out as printed with John's works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121608,
+     "words": "Abucara autem in titulo opusculi XVIII, profitetur"
+    },
+    {
+     "line": 129350,
+     "words": "pretermiimus jam inter Opera"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Migne's 1860 volume prints Greek beside Latin for most pieces, drawing on Gretser's 1606 Ingolstadt collection, with Latin versions by Turrianus, Gretser and Genebrard.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 122029,
+     "words": "utraque lingua primus Ingolstadii edidit"
+    },
+    {
+     "line": 132835,
+     "words": "Interprete Genebrardo."
+    },
+    {
+     "line": 129653,
+     "words": "Turriano interprete,"
+    },
+    {
+     "line": 4,
+     "words": "1860 (title page)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Two tracts attack Muhammad as not from God and as demon-possessed. This is hostile polemic, not information about Muslim belief.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129273,
+     "words": "Mahometem non esse ex Deo"
+    },
+    {
+     "line": 129506,
+     "words": "hostis Dei, et a demone obsessus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Opponents often end silenced, so these read as a controversialist's own shaping of disputes, not as neutral records of real debates.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 129490,
+     "words": "Barbarus ad falsa commenta conversus"
+    },
+    {
+     "line": 133867,
+     "words": "hec barbarus conticuit"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "This scan garbles much of the Greek, and the Latin is a translation, so wording should be checked in a clean edition before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Greek often garbled"
+    },
+    {
+     "line": 129653,
+     "words": "Turriano interprete,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "front notice and Gretser's preface, lines 121455-122385, for where the tracts were written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Proving that God exists by reason alone",
+   "ref": "Opusculum III",
+   "lines": [
+    125159,
+    125346
+   ],
+   "anchor": {
+    "line": 125298,
+    "words": "Accipe aliam demonstrationem"
+   },
+   "speaker": "Theodore, answering a postmaster from Emesa who asked for proof",
+   "questions": [
+    "C2.S1"
+   ],
+   "establishes": "Theodore argues from the chain of human births and from the earth being held up that there is a Creator.",
+   "limit": "His own reasoned proofs, resting on his picture of the world; only this part of the dialogue is covered."
+  },
+  {
+   "id": "p2",
+   "label": "The righteous before Christ and baptism",
+   "ref": "Opusculum XVII",
+   "lines": [
+    129137,
+    129270
+   ],
+   "anchor": {
+    "line": 129205,
+    "words": "Quia Christus pro illis baptizatus est"
+   },
+   "speaker": "A Christian answering an unbeliever's question",
+   "questions": [
+    "C4.S5",
+    "C4.S6",
+    "C3.S7"
+   ],
+   "establishes": "Asked how the righteous before Christ could enter heaven unbaptised, he answers that water from Christ's side, dissolved into the elements, reached the bodies of the dead who believed.",
+   "limit": "One controversialist's solution. It covers only those who believed when Christ descended to the underworld; it says the water did nothing for unbelievers."
+  },
+  {
+   "id": "p3",
+   "label": "Arguing that Muhammad was not sent by God",
+   "ref": "Opusculum XIX",
+   "lines": [
+    129273,
+    129491
+   ],
+   "anchor": {
+    "line": 129313,
+    "words": "Pater meus docuit me, ut recipiam Pro"
+   },
+   "speaker": "A Christian disputing with a Muslim",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "The Christian says a prophet needs earlier prophecy or signs, and denies that Muhammad had either.",
+   "limit": "Hostile polemic in which a Christian author writes the Muslim's replies; it is not a source for what Muslims taught."
+  },
+  {
+   "id": "p4",
+   "label": "A crucified God shown credible by its humble preaching",
+   "ref": "Opusculum XXI",
+   "lines": [
+    129642,
+    130021
+   ],
+   "anchor": {
+    "line": 129879,
+    "words": "Doceo quomodo, ut paulo ante promisi"
+   },
+   "speaker": "Theodore and a learned Muslim",
+   "questions": [
+    "C11.S4",
+    "C13.S3"
+   ],
+   "establishes": "Theodore argues that so unattractive a message, promising hardship, could only have won nations because signs done in the crucified Christ's name confirmed it.",
+   "limit": "An apologetic thought experiment with ten imagined rulers; the Christian share of humanity it claims is his own unsupported figure."
+  },
+  {
+   "id": "p5",
+   "label": "How bread becomes the body of Christ",
+   "ref": "Opusculum XXII",
+   "lines": [
+    130026,
+    130182
+   ],
+   "anchor": {
+    "line": 130172,
+    "words": "Ponit sacerdos panem super"
+   },
+   "speaker": "Theodore answering a Muslim",
+   "questions": [
+    "C7.S2",
+    "C11.S4"
+   ],
+   "establishes": "He says the Holy Spirit changes the bread and wine when the priest prays, as the body turns food into flesh and blood.",
+   "limit": "An analogy made to persuade a Muslim; one author's account of the eucharist. The same tract also circulated under the name of Samonas of Gaza."
+  },
+  {
+   "id": "p6",
+   "label": "Why Christians take only one wife",
+   "ref": "Opusculum XXIV",
+   "lines": [
+    130239,
+    130552
+   ],
+   "anchor": {
+    "line": 130303,
+    "words": "quod tempus videtur tibi magis indiguisse"
+   },
+   "speaker": "Theodore answering a Muslim",
+   "questions": [
+    "C8.S4",
+    "C11.S4"
+   ],
+   "establishes": "He defends marriage to one wife from Adam, from household peace and from fairness, against the Muslim allowance of four wives and concubines.",
+   "limit": "Argument against another religion's law; it does not show how Christian or Muslim households actually lived."
+  },
+  {
+   "id": "p7",
+   "label": "Whether endless punishment is just",
+   "ref": "Question from an Origenist",
+   "lines": [
+    132671,
+    132785
+   ],
+   "anchor": {
+    "line": 132730,
+    "words": "Omnem justitiam, vel ex Dei lege"
+   },
+   "speaker": "Theodore (Abucara) and an Origenist",
+   "questions": [
+    "C3.S2",
+    "C3.S1"
+   ],
+   "establishes": "Against the objection that short sins cannot deserve endless pain, he answers that law and nature often punish brief acts with lasting penalties.",
+   "limit": "A reply to Origenists on justice; it shows his argument, not how widely either view was held."
+  },
+  {
+   "id": "p8",
+   "label": "Good, evil and free will",
+   "ref": "Opusculum XXXV",
+   "lines": [
+    133416,
+    133867
+   ],
+   "anchor": {
+    "line": 133441,
+    "words": "Aio, hoc ex nostra socordia"
+   },
+   "speaker": "A Christian disputing with a Muslim",
+   "questions": [
+    "C2.S7",
+    "C4.S3",
+    "C11.S4"
+   ],
+   "establishes": "The Christian says God is the source of good, while evil comes from our negligence and the devil, because humans have free will.",
+   "limit": "A controversial dialogue; the Muslim position is as the Christian author frames it."
+  }
+ ]
+}

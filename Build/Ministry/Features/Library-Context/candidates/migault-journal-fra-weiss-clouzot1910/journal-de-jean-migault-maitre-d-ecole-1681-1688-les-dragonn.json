@@ -1,0 +1,407 @@
+{
+ "schema_version": 1,
+ "work_key": "migault-journal-fra-weiss-clouzot1910/journal-de-jean-migault-maitre-d-ecole-1681-1688-les-dragonn",
+ "file": "migault_journal-fra_weiss-clouzot1910.txt",
+ "title": "The Journal of Jean Migault, schoolmaster, on the dragonnades in Poitou, 1681-1688 (French)",
+ "row_ids": [
+  "migault_journal-fra_weiss-clouzot1910--journal-de-jean-migault-maitre-d-ecole-1681-1688-2",
+  "migault_journal-fra_weiss-clouzot1910--journal-de-jean-migault-maitre-d-ecole-1681-1688"
+ ],
+ "work_lines": [
+  1361,
+  9088
+ ],
+ "in_brief": "A Reformed schoolmaster in Poitou tells his children how soldiers were used to force conversions, how his wife died, how he signed under imprisonment and grieved for it, and how the family reached the Netherlands. It is in French, edited in 1910.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jean Migault writes in his own voice to his children and signs the dedication.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1871,
+     "words": "Mes chers enfans,"
+    },
+    {
+     "line": 1852,
+     "words": "D'Amsterdam, au mois de septembre"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "Migault was born on 24 December 1644, taught school, and was reader and scribe in the Reformed church at Mougon, as well as a notary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8495,
+     "words": "né le 24 décembre 1644 au lieu des Tou"
+    },
+    {
+     "line": 1977,
+     "words": "J'avois commencé à faire la lecture"
+    },
+    {
+     "line": 2067,
+     "words": "un office de notaire, duquel le seigneur"
+    },
+    {
+     "line": 2122,
+     "words": "année pour continuer mes fonctions de"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The first part is headed as begun at Mauzé in April 1683. Migault wrote the continuation in Amsterdam, after the Edict of Nantes was revoked, and signs it September 1689.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1869,
+     "words": "Commencé à Mauzé au mois d'Avril"
+    },
+    {
+     "line": 1399,
+     "words": "J'avay commancé mon journal dès Mauzé"
+    },
+    {
+     "line": 3962,
+     "words": "trouvé à propos, mes chers enfans, de vous"
+    },
+    {
+     "line": 8216,
+     "words": "D'Amsterdam, au mois de septembre 1689"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Soon after his wife's death he began writing so that the youngest children would know their mother and what she suffered when open persecution began in 1681.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1746,
+     "words": "retirée en son repos -, je pris un singulier"
+    },
+    {
+     "line": 1753,
+     "words": "C'estoit afin que les plus petits de vous"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He writes for his children. To Gabriel he asks that his copy not be shown to others for amusement at his poor French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1428,
+     "words": "Et je veux t'advertir ijeij de ne faire voir"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The Journal is in French; Migault says he is not used to writing and cannot speak good French as he would like.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1420,
+     "words": "parler bon françois comme je le souhai"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He reads the dispersion as God's just anger, above all at contempt for Scripture, and urges his children to amend their lives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1843,
+     "words": "mépris de sa sainte Parole a été le princi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a family memoir of persecution, flight and refuge, followed by a genealogy Migault drew up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1871,
+     "words": "Mes chers enfans,"
+    },
+    {
+     "line": 3962,
+     "words": "trouvé à propos, mes chers enfans, de vous"
+    },
+    {
+     "line": 8225,
+     "words": "GENEALOGIE de JEAN MIGALLT"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editors knew two copies Migault made: one for his daughter Marie, dated Emden 1702, and one for his son Gabriel, kept at Bremen. Their wording sometimes differs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 394,
+     "words": "Jean Migault lui-même et datée d'Emden"
+    },
+    {
+     "line": 570,
+     "words": "La rédaction des deux manuscrits n'est"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The 1910 editors, Weiss and Clouzot, print Marie's copy with additions from Gabriel's. They added punctuation, paragraphs and chapters but largely kept Migault's irregular spelling.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 598,
+     "words": "plus dans le manuscrit de Brème, nous"
+    },
+    {
+     "line": 647,
+     "words": "avons donc partout suppléé la ponctua"
+    },
+    {
+     "line": 660,
+     "words": "récit en paragraphes et même en chapi"
+    },
+    {
+     "line": 662,
+     "words": "respecté l'orthographe variable et parfois"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editors trace the earlier printed French text to a French retranslation of an 1824 London English version, which lacked pages on Migault's abjuration.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 252,
+     "words": "cation avaient retraduit en français la tra"
+    },
+    {
+     "line": 266,
+     "words": "une lacune importante dans son petit volu"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The editors say W. Anderson's English version was made from the French edition of 1825-1840, not from Migault's manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 308,
+     "words": "retraduit dans cette langue, l'édition fran"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The 1910 editors judge him simple, sincere and impartial, and say nearly all the people he names can be found in other documents of the time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 733,
+     "words": "Sa qualité mai tresse c'est la sim"
+    },
+    {
+     "line": 799,
+     "words": "contemporains, et qu'on a pu retrouver"
+    },
+    {
+     "line": 806,
+     "words": "Quant à son impartialité, il suffît de"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editors correct small slips in their notes. One says Migault dates the ban on Reformed notaries slightly wrongly; another says his memory misquotes two lines of a psalm.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2105,
+     "words": "Migault commet ici une légère erreur"
+    },
+    {
+     "line": 8003,
+     "words": "La mémoire de Migault lui fait citer incor"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he writes, to his children",
+   "ref": "Avertissement à mes Enfans",
+   "lines": [
+    1716,
+    1853
+   ],
+   "anchor": {
+    "line": 1753,
+    "words": "C'estoit afin que les plus petits de vous"
+   },
+   "speaker": "Jean Migault",
+   "questions": [],
+   "establishes": "Migault explains that he first wrote to make his wife known to the youngest, then continued, so that his children would give thanks and live in the fear of God.",
+   "limit": "His own stated purposes, written in exile after the events; the memoir is shaped to teach his children."
+  },
+  {
+   "id": "p2",
+   "label": "The dragoons arrive at Mougon",
+   "ref": "Première visite des dragons, 22 August 1681",
+   "lines": [
+    2391,
+    2962
+   ],
+   "anchor": {
+    "line": 2395,
+    "words": "mardi 22 jour d'aoust de ladite année 1G81"
+   },
+   "speaker": "Jean Migault",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Cavalry billeted on Protestant homes demanded conversion, ruined households and ill-treated his wife. Catholic neighbours hid the couple, a curate helped her get away, and they escaped by night.",
+   "limit": "One family's experience in one Poitou parish, told by a participant; his picture of the soldiers is that of their victim."
+  },
+  {
+   "id": "p3",
+   "label": "His wife's death",
+   "ref": "Journal, first part, ending April 1683",
+   "lines": [
+    3786,
+    3931
+   ],
+   "anchor": {
+    "line": 3900,
+    "words": "Pseaume 17 :"
+   },
+   "speaker": "Jean Migault to his children",
+   "questions": [],
+   "establishes": "His dying wife blesses her child and sings psalms in her sleep; he recalls her love of Scripture, martyr stories and consolations against death.",
+   "limit": "A husband's memorial written soon afterward, offering her to the children as an example."
+  },
+  {
+   "id": "p4",
+   "label": "Worship at Mauzé while most temples are closed",
+   "ref": "Mauzé. Nouvelles persécutions",
+   "lines": [
+    4132,
+    4245
+   ],
+   "anchor": {
+    "line": 4174,
+    "words": "lorsqu'on célébroit la sainte Cène"
+   },
+   "speaker": "Jean Migault",
+   "questions": [
+    "C7.S2",
+    "C9.S1"
+   ],
+   "establishes": "With most Reformed worship condemned, crowds came to Mauzé, filling houses on Saturday nights. They were too many to be known when tokens were given out for the Lord's Supper.",
+   "limit": "Migault's memory of one surviving church; the editors' footnote, not Migault, explains who was excluded from communion."
+  },
+  {
+   "id": "p5",
+   "label": "A daughter refuses to sign, and the refuge at Olbreuse",
+   "ref": "Suite du Journal, winter 1685-1686",
+   "lines": [
+    4787,
+    4998
+   ],
+   "anchor": {
+    "line": 4860,
+    "words": "jamais voulu signer l'abjuration"
+   },
+   "speaker": "Jean Migault",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Jeanneton will not sign despite ill treatment, though the curé writes an act anyway; the Olbreuse household shelters many refugees at its own cost.",
+   "limit": "A father's account of his daughter; the act of abjuration in the footnote records the curé's side.",
+   "read_with": "The editors' footnote printing the curé's act."
+  },
+  {
+   "id": "p6",
+   "label": "Prison at La Rochelle, his signature and remorse",
+   "ref": "La tour Saint-Nicolas, February-March 1686",
+   "lines": [
+    5253,
+    5630
+   ],
+   "anchor": {
+    "line": 5582,
+    "words": "j'en fus sorti. L'horreur de mon péché se"
+   },
+   "speaker": "Jean Migault",
+   "questions": [
+    "C9.S2",
+    "C4.S4"
+   ],
+   "establishes": "Arrested, he stays firm for three weeks. Four days after hearing of his children's plight he asks to leave, signs a paper unread though sure what it said, and is overwhelmed by shame.",
+   "limit": "His own confession years later, stated as sin; it shows how one man understood giving way, not how all did."
+  },
+  {
+   "id": "p7",
+   "label": "Thanksgiving and public acknowledgement at Rotterdam",
+   "ref": "Sauvés. En Hollande, May 1688",
+   "lines": [
+    7995,
+    8033
+   ],
+   "anchor": {
+    "line": 8032,
+    "words": "l'action, confessant publiquement leur pé"
+   },
+   "speaker": "Jean Migault",
+   "questions": [
+    "C9.S2",
+    "C4.S4"
+   ],
+   "establishes": "The escaped party give thanks on Sunday and hear Jurieu; on Wednesday those who had fallen as Migault did confess their fault publicly before the church.",
+   "limit": "A brief report of one occasion; the editor's note explains the Refuge custom and is not part of Migault's text."
+  }
+ ]
+}

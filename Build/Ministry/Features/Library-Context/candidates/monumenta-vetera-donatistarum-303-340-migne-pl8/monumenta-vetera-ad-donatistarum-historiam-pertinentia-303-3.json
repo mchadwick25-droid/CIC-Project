@@ -161,10 +161,14 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "Migne's headings place the documents between 303 and 321. The hearing of Felix of Aptunga stands under 314, with the consuls Volusianus and Annianus.",
+   "statement": "The year headings over the documents run from 303 to 321, though the scan garbles several; the section's title extends to 350. Felix of Aptunga's hearing stands under 314, with the consuls Volusianus and Annianus.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 23,
+     "words": "AB ANNO CHRISTI CCCIII AD ANNUM CCCL"
+    },
     {
      "line": 26,
      "words": "ANNO CHRIST! CCCIII"

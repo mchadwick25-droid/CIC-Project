@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf113-chrysostom-homilies-galatians-philemon/homilies-on-titus",
+ "file": "npnf113_chrysostom-homilies-galatians-philemon.xml",
+ "title": "John Chrysostom's homilies on Titus",
+ "row_ids": [
+  "npnf113_chrysostom-homilies-galatians-philemon--homilies-on-titus"
+ ],
+ "work_lines": [
+  49872,
+  52330
+ ],
+ "in_brief": "Six homilies by John Chrysostom on Paul's letter to Titus, each closing with moral exhortation. An 1843 preface places them at Antioch. They treat the burdens of bishops, Jewish observances, women's teaching, slaves, new birth, almsgiving and patience in trouble. They contain harsh words about Jews and slaves.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume heads this series as homilies of St John Chrysostom, archbishop of Constantinople, on Paul's Epistle to Titus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49879,
+     "words": "homilies of St. John Chrysostom,"
+    },
+    {
+     "line": 49887,
+     "words": "epistle of St. paul the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "The 1843 preface places these homilies at Antioch because Homily III mentions Daphne and the cave of Matrona.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39312,
+     "words": "The Homilies on the Epistle to"
+    },
+    {
+     "line": 39313,
+     "words": "Titus are fixed at Antioch by the mention of Daphne"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The preface notes that a passage in Homily I seems to put the preacher in a father's place over the people, but judges that he speaks as one of a clergy under another, its bishop.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39314,
+     "words": "A passage in Hom. i. (4) seems to place him"
+    },
+    {
+     "line": 39316,
+     "words": "But the whole context seems"
+    },
+    {
+     "line": 39318,
+     "words": "speak as one of a body of clergy"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Six homilies comment on the letter verse by verse, each with a closing section marked \"Moral\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49898,
+     "words": "Titus i. 1–4"
+    },
+    {
+     "line": 52000,
+     "words": "Titus iii. 8–11"
+    },
+    {
+     "line": 52149,
+     "words": "For what reason then was He maintained by women"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Chrysostom reads the letter as Paul's, written while he was free, and probably before Second Timothy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49930,
+     "words": "Some time seems to have since"
+    },
+    {
+     "line": 49950,
+     "words": "seems to have been written before that to Timothy"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The English translates a Greek original. The 1843 preface says the differences among its textual witnesses are slight and affect the Greek more than the translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39338,
+     "words": "differences are, however, slight"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This is the Oxford translation, credited to James Tweed with some notes, edited with added notes by Philip Schaff. The 1843 preface says the New Paris edition of the Greek was chiefly used.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39279,
+     "words": "The Oxford Translation Edited,"
+    },
+    {
+     "line": 39332,
+     "words": "For the Translation and some"
+    },
+    {
+     "line": 39334,
+     "words": "The text of the New Paris edition has been chiefly used"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The preacher speaks sharply against Jews. He says they are no longer called the elect, and calls Jewish tenets fables.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50036,
+     "words": "They are not the"
+    },
+    {
+     "line": 50903,
+     "words": "The Jewish tenets were fables in"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "He calls slaves as a group passionate and hard to teach, blaming upbringing and masters' neglect, not their nature, though he later calls them a class naturally self-willed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51316,
+     "words": "the race of"
+    },
+    {
+     "line": 51318,
+     "words": "not from their nature, God"
+    },
+    {
+     "line": 51341,
+     "words": "imposing a restraint upon a class naturally so"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the 1843 preface, lines 39288-39349, and the series with its notes, lines 49872-52330"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the 1843 preface, lines 39288-39349, and the openings and closings of the six homilies, lines 49872-52330"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Complaints against a bishop, and his burdens",
+   "ref": "Homily I, Moral",
+   "lines": [
+    50221,
+    50340
+   ],
+   "anchor": {
+    "line": 50245,
+    "words": "One who holds the Episcopal"
+   },
+   "speaker": "Chrysostom, voicing critics' complaints in order to answer them",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "He describes church members who call a bishop a thief when asked for money, and fault his meals, baths, mount and servants. He defends the bishop but says violence or luxury deserve blame.",
+   "limit": "A defence of church leaders by one of the clergy. The complaints are reported by him, and no particular case is named."
+  },
+  {
+   "id": "p2",
+   "label": "A married man may be bishop",
+   "ref": "Homily II, on Titus 1:5-6",
+   "lines": [
+    50395,
+    50453
+   ],
+   "anchor": {
+    "line": 50414,
+    "words": "showing that it is not an unholy thing in itself"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "He says Paul's rule answers heretics who condemned marriage: a married man may hold the office, but not one who married a second time. A bishop's children show whether he can lead.",
+   "limit": "One preacher's reading of the verse, not a record of who was in fact ordained."
+  },
+  {
+   "id": "p3",
+   "label": "Jewish fasts, Daphne and clean food",
+   "ref": "Homily III, on Titus 1:13-16",
+   "lines": [
+    50862,
+    51012
+   ],
+   "anchor": {
+    "line": 50889,
+    "words": "who observe the same fasts, (with the Jews,) who keep the"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He rebukes those who keep Jewish fasts and sabbaths and visit places such as Daphne, and argues that no food is unclean in itself: only sin is.",
+   "limit": "A polemic against these practices. It shows he thought some Christians needed warning, not how many, or how they explained themselves."
+  },
+  {
+   "id": "p4",
+   "label": "Women teaching at home and married to unbelievers",
+   "ref": "Homily IV, on Titus 2:3-5",
+   "lines": [
+    51151,
+    51234
+   ],
+   "anchor": {
+    "line": 51158,
+    "words": "But to women it is allowed to instruct by discourse at home"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C8.S2",
+    "C8.S4"
+   ],
+   "establishes": "He says older women should teach younger ones at home but not preside or speak at length, and urges wives of unbelievers to lead them by good example.",
+   "limit": "A male preacher's rule for women. It gives no woman's own voice."
+  },
+  {
+   "id": "p5",
+   "label": "What slaves owe their masters",
+   "ref": "Homily IV, on Titus 2:9-10, and Moral",
+   "lines": [
+    51281,
+    51378
+   ],
+   "anchor": {
+    "line": 51289,
+    "words": "and he who under any other pretext takes"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "He tells slaves to obey even harsh or non-Christian masters as service to God, so that outsiders admire the faith, and condemns taking slaves from their masters.",
+   "limit": "A preacher's instruction to the enslaved. It does not show how they received it. It includes his low view of slaves as a group."
+  },
+  {
+   "id": "p6",
+   "label": "Made new by washing and the Spirit",
+   "ref": "Homily V, on Titus 3:4-7",
+   "lines": [
+    51770,
+    51804
+   ],
+   "anchor": {
+    "line": 51777,
+    "words": "How were we drowned"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C4.S5",
+    "C4.S1"
+   ],
+   "establishes": "Commenting on the washing of regeneration, he says people needed a new birth, not a repair, and are justified by grace, not as a debt.",
+   "limit": "A short comment. The same series also insists that believers must do their part.",
+   "read_with": "p7"
+  },
+  {
+   "id": "p7",
+   "label": "Why almsgiving helps the giver",
+   "ref": "Homily VI, Moral",
+   "lines": [
+    52149,
+    52212
+   ],
+   "anchor": {
+    "line": 52182,
+    "words": "nothing is so strong and powerful to extinguish the fire of our sins as"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C10.S2",
+    "C4.S7",
+    "C10.S3"
+   ],
+   "establishes": "He says almsgiving was commanded for the giver's good, quenches the fire of sins and outranks other virtues, and he praises the sharing of goods in Acts.",
+   "limit": "Exhortation by one preacher; the picture of the first believers is his reading of Acts, not independent evidence."
+  },
+  {
+   "id": "p8",
+   "label": "When God does not deliver at once",
+   "ref": "Homily VI, closing",
+   "lines": [
+    52260,
+    52328
+   ],
+   "anchor": {
+    "line": 52283,
+    "words": "they were delivered"
+   },
+   "speaker": "Chrysostom, answering an objection he voices",
+   "questions": [
+    "C14.S2",
+    "C14.S1"
+   ],
+   "establishes": "He answers that the three in the furnace went in ready to die. Hearers should not set God a time limit, and trouble may be sent to train them.",
+   "limit": "Pastoral counsel with an illustrative persecution story that gives no names or place."
+  }
+ ]
+}

@@ -133,7 +133,7 @@
    "field": "date",
    "statement": "The prose letter is dated at Geneva on 10 June. The scan garbles the year, probably 1543, the year an 1858 editor gives for a Geneva edition with Calvin's preface.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 422,

@@ -1,0 +1,369 @@
+{
+ "schema_version": 1,
+ "work_key": "gilles-histoire-ecclesiastique-eglises-vaudoises-v/histoire-eccl-siastique-des-glises-vaudoises-de-l-an-1160-au",
+ "file": "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881.txt",
+ "title": "Pierre Gilles, Church History of the Waldensian Churches, volume 1 (to 1580)",
+ "row_ids": [
+  "gilles_histoire-ecclesiastique-eglises-vaudoises-v1-fra_1881--histoire-ecclesiastique-des-eglises-vaudoises-tome-i"
+ ],
+ "work_lines": [
+  160,
+  15218
+ ],
+ "in_brief": "The first volume of a French history of the Waldensian valleys in Piedmont, by Pierre Gilles, pastor of La Tour. It runs from 1160 to about 1580. It tells of their origins, pastors, union with the Reformed churches and persecutions, and defends them as keepers of true religion.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is Pierre Gilles, pastor of the Reformed church of La Tour, who signed the dedication there on 27 June 1643, giving his age as 72.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "PASTEUR  de  l'église  réformée  de  la  tour"
+    },
+    {
+     "line": 351,
+     "words": "A  la  Tour,  ce  27  de  juin  1643  et  de  mon  âge  le  72"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The dedication is dated 27 June 1643, and the title page, as reproduced here, reads 1644.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "M.DC.XLIV \n\nGilles  I"
+    },
+    {
+     "line": 351,
+     "words": "A  la  Tour,  ce  27  de  juin  1643"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Gilles says he was charged to gather the churches' history. The 1881 editor says the Waldensian synod of 1620 chose him, especially for events since 1600.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "Vous  sçavez  en  partie,  pourquoy,  par"
+    },
+    {
+     "line": 89,
+     "words": "choisi  par  le  Synode  Vaudois  de  1620"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "He dedicates it to the pastors, elders, deacons, other leaders and all members of the Reformed churches of the Piedmont valleys and nearby.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "LES  PASTEURS,  ANCIENS,  DIACRES"
+    },
+    {
+     "line": 200,
+     "words": "À    TOUS    LES    AUTRES  FIDÈLES"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "It is in French, though Gilles says he was first told to write in Italian, the valleys' common language; the editor says he had nearly finished it so.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "non  en  nostre"
+    },
+    {
+     "line": 99,
+     "words": "motif  principal  pour  lequel,  l'ayant  presque"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This is the 1881 Pignerol edition, with a preface by pastor P. Lantaret. Lantaret names the earlier editions as 1643 and 1655, while the title page reads 1644.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "toire de  Gilles  ;  les  deux  premières"
+    },
+    {
+     "line": 157,
+     "words": "P.  LANTARET  Vasteur"
+    },
+    {
+     "line": 182,
+     "words": "M.DC.XLIV \n\nGilles  I"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A church history. Its title gives the range 1160 to 1643; this first volume ends around 1580.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 160,
+     "words": "HISTOIRE  ECCLÉSIASTIQUE"
+    },
+    {
+     "line": 15177,
+     "words": "en  ceci,  car  il  mourut  vers  la  fin  de  l'an  1580"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Gilles writes as an insider: God freed these churches from superstitions that had crept into western Christendom, and he urges readers to imitate their fathers' constancy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 218,
+     "words": "cette-cy,  pour  les  raisons  qu'on  y  a  depuis"
+    },
+    {
+     "line": 261,
+     "words": "qui  vous  pourra  et  doit  accourager  à  imiter"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "He says he spared no cost but could not tell all he wished about the early Waldensians: they wrote little, and enemies and false brothers destroyed old writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 276,
+     "words": "pas  en  cet  œuvre  ici  tout  ce  que  vous  en"
+    },
+    {
+     "line": 293,
+     "words": "leurs  ennemis  et- quelques  faux  frères  ont"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He draws on old handwritten Waldensian books, adversaries' writings and official records; for one persecution a descendant of the commissioner lent him the originals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2512,
+     "words": "duquel  nous  avons  eu  la  communication  des"
+    },
+    {
+     "line": 307,
+     "words": "de  leurs  livres  escrits  à  la  main"
+    },
+    {
+     "line": 375,
+     "words": "en  plusieurs  livres  de  leurs  adversaires"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Gilles repeatedly answers Catholic writers, among them Theodore Belvedere, a prefect of missionary monks who printed a book on the valleys in 1636.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 709,
+     "words": "fect  papal,  des  moines  missionaires"
+    },
+    {
+     "line": 713,
+     "words": "mées des  Yalées  susdites,  imprimé  ledit  livre  l'an"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is a machine reading with misread letters, such as Yalées for Valées, and page headings inside sentences. Check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 709,
+     "words": "fect  papal,  des  moines  missionaires  esdites  Yalées"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Lantaret, the 1881 editor, endorses the historian Alexis Muston's verdict that Gilles ranks first for exactness, impartiality and moderation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "Je  ne  puis  mieux  faire  que  d'emprunter"
+    },
+    {
+     "line": 113,
+     "words": "il  est  au  premier  rang  par  son"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "uncertainty",
+   "looked_in": "how later scholarship or other held works judge Gilles's account of origins before Valdo's time: the editor's preface, dedication and chapters I-II, lines 57-1199"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the 1644 first printing was made, within this 1881 text: title and dedication, lines 160-352"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Peter Valdo's conversion and the flight from Lyon",
+   "ref": "Ch. I",
+   "lines": [
+    486,
+    600
+   ],
+   "anchor": {
+    "line": 502,
+    "words": "Ce  Pierre  Valdo,  selon  que  tesmoignent"
+   },
+   "speaker": "Gilles",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "Gilles tells how a rich merchant, shaken by a sudden death beside him, turned to scripture, fed poor pupils, and with his followers was forced from Lyon.",
+   "limit": "A seventeenth-century pastor's account of events around 1160, drawing on historians and polemic; he denies charges of shared goods and wives."
+  },
+  {
+   "id": "p2",
+   "label": "The barbes: their teaching, work and travels",
+   "ref": "Ch. II",
+   "lines": [
+    998,
+    1195
+   ],
+   "anchor": {
+    "line": 1096,
+    "words": "avoyent  appris,  et  récitoyent  par  cœur"
+   },
+   "speaker": "Gilles",
+   "questions": [
+    "C6.S1",
+    "C5.S6",
+    "C7.S4",
+    "C6.S6"
+   ],
+   "establishes": "He describes pastors who copied and taught scripture, practised trades and medicine, met in yearly synods, travelled far, mostly stayed unmarried, and held assemblies without singing.",
+   "limit": "A retrospective, admiring picture that likens their worship to Reformed use of Gilles's own day; it rests on their books and others' testimony."
+  },
+  {
+   "id": "p3",
+   "label": "The 1532 assembly at Angrogna and its dissenters",
+   "ref": "Ch. V",
+   "lines": [
+    1903,
+    2195
+   ],
+   "anchor": {
+    "line": 1915,
+    "words": "au  douziesme  de  Septembre  mille  cinq  cens  trente"
+   },
+   "speaker": "Gilles, quoting the assembly's conclusions and a letter from Bohemian pastors",
+   "questions": [
+    "C4.S3",
+    "C6.S3"
+   ],
+   "establishes": "The assembly rejected attending Mass, affirmed election against free will, held auricular confession not commanded and marriage forbidden to none; two barbes dissented and went to Bohemia.",
+   "limit": "Gilles sides with the majority and reports the dissenters through his own judgement; he says they made away with what old manuscripts they could."
+  },
+  {
+   "id": "p4",
+   "label": "A French Bible and students sent abroad",
+   "ref": "Ch. VII",
+   "lines": [
+    2566,
+    2639
+   ],
+   "anchor": {
+    "line": 2620,
+    "words": "et  imprimer  en  langue  françoise  la  saincte"
+   },
+   "speaker": "Gilles",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "Gilles reports that after pastor Gounin's execution the valleys sent students to Reformed academies; they also paid for Olivétan's French Bible, having had scripture only in handwritten copies.",
+   "limit": "Gilles's later account; he gives no print figures or date in these lines."
+  },
+  {
+   "id": "p5",
+   "label": "Deciding that armed defence was lawful",
+   "ref": "Ch. XIV",
+   "lines": [
+    5254,
+    5480
+   ],
+   "anchor": {
+    "line": 5356,
+    "words": "tel  faict ,  et  jugé  leur  estre  licite  la  défense  par"
+   },
+   "speaker": "Gilles",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "After men hired by the Pinerolo abbey raided Saint-Germain and the minister was burned, the Luserne Reformed judged armed defence lawful and sent men to protect their brothers.",
+   "limit": "The community's justification as Gilles tells it, from the persecuted side, about one local crisis."
+  },
+  {
+   "id": "p6",
+   "label": "Attending Mass under pressure, and private detestation",
+   "ref": "Ch. IV",
+   "lines": [
+    1736,
+    1776
+   ],
+   "anchor": {
+    "line": 1755,
+    "words": "de  porter  un  tesmoignage  des  Curez"
+   },
+   "speaker": "Gilles",
+   "questions": [],
+   "establishes": "Gilles says clergy pressure led many to need priests' certificates to travel, so some went to Mass against conscience while still hearing the barbes.",
+   "limit": "He calls it improper dissimulation; it concerns the valleys before the Reformation, told long after."
+  }
+ ]
+}

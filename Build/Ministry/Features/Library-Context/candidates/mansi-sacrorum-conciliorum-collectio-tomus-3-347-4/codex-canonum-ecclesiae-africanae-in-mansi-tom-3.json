@@ -233,8 +233,16 @@
    "field": "date",
    "statement": "The closing letter to Celestine is later than the 419 council. Hefele places it in 424.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Widely Accepted",
    "anchors": [
+    {
+     "line": 80865,
+     "words": "Bonifacio epifcopo"
+    },
+    {
+     "line": 69494,
+     "words": "quartam denique ad annum 424"
+    },
     {
      "file": "hefele_history-of-the-councils-v2-326-429_oxenham1876.txt",
      "line": 29629,

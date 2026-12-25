@@ -1,0 +1,301 @@
+{
+ "schema_version": 1,
+ "work_key": "gustavus-adolphus-causes-for-which-he-is-constrain/gustavus-adolphus-the-causes-to-move-with-an-armie-into-germ",
+ "file": "gustavus-adolphus_causes-for-which-he-is-constrained-to-move-into-germany_butter-bourne1631.txt",
+ "title": "Why the King of Sweden moved an army into Germany (Gustavus Adolphus, English printing)",
+ "row_ids": [
+  "gustavus-adolphus_causes-for-which-he-is-constrained-to-move-into-germany_butter-bourne1631--gustavus-adolphus-the-causes-to-move-with-an-armie-into"
+ ],
+ "work_lines": [
+  12,
+  672
+ ],
+ "in_brief": "An English printing of the Swedish king's public case for taking an army into Germany. It lists wrongs it says were done to Sweden, the plea of the town of Stralsund and the rebuff of Swedish envoys. It is one side's justification, and the scan is badly damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A public declaration giving the Swedish king's reasons why he is at length constrained to move with an army into Germany.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "The causes for which the most high and mighty Prince"
+    },
+    {
+     "line": 52,
+     "words": "Is az length conſtrained to move"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "It argues the case of Gustavus Adolphus and speaks of him as \"his Majesty\". We infer it was issued on his side; the drafter and translator are not identified here.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "Now when his Majeſty grew"
+    },
+    {
+     "line": 552,
+     "words": "there is n@ other way for his Majeltie"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The held file gives 1631 as the year of publication, taken from the host catalogue; its header says the scanned text itself shows no year.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1631 (the host record's year"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The narrative reaches a peace meeting at Lübeck in 1629 and fighting in Prussia \"all the last Summer\", so we infer it was composed after these.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 322,
+     "words": "a meeting appointed at Zabeck in the beginnin"
+    },
+    {
+     "line": 462,
+     "words": "rly all che laſt Summer in Pr"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It leaves the judgement of the king's situation to the whole Christian world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 555,
+     "words": "whole Chriftian world toj judge"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The grievances listed include intercepted letters, seized ships and goods, imperial help for Poland, the attack on Stralsund, whose envoys came to the king, and the rebuff of Swedish envoys at Lübeck.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "For firſt rhe fame"
+    },
+    {
+     "line": 144,
+     "words": "not onely unjuſtly ſpoild his Majeſties poore ſubjefts"
+    },
+    {
+     "line": 171,
+     "words": "bafſadours:'to his Majeſty into Pruſis"
+    },
+    {
+     "line": 353,
+     "words": "commanded upon peril"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is one side's justification of a war. Its account of the Emperor's forces and their motives is the case against an enemy, not a neutral report.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "he choſe rather to commendhis owne welfare"
+    },
+    {
+     "line": 552,
+     "words": "there is n@ other way for his Majeltie"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The copy held is in English. The file header describes it as an English translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Gustavus II Adolphus, king of Sweden (in English translation)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "A London printing by Nathaniel Butter and Nicholas Bourne; the header notes the imprint is garbled in the scan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "[Nathaniel Butter] and Nicholas Bourne"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The scan is badly damaged, with whole stretches unreadable. Check page images before quoting any wording.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR poor: second witness"
+    },
+    {
+     "line": 182,
+     "words": "_ - \"os A"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The closing page appears twice in the held file, and the text stops in mid-argument, so the end of the declaration cannot be read here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 564,
+     "words": "Had indeed his MajeRiie any way ayded"
+    },
+    {
+     "line": 647,
+     "words": "Had indeed his Majeftie any way ayded"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The held file's own note calls this the king's declaration of 1630. That year is the note's; it is not taken here from a date line in the text.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "The Swedish king's declaration of 1630"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and whole file, lines 12-672; only the London imprint in the header was found"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "title page and whole file, lines 12-672, for a named drafter or translator"
+  },
+  {
+   "field": "language",
+   "looked_in": "header lines 1-9 and title page lines 12-55, for the language of the original"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the king held back, then grievances from 1626",
+   "ref": "Opening pages",
+   "lines": [
+    56,
+    165
+   ],
+   "anchor": {
+    "line": 86,
+    "words": "flame z being afſured, his owne houſe"
+   },
+   "speaker": "The declaration's voice, speaking for the king in the third person",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Claims a just cause in oppressed friends, says the king first waited, then lists wrongs: intercepted letters published in false translation, aid to Poland, seized ships and a bid for the Baltic.",
+   "limit": "The king's own side's grievances, unverified here. Some lines are unreadable in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "The town of Stralsund asks for help",
+   "ref": "Stralsund narrative",
+   "lines": [
+    166,
+    315
+   ],
+   "anchor": {
+    "line": 263,
+    "words": "His Maje.ther fore of Swedeland"
+   },
+   "speaker": "The declaration's voice, speaking for the king in the third person",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Says besieged Stralsund put itself under the king's protection, and that he helped as neighbour, sharing religion and free trade, and for his own safety.",
+   "limit": "Sweden's account of the siege and of the town's right to seek a foreign protector. Pages are damaged and broken."
+  },
+  {
+   "id": "p3",
+   "label": "Peace overtures and the rebuff at Lübeck",
+   "ref": "Lübeck meeting, 1629, and after",
+   "lines": [
+    316,
+    467
+   ],
+   "anchor": {
+    "line": 350,
+    "words": "was his Majeſties faire car iage ſo requited"
+   },
+   "speaker": "The declaration's voice, speaking for the king in the third person",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Says Swedish envoys were turned away from the Lübeck talks, that approaches to the Duke of Fridland failed, and that an enemy army was sent into Prussia without declaring war.",
+   "limit": "Presents Sweden as the party seeking peace. The scan garbles much of the sequence."
+  },
+  {
+   "id": "p4",
+   "label": "No other way left but arms",
+   "ref": "Closing argument",
+   "lines": [
+    482,
+    571
+   ],
+   "anchor": {
+    "line": 554,
+    "words": "Allies ſecuritie by Armes"
+   },
+   "speaker": "The declaration's voice, speaking for the king in the third person",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Concludes that after repeated wrongs no legal remedy remains, so the king must secure himself and his allies by arms in God's name, and defends his protection of Stralsund.",
+   "limit": "A ruler's argument for war, from his own side. The page is damaged and the held text breaks off.",
+   "read_with": "Lines 576-651, a second and differently damaged copy of the same page."
+  }
+ ]
+}

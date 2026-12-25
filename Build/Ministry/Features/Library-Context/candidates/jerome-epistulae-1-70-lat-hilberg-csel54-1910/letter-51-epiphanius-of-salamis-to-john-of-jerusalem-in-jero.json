@@ -10,7 +10,7 @@
   19873,
   20689
  ],
- "in_brief": "Epiphanius defends to Bishop John an ordination he performed by force for a monastery, and urges him to leave the teaching of Origen. He also tells how he tore down a painted church curtain. It is one side of a quarrel, written in Greek and read here in Jerome's Latin.",
+ "in_brief": "Epiphanius defends to Bishop John an ordination he performed by force for a monastery, and urges him to leave the teaching of Origen. He also tells how he tore a painted church curtain. It is one side of a quarrel, written in Greek and read here in Jerome's Latin.",
  "claims": [
   {
    "id": "c1",
@@ -132,7 +132,7 @@
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "Epiphanius has heard that John is angry and threatens to write against him far and wide, after an ordination Epiphanius performed for a monastery.",
+   "statement": "Epiphanius has heard that John is angry and threatens to write against him far and wide, after an ordination Epiphanius performed, by force, for a monastery.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -143,6 +143,10 @@
     {
      "line": 19928,
      "words": "ecclesia separari, ordinauimus diaconum"
+    },
+    {
+     "line": 19971,
+     "words": "ignorantem eum et nullam penitus habentem suspicionem per"
     }
    ]
   },
@@ -246,6 +250,40 @@
     {
      "line": 20113,
      "words": "omnis uestra indignatio concitata sit, quod dixerim uobis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "Epiphanius begs John to withdraw from the heresy of Origen and from all heresies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20111,
+     "words": "generatione peruersa; et recede ab heresi Origenis et a cunctis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Because some had complained about it, Epiphanius also explains why he tore a painted curtain hanging in a church doorway at Anablata.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20626,
+     "words": "quia audiui quosdam murmurare contra me"
+    },
+    {
+     "line": 20633,
+     "words": "inueni ibi uelum pendens in foribus"
+    },
+    {
+     "line": 20637,
+     "words": "scripturarum hominis pendere imaginem, scidi illud"
     }
    ]
   }

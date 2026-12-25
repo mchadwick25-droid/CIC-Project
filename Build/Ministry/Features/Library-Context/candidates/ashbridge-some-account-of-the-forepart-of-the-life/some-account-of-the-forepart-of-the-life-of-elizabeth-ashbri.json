@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "ashbridge-some-account-of-the-forepart-of-the-life/some-account-of-the-forepart-of-the-life-of-elizabeth-ashbri",
+ "file": "ashbridge_some-account-of-the-forepart-of-the-life_curtis1904.txt",
+ "title": "Some Account of the Forepart of the Life of Elizabeth Ashbridge",
+ "row_ids": [
+  "ashbridge_some-account-of-the-forepart-of-the-life_curtis1904--some-account-of-the-forepart-of-the-life-of-elizabeth"
+ ],
+ "work_lines": [
+  392,
+  2657
+ ],
+ "in_brief": "A Quaker woman tells of her youth, forced servitude in America, a hard marriage, despair and her turn to the Friends against her husband's will. A postscript by her last husband, Aaron Ashbridge, records her later life and death.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Elizabeth Ashbridge wrote the narrative in the first person; this 1904 reprint presents it as written by her own hand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "ASHBRIDGE, WRITTEN BY"
+    },
+    {
+     "line": 397,
+     "words": "common occurrences, some of which I"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The postscript on her debts, third marriage and death is signed by Aaron Ashbridge, her husband, and is not her own writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2683,
+     "words": "In Ninth month 1746 we were married"
+    },
+    {
+     "line": 2715,
+     "words": "Aaron Ashbridge."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "It does not date its writing. It ends while she calls herself a widow, so this part was presumably written before her 1746 remarriage.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2639,
+     "words": "now a widow to submit to His will, always"
+    },
+    {
+     "line": 2683,
+     "words": "In Ninth month 1746 we were married"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "She says she was born at Middlewich in 1713. The appended account dates her death in Ireland to the 16th of Fifth month, 1755.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 409,
+     "words": "To begin with my beginning, I was born in"
+    },
+    {
+     "line": 2884,
+     "words": "Fifth month, 1755, and on the 19th her"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A spiritual autobiography: early life, emigration, forced servitude, marriages, despair, and joining the Friends against her second husband's will, told as God's dealings with her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 400,
+     "words": "therefore thought proper to make some remarks"
+    },
+    {
+     "line": 401,
+     "words": "on the dealings of Divine Goodness to me"
+    },
+    {
+     "line": 777,
+     "words": "me a servant for four years"
+    },
+    {
+     "line": 2178,
+     "words": "But all I could say was in vain"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "She says she wrote down God's dealings so that readers might take warning and shun the evils into which she had been drawn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "earnestly do I desire, that whosoever reads the"
+    },
+    {
+     "line": 405,
+     "words": "following lines, may take warning and shun"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "She writes for whoever reads the account, hoping they will take warning from it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "whosoever reads the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "She writes as a convinced Friend, looking back critically on salaried ministers and on the outward forms she once observed.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1917,
+     "words": "mercenary creatures"
+    },
+    {
+     "line": 1591,
+     "words": "emptiness of all shadows"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The held text is a 1904 London reprint in the Quaker Grey series, with A. C. Curtis's introduction, in uncorrected scan text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "London: The Astolat Press"
+    },
+    {
+     "line": 65,
+     "words": "BY A. C. CURTIS"
+    },
+    {
+     "line": 7,
+     "words": "no OCR error corrected"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Curtis describes a century-old notebook copy and judges, by comparing printed editions, that it was taken from her own manuscript. Curtis dates the known editions from 1774 to 1846.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "this copy was taken from her own manuscript"
+    },
+    {
+     "line": 148,
+     "words": "editions, of which the earliest is dated 1774"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The narrative is in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 400,
+     "words": "therefore thought proper to make some remarks"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The volume appends a testimony from the Irish National Meeting with words taken down in her last illness, and a lament on her death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2723,
+     "words": "Abstract of a Testimony from the National"
+    },
+    {
+     "line": 2923,
+     "words": "A Lamentation on the Death of Elizabeth"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Curtis judges the closing lament her mother's. It mourns \"as a dove without his mate\", yet says it was written the morning after Aaron Ashbridge's account came. Its author is not settled here.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 376,
+     "words": "bears internal evidence of having been written"
+    },
+    {
+     "line": 2964,
+     "words": "I mourn as a dove without his mate"
+    },
+    {
+     "line": 2972,
+     "words": "Written the next"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The second husband's name, Sullivan, is given by Curtis's introduction. Treat it as the editor's information, not as her words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 355,
+     "words": "Sullivan, on the subject of her changed views of"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Curtis supposes she wrote some twenty years after her first husband charmed her away from home at fourteen.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 181,
+     "words": "that, writing some twenty years after, she calls"
+    },
+    {
+     "line": 173,
+     "words": "With a child such as this Elizabeth of four"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where she wrote it: Curtis's introduction, lines 131-390, and the narrative's opening and close, lines 392-410 and 2630-2657"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A childhood seeking the right way, and a Catholic priest's terms",
+   "ref": "Chapter I, Early Days",
+   "lines": [
+    392,
+    645
+   ],
+   "anchor": {
+    "line": 630,
+    "words": "also, that whoever died out of the Pale of that"
+   },
+   "speaker": "Ashbridge",
+   "questions": [
+    "C3.S7",
+    "C6.S4"
+   ],
+   "establishes": "Her early piety, elopement at about fourteen and widowhood five months later. She thought of becoming a Catholic, but recoiled at swearing to the Pretender's claim and that all outside that Church were damned.",
+   "limit": "A later Friend's recollection of her youth; the priest's requirements are reported by her alone."
+  },
+  {
+   "id": "p2",
+   "label": "Passage to America, forced indenture and thoughts of suicide",
+   "ref": "Chapter II, She Goes to America",
+   "lines": [
+    647,
+    978
+   ],
+   "anchor": {
+    "line": 900,
+    "words": "purpose went into the garret to hang myself"
+   },
+   "speaker": "Ashbridge",
+   "questions": [
+    "C14.S8",
+    "C8.S1"
+   ],
+   "establishes": "How she was frightened into signing for four years' service, sold, and cruelly used by an outwardly religious master. She lost belief, was turned back from hanging herself, and later bought out her remaining time.",
+   "limit": "One young immigrant's memory of a fixed term of bound service, which is not evidence about lifelong slavery. The text includes self-harm."
+  },
+  {
+   "id": "p3",
+   "label": "First hearing a woman preach",
+   "ref": "Chapter III, Her Second Marriage",
+   "lines": [
+    979,
+    1135
+   ],
+   "anchor": {
+    "line": 1098,
+    "words": "you are a fool, and if ever I turn Quaker"
+   },
+   "speaker": "Ashbridge",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "At a Boston Quaker meeting she scorned a woman speaker and resolved never to preach, yet was moved by a man's prayer.",
+   "limit": "Her memory of her own prejudice, told after she had become a minister."
+  },
+  {
+   "id": "p4",
+   "label": "Despair that her sins cannot be washed away",
+   "ref": "Chapter IV, Through Deep Waters",
+   "lines": [
+    1172,
+    1369
+   ],
+   "anchor": {
+    "line": 1209,
+    "words": "Christ is not sufficient to wash it out. This"
+   },
+   "speaker": "Ashbridge",
+   "questions": [
+    "C14.S8",
+    "C13.S1"
+   ],
+   "establishes": "Months of terror, voices and temptation to suicide; a Church of England priest's advice of sacrament, diversions and a prayer book, which gave her no relief; then release after crying out in her own words.",
+   "limit": "A first-person account of intense distress, including self-harm; it is one woman's experience."
+  },
+  {
+   "id": "p5",
+   "label": "Convincement among Quaker relations in Pennsylvania",
+   "ref": "Chapter V, She Goes into Pensylvania",
+   "lines": [
+    1370,
+    1640
+   ],
+   "anchor": {
+    "line": 1449,
+    "words": "the garden, sat down, and the piece (Samuel"
+   },
+   "speaker": "Ashbridge",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Prejudice gives way: a small Quaker book moves her, she scorns her first silent meeting, then a visiting minister's preaching on baptism convinces her. She comes to expect a call to speak.",
+   "limit": "Her account of her own convincement; it shows how one Friend came in, not a set rule of admission."
+  },
+  {
+   "id": "p6",
+   "label": "Conscience against a husband's command",
+   "ref": "Chapter VIII, Her Determination",
+   "lines": [
+    2133,
+    2356
+   ],
+   "anchor": {
+    "line": 2158,
+    "words": "ready to obey all his lawful commands, but"
+   },
+   "speaker": "Ashbridge and her husband",
+   "questions": [
+    "C8.S2",
+    "C8.S4",
+    "C8.S1"
+   ],
+   "establishes": "She offers obedience in lawful things but not against conscience, walks to meeting despite threats and blows, and is led to pray publicly.",
+   "limit": "One marriage, told by the wife. It describes violence, and her patience under it is not advice."
+  },
+  {
+   "id": "p7",
+   "label": "Darkness about Christ, and a husband's partial yielding",
+   "ref": "Chapter IX",
+   "lines": [
+    2357,
+    2470
+   ],
+   "anchor": {
+    "line": 2367,
+    "words": "heard these words"
+   },
+   "speaker": "Ashbridge",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "For three weeks she was tempted to think Christ not the Son of God, yet resolved to believe till death. She read it as preparation for ministry. Her husband later stops hindering her.",
+   "limit": "Her own interpretation of the trial."
+  },
+  {
+   "id": "p8",
+   "label": "A husband who refused to fight",
+   "ref": "Chapter IX, end",
+   "lines": [
+    2575,
+    2657
+   ],
+   "anchor": {
+    "line": 2601,
+    "words": "ment he refused to fight, for which he was"
+   },
+   "speaker": "Ashbridge, reporting her husband",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Enlisting while drunk in 1740, he refused to bear arms, was whipped, and died in a hospital near London.",
+   "limit": "Second-hand: she was told what happened in the army. She praises him to balance what she said against him."
+  }
+ ]
+}

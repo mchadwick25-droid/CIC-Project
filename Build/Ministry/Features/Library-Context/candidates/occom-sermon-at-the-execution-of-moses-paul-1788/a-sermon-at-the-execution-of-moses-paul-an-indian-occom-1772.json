@@ -10,7 +10,7 @@
   19,
   1498
  ],
- "in_brief": "Samson Occom, a Native minister, preaches on sin, death and God's free gift before the execution of Moses Paul, an Indian. He speaks in turn to Paul, to ministers and to his Indian kindred. This London reprint adds an imagined-sounding dialogue and another man's missionary report.",
+ "in_brief": "Samson Occom, a Native minister, preaches on sin, death and God's free gift before the execution of Moses Paul, an Indian. He speaks in turn to Paul, to ministers and to his Indian kindred. This London reprint also carries a dialogue best read as imagined and a report of Samuel Kirkland's mission.",
  "claims": [
   {
    "id": "c1",
@@ -176,8 +176,8 @@
      "words": "bone  of  my  bone,  and  flefn  of  my  flelh"
     },
     {
-     "line": 1304,
-     "words": "My  poor  kindred"
+     "line": 1311,
+     "words": "this  beaftly  and  accurfed  fin  of  drunkennefs,  that  has"
     }
    ]
   },
@@ -326,16 +326,12 @@
  ],
  "gaps": [
   {
-   "field": "place",
-   "looked_in": "title page and sermon opening, lines 19-365; date and place taken from Love 1899, lines 7390-7610"
-  },
-  {
    "field": "authorship",
    "looked_in": "the introductory dialogue and advertisement, lines 75-306, and Love 1899, lines 7650-7700, for who wrote the dialogue"
   },
   {
    "field": "dependency",
-   "looked_in": "sermon text, lines 313-1030: it quotes scripture, Watts and Henry, but no fuller account of sources was found"
+   "looked_in": "for sources beyond the scripture, Watts and Henry he quotes: sermon text, lines 313-1030"
   }
  ],
  "passages": [
@@ -416,7 +412,7 @@
     "C9.S4"
    ],
    "establishes": "He calls the death sentence heaven's decree carried out by man, then offers pardon through Christ, who suffered in our room, to the greatest sinners.",
-   "limit": "One preacher's words to one condemned man; it assumes the execution is just and does not argue about capital punishment."
+   "limit": "One preacher's words to one condemned man. He treats the sentence as just by human and divine law, citing scripture, yet allows that earthly judges may be partial or mistaken."
   },
   {
    "id": "p5",
@@ -434,8 +430,8 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "He lists names for ministers and charges them to declare God's whole counsel, fight sin, pray and preach Christ's death and resurrection.",
-   "limit": "A charge in a sermon, offered with apology; it says nothing of how these ministers were chosen or removed."
+   "establishes": "He says God raised, qualified and authorised ministers, lists their titles, and charges them to declare God's whole counsel, fight sin, pray and preach Christ's death and resurrection.",
+   "limit": "A charge in a sermon, offered with apology. It gives one preacher's view of the office, not an account of how churches appointed these ministers."
   },
   {
    "id": "p6",
@@ -451,10 +447,11 @@
    },
    "speaker": "Occom, to the Indians present",
    "questions": [
-    "C12.S1"
+    "C12.S1",
+    "C12.S2"
    ],
-   "establishes": "He blames drunkenness for Paul's death and for poverty, hunger and danger among his people, and urges repentance and faith.",
-   "limit": "A preacher's warning, sharp by design; it is not a survey of ordinary life, and it does not weigh other causes of poverty here."
+   "establishes": "He blames drunkenness for Paul's death and for his people's poor shelter, ragged clothes, hunger and danger, and urges repentance and faith.",
+   "limit": "A preacher's warning, sharp by design, not a survey of ordinary life. He also says drinkers are cheated, and condemns men who make others drunk."
   }
  ]
 }

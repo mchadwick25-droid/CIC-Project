@@ -270,13 +270,13 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Burkitt argued in 1921 that Mani's system drew more on Western, Greek and Christian sources than recent scholars allowed, and counted Mani's title 'Paraclete' in this tract as support.",
+   "statement": "Burkitt argues from Greek terms that Mani's system has a larger Western element than scholars had admitted. The title 'Paraclete', confirmed in this tract, he thinks Mani took from the Syriac Bible.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 2755,
-     "words": "That Mani did call himself the 'Paraclete' is confirmed by Ephraim"
+     "words": "would have been taken by him from the Syriac Bible"
     },
     {
      "line": 2761,

@@ -10,26 +10,31 @@
   19,
   8085
  ],
- "in_brief": "Mrs. P. Palmer tells how a believer found a \"shorter way\" to holiness: give everything to God now and take him at his written word. Book II adds notes and diary entries on home, trials, meetings and prayer.",
+ "in_brief": "Mrs. Palmer, a Methodist, tells how a believer, evidently herself, found a \"shorter way\" to holiness: God requires it now, and faith takes him at his word. Book II adds \"Notes by the Way\", with diary entries condensed for print.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The title page names the author as Mrs. P. Palmer.",
-   "basis": "text",
+   "statement": "The title page names the author as Mrs. P. Palmer. Wheatley's 1876 Life identifies her as Phoebe Palmer and calls this her first published work.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 35,
      "words": "BY  MRS.  P:  PALMER."
+    },
+    {
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 21823,
+     "words": "Mrs.  Palmer's  first  published  work"
     }
    ]
   },
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The \"sister\" or \"traveller\" whose experience is told, mostly as \"she\", is best read as the author, whose own dated entries in Book II speak as \"I\".",
-   "basis": "inference",
+   "statement": "The \"sister\" or \"traveller\", mostly called \"she\", is the author. Wheatley's Life names Mrs. Palmer as the speaker of the opening reply, and her diary entries in Book II say \"I\".",
+   "basis": "other_source",
    "confidence": "Widely Accepted",
    "anchors": [
     {
@@ -37,8 +42,9 @@
      "words": "veller the  Bible  was  the  all-commanding  chart"
     },
     {
-     "line": 453,
-     "words": "permit the  writer  to  tell  you  just  how  that"
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 21839,
+     "words": "brother,\"  replied  IMrs.  Palmer"
     },
     {
      "line": 4288,
@@ -66,13 +72,22 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Writing of her decision to testify publicly to holiness, she says more than five years since then had proved its happy results.",
-   "basis": "text",
+   "statement": "Her diary entries leave the year blank. She says more than five years had passed since her resolve to testify to holiness; Wheatley's Life dates the experience of 27 July to 1837.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 4053,
+     "words": "Feb.  23,  18"
+    },
+    {
      "line": 1543,
      "words": "pilgrimage  of  m.orc  than  live  succeeding  yearis"
+    },
+    {
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 1569,
+     "words": "Uuder  the  date  of  July  27tli,  1837"
     }
    ]
   },
@@ -184,18 +199,18 @@
   },
   {
    "id": "c11",
-   "field": "caution",
-   "statement": "The opening dialogue puts asterisks where the brethren's group is named, though the sister belongs to it; the author says she seeks no name, sect or party.",
+   "field": "perspective",
+   "statement": "She writes as a Methodist, holding that God gave this doctrine through Wesley and others. Yet asterisks hide the group's name in the opening dialogue, and she claims devotion beyond \"name, sect, or party\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 403,
-     "words": "our  *  *  *  brethren  apprehend"
+     "line": 7455,
+     "words": "on  the  ear  and  heart  of  every  Methodist"
     },
     {
-     "line": 406,
-     "words": "a  member  of  the  denomination  alluded  to"
+     "line": 403,
+     "words": "our  *  *  *  brethren  apprehend"
     },
     {
      "line": 7912,
@@ -205,18 +220,20 @@
   },
   {
    "id": "c12",
-   "field": "relationship",
-   "statement": "She says that reading \"Philips' Guides\" greatly encouraged her, and followed its counsel in covenanting to believe on the strength of one Bible passage.",
-   "basis": "text",
+   "field": "uncertainty",
+   "statement": "Wheatley says many met her image of Christ as the altar, the \"altar phraseology\", \"with variant feelings\". He credits her with applying it afresh in her century, if not with discovering it.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3860,
-     "words": "About  this  time  \"  Philips'  Guides\"  came"
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 24205,
+     "words": "yet  of  distinct  application,  in  the  present  century"
     },
     {
-     "line": 3864,
-     "words": "to  counsel  there  given,  resolved"
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 24209,
+     "words": "variant  feelings,  have"
     }
    ]
   },
@@ -236,8 +253,8 @@
   {
    "id": "c14",
    "field": "edition",
-   "statement": "The copy held is the New York printing by Piercy and Reed; its closing note says later \"Notes by the Way\" might form another volume.",
-   "basis": "text",
+   "statement": "The copy held is a New York printing by Piercy and Reed. Wheatley's Life says the book was first issued anonymously, then given a new title page with her name; this copy has the name.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -245,8 +262,13 @@
      "words": "PIERCY     AND     REED,     PRINTERS,"
     },
     {
-     "line": 7908,
-     "words": "on  hand,  and  may  form  another  volume"
+     "line": 35,
+     "words": "BY  MRS.  P:  PALMER."
+    },
+    {
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 21990,
+     "words": "ume prepared,  its  issuance"
     }
    ]
   },
@@ -264,6 +286,25 @@
     {
      "line": 1543,
      "words": "m.orc  than  live"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "In a June 1843 letter she says her \"Shorter Way\" articles were already in print and favourably noticed; to fill the volume, she condensed notes from her first two or three years in this way.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 21864,
+     "words": "the  March  number  of  the  Repository"
+    },
+    {
+     "file": "wheatley_life-and-letters-of-mrs-phoebe-palmer_1876.txt",
+     "line": 21896,
+     "words": "condensed  the"
     }
    ]
   }
@@ -327,7 +368,7 @@
     "C4.S4"
    ],
    "establishes": "Christ is the altar; what is laid wholly on it becomes holy, the believer is bound to believe this, and must keep the offering there.",
-   "limit": "Her own reading of Exodus, Matthew, Romans and Hebrews, told as her experience; she says intention without action is not enough."
+   "limit": "Her own reading of Exodus, Matthew, Romans and Hebrews, told as her experience, and not received by all without question. She says good intentions without action are not enough."
   },
   {
    "id": "p4",
@@ -404,7 +445,7 @@
    "questions": [
     "C3.S7"
    ],
-   "establishes": "Asked about a mother sure that her son, who had left no sign of new birth, was safe, she disagrees: prayer must keep to the written Word, and such assurances can deceive.",
+   "establishes": "Asked about a mother sure that her son, who had left no sign of new birth, was safe, she disagrees: prayer must keep to the written Word, and Satan may answer prayers that do not.",
    "limit": "Her opinion, given at a supper table, about one reported case; the account says others of real piety have claimed such answers.",
    "read_with": "p8"
   },
@@ -423,9 +464,10 @@
    "speaker": "The author",
    "questions": [
     "C5.S1",
+    "C5.S1d",
     "C2.S4"
    ],
-   "establishes": "The Word is sufficient for faith and practice; God may still speak in dreams, but each person must first search the plain Scriptures.",
+   "establishes": "The Word is a sufficient rule for faith and practice. God still may speak in dreams, but the subject is open to abuse, and she searches the plain Scriptures first.",
    "limit": "One lay writer's counsel, argued from biblical examples; she reads other helps afterward and does not reject them.",
    "read_with": "p7"
   }

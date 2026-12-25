@@ -165,7 +165,7 @@
   {
    "id": "c8",
    "field": "date",
-   "statement": "It was apparently written during Evagrius's years in the Egyptian desert. Palladius begins these after the great synod of Constantinople, which his translator dates 381; the translator puts Evagrius's death in 399 or 400.",
+   "statement": "It was apparently written during Evagrius's years in the Egyptian desert. Palladius places these after the great synod of Constantinople, which his translator dates 381; the translator puts Evagrius's death in 399 or 400.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -250,7 +250,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The 1918 translator of Palladius says that only fragments of Evagrius's many works remain in Greek and Latin, suppressed for their Origenist tendency. He is speaking of the works as a whole.",
+   "statement": "The 1918 translator of Palladius says only fragments of Evagrius's many works remain in Greek and Latin, suppressed for their Origenist tendency, with much material in Syriac and Armenian. He means the works overall.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [

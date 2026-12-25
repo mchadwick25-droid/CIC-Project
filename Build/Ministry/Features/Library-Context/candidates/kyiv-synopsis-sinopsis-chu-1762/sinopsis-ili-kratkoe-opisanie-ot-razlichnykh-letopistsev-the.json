@@ -123,7 +123,7 @@
   {
    "id": "c8",
    "field": "date",
-   "statement": "The history speaks of Feodor Alekseevich as the reigning tsar, so this account was probably composed or last extended in his reign.",
+   "statement": "The history speaks of Feodor Alekseevich as the reigning tsar and tells of a second Turkish campaign against Chigirin in his time, so it was probably composed or last extended in his reign.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -134,6 +134,10 @@
     {
      "line": 8657,
      "words": "даря Нашего Царя и Великаго Князя"
+    },
+    {
+     "line": 8676,
+     "words": "О ВТОРОМЪ бЕСУРМАНСКОМЪ"
     }
    ]
   },
@@ -238,6 +242,44 @@
      "words": "check every quotation against the page images"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The closing prayer is harsh toward Muslims. It asks for the destruction of their whole race, or the turning of their state to the Orthodox monarch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9526,
+     "words": "на одолБые бесурмановЬ"
+    },
+    {
+     "line": 9528,
+     "words": "истореблене всего рода ихБ"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "A closing note from the printers to the reader calls the book Synopsis and asks for faults to be covered with love. The scan shows no press or date for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9581,
+     "words": "СЕГО ЛТОПИСЦА ошЪ ТипографовЪ"
+    },
+    {
+     "line": 9602,
+     "words": "А любовю трбхи"
+    },
+    {
+     "line": 9614,
+     "words": "благопотребную книжицу"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -300,7 +342,7 @@
     "C7.S1",
     "C9.S5"
    ],
-   "establishes": "Vladimir summons everyone to the Pochaina and priests baptise the crowd; later he orders all towns baptised, with a harsh penalty for the unwilling.",
+   "establishes": "Vladimir summons everyone to the Pochaina, on pain of being held his enemy, and priests immerse the crowd in the river. Later he orders all towns baptised, with a harsh penalty for the unwilling.",
    "limit": "A later history's account of the tenth century, told with approval."
   },
   {
@@ -356,9 +398,7 @@
     "words": "отчину , Царственный шой градЪ. КлевЬ"
    },
    "speaker": "The unnamed compiler",
-   "questions": [
-    "C9.S3"
-   ],
+   "questions": [],
    "establishes": "It praises the 1654 return of Kyiv with its churches, the Caves monastery and relics to Tsar Alexei, and Feodor's succession.",
    "limit": "Court-style praise of the ruling house; it gives no other side of 1654."
   },
@@ -379,7 +419,7 @@
     "C13.S5"
    ],
    "establishes": "Kyiv's clergy and people carried the Caves icon of the Mother of God, a piece of the cross and relics; the book credits deliverance to heaven and the tsar.",
-   "limit": "A contemporary-sounding account with a religious reading of a military event; the scan is damaged in places."
+   "limit": "The compiler's religious reading of a military event, told in praise of the tsar. The scan is damaged in places."
   }
  ]
 }

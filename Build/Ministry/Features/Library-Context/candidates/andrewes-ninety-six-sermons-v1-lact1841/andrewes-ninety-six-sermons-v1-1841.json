@@ -1,0 +1,403 @@
+{
+ "schema_version": 1,
+ "work_key": "andrewes-ninety-six-sermons-v1-lact1841/andrewes-ninety-six-sermons-v1-1841",
+ "file": "andrewes_ninety-six-sermons-v1_lact1841.txt",
+ "title": "Lancelot Andrewes, Ninety-six Sermons, volume 1 (1841 edition)",
+ "row_ids": [
+  "andrewes_ninety-six-sermons-v1_lact1841--andrewes-ninety-six-sermons-v1-1841"
+ ],
+ "work_lines": [
+  1,
+  25773
+ ],
+ "in_brief": "Andrewes's Christmas and Ash Wednesday sermons, preached to the English court under Elizabeth and James and printed after his death by royal order. This 1841 reprint follows the 1631 edition.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Volume one holds two sets of court sermons by Lancelot Andrewes: seventeen for Christmas Day, and eight on repentance and fasting for Ash Wednesday.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 294,
+     "words": "Sermons on the Nativity are seventeen"
+    },
+    {
+     "line": 324,
+     "words": "Sermons on Fasting are eight in number"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The title page gives the sermons to Lancelot Andrewes, once bishop of Winchester. The dedicators say the king told them, after the author's death, to look over his papers and print those found complete.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23,
+     "words": "LANCELOT  ANDREWES,"
+    },
+    {
+     "line": 389,
+     "words": "When  the  author  died"
+    },
+    {
+     "line": 393,
+     "words": "gave  us  a  strict  charge"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Christmas sermons, headed from 1605 to 1624, were preached before King James at Whitehall; the editor puts them across about twenty years.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1192,
+     "words": "PREACHED  UEFORE  THE"
+    },
+    {
+     "line": 1198,
+     "words": "DECEMBER,  A.D.  MDCV."
+    },
+    {
+     "line": 295,
+     "words": "were preached at intervals during a space of about twenty"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Ash Wednesday sermons run from 1598 to 1624, before Elizabeth or James. The last was prepared but never delivered.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 326,
+     "words": "between the years 1598 and"
+    },
+    {
+     "line": 330,
+     "words": "but was never actually delivered"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The dedicators, whom an editor's note identifies as Laud and Buckeridge, say many sermon notes reached them, the printed ones were complete, and they changed nothing of substance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "a  world  of  Sermon-notes"
+    },
+    {
+     "line": 433,
+     "words": "so  have  we  not  added  or  detracted"
+    },
+    {
+     "line": 685,
+     "words": "Bishops  Laud  and"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "The 1841 editor reprints the second edition of 1631, collated with those of 1641 and 1661, mostly modernising punctuation and spelling and revising many scripture references.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "carefully reprinted from the second"
+    },
+    {
+     "line": 210,
+     "words": "present mode of punctuation and orthography"
+    },
+    {
+     "line": 75,
+     "words": "Much labour has been bestowed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The first hearers were a royal court: the headings name King James or Queen Elizabeth, at Whitehall or Richmond.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1192,
+     "words": "PREACHED  UEFORE  THE"
+    },
+    {
+     "line": 18586,
+     "words": "ON  THE  TWENTY-FIRST  OF  FEBRUARY"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The headings tie each to a church day. One Ash Wednesday sermon of 1599 was preached as the Earl of Essex was setting out for Ireland.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1199,
+     "words": "BEING CHRISTMAS-DAY."
+    },
+    {
+     "line": 18589,
+     "words": "Earl of Essex was going forth upon the expedition"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The sermons are in English but lean on Latin, Greek and the church fathers. The 1841 editor warns that quotations are usually from memory, not exact.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 142,
+     "words": "rather  quoted  from  memory"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "In a fasting sermon of 1621 Andrewes speaks as one of his church's preachers, defending its set fast against people who charge its clergy with never urging fasting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21512,
+     "words": "to stop the mouths of them"
+    },
+    {
+     "line": 21513,
+     "words": "the slander of any"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The 1841 editor commends the fasting sermons to loyal members of his church as a correction for a self-indulgent age; his praise is that of an admirer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 331,
+     "words": "read with interest in the present day"
+    },
+    {
+     "line": 336,
+     "words": "are particularly well adapted to the present self-indulgent"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is uneven, with garbled headings and marginal references run into the text; the preface even reads 1811 for an 1841 book. Check the page before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 369,
+     "words": "The Feast of the Circumcision, 1811."
+    },
+    {
+     "line": 1192,
+     "words": "PREACHED  UEFORE  THE"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The 1841 editor says the texts heading the sermons come mostly from the Genevan Bible. He sets the English authorised version, and the Latin Vulgate where Andrewes had not cited it, beside them in brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "for  the  most  part  taken  from  the  Genevan  Bible"
+    },
+    {
+     "line": 202,
+     "words": "is  given  the  English  authorised"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The 1841 editor reports a charge that the sermons abound in puns and quibbles and debased English. He rejects it, allowing only occasional play upon words.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 283,
+     "words": "abound  in  puns  and  quibbles"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the sermons came to print",
+   "ref": "Dedication to King Charles",
+   "lines": [
+    375,
+    685
+   ],
+   "anchor": {
+    "line": 433,
+    "words": "so  have  we  not  added  or  detracted"
+   },
+   "speaker": "The two dedicators, signed Guil. London and Jo. Eliens, whom a note names as Laud and Buckeridge",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "They say the king ordered Andrewes's papers printed, that complete sermons were published as preached, and that nothing was added or removed to alter his sense.",
+   "limit": "The first editors' own assurance, written with warm praise for their subject. It is not an independent check of the text."
+  },
+  {
+   "id": "p2",
+   "label": "Why Christmas is kept",
+   "ref": "Nativity sermon 1 (1605), opening",
+   "lines": [
+    1185,
+    1302
+   ],
+   "anchor": {
+    "line": 1216,
+    "words": "therefore hold we this day as a high feast"
+   },
+   "speaker": "Andrewes, preaching before King James",
+   "questions": [
+    "C7.S6",
+    "C1.S2"
+   ],
+   "establishes": "Because the Son took human nature, not the angels', the church meets every year to keep the day as a high feast.",
+   "limit": "One preacher's account to a court of why the feast is kept. It does not show when or how the feast began."
+  },
+  {
+   "id": "p3",
+   "label": "Faith, works and communion",
+   "ref": "Nativity sermon 1 (1605), closing part",
+   "lines": [
+    1850,
+    2078
+   ],
+   "anchor": {
+    "line": 2040,
+    "words": "the bread which we break"
+   },
+   "speaker": "Andrewes, preaching before King James",
+   "questions": [
+    "C4.S1",
+    "C7.S2"
+   ],
+   "establishes": "Abraham's seed are those with his faith and works, joining Paul and James. He calls the communion bread a partaking of Christ's flesh, uniting hearers with him.",
+   "limit": "One sermon's brief treatment, not a full doctrine of grace or of the sacrament."
+  },
+  {
+   "id": "p4",
+   "label": "War and repentance",
+   "ref": "Repentance sermon 2 (1599), first part",
+   "lines": [
+    18578,
+    18855
+   ],
+   "anchor": {
+    "line": 18589,
+    "words": "Earl of Essex was going forth"
+   },
+   "speaker": "Andrewes, preaching before Queen Elizabeth",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "War may be lawful and even holy, offensive as well as defensive and against rebels, and a time of war is a fit time to give up sin.",
+   "limit": "Court preaching in support of a particular expedition. It argues one side of a live campaign."
+  },
+  {
+   "id": "p5",
+   "label": "Falling and getting up again",
+   "ref": "Repentance sermon 3 (1602), opening",
+   "lines": [
+    19497,
+    19812
+   ],
+   "anchor": {
+    "line": 19595,
+    "words": "if we have not"
+   },
+   "speaker": "Andrewes, preaching before Queen Elizabeth",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "No one avoids falling; God's complaint is that people do not rise and return. He separates sins of weakness, ignorance and rebellion.",
+   "limit": "A call to repentance on Jeremiah 8, preached at court. It presses hearers to return; it is not an argued doctrine of assurance."
+  },
+  {
+   "id": "p6",
+   "label": "Fasting without show",
+   "ref": "Repentance sermon 5 (1621), opening",
+   "lines": [
+    21451,
+    21634
+   ],
+   "anchor": {
+    "line": 21513,
+    "words": "the slander of any"
+   },
+   "speaker": "Andrewes, preaching before King James",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Christ takes fasting for granted and corrects only its hypocrisy, so it remains a duty; he rejects the charge that his church's preachers never urge it.",
+   "limit": "His defence against unnamed critics. It does not show how widely people fasted."
+  },
+  {
+   "id": "p7",
+   "label": "Why Lent is kept",
+   "ref": "Repentance sermon 5 (1621), on the season",
+   "lines": [
+    22388,
+    22623
+   ],
+   "anchor": {
+    "line": 22443,
+    "words": "Lent was ever in the Church"
+   },
+   "speaker": "Andrewes, preaching before King James",
+   "questions": [
+    "C7.S6",
+    "C7.S8",
+    "C7.S5"
+   ],
+   "establishes": "He argues the church may appoint fasts and that Lent comes from the apostles, citing Jerome and others; its length and manner he calls matters of discipline.",
+   "limit": "His reading of early writers, some of whose works the margin marks as spurious. It is advocacy, not a modern historical finding.",
+   "read_with": "p6"
+  }
+ ]
+}

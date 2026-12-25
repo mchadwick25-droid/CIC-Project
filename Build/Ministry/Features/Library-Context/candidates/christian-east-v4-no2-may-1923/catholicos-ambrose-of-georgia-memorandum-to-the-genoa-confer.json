@@ -10,7 +10,7 @@
   4203,
   4346
  ],
- "in_brief": "The head of the Georgian Church appeals in English print to the Genoa Conference against the occupation of his country. He tells its history, lists wrongs done to people and Church, and demands that Russian troops leave. It is one side's plea.",
+ "in_brief": "The head of the Georgian Church appeals to the Genoa Conference against the occupation of his country. He tells its history, lists wrongs done to people and Church, and demands that Russian troops leave. It is one side's plea, held here in English.",
  "claims": [
   {
    "id": "c1",
@@ -207,10 +207,14 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The scan breaks the two demands with stray marks and a page head, but the second demand, a closing hope, a blessing and the signature follow.",
+   "statement": "The scan is broken by stray marks and a page head, and the file's own header says the text breaks off. In fact the second demand, a closing hope, a blessing and the signature follow.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 8,
+     "words": "it breaks off at about line 4310"
+    },
     {
      "line": 4328,
      "words": "AMERICAN LETTER IOI"
@@ -222,6 +226,62 @@
     {
      "line": 4343,
      "words": "May the Blessing of the Lord rest on you"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "The Soviet accusation, reprinted in the journal's May 1924 number, says the Catholicos and his Council drew up the appeal in February 1922, and that an inquiry found it in his own handwriting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "christian-east_v5-no2-may-1924.txt",
+     "line": 1890,
+     "words": "In February, 1922, the Catholicos and his Council drew up"
+    },
+    {
+     "file": "christian-east_v5-no2-may-1924.txt",
+     "line": 1958,
+     "words": "Then follows the text of the Appeal by the Catholicos"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The accusation quotes the appeal in words that differ from this English text, such as \"the heavy yoke of shameful slavery\" for \"a humiliating yoke\". Exact wording should not be pressed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "christian-east_v5-no2-may-1924.txt",
+     "line": 1896,
+     "words": "obliged to submit to the heavy yoke of shameful slavery"
+    },
+    {
+     "line": 4263,
+     "words": "a humiliating yoke such as she had never experienced"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The journal reported in May 1924 that the Catholicos and those with him were condemned in March to seven years' imprisonment, and that this appeal had bulked large in his indictment.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "christian-east_v5-no2-may-1924.txt",
+     "line": 1853,
+     "words": "him were condemned in March, but the sentence was to seven"
+    },
+    {
+     "file": "christian-east_v5-no2-may-1924.txt",
+     "line": 1858,
+     "words": "which bulked. so largely in his indictment"
     }
    ]
   }
@@ -248,7 +308,7 @@
    "speaker": "Ambrose, Catholicos-Patriarch of Georgia",
    "questions": [],
    "establishes": "How the writer tells Georgia's past: protection under Russia, oppression, independence in 1917 and the invasion of 1921.",
-   "limit": "A national leader's own case, made to win foreign support; the history is his summary, and its treaty date differs from another held text."
+   "limit": "A church leader's own case, made to win foreign support; the history is his summary, and its treaty date differs from another held text."
   },
   {
    "id": "p2",
@@ -267,7 +327,7 @@
     "C9.S1"
    ],
    "establishes": "His charges: seizure of livelihoods, deportation, profaning of language and faith, persecution of clergy and loss of the Church's rights.",
-   "limit": "Stated by one side in general terms, about the year after the invasion; these lines give no numbers or named cases."
+   "limit": "One side's charges, stated in general terms, about roughly the year after the invasion."
   },
   {
    "id": "p3",
@@ -286,7 +346,7 @@
     "C9.S6"
    ],
    "establishes": "A head of a church states why he speaks on a public matter and asks an international conference for withdrawal of troops and national freedom.",
-   "limit": "Shows one leader's stance in an occupation; it does not set out a general teaching on church and politics."
+   "limit": "One leader's stance during an occupation, not a general teaching on church and politics."
   }
  ]
 }

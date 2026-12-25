@@ -227,7 +227,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "A note says Lazar dates the captive nobles' pardon to 456, while Elisha's account puts it later. The scan prints that later year as 468 here, and as a damaged '404' in another note.",
+   "statement": "A note says Lazar dates the captive nobles' pardon to 456; Elisha's account puts it later, near Yazdegerd's death in his nineteenth year. The scan prints '468' for Elisha's date; it may be damaged.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -244,8 +244,8 @@
      "words": "ce gérait en 468"
     },
     {
-     "line": 34896,
-     "words": "s'accomplit l'an 404"
+     "line": 34725,
+     "words": "dix-neuvième année son règne"
     }
    ]
   },
@@ -402,7 +402,7 @@
     "C9.S4",
     "C7.S1"
    ],
-   "establishes": "Leontius says armed clergy will face the enemy with the soldiers, though they would rather receive death than give it. The mystery is celebrated; any catechumen receives baptism and the Eucharist.",
+   "establishes": "Leontius says armed clergy want to face the enemy with the soldiers, though they would rather receive death than give it. The mystery is celebrated; any catechumen among the troops receives baptism and the Eucharist.",
    "limit": "One army on one occasion, told by a partisan of it."
   },
   {

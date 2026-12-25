@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "theodore-studite-opera-omnia-pg99-grc-lat-migne186/michael-the-monk-life-of-theodore-the-studite-pg-99-col-233",
+ "file": "theodore-studite_opera-omnia-pg99-grc-lat_migne1860.txt",
+ "title": "Life of Theodore the Studite, by Michael the Monk",
+ "row_ids": [
+  "theodore-studite_opera-omnia-pg99-grc-lat_migne1860--michael-the-monk-life-of-theodore-the-studite-pg-99-col-233"
+ ],
+ "work_lines": [
+  18761,
+  27041
+ ],
+ "in_brief": "A monk's admiring Life of Theodore, abbot of the Studios monastery, written in plain style for brothers after Theodore's body was brought home. It covers his clashes with emperors, exiles and death. Mai printed it in Greek with his Latin; editors disagree over which Life is Michael's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Mai, who first printed this Life, reports that two Vatican manuscripts name Michael the monk as its author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18768,
+     "words": "codicibus 608 et 1256, diser te inscribitur Michaeli monacho"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Another Life, printed by Sirmond, was also issued under Michael's name. Mai denies him that one, calling its author anonymous or perhaps a John.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18777,
+     "words": "non Michaelem auctorem habet"
+    },
+    {
+     "line": 375,
+     "words": "sub Michaelis monachi nomine edidit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Mai says the two Lives differ in opening and wording but scarcely in the events they tell.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18785,
+     "words": "emium quidem totum novum est"
+    },
+    {
+     "line": 18789,
+     "words": "tamen res narrate viz variant"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The writer speaks of Theodore as the supreme shepherd of 'our' recent congregation and as father. He writes as an admiring insider, not a neutral observer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18875,
+     "words": "nuperæ congregationis supremus"
+    },
+    {
+     "line": 18896,
+     "words": "apud nos exegerit, statim post ejus obitum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The preface says disciples praised Theodore in verse just after his death, and other churchmen then wrote a long account in history and panegyric style.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18896,
+     "words": "statim post ejus obitum nonnulli"
+    },
+    {
+     "line": 18900,
+     "words": "Ecclesizz sacerdotes historico more"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The writer says he writes at the bidding of reverend Fathers, because the brothers' community prefers a plainer, simpler style than the lofty earlier writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18929,
+     "words": "Sed quia ſratrum"
+    },
+    {
+     "line": 18936,
+     "words": "reverendissimi Patres, de divo hoc patriarcha"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The preface has in view a community of brothers, many of them of limited learning, who need plain and clear speech that is useful to their souls.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 18929,
+     "words": "Sed quia ſratrum"
+    },
+    {
+     "line": 18931,
+     "words": "pedestre potius atque simplicius"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a saint's Life in praise of its hero, running from birth and schooling to death, wonders and the fate of his body.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19113,
+     "words": "Primo itaque ztalis septennlo"
+    },
+    {
+     "line": 25835,
+     "words": "Sunt et alia multa, a ihaumaturgo"
+    },
+    {
+     "line": 26444,
+     "words": "Deinceps ad divi hominis finem oratio nostra"
+    },
+    {
+     "line": 26958,
+     "words": "Sacratissimum et patientissimum corpra"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "It tells of Theodore's body being brought back to Studios under Methodius, after eighteen years on an island, so it was written after that return.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 26971,
+     "words": "Annis octodecim illa in"
+    },
+    {
+     "line": 26980,
+     "words": "stante) Methodio sanctissimo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Theodore's opponents are shown in harsh abuse, the emperor Leo as rabid and dull. Speeches in the confrontations are Michael's report, shaped to defend Theodore.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 22646,
+     "words": "Quorum nibit reputans rabidus ille Leo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The Life is printed in Greek with a Latin translation that Mai says he made himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18790,
+     "words": "Latinam quoque ejusdem interpretationem"
+    },
+    {
+     "line": 8,
+     "words": "the Latin is readable, the Greek often garbled"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is Migne's 1860 reprint of Mai's text. The held file is raw scan text in two columns; its Greek is often garbled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18763,
+     "words": "Ang. Mai Biblioth"
+    },
+    {
+     "line": 8,
+     "words": "the Latin is readable, the Greek often garbled"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Mai printed the text from two Vatican manuscripts, saying he would not let the biography lie hidden in them any longer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18767,
+     "words": "Quam nos in sequentibus paginis vulgamus"
+    },
+    {
+     "line": 18789,
+     "words": "Nos hanc luculentam"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Mai's notice, lines 18761-18795; preface, lines 18809-18971; closing chapters, lines 26444-27041"
+  },
+  {
+   "field": "date",
+   "looked_in": "a year of writing: Mai's notice, lines 18761-18795; preface, lines 18868-18971; final chapter, lines 26958-27041"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why another Life was written, and for whom",
+   "ref": "ch. 1",
+   "lines": [
+    18868,
+    18971
+   ],
+   "anchor": {
+    "line": 18929,
+    "words": "Sed quia ſratrum"
+   },
+   "speaker": "Michael the monk, in his preface",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Michael names earlier tributes and accounts, then says he writes on request, in plain words, for a community that prefers simple speech.",
+   "limit": "A writer's own preface, with customary modesty about his powers. Checked here in the Latin translation."
+  },
+  {
+   "id": "p2",
+   "label": "Theodore breaks communion over the emperor's second marriage",
+   "ref": "chs. 14-15",
+   "lines": [
+    20284,
+    20535
+   ],
+   "anchor": {
+    "line": 20300,
+    "words": "patriarcha Tarasius concubinatum hunc"
+   },
+   "speaker": "Michael the monk, narrating",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Constantine VI puts away his wife and takes another; Tarasius refuses to crown them, the priest Joseph does, and Theodore with Plato withdraws from communion.",
+   "limit": "A disciple's telling that sides wholly with Theodore. One imperial case, not a general teaching on divorce."
+  },
+  {
+   "id": "p3",
+   "label": "One common wardrobe and the abbot's own manual work",
+   "ref": "ch. 22",
+   "lines": [
+    21222,
+    21306
+   ],
+   "anchor": {
+    "line": 21263,
+    "words": "nempe quod omnes qui credebant"
+   },
+   "speaker": "Michael the monk, narrating",
+   "questions": [
+    "C10.S3",
+    "C12.S2",
+    "C10.S7"
+   ],
+   "establishes": "Clothes were not privately owned but exchanged each Saturday, after the pattern in Acts; Theodore wore the common issue and worked at copying books.",
+   "limit": "An idealised picture of one monastery's rule under one abbot. It does not show how ordinary lay Christians lived."
+  },
+  {
+   "id": "p4",
+   "label": "Restoring the priest Joseph splits bishops and monks",
+   "ref": "chs. 25-26",
+   "lines": [
+    21553,
+    21871
+   ],
+   "anchor": {
+    "line": 21729,
+    "words": "Jam nos super hoc argumento dicimus"
+   },
+   "speaker": "Michael the monk, narrating and judging",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Under imperial pressure the patriarch Nicephorus restores Joseph; Theodore refuses. Michael judges both acted well, one by concession, one by strictness.",
+   "limit": "Michael's own reconciling judgement, written to defend both sides; it is not the verdict of those in the quarrel."
+  },
+  {
+   "id": "p5",
+   "label": "Theodore tells Leo the emperor cannot judge doctrine",
+   "ref": "chs. 32-34",
+   "lines": [
+    22646,
+    23126
+   ],
+   "anchor": {
+    "line": 23036,
+    "words": "que non licere regi semet judicem"
+   },
+   "speaker": "Michael's report, with speeches by Theodore and the emperor",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Theodore is reported refusing a debate before the emperor and saying apostles, prophets and teachers order matters of faith, not the ruler.",
+   "limit": "Speeches reported by an admirer. They show one monastic party's claim, not how the question was settled."
+  },
+  {
+   "id": "p6",
+   "label": "A Palm Sunday procession carrying images, then exile",
+   "ref": "chs. 36-37",
+   "lines": [
+    23380,
+    23589
+   ],
+   "anchor": {
+    "line": 23384,
+    "words": "tibus fratribus, ut sublimiter erectas haberent"
+   },
+   "speaker": "Michael the monk, with words of Theodore and the emperor",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Theodore has brothers carry holy images aloft round the monastery vineyard; Leo threatens him; Theodore advises the city abbots, frames a letter to the opponents, and is sent into exile.",
+   "limit": "One community's public act during the image dispute, told by its partisan; not ordinary Palm Sunday practice everywhere."
+  },
+  {
+   "id": "p7",
+   "label": "Theodore's last days, communion, anointing and death",
+   "ref": "chs. 64-67",
+   "lines": [
+    26565,
+    26957
+   ],
+   "anchor": {
+    "line": 26877,
+    "words": "plaque eucharistia, et oleo pro more membra"
+   },
+   "speaker": "Michael the monk, with Theodore's farewell words",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "The sick abbot dictates teaching, serves the liturgy, blesses the brothers, receives the eucharist and customary oil, and dies as they sing a psalm.",
+   "limit": "A holy death told as a model. It shows what this community valued and one use of oil for the dying."
+  }
+ ]
+}

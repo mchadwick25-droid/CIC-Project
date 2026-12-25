@@ -10,7 +10,7 @@
   10441,
   11651
  ],
- "in_brief": "Luther warns ordinary Christians against armed revolt against the clergy. He argues that Christ's word will expose the papacy and Christ's coming destroy it, and that rulers, not crowds, may act by force. He also asks people to call themselves Christians, not Lutherans, and to treat simple believers gently.",
+ "in_brief": "Luther warns ordinary Christians against armed revolt against the clergy. He argues that Christ's word will expose the papacy and Christ's coming destroy it, and that rulers, not crowds, may act against abuses. He also asks people to call themselves Christians, not Lutherans, and to treat simple believers gently.",
  "claims": [
   {
    "id": "c1",
@@ -211,7 +211,7 @@
   {
    "id": "c13",
    "field": "perspective",
-   "statement": "Luther holds that Christ's word will expose the pope and Christ's coming destroy him, while use of force belongs to the constituted authorities, not the common man.",
+   "statement": "Luther holds that Christ's word will expose the pope and Christ's coming destroy him. Action against abuses belongs to the constituted authorities, not the common man; against the clergy, he says, words and edicts suffice.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -226,6 +226,10 @@
     {
      "line": 10919,
      "words": "authority cannot be regarded as rebellion"
+    },
+    {
+     "line": 10968,
+     "words": "Words and edicts will more than suffice"
     }
    ]
   }

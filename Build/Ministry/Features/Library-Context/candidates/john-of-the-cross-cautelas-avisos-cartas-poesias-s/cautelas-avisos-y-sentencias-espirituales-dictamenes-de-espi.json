@@ -10,7 +10,7 @@
   1492,
   7231
  ],
- "in_brief": "Short Spanish counsels, sayings, letters and records from John of the Cross, edited in Toledo in 1914. Much is addressed to Carmelite nuns and friars; some letters go to laywomen. The Opinions are others' reports of his teaching, and some documents are not wholly his.",
+ "in_brief": "Short Spanish counsels, sayings, letters and records from John of the Cross, in an edition published at Toledo in 1914. Much is addressed to Carmelite nuns and friars; some letters go to laywomen. The Opinions are others' reports of his teaching, and some documents are not wholly his.",
  "claims": [
   {
    "id": "c1",
@@ -34,6 +34,10 @@
     {
      "line": 6217,
      "words": "Censura y parecer que dio el Beato Padre"
+    },
+    {
+     "line": 6950,
+     "words": "Profesión de la Hermana María de la Cruz"
     }
    ]
   },
@@ -66,7 +70,7 @@
   {
    "id": "c4",
    "field": "transmission",
-   "statement": "No autograph of the Precautions survives. The editor follows old manuscript copies, which he trusts more than the printed editions; they differ from the printed text.",
+   "statement": "The editor says no autograph of the Precautions survives. He follows old copies, which he trusts above the differing printed text, and suspects its first Spanish publisher retouched it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -77,6 +81,10 @@
     {
      "line": 295,
      "words": "es lo cierto que más fe merecen los"
+    },
+    {
+     "line": 289,
+     "words": "Yo sospecho que el primero que publicó el tratado en"
     }
    ]
   },
@@ -130,13 +138,17 @@
   {
    "id": "c8",
    "field": "audience",
-   "statement": "The editor says John wrote his letters mainly to his spiritual daughters, usually to answer their doubts and encourage them.",
+   "statement": "The editor says John wrote his letters mainly to his spiritual daughters, usually to answer doubts and encourage them. Some printed here go to laywomen, such as Doña Juana de Pedraza.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 4600,
      "words": "De que su correspondencia la"
+    },
+    {
+     "line": 5857,
+     "words": "Para una señora de Granada llamada"
     }
    ]
   },
@@ -203,7 +215,7 @@
   {
    "id": "c13",
    "field": "language",
-   "statement": "The texts are printed here in John's Spanish, not in translation; the editor discusses John's own Spanish style in the letters.",
+   "statement": "The texts are printed in Spanish, not in translation; the editor remarks on the style of John's letters.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -212,8 +224,8 @@
      "words": "Para librarte perfectamente del daño"
     },
     {
-     "line": 4600,
-     "words": "De que su correspondencia la"
+     "line": 4616,
+     "words": "Por lo que toca al estilo, es generalmente más aliñado"
     }
    ]
   },
@@ -237,7 +249,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Some letters are damaged or cut. The nuns mutilated letter XIV's autograph, and the editor fills gaps by conjecture; he notes a passage omitted from letter II.",
+   "statement": "Some letters are damaged or cut. The nuns mutilated letter XIV's autograph, and the gaps are filled by conjecture; the editor says a passage of letter II is left out for charity's sake.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -248,6 +260,23 @@
     {
      "line": 4994,
      "words": "Aquí se omite un pasaje"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The editor thinks the Sayings were probably for Mother Francisca of the Beas convent. He says nobody knows for whom John wrote the Four Counsels, and infers a lay brother.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 641,
+     "words": "toda probabilidad parece haber sido la Madre Francisca"
+    },
+    {
+     "line": 1747,
+     "words": "Este escrito no se sabe a quién le dirigió el Santo"
     }
    ]
   }
@@ -275,7 +304,7 @@
    "questions": [
     "C13.S1"
    ],
-   "establishes": "John names world, devil and flesh as the soul's enemies, says the devil usually deceives the spiritual under a show of good, and answers with obedience and humility.",
+   "establishes": "Against world, devil and flesh: the devil deceives under a show of good, met by obedience and humility; the flesh by accepting others' shaping and not choosing by taste.",
    "limit": "Counsel for people under vows in a convent; its demands on obedience and family ties are not addressed to all Christians."
   },
   {
@@ -314,7 +343,7 @@
    "questions": [
     "C13.S1"
    ],
-   "establishes": "Temptation may be met by the opposite virtue or, better, by an act of love that lifts the soul to God; beginners should also use every other help.",
+   "establishes": "Temptation may be met by the opposite virtue or, better, by an act of love that lifts the soul to God. Beginners who find that is not enough should use every other help.",
    "limit": "A report of John's teaching by one friar, declared in 1618, not John's own writing."
   },
   {
@@ -354,7 +383,7 @@
     "C7.S5",
     "C14.S8"
    ],
-   "establishes": "John tells her not to confess thoughts and impulses she neither willed nor welcomed, to confess briefly and in general, and to leave her care with God.",
+   "establishes": "John tells her not to confess thoughts and impulses she neither willed nor welcomed, at most a general lack of care; to confess faults of speech and motive; and to leave herself to God.",
    "limit": "Advice to one scrupulous nun; it is pastoral direction within the sacrament, not a general doctrine of confession."
   },
   {

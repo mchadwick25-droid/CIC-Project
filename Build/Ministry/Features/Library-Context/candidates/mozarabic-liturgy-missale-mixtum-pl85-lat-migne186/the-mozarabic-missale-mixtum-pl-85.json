@@ -201,7 +201,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "Names read at the offering run past Toledo's recovery. Leslie is unsure who earlier ones were, and doubts any Toledo bishop before Archbishop Bernard is among them.",
+   "statement": "Names read at the offering run on past the Christian recovery of Toledo. Leslie is unsure who several of the earlier ones were, and doubts any Toledo bishop before Archbishop Bernard is among them.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -218,9 +218,9 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "In the eighth-century Adoptionist quarrel Elipandus of Toledo quoted this church's liturgy for his view. Leslie holds that some of those readings had been falsified by Elipandus's party.",
+   "statement": "In the Adoptionist quarrel Elipandus of Toledo quoted this church's liturgy for his view. Some scholars thought he misread sound texts; Leslie prefers the view that his party had altered them.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 2961,
@@ -229,6 +229,14 @@
     {
      "line": 2962,
      "words": "Eodeslae saa Eiipandui in epist')la ad Albi"
+    },
+    {
+     "line": 3154,
+     "words": "ciiaise, sed non bene inleliexisse"
+    },
+    {
+     "line": 3182,
+     "words": "suut, qtiibus lubens assentior"
     }
    ]
   },
@@ -356,14 +364,14 @@
    "label": "Penitents and the people cry for mercy on Good Friday",
    "ref": "Missal, Good Friday",
    "lines": [
-    35875,
-    36060
+    35878,
+    36045
    ],
    "anchor": {
     "line": 36021,
     "words": "Te precamur Domine. P. Indulgeniia."
    },
-   "speaker": "The liturgy itself: priest, deacon and choir",
+   "speaker": "The liturgy itself: bishop, priest, deacons, clergy and people",
    "questions": [
     "C7.S5",
     "C7.S6"
@@ -376,8 +384,8 @@
    "label": "Blessing the water for baptism",
    "ref": "Missal, Easter vigil",
    "lines": [
-    39380,
-    39520
+    39178,
+    39572
    ],
    "anchor": {
     "line": 39411,
@@ -388,8 +396,8 @@
     "C7.S1",
     "C4.S5"
    ],
-   "establishes": "The priest asks God to bless the water so that those who go down into it in the Trinity's name receive forgiveness of sins and eternal salvation.",
-   "limit": "A prayer from the 1500 Missal; it does not say who was baptised or how often. Leslie's notes on other rites surround it."
+   "establishes": "The priest exorcises and blesses the water, asking that those who go down into it in the Trinity's name receive forgiveness of sins and eternal salvation.",
+   "limit": "A prayer and directions from the 1500 Missal, not a report of a baptism. The closing directions on who is baptised are badly damaged in the scan, and Leslie's notes run through the lines."
   },
   {
    "id": "p5",

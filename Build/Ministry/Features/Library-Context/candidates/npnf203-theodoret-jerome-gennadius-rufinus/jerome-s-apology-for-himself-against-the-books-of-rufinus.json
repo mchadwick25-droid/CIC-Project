@@ -246,8 +246,12 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 54280,
-     "words": "I do not say this in order to aim a blow at the seventy"
+     "line": 54039,
+     "words": "of having translated the Holy Scriptures with a view to disparage the"
+    },
+    {
+     "line": 54181,
+     "words": "I do not condemn, I do not censure the Seventy"
     },
     {
      "line": 52451,
@@ -258,7 +262,7 @@
   {
    "id": "c15",
    "field": "dependency",
-   "statement": "Book III answers a private letter from Rufinus which, the editor says, has not come down to us. Its contents are known only from Jerome's extracts and reply.",
+   "statement": "Book III answers a private letter from Rufinus which, the editor says, has not come down to us, though its details may be gathered from Jerome's reply.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

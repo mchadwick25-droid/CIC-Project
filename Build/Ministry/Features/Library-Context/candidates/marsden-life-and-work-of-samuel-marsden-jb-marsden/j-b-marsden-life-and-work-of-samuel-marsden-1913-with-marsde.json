@@ -1,0 +1,348 @@
+{
+ "schema_version": 1,
+ "work_key": "marsden-life-and-work-of-samuel-marsden-jb-marsden/j-b-marsden-life-and-work-of-samuel-marsden-1913-with-marsde",
+ "file": "marsden_life-and-work-of-samuel-marsden_jb-marsden1913.txt",
+ "title": "J. B. Marsden, Life and Work of Samuel Marsden (1913 reissue), with Marsden's letters and journals",
+ "row_ids": [
+  "marsden_life-and-work-of-samuel-marsden_jb-marsden1913--marsden-s-letters-and-journals-before-1815",
+  "marsden_life-and-work-of-samuel-marsden_jb-marsden1913--j-b-marsden-life-and-work-of-samuel-marsden-1913-with-marsden-s-letter"
+ ],
+ "work_lines": [
+  52,
+  9620
+ ],
+ "in_brief": "An admiring biography of the Church of England chaplain Samuel Marsden, by J. B. Marsden, reissued and cut in 1913. It quotes many of Marsden's letters and journal entries on New South Wales and the New Zealand mission. His words are valuable, but they reach us chosen and framed by the biographer.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "J. B. Marsden wrote the biography. The 1913 preface says he was not related to Samuel Marsden, despite the shared surname.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "THE EEV. J. B. MARSDEN"
+    },
+    {
+     "line": 112,
+     "words": "related to the missionary, but the identity of the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1913 preface says the biography first appeared fifty years earlier, published by the Religious Tract Society. The preface is dated 1 September 1913.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "Rev. J. B. Marsden, and published by the Religious"
+    },
+    {
+     "line": 252,
+     "words": "September 1st, 1913."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is James Drummond's edited reissue, printed by Whitcombe and Tombs. He omitted many pages, mainly on Tahiti, and added footnotes and letters written to Marsden.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "not preserved the whole of it. Many pages deal with"
+    },
+    {
+     "line": 158,
+     "words": "tions, have been omitted. I have reproduced letters"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The preface says the biographer used Marsden's correspondence held by two missionary societies, Sadleir's unpublished memoir, a manuscript by J. L. Nicholas, and letters from friends.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "The Rev. J. B. Marsden collected a great deal of his"
+    },
+    {
+     "line": 105,
+     "words": "manuscript prepared by Mr. John Liddiard Nicholas,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The book is a life story that quotes Marsden's letters, journal and published statements within the biographer's narrative.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2963,
+     "words": "following statement, which he published in"
+    },
+    {
+     "line": 3712,
+     "words": "held in New Zealand was Christmas Day, the"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The biographer writes as an admirer, calling Marsden a great man who was thwarted and maligned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 502,
+     "words": "splendid talents. Yet he was, in the true sense,"
+    },
+    {
+     "line": 515,
+     "words": "motives were seldom understood, and in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The biographer says he will refer to Marsden's quarrels as seldom as he can, so this is not a full account of the disputes or of the other side.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1130,
+     "words": "shall be obliged to refer as we trace his steps"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The 1913 editor says the reissue serves the publisher's wish to print Australasian works and marks the centenary of the Christmas 1814 service in New Zealand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 234,
+     "words": "There are two objects in republishing this little"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The preface presents the reissue to the general public, as an Australasian work of high educational value.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 238,
+     "words": "number of Australasian works, of a high educational"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Marsden's quoted words and the biography are in English. The editor kept the biographer's spellings of Maori names.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "I have retained the biographer's spelling of Maori"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The book's text and title page give Marsden's death as May 1838. Its index says 1837, apparently a slip.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "died May l'2th, 1838"
+    },
+    {
+     "line": 9037,
+     "words": "On Tuesday the 8th of May, 1838"
+    },
+    {
+     "line": 10127,
+     "words": "dies of erysipelas May"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Extracts from Marsden sometimes run into the biographer's narrative in this scan, so check where each quotation begins and ends before citing his words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2965,
+     "words": "their conversion: \"More than twenty years"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages and preface, lines 52-255, for where the biographer wrote"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "preface, lines 88-255, for how closely the quoted letters follow their originals"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What the 1913 editor changed and where the material came from",
+   "ref": "Preface",
+   "lines": [
+    88,
+    252
+   ],
+   "anchor": {
+    "line": 154,
+    "words": "In editing the Rev. J. B. Marsden's work"
+   },
+   "speaker": "James Drummond, the 1913 editor",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The biography's sources, the cuts and additions made in 1913, and why it was reissued.",
+   "limit": "The editor's own brief account of his changes to J. B. Marsden's work, not a collation of the two editions."
+  },
+  {
+   "id": "p2",
+   "label": "Marsden reports on the colony and New Zealanders, 1810",
+   "ref": "Letter to John Terry, 26 October 1810",
+   "lines": [
+    2575,
+    2628
+   ],
+   "anchor": {
+    "line": 2589,
+    "words": "The Catholic priests have all left us"
+   },
+   "speaker": "Samuel Marsden, writing to a friend",
+   "questions": [
+    "C16.S5"
+   ],
+   "establishes": "His view of schools, churches, the departed Catholic priests, the New Zealanders' abilities and the Boyd killings, where he says Europeans struck first.",
+   "limit": "A private letter of one Church of England chaplain, soon after his return to the colony."
+  },
+  {
+   "id": "p3",
+   "label": "Should civilisation come before the gospel?",
+   "ref": "Chapter III, the New Zealand mission plan",
+   "lines": [
+    2063,
+    2215
+   ],
+   "anchor": {
+    "line": 2196,
+    "words": "the natives.\" It is subsequently added: \"Do"
+   },
+   "speaker": "Marsden, the Church Missionary Society committee and the biographer",
+   "questions": [],
+   "establishes": "Marsden held civilisation necessary to prepare for the gospel, with teaching alongside; the biographer says the committee did not adopt that view.",
+   "limit": "Extracts chosen by the biographer to defend the Society; the committee's 1815 statement answers a charge about its early policy."
+  },
+  {
+   "id": "p4",
+   "label": "The first Sunday service in New Zealand, Christmas 1814",
+   "ref": "Chapter V, Marsden's journal",
+   "lines": [
+    3712,
+    3800
+   ],
+   "anchor": {
+    "line": 3717,
+    "words": "Duaterra passed the remaining part of the previous"
+   },
+   "speaker": "Marsden's journal, introduced by the biographer",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Duaterra built a pulpit and seats; Marsden led singing and preached on Luke 2; listeners said they did not understand, and Duaterra offered to explain.",
+   "limit": "The missionary's own account, which also welcomes British rule; the Maori response reaches us only through him."
+  },
+  {
+   "id": "p5",
+   "label": "Female convicts at the Parramatta factory",
+   "ref": "Chapter VI, letter to the Governor",
+   "lines": [
+    4140,
+    4272
+   ],
+   "anchor": {
+    "line": 4177,
+    "words": "The number of women employed at the factory is"
+   },
+   "speaker": "Marsden, in an official letter, with the biographer's framing",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "He reports women and children with no bedroom, many sleeping elsewhere, and asks for barracks, speaking of his own anguish as their minister.",
+   "limit": "A reforming chaplain's and magistrate's case to the Governor; it also judges the women's morals, and the account of them is his."
+  },
+  {
+   "id": "p6",
+   "label": "Marsden on Aboriginal people and his attempts to \"civilise\" them",
+   "ref": "Chapter IV, a self-defence he published",
+   "lines": [
+    2961,
+    3018
+   ],
+   "anchor": {
+    "line": 2991,
+    "words": "towards these people: ''One of my boys, whom"
+   },
+   "speaker": "Marsden, quoted by the biographer",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "He cites failed attempts, including an infant taken from its mother's breast and raised in his home for twelve years, to answer charges of indifference.",
+   "limit": "A defence in his own cause, its attitudes toward Aboriginal people are his, and these are words about them, not theirs."
+  },
+  {
+   "id": "p7",
+   "label": "A chaplain made a magistrate",
+   "ref": "Chapter II",
+   "lines": [
+    1056,
+    1138
+   ],
+   "anchor": {
+    "line": 1058,
+    "words": "was appointed a colonial Magistrate. Under"
+   },
+   "speaker": "The biographer",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "The biographer condemns joining minister and judge in general, but argues it was forced on Marsden and that it made him enemies.",
+   "limit": "An admirer's judgment; it defends Marsden and is a general account, not a record of his court."
+  }
+ ]
+}

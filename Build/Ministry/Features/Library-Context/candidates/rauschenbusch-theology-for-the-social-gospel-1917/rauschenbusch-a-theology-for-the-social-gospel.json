@@ -1,0 +1,404 @@
+{
+ "schema_version": 1,
+ "work_key": "rauschenbusch-theology-for-the-social-gospel-1917/rauschenbusch-a-theology-for-the-social-gospel",
+ "file": "rauschenbusch_theology-for-the-social-gospel_1917.txt",
+ "title": "Rauschenbusch, A Theology for the Social Gospel",
+ "row_ids": [
+  "rauschenbusch_theology-for-the-social-gospel_1917--rauschenbusch-a-theology-for-the-social-gospel"
+ ],
+ "work_lines": [
+  113,
+  10233
+ ],
+ "in_brief": "Walter Rauschenbusch's 1917 book, grown from lectures at Yale, argues that Christian theology must be enlarged to carry the social gospel. It reworks sin, salvation, the Kingdom of God, the sacraments, the life to come and the atonement. It is an advocate's proposal, with his own readings of the Bible and church history.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Walter Rauschenbusch wrote it. Another of his held books names him professor of church history at Rochester Theological Seminary.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59,
+     "words": "WALTER   RAUSCHENBUSCH"
+    },
+    {
+     "file": "rauschenbusch_christianity-and-the-social-crisis_1911.txt",
+     "line": 35,
+     "words": "WALTER   RAUSCHENBUSCH"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "He says he is not a doctrinal theologian by training or habit, but a teacher of church history who approaches systematic theology from outside.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 128,
+     "words": "Of my qualifications for this subject"
+    },
+    {
+     "line": 132,
+     "words": "a teacher of Church History"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The copyright page says it was published in November 1917.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "Published, November, 1917"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "It expands four lectures he gave in April 1917 on the Taylor Foundation at the Yale School of Religion, whose faculty welcomed some treatment of the social problem.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "In April, 19 17, I had the honour of delivering four"
+    },
+    {
+     "line": 121,
+     "words": "theme in Doctrinal Theology, but the Faculty"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "He writes with conservative readers in view, seeking their serious attention in the opening chapters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1012,
+     "words": "benevolent and serious attention of conservative readers"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is constructive doctrinal theology: three chapters argue that theology must be enlarged for the social gospel; the rest propose changes to particular doctrines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 263,
+     "words": "This is the main proposition of this book"
+    },
+    {
+     "line": 268,
+     "words": "book offers concrete suggestions how some of the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The author argues as an advocate: he holds the social gospel to be a permanent addition to Christian outlook and a stage in the religion's development.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "The argument of this book is built on the conviction"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The book is written in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 260,
+     "words": "We have a social gospel. We need a"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The held copy is a scan of the Macmillan printing of 1917, with scanning errors and library marks; check doubtful words against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "Published, November, 1917"
+    },
+    {
+     "line": 12,
+     "words": "NYPL RESEARCH LIBRARIES"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "He names Schleiermacher, Rothe and Ritschl as early German theologians who deserve honour for social ideas of Christianity, saying Ritschl built his ideas of the kingdoms of evil and of God on Schleiermacher.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1177,
+     "words": "Schleiermacher, Richard Rothe, and Albrecht Ritschl"
+    },
+    {
+     "line": 1181,
+     "words": "Ritschl built his essential ideas of the kingdom of evil"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "It was written during the First World War, and its remarks on war, nations and the future speak from inside that conflict.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 370,
+     "words": "The Great War has dwarfed and submerged all other"
+    },
+    {
+     "line": 8262,
+     "words": "The Great War is a"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Its judgments on Gospel history are his own, for example doubting both sayings where Jesus uses the word Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4833,
+     "words": "and both passages are of questionable authenticity"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "He marks some of his picture of heaven as personal fancy, and says only a few things can be claimed with assurance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8701,
+     "words": "Of course some of the ideas I have ventured to put"
+    },
+    {
+     "line": 8704,
+     "words": "we can claim with any assurance"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "Its nineteen chapters treat sin, salvation, the Church, the Kingdom of God, the idea of God, the Holy Spirit, baptism and the Lord's Supper, the life to come, and the atonement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "The Consciousness of Sin"
+    },
+    {
+     "line": 233,
+     "words": "The Kingdom of God"
+    },
+    {
+     "line": 243,
+     "words": "Baptism and the Lord's Supper"
+    },
+    {
+     "line": 247,
+     "words": "The Social Gospel and the Atonement"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Some of its science and language belongs to its time: it ties \"feeble-mindedness\" to inherited evil, and pictures a neglected doctrine as a \"negro servant family\" housed behind a white man's house.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2250,
+     "words": "through the channels of biological coherence. Idiocy"
+    },
+    {
+     "line": 4817,
+     "words": "negro servant family"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages and Foreword, lines 30-170, for where the expanded book was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why theology must make room for the social gospel",
+   "ref": "Chapter I",
+   "lines": [
+    256,
+    558
+   ],
+   "anchor": {
+    "line": 263,
+    "words": "This is the main proposition of this book"
+   },
+   "speaker": "Rauschenbusch",
+   "questions": [],
+   "establishes": "States the book's thesis and his account of the social gospel as the old message of salvation, enlarged to include social sin and social redemption.",
+   "limit": "An advocate's programme of 1917; its report of how far the movement had spread is his own estimate."
+  },
+  {
+   "id": "p2",
+   "label": "Original sin, partly social",
+   "ref": "Chapter VII",
+   "lines": [
+    2212,
+    2628
+   ],
+   "anchor": {
+    "line": 2221,
+    "words": "ought to be the science of redemption"
+   },
+   "speaker": "Rauschenbusch",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "He defends the doctrine of original sin as holding some truth, rejects inherited guilt as overworked, and adds that sin passes down through social tradition.",
+   "limit": "One modern theologian's revision; the older doctrine appears here only as he summarizes and judges it. His claims about inherited traits rest on the science of his day."
+  },
+  {
+   "id": "p3",
+   "label": "Personal salvation and conversion",
+   "ref": "Chapter X",
+   "lines": [
+    3538,
+    4058
+   ],
+   "anchor": {
+    "line": 3684,
+    "words": "supremacy of the common good. Salvation is the"
+   },
+   "speaker": "Rauschenbusch",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He keeps personal salvation as essential and describes it as a turn from self toward God and humanity, with tests for religious experience.",
+   "limit": "His restatement of salvation, including his own readings of Paul, John and revival preaching."
+  },
+  {
+   "id": "p4",
+   "label": "The Kingdom of God and the Church",
+   "ref": "Chapter XIII",
+   "lines": [
+    4804,
+    5343
+   ],
+   "anchor": {
+    "line": 4814,
+    "words": "This doctrine is itself the social gospel"
+   },
+   "speaker": "Rauschenbusch",
+   "questions": [
+    "C1.S1"
+   ],
+   "establishes": "He makes the Kingdom of God central, holds that the idea of the Church displaced it, and lists the consequences for theology and ethics.",
+   "limit": "His interpretation of Jesus and of church history, argued for his thesis; not evidence for what early Christians said of themselves."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism and the Lord's Supper",
+   "ref": "Chapter XVII",
+   "lines": [
+    7196,
+    7589
+   ],
+   "anchor": {
+    "line": 7354,
+    "words": "Why not connect baptism with the Kingdom of God?"
+   },
+   "speaker": "Rauschenbusch",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C7.S2"
+   ],
+   "establishes": "He reads early baptism as dedication to a coming Kingdom and the Lord's Supper as a fellowship meal of loyalty, tells how both changed, and proposes tying both to the Kingdom again.",
+   "limit": "He doubts the social gospel can add much to the sacraments, and offers these as thoughts; his history is a 1917 account."
+  },
+  {
+   "id": "p6",
+   "label": "Life after death and hell",
+   "ref": "Chapter XVIII, constructive propositions",
+   "lines": [
+    8313,
+    8740
+   ],
+   "anchor": {
+    "line": 8520,
+    "words": "ought to get theirs. But no man"
+   },
+   "speaker": "Rauschenbusch",
+   "questions": [
+    "C3.S2",
+    "C3.S3",
+    "C3.S6"
+   ],
+   "establishes": "He rejects an eternal hell and two fixed states, and proposes continued growth, just consequences and God's saving love after death.",
+   "limit": "His own hopes and reasoning; he calls parts of it personal fancy."
+  },
+  {
+   "id": "p7",
+   "label": "The public sins that killed Jesus",
+   "ref": "Chapter XIX",
+   "lines": [
+    9040,
+    9445
+   ],
+   "anchor": {
+    "line": 9400,
+    "words": "Religious bigotry, the combination of graft"
+   },
+   "speaker": "Rauschenbusch",
+   "questions": [
+    "C1.S3",
+    "C11.S1"
+   ],
+   "establishes": "He argues that Jesus bore social sins by direct experience: bigotry, graft with political power, corrupt justice, mob spirit, militarism and class contempt, without legal imputation.",
+   "limit": "Only part of his chapter on atonement, and his own theory. His motives for the Jewish leaders are partly conjecture; he also says Jesus might have met the same fate in almost any developed nation."
+  }
+ ]
+}

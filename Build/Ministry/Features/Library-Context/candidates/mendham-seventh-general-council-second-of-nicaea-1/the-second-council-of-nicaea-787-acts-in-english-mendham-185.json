@@ -53,13 +53,17 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The first session is dated 24 September 787. The contents list dates the eighth and last session to 20 October.",
+   "statement": "The first session is dated 24 September. The contents list gives the year as 787 and dates the eighth and last session to 20 October.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 6001,
      "words": "(24th of September), the eleventh indiction"
+    },
+    {
+     "line": 4222,
+     "words": "of September, 787"
     },
     {
      "line": 4631,
@@ -70,7 +74,7 @@
   {
    "id": "c4",
    "field": "place",
-   "statement": "The sessions recorded here include meetings in the great church of Sophia at Nicaea, in Bithynia, with the Gospels set out in the midst.",
+   "statement": "The first and seventh sessions met in the great church of Sophia at Nicaea, in Bithynia. The last was held in the Magnaura palace in the capital, before the rulers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -79,15 +83,19 @@
      "words": "Nice, the metropolis of Bithynia, in the great Church"
     },
     {
-     "line": 6029,
-     "words": "Gospels of God being placed in the"
+     "line": 6020,
+     "words": "pulpit of the nave of the most holy great church named"
+    },
+    {
+     "line": 30571,
+     "words": "and this took place in the palace which is called"
     }
    ]
   },
   {
    "id": "c5",
    "field": "audience",
-   "statement": "The emperors' convocation letter addresses the assembled bishops. The council's own letters here address the rulers and the clergy of Constantinople.",
+   "statement": "The emperors' convocation letter addresses the assembled bishops. The council's own letters here address the rulers, the clergy of Constantinople and Pope Adrian.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -98,13 +106,17 @@
     {
      "line": 29209,
      "words": "one to be sent to Irene and Constantine"
+    },
+    {
+     "line": 4640,
+     "words": "Final Letter and Report of the Council"
     }
    ]
   },
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "Constantine VI and Irene say they called the council to restore unity and settle the question of images, after Tarasius was chosen patriarch and asked for a general council.",
+   "statement": "Constantine and his mother Irene say they called the council to restore unity and settle the question of images, after Tarasius was chosen patriarch and asked for a general council.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -121,13 +133,17 @@
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "Tarasius says an earlier assembly at Constantinople, in August of the year before, was broken up by an angry mob backed by certain bishops.",
+   "statement": "Tarasius says an earlier assembly at Constantinople, in August of the year before, was broken up by an angry mob backed by certain bishops. Mendham's introduction dates it to September 786.",
    "basis": "text",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 6082,
      "words": "in the year now past, we were holding our sessions"
+    },
+    {
+     "line": 2393,
+     "words": "Session in the great Church of St. Peter, in the month"
     }
    ]
   },
@@ -168,7 +184,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "Mendham's title page says he translated from the originals. A preface printed with the acts, by Anastasius the Librarian, describes his own Latin version and faults earlier ones as word-for-word.",
+   "statement": "The text here is English; the title page says it was translated from the originals. A preface by Anastasius the Librarian describes his own Latin version and faults earlier ones as word-for-word.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -201,14 +217,18 @@
   },
   {
    "id": "c12",
-   "field": "edition",
-   "statement": "The contents list later documents printed by Binius after the eighth session, and say that of these only Pope Adrian's letter is noticed, through quotations in the notes.",
+   "field": "caution",
+   "statement": "The council claims delegates from every quarter. Mendham denies it: he says the bishops were mainly eastern, and that two monks only posed as legates of Alexandria and Antioch.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 4676,
-     "words": "Of these Documents only"
+     "line": 6218,
+     "words": "That this boast, more than once repeated in this Council"
+    },
+    {
+     "line": 6221,
+     "words": "only two Monks, who assumed the person and character of Legates"
     }
    ]
   },
@@ -258,7 +278,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The canons are incomplete here. Mendham gave some only as titles, and the held scan repeats pages 454-455 and jumps from Canon II to page 458.",
+   "statement": "The canons are incomplete here. Mendham gave some only as titles, and the held scan repeats pages 454-455, then jumps from Canon II to page 458. Page 462, opening the eighth session, is also missing.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -269,6 +289,10 @@
     {
      "line": 30358,
      "words": "Inasmuch as some clergymen, despising"
+    },
+    {
+     "line": 30557,
+     "words": "SESSION THE EIGHTH. 463"
     }
    ]
   }
@@ -292,13 +316,13 @@
     "line": 6205,
     "words": "unity of the Priesthood"
    },
-   "speaker": "Constantine VI and Irene, in a letter read aloud by a secretary",
+   "speaker": "Constantine and Irene, in a letter read aloud by a secretary",
    "questions": [
     "C6.S7",
     "C6.S3"
    ],
    "establishes": "The rulers say they gathered the bishops, describe Tarasius's election, promise free discussion, and ask for a decision in line with earlier councils.",
-   "limit": "This is the rulers' own account of why and how they acted. It does not show how free the debate was in practice."
+   "limit": "This is the rulers' own account of why and how they acted. Mendham's notes dispute parts of it. It does not show how free the debate was in practice."
   },
   {
    "id": "p2",
@@ -306,7 +330,7 @@
    "ref": "Session IV, reading from Leontius of Neapolis",
    "lines": [
     14578,
-    14920
+    14914
    ],
    "anchor": {
     "line": 14618,
@@ -315,7 +339,6 @@
    "speaker": "Leontius of Neapolis, read by Stephen the deacon at the papal legates' request",
    "questions": [
     "C13.S5",
-    "C11.S1",
     "C7.S4",
     "C2.S8"
    ],
@@ -328,7 +351,7 @@
    "ref": "Session V, roll of John the eastern legate",
    "lines": [
     21790,
-    22015
+    22006
    ],
    "anchor": {
     "line": 21904,
@@ -340,7 +363,7 @@
     "C11.S4",
     "C9.S5"
    ],
-   "establishes": "John blames a Jewish wizard and the caliph Yazid for the first image destruction. The papal legates then propose bringing in an image and destroying writings against images.",
+   "establishes": "John blames a Jewish wizard and the caliph Jezid for the first image destruction. The papal legates propose bringing in an image and destroying writings against images, and the council agrees.",
    "limit": "A polemical story, hostile to Jews and Muslims, told by one side. Mendham's notes set out how other accounts contradict it. It is not proof of what happened."
   },
   {
@@ -390,7 +413,7 @@
    "ref": "Canons of the council",
    "lines": [
     30329,
-    30522
+    30554
    ],
    "anchor": {
     "line": 30348,
@@ -401,7 +424,7 @@
     "C6.S1",
     "C10.S6"
    ],
-   "establishes": "Among other rules: a bishop should know the Psalter; clergy should not hold two churches; admission to priesthood or monastery must carry no presents.",
+   "establishes": "Among other rules: a bishop should know the Psalter; clergy should not hold two churches, though distant parishes short of men are excused; admission to priesthood or monastery must carry no presents.",
    "limit": "Rules show what was required or forbidden, not what was done. Several canons are only titles here, and some are missing from this scan."
   }
  ]

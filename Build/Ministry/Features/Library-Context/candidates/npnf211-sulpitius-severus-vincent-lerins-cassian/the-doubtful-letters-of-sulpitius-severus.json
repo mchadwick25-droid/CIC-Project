@@ -192,7 +192,7 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "Gennadius, writing in the fifth century, says Severus wrote many well-known letters to his sister, urging love of God and contempt of the world. He does not identify these two.",
+   "statement": "Gennadius, a later cataloguer, says Severus wrote many well-known letters to his sister, urging love of God and contempt of the world. His notice is general, so it cannot prove these two genuine.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -206,7 +206,7 @@
   {
    "id": "c11",
    "field": "occasion",
-   "statement": "The short letters have everyday causes: sending a cook to Paul's kitchen, protecting a former stage performer, protesting to Salvius over threatened farm workers, and asking for a letter.",
+   "statement": "Four of the five short letters have everyday causes: sending a cook to Paul's kitchen, protecting a former stage performer, protesting to Salvius over threatened farm workers, and asking for a letter.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [

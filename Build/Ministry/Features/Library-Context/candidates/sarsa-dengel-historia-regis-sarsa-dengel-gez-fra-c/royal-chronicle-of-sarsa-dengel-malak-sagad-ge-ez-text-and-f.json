@@ -1,0 +1,432 @@
+{
+ "schema_version": 1,
+ "work_key": "sarsa-dengel-historia-regis-sarsa-dengel-gez-fra-c/royal-chronicle-of-sarsa-dengel-malak-sagad-ge-ez-text-and-f",
+ "file": "sarsa-dengel_historia-regis-sarsa-dengel-gez-fra_conti-rossini1907.txt",
+ "title": "Royal chronicle of King Sarsa Dengel (Malak Sagad) of Ethiopia",
+ "row_ids": [
+  "sarsa-dengel_historia-regis-sarsa-dengel-gez-fra_conti-rossini1907--royal-chronicle-of-sarsa-dengel-malak-sa"
+ ],
+ "work_lines": [
+  9554,
+  18383
+ ],
+ "in_brief": "A court chronicle of the Ethiopian king Sarsa Dengel, written in Ge'ez and read here in Conti Rossini's 1907 French. Its anonymous author praises the king's wars, anointing and conversions. It is hostile to the king's enemies, especially Ethiopian Jews.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A court chronicle of King Sarsa Dengel (Malak Sagad), chiefly his wars. The editor calls it the fourth and last part of a collection beginning with King Lebna Dengel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9557,
+     "words": "quarla et ultima pars est magnae historicae"
+    },
+    {
+     "line": 9673,
+     "words": "Ecrivons le livre de l'histoire du roi Sarsa Dengel"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor says the author's name is unknown and calls him a churchman attached to the royal house. A margin note in one manuscript names a Walda Haymanot, perhaps only a scribe.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9623,
+     "words": "noraen compertum nonhabemus"
+    },
+    {
+     "line": 9630,
+     "words": "virum ecclesiasticum fuisse"
+    },
+    {
+     "line": 9624,
+     "words": "ima margine codicis Oxoniensis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "The editor says the author tells what he saw and heard, partly from the king himself, and served the king at court and on campaign from at least the reign's sixth year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9567,
+     "words": "ex auditu et visu narr"
+    },
+    {
+     "line": 9570,
+     "words": "cornes fuit, tumin aula cum in bellicis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The editor holds that one author wrote the whole book, against Saineanu. He still asks whether another hand is behind the Paris and Frankfurt manuscripts, which differ widely from the Oxford one in places.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9600,
+     "words": "Unum eumdemque auctorem esse censemus"
+    },
+    {
+     "line": 9602,
+     "words": "aliani sententiam proponebat"
+    },
+    {
+     "line": 9615,
+     "words": "auctorem alium esse"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The 1906 editor says the first seven books were written at the king's order in Aksum just after the 1579 coronation, the eighth in 1580, and the rest by 1591, following the Oxford manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9564,
+     "words": "Scripta estbaec historiae nostrae sectio"
+    },
+    {
+     "line": 9578,
+     "words": "quasi suae historiae appendicem"
+    },
+    {
+     "line": 9591,
+     "words": "reliqua aestate anni"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The chronicle dates the end of its history of the war with the Jews to the eighteenth year of the reign, which the translator's note puts in 1580.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14827,
+     "words": "L'histoire des Juifs"
+    },
+    {
+     "line": 14830,
+     "words": "la 18\" année du règne du roi Malak Sagad"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The author says he wrote not for praise or worldly glory but to obey his master's orders, and asks learned readers to pardon his plain style.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13812,
+     "words": "n'est pas pour recueillir"
+    },
+    {
+     "line": 13817,
+     "words": "pour obéir aux ordres de son maître"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It addresses learned readers, called brothers and teachers, and hopes that all who read or hear it will praise God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14835,
+     "words": "mes frères, docteurs, qui lisez et"
+    },
+    {
+     "line": 13782,
+     "words": "ceux qui liront et ceux qui écouteront"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The voice is wholly the king's: his rule is God's will, his rebels are wicked, and he is praised as a prophet and as a new apostle.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9724,
+     "words": "existait par la volonté du Seigneur"
+    },
+    {
+     "line": 12699,
+     "words": "qu'il est roi et prophète"
+    },
+    {
+     "line": 16043,
+     "words": "le nouvel apôtre"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "It is hostile to Ethiopian Jews, whom it calls Falasha, and to their faith. It reports killing and enslaving them as God-given victory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15094,
+     "words": "car ils ont versé notre sanjf depuis"
+    },
+    {
+     "line": 15139,
+     "words": "Louange au Seigneur (jui fit une œuvre puissante"
+    },
+    {
+     "line": 17358,
+     "words": "l'enfer la suivait"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The author weaves in biblical quotation and comparison, and says he chose eight chapters after Joseph son of Gorion's history of the Jews, later extending to nine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13839,
+     "words": "Joseph, fils de Gorion, en écrivant"
+    },
+    {
+     "line": 15483,
+     "words": "division en huit chapitres du livre de Joseph"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The chronicle is in Ge'ez, with a French translation by Conti Rossini. The editor says some phrases smack more of Arabic than of Ethiopic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9640,
+     "words": "magis arabicum"
+    },
+    {
+     "line": 9551,
+     "words": "K. CONTI ROSSINI"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The 1907 Paris and Leipzig edition gives Ge'ez and French. In the French, italics marked words the translator added, so check the page image where wording matters.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9537,
+     "words": "LIPSIAE : OTTO HARRASSOWITZ"
+    },
+    {
+     "line": 18053,
+     "words": "Les mots imprimés dans notre version en caractères italiques"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor knows Oxford, Paris and Frankfurt manuscripts. He says the Oxford copy was written during the reign, and that Pedro Paez used the other narrative for his history of Ethiopia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9608,
+     "words": "Codex Oxoniensis ipso Malak Sagad"
+    },
+    {
+     "line": 9611,
+     "words": "usus est in concinnando libco"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "There is a gap from Easter 1580 to November 1585, which the editor cannot explain, and the last years of the reign, to 1597, are not told.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9583,
+     "words": "silentio premuntur"
+    },
+    {
+     "line": 9595,
+     "words": "toria dosideratur"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The prayer and aim that open the book",
+   "ref": "Opening, before chapter I",
+   "lines": [
+    9671,
+    9696
+   ],
+   "anchor": {
+    "line": 9681,
+    "words": "je ne dirai pas des fictions"
+   },
+   "speaker": "The anonymous court chronicler",
+   "questions": [],
+   "establishes": "The author asks Christ for the Spirit so as to speak no fictions, and plans the king's oppression first and victories after, as the Evangelists put crucifixion before resurrection.",
+   "limit": "A writer's opening claim of truthfulness; it does not by itself show that the account is accurate."
+  },
+  {
+   "id": "p2",
+   "label": "The royal anointing at Aksum",
+   "ref": "Chapter VII, coronation at Aksum",
+   "lines": [
+    13652,
+    13758
+   ],
+   "anchor": {
+    "line": 13658,
+    "words": "célébrer les cérémonies royales"
+   },
+   "speaker": "The anonymous court chronicler",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Clergy meet the king with cross and censers; maidens challenge him; he names his line back to David; he is anointed on the Throne of David and hears mass.",
+   "limit": "A courtier's idealised account of a royal ceremony, not of ordinary Sunday worship."
+  },
+  {
+   "id": "p3",
+   "label": "Baptism of the Gafat and of Enarya",
+   "ref": "Conversions of the Gafat and Enarya",
+   "lines": [
+    15874,
+    16166
+   ],
+   "anchor": {
+    "line": 15875,
+    "words": "Avant celte affaire, quand le roi"
+   },
+   "speaker": "The anonymous court chronicler",
+   "questions": [
+    "C7.S1",
+    "C9.S5",
+    "C11.S6",
+    "C11.S2"
+   ],
+   "establishes": "The Gafat accept baptism after fearing the king's anger, then turn back. Enarya's chief is urged, taught and given a tribute remission; crowds are baptised, some without a priest.",
+   "limit": "The court's praise of its king. It does not show what the baptised themselves believed. Manuscripts differ in part of this account.",
+   "read_with": "Editor's note on manuscripts at lines 14843 and 15974"
+  },
+  {
+   "id": "p4",
+   "label": "Why the king turned from the Galla to the Falasha",
+   "ref": "Chapter VIII, start of the campaign",
+   "lines": [
+    13985,
+    14009
+   ],
+   "anchor": {
+    "line": 13998,
+    "words": "Un message lui arriva"
+   },
+   "speaker": "The anonymous court chronicler",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "News of unpaid tribute angers the king, who says it is better to fight those who shed his Master's blood than the Galla.",
+   "limit": "The chronicler gives both a tribute grievance and a religious charge; the speech is as he reports it."
+  },
+  {
+   "id": "p5",
+   "label": "The fight and killing at Sekana Amba",
+   "ref": "War against the Falasha, Sekana Amba",
+   "lines": [
+    14998,
+    15137
+   ],
+   "anchor": {
+    "line": 15054,
+    "words": "qui sont à Sekanâ Ambâ, ne puisse"
+   },
+   "speaker": "The anonymous court chronicler",
+   "questions": [
+    "C11.S1",
+    "C8.S3"
+   ],
+   "establishes": "Jewish defenders attack first, then surrender through thirst; some flee by night, are caught and beheaded; women and girls are given to the king.",
+   "limit": "The victors' account. The reason it gives for the killing is a suspected betrayal, and it says some claims about a plot are uncertain."
+  },
+  {
+   "id": "p6",
+   "label": "Prisoners who chose death",
+   "ref": "War against the Falasha, after a night flight",
+   "lines": [
+    17286,
+    17368
+   ],
+   "anchor": {
+    "line": 17338,
+    "words": "A leur prophète, prophète mensonger"
+   },
+   "speaker": "The anonymous court chronicler",
+   "questions": [
+    "C11.S1",
+    "C9.S5"
+   ],
+   "establishes": "Captured Jews are put to death. Their prophet refuses to name Mary to save his life. The commander sends the king about 300 captive women and children.",
+   "limit": "A hostile narrator who calls the prophet false, yet records the onlookers' astonishment at his courage."
+  },
+  {
+   "id": "p7",
+   "label": "A surrender, a plundering and a massacre",
+   "ref": "Campaign against the Gambo",
+   "lines": [
+    16930,
+    16990
+   ],
+   "anchor": {
+    "line": 16956,
+    "words": "Ne craignez pas; aucun mal ne vous arrivera"
+   },
+   "speaker": "The anonymous court chronicler",
+   "questions": [
+    "C9.S4",
+    "C8.S3"
+   ],
+   "establishes": "The king accepts the Gambo; soldiers plunder them; he forces captives' return under pain of excommunication; after one Gambo kills a soldier, he orders all killed.",
+   "limit": "One campaign as the court tells it. The excommunication threat shows what was enforced here, not a standing rule."
+  }
+ ]
+}

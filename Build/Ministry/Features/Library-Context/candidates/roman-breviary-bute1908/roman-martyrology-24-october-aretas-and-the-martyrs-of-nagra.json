@@ -11,7 +11,7 @@
   82239,
   83737
  ],
- "in_brief": "Two short Latin-church calendar notices, in Bute's 1908 English Breviary, remember Aretas and his companions killed at Nagran, and King Elesbaan of Ethiopia. They are later liturgical memory, not contemporary reports. The second does not itself mention Nagran.",
+ "in_brief": "Two short Latin-church calendar notices, in Bute's 1908 English Breviary, remember Aretas and his companions killed at Nagran, and King Elesbaan of Ethiopia. They are later liturgical memory, not contemporary reports: Jesuit editors in 1861 credited the Nagran notice to Baronius. The Elesbaan notice does not itself mention Nagran.",
  "claims": [
   {
    "id": "c1",
@@ -112,6 +112,10 @@
     {
      "line": 42,
      "words": "REFORMED BY ORDER OF THE HOLY"
+    },
+    {
+     "line": 18,
+     "words": "This translation reflects the Breviary's later revision through"
     }
    ]
   },
@@ -152,7 +156,7 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "The 27 October notice of King Elesbaan of Ethiopia says he overcame the enemies of Christ, sent his crown to Jerusalem and became a monk.",
+   "statement": "The 27 October notice of King Elesbaan of Ethiopia says he overcame the enemies of Christ in the Emperor Justin's time, sent his crown to Jerusalem and became a monk.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -165,9 +169,9 @@
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "The Elesbaan notice does not itself name Nagran or Dunaan. Joining his victory to the Nagran killings needs another source.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "Both notices are set in the Emperor Justin's time, but the Elesbaan notice does not name Nagran or Dunaan. The 1861 Acta Sanctorum makes the link: Elesbaan defeated Dhu Nowas.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 83728,
@@ -176,6 +180,11 @@
     {
      "line": 82260,
      "words": "In the city of Nagran, in Yemen"
+    },
+    {
+     "file": "acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt",
+     "line": 835,
+     "words": "Dhu Nowaso a S. Elesbaa"
     }
    ]
   },
@@ -225,13 +234,56 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "A different Aretas, martyred at Rome in 852, is listed on 1 October. Do not merge him with Aretas of Nagran.",
+   "statement": "A separate entry on 1 October lists an Aretas martyred at Rome with 504 others, with the bracketed year 852. Do not take it for the Nagran notice.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 73002,
      "words": "Aretas, [in the year 852,] and five"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The 1861 Acta Sanctorum says the ancient Latin martyrologies did not know the Nagran martyrs. Molanus first added them, from Surius; Baronius followed, using a Greek calendar abridged by Sirleto.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt",
+     "line": 141117,
+     "words": "Martyres Negranenses ignorarunt non"
+    },
+    {
+     "file": "acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt",
+     "line": 141120,
+     "words": "Eos primus e Surio mutuavit"
+    },
+    {
+     "file": "acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt",
+     "line": 141124,
+     "words": "Hunc secutus est Baronius"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The same editors report a second Roman Martyrology notice of the Nagran persecution, on a day in July, for martyrs burnt under Dunaan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt",
+     "line": 141086,
+     "words": "nuntiatio in Martyrologio Romano"
+    },
+    {
+     "file": "acta-sanctorum_octobris-tomus-10-lat_bruxelles1861.txt",
+     "line": 141088,
+     "words": "meritas commemoratio sanctorum martyrum"
     }
    ]
   }
@@ -261,7 +313,8 @@
     "C9.S1"
    ],
    "establishes": "Aretas and 340 companions are honoured as martyrs under Dunaan; then a woman is burnt, and her five-year-old son casts himself into her fire.",
-   "limit": "A brief liturgical memory in a late Latin-church book, not a contemporary report; it gives no date of its own beyond the bracketed century and reign."
+   "limit": "A brief liturgical memory in a late Latin-church book, not a contemporary report. The 1861 Acta Sanctorum traces its wording to Baronius. Its only dating is a reign and a bracketed century.",
+   "read_with": "c15"
   },
   {
    "id": "p2",

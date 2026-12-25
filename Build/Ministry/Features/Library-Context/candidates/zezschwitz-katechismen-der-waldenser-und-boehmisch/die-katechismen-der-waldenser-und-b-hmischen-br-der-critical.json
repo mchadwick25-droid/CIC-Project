@@ -1,0 +1,443 @@
+{
+ "schema_version": 1,
+ "work_key": "zezschwitz-katechismen-der-waldenser-und-boehmisch/die-katechismen-der-waldenser-und-b-hmischen-br-der-critical",
+ "file": "zezschwitz_katechismen-der-waldenser-und-boehmischen-brueder-deu_1863.txt",
+ "title": "The catechisms of the Waldensians and the Bohemian Brethren (Zezschwitz, 1863)",
+ "row_ids": [
+  "zezschwitz_katechismen-der-waldenser-und-boehmischen-brueder-deu_1863--die-katechismen-der-waldenser-und-bohmischen-bruder-critical-3",
+  "zezschwitz_katechismen-der-waldenser-und-boehmischen-brueder-deu_1863--die-katechismen-der-waldenser-und-bohmischen-bruder-critical-2",
+  "zezschwitz_katechismen-der-waldenser-und-boehmischen-brueder-deu_1863--die-katechismen-der-waldenser-und-bohmischen-bruder-critical"
+ ],
+ "work_lines": [
+  13,
+  13828
+ ],
+ "in_brief": "An 1863 German scholar's edition of two question-and-answer catechisms, one Waldensian and one of the Bohemian Brethren, with studies of how they are related. Zezschwitz dates the Waldensian one about 1498 and gives it priority. Earlier scholars he names saw it as dependent on the Brethren.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book prints two catechisms in question-and-answer form, the Waldensian and the Brethren's, followed by historical and literary studies and an appendix on manuscripts and prints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 300,
+     "words": "Text  und  Uebersetzung  des  Waldenserkatechismus"
+    },
+    {
+     "line": 302,
+     "words": "Der  deutsche  Text  des  Katechismus  der  Böhmischen  Brüder"
+    },
+    {
+     "line": 318,
+     "words": "Anhang.    Beurtheilung  der  Manuscripte  und  Drucke"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Gerhard von Zezschwitz edited the texts and wrote the studies. He says a pastor Meyer drafted the German translation of the Waldensian catechism, and Herzog looked it over.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "Gerbard  von  Zezsrhwitz"
+    },
+    {
+     "line": 245,
+     "words": "Den  ersten  Entwurf  zu  der  deutschen"
+    },
+    {
+     "line": 512,
+     "words": "wie  auch  die  Uebersetzung  seiner  Durchsicht"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Zezschwitz dates the Brethren's catechism, in the form printed, between 1520 and 1522, and argues the Waldensian catechism arose about 1498.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "während  doch  der  letztere  in  dieser  Recension  sicher"
+    },
+    {
+     "line": 149,
+     "words": "zwischen  1520  —  22  verfasst  ist"
+    },
+    {
+     "line": 151,
+     "words": "1498  entstanden  sein  wird"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "Zezschwitz argues for exchange in both directions, with the Waldensian catechism partly the older model. He says Herzog still held it dependent on the Brethren's, and he opposes Dieckhoff's view.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "Herzog  noch  die  Abhängigkeit  des"
+    },
+    {
+     "line": 379,
+     "words": "dass  ein  gegenseitiger  Austausch  zu  der  merkwürdigen"
+    },
+    {
+     "line": 392,
+     "words": "Darin  stellt  sich  unser  Urtheil  zu  dem"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "The Waldensian catechism closes by calling itself a little work for the instruction of children, so that they can recognise the Antichrist's deceits and saving truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2568,
+     "words": "Hier  endigt  das  kleine  Werk  zur"
+    },
+    {
+     "line": 2569,
+     "words": "Unterweisung  der  Kinder"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Zezschwitz calls himself a Lutheran. He says he defended the honour of the Waldensian catechism without sympathy for what was particular to it or its community.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10928,
+     "words": "Ich  bin  ein  Lutheraner"
+    },
+    {
+     "line": 10919,
+     "words": "Ich  habe  für  die  Ehre  des  Waldensischen"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The Waldensian catechism is printed in its Romance dialect beside a German translation. The Brethren's catechism is printed in early German. The editor's apparatus and studies are in German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 692,
+     "words": "LAS  INTERROGACIONS  MENORS"
+    },
+    {
+     "line": 707,
+     "words": "Die  kleineren  Fragen"
+    },
+    {
+     "line": 2645,
+     "words": "M.  D.  XXij"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "For the Waldensian text Zezschwitz mainly follows Herzog's print of a Dublin manuscript, relying on others' reports of it, and records variants from earlier printed editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 505,
+     "words": "nur  auf  die  .Referate"
+    },
+    {
+     "line": 508,
+     "words": "der  Abdruck  des  Dubliner  Textes  durch  Herzog"
+    },
+    {
+     "line": 513,
+     "words": "Jn  einer  Anzahl  von  Fällen  haben  sich  kleine"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "For the Brethren's catechism he prints a Dresden copy of 1522, probably a revised edition in his view, and supplies the omitted sacrament question and answer from other printings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 608,
+     "words": "deutsche  Originaltext,  vielmehr  wahrscheinlich  eine  in"
+    },
+    {
+     "line": 611,
+     "words": "revidirte  Ausgabe  ist"
+    },
+    {
+     "line": 3229,
+     "words": "Diese  Fr.  u.  Antw.,  welche  die  von  Luther  beanstandeten  Worte"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Zezschwitz says the Dublin manuscript, though late, gives the oldest and fullest text, but may contain later additions, some from after the Reformation and some from Bohemian sources.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10211,
+     "words": "stehenden  Recensionen  die  des  Dublin  er  Manuscriptes"
+    },
+    {
+     "line": 10214,
+     "words": "auch  vielleicht  durch  Zusätze ,  theils  nachreformatorischer  Art"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Zezschwitz says falsification of Waldensian documents demonstrably began with Perrin, who made the earliest printing of this catechism's text.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11089,
+     "words": "nachweisbar  mit  Perrin  begann"
+    },
+    {
+     "line": 11039,
+     "words": "Abdruck  des  Katechismustextes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Square brackets in the Waldensian text mark passages the editor suspects of interpolation. The file is a scan with letter errors, so wording should be checked against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 590,
+     "words": "Interpolation  etwa  verdachtige  Stellen"
+    },
+    {
+     "line": 9,
+     "words": "The Occitan lines of the Waldensian catechism are legible with scattered letter errors"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "He credits Dieckhoff with decisive proof against the great age claimed for Waldensian writings, holds much of that literature dependent on the Hussite movement, and rejects a twelfth-century date for this catechism.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 425,
+     "words": "entscheidenden  Nachweis  geliefert  zu  haben"
+    },
+    {
+     "line": 374,
+     "words": "dem  12.  Jahrhundert"
+    },
+    {
+     "line": 441,
+     "words": "ist  die  Abhängigkeit  eines  grossen  Theiles  der"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the Waldensian catechism's own heading and closing note, lines 690-710 and 2535-2600; the Brethren's heading, lines 2635-2650"
+  },
+  {
+   "field": "audience",
+   "looked_in": "a clear statement of audience for the Brethren's catechism: its damaged heading, lines 2635-2645"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Living and dead faith in the Waldensian catechism",
+   "ref": "Waldensian catechism, qq. 1-16",
+   "lines": [
+    697,
+    935
+   ],
+   "anchor": {
+    "line": 816,
+    "words": "Quai  cosa  es"
+   },
+   "speaker": "The catechism's answers (teacher's questions and a pupil's replies)",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Faith, hope and love are the three virtues needed for salvation. Living faith works through love and keeps God's commandments; dead faith believes things about God without believing in God.",
+   "limit": "One catechism's teaching, in the Dublin text as this editor prints it. Bracketed words are those he suspects of being added."
+  },
+  {
+   "id": "p2",
+   "label": "One God in three persons, worshipped alone",
+   "ref": "Waldensian catechism, qq. 24-31",
+   "lines": [
+    1147,
+    1420
+   ],
+   "anchor": {
+    "line": 1178,
+    "words": "Aquelun  Dio  ulqual  tu  creyes"
+   },
+   "speaker": "The catechism's answers",
+   "questions": [
+    "C2.S3",
+    "C7.S3"
+   ],
+   "establishes": "The Spirit proceeds from Father and Son; God is three in persons and one in essence; worship is outward and inward; only God is adored, and the Lord's Prayer is taught.",
+   "limit": "A short instruction, not a theological treatise. Variant readings crowd the page; check the wording before quoting."
+  },
+  {
+   "id": "p3",
+   "label": "The church, its ministers and the false ones",
+   "ref": "Waldensian catechism, qq. 34-44",
+   "lines": [
+    1445,
+    1970
+   ],
+   "anchor": {
+    "line": 1548,
+    "words": "Ma  per  qual  cosa  conoisses"
+   },
+   "speaker": "The catechism's answers",
+   "questions": [
+    "C6.S4",
+    "C6.S8"
+   ],
+   "establishes": "The church is all the elect, and also ministers with their people. False ministers are known by bad life, false teaching and wrong use of sacraments; simony is condemned.",
+   "limit": "The catechism's own account of true and false ministry. It does not name here which clergy or churches are meant."
+  },
+  {
+   "id": "p4",
+   "label": "False hope, Mary and the communion of saints",
+   "ref": "Waldensian catechism, qq. 54-56",
+   "lines": [
+    2189,
+    2520
+   ],
+   "anchor": {
+    "line": 2334,
+    "words": "Qual  cosa  dis  de  la  beata"
+   },
+   "speaker": "The catechism's answers",
+   "questions": [
+    "C7.S7",
+    "C13.S5",
+    "C3.S5"
+   ],
+   "establishes": "Hope placed in saints, relics or a purgatory it calls dreamed up is rejected. Mary is full of grace for her own need, not to pass to others.",
+   "limit": "One Waldensian teaching text. Its date is argued, so it does not by itself show what Waldensians taught in earlier centuries."
+  },
+  {
+   "id": "p5",
+   "label": "The Brethren on Mary, the saints and images",
+   "ref": "Brethren's catechism, qq. 51-60",
+   "lines": [
+    3088,
+    3228
+   ],
+   "anchor": {
+    "line": 3099,
+    "words": "Was  glaubstu  von  der  Junckfrawen  Marie"
+   },
+   "speaker": "The Brethren's catechism's answers",
+   "questions": [
+    "C7.S7",
+    "C13.S5",
+    "C2.S8"
+   ],
+   "establishes": "The Brethren do not believe 'in' Mary or the saints, who are not God. They honour them by love and imitation, not by prayer, vows or pilgrimage, and refuse worship of images.",
+   "limit": "A German printing of 1522 in the editor's text; it states teaching, not how all members practised."
+  },
+  {
+   "id": "p6",
+   "label": "The Brethren on Christ's presence in the sacrament",
+   "ref": "Brethren's catechism, unnumbered question and q. 61",
+   "lines": [
+    3205,
+    3310
+   ],
+   "anchor": {
+    "line": 3246,
+    "words": "Was  gepuret  dan  zu  thün"
+   },
+   "speaker": "The Brethren's catechism's answers",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The blessed bread and cup are Christ's body and blood sacramentally; Christ is naturally and personally in heaven, and is not to be worshipped further in the sacrament.",
+   "limit": "The first of these two questions is missing from the Dresden copy and supplied from another printing; the editor says Luther objected to its wording."
+  },
+  {
+   "id": "p7",
+   "label": "Deceptive hopes, from late repentance to indulgence bulls",
+   "ref": "Brethren's catechism, qq. 66-70",
+   "lines": [
+    3349,
+    3459
+   ],
+   "anchor": {
+    "line": 3378,
+    "words": "Wo  beruen  dan  die  leut  sunst"
+   },
+   "speaker": "The Brethren's catechism's answers",
+   "questions": [
+    "C4.S4",
+    "C4.S7",
+    "C3.S5"
+   ],
+   "establishes": "False hopes include counting on grace without amending life, on last-hour sacraments, on pilgrimages, the rosary, purgatory, church gifts, monks and papal letters; true hope rests on God's promise.",
+   "limit": "The Brethren's polemical list of others' practices, not a neutral account of them."
+  },
+  {
+   "id": "p8",
+   "label": "Three contacts between Brethren and Waldensians",
+   "ref": "Chapter III, conclusion",
+   "lines": [
+    8862,
+    8983
+   ],
+   "anchor": {
+    "line": 8862,
+    "words": "die  drei  nachweisbaren,  historisch  feststehenden"
+   },
+   "speaker": "Zezschwitz",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "He counts three established contacts before 1500 (1467, 1480, 1498) and concludes that teaching was exchanged, though who borrowed what must be judged with great caution.",
+   "limit": "A nineteenth-century scholar's reconstruction from the sources he had; he notes the Brethren themselves repeatedly denied fellowship with Waldensians."
+  }
+ ]
+}

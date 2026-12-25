@@ -314,7 +314,7 @@
   {
    "id": "c16",
    "field": "occasion",
-   "statement": "Manandian reports from Moses that Vachagan, set on the throne by the Persian king Balas, worked to win back people who had left Christianity and acted strictly against pagan elements among them.",
+   "statement": "Manandian says the Persian king Balas put Vachagan on the throne. Citing Moses, he says the king worked to win back people who had left Christianity, and acted strictly against pagan elements.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -455,10 +455,9 @@
    "speaker": "The king, the archbishop and the assembly, as given in Moses's History",
    "questions": [
     "C6.S8",
-    "C6.S1",
     "C7.S5"
    ],
-   "establishes": "A guilty priest or deacon who confesses does penance; one who does not is expelled from the village. If guilt is not shown, saying mass serves as his oath. Vengeful accusers are driven out.",
+   "establishes": "Guilty clergy who confess do penance; hiding proven guilt brings expulsion. If unproven, saying mass is the priest's oath. Credible accusers among his colleagues get him expelled; vengeful ones are driven away with curses.",
    "limit": "A procedure laid down, not a record of cases. In canon 16 the pushing down from the platform is partly the translator's bracketed supply."
   },
   {

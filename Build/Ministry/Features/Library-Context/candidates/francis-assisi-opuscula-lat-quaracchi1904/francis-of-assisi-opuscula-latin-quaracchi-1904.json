@@ -8,9 +8,9 @@
  ],
  "work_lines": [
   84,
-  7225
+  7321
  ],
- "in_brief": "The Quaracchi Franciscans' Latin edition of Francis's rules, Testament, admonitions, letters and prayers, printing what manuscripts give as his. Their notes say when some were written and dispute rival views. The held scan is uncorrected.",
+ "in_brief": "The Quaracchi Franciscans' Latin edition of Francis's rules, Testament, admonitions, letters and prayers, printing what manuscripts give as his and setting aside pieces they judge not his. Their notes say when some were written and dispute rival views. The held scan is uncorrected.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "caution",
-   "statement": "The editors' preface says the rules for Clare's sisters and for the third order, listed by an older chronicler, cannot be attributed to Francis.",
+   "statement": "The editors say the rules for Clare's sisters and the third order, listed by an older chronicler, cannot be attributed to Francis. A closing note rejects other pieces some manuscripts give him.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -43,6 +43,10 @@
     {
      "line": 237,
      "words": "quae  S.  Francisco  attribui  nequeunt"
+    },
+    {
+     "line": 7106,
+     "words": "Nonnulli  codices  et  catalogi  S."
     }
    ]
   },
@@ -117,7 +121,7 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "The editors say no legend tells when the Admonitions arose or who collected them, though a thirteenth-century manuscript already has them in the usual order.",
+   "statement": "The editors say the legends do not tell when the Admonitions arose, and that they cannot say who collected them. A thirteenth-century manuscript already has them in the usual order.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -150,18 +154,18 @@
   },
   {
    "id": "c9",
-   "field": "date",
-   "statement": "The editors give the second rule, confirmed by Pope Honorius, from the original bull and the Vatican register, and call it shorter but the same in substance.",
+   "field": "relationship",
+   "statement": "Sabatier held that the second rule, confirmed by Pope Honorius, shared little but the name with the first. The editors reject this, calling it shorter and better ordered but the same in substance.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "line": 5588,
+     "words": "Multo  magis  errat  Sabatier"
+    },
     {
      "line": 5610,
      "words": "ferunt  eo,  quod  secunda  est  brevior  et  melius"
-    },
-    {
-     "line": 5675,
-     "words": "Eegulam  seeundam  ex  bulla  originali"
     }
    ]
   },
@@ -276,11 +280,11 @@
  "gaps": [
   {
    "field": "place",
-   "looked_in": "preface lines 84-470 and apparatus notes on the rules, Testament and letters, lines 5440-6520"
+   "looked_in": "where the rules, Testament and letters were written: preface lines 84-470 and apparatus notes on the rules, Testament and letters, lines 5440-6520"
   },
   {
    "field": "dependency",
-   "looked_in": "preface and apparatus, lines 84-470 and 5093-6520: the text cites scripture often, but no statement of other sources was found"
+   "looked_in": "for sources beyond the scripture and church writers cited in the footnotes: preface and apparatus, lines 84-470 and 5093-6520"
   }
  ],
  "passages": [
@@ -296,12 +300,12 @@
     "line": 493,
     "words": "Dixit  Domiims  lesus  discipulis  suis"
    },
-   "speaker": "Francis, to his brothers",
+   "speaker": "Francis, in the Admonitions",
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Bread and wine seen with bodily eyes are to be believed with spiritual sight to be Christ's true, living body and blood.",
-   "limit": "A short admonition teaching reverent belief; it does not discuss how the change happens."
+   "establishes": "Bread and wine seen with bodily eyes are to be believed, with spiritual sight, to be Christ's true, living body and blood. Those who see and do not believe are condemned.",
+   "limit": "A short admonition urging reverent belief, in one teacher's voice; it is not a worked-out argument."
   },
   {
    "id": "p2",
@@ -330,7 +334,7 @@
    "ref": "First Rule, chs. 7-9",
    "lines": [
     1414,
-    1614
+    1602
    ],
    "anchor": {
     "line": 1486,
@@ -341,8 +345,8 @@
     "C10.S7",
     "C10.S4"
    ],
-   "establishes": "Brothers work at honest trades, take necessities but no money, beg when needed, and are to rejoice among the poor, sick and lepers.",
-   "limit": "Binds members of this brotherhood; it does not say what other Christians must do with money."
+   "establishes": "Brothers work at honest trades and take necessities but no money, except for plain need of sick brothers. They beg when needed, may seek alms for lepers, and rejoice among the poor.",
+   "limit": "A rule for members of this brotherhood; it states what was ordered, not what was done."
   },
   {
    "id": "p4",
@@ -361,7 +365,7 @@
     "C10.S7"
    ],
    "establishes": "Friars receive no coin, work faithfully, own no house or place, and beg as pilgrims, following the Lord who became poor.",
-   "limit": "A rule for friars; ministers may care for the sick and clothing through spiritual friends."
+   "limit": "A rule for friars. Ministers and custodians may see to the sick and to clothing through spiritual friends, still without taking money."
   },
   {
    "id": "p5",
@@ -379,7 +383,7 @@
    "questions": [
     "C6.S9"
    ],
-   "establishes": "He tells of mercy among lepers, faith in churches and priests, brothers given him, life by the Gospel, manual work and no privileges from Rome.",
+   "establishes": "He tells of mercy among lepers, faith in churches and priests, and life by the Gospel. He wants manual work, forbids seeking letters from Rome, and orders brothers who are not Catholic held under guard.",
    "limit": "His own late recollection, shaped to urge the brothers to keep the rule without glosses."
   },
   {
@@ -398,9 +402,10 @@
    "questions": [
     "C4.S1",
     "C7.S5",
-    "C3.S1"
+    "C3.S1",
+    "C10.S2"
    ],
-   "establishes": "He calls all to confess to a priest, receive the Eucharist, love neighbours and give alms, and warns that the impenitent dying man goes to endless torment.",
+   "establishes": "He calls all to confess to a priest, receive the Eucharist, love neighbours and give alms, which wash away sins. He warns that whoever dies in grave sin, refusing to make amends, faces endless torment.",
    "limit": "An exhortation in his voice; the deathbed scene is a warning picture, not an account of a real person."
   },
   {
@@ -420,7 +425,7 @@
     "C7.S3"
    ],
    "establishes": "Each petition of the Our Father is widened into prayer for knowledge, love of God and neighbour, forgiveness and protection.",
-   "limit": "A prayer text the editors accept as his; it shows how he prayed this prayer, not a general teaching on prayer."
+   "limit": "The editors accept it as his, though they note one manuscript has the exposition under Brother Giles's name. It shows one prayer, not a general teaching on prayer."
   },
   {
    "id": "p8",
@@ -439,7 +444,7 @@
     "C7.S5"
    ],
    "establishes": "Brothers confess to priests; lacking one they may confess to a brother but still go to a priest, who alone binds and looses.",
-   "limit": "A rule for the brotherhood of its time; it does not treat lay Christians outside it."
+   "limit": "A rule for this brotherhood, stating what brothers should do; it is not a report of their practice."
   }
  ]
 }

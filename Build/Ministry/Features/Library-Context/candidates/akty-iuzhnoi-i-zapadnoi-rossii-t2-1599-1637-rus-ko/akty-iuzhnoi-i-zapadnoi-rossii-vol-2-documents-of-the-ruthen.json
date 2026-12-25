@@ -1,0 +1,424 @@
+{
+ "schema_version": 1,
+ "work_key": "akty-iuzhnoi-i-zapadnoi-rossii-t2-1599-1637-rus-ko/akty-iuzhnoi-i-zapadnoi-rossii-vol-2-documents-of-the-ruthen",
+ "file": "akty-iuzhnoi-i-zapadnoi-rossii_t2-1599-1637-rus_kostomarov1865.txt",
+ "title": "Documents on the history of Southern and Western Russia, volume 2 (1599-1637, with additions from 1266 to the early 1600s)",
+ "row_ids": [
+  "akty-iuzhnoi-i-zapadnoi-rossii_t2-1599-1637-rus_kostomarov1865--akty-iuzhnoi-i-zapadnoi-rossii-vol-2-documents-of-the"
+ ],
+ "work_lines": [
+  11,
+  30052
+ ],
+ "in_brief": "An 1865 collection of charters, court records, complaints and letters from the Ruthenian lands: a main series from 1599 and additions reaching back to 1266. It includes Orthodox voices, royal grants and clergy under the union with Rome. Fierce writings against the union are appended. The scan is rough, so wording must be checked against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume is a collection of documents by many hands, gathered and published by the Archaeographic Commission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "СОБРАННЫЕ И И ЗДАННЫЕ"
+    },
+    {
+     "line": 59,
+     "words": "АРХЕОГРАФИЧЕСКОЮ КОМ МИССІЕЮ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Printed at St Petersburg in 1865. The preface says Nikolai Kostomarov, a member of the Archaeographic Commission, edited this second volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1865"
+    },
+    {
+     "line": 319,
+     "words": "Редакціей 2-го тома Актовъ"
+    },
+    {
+     "line": 322,
+     "words": "Николай Костомаровъ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The preface dates the main documents from 1599 to 1636, and the additions from the mid-thirteenth century to the start of the seventeenth. The volume's title gives 1599-1637.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 216,
+     "words": "Во второмъ томѣ Актовъ Южной"
+    },
+    {
+     "line": 220,
+     "words": "вошли акты съ половины XIII до начала XVII вѣка"
+    },
+    {
+     "line": 1,
+     "words": "Томъ второй: 1599-1637"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "A record collection: royal charters, court-book extracts, complaints, protests and letters, each with a heading in Russian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8458,
+     "words": "скаго духовен стал и обывателей"
+    },
+    {
+     "line": 9276,
+     "words": "Ггамотс Поль"
+    },
+    {
+     "line": 10165,
+     "words": "Выпись съ книгъ кгродскпгь"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The documents are in Ruthenian, Polish and Church Slavonic, under the Commission's Russian headings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "documents are Ruthenian, Polish and Church Slavonic"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Each document has its own sender and reader. For example, Prince Ostrogsky writes to the Lviv brotherhood, and an archbishop to the Mogilev brotherhood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5322,
+     "words": "Острожскаго кг Львовскому православ"
+    },
+    {
+     "line": 10309,
+     "words": "братства церковного въ Могилевѣ"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The volume is not one side's voice. Vilnius clergy writing to the Uniate metropolitan say they have given faithful obedience since the union began.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7050,
+     "words": "протопопа и пси клирошане"
+    },
+    {
+     "line": 7025,
+     "words": "космы съ початку единостн святой"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Orthodox protests also appear, such as Kyiv clergy in 1610 complaining that the Uniate metropolitan was forcing them toward obedience to Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8458,
+     "words": "скаго духовен стал и обывателей"
+    },
+    {
+     "line": 8507,
+     "words": "отідувн папежови Римскому"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Many items are copies from court books and archives. Smotrytsky's 1628 letter, for one, is a Kyiv court-book extract from the former Greek-Uniate metropolitans' archive.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10165,
+     "words": "Выпись съ книгъ кгродскпгь"
+    },
+    {
+     "line": 10288,
+     "words": "Изъ архива бывшихъ Грекоунитснихъ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The contents list says Meletius Smotrytsky, archbishop of Polotsk, wrote to Metropolitan Iov Boretsky defending writings for which the Kyiv council accused him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 934,
+     "words": "Іову Борецкому съ оправдывав"
+    },
+    {
+     "line": 935,
+     "words": "себя касательно своихъ сочиненіи"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan has frequent letter errors, especially in the Ruthenian, and garbled contents pages. Treat it as a second witness and check page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "second witness for exact wording until checked"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "The Commission appended polemical writings against the church union by Ivan of Vyshnia, a monk of Athos, and Leontii, a hierodeacon of the Caves monastery.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 301,
+     "words": "приложить къ нему полемическія сочиненія Іоанна"
+    },
+    {
+     "line": 302,
+     "words": "Печерскаго монастыря Леонтія"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The preface sorts the documents by what they serve in history, among them the Brest church union, church brotherhoods, monasteries, trade and the Dnieper Cossacks. Each document also had its own occasion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 224,
+     "words": "Къ исторіи Брестской церковной уніи"
+    },
+    {
+     "line": 257,
+     "words": "быта и устройства Днѣпровскихъ казаковъ"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The appended writings are one side's attack. Leontii, in 1608, lists thirty-four heresies that he says Metropolitan Rahoza and the bishops brought into the Eastern Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29862,
+     "words": "сказаніе вкратце о ересехъ"
+    },
+    {
+     "line": 29864,
+     "words": "Рагоэа и владыки нанесли"
+    },
+    {
+     "line": 29876,
+     "words": "1608, яже суть сія"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface and table of contents (lines 212-2310) for one place where the volume's documents arose; each has its own place"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A patriarch praises the Orthodox brotherhoods",
+   "ref": "Additions: Meletius Pegas to the western Russian brotherhoods, August 1597",
+   "lines": [
+    22763,
+    22885
+   ],
+   "anchor": {
+    "line": 22791,
+    "words": "священныя братства п яко щитъ"
+   },
+   "speaker": "Meletius Pegas, patriarch of Alexandria",
+   "questions": [
+    "C10.S4",
+    "C6.S4"
+   ],
+   "establishes": "He calls the brotherhoods a shield of the Church, names care for strangers, the poor, sick and prisoners, and affirms what the seven councils handed down.",
+   "limit": "One patriarch's letter backing the Orthodox side; it attacks the former Kyiv metropolitan. The scan garbles parts."
+  },
+  {
+   "id": "p2",
+   "label": "Prince Ostrogsky on persecution from the Uniates",
+   "ref": "Konstantin Ostrogsky to the Lviv brotherhood, 10 August, about 1605",
+   "lines": [
+    5312,
+    5370
+   ],
+   "anchor": {
+    "line": 5332,
+    "words": "вии ковъ нашихъ, поболѣвши"
+   },
+   "speaker": "Prince Konstantin Ostrogsky, palatine of Kyiv",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He says he grieved at the brotherhood's troubles, asked the king to restrain them, reports the king wrote to the metropolitan, and encourages them.",
+   "limit": "A short letter by a noble patron. The Commission's heading names the Uniates as the persecutors; the year in the scanned heading is damaged."
+  },
+  {
+   "id": "p3",
+   "label": "Vilnius clergy object to a deputy placed over them",
+   "ref": "To Metropolitan Potiy, 1 September 1608",
+   "lines": [
+    6955,
+    7051
+   ],
+   "anchor": {
+    "line": 6992,
+    "words": "самыхъ пасты ровъ"
+   },
+   "speaker": "The protopope and cathedral clergy of Vilnius",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "They ask not to be under Rutsky as deputy, claim by right and custom to answer only to the metropolitan, say any deputy's office belongs among the cathedral priests, and reject monks' seniority over them.",
+   "limit": "Clergy under the union, speaking to their own metropolitan; one local dispute."
+  },
+  {
+   "id": "p4",
+   "label": "Kyiv priests protest the sealing of their churches",
+   "ref": "Protest entered in the Kyiv court books, March 1610",
+   "lines": [
+    8457,
+    8636
+   ],
+   "anchor": {
+    "line": 8545,
+    "words": "церковь свитого Софія эапечатоватъ"
+   },
+   "speaker": "Kyiv parish clergy, with local nobles joining",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "They say Potiy's agent Anton Hrekovych tried to force them under the metropolitan and seal St Sophia, and they deny plotting with the Cossacks.",
+   "limit": "One side's formal complaint in a court record; no reply is given in these lines."
+  },
+  {
+   "id": "p5",
+   "label": "Smotrytsky asks to be heard by the council",
+   "ref": "Smotrytsky to Boretsky, 14 August 1628",
+   "lines": [
+    10139,
+    10288
+   ],
+   "anchor": {
+    "line": 10197,
+    "words": "притонное усты ко у стомъ"
+   },
+   "speaker": "Meletius Smotrytsky, archbishop of Polotsk",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He wanted to speak face to face, not through others, says what is printed cannot be undone, and asks to be admitted to their common counsel.",
+   "limit": "The scan is badly damaged; the outline is safer than any detail or quotation."
+  },
+  {
+   "id": "p6",
+   "label": "Faith, and love which is greater",
+   "ref": "Smotrytsky to the Mogilev brotherhood, 28 August 1629",
+   "lines": [
+    10295,
+    10386
+   ],
+   "anchor": {
+    "line": 10345,
+    "words": "ало неровно болшая есть"
+   },
+   "speaker": "Meletius Smotrytsky, archbishop of Polotsk",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He urges them to keep God's law: none is saved without faith, but love is far greater, since without love even faith cannot save. Love drives out hatred and envy.",
+   "limit": "A pastor's letter of exhortation, in a damaged scan. These lines alone do not settle where he stood in the union dispute."
+  },
+  {
+   "id": "p7",
+   "label": "A monk of Athos on worship, language and learning",
+   "ref": "Additions: Ivan of Vyshnia to Prince Ostrogsky and the Orthodox, end of the 16th century",
+   "lines": [
+    23911,
+    24018
+   ],
+   "anchor": {
+    "line": 23961,
+    "words": "для пырозумѣнья людского"
+   },
+   "speaker": "Ivan of Vyshnia (Vyshensky), monk of Athos",
+   "questions": [
+    "C7.S4",
+    "C11.S3"
+   ],
+   "establishes": "He urges plain Rus singing without Latin song, honour for icons, and the sign of the cross. Read the Gospel in Slavonic, then explain it in common speech. Better the psalter than Aristotle and Plato.",
+   "limit": "One monk's fierce advice, hostile to everything Latin. It shows what he wanted done, not what churches did. The scan garbles many words."
+  },
+  {
+   "id": "p8",
+   "label": "How the people should choose their own pastor",
+   "ref": "Additions: Ivan of Vyshnia to Prince Ostrogsky and the Orthodox, end of the 16th century",
+   "lines": [
+    24021,
+    24066
+   ],
+   "anchor": {
+    "line": 24039,
+    "words": "Прето вы пастыря собѣ тако избирайте"
+   },
+   "speaker": "Ivan of Vyshnia (Vyshensky), monk of Athos",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "He tells the Orthodox to refuse clergy the king appoints without their election. They should name several worthy men, fast, keep vigil, pray and cast lots, and then ask the king to confirm the choice.",
+   "limit": "One monk's advice in a quarrel over bishops who had joined Rome. It is a proposal, not a record of how bishops were chosen."
+  }
+ ]
+}

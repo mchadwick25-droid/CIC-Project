@@ -1,0 +1,321 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-sanctorum-martii-tomus-1-lat-palme1865/clare-of-assisi-the-four-letters-to-agnes-of-prague-in-tanne",
+ "file": "acta-sanctorum_martii-tomus-1-lat_palme1865.txt",
+ "title": "Clare of Assisi's four letters to Agnes of Prague, in Latin (Acta Sanctorum, March I)",
+ "row_ids": [
+  "acta-sanctorum_martii-tomus-1-lat_palme1865--clare-of-assisi-the-four-letters-to-agnes-of-prague-in"
+ ],
+ "work_lines": [
+  136341,
+  136832
+ ],
+ "in_brief": "Four letters in Clare's name to Agnes, a king's daughter of Bohemia who chose poverty over an imperial marriage. They praise poverty, urge her to hold her course, teach meditation on Christ and answer a question about fasting. This printing is Joannes Tanner's Latin rendering.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Each of the four letters names Clare as its writer and calls her a handmaid; the first and fourth also name the monastery of San Damiano.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136346,
+     "words": "Regis, Clara indigna ancilla Jesu Christi,"
+    },
+    {
+     "line": 136506,
+     "words": "Reginc Agneti, Clara pauperum virginum"
+    },
+    {
+     "line": 136750,
+     "words": "lite pree omnibus specialiter dilectze, Clara"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The letters are written to Agnes, daughter of the king of Bohemia. Closings of later letters also commend Clare and her sisters to the sisters with Agnes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136342,
+     "words": "1. Inclyize, et Venerabili Virgini Agneti, Filice"
+    },
+    {
+     "line": 136585,
+     "words": "in sanctis tuis precibus, una cum tuis"
+    },
+    {
+     "line": 136743,
+     "words": "prout ipsa desideras: meque et meas Sorores tuis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "They are personal letters of spiritual counsel: greetings, praise, advice and requests for prayer. The third also answers a practical question Agnes had asked about festival foods.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136494,
+     "words": "te exornare dignetur. Rogo etiam te in Domino,"
+    },
+    {
+     "line": 136714,
+     "words": "Venio nune ad ea, quz a me tibi significari"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The first letter answers news of Agnes's way of life: she had refused marriage to the emperor and chosen holy poverty and Christ as her spouse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136368,
+     "words": "omnes honore et gloria mundi hujus uti,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The second letter urges Agnes to follow Brother Elias, Minister General of the order, so it was written while he held that office.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 136541,
+     "words": "les viam mandatorum Dei, sequarisque consilia"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Clare writes as a poor sister to a royal one, from inside the same vowed life: she fasts daily herself and speaks of Francis as their father.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136728,
+     "words": "dum, ad id non cogatur. Nos autem bene valentes"
+    },
+    {
+     "line": 136716,
+     "words": "nobis ciborum varietate uti. Ea ego dilectioni tuze,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "This printing is Latin made by Joannes Tanner, a Jesuit, and sent to the editors. It is a translation, so its phrases are not Clare's own words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 135865,
+     "words": "praeponimus quatuor epistolas S. Clarz ad B. Agnetem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The letters stand in the Bollandists' dossier on Agnes of Bohemia under 6 March, printed before a short Life of her taken from Bartholomew of Pisa.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 135865,
+     "words": "praeponimus quatuor epistolas S. Clarz ad B. Agnetem"
+    },
+    {
+     "line": 136341,
+     "words": "S III. EPIST. IV 5. CLARZE AD B. AGNETEM."
+    },
+    {
+     "line": 136699,
+     "words": "VI MARTII. 307"
+    },
+    {
+     "line": 136833,
+     "words": "COMPENDIUM VITE"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The third letter passes on what Francis admonished about fasting and feasts, and refers to his Rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136717,
+     "words": "prout S. Pater noster Franciscus ea nos celebrare"
+    },
+    {
+     "line": 136729,
+     "words": "jejunamus quotidie, exceptis Dominicis, Nativitatis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "A summary from Bartholomew of Pisa, printed just after, says Agnes sent messengers to Clare, who sent her a Pater noster, a veil, her own eating bowl, a cup and other things.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136950,
+     "words": "sed propter Deum. Hujus B. Agnetis famam B. Clara"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The text here is a machine scan of the Latin, with misread letters and marginal notes running into the lines. Check wording against the page before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136689,
+     "words": "Declarat quibus Festis non"
+    },
+    {
+     "line": 136654,
+     "words": "Mihijam gratia Dei constat certo, quod dighissima"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a year for any of the four letters: the letters, lines 136341-136832, and the commentary before them, lines 135360-135866"
+  },
+  {
+   "field": "language",
+   "looked_in": "the language Tanner translated from: the commentary's note on the letters, lines 135800-135900"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "what copies or manuscripts Tanner used: commentary, lines 135800-135900 and 136140-136180"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Poverty chosen over an imperial marriage",
+   "ref": "Letter I",
+   "lines": [
+    136341,
+    136501
+   ],
+   "anchor": {
+    "line": 136416,
+    "words": "Certa sum te fide firmissima credere et scire,"
+   },
+   "speaker": "Clare, to Agnes",
+   "questions": [
+    "C10.S1",
+    "C8.S5",
+    "C8.S1"
+   ],
+   "establishes": "Clare praises Agnes for choosing Christ and poverty over the emperor, holds that the kingdom is promised to the poor, and cites the camel and the needle.",
+   "limit": "One abbess's encouragement to a sister under vows, not a rule for all Christians. A translator's Latin."
+  },
+  {
+   "id": "p2",
+   "label": "Hold your course and follow Elias's counsel",
+   "ref": "Letter II",
+   "lines": [
+    136504,
+    136587
+   ],
+   "anchor": {
+    "line": 136528,
+    "words": "provenire potest, tibi videatur. Unum tantum, quia"
+   },
+   "speaker": "Clare, to Agnes",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Agnes is told to remember her calling, to set Brother Elias's counsel above other advice, to refuse anyone who would turn her aside, and to share the crucified Christ's suffering.",
+   "limit": "Advice to one woman about one contested choice; the letter does not name who might dissuade her. A translator's Latin."
+  },
+  {
+   "id": "p3",
+   "label": "Contemplation, and the soul as God's dwelling",
+   "ref": "Letter III, first part",
+   "lines": [
+    136590,
+    136712
+   ],
+   "anchor": {
+    "line": 136631,
+    "words": "O in Christo dilectissima virgo, Angelorum"
+   },
+   "speaker": "Clare, to Agnes",
+   "questions": [
+    "C2.S6",
+    "C8.S1"
+   ],
+   "establishes": "Clare rejoices in Agnes's progress, bids her set mind and heart on God to taste his hidden sweetness, and says a faithful soul holds the God heaven cannot.",
+   "limit": "Devotional counsel within an enclosed life; it shows what was urged, not what Agnes experienced. A translator's Latin."
+  },
+  {
+   "id": "p4",
+   "label": "Which feasts, how much fasting",
+   "ref": "Letter III, on fasting",
+   "lines": [
+    136714,
+    136744
+   ],
+   "anchor": {
+    "line": 136736,
+    "words": "corpus nostrum cereum non est, neque fortitudo"
+   },
+   "speaker": "Clare, answering Agnes, passing on Francis's admonition",
+   "questions": [
+    "C7.S5",
+    "C8.S5",
+    "C12.S1"
+   ],
+   "establishes": "The healthy eat Lenten food and fast daily, with stated exceptions; the weak may eat anything. Clare asks Agnes to give up excessive abstinence, since their bodies are not bronze or stone.",
+   "limit": "The practice of these sisters only. The wording of Francis's admonition reaches us here through Clare and then a translator."
+  },
+  {
+   "id": "p5",
+   "label": "The mirror of Christ, and a long silence",
+   "ref": "Letter IV",
+   "lines": [
+    136747,
+    136832
+   ],
+   "anchor": {
+    "line": 136765,
+    "words": "id unum intercessit : paucitas nuntiorum, et magna"
+   },
+   "speaker": "Clare, to Agnes",
+   "questions": [
+    "C7.S3",
+    "C12.S3",
+    "C12.S6"
+   ],
+   "establishes": "Clare blames few messengers and dangerous roads for writing seldom, then teaches Agnes to look daily into Christ as a mirror: manger, poverty and cross.",
+   "limit": "A meditation offered to one beloved sister. The travel remark is her own explanation for one gap in writing."
+  }
+ ]
+}

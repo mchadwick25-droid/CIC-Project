@@ -10,12 +10,12 @@
   20493,
   31131
  ],
- "in_brief": "The Latin of letters from English bishops and divines to the Zurich reformers, with one from Queen Elizabeth to the Swiss cantons, printed after the English translation. Writers report and argue about the English church, and do not all agree.",
+ "in_brief": "The Latin of letters written mainly by English bishops and divines, chiefly to the Zurich reformers, with one from Queen Elizabeth to the Swiss cantons, printed after the English translation. Writers report and argue about the English church, and do not all agree.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The letters have many writers, among them Jewel, Sandys, Sampson, Parkhurst, Grindal, Horne, Cox and Humphrey; the last letter is Queen Elizabeth's.",
+   "statement": "Most of the many writers are English bishops and divines, among them Jewel, Sandys, Sampson, Parkhurst, Grindal, Horne, Cox and Humphrey. Richard Hilles, a London merchant, also writes; the last letter is Queen Elizabeth's.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -50,6 +50,14 @@
     {
      "line": 31037,
      "words": "ELIZABETHA REGINA AD TRESDECIM CANTONES"
+    },
+    {
+     "line": 26094,
+     "words": "RICARDUS HILLES AD HENRICUM BULLINGERUM."
+    },
+    {
+     "line": 15166,
+     "words": "to Richard Hilles, a merchant of London"
     }
    ]
   },
@@ -85,10 +93,14 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The series runs from Sampson's letter of 17 December, placed by the editor in 1558, to the Queen's of 18 July 1590.",
+   "statement": "The editor says the letters cover about twenty-one years from Elizabeth's accession, with her letter of 1590 added. He places the first, Sampson's of 17 December, in 1558.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 167,
+     "words": "about twenty-one years from the accession of queen Elizabeth."
+    },
     {
      "line": 871,
      "words": "Dated at STRASBURGH, December 17"
@@ -119,7 +131,7 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "Each letter gives its own writer's view, and writers differ: Humphrey and Sampson dispute the prescribed vestments, which Grindal and Horne defend as usable.",
+   "statement": "Each letter gives its writer's own view, and writers differ. Humphrey and Sampson oppose the prescribed vestments; Grindal and Horne hold they may be worn without impiety, though they too wished them gone.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -130,6 +142,14 @@
     {
      "line": 26237,
      "words": "EDMUNDUS GRINDALLUS ET ROBERTUS HORNUS AD HENRICUM"
+    },
+    {
+     "line": 26284,
+     "words": "sine impietate uti posse vestium discrimine"
+    },
+    {
+     "line": 26322,
+     "words": "quod fratres postulant et nos optamus"
     }
    ]
   },
@@ -170,7 +190,7 @@
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "The editor prints an archivist's account: the originals lie in Zurich's state archive and city library, nearly all in their authors' handwriting; the Queen's is a copy.",
+   "statement": "A Zurich archivist, speaking of the whole collection, says the originals lie in the state archive and city library. Almost all are in their writers' hands; Cox only signed his. The Queen's is a copy.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -183,8 +203,16 @@
      "words": "bear a great resemblance. Almost all these letters are origi"
     },
     {
+     "line": 212,
+     "words": "nal, and with the exception of those of Richard Cox, F."
+    },
+    {
      "line": 223,
      "words": "That of queen Elizabeth is only a copy"
+    },
+    {
+     "line": 215,
+     "words": "including those written before the accession of Queen Elizabeth"
     }
    ]
   },
@@ -226,18 +254,51 @@
      "words": "EGO tc per Christum rogo"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c12",
    "field": "occasion",
-   "looked_in": "editor's introduction, lines 101-290, for a single occasion covering the whole series; each letter has its own"
+   "statement": "The editor says many exiles from Queen Mary's persecution were sheltered at Zurich. After returning home under Elizabeth, they kept up a close correspondence with their former hosts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "sand persons, according to bishop Burnet1, sought refuge"
+    },
+    {
+     "line": 114,
+     "words": "After their return home, upon queen Eliza"
+    },
+    {
+     "line": 116,
+     "words": "close correspondence with their late hosts"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor says Burnet and Strype had copies of at least some of these letters. A few, chiefly Jewel's, had been printed with Burnet's history, though very inaccurately.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "Copies of these letters, or at least of a portion of them,"
+    },
+    {
+     "line": 124,
+     "words": "though very inaccurately, in the Historical Records appended"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
-   "label": "Sampson asks whether he can accept a bishopric",
+   "label": "Sampson asks whether he can accept office in the church",
    "ref": "Epistola I",
    "lines": [
     20811,
@@ -252,8 +313,8 @@
     "C6.S1",
     "C6.S7"
    ],
-   "establishes": "Sampson asks about the queen's title of head of the church and whether conscience allows him a bishopric, given discipline, burdens and the manner of election.",
-   "limit": "One man's questions before returning to England, not a settled position; no reply is included here."
+   "establishes": "Sampson asks about the title of supreme head, and whether he could in conscience accept a bishop's or pastor's charge, given weak discipline, financial burdens and elections without clergy or people's consent.",
+   "limit": "One man's private questions before returning to England. He says he does not write as one hoping for such office."
   },
   {
    "id": "p2",
@@ -267,13 +328,12 @@
     "line": 21143,
     "words": "JOHANNES JUELLUS AD PETRUM MARTYREM."
    },
-   "speaker": "John Jewel; he reports an opponent's arguments",
+   "speaker": "John Jewel, who took part; he reports an opponent, Cole",
    "questions": [
-    "C5.S6",
-    "C7.S4"
+    "C12.S2"
    ],
-   "establishes": "Jewel describes the 1559 disputation, including Cole's case for worship in a foreign tongue and against the people understanding it.",
-   "limit": "A partisan's account; Cole's words come to us here only as Jewel reports and mocks them."
+   "establishes": "Jewel describes the disputation with the bishops, including Cole's case for worship in a foreign tongue and against the people understanding it. It broke off over who should speak first.",
+   "limit": "A partisan's account; Cole's words come to us here only as Jewel reports and mocks them. The dispute concerns public worship, not prayer at home."
   },
   {
    "id": "p3",
@@ -292,7 +352,7 @@
     "C2.S8",
     "C7.S4"
    ],
-   "establishes": "Sandys reports that the Queen favoured a crucifix with Mary and John in churches, that he opposed it and risked his office, and that copes remain.",
+   "establishes": "Sandys reports that the Queen favoured a crucifix with Mary and John in churches. He opposed it and nearly lost his office. The church was then freed of such images, but copes remain.",
    "limit": "One bishop's account of a dispute in which he took a side."
   },
   {
@@ -310,10 +370,9 @@
    "speaker": "Laurence Humphrey and Thomas Sampson to Bullinger",
    "questions": [
     "C7.S4",
-    "C7.S2",
-    "C6.S4"
+    "C7.S2"
    ],
-   "establishes": "They answer Bullinger on clerical dress and append a list of blemishes in the English church, from organs and kneeling to discipline.",
+   "establishes": "They tell Bullinger his answers on clerical dress do not fully satisfy them. They call their doctrine pure, but list blemishes in their church, from organs and kneeling at communion to missing discipline.",
    "limit": "The case of two objectors; their description of the church is a complaint, not a neutral survey."
   },
   {
@@ -333,7 +392,7 @@
     "C7.S4",
     "C7.S2"
    ],
-   "establishes": "They say the dispute is only about vestments, deny further articles are imposed, and quote the declaration that kneeling implies no adoration.",
+   "establishes": "They say the dispute is only about vestments, which they too had tried to have removed. They deny that new articles are imposed, and quote the declaration that kneeling at communion implies no adoration.",
    "limit": "A defence by bishops enforcing the rule; read it against Epistola LXXI."
   },
   {
@@ -353,7 +412,7 @@
     "C6.S1"
    ],
    "establishes": "Grindal laments the Paris killings of Protestants and describes pamphlets demanding elected ministers, equality among them and consistories in each place.",
-   "limit": "The pamphlets are summarised by an opponent of them; the massacre report is from a distance."
+   "limit": "An opponent summarises the pamphlets. He writes from York, and tells of the killings by report."
   }
  ]
 }

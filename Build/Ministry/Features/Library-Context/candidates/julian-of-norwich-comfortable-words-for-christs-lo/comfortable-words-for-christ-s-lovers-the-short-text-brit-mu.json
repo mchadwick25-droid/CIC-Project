@@ -156,7 +156,7 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The work is in the author's English. Harford keeps the manuscript's wording unless it would mislead, modernises spelling, and footnotes some manuscript forms.",
+   "statement": "The work is in English. Harford keeps the original wording unless it would mislead a modern reader, modernises the spelling, and footnotes some manuscript forms.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -173,10 +173,14 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "Harford says punctuation and paragraph breaks are his own, since the manuscript has few stops and no breaks.",
+   "statement": "Harford prints this manuscript for the first time. Punctuation and paragraphs are his own, since it has few stops and no breaks.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 335,
+     "words": "The Amherst MS., here for the"
+    },
     {
      "line": 373,
      "words": "For the punctuation, and the division"
@@ -203,13 +207,17 @@
   {
    "id": "c13",
    "field": "relationship",
-   "statement": "Harford notes a gap: matter in chapters 44 to 63 of the Sloane and Paris manuscripts is absent here, with no sign of a break.",
+   "statement": "Harford notes that chapters 44 to 63 of the Sloane and Paris manuscripts are absent here, with no sign of a break. He thinks them the writer's later reflections.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 2903,
      "words": "[Note. — There is a great gap here in"
+    },
+    {
+     "line": 2919,
+     "words": "reflexions of the writer during the fifteen"
     }
    ]
   },
@@ -227,6 +235,27 @@
     {
      "line": 373,
      "words": "For the punctuation, and the division"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Harford's list dates this manuscript to the mid-fifteenth century, after the 1413 of its heading. He dates the Paris manuscript to the sixteenth century and the Sloane ones later still.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 409,
+     "words": "37,790. [Mid-Fifteenth"
+    },
+    {
+     "line": 422,
+     "words": "anglais, 40. [Sixteenth Century.]"
+    },
+    {
+     "line": 472,
+     "words": "wich, and yet is on life, anno domini,"
     }
    ]
   }
@@ -252,11 +281,10 @@
    },
    "speaker": "Julian, the author",
    "questions": [
-    "C12.S4",
-    "C7.S7"
+    "C12.S4"
    ],
-   "establishes": "She tells of desiring a sickness, then receiving the last rites when thought dying, with a parson holding a crucifix before her.",
-   "limit": "One woman's account of her own prayers and illness; it is not a description of the rite as generally practised."
+   "establishes": "She tells of asking for three graces, one of them a sickness. Falling ill at thirty and a half, she received the last rites; later a parson set a cross before her face.",
+   "limit": "One woman's account of her own prayers and illness. It names the rites without describing them."
   },
   {
    "id": "p2",
@@ -373,7 +401,7 @@
     "C13.S1",
     "C14.S4"
    ],
-   "establishes": "Back in her pain she calls the vision raving, is ashamed, then dreams the fiend attacks her and takes refuge in the showing and the Church's faith.",
+   "establishes": "Back in pain she says she raved, then is ashamed. She dreams the fiend attacks her, wakes to a stench others do not smell, and takes comfort in the showing and the Church's faith.",
    "limit": "A first-person account of her own experience, including what she alone perceived."
   },
   {

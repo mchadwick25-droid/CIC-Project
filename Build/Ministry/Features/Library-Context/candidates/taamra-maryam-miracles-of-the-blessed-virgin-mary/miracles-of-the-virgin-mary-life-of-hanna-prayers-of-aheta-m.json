@@ -1,0 +1,363 @@
+{
+ "schema_version": 1,
+ "work_key": "taamra-maryam-miracles-of-the-blessed-virgin-mary/miracles-of-the-virgin-mary-life-of-hanna-prayers-of-aheta-m",
+ "file": "taamra-maryam_miracles-of-the-blessed-virgin-mary-life-of-hanna_budge1900.txt",
+ "title": "Miracles of the Virgin Mary, Life of Hanna and magical prayers (Ethiopic, translated by Budge)",
+ "row_ids": [
+  "taamra-maryam_miracles-of-the-blessed-virgin-mary-life-of-hanna_budge1900--miracles-of-the-virgin-mary-life-of-hanna-prayers-of-aheta-m"
+ ],
+ "work_lines": [
+  170,
+  34802
+ ],
+ "in_brief": "Budge's 1900 English version of three Ethiopian works: stories of the Virgin Mary's miracles, a life of her mother Hanna, and protective prayers written on an amulet. Budge holds most of the miracle stories came from abroad through Arabic. His manuscripts date from about the fifteenth to eighteenth centuries.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume holds three kinds of text: miracle stories of the Virgin, a History of Hanna, her mother, divided into seven daily sections, and magical prayers for an amulet.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 357,
+     "words": "example is the text of the “History of Hanna"
+    },
+    {
+     "line": 553,
+     "words": "The last document of the Lady Meux Collection"
+    },
+    {
+     "line": 3030,
+     "words": "The composition is divided into seven sections"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "E. A. Wallis Budge edited and translated these Lady Meux manuscripts in 1900. He calls his translation tolerably literal, in a Biblical style, with paraphrase in a few places.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 590,
+     "words": "The translations have been made tolerably literal"
+    },
+    {
+     "line": 593,
+     "words": "In a few places the text has been paraphrased"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The texts are Ethiopic (Ge'ez), given here in English. In this digital copy the English reads well but the Ethiopic lines are garbled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1740,
+     "words": "The Miracles of the Virgin Mary preserved in Ethiopic"
+    },
+    {
+     "line": 8,
+     "words": "the Ethiopic lines (about 10,600 lines carry Ethiopic characters) are garbled"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "A compiler's prayer asks Mary for understanding to relate her wonderful deeds. Budge says a large number of the miracles in the collection are native compositions about events in Ethiopia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5916,
+     "words": "PRAYER BY THE COMPILER OF THE MIRACLES OF THE"
+    },
+    {
+     "line": 238,
+     "words": "language; though a large number are native compositions"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Budge says most of the miracles are translations of Arabic versions, made from Coptic or southern European originals, and believes the Ethiopic translations date from the 1300s or 1400s.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1741,
+     "words": "part, translations of Arabic versions"
+    },
+    {
+     "line": 1745,
+     "words": "Ethiopic translations were made, I believe"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Budge places the older Miracles manuscript between about 1400 and 1500, and the later one in the eighteenth century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1021,
+     "words": "some time between A. D. 1400 and A.D. 1500"
+    },
+    {
+     "line": 1231,
+     "words": "a fine, regular hand of the XVIILth century"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Budge dates the Hanna manuscript, probably, to the eighteenth century, and the amulet to about the middle of that century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1457,
+     "words": "written in the XVIII th century"
+    },
+    {
+     "line": 1625,
+     "words": "was probably written about the middle of the XVIILth century"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The later manuscript's reading rules say they were translated from Arabic into Ge'ez and came to Ethiopia under King Zara Ja'kob, seven years into his reign.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4401,
+     "words": "this Book of their Rules was translated from the Arabic"
+    },
+    {
+     "line": 4448,
+     "words": "in the days of our king Zara Ja‘kob"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The stories were meant to be read aloud in church: the later manuscript's address calls on fathers, brothers and sisters gathered to hear the Miracles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4870,
+     "words": "THE ADDRESS OF THE READER OF THE MIRACLES"
+    },
+    {
+     "line": 4875,
+     "words": "Hear, O ye my fathers, and my brethren, and my sisters"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The rules prefaced to the later manuscript require the Miracles to be read on every Sunday and every festival of Mary, with threats of excommunication for neglect.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4450,
+     "words": "On every Sunday, that is on every first"
+    },
+    {
+     "line": 4750,
+     "words": "are outside the faith in the Incarnation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The collection is devotion to Mary as one who gave birth to God and whose prayer saves. Budge remarks that books of miracles were meant to amuse as well as edify.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5463,
+     "words": "I will remit to him his sins"
+    },
+    {
+     "line": 1774,
+     "words": "was to amuse"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Budge says the amulet's text is badly written, rubbed at the edges and in places so corrupt that its meaning is hard to grasp.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1622,
+     "words": "text is badly written"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Budge says much of the Life of Hanna comes from the well-known apocryphal Gospels of Mary's birth and childhood, but much is peculiar to it, and its origin is hard to trace.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3024,
+     "words": "derived from the well-known Apocryphal Gospels"
+    },
+    {
+     "line": 3022,
+     "words": "its origin is difficult to trace"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the miracle collection was compiled or the Life of Hanna written: preface and introduction, lines 170-620 and 1740-1830 and 3010-3140"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rules for reading the Miracles on Mary's festivals",
+   "ref": "Later manuscript's introduction (B)",
+   "lines": [
+    4688,
+    4798
+   ],
+   "anchor": {
+    "line": 4688,
+    "words": "read the Miracles of our Lady Mary"
+   },
+   "speaker": "The rules, given in the names of church patriarchs",
+   "questions": [
+    "C7.S4",
+    "C7.S7"
+   ],
+   "establishes": "The people stand or sit in silence, the highest cleric blesses, the image of Mary is censed and asked to intercede, and readers take three miracles each.",
+   "limit": "A prescription in a manuscript of the eighteenth century, though the rules claim a fifteenth-century arrival. It shows what was ordered, not what every church did."
+  },
+  {
+   "id": "p2",
+   "label": "Christ's covenant with Mary",
+   "ref": "Chapter I",
+   "lines": [
+    5424,
+    5478
+   ],
+   "anchor": {
+    "line": 5424,
+    "words": "THE COVENANT OF CHRIST WITH"
+   },
+   "speaker": "Jesus and Mary in the story",
+   "questions": [
+    "C7.S7",
+    "C4.S7"
+   ],
+   "establishes": "Mary names five sorrows; Christ promises to remit the sins of those who remember them and Gabriel's greeting, or give an offering in her name.",
+   "limit": "A devotional story, said to be told by Mary to Bishop Dexius; it states the promise attached to the collection, not a general doctrine of the church."
+  },
+  {
+   "id": "p3",
+   "label": "A cannibal saved by a little water given in Mary's name",
+   "ref": "The cannibal of Kemer",
+   "lines": [
+    12306,
+    12512
+   ],
+   "anchor": {
+    "line": 12496,
+    "words": "they weighed them, and the little drop"
+   },
+   "speaker": "The compiler's narrative, with a beggar, Christ and Mary speaking",
+   "questions": [
+    "C4.S1",
+    "C4.S7",
+    "C13.S5"
+   ],
+   "establishes": "A man who ate seventy-eight people gives a beggar a mouthful of water for Mary's sake; at her plea it outweighs those lives and he is saved.",
+   "limit": "A miracle tale of extreme shape, meant to magnify Mary's intercession. It is not a statement of how the church judged sin."
+  },
+  {
+   "id": "p4",
+   "label": "A steward monk who drank wine",
+   "ref": "Chapter XXXVIII",
+   "lines": [
+    17208,
+    17272
+   ],
+   "anchor": {
+    "line": 17219,
+    "words": "Now there was a certain monk whose name was Timothy"
+   },
+   "speaker": "The compiler's narrative",
+   "questions": [
+    "C13.S1",
+    "C7.S7"
+   ],
+   "establishes": "Mary drives off a lion and a mad dog that the story calls Satan's deceits, puts the drunken monk to bed, and he gives up strong drink.",
+   "limit": "A short edifying story about one monk; it gives no sign of how monasteries dealt with drunkenness."
+  },
+  {
+   "id": "p5",
+   "label": "The white pearl from Adam to Hanna",
+   "ref": "Life of Hanna, early section",
+   "lines": [
+    19280,
+    19312
+   ],
+   "anchor": {
+    "line": 19286,
+    "words": "She was in the belly of Adam"
+   },
+   "speaker": "The author of the History of Hanna",
+   "questions": [],
+   "establishes": "Mary is said to have existed in Adam as a white pearl, passed down through the patriarchs and David until it entered Hanna's womb.",
+   "limit": "One Ethiopic work's account, which Budge calls very remarkable; it should not be taken as the church's defined teaching."
+  },
+  {
+   "id": "p6",
+   "label": "A prayer against the evil eye",
+   "ref": "Magical prayers for 'Aheta Mika'el, II",
+   "lines": [
+    23964,
+    24022
+   ],
+   "anchor": {
+    "line": 23969,
+    "words": "As our Lord Jesus Christ was journeying"
+   },
+   "speaker": "A charm-writer, telling a story of Jesus and his disciples",
+   "questions": [
+    "C13.S6",
+    "C13.S2"
+   ],
+   "establishes": "A terrifying woman who destroys by her look is burned at Jesus's command, and the prayer asks that the evil eye and sickness leave the woman who wears it.",
+   "limit": "A badly written eighteenth-century amulet for one person; it shows popular practice, not official worship."
+  }
+ ]
+}

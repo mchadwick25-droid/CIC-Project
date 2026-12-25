@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "harris-howell-last-message-and-dying-testimony-177/the-last-message-and-dying-testimony-of-howell-harris-1774",
+ "file": "harris-howell_last-message-and-dying-testimony_1774.txt",
+ "title": "The Last Message and Dying Testimony of Howell Harris (1774)",
+ "row_ids": [
+  "harris-howell_last-message-and-dying-testimony_1774--the-last-message-and-dying-testimony-of-howell-harris-1774"
+ ],
+ "work_lines": [
+  50,
+  1835
+ ],
+ "in_brief": "A short English booklet printed at Trevecka in 1774: Howell Harris's farewell appeal and prayer, extracts from his journal, and some recorded last words. A friend's preface praises him. It shows a dying revival preacher's warnings and hope, in his own voice for most of it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names Howell Harris, late of Trevecka in Wales, and says these pieces were found among his papers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "HOWELL HARRIS, Escm;"
+    },
+    {
+     "line": 66,
+     "words": "Found among fome of his Papers"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The booklet holds an advertisement, a preface, Harris's farewell address and prayer, extracts from his journal, and some of his last words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "ADVERTISEMENT"
+    },
+    {
+     "line": 150,
+     "words": "PREFACE. 4 Dear Reader"
+    },
+    {
+     "line": 425,
+     "words": "DYING TESTIMONY"
+    },
+    {
+     "line": 1117,
+     "words": "Some fpiritual detached REFLECTIONS"
+    },
+    {
+     "line": 1769,
+     "words": "Some of the Author's lajl words"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The preface is by someone else, who calls Harris a dear friend and praises his labour. Its signature appears as asterisks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "TCOULI) not read the following Tejlimony"
+    },
+    {
+     "line": 159,
+     "words": "becaufe I was well acquainted"
+    },
+    {
+     "line": 391,
+     "words": "And which is the prayer"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "A note says the reflections are unconnected pieces from different places in Harris's journal, and the last words were taken from his mouth, printed unaltered.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1082,
+     "words": "ing fpiritual reflexions are quite unconneded"
+    },
+    {
+     "line": 1084,
+     "words": "lafi words hefpake were taken from his own mouth"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Whoever recorded the last words says many more were spoken just before he died and were not written down.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1827,
+     "words": "Many more precious fayings"
+    },
+    {
+     "line": 1828,
+     "words": "departed, which were not taken"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The booklet was printed at Trevecka in 1774. Another held Trevecka book gives Harris's death as July 21, 1773.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "Printed 1774"
+    },
+    {
+     "line": 4096,
+     "words": "July 21, 1773",
+     "file": "harris-howell_brief-account-of-the-life-with-letters_1791.txt"
+    },
+    {
+     "line": 4143,
+     "words": "July 21, 1773",
+     "file": "harris-howell_brief-account-of-the-life-with-letters_1791.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Harris writes as a dying man taking leave, urging his countrymen to wake and return to the Lord.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 433,
+     "words": "LET me fpeak one word more"
+    },
+    {
+     "line": 538,
+     "words": "by this meflage take an eternal leave of you"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The advertisement aims the piece at the very few awakened to the sin in their nature and their need of total renewal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "little exhortation isaddrefled to thofe"
+    },
+    {
+     "line": 117,
+     "words": "ceffity of a total renewal"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Harris himself addresses his countrymen, poor Wales and England, professors of religion, and fellow believers of all denominations over the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 431,
+     "words": "My dear Countrymen"
+    },
+    {
+     "line": 488,
+     "words": "Awake England! Awake poor barren Wales"
+    },
+    {
+     "line": 820,
+     "words": "all denominations over"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Harris says God called him to live and die in the communion of the established Church, yet he counts believers of every denomination as one with him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1048,
+     "words": "Thou haft called me to live and die"
+    },
+    {
+     "line": 820,
+     "words": "all denominations over"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "His prayer commits to God a house he built for poor pilgrims, those he leaves it with, his relations, and a daughter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 983,
+     "words": "And theHoufe, which thou haft put in my heart"
+    },
+    {
+     "line": 1008,
+     "words": "The child which thou gaveft me is thine"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The journal extracts dwell on weariness of life and longing to go home. Harris ties this to love of the Saviour and sense of sin, and yields to God's will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1126,
+     "words": "I find my"
+    },
+    {
+     "line": 1129,
+     "words": "fprings from true, and folid love to the Saviour"
+    },
+    {
+     "line": 1131,
+     "words": "I could live here for ever, if my"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The held 1791 Trevecka account of Harris's life also prints these last words, with some differences in wording.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1771,
+     "words": "WH E N he was firft affured"
+    },
+    {
+     "line": 4052,
+     "words": "God, death hath no fting",
+     "file": "harris-howell_brief-account-of-the-life-with-letters_1791.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The held printing is in English, though it speaks directly to Wales.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 431,
+     "words": "My dear Countrymen"
+    },
+    {
+     "line": 448,
+     "words": "I muft declare I die weeping over poor Wales"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The held text is an uncorrected scan of the 1774 printing, with the long s read as f and many letter errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "nothing else altered, no OCR error corrected"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, advertisement, preface, address and prayer, lines 50-1079, for where each piece was written"
+  },
+  {
+   "field": "date",
+   "looked_in": "address, prayer and reflections, lines 421-1767, for the date each was written"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "advertisement, preface and notes, lines 110-430 and 1081-1100, for who gathered and printed the papers"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Dying appeal to Wales and England",
+   "ref": "opening of the Dying Testimony",
+   "lines": [
+    421,
+    545
+   ],
+   "anchor": {
+    "line": 445,
+    "words": "My fpirit lies deep before the Lord"
+   },
+   "speaker": "Howell Harris",
+   "questions": [],
+   "establishes": "Harris grieves over Wales and those who once ran well, calls all to the cross, and warns professors of pride, unbelief and conformity to the world.",
+   "limit": "A farewell exhortation by one revival leader; his charges against hearers are his own judgment, not a measured report."
+  },
+  {
+   "id": "p2",
+   "label": "Who is received, and how he was kept",
+   "ref": "Dying Testimony",
+   "lines": [
+    563,
+    648
+   ],
+   "anchor": {
+    "line": 580,
+    "words": "It was from an experimental knowledge"
+   },
+   "speaker": "Howell Harris",
+   "questions": [
+    "C4.S1",
+    "C2.S6"
+   ],
+   "establishes": "God receives the poor and broken who come through blood. Harris credits experienced knowledge of God on the cross for keeping him, and denies another way exists now.",
+   "limit": "His own testimony and teaching, in revival language; it is not a formal statement of doctrine."
+  },
+  {
+   "id": "p3",
+   "label": "Warning of judgment and the narrow way",
+   "ref": "Dying Testimony",
+   "lines": [
+    633,
+    705
+   ],
+   "anchor": {
+    "line": 639,
+    "words": "Are you fhock'd at the expreflion"
+   },
+   "speaker": "Howell Harris",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "He refuses to soften the threat of damnation, pictures the last day with fire and opened graves, and says faith is very hard for an unbelieving heart.",
+   "limit": "Shows how one preacher pressed judgment on readers at his death; it says nothing about how long punishment lasts."
+  },
+  {
+   "id": "p4",
+   "label": "One family across denominations",
+   "ref": "farewell to fellow travellers",
+   "lines": [
+    816,
+    912
+   ],
+   "anchor": {
+    "line": 816,
+    "words": "Now, to you my fellow travellers"
+   },
+   "speaker": "Howell Harris",
+   "questions": [
+    "C6.S4",
+    "C3.S6"
+   ],
+   "establishes": "All the redeemed, of every denomination, share one life, bread and faith with him. He expects to meet again those who now misjudge him, and watches for Christ's return.",
+   "limit": "Harris's own sense of unity with the redeemed; it does not describe any shared church organisation."
+  },
+  {
+   "id": "p5",
+   "label": "Prayer over house, work and church",
+   "ref": "closing prayer",
+   "lines": [
+    911,
+    1079
+   ],
+   "anchor": {
+    "line": 983,
+    "words": "And theHoufe, which thou haft put in my heart"
+   },
+   "speaker": "Howell Harris, praying",
+   "questions": [],
+   "establishes": "He entrusts his house, followers, relations, child and writings to God, and states that he remains in the established Church.",
+   "limit": "A prayer printed after his death; his confidence about the Church is his own."
+  },
+  {
+   "id": "p6",
+   "label": "Journal cries to go home",
+   "ref": "detached Reflections",
+   "lines": [
+    1117,
+    1260
+   ],
+   "anchor": {
+    "line": 1121,
+    "words": "IC ANT help writing thefe memorandums"
+   },
+   "speaker": "Howell Harris, journal",
+   "questions": [],
+   "establishes": "In weariness he longs to die and be with Christ, mourns the world's neglect of the Saviour, and says he has only Christ's righteousness.",
+   "limit": "Selected, unconnected journal extracts chosen by whoever printed them; a dying man's devotion, not advice to others.",
+   "read_with": "p7"
+  },
+  {
+   "id": "p7",
+   "label": "Last words on death's sting",
+   "ref": "last words",
+   "lines": [
+    1769,
+    1835
+   ],
+   "anchor": {
+    "line": 1771,
+    "words": "WH E N he was firft affured"
+   },
+   "speaker": "Recorder, quoting Harris",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "In great pain from the stone, Harris repeatedly states that God is his Father, that death has no sting and that all is well.",
+   "limit": "An unnamed recorder's selection of sayings; it shows one man's assurance as followers chose to print it."
+  }
+ ]
+}

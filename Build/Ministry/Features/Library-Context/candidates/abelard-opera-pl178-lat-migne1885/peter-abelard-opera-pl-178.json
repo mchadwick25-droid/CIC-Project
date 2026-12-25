@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "work_key": "abelard-opera-pl178-lat-migne1885/peter-abelard-opera-pl-178",
+ "file": "abelard_opera-pl178-lat_migne1885.txt",
+ "title": "The works of Peter Abelard (Patrologia Latina 178)",
+ "row_ids": [
+  "abelard_opera-pl178-lat_migne1885--peter-abelard-opera-pl-178"
+ ],
+ "work_lines": [
+  16,
+  163204
+ ],
+ "in_brief": "A Latin collection of Peter Abelard's letters, theology, ethics and other writings, with works by others added. It includes his own story of his troubles, his defences of his faith, and his rule for weighing disagreeing authorities. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers Abelard's letters, sermons and ascetic pieces, theological and philosophical works and poems, with an appendix including writings by his pupils Hilary and Berengar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37,
+     "words": "Epistolae, Col. 113"
+    },
+    {
+     "line": 47,
+     "words": "Hilarii Elegia de recessus Petri Abaelardi ex Paracleto"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Not everything here is Abelard's. The appendix prints, among other things, Berengar the scholastic's defence of Abelard against Bernard of Clairvaux.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 159110,
+     "words": "APOLOGETIGUS Contrabealura Bernardum"
+    },
+    {
+     "line": 49,
+     "words": "Berengarii Apologia pro Petro Abaelardo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Latina volume 178 (Paris, 1885). Its title page says it follows the Paris edition of 1626, adding works that edition lacked.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20,
+     "words": "juxta editionem Parisiensem Anni 1626, suppletis quae"
+    },
+    {
+     "line": 32,
+     "words": "Parisiis, apud Garnier Fratres, 1885"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The text is uncorrected two-column scanning: columns and footnotes interleave and many words are damaged. The file's header warns that deleted scan pages may leave gaps.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: fair: two columns; the host notes say pages were deleted during scanning"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Abelard's works here are in Latin. The prefatory life of him, taken from the Benedictines' literary history of France, is in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "Histoire litUraire de la France, par des religieux beaedictins"
+    },
+    {
+     "line": 7123,
+     "words": "QuaB est historia calamitatiim (8) Abaelardi, ad amicum scripta"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The edition's Latin notice says Abelard was born in 1079 and condemned at councils in 1121 and 1140; a later note puts his death on 21 April 1142.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2127,
+     "words": "A. 1079 in lucem editus"
+    },
+    {
+     "line": 2112,
+     "words": "A. 1121 (83) et Senodensi A. 1140"
+    },
+    {
+     "line": 3232,
+     "words": "1142, (lie 21 Aprilis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The first letter, the Story of My Misfortunes, says it was written to console an absent friend by showing that Abelard's own trials were heavier.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7146,
+     "words": "ronsolatoriam ad absentem scribere decrevi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The editor's summary says Abelard wrote the Story of My Misfortunes while he was abbot of the monastery of Saint Gildas in Brittany.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7125,
+     "words": "Hanc epistolam ex monasterio divi Gildasii"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The Story is Abelard's own account of his life and enemies. The editor judges that he wrote it more for his own comfort than his friend's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7132,
+     "words": "Dcnique hanc epislolam potius ad propriam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The prologue to Yes and No says the gathered sayings of the Fathers, which seem to disagree, should provoke young readers to seek the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103477,
+     "words": "teneros lectores ad maximum inqui"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Heloise's letters stand in the volume beside his. In the second letter she writes that someone chanced to bring her the letter he had sent a friend.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12932,
+     "words": "Missam ad amicum pro consolatione epistolam"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editor says Abelard's confession of faith to Heloise is known only incompletely, through the defence written by his pupil Berengar.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27876,
+     "words": "Hanc epistolam , sed non intcgram , habemus in Bcrengario"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "In his Apology Abelard denies writing certain charged statements, and says he never wrote any book called the Sentences, though charges were drawn from such a book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6786,
+     "words": "Ouod aulon, capitnla co..tra me scripta"
+    },
+    {
+     "line": 6788,
+     "words": "reperia sunt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title leaf and prefatory matter, lines 13-70 and 2105-2240"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "His book burned at the council of Soissons",
+   "ref": "Letter 1, ch. 10",
+   "lines": [
+    10212,
+    10305
+   ],
+   "anchor": {
+    "line": 10215,
+    "words": "propria raanu librum memoratum meum in igneui projicere"
+   },
+   "speaker": "Abelard, looking back on the council",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "Abelard says he was made to burn his own book unexamined, then recite the Athanasian Creed, and was sent to another monastery.",
+   "limit": "One side's account, written later by the condemned man; it shows how he saw the proceeding, not how his judges did."
+  },
+  {
+   "id": "p2",
+   "label": "Why God permits what wounds us",
+   "ref": "End of letter 1",
+   "lines": [
+    12825,
+    12912
+   ],
+   "anchor": {
+    "line": 12891,
+    "words": "Et quoniam omnia divina dispositione"
+   },
+   "speaker": "Abelard, to the friend",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "He urges bearing persecution patiently: God lets nothing happen without order and turns wrongs to a good end.",
+   "limit": "Consolation in one letter, set after his own troubles; not a full treatment of suffering."
+  },
+  {
+   "id": "p3",
+   "label": "Abelard's statement of what he believes",
+   "ref": "Apology or Confession of Faith",
+   "lines": [
+    6672,
+    6795
+   ],
+   "anchor": {
+    "line": 6750,
+    "words": "omnos peccavimus, tam culpam"
+   },
+   "speaker": "Abelard, to all sons of the Church",
+   "questions": [
+    "C4.S2",
+    "C4.S1",
+    "C2.S3"
+   ],
+   "establishes": "He affirms the Trinity's equal persons, that grace is needed for salvation, and that in Adam we all sinned, contracting guilt and penalty.",
+   "limit": "A defence answering charges, so shaped to meet them. The scan is badly damaged in places."
+  },
+  {
+   "id": "p4",
+   "label": "Faith professed to Heloise",
+   "ref": "Letter 17",
+   "lines": [
+    27872,
+    27972
+   ],
+   "anchor": {
+    "line": 27876,
+    "words": "Hanc epistolam , sed non intcgram"
+   },
+   "speaker": "Abelard, to Heloise",
+   "questions": [
+    "C2.S3",
+    "C11.S3"
+   ],
+   "establishes": "He says logic made him hated, that he will not be a philosopher against Paul, and sets out belief in Trinity, incarnation and judgement.",
+   "limit": "A short, incomplete personal confession, preserved through his defender; footnotes are mixed into the scanned column.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p5",
+   "label": "Doubting leads us to inquire",
+   "ref": "Prologue to Yes and No",
+   "lines": [
+    103380,
+    103545
+   ],
+   "anchor": {
+    "line": 103487,
+    "words": "Dubitando enim ad inquisitionem venimus"
+   },
+   "speaker": "Abelard, introducing his collection",
+   "questions": [
+    "C14.S4",
+    "C5.S3a",
+    "C6.S4"
+   ],
+   "establishes": "Scripture may not be charged with error, later writers may be judged freely, and frequent questioning is the first key to wisdom.",
+   "limit": "A scholar's rule of method for reading disagreeing authorities; the freedom he grants is for later writings, not the canonical books."
+  },
+  {
+   "id": "p6",
+   "label": "Sin is consent, not the weakness itself",
+   "ref": "Ethics, ch. 3",
+   "lines": [
+    48050,
+    48110
+   ],
+   "anchor": {
+    "line": 48055,
+    "words": "Hune vero consensum proprie pecca"
+   },
+   "speaker": "Abelard, teaching in the Ethics",
+   "questions": [],
+   "establishes": "He defines sin properly as consent to what is unfitting, which is contempt of God, and distinguishes it from a tendency toward vice.",
+   "limit": "A theologian's argument in one treatise, not church teaching; the passage should be read with the chapters on intention."
+  },
+  {
+   "id": "p7",
+   "label": "Those who persecuted or did not know Christ",
+   "ref": "Ethics, chs. 13-14",
+   "lines": [
+    49417,
+    49690
+   ],
+   "anchor": {
+    "line": 49459,
+    "words": "Qu. enira Christum ignorant"
+   },
+   "speaker": "Abelard, weighing objections",
+   "questions": [
+    "C4.S6",
+    "C3.S7",
+    "C11.S1"
+   ],
+   "establishes": "He argues that persecutors acting on conscience did not sin in the strict sense, yet unbelief in Christ, even through ignorance, bars salvation.",
+   "limit": "A debated argument of one treatise; compare the Apology, which calls the crucifixion a most grave sin.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p8",
+   "label": "Confessing sins, to whom and why",
+   "ref": "Ethics, chs. 24-25",
+   "lines": [
+    50539,
+    50660
+   ],
+   "anchor": {
+    "line": 50545,
+    "words": "confitendum arbitranmr, quod nonnull"
+   },
+   "speaker": "Abelard, teaching in the Ethics",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Against those who say confess to God alone, he gives reasons to confess to one another and to priests, and allows confession sometimes to be omitted.",
+   "limit": "His own teaching; the Peter example and the allowance are argued, not a rule of the church."
+  }
+ ]
+}

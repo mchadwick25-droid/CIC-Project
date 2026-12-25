@@ -10,7 +10,7 @@
   60043,
   66240
  ],
- "in_brief": "A French account, in Crespin's Reformed book of martyrs, of the Vaudois of Provence: their origins, their confession of faith, the 1540 sentence against Mérindol, and the killings of 1545. It takes their side. It prints documents, speeches and a letter from a man who marched with the attackers.",
+ "in_brief": "A French account, in Crespin's Reformed book of martyrs, of the Vaudois of Provence: the 1540 sentence against Mérindol, their confession of faith, and the killings of 1545. It takes their side. It prints documents, speeches and a letter from a man who marched with the attackers.",
  "claims": [
   {
    "id": "c1",
@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The events told run through the 1540s. The 1885 editors say the article stood abridged in the 1554 first edition and appeared more fully in 1556.",
+   "statement": "The story runs mainly from the summons of 1540 to the attack of April 1545. The 1885 editors say the article stood abridged in the 1554 first edition and appeared more fully in 1556.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -51,6 +51,10 @@
     {
      "line": 60304,
      "words": "Or est-il qu'en l'an m.d.xl."
+    },
+    {
+     "line": 64598,
+     "words": "Le Dimanche xii. d'Auril m.d.xlv."
     }
    ]
   },
@@ -78,13 +82,25 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "A narrative history built around documents. Crespin says it must be set out from judicial records.",
+   "statement": "A narrative history built around documents, which Crespin says it needs. It prints the 1540 decree, the petitioners' confession of faith, and speeches given only in substance.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 60136,
      "words": "Et partant il eft befoin de"
+    },
+    {
+     "line": 60354,
+     "words": "SvR la demande du profit"
+    },
+    {
+     "line": 62558,
+     "words": "SvppLiENT humblement André"
+    },
+    {
+     "line": 65282,
+     "words": "Voila en fubftance vne partie des"
     }
    ]
   },
@@ -203,7 +219,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The Mérindol petitioners deny being Vaudois or Lutherans in the sense of followers. They say they hold nothing from Valdo or Luther, only Christ's teaching.",
+   "statement": "The Mérindol petitioners deny the charge of being Vaudois and Lutherans. They say they hold nothing from Valdo or Luther and are content with Christ's teaching alone.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -250,6 +266,23 @@
      "words": "le Gardinal Sadolet alla en"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The letter calls d'Oppede a Jew as an insult. A marginal note says he was held to be the son of a circumcised man. Do not take this as fact about him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66060,
+     "words": "defpleut au tyran * luif"
+    },
+    {
+     "line": 66006,
+     "words": "il nomme d'Oppede luif"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -259,14 +292,14 @@
    "label": "Where the Provence Vaudois came from, and their turn to the reformers",
    "ref": "Livre III, Mérindol and Cabrières, opening",
    "lines": [
-    60186,
+    60188,
     60302
    ],
    "anchor": {
     "line": 60205,
     "words": "ans eftoit venu de Piedmont habiter en"
    },
-   "speaker": "The narrator of the martyrology (Goulart's insertion comes just before)",
+   "speaker": "The narrator of the martyrology (an insertion by Goulart ends just before)",
    "questions": [
     "C6.S9"
    ],
@@ -289,12 +322,12 @@
    "questions": [
     "C4.S1",
     "C4.S2",
+    "C4.S5",
     "C5.S1d",
-    "C7.S1",
     "C7.S2",
     "C9.S3"
    ],
-   "establishes": "Their stated faith: Scripture as sole rule, the Apostles' Creed, original sin, justification by faith working through love, two sacraments, obedience to magistrates.",
+   "establishes": "Their stated faith: Scripture as sole rule, the Creed, original sin, justification by faith working through love, baptism as sign and washing of rebirth, the Supper, and obedience to magistrates in all not against God.",
    "limit": "A defence written to a court by accused people, reaching us through a Reformed martyrology."
   },
   {
@@ -319,7 +352,7 @@
   },
   {
    "id": "p4",
-   "label": "How neighbours described their way of life",
+   "label": "How people of Provence described their way of life",
    "ref": "Inquiry for the lord of Langey",
    "lines": [
     62005,
@@ -335,7 +368,7 @@
     "C7.S4",
     "C13.S5"
    ],
-   "establishes": "Neighbours' reported view: hard-working, peaceable, charitable, not swearing; seldom at church, no reverence to crosses or images, no Masses for the dead, no holy water.",
+   "establishes": "Local people report them hard-working, peaceable, charitable and unwilling to swear, but seldom at church, with no reverence to crosses or images. Priests add: no Masses for the dead, no holy water.",
    "limit": "An inquiry summarised in a sympathetic history; the original report is not printed in these lines."
   },
   {
@@ -355,7 +388,7 @@
     "C9.S5"
    ],
    "establishes": "Named people condemned in absence to be burnt alive, their families given up to arrest or banished, goods seized, and every house in Mérindol to be razed.",
-   "limit": "A court decree as copied into the martyrology; the scan is damaged in places."
+   "limit": "A court decree as copied into the martyrology. The 1885 note says other accounts give some names differently, and the scan is damaged in places."
   },
   {
    "id": "p6",
@@ -382,7 +415,7 @@
    "ref": "Assembly after prayers, 1545",
    "lines": [
     64943,
-    65394
+    65402
    ],
    "anchor": {
     "line": 65099,
@@ -394,7 +427,7 @@
     "C14.S1"
    ],
    "establishes": "Speakers urge one another to face death rather than pretend to conform, read affliction as God's testing and correction, and hope for the heavenly city.",
-   "limit": "Speeches reconstructed in a martyrology to edify; they are not a transcript known to be exact."
+   "limit": "The book gives the speeches as 'such or similar words' and part of them in substance, chosen to edify. They are not a transcript."
   },
   {
    "id": "p8",
@@ -412,8 +445,8 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "A promise of safety broken; peasants cut down, pregnant women burnt or slain, and women and children killed in the church on the president's order.",
-   "limit": "One witness's letter, printed by a hostile-to-the-attackers history; his figures are his own."
+   "establishes": "A promise of safety broken: thirty peasants cut down; some thirty women, mostly pregnant, shut in a burning barn and killed coming out; women and children killed in the church on the president's order.",
+   "limit": "One witness's letter, printed in a history hostile to the attackers. The figures are his own."
   }
  ]
 }

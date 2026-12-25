@@ -79,7 +79,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "He speaks to a controversy that threatens to divide the American churches, as people calling themselves Fundamentalists aim to drive liberals out of the evangelical churches.",
+   "statement": "He speaks to a controversy that threatens to divide the American churches. The Fundamentalists' apparent intention, he says, is to drive people of liberal opinions out of the evangelical churches.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -199,12 +199,48 @@
      "words": "We should not identify Fundamentalists"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He pleads for magnanimity, liberality and tolerance of spirit, and asks whether anybody may deny the Christian name to those who differ on such points.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1512,
+     "words": "I plead this morning the cause of magnanimity"
+    },
+    {
+     "line": 1502,
+     "words": "deny the Christian name to those who differ"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The sermon also circulated in another form: Machen's 1923 book, attacking its words on the atonement, cites a stenographic report by Margaret Renton, 1922.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "machen_christianity-and-liberalism_1923.txt",
+     "line": 6816,
+     "words": "Fosdick, Shall the Fundamentalists Win?, stenographically"
+    },
+    {
+     "file": "machen_christianity-and-liberalism_1923.txt",
+     "line": 6768,
+     "words": "with disgust of those who believe"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "transmission",
-   "looked_in": "the file header, the sermon at lines 1322-2106 and its footnote at line 1398; whether the printed text is complete or edited was not settled"
+   "looked_in": "how the weekly's text differs from the stenographic report Machen cites, and which is nearer what was spoken: the file header, the sermon at lines 1322-2106, and Machen, lines 6763-6817"
   }
  ],
  "passages": [
@@ -240,11 +276,10 @@
     "words": "except on terms of agreement. They insist that we must"
    },
    "speaker": "Fosdick",
-   "questions": [
-    "C15.S2"
-   ],
+   "questions": [],
    "establishes": "Lists virgin birth, inerrant dictation, substitutionary atonement and a bodily second coming as the stakes, and reports an effort to outlaw teaching modern biology.",
-   "limit": "His summary of an opponent's demands, in his own wording; the state is not named in these lines."
+   "limit": "His summary of opponents' demands, in his own wording. On the biology laws he speaks only of 'a whole state'.",
+   "read_with": "Machen, Christianity and Liberalism, lines 6763-6817, which quotes and attacks these words on the atonement."
   },
   {
    "id": "p3",
@@ -320,8 +355,8 @@
    "questions": [
     "C14.S4"
    ],
-   "establishes": "Warns young liberals against scorn for older opinions, and says an intolerant church that allows no thinking will lose the new generation.",
-   "limit": "Exhortation to his own congregation; it shows what he urged, not what churches did."
+   "establishes": "Warns young liberals against scorn for older opinions, and says an intolerant church that allows no thinking cannot challenge the new generation's dedicated thought.",
+   "limit": "Exhortation to one congregation; it shows what he urged, not what churches did."
   },
   {
    "id": "p7",

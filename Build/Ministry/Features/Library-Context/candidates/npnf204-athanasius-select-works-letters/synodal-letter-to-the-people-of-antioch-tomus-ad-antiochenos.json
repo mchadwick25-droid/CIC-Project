@@ -252,13 +252,17 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The editor notes that the Tome treats the reunion as the larger body under Meletius returning to Paulinus's smaller one, when the right course was the reverse. He suggests this was to please uncompromising members.",
+   "statement": "The editor says the council rightly recommended that Paulinus's small body rejoin Meletius's larger one, yet worded it as the larger returning to the smaller, perhaps in deference to more uncompromising spirits.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 59802,
      "words": "Clearly the right course was"
+    },
+    {
+     "line": 59804,
+     "words": "was what the council recommended"
     },
     {
      "line": 59805,

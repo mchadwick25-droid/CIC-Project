@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "willibald-vitae-sancti-bonifatii-mgh-srg-57-lat-le/willibald-life-of-boniface-latin-levison-1905",
+ "file": "willibald_vitae-sancti-bonifatii-mgh-srg-57-lat_levison1905.txt",
+ "title": "Willibald's Life of Saint Boniface (Latin, Levison's 1905 edition)",
+ "row_ids": [
+  "willibald_vitae-sancti-bonifatii-mgh-srg-57-lat_levison1905--willibald-life-of-boniface-latin-levison-1905"
+ ],
+ "work_lines": [
+  5035,
+  8661
+ ],
+ "in_brief": "A priest named Willibald wrote this Latin saint's life of Boniface for Bishops Lull and Megingoz, using what Boniface's companions told him. He stands firmly on Boniface's side. The 1905 editor, Levison, thinks it was probably written between 755 and 768, and trusts it overall while noting errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The writer names himself Willibald, an unworthy priest, and addresses Lull and Megingoz, bishops, saying he took up the work at their command.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5039,
+     "words": "LICET  INDIGNUS"
+    },
+    {
+     "line": 5041,
+     "words": "DOMINO  PRESBITER"
+    },
+    {
+     "line": 5043,
+     "words": "Praecepto  piae  paternitatis  vestrae"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Levison says later writers wrongly took this priest for Willibald, first bishop of Eichstätt, and that he had no personal acquaintance with Boniface.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "Posteriores  auctorem  cum  Willihaldo  confuderunt"
+    },
+    {
+     "line": 250,
+     "words": "consuetudinem  ei  fuisse  constat"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Levison holds the Life can hardly be later than 778, and was probably written while King Pippin lived, between 755 and 768.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 304,
+     "words": "Willihaldus  vix  post  a.  778."
+    },
+    {
+     "line": 384,
+     "words": "compositam  esse  efficitur"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer says religious and catholic men in Tuscany, Gaul, Germany and Britain, where Boniface's fame had spread, asked for an account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5117,
+     "words": "petentibus  relegiosis"
+    },
+    {
+     "line": 5118,
+     "words": "ac  catholicis  viris,  quibus  vel  in  Tusciae"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "He says he relies on disciples who lived long with Boniface and on Lull and Megingoz themselves; such companions passed on what they had seen and heard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5122,
+     "words": "discipulis  eius  secum  diu  commorantibus"
+    },
+    {
+     "line": 5251,
+     "words": "quae  audierunt  vel  viderunt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Levison traces borrowed wording to Victorius, Jerome, Rufinus, Gregory's Dialogues, Cassian, Isidore and Aldhelm.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 476,
+     "words": "epistulam  Victorii  ad  Hilarum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The dedication is to the two bishops; the prologue also hopes later readers will gain an example from the story.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5043,
+     "words": "Praecepto  piae  paternitatis  vestrae"
+    },
+    {
+     "line": 5234,
+     "words": "legentibus  praebens  exemplum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a saint's life written, he says, after the pattern of holy fathers' accounts of chaste and holy lives, meant to instruct.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5113,
+     "words": "ad  normam  eorum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer stands firmly with Boniface. He says Boniface's opponents in Thuringia brought in a heretical sect, and calls four he names fornicators and adulterers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7095,
+     "words": "hereticae  pravitatis"
+    },
+    {
+     "line": 7097,
+     "words": "fornicatores  et  adulteri"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Levison reports others' views that the eighth chapter is disordered, with gaps or cuts; he himself thinks the author more likely flagged, and judges him trustworthy overall.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 511,
+     "words": "inde  ah  octavo  capite"
+    },
+    {
+     "line": 565,
+     "words": "WiUihaldus  in  universum  omni  fide  dignus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Levison notes two errors: the Life dates Boniface's Roman name to his consecration, though he bore it earlier, and puts his death a year late, in 755.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 567,
+     "words": "anno  demum  122/S."
+    },
+    {
+     "line": 571,
+     "words": "anno  sequenti  attrihuit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The Latin is swollen and here and there somewhat obscure, Levison says, though simpler than Aldhelm, whom it often imitates.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 580,
+     "words": "Sermo    eius   turgidus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "Levison thinks it likely the writer lived at Mainz and, from the English names he keeps, was of the Saxons of Britain.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 261,
+     "words": "Willihaldum  Moguntiae  degisse  verisimile  est"
+    },
+    {
+     "line": 265,
+     "words": "e  numero  Saxonum  Britannicorum  erat"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Wilhelm Levison's 1905 school edition from the Monumenta Germaniae Historica, with preface, variant readings and notes; the held file is uncorrected scan text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "recognovit Wilhelmus Levison"
+    },
+    {
+     "line": 28,
+     "words": "SCRIPTORES \nRERUM  GERMANICARUM"
+    },
+    {
+     "line": 8,
+     "words": "nothing was stripped, normalized or corrected"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "George Robinson's 1916 English translation, made from Levison's edition, is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "first  English  translation  of  Willibald's",
+     "file": "willibald_life-of-saint-boniface_robinson1916.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Levison says a good many manuscripts preserve the Life. The first he lists, now in Munich and once at Freising, he dates to the early ninth century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 826,
+     "words": "Vitam  Bonifatii  codices  satis  multi"
+    },
+    {
+     "line": 829,
+     "words": "saec.  IX.  in.  exaratus"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Prologue: why and from whom",
+   "ref": "Prologue",
+   "lines": [
+    5035,
+    5237
+   ],
+   "anchor": {
+    "line": 5122,
+    "words": "discipulis  eius  secum  diu  commorantibus"
+   },
+   "speaker": "Willibald",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "How the author describes his commission and his informants: disciples of Boniface and the two bishops he writes for.",
+   "limit": "The author's own account of his sources, in conventional language of humility; it does not let a reader test any single story."
+  },
+  {
+   "id": "p2",
+   "label": "Study at Nursling and teaching",
+   "ref": "chs. 2-3",
+   "lines": [
+    5442,
+    5815
+   ],
+   "anchor": {
+    "line": 5568,
+    "words": "historiae  simplici"
+   },
+   "speaker": "Willibald",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "Winfrid's training in grammar, metre and scripture read by plain history and a threefold spiritual sense, his teaching of monks, and women who could not often come studying scripture with him in mind.",
+   "limit": "A later admirer's portrait of a monastery's learning; it follows models of saints' lives and is not a record of what any woman wrote or said."
+  },
+  {
+   "id": "p3",
+   "label": "Profession of faith and consecration at Rome",
+   "ref": "ch. 6",
+   "lines": [
+    6778,
+    6930
+   ],
+   "anchor": {
+    "line": 6782,
+    "words": "de  simbulo  et  fidei"
+   },
+   "speaker": "Willibald",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "Pope Gregory II examines his faith in writing, consecrates him bishop on 30 November, names him Boniface, gives him church law and commends him to Charles.",
+   "limit": "Willibald's telling, from others' reports. Levison says the name was already in use before this, and leaves open whether the consecration fell in 722 or 723.",
+   "read_with": "Levison's footnotes on the date of consecration and the name"
+  },
+  {
+   "id": "p4",
+   "label": "The felling of the oak at Geismar",
+   "ref": "ch. 6",
+   "lines": [
+    6909,
+    7025
+   ],
+   "anchor": {
+    "line": 6962,
+    "words": "Quorum  consultu"
+   },
+   "speaker": "Willibald",
+   "questions": [
+    "C11.S2",
+    "C9.S5",
+    "C13.S3"
+   ],
+   "establishes": "Some Hessians still sacrificed; on advice of converts, Boniface cut at Jupiter's oak, it fell in four parts as by a divine blast, and pagans believed.",
+   "limit": "The missionary side's account, with a miracle; it says nothing from the pagans' own voice. The felling concerns a sacred tree, not violence against people.",
+   "read_with": "Robinson's English, about lines 2050-2070"
+  },
+  {
+   "id": "p5",
+   "label": "Synods and the expulsion of Aldebert and Clemens",
+   "ref": "chs. 7-8",
+   "lines": [
+    7486,
+    7699
+   ],
+   "anchor": {
+    "line": 7570,
+    "words": "Ex  quibus  quidem  Aeldebercht"
+   },
+   "speaker": "Willibald",
+   "questions": [
+    "C6.S3",
+    "C6.S5",
+    "C6.S6"
+   ],
+   "establishes": "Under Carloman and Pippin, synods correct church law, separate clergy from wives; Boniface, with the dukes' consent, expels Aldebert and Clemens from the church.",
+   "limit": "Only the victors' view of the accused, whose own words are not given here. Levison notes that Boniface himself did not make the charge of greed against them."
+  },
+  {
+   "id": "p6",
+   "label": "Death in Frisia",
+   "ref": "ch. 8",
+   "lines": [
+    8070,
+    8217
+   ],
+   "anchor": {
+    "line": 8147,
+    "words": "Cessate,    pueri,    a conflictu"
+   },
+   "speaker": "Willibald, giving Boniface's words",
+   "questions": [
+    "C9.S2",
+    "C9.S4"
+   ],
+   "establishes": "As armed pagans attack the camp, Boniface forbids his followers to fight, welcomes the long-desired day and urges them not to fear; they are killed.",
+   "limit": "A martyr narrative written after the event from others' reports; the speeches are as the author gives them, woven from scripture. Levison corrects the Life's year, 755, to 754."
+  },
+  {
+   "id": "p7",
+   "label": "The Christians' revenge",
+   "ref": "ch. 8",
+   "lines": [
+    8313,
+    8356
+   ],
+   "anchor": {
+    "line": 8328,
+    "words": "ad  propria  redierunt"
+   },
+   "speaker": "Willibald",
+   "questions": [
+    "C9.S5",
+    "C9.S4"
+   ],
+   "establishes": "Christians raise an army, kill many pagans, carry off wives, children and slaves; the terrified survivors then accept the teaching they had refused.",
+   "limit": "The author approves, and calls the outcome wonderful; it shows his judgement, not how others at the time judged the campaign.",
+   "read_with": "p6"
+  }
+ ]
+}

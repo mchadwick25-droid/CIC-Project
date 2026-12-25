@@ -273,7 +273,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Augustine presents Pope Innocent as judging against Pelagius's acquittal in Palestine. The letter he quotes says Innocent could neither approve nor blame those proceedings.",
+   "statement": "Augustine cites Pope Innocent against Pelagius's acquittal in Palestine. The quoted letter accuses Pelagius of evasion, but says Innocent could neither approve nor blame the proceedings, unsure whether they were true.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -290,7 +290,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Augustine describes Pope Zosimus as treating Coelestius gently before the sentence was carried out. The Edinburgh preface says Zosimus had at first shown the two men some favour.",
+   "statement": "Augustine describes Pope Zosimus as treating Coelestius gently before the sentence was carried out. The Edinburgh preface says Zosimus had at first shown Pelagius and Coelestius some favour.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [

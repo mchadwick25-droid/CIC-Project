@@ -1,0 +1,509 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-6-441-4/council-of-chalcedon-451-sessions-i-iii-latin-and-greek-in-m",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-6-441-451-lat_welter-facsimile1901.txt",
+ "title": "Council of Chalcedon (451), first three sittings, in Latin and Greek",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-6-441-451-lat_welter-facsimile1901--chalcedon-sessions-i-iii"
+ ],
+ "work_lines": [
+  53711,
+  105875
+ ],
+ "in_brief": "These are the minutes of the first three sittings at Chalcedon: a hearing that reads back the earlier acts of Constantinople and Ephesus, a debate over faith and Leo's letter, and the deposition of Dioscorus. Held texts differ on the order of the last two.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are minutes of the council's sittings: speeches, shouted acclamations, petitions read aloud, votes and letters. The first sitting also reads back earlier proceedings at Constantinople and Ephesus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56568,
+     "words": "Acclamationes ifte popula"
+    },
+    {
+     "line": 94013,
+     "words": "Et cum lei fuiffent, Eufebius epifcopus"
+    },
+    {
+     "line": 53664,
+     "words": "fo vel in Conflantinopali , nibil aliud eft nifi re"
+    },
+    {
+     "line": 77925,
+     "words": "EPHESI ACTA SUB DIOSCORO"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "No single author wrote them. Bishops, Roman legates, imperial judges and petitioners speak, while officials and notaries read documents and translate.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55462,
+     "words": "venerabilibus evangeliis, ^ Pafchafinus re"
+    },
+    {
+     "line": 55800,
+     "words": "Beronicianus vir devotus, a fecretis fa-"
+    },
+    {
+     "line": 93656,
+     "words": "religiofiffimus epifcopus Eufebius & nunc"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The first sitting is dated 8 October and names the emperor Marcian's consulship. The sentence on Dioscorus is dated 13 October. A later English collection dates the council 451.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53718,
+     "words": "vo Idus Odtobris"
+    },
+    {
+     "line": 92976,
+     "words": "fub die tertio Idus"
+    },
+    {
+     "file": "npnf214_seven-ecumenical-councils.xml",
+     "line": 18941,
+     "words": "The Council of Chalcedon. a.d. 451."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The council met by imperial order. In the first sitting Eusebius of Dorylaeum says Dioscorus wronged him and the faith, that Flavian was killed, and asks for his petition to be read.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55787,
+     "words": "L&fus fum a Diofcoro"
+    },
+    {
+     "line": 55788,
+     "words": "Occifps eft Flavianus fan&us"
+    },
+    {
+     "line": 53725,
+     "words": "piiffimorum & fideliffimorum impe-"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The record reaches beyond the hall: the council writes to the emperors Valentinian and Marcian, and to Pulcheria, about Dioscorus's deposition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105458,
+     "words": "NENSIS Ad Valentinianum & Mar-"
+    },
+    {
+     "line": 105762,
+     "words": "Calchedonenfis ad gloriofam Pulcheriam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "This is the record of a council that condemned Dioscorus. Imperial judges direct the first two sittings. Opposing bishops speak inside it, often as groups shouting against one another.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 56017,
+     "words": "Gloriofiffimi judices &"
+    },
+    {
+     "line": 56553,
+     "words": "Homicidam Diofcorum foras"
+    },
+    {
+     "line": 56442,
+     "words": "Theodoreto reverendiffimo epifcopo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "This printing sets Latin beside Greek. Speakers did not all share a language: the Roman legate Paschasinus speaks through an interpreter, and Beronicianus turns legates' words into Greek.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93665,
+     "words": "y per inter-"
+    },
+    {
+     "line": 55653,
+     "words": "interpretatis per Beroni"
+    },
+    {
+     "line": 6,
+     "words": "the Greek of the conciliar acts printed in parallel"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Held texts order the sittings differently. This printing and a later English collection put Dioscorus's trial third; Evagrius, and a manuscript cited in Baluze's footnote, put it before the doctrinal sitting.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 89655,
+     "words": "Hoc loco codex Parifienfis exhibet a&ionem quz tertia eft"
+    },
+    {
+     "line": 4698,
+     "words": "After the business of the preceding meeting had",
+     "file": "evagrius-scholasticus_ecclesiastical-history_walford1846.txt"
+    },
+    {
+     "line": 20017,
+     "words": "Session III.",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The petitions against Dioscorus are accusations laid by his opponents. They are read into the minutes; the reading alone does not prove what they allege.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 96010,
+     "words": "propria manu fubícripferunt."
+    },
+    {
+     "line": 96076,
+     "words": "tis Ifchyrionis juftum eft recitari libellos"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The judges were absent from the sitting that tried Dioscorus. He asked for them; Bishop Cecropius, an envoy, answered that judges and lay people should not attend when matters of church rule are examined.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94668,
+     "words": "quia non funt præfentes magnificentiffimi &"
+    },
+    {
+     "line": 95163,
+     "words": "niffimum noftrum imperatorem , quatenus &"
+    },
+    {
+     "line": 95186,
+     "words": "regularia examinantur , neque ju"
+    },
+    {
+     "line": 20018,
+     "words": "The imperial representatives do not seem to have",
+     "file": "npnf214_seven-ecumenical-councils.xml"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Leo's letter to Flavian is read into the doctrinal sitting, but this printing gives only its opening words and refers the reader to Leo's collected letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91385,
+     "words": "ramur fuiffe tam feras &c. Extat G."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Labbe reports a manuscript note in which Rusticus says he corrected the acts from Latin and Greek copies, chiefly one of the Acoemete monastery. A later note calls Rusticus a deacon of the Roman church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53625,
+     "words": "Rusticus ex Latinis € Graecis (ad) exem"
+    },
+    {
+     "line": 53626,
+     "words": "plum maxime Acemitarum monaflerii emendavi"
+    },
+    {
+     "line": 89567,
+     "words": "Rufticus per gratiam Dei diaco"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Mansi volume 6 in Welter's 1901 facsimile. The scan is rough, columns and footnotes run together, and the Greek is recovered only in part, so check page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "Editio iterata ad Editionis principis exemplum ab Huberto Welter"
+    },
+    {
+     "line": 6,
+     "words": "recovers the Greek column only in part"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The heading dates the doctrinal sitting 10 October. Baluze's footnote says that if it really followed the trial of 13 October, that date cannot stand, and one manuscript lacks the word for the day.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 89623,
+     "words": "fub die* fexto Idus O&obris"
+    },
+    {
+     "line": 89661,
+     "words": "Vox fexto non extat in codice Parifienfi"
+    },
+    {
+     "line": 89663,
+     "words": "quz poft tertium [dus O&obris celebrata eft"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The Latin printed here has been reworked. Baluze's footnotes repeatedly say that the Roman editors added or changed words that the old manuscripts and earlier editions do not have.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89478,
+     "words": "quz neque in vetuftis codicibus extat neque in antiquis editionibus"
+    },
+    {
+     "line": 96032,
+     "words": "Vocem ea debemus diligentiz"
+    },
+    {
+     "line": 95132,
+     "words": "Ifta addidere Romani contra omnium veterum codicum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The acts of Ephesus are challenged as they are read. Eastern bishops cry that they never said certain words, and Stephen of Ephesus says Dioscorus's notaries wiped his own notaries' tablets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59611,
+     "words": "Ifta non diximus , ifta quis dixit"
+    },
+    {
+     "line": 59691,
+     "words": "venerunt notarii reverendifsimi"
+    },
+    {
+     "line": 59692,
+     "words": "deleverunt tabulas eorum"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rome's legates: Dioscorus may not sit",
+   "ref": "Actio I, opening",
+   "lines": [
+    55420,
+    55810
+   ],
+   "anchor": {
+    "line": 55575,
+    "words": "nom fedeat in concilio"
+   },
+   "speaker": "Paschasinus and Lucentius for Rome, and the imperial judges",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Paschasinus says the pope of Rome ordered that Dioscorus not sit; Lucentius says he held a synod without the apostolic see's authority. The judges then have Dioscorus sit in the middle.",
+   "limit": "Rome's claim as its legates state it, inside a disputed hearing. The Latin and footnotes are interleaved."
+  },
+  {
+   "id": "p2",
+   "label": "Uproar as Theodoret is brought in",
+   "ref": "Actio I, Theodoret's admission",
+   "lines": [
+    56420,
+    56600
+   ],
+   "anchor": {
+    "line": 56442,
+    "words": "Theodoreto reverendiffimo epifcopo"
+   },
+   "speaker": "The judges, Theodoret, and groups of bishops shouting",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "The judges admit Theodoret because Leo restored him and the emperor ordered it; they say he now comes as an accuser. Bishops shout for and against him, and the judges rebuke them.",
+   "limit": "Most shouts are recorded by regional group; only a few speakers are named. Each side's charges are its own."
+  },
+  {
+   "id": "p3",
+   "label": "The judges' proposal and the bishops' cries",
+   "ref": "End of Actio I",
+   "lines": [
+    89371,
+    89551
+   ],
+   "anchor": {
+    "line": 89383,
+    "words": "nus religiofz memorie & Eufebius reveren-"
+   },
+   "speaker": "The imperial judges and senate, then groups of bishops",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "The judges say Flavian and Eusebius appear unjustly deposed and propose that Dioscorus and other leaders lose their rank, if the emperor approves. They ask each bishop for a written statement of faith.",
+   "limit": "A proposal by the judges, made conditional on the emperor's approval; it is not yet a sentence of the council."
+  },
+  {
+   "id": "p4",
+   "label": "No new statement of faith",
+   "ref": "Actio II, opening exchange",
+   "lines": [
+    90709,
+    91030
+   ],
+   "anchor": {
+    "line": 90931,
+    "words": "pi clamaverunt: In fcriptis expofitionem"
+   },
+   "speaker": "The judges, the bishops as a group, Florentius of Sardis, Cecropius of Sebastopolis",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "The judges ask for the true faith. Bishops refuse to write a new statement, saying a rule forbids it; Florentius asks for time, Cecropius that the fathers and Leo be read.",
+   "limit": "One stage of a debate. These lines show a refusal to write a new statement at this point, not the council's final decision."
+  },
+  {
+   "id": "p5",
+   "label": "Peter has spoken through Leo, with doubts",
+   "ref": "Actio II, after Leo's letter",
+   "lines": [
+    92395,
+    92967
+   ],
+   "anchor": {
+    "line": 92415,
+    "words": "per Leonem ita locutus e(t."
+   },
+   "speaker": "Bishops as a group, Aetius the archdeacon, Theodoret, Atticus, the judges, and clergy of Constantinople",
+   "questions": [
+    "C6.S2",
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "Bishops acclaim Leo's teaching, but Illyrian and Palestinian bishops question some passages, answered with texts of Cyril. Atticus asks for days to study, and the judges allow five.",
+   "limit": "The acclamation and the doubts both belong to the record. The sitting ends in shouting over the deposed bishops."
+  },
+  {
+   "id": "p6",
+   "label": "A deacon's complaint against his bishop",
+   "ref": "Actio III, petition of Ischyrion",
+   "lines": [
+    96112,
+    96895
+   ],
+   "anchor": {
+    "line": 96291,
+    "words": "ribus ecclefiis Libyz"
+   },
+   "speaker": "Ischyrion, a deacon of Alexandria, by written petition",
+   "questions": [
+    "C6.S8",
+    "C10.S6",
+    "C14.S6"
+   ],
+   "establishes": "Ischyrion accuses Dioscorus of buying up imperial grain meant for Libya's churches and selling it dear in famine, diverting a woman's bequest for monasteries and the poor, immorality, violence, and persecuting him after Cyril died.",
+   "limit": "One accuser's petition, read at the trial of the man he accuses. Ischyrion offers witnesses; these lines do not show them heard."
+  },
+  {
+   "id": "p7",
+   "label": "Dioscorus refuses the third summons",
+   "ref": "Actio III",
+   "lines": [
+    98700,
+    99010
+   ],
+   "anchor": {
+    "line": 98771,
+    "words": "Diofcorus epifcopus dixit : Quz dixi"
+   },
+   "speaker": "The envoy bishops Francion, Lucian and John, and Dioscorus's recorded replies",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Bishops sent by the council summon Dioscorus a third time and urge him to answer. The recorded replies say that he has nothing to add.",
+   "limit": "His words reach the council through the envoys' minutes, read by the other side."
+  },
+  {
+   "id": "p8",
+   "label": "Rome's legates pronounce the sentence",
+   "ref": "Actio III, sentence on Dioscorus",
+   "lines": [
+    99238,
+    99578
+   ],
+   "anchor": {
+    "line": 99291,
+    "words": "Leonis, pronunciaverunt"
+   },
+   "speaker": "The Roman legates, then Anatolius of Constantinople and Maximus of Antioch",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "The legates list his acts, including excommunicating Leo and ignoring three summonses. They say Leo, through them and the council, with the apostle Peter, has stripped him of office. Anatolius and Maximus concur.",
+   "limit": "Rome's wording of its own authority. Anatolius and Maximus agree in their own terms, both stressing that he ignored the summons.",
+   "read_with": "p7"
+  }
+ ]
+}

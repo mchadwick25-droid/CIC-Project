@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "eekhof-three-unknown-documents-concerning-the-pilg/eekhof-three-unknown-documents-concerning-the-pilgrim-father",
+ "file": "eekhof_three-unknown-documents-concerning-the-pilgrim-fathers-in-holland_1920.txt",
+ "title": "Three unknown documents about the Pilgrim Fathers in Holland",
+ "row_ids": [
+  "eekhof_three-unknown-documents-concerning-the-pilgrim-fathers-in-holland_1920--three-unknown-documents"
+ ],
+ "work_lines": [
+  113,
+  1399
+ ],
+ "in_brief": "Three Leyden notarial acts in Dutch with English translations: a debt signed by John Robinson and two others, William Bradford's power of attorney, and Bridget Robinson's will. Eekhof published them in 1920. They are legal records, and the translation needs checking against the Dutch.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book prints three notarial acts from Leyden: an acknowledgment of debt, a power of attorney, and the last will of John Robinson's widow, Bridget.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "is a recognition ofindebtedness"
+    },
+    {
+     "line": 964,
+     "words": "Appeared before me, the notary"
+    },
+    {
+     "line": 180,
+     "words": "The third document is the last will or testament of"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The acts were drawn up by Leyden notaries J. van Tethrode, P. C. van Rhijn and J. F. van Merwen. The parties signed them: Brewer, Robinson and Jepson; Bradford; Bridget Robinson.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 839,
+     "words": "Jacob van Tethrode, notary public"
+    },
+    {
+     "line": 994,
+     "words": "P.C. VAN RHIJN, notary"
+    },
+    {
+     "line": 1219,
+     "words": "Jacob Franssz. van"
+    },
+    {
+     "line": 876,
+     "words": "THO. BREWER JOHN ROBINSON WILLIAM JEPSON"
+    },
+    {
+     "line": 1386,
+     "words": "BRIDGET ROBINSON"
+    },
+    {
+     "line": 938,
+     "words": "RENE BERKER WILLIAM BRADFORD"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The debt act is dated 2 January 1621, Bradford's power of attorney July 1620, and Bridget Robinson's will 28 October 1643.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 839,
+     "words": "of January of the year 1621"
+    },
+    {
+     "line": 961,
+     "words": "XXIII July 1620"
+    },
+    {
+     "line": 1217,
+     "words": "day of October of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Eekhof dates Bradford's act 24 July 1620. In this scan the heading and Dutch closing read XXIII, while the English closing reads 24. Check the facsimile before quoting a day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 470,
+     "words": "The second document is dated 24 July 1620"
+    },
+    {
+     "line": 935,
+     "words": "daen op den XXIII"
+    },
+    {
+     "line": 981,
+     "words": "Thus done on the 24"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "Eekhof, a Leyden professor, gave facsimiles, Dutch transcripts and English translations in 1920. A. J. F. van Laer translated the first two acts; Lucas and Hyma helped with the will.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "The three documents presented herewith"
+    },
+    {
+     "line": 194,
+     "words": "That of the first two is from the hand"
+    },
+    {
+     "line": 208,
+     "words": "For the translation of the third document"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Eekhof says he found the acts, until then completely unknown, among the notaries' records in the Leyden city archives, and thinks more may lie there unsearched.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "are as yet completely unknown"
+    },
+    {
+     "line": 146,
+     "words": "could be found, if one would investigate them"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The acts are in Dutch, and the Dutch text spells English names by sound, such as Jan Rabbijns for John Robinson. The English versions are Eekhof's helpers' translations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 766,
+     "words": "Op huyden den"
+    },
+    {
+     "line": 246,
+     "words": "Robinson; and Willem Jepsen for William Jepson"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "These are legal instruments in a notary's formal wording about debts, powers and property. Even the religious phrases in the will stand inside that legal form.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 869,
+     "words": "Requesting a public instrument hereof"
+    },
+    {
+     "line": 1249,
+     "words": "committing her immortal soul into the gracious"
+    },
+    {
+     "line": 1367,
+     "words": "made and executed as a"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "They are public instruments for legal use. The debt is owed to Jehan de Lalaing or the bearer, and the will addresses all whom it may concern.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 845,
+     "words": "behoof of Sr. Jehan de Lalaing, or the bearer hereof"
+    },
+    {
+     "line": 1216,
+     "words": "this present public instrument be it known to all whom"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "Brewer, Robinson and Jepson acknowledge a debt of 744 guilders, 13 stivers and 3 pence in accumulated interest, to be paid on May-day 1621. A margin note records it shown cancelled.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 848,
+     "words": "the sum of seven hundred and forty-four Carolus"
+    },
+    {
+     "line": 850,
+     "words": "on account of several years"
+    },
+    {
+     "line": 893,
+     "words": "The original hereof, cancelled, was shown to me"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Eekhof's introduction says Brewer showed the cancelled debt on 14 January 1621. The margin note says June: the 14th in English, XIII in the scanned Dutch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 228,
+     "words": "On 14 January 1621"
+    },
+    {
+     "line": 894,
+     "words": "the 14th of June 1621"
+    },
+    {
+     "line": 820,
+     "words": "den den XIIIe» Junii 1621."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "Just before leaving Leyden, Bradford authorized William Jepson and Jan Keebell to collect 100 guilders due to him from Jan des Obrys as a year's mortgage payment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "It was drawn up in the"
+    },
+    {
+     "line": 967,
+     "words": "Jepsen, carpenter, and Jan Keebell"
+    },
+    {
+     "line": 971,
+     "words": "collect and receive of Jan des Obrys"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In the Dutch, the doctor son has had far more from Bridget or her late husband than the others can get. The English translation loses the words about receiving from Bridget.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1113,
+     "words": "meerder van haer comparante ende testante off van haer"
+    },
+    {
+     "line": 1311,
+     "words": "much more from her late"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "A bracketed passage of the will is crossed out in the manuscript. It provided that the doctor son, if dissatisfied, should return what he had received and take a fourth share.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1372,
+     "words": "is crossed out in the manuscript"
+    },
+    {
+     "line": 1325,
+     "words": "are not satisfied with this, her disposition"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Eekhof calls Robinson's signature here the only certain official one, and rejects one accepted before. He also reports word that a second, from 1602, was found in England.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 381,
+     "words": "the only certain and officially authenticated signature"
+    },
+    {
+     "line": 462,
+     "words": "a second signature, from"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Eekhof, citing Hoornbeek, reports that Robinson's congregation split after his death and that his widow and children were received into the Dutch Reformed Church.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 544,
+     "words": "and schism arose in his congregation"
+    },
+    {
+     "line": 548,
+     "words": "were accepted into the communion of the Netherlands"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A debt the pastor signed with two others",
+   "ref": "Document I, English translation",
+   "lines": [
+    836,
+    905
+   ],
+   "anchor": {
+    "line": 839,
+    "words": "Jacob van Tethrode, notary public"
+   },
+   "speaker": "Notary Jacob van Tethrode, recording Brewer, Robinson and Jepson",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "Robinson, minister, joined Brewer, styled Esquire, and Jepson in owing accumulated interest to Jehan de Lalaing, binding persons and property.",
+   "limit": "One legal act about one debt. It gives no reason for the borrowing and no teaching about lending.",
+   "read_with": "Eekhof's account at lines 213-236 and 251-313"
+  },
+  {
+   "id": "p2",
+   "label": "Bradford's power of attorney before leaving Leyden",
+   "ref": "Document II, English translation",
+   "lines": [
+    960,
+    999
+   ],
+   "anchor": {
+    "line": 965,
+    "words": "say-worker within"
+   },
+   "speaker": "Notary P. C. van Rhijn, recording William Bradford",
+   "questions": [
+    "C10.S7"
+   ],
+   "establishes": "Bradford is entered as a say-worker in Leyden and names a carpenter and a wool-comber to collect money due on a mortgage.",
+   "limit": "One man's business act. It does not mention the voyage; the link to his departure is Eekhof's, from the date.",
+   "read_with": "Eekhof's account at lines 470-497"
+  },
+  {
+   "id": "p3",
+   "label": "Bridget Robinson's will",
+   "ref": "Document III, English translation",
+   "lines": [
+    1211,
+    1399
+   ],
+   "anchor": {
+    "line": 1215,
+    "words": "this present public instrument"
+   },
+   "speaker": "Notary J. F. van Merwen, recording Bridget Robinson, widow",
+   "questions": [
+    "C8.S1",
+    "C12.S2",
+    "C5.S6"
+   ],
+   "establishes": "A widow disposes of spoons, clothes, a silver cup, money and a Rhemish Testament among children and grandchildren. One son lives in England, another in New England.",
+   "limit": "A notary's formal wording of one woman's wishes, in translation. Bracketed text was crossed out. That the Testament was John Robinson's is Eekhof's suggestion.",
+   "read_with": "Dutch text at lines 1010-1200; Eekhof's account at lines 659-757"
+  },
+  {
+   "id": "p4",
+   "label": "The congregation after Robinson's death",
+   "ref": "Eekhof's account of the third document",
+   "lines": [
+    538,
+    617
+   ],
+   "anchor": {
+    "line": 548,
+    "words": "were accepted into the communion"
+   },
+   "speaker": "Eekhof, quoting Hoornbeek, Walaeus and Leyden consistory minutes",
+   "questions": [
+    "C14.S7",
+    "C6.S4"
+   ],
+   "establishes": "Eekhof reports division over hearing Church of England preaching. A professor declares Robinson regretted the split with other English churches. A 1639 minute admits members of Robinson's congregation to the Dutch church.",
+   "limit": "Dutch witnesses and a 1920 editor. Walaeus spoke in 1628. The 1628 minute concerns a man excommunicated from a Brownist church in England, not stated to be Robinson's."
+  }
+ ]
+}

@@ -140,7 +140,7 @@
   {
    "id": "c6",
    "field": "language",
-   "statement": "This is an English translation. An older editor says the Greek was printed at Paris in 1618. Another held volume also translates the Greek of matter in chapters I and XXI, beside Rufinus's Latin paraphrase.",
+   "statement": "This is an English translation. An older editor says the Greek was printed at Paris in 1618. That editor's volume also translates the Greek of matter in chapters I and XXI, beside Rufinus's Latin paraphrase.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -215,7 +215,7 @@
    "field": "relationship",
    "statement": "Editors of two other held translations identify the letter's Gregory as Gregory Thaumaturgus, later a bishop. One puts his see at Neo-Caesarea, the other at Caesarea.",
    "basis": "editor",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",

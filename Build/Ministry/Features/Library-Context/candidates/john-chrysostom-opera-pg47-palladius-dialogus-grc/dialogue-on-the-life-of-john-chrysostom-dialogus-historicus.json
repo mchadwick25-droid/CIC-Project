@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "john-chrysostom-opera-pg47-palladius-dialogus-grc/dialogue-on-the-life-of-john-chrysostom-dialogus-historicus",
+ "file": "john-chrysostom_opera-pg47-palladius-dialogus-grc-lat_migne1863.txt",
+ "title": "Palladius's Dialogue on the life of John Chrysostom (Greek)",
+ "row_ids": [
+  "john-chrysostom_opera-pg47-palladius-dialogus-grc-lat_migne1863--dialogue-on-the-life-of-john-chrysostom-greek-pg-47",
+  "john-chrysostom_opera-pg47-palladius-dialogus-grc-lat_migne1863--dialogue-on-the-life-of-john-chrysostom-greek-pg-47-2"
+ ],
+ "work_lines": [
+  7061,
+  17774
+ ],
+ "in_brief": "A Greek conversation in which an unnamed bishop of John Chrysostom's party tells a Roman deacon about John's life and conduct. Its heading names Palladius; authorship has been debated. It is a partisan defence. This scan of Migne's Greek needs checking before quotation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The work is a Greek dialogue in which an unnamed bishop answers Theodore, a deacon of Rome, about the life and conduct of John, bishop of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7067,
+     "words": "ΓΕΝΟΜΕΝῸΣ ΠΡῸΣ ΘΕΌΔΩΡΟΝ, ΔΙΑΚΟΝῸΝ ΡΩΜΗΣ"
+    },
+    {
+     "line": 7070,
+     "words": "Περὶ βίου καὶ πολιτείας"
+    },
+    {
+     "line": 742,
+     "words": "but that he is the nameless bishop who takes the",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The printed heading calls it a historical dialogue of Palladius, bishop of Helenopolis; a footnote reports another reading that calls him bishop of Aspona.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7061,
+     "words": "ΔΙΆΛΟΓΟΣ ἹΣΤΟΡΙ͂ΚΟΣ ΠΑΛΛΑΔΙΟΥ͂"
+    },
+    {
+     "line": 7126,
+     "words": "ἐπισχόπον ᾿Ασπονῶν"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Moore (1921) follows Butler in giving this anonymous treatise to the Lausiac History's author, Palladius of Helenopolis. He reports that Bardenhewer denied the author was that bishop, and that AEngenvoort contested Butler's conclusion.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 730,
+     "words": "The treatise as it stands is anonymous",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    },
+    {
+     "line": 917,
+     "words": "forms the conclusion that both writings have the",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    },
+    {
+     "line": 923,
+     "words": "must not be confounded with the",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    },
+    {
+     "line": 1225,
+     "words": "AEngenvoort, has contested it",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Moore holds that the bishop who speaks is an imaginary person, not to be identified with Palladius, though Theodore of Trimithus took the speaker to be Palladius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 767,
+     "words": "imaginary person. Yet George tells us",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    },
+    {
+     "line": 770,
+     "words": "also regards him as the bishop",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The conversation is set shortly after John's death. Moore thinks the treatise itself was written later, after the Lausiac History, which he places two years after 417.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 635,
+     "words": "The supposed date of the Dialogue is shortly",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    },
+    {
+     "line": 798,
+     "words": "translated as bishop to Aspona",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    },
+    {
+     "line": 1143,
+     "words": "smaller work preceded the greater",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    },
+    {
+     "line": 1164,
+     "words": "seems to demand a certain lapse of time",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The bishop who speaks belongs to John's synod and condemns John's opponents. Moore finds it hard to believe that all its denunciations of them were deserved.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 520,
+     "words": "deeply stirred the hearts of men are naturally coloured",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    },
+    {
+     "line": 7482,
+     "words": "Οἶμαι γάρ σε τῆς"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "In the story, Theodore has heard many reports from Constantinople and asks the visiting bishop, with God as witness, for the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7485,
+     "words": "Ἡαραχέχλησο τοίνυν, ἐπὶ Θεοῦ μάρτυρος"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Moore says the author aims less at biography than at setting out an ideal, urging readers to follow John and warning them against seeking the priesthood improperly.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 832,
+     "words": "so much to write a biography, as to set forth an",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The work sets other voices inside itself, among them John's letter to Innocent of Rome and the summons sent to John by the synod at the Oak.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7523,
+     "words": "Τῷ δεσπότῃ μου αἱἰδεσίμῳ"
+    },
+    {
+     "line": 10369,
+     "words": "Ἡ σύγοδος ἡ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Moore reports that the only manuscript appears to be an eleventh-century one in Florence, checkable against extracts in George's Life; Bigot first edited it in 1680.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 821,
+     "words": "The only manuscript copy of the treatise appears",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    },
+    {
+     "line": 826,
+     "words": "It was first edited",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in late Greek. Moore says many words are used in senses unknown to classical authors and grammatical mistakes are frequent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 828,
+     "words": "late Greek, many words being used in senses unknown",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This file is a scan of Migne's Patrologia Graeca 47. The Greek is readable but confuses kappa and chi; the Latin column is garbled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Greek column recovered"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Moore's 1921 English translation is also held. He says he followed Bigot's text as Migne prints it, sometimes adopting Migne's suggested corrections.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1244,
+     "words": "I have followed Bigot’s text, as given by Migne",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Moore says the treatise disregards the historical order of events, since its chief object is moral example rather than biography.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 830,
+     "words": "The historical order of events is disregarded",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Moore nonetheless judges the author a contemporary, and in many cases a careful eyewitness, whose work may be regarded as a reliable authority for John's life.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1235,
+     "words": "the author is so clearly a contemporary",
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a place of composition: the Greek heading, lines 7061-7070, and Moore's introduction, lines 340-1310"
+  },
+  {
+   "field": "date",
+   "looked_in": "a firm year of composition: Moore's introduction, lines 340-1310"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who may take the priesthood",
+   "ref": "opening, ch. 1",
+   "lines": [
+    7073,
+    7457
+   ],
+   "anchor": {
+    "line": 7141,
+    "words": "Εὕὔρομεν γὰρ καὶ τὴν ἱερωσύνην"
+   },
+   "speaker": "The unnamed bishop of the Dialogue",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The speaker argues that priesthood is neither common to all nor shared out, but reserved for the worthy and given by God's call; Aaron was called; Dathan, Uzzah and Simon the sorcerer are warnings.",
+   "limit": "One partisan writer's view of office, argued from scripture. The pages interleave garbled Latin; read the Greek against a page image."
+  },
+  {
+   "id": "p2",
+   "label": "Theophilus moves against the Nitrian monks",
+   "ref": "ch. 7",
+   "lines": [
+    9727,
+    9908
+   ],
+   "anchor": {
+    "line": 9727,
+    "words": "Πρὸς τούτοις οὐχ ᾿ρεμήῆσας ὁ Θεόφιλος"
+   },
+   "speaker": "The bishop-narrator, quoting monks, John and Theophilus",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Theophilus is said to condemn monks unheard, raid the monasteries by night and burn the cells and books; the monks flee to Palestine and then to John, who writes to Theophilus.",
+   "limit": "A hostile account of Theophilus from John's side. It shows the charges made, not an independent record of the raid."
+  },
+  {
+   "id": "p3",
+   "label": "The synod at the Oak summons John",
+   "ref": "ch. 8",
+   "lines": [
+    10361,
+    10501
+   ],
+   "anchor": {
+    "line": 10369,
+    "words": "Ἡ σύγοδος ἡ"
+   },
+   "speaker": "The bishop-narrator, quoting the synod's summons, replies and report",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The synod summons John; he asks that named enemies be removed from the judges; it deposes him in his absence and asks the emperor to expel him and punish a treason charge.",
+   "limit": "John's side tells it, with its own scorn for the synod. The quoted documents reach us through this one writer."
+  },
+  {
+   "id": "p4",
+   "label": "Soldiers break up the Easter baptisms",
+   "ref": "ch. 9",
+   "lines": [
+    10958,
+    11095
+   ],
+   "anchor": {
+    "line": 11047,
+    "words": "Χωρήσας δ᾽ ἕνδον τῶν μαχαρίων ὑδάτων ἐπὶ"
+   },
+   "speaker": "The bishop-narrator",
+   "questions": [
+    "C9.S5",
+    "C7.S1",
+    "C7.S6"
+   ],
+   "establishes": "Presbyters gather the people at a public bath to read scripture and baptise at Easter; soldiers break in, strike clergy, spill the sacramental elements and scatter the baptised.",
+   "limit": "A supporter's vivid account of one night; figures such as about three thousand newly baptised are his."
+  },
+  {
+   "id": "p5",
+   "label": "Bishops who paid to be ordained",
+   "ref": "ch. 15",
+   "lines": [
+    13594,
+    13721
+   ],
+   "anchor": {
+    "line": 13594,
+    "words": "Τούτων οὖν οὕτως ἐχόντων, προσῆλθεν"
+   },
+   "speaker": "The bishop-narrator, quoting the accused and John",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Six bishops admit paying for ordination, hoping to escape city-council duties; a synod removes them from the priesthood, lets them commune at the altar and orders their gold returned.",
+   "limit": "One case in Asia as John's defender reports it. He offers it to answer Theophilus's written charge that John had deposed sixteen bishops; he says six."
+  },
+  {
+   "id": "p6",
+   "label": "Olympias defended",
+   "ref": "ch. 16",
+   "lines": [
+    14224,
+    14369
+   ],
+   "anchor": {
+    "line": 14229,
+    "words": "Ποταπὴ γυνὴ τυγχάνει οὖσα"
+   },
+   "speaker": "Theodore and the bishop-narrator",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Asked about the deaconess Olympias, the bishop says to call her not a woman but what a person, a man except in bodily form, and defends her receiving the expelled monks.",
+   "limit": "High praise in a man's terms, from an ally of hers. It is not Olympias's own voice and does not show what others thought of women."
+  },
+  {
+   "id": "p7",
+   "label": "John's exile and death",
+   "ref": "ch. 11",
+   "lines": [
+    11595,
+    11963
+   ],
+   "anchor": {
+    "line": 11596,
+    "words": "ρος Ἰωάννης οἰχήσας τὴν Κουχουσὸν ἕτος ἕν"
+   },
+   "speaker": "The bishop-narrator",
+   "questions": [
+    "C12.S5",
+    "C13.S7"
+   ],
+   "establishes": "John feeds many poor at Cucusus, more with teaching than grain, is moved on and ordered to Pityus, is driven hard on the road, sees the martyr Basiliscus by night, takes the eucharist and dies.",
+   "limit": "Told to honour him as a victorious athlete; the night vision is reported as hearsay ('they say') in part."
+  },
+  {
+   "id": "p8",
+   "label": "What happened to John's supporters",
+   "ref": "ch. 20",
+   "lines": [
+    16357,
+    16605
+   ],
+   "anchor": {
+    "line": 16376,
+    "words": "ὅ θάγατος τῶν ὁσίων αὐτοῦ"
+   },
+   "speaker": "The bishop-narrator answering Theodore",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The bishop lists exiled, imprisoned and tortured bishops, clergy and lay people, and describes soldiers mistreating banished bishops on the road.",
+   "limit": "A partisan roll of sufferers; some items rest on rumour or a travelling deacon's report. Check names against a page image."
+  }
+ ]
+}

@@ -178,7 +178,7 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "Two bracketed passages, on forced celibacy and on Christ's death covering only original sin, match the German text Reu prints. They look like additions from the German.",
+   "statement": "Two bracketed passages, one on priests' celibacy, one rejecting the idea that Christ's death covered only original sin, match the German text Reu prints. They look like additions from the German.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -253,7 +253,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Reu, citing Kolde, says condemnations in Articles 13 and 18 were not in the Latin copy presented in 1530. The held English has condemnations there, so it is not simply the presented text.",
+   "statement": "Reu, citing Kolde, says condemnations in Articles 13 and 18 were not in the Latin copy presented in 1530. The held English has condemnations there, so it does not simply follow that Latin copy.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [

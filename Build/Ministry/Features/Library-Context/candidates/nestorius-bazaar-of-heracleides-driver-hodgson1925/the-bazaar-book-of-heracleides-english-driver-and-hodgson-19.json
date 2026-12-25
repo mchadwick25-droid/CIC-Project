@@ -1,0 +1,487 @@
+{
+ "schema_version": 1,
+ "work_key": "nestorius-bazaar-of-heracleides-driver-hodgson1925/the-bazaar-book-of-heracleides-english-driver-and-hodgson-19",
+ "file": "nestorius_bazaar-of-heracleides_driver-hodgson1925.txt",
+ "title": "Nestorius, The Bazaar of Heracleides (English translation by Driver and Hodgson, 1925)",
+ "row_ids": [
+  "nestorius_bazaar-of-heracleides_driver-hodgson1925--bazaar-of-heracleides-antiochene",
+  "nestorius_bazaar-of-heracleides_driver-hodgson1925--bazaar-of-heracleides-cyrilline",
+  "nestorius_bazaar-of-heracleides_driver-hodgson1925--bazaar-of-heracleides-church-of-the-east"
+ ],
+ "work_lines": [
+  85,
+  23640
+ ],
+ "in_brief": "Nestorius's defence, historical and doctrinal, against his condemnation, written after he was deposed. It survives in Syriac, from a damaged manuscript, and is read here in an English translation of 1925. It is one side of the quarrel with Cyril.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is headed as Nestorius's. A preface by its Syriac translator presents him as its writer, and says the translator put it from Greek into Syriac.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2181,
+     "words": "prayers mine Insignificance draws nigh to translate this book"
+    },
+    {
+     "line": 2283,
+     "words": "writer to entitle the book with the title of"
+    },
+    {
+     "line": 2372,
+     "words": "PATRIARCH OF CONSTANTINOPLE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Nau, the 1910 French translator, judged that the book's authenticity did not seem open to doubt, since it agrees with what is otherwise known of Nestorius and Ephesus.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "nestorius_livre-d-heraclide-de-damas-fra_nau1910.txt",
+     "line": 854,
+     "words": "son  authenticité  ne"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Bethune-Baker, quoted by the 1925 editors, dates the writing to 451 or 452 from its references to events; Nau says it was finished in 451.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 314,
+     "words": "must have been written by Nestorius in the year"
+    },
+    {
+     "file": "nestorius_livre-d-heraclide-de-damas-fra_nau1910.txt",
+     "line": 858,
+     "words": "Nestorius  et  terminé  en  451"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The editors say Nestorius wrote in Greek and that the Greek of this book is lost. Their English is made from Bedjan's edition of a Syriac translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 366,
+     "words": "Our translation is based on Bedjan"
+    },
+    {
+     "line": 438,
+     "words": "writer of the ‘ Translator’s Preface"
+    },
+    {
+     "line": 439,
+     "words": "the Greek original has been lost"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Bedjan dates the Syriac translation, made under Patriarch Paul, about 535; Nau puts Paul at 539 to 540. The 1925 editors weigh a date after 638, but doubt the argument for it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 372,
+     "words": "The Syriac translation of the latter work was made about"
+    },
+    {
+     "line": 402,
+     "words": "calls the Bishop of Beroea"
+    },
+    {
+     "line": 405,
+     "words": "The new (Eastern) name"
+    },
+    {
+     "file": "nestorius_livre-d-heraclide-de-damas-fra_nau1910.txt",
+     "line": 864,
+     "words": "fut  traduit  sous  le  patriarche  Paul"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The editors report one surviving manuscript of the Syriac, besides modern copies of it. It is badly damaged, and by Bedjan's approximate count many pages are lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 374,
+     "words": "there is extant only one mutilated manuscript"
+    },
+    {
+     "line": 382,
+     "words": "the copyists, I have reckoned that at page 146"
+    },
+    {
+     "line": 421,
+     "words": "There are four copies of this manuscript"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "One editor translated the Syriac and the other read it through. They relied openly on Bedjan's text and Nau's French, and often sacrificed smooth English to keep one word for one Syriac word.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "of the whole work, the manuscript was handed over to"
+    },
+    {
+     "line": 151,
+     "words": "reliance on whom is evident on every page"
+    },
+    {
+     "line": 654,
+     "words": "sacrificed the English to an endeavour to render faithfully"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The editors judge the Syriac translation good of its kind. They also list places where it misreads the Greek, known from surviving quotations, and assume similar mistakes in a few other passages.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 626,
+     "words": "The Syriac translation may therefore be accounted good"
+    },
+    {
+     "line": 499,
+     "words": "Besides these obvious blunders"
+    },
+    {
+     "line": 532,
+     "words": "Seeing then that a certain number of errors"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The editors describe a defence with two lines, historical and doctrinal, much of it theological argument. Its opening is cast as a dialogue with one Sophronius, whose section titles the Syriac translator added.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1825,
+     "words": "two lines of defence, historical"
+    },
+    {
+     "line": 1873,
+     "words": "titles have been added by the Syriac translator"
+    },
+    {
+     "line": 1829,
+     "words": "three sections of"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "Nestorius says he was stirred to write and teach what was happening, so that no one would think a real judgement had taken place and so depart from the faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16095,
+     "words": "I was stirred up and was diligent to write and to teach the"
+    },
+    {
+     "line": 16097,
+     "words": "lest men should suppose that the judgement"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "This is one party's account of a bitter quarrel. Nestorius, the deposed party, says Cyril was judge and accuser at once; his charges against Cyril and others are a defendant's charges.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8645,
+     "words": "Who was judge? Cyril. And who was the accuser"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The Syriac translator says Nestorius wrote the book as a remedy for people who had fallen into prejudice without examining the matter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2188,
+     "words": "Concerning the aim of the book"
+    },
+    {
+     "line": 2189,
+     "words": "by the writer for this writing is this"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "What Nestorius taught is disputed. The 1925 editors say the difficulty turns on his sense of the word prosopon, but are certain he did not wish to teach what is called Nestorianism.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1917,
+     "words": "What precisely did Nestorius teach"
+    },
+    {
+     "line": 1984,
+     "words": "the difficulty of determining the sense in which Nestorius used"
+    },
+    {
+     "line": 2020,
+     "words": "certain that he himself did not wish to teach what is known"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Near the end comes a prophecy of a second barbarian attack on Rome; the 1925 editors' note cites its plunder in 455. Nau judged that a copyist or translator had probably added the prophecy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20686,
+     "words": "Yet there will however"
+    },
+    {
+     "file": "nestorius_livre-d-heraclide-de-damas-fra_nau1910.txt",
+     "line": 847,
+     "words": "a  sans  doute  été  ajoutée  par  un  copiste  du  texte  grec"
+    },
+    {
+     "line": 20721,
+     "words": "they were taken by Gensericus who"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "The book closes by addressing the desert, which Nestorius calls the home of his habitation and the land of his exile. The 1925 editors say he was exiled to Egypt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20702,
+     "words": "Rejoice for me, O desert"
+    },
+    {
+     "line": 20731,
+     "words": "my exile, who even after my death will guard"
+    },
+    {
+     "line": 274,
+     "words": "year Nestorius himself was banished to Arabia, but he was"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The title names Heracleides, not the author. The Syriac translator says Nestorius borrowed a respected man's name because many abhorred his own. The editors think 'Bazaar' mistranslates a Greek word that also means 'treatise'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2283,
+     "words": "writer to entitle the book with the title of"
+    },
+    {
+     "line": 2285,
+     "words": "lest on account of his own name"
+    },
+    {
+     "line": 442,
+     "words": "is undoubtedly right in seeing in the title"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mother of God, mother of man, mother of Christ",
+   "ref": "Book I, Part III",
+   "lines": [
+    6895,
+    6980
+   ],
+   "anchor": {
+    "line": 6955,
+    "words": "When you call her the Mother of Christ"
+   },
+   "speaker": "Nestorius",
+   "questions": [
+    "C1.S2",
+    "C6.S3"
+   ],
+   "establishes": "Nestorius tells how he answered two parties in Constantinople: neither was heretical, and 'Mother of Christ', a Gospel-based term, would let them agree that Christ is God and man.",
+   "limit": "His own later account of his conduct, told in self-defence. That many went away agreeing is his report, and he adds that the agreement did not last."
+  },
+  {
+   "id": "p2",
+   "label": "Christ's temptation and obedience",
+   "ref": "Book I, Part I, sections 72-75",
+   "lines": [
+    5293,
+    5495
+   ],
+   "anchor": {
+    "line": 5403,
+    "words": "after the victory and after it was"
+   },
+   "speaker": "Nestorius",
+   "questions": [
+    "C13.S1",
+    "C1.S6"
+   ],
+   "establishes": "Nestorius teaches that Christ stayed obedient through temptations of body and soul, threw down the devil, then went on struggling for others: persecuted, beaten, homeless, obedient even to death.",
+   "limit": "One theologian's teaching, in a heavily literal translation of a translation, with short gaps marked in the Syriac."
+  },
+  {
+   "id": "p3",
+   "label": "The bread of the Eucharist and Christ's human body",
+   "ref": "Book I, Part I, sections 37-41",
+   "lines": [
+    3468,
+    3702
+   ],
+   "anchor": {
+    "line": 3669,
+    "words": "man, but his own body. The bread indeed is one"
+   },
+   "speaker": "Nestorius and Sophronius, his partner in the dialogue",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Sophronius argues from the bread becoming body. Nestorius answers that Christ's body shares our nature and was not changed into the godhead; his questions deny that the bread changes its underlying being.",
+   "limit": "An argument about the union of natures, not a description of worship. Sophronius has been asked to speak for the other side, so his lines are not Nestorius's view."
+  },
+  {
+   "id": "p4",
+   "label": "Cyril as judge and accuser at Ephesus",
+   "ref": "Book II, Part I",
+   "lines": [
+    8626,
+    8814
+   ],
+   "anchor": {
+    "line": 8645,
+    "words": "Who was judge? Cyril. And who was the accuser"
+   },
+   "speaker": "Nestorius, quoting the Council records and addressing Cyril",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Nestorius charges that Cyril ran the council of 431 alone, would not wait for the Eastern bishops, and that armed men made Nestorius and his party hide.",
+   "limit": "The deposed man's account of his opponent. Words quoted from the records are others' speech inside it; Juvenal's, for one, count the soldiers round Nestorius's house against him."
+  },
+  {
+   "id": "p5",
+   "label": "The Easterns before the emperor",
+   "ref": "Book II, Part I",
+   "lines": [
+    16001,
+    16099
+   ],
+   "anchor": {
+    "line": 16046,
+    "words": "the Emperor treats us with violence"
+   },
+   "speaker": "Nestorius, reporting the Eastern bishops and the emperor",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "Nestorius reports the Eastern delegates refusing before the emperor to admit a God who can suffer. The emperor orders inquiry, not force; then he dismisses them and has a new bishop set up.",
+   "limit": "A partisan report by a man who says he had already left Constantinople. The speeches are as he gives them, and he blames the other side for stopping the inquiry."
+  },
+  {
+   "id": "p6",
+   "label": "Flavian's condemnation and death",
+   "ref": "Book II, Part II",
+   "lines": [
+    19817,
+    19891
+   ],
+   "anchor": {
+    "line": 19835,
+    "words": "For immediately after [his] deposition"
+   },
+   "speaker": "Nestorius",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Nestorius's account of Flavian being seized, imprisoned and sent off to die after the second council of Ephesus, and of persecution of those who agreed with him.",
+   "limit": "A partisan account; how long Flavian lived is given only 'as men say'. Nestorius reads the events as bearing out his own cause."
+  },
+  {
+   "id": "p7",
+   "label": "Let Nestorius be anathematized",
+   "ref": "Book II, Part II",
+   "lines": [
+    20216,
+    20280
+   ],
+   "anchor": {
+    "line": 20264,
+    "words": "But may Nestorius be anathematized"
+   },
+   "speaker": "Nestorius",
+   "questions": [],
+   "establishes": "Nestorius says he would accept his own condemnation if others would then confess God rightly, with Christ God and man in two natures.",
+   "limit": "His own statement of motive, set inside a defence of his record; the passage has an ellipsis."
+  },
+  {
+   "id": "p8",
+   "label": "Why he did not write to Leo, and his closing words",
+   "ref": "Book II, Part II, ending",
+   "lines": [
+    20643,
+    20740
+   ],
+   "anchor": {
+    "line": 20702,
+    "words": "Rejoice for me, O desert"
+   },
+   "speaker": "Nestorius, addressing Sophronius; the closing lines after 'Amen' are the copyist's or translator's colophon",
+   "questions": [],
+   "establishes": "Nestorius says he did not write to Leo, whom he thought sound in faith, lest prejudice against himself hinder him. He says Leo agreed to his condemnation without examination, and asks God for death.",
+   "limit": "His own explanation, answering many who blamed him for not writing. Sophronius, he says, blames him for not telling events clearly. It includes the prophecy about Rome, which Nau judged probably added later."
+  }
+ ]
+}

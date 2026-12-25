@@ -1,0 +1,369 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf113-chrysostom-homilies-galatians-philemon/homilies-on-second-timothy",
+ "file": "npnf113_chrysostom-homilies-galatians-philemon.xml",
+ "title": "John Chrysostom's homilies on Second Timothy",
+ "row_ids": [
+  "npnf113_chrysostom-homilies-galatians-philemon--homilies-on-second-timothy"
+ ],
+ "work_lines": [
+  45647,
+  49871
+ ],
+ "in_brief": "Ten homilies by John Chrysostom working through Second Timothy, many ending in moral exhortation. He reads the letter as Paul's words of comfort from prison near death. Where he preached them was disputed: Antioch or Constantinople. They treat priests, almsgiving, widowhood, suffering, fortune-tellers and Scripture.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume heads this series as homilies of John Chrysostom, archbishop of Constantinople, on Paul's Second Epistle to Timothy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45654,
+     "words": "homilies of St. John"
+    },
+    {
+     "line": 45662,
+     "words": "second epistle of St. paul the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "place",
+   "statement": "The 1843 preface reports that Tillemont supposed the Timothy homilies were given at Constantinople. Montfaucon argues for Antioch, and the preface agrees, seeing in Homily VIII an allusion to a temple burning at Daphne.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 39295,
+     "words": "Tillemont appears to have been misled by it"
+    },
+    {
+     "line": 39297,
+     "words": "Montfaucon, however, alleges two"
+    },
+    {
+     "line": 39305,
+     "words": "In Hom. viii. on 2 Tim."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The preacher speaks to listening Christians about their conduct toward their priests. The volume's note on Homily II takes his wording there to show that he was not yet bishop.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46260,
+     "words": "And this I say not for the"
+    },
+    {
+     "line": 46263,
+     "words": "This expression shows that he was not yet Bishop"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "Ten homilies take the letter in order, quoting verses and commenting on them. Several end in a section marked \"Moral\" on a topic such as grief, priests or almsgiving.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45673,
+     "words": "2 Timothy i. 1, 2"
+    },
+    {
+     "line": 49350,
+     "words": "2 Timothy iv. 9–13"
+    },
+    {
+     "line": 45905,
+     "words": "Moral. Let us then not be distressed"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Chrysostom reads the letter as Paul's, written from prison under Nero as death approached, to console Timothy. He calls it full of consolation and a sort of testament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45754,
+     "words": "For he was"
+    },
+    {
+     "line": 49184,
+     "words": "whole Epistle is full of consolation"
+    },
+    {
+     "line": 49369,
+     "words": "He was in prison, and had been confined by Nero"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The English translates a Greek original. The 1843 preface says the differences among its textual witnesses are slight and affect the Greek more than the translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39338,
+     "words": "differences are, however, slight"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This is the Oxford translation, credited to James Tweed with some notes, edited with added notes by Philip Schaff. The 1843 preface says the New Paris edition of the Greek was chiefly used.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39279,
+     "words": "The Oxford Translation Edited,"
+    },
+    {
+     "line": 39332,
+     "words": "For the Translation and some"
+    },
+    {
+     "line": 39334,
+     "words": "The text of the New Paris edition has been chiefly used"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The preface says Savile's text was compared in many places, and a British Museum manuscript, Burney 48, sometimes gave a better reading.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39335,
+     "words": "Savile’s has been compared with it"
+    },
+    {
+     "line": 39336,
+     "words": "reading has been sometimes found"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The preacher speaks slightingly of Jews, calling bodily washing without inner purity a senseless Jewish purification and referring to \"the insensible Jews\" of Moses' time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48002,
+     "words": "That is a Jewish purification, senseless"
+    },
+    {
+     "line": 49603,
+     "words": "the insensible Jews could ask"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Commenting on 2 Timothy 3:6, he says being deceived belongs to \"silly women\", while adding that he blames such women, not women simply.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48580,
+     "words": "easy to be deceived is a “silly"
+    },
+    {
+     "line": 48589,
+     "words": "does not accuse nature, for it is not women simply"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the 1843 preface, lines 39288-39349, and the series with its notes, lines 45647-49871"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the 1843 preface, lines 39288-39349, and the openings and closings of the ten homilies, lines 45647-49871"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Obeying a priest, even an unworthy one",
+   "ref": "Homily II, Moral",
+   "lines": [
+    46237,
+    46476
+   ],
+   "anchor": {
+    "line": 46304,
+    "words": "ordain all, but He worketh through all"
+   },
+   "speaker": "Chrysostom, answering hearers' objections he voices himself",
+   "questions": [
+    "C6.S8",
+    "C7.S2"
+   ],
+   "establishes": "He tells hearers not to judge a priest's life: God works through unworthy priests, and the offering and baptism are the same whoever ministers them. Perverted teaching is not to be obeyed.",
+   "limit": "One preacher's counsel to his hearers. The complaints against priests are objections he puts in their mouths, not proven cases."
+  },
+  {
+   "id": "p2",
+   "label": "Teaching Paul handed on without writing",
+   "ref": "Homily III, on 2 Tim. 1:13-14",
+   "lines": [
+    46499,
+    46530
+   ],
+   "anchor": {
+    "line": 46505,
+    "words": "For many things he"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "He says Paul taught Timothy by spoken word as well as by letter, and that nothing of doctrine so given should be thought imperfect.",
+   "limit": "A short comment on one verse. It does not list what was handed on unwritten.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p3",
+   "label": "Why God holds out terrors of judgment",
+   "ref": "Homily III",
+   "lines": [
+    46635,
+    46733
+   ],
+   "anchor": {
+    "line": 46661,
+    "words": "He holds forth to"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "He pictures judgment with fire and opened books, and argues that these warnings are mercy, meant to rouse desire for the kingdom. God's patience leaves time to repent.",
+   "limit": "Preaching aimed at moving hearers, from one preacher."
+  },
+  {
+   "id": "p4",
+   "label": "Almsgiving, hell and stolen money",
+   "ref": "Homily VI, Moral",
+   "lines": [
+    47924,
+    48096
+   ],
+   "anchor": {
+    "line": 47924,
+    "words": "Seest thou that a failure in alms-giving is enough to cast a man"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C10.S2",
+    "C4.S7"
+   ],
+   "establishes": "He says failing to give alms can cast a person into hell, that God lets people buy off eternal death this way, and that gifts from robbery are not almsgiving.",
+   "limit": "A forceful exhortation by one preacher. It urges one duty and should not be read alone as his whole account of salvation."
+  },
+  {
+   "id": "p5",
+   "label": "Second marriage and the life of a widow",
+   "ref": "Homily VII",
+   "lines": [
+    48367,
+    48462
+   ],
+   "anchor": {
+    "line": 48370,
+    "words": "Not that I forbid"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He does not forbid a second marriage but ranks remaining a widow higher, and urges widows to give wealth away, keeping enough for their children.",
+   "limit": "One preacher's advice. It assumes hearers with wealth and slaves and does not show what widows chose."
+  },
+  {
+   "id": "p6",
+   "label": "Why the good suffer and the wicked prosper",
+   "ref": "Homily VIII, on 2 Tim. 3:14-15",
+   "lines": [
+    48718,
+    48854
+   ],
+   "anchor": {
+    "line": 48813,
+    "words": "that we are free"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C14.S1",
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "He says God provides for all yet wills nothing evil, evil coming from human choice. Some suffering and punishment comes now, not all, so that people still expect the resurrection.",
+   "limit": "His own set of rules for reading events. He also says God's works are mostly beyond understanding."
+  },
+  {
+   "id": "p7",
+   "label": "Against consulting fortune-tellers",
+   "ref": "Homily VIII",
+   "lines": [
+    48870,
+    48968
+   ],
+   "anchor": {
+    "line": 48964,
+    "words": "Let us not give heed to soothsayers"
+   },
+   "speaker": "Chrysostom, quoting and answering imagined replies",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "He urges hearers who believe in Christ to stop consulting fortune-tellers, saying it enslaves them, even when done only to test the fortune-tellers.",
+   "limit": "A rebuke shows that he thought some hearers did this; it does not show how many."
+  },
+  {
+   "id": "p8",
+   "label": "All Scripture inspired and useful",
+   "ref": "Homily IX, on 2 Tim. 3:16-17",
+   "lines": [
+    48978,
+    49030
+   ],
+   "anchor": {
+    "line": 49027,
+    "words": "Thou hast the Scriptures, he says, in"
+   },
+   "speaker": "Chrysostom",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "He takes the verse to mean the sacred writings Timothy knew from childhood, inspired and able to teach, correct and console, standing in Paul's place.",
+   "limit": "A brief comment on two verses; it does not settle how he related Scripture to unwritten teaching.",
+   "read_with": "p2"
+  }
+ ]
+}

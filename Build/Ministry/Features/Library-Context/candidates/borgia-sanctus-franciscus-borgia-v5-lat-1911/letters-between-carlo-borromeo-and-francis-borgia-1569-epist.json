@@ -1,0 +1,327 @@
+{
+ "schema_version": 1,
+ "work_key": "borgia-sanctus-franciscus-borgia-v5-lat-1911/letters-between-carlo-borromeo-and-francis-borgia-1569-epist",
+ "file": "borgia_sanctus-franciscus-borgia-v5-lat_1911.txt",
+ "title": "Two letters between Francis Borgia and Charles Borromeo, 1569",
+ "row_ids": [
+  "borgia_sanctus-franciscus-borgia-v5-lat_1911--borromeo-borgia-letters-1569"
+ ],
+ "work_lines": [
+  4624,
+  13748
+ ],
+ "in_brief": "Two short Italian letters of 1569. Francis Borgia, head of the Jesuits, explains to Cardinal Borromeo why a Jesuit must leave Milan. Borromeo later thanks Borgia for ordering prayers for him after an attempt on his life.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The first letter, numbered 713 by the editors, is headed to Cardinal Charles Borromeo and printed among Francis Borgia's letters as General of the Jesuits.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4626,
+     "words": "CAROLO CARDINALI BORROMAEO"
+    },
+    {
+     "line": 78,
+     "words": "quo non solum selectae epistolae, a Borgia tribus ultimis"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Letter 806 is Borromeo's reply of thanks to Borgia, signed \"Il cardinale Borromeo\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13704,
+     "words": "CAROLUS BORROMAEUS, CARDINALIS"
+    },
+    {
+     "line": 13734,
+     "words": "II cardinale Borromeo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Borgia's letter is dated at Rome on 2 April 1569; Borromeo's at Milan on 30 November 1569.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4674,
+     "words": "Di Roma li 2 di Aprile 1569"
+    },
+    {
+     "line": 13731,
+     "words": "Di Milano aUi 30 di Novembre 1569"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Each is a letter to one person: the General writes to the cardinal about Jesuits in Milan, and the cardinal writes to the General as to a brother.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4640,
+     "words": "a leuar di Milano detto P. Paez"
+    },
+    {
+     "line": 13719,
+     "words": "Molto Rdo. Padre, come fratello in Cristo"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Borgia answers Borromeo's letter about Doctor Paez. He explains that Paez must leave Milan, though the cardinal would have liked him to stay, and that he sent Francesco Stephano in his place.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4634,
+     "words": "Ad una lettera di 9 del passato"
+    },
+    {
+     "line": 4646,
+     "words": "perche la partita di"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Borromeo answers Borgia's letter about an attempt against his person, and thanks him for ordering continual prayers for him in his congregation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13722,
+     "words": "ha macchinato contra la persona mia"
+    },
+    {
+     "line": 13725,
+     "words": "molto piu tenuto deir ordine dato"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The editors' note quotes an account of the attack: a shot was fired at Borromeo at evening prayer, on the seventh day before the Kalends of November 1569, and left him unhurt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13739,
+     "words": "Septimo Kalendas Novembris anni 1569"
+    },
+    {
+     "line": 13746,
+     "words": "illaesus vir"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Both are short business and courtesy letters: one gives reasons for a change of staff, the other thanks a correspondent after danger. Neither is a treatise.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4640,
+     "words": "Le cause che mi hanno mosso"
+    },
+    {
+     "line": 13724,
+     "words": "Ne rendo grazie a"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The first letter gives the General's side of a disagreement over staffing. He mentions his own seven months of illness and a duchess whose wishes affected where another Jesuit was sent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4636,
+     "words": "mia mi scusera, la quale ua per 7 mesi"
+    },
+    {
+     "line": 4649,
+     "words": "Et quanto al"
+    },
+    {
+     "line": 4651,
+     "words": "ma per non si poter sodisfar altrimente"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Borromeo reads his escape as God's special protection, and counts the prayers ordered for him as a favour of God's goodness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13723,
+     "words": "singolar protezzione che Dio nostro"
+    },
+    {
+     "line": 13727,
+     "words": "il che reputo a gran favore della bonta di Dio"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Both letters are in Italian. The editors add Latin headings, summaries and footnotes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4633,
+     "words": "Milano. Cardinal Borromeo"
+    },
+    {
+     "line": 13719,
+     "words": "Ho ricevuto la let"
+    },
+    {
+     "line": 13709,
+     "words": "morte sihi intentata mirahili Dei providentia"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The text is in the 1911 Madrid volume of Borgia's letters, edited by Jesuits in the Monumenta Historica series. The held copy is uncorrected scan text with misread letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "MONUMENTA HISTORICA SOCIETATIS JESU"
+    },
+    {
+     "line": 26,
+     "words": "A PATRIBUS EJUSDEM SOCIETATIS EDITA"
+    },
+    {
+     "line": 17,
+     "words": "Body unaltered, including its own OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editors take Borgia's letter from the register of Italian letters, and Borromeo's from a copy, not from his original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4660,
+     "words": "Ex regestis Epist. Ital."
+    },
+    {
+     "line": 13737,
+     "words": "Ex apographo, in codice Epist. Sanctor."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editors say they print a number of letters in this volume only in part, leaving out matter they judged useless.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "plures epistolas non integras, sed"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "These are not the only letters between the two here: Borromeo writes again on 3 December 1569, and Borgia writes to him on 4 November 1570.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13761,
+     "words": "MEDIOLANO 3 DECEMBRIS I569"
+    },
+    {
+     "line": 27323,
+     "words": "CARDINALI CAROLO BORROMAEO"
+    },
+    {
+     "line": 27325,
+     "words": "ROMA 4 NOVEMBRIS I570"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "for any wider readers meant for either letter: both letters and their notes, lines 4624-4676 and 13704-13748"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Borgia explains why a Jesuit must leave Milan",
+   "ref": "Epist. 713, Rome, 2 April 1569",
+   "lines": [
+    4624,
+    4676
+   ],
+   "anchor": {
+    "line": 4640,
+    "words": "Le cause che mi hanno mosso"
+   },
+   "speaker": "Francis Borgia, writing to Cardinal Borromeo",
+   "questions": [],
+   "establishes": "A Jesuit General withdraws a man the cardinal wished to keep, sends a replacement, and says a duchess's demand had shaped a linked decision about another Jesuit.",
+   "limit": "One side of one staffing matter. The letter does not set out the reasons about Paez; the editors point to an earlier volume for them."
+  },
+  {
+   "id": "p2",
+   "label": "Borromeo thanks Borgia for prayers after the attack",
+   "ref": "Epist. 806, Milan, 30 November 1569",
+   "lines": [
+    13704,
+    13748
+   ],
+   "anchor": {
+    "line": 13725,
+    "words": "molto piu tenuto deir ordine dato"
+   },
+   "speaker": "Charles Borromeo, writing to Francis Borgia",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Borromeo thanks the Jesuit General for ordering continual prayer for him, and says God through this means does not abandon him in times of greatest need.",
+   "limit": "One cardinal's brief letter of thanks, known from a copy. The account of the shooting in the footnote is the editors' quotation, not Borromeo's words."
+  }
+ ]
+}

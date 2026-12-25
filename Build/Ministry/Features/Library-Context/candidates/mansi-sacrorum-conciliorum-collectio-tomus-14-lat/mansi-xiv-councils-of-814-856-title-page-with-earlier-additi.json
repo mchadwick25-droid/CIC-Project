@@ -10,7 +10,7 @@
   126,
   108676
  ],
- "in_brief": "A large Latin volume of church councils, royal rules, letters and editors' notes from 802 into the 850s. It serves for Carolingian church reform, the Frankish argument about images, and preaching in common speech. Documents differ in author and audience. The scan is uncorrected.",
+ "in_brief": "A large volume, mostly Latin, of church councils, royal rules, letters and editors' notes, running from 802 and 814 into the 850s. It includes the Paris report on images and rules on preaching in common speech. Documents differ in author and audience. The scan is uncorrected.",
  "claims": [
   {
    "id": "c1",
@@ -30,6 +30,10 @@
     {
      "line": 45046,
      "words": "De cultu Imaginum habita"
+    },
+    {
+     "line": 432,
+     "words": "Vira, Epistor# er Decrera"
     }
    ]
   },
@@ -53,13 +57,17 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "Mansi's collection builds on the editions of Labbe, Cossart and Coleti; the documents themselves come from many authors.",
+   "statement": "The title page says Mansi's collection takes in what Labbe, Cossart and Coleti had published and adds new councils and documents. The documents themselves come from many authors.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 176,
      "words": "PHIL. LABBEUS ET GABR., COSSARTIUS S. J."
+    },
+    {
+     "line": 177,
+     "words": "Et noviffime Nicoraus Coxeri"
     }
    ]
   },
@@ -117,7 +125,7 @@
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "The Paris report says its authors met on the first of November, at the emperor's command, to consider the question of images.",
+   "statement": "The Paris report says its authors met on the first of November, at the emperors' command, to consider the question of images.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -151,7 +159,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "Mansi writes that earlier collectors left the Paris gathering out, and believes their motive was its rejection of the Second Council of Nicaea.",
+   "statement": "Mansi says he does not know why nearly all earlier collectors left the Paris gathering out. He does not believe its rejection of the Second Council of Nicaea was the reason.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -162,6 +170,10 @@
     {
      "line": 44499,
      "words": "a Patribus silks factam"
+    },
+    {
+     "line": 44503,
+     "words": "Canones Concelit Francfordienfis"
     }
    ]
   },
@@ -185,7 +197,7 @@
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "Whether there was a Paris synod is disputed: a refutation printed here argues there was none, since the booklet shows no decrees, canons or bishops' signatures.",
+   "statement": "Whether there was a Paris synod is disputed. A refutation printed here, by Cardinal Bellarmine, argues there was none: the booklet shows no decrees, canons or bishops' signatures.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -196,6 +208,10 @@
     {
      "line": 50546,
      "words": "REFUTATIO LIBELLI QUI FALSQ"
+    },
+    {
+     "line": 50540,
+     "words": "cardinalis Robertus Bellarminus"
     }
    ]
   },
@@ -254,6 +270,27 @@
      "words": "OCR quality: fair: long s."
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The Paris gathering is dated both 824 and 825 in the headings here. A footnote argues for 825, since the bishops say the Greek envoys brought their letter the year before.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 44592,
+     "words": "im cauffa Imaginum celebrati an. 824"
+    },
+    {
+     "line": 45046,
+     "words": "De cultu Imaginum habita"
+    },
+    {
+     "line": 50601,
+     "words": "Conventus ite, feu prout eum appellat"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -273,19 +310,18 @@
    "speaker": "The emperor's capitulary",
    "questions": [
     "C6.S8",
-    "C10.S4",
-    "C6.S1"
+    "C10.S4"
    ],
    "establishes": "Churches, widows, orphans and pilgrims are not to be wronged; bishops and abbots must not tyrannise; reports of sexual sin among monks draw threats; clergy may not hunt.",
-   "limit": "Excerpts only, stating what rulers required. They show concern and command, not how widely the faults occurred."
+   "limit": "Excerpts only, stating what the emperor required. They show concern and command, not how widely the faults occurred."
   },
   {
    "id": "p2",
    "label": "Sermons to be put into the people's own speech",
    "ref": "Council of Tours III, 813",
    "lines": [
-    9300,
-    9365
+    9306,
+    9363
    ],
    "anchor": {
     "line": 9341,
@@ -349,7 +385,7 @@
    "ref": "Mainz synodal letter to Hincmar, 848",
    "lines": [
     96746,
-    96830
+    96815
    ],
    "anchor": {
     "line": 96765,
@@ -365,17 +401,17 @@
   },
   {
    "id": "p6",
-   "label": "Old church laws on Jews collected again",
+   "label": "Old church and royal laws on Jews collected again",
    "ref": "Meaux capitula, chapter 73",
    "lines": [
-    88695,
+    88698,
     89085
    ],
    "anchor": {
     "line": 88699,
     "words": "Ut erga Judzos"
    },
-   "speaker": "Frankish bishops quoting earlier councils and Pope Gregory",
+   "speaker": "Frankish bishops quoting earlier councils, emperors, a Frankish king and Pope Gregory",
    "questions": [
     "C11.S1",
     "C8.S3"

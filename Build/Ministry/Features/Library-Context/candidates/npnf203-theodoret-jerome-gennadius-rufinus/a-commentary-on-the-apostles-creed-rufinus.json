@@ -251,15 +251,19 @@
     {
      "line": 57402,
      "words": "neither is it in that of the Oriental Churches"
+    },
+    {
+     "line": 57403,
+     "words": "to be implied, however, when it is said that"
     }
    ]
   },
   {
    "id": "c15",
    "field": "dependency",
-   "statement": "The edition's notes say Rufinus evidently had the creed lectures of Cyril of Jerusalem in view, here and repeatedly elsewhere.",
+   "statement": "The edition's notes say Rufinus evidently had Cyril of Jerusalem's catechetical lectures in view, on the word \"Almighty\", on the phoenix, and repeatedly elsewhere.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 56890,
@@ -268,6 +272,10 @@
     {
      "line": 56891,
      "words": "exposition in view here as repeatedly"
+    },
+    {
+     "line": 57154,
+     "words": "Cyril of Jerusalem"
     }
    ]
   },

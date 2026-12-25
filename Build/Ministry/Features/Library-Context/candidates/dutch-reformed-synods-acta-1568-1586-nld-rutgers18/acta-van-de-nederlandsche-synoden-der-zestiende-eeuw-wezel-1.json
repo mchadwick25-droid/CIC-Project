@@ -10,12 +10,12 @@
   334,
   30161
  ],
- "in_brief": "Church-order articles and rulings of Netherlands Reformed assemblies, 1568 to 1586, in Latin and Dutch, edited by F. L. Rutgers in 1889. They show how these churches said ministers, sacraments, worship and discipline should be ordered. Some originals are lost and survive only in copies.",
+ "in_brief": "Church-order articles, rulings and letters of Netherlands Reformed assemblies, 1568 to 1586, mainly in Latin and Dutch, edited by F. L. Rutgers in 1889. They show what these assemblies prescribed for ministers and churches, not what members did. The original acts of Emden and The Hague are lost and known only from copies.",
  "claims": [
   {
    "id": "c1",
    "field": "edition",
-   "statement": "F. L. Rutgers collected and published these synod records with their accompanying documents for the Marnix Society; his preface is dated Amsterdam, June 1889.",
+   "statement": "F. L. Rutgers edited these synod records and their accompanying documents for the Marnix Society. J. J. van Toorenenbergen's foreword is dated 19 June 1889; Rutgers's own afterword, 18 June 1889.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,14 @@
     {
      "line": 329,
      "words": "Amsterdam, 19 Juni 1889."
+    },
+    {
+     "line": 331,
+     "words": "VAN TOORENENBERGEN"
+    },
+    {
+     "line": 30220,
+     "words": "18 Juni 1889. F. L."
     }
    ]
   },
@@ -96,7 +104,7 @@
   {
    "id": "c6",
    "field": "audience",
-   "statement": "The Emden acts are addressed to Netherlandish churches: those 'under the cross' and those scattered in Germany and East Friesland, meeting at Emden in October 1571.",
+   "statement": "The Emden acts are headed as those of the Netherlandish churches 'under the cross' and of those scattered in Germany and East Friesland. Absent ministers are to be urged to subscribe too.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -107,13 +115,17 @@
     {
      "line": 2916,
      "words": "ende in Duytschlandt, ende Oost-Vrieslandt"
+    },
+    {
+     "line": 3004,
+     "words": "Admondmntur quoque ministri Belgici"
     }
    ]
   },
   {
    "id": "c7",
    "field": "language",
-   "statement": "The texts are in Latin and Dutch. Rutgers says Emden's original was soon put into Dutch by an unknown private person, with no official standing.",
+   "statement": "The texts are in Latin and Dutch, with some documents in French. Rutgers says Emden's Latin was soon put into Dutch by an unknown private person, with no official standing.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -124,6 +136,10 @@
     {
      "line": 2504,
      "words": "lingen van Kerkenordeningen geenerlei authentiek of officieel"
+    },
+    {
+     "line": 30100,
+     "words": "Semblabement Ie Synode sapplie"
     }
    ]
   },
@@ -220,22 +236,51 @@
      "words": "Cioenae celebrandae tempus ad populum referri"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
-   "field": "place",
-   "looked_in": "Inhoud lines 334-560 and the section headings; places are named for each meeting but no separate claim is made for every one"
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Rutgers says Dordrecht 1574 is the only one of these synods whose complete acts survive, and in the original. The authentic acts of 1578 give only the church order, a small part of the business.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5722,
+     "words": "van welke de volledige acta nog over"
+    },
+    {
+     "line": 10678,
+     "words": "slechts een betrekkelijk klein gedeelte"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Rutgers warns against calling Emden a national synod. He says it saw itself as a synod of only two of the three provinces into which the Netherlandish churches were divided.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2516,
+     "words": "Eerkenordeniag eener Nationale"
+    },
+    {
+     "line": 2518,
+     "words": "zicli zelve slechts beschouwende"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
    "label": "Wezel on how ministers are called, chosen, examined and confirmed",
-   "ref": "Wezel articles, chapter II, arts 1-6",
+   "ref": "Wezel articles, chapter II, arts 1-11",
    "lines": [
     1080,
-    1162
+    1188
    ],
    "anchor": {
     "line": 1082,
@@ -245,7 +290,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "No one is to be admitted to ministry without lawful calling and examination. Until classes exist, the article proposes that elders name twice as many candidates and the people choose half.",
+   "establishes": "Lawful calling and examination are required for ministry. Until classes exist, elders name twice the needed candidates and the people choose half. Confirmation is before the whole church, laying on of hands being left free.",
    "limit": "A proposal signed in 1568, before a full synod could meet. It states what these ministers judged best, not how congregations in fact chose."
   },
   {
@@ -264,7 +309,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Admission requires a prior confession of faith and submission to discipline, with inquiry into conduct and private examination. Ordinary bread broken is preferred; sitting or standing is left open.",
+   "establishes": "Admission requires confession of faith, submission to discipline and inquiry into conduct. Breaking the bread is judged wholly necessary, and ordinary bread is to be used; sitting or standing is left open.",
    "limit": "Recommended order from 1568. The Latin scan is damaged in places; check wording against the page."
   },
   {
@@ -273,7 +318,7 @@
    "ref": "Emden acts 1571, arts 1-9",
    "lines": [
     2912,
-    3086
+    3085
    ],
    "anchor": {
     "line": 2922,
@@ -343,7 +388,7 @@
     "C7.S6",
     "C7.S4"
    ],
-   "establishes": "The synod wishes Sunday alone were kept, and wants feast days other than Christmas done away with. Datheen's psalms are to be sung; organs, tolerated for a time, are to be removed.",
+   "establishes": "The synod wishes Sunday alone were kept, and wants feast-day custom, except Christmas, ended as far as possible. Datheen's psalms are to be sung; organs, tolerated for a time, are to be removed.",
    "limit": "The synod's stated aim. Its own wording shows that organs and government-kept feast days were still in place."
   },
   {
@@ -362,7 +407,7 @@
    "questions": [
     "C7.S1"
    ],
-   "establishes": "Asked about children of the sexually immoral, the excommunicated, papists and others, the synod says they are in the covenant and not to be refused, if properly presented by sponsors who answer the form.",
+   "establishes": "Children of fornicators, the excommunicated, papists and others are held to be within the covenant and not to be refused, if presented by people who answer the baptism questions and accept the teaching.",
    "limit": "An answer to one submitted question, on baptism only."
   },
   {

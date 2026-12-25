@@ -247,7 +247,7 @@
   {
    "id": "c13",
    "field": "dependency",
-   "statement": "Relying on Mangold's statements, not on the Latin itself, Schodde concludes that the long Latin rules are enlarged forms of the shorter list.",
+   "statement": "Relying on Mangold's statements, not on the Latin itself, Schodde concludes that the long Latin rules are enlarged forms of the shorter list found in Palladius and Sozomen.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -363,7 +363,6 @@
    },
    "speaker": "The angel's tablet, in the rule's story",
    "questions": [
-    "C7.S1",
     "C7.S3",
     "C7.S5",
     "C12.S1",

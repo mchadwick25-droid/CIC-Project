@@ -274,7 +274,7 @@
    "field": "caution",
    "statement": "Clarke says the monk Olympius had been with Gregory at the Council of Antioch in 379. Gregory's own opening recalls meeting him in Antioch while on the way to Jerusalem.",
    "basis": "other_source",
-   "confidence": "Contested",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 53,
@@ -294,7 +294,7 @@
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "Clarke returned to double monasteries in his 1925 translation of Basil's ascetic works, saying his earlier book had not treated such problems adequately. Read that fuller discussion beside this one.",
+   "statement": "In his 1925 translation of Basil's ascetic works Clarke returned to double monasteries, saying his former book, a 1913 study of Basil, had not treated such problems adequately. Read that discussion beside this one.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -312,6 +312,11 @@
      "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
      "line": 2952,
      "words": "(a) Double Monasteries."
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 4334,
+     "words": "Clarke = St Basil the Great, Cambridge 1913"
     }
    ]
   }

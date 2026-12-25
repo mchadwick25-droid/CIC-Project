@@ -1,0 +1,372 @@
+{
+ "schema_version": 1,
+ "work_key": "theophanes-confessor-chronographia-pg108-grc-lat-m/theophanes-the-confessor-chronographia-pg-108",
+ "file": "theophanes-confessor_chronographia-pg108-grc-lat_migne1863.txt",
+ "title": "The Chronicle of Theophanes the Confessor",
+ "row_ids": [
+  "theophanes-confessor_chronographia-pg108-grc-lat_migne1863--theophanes-the-confessor-chronographia-pg-108"
+ ],
+ "work_lines": [
+  3710,
+  90887
+ ],
+ "in_brief": "A year-by-year Byzantine chronicle from Diocletian to 813, compiled by the abbot Theophanes to finish George the Syncellus's work. It draws on older writers and takes the side of those who venerate images. Its year reckonings and notes printed among the text need care.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The preface and title present the chronicle as the work of Theophanes, abbot and confessor, continuing the chronicle of George the Syncellus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3731,
+     "words": "Georgius abbas quondam Syncellus"
+    },
+    {
+     "line": 3716,
+     "words": "ABBATIS AGRI ATQUE CONFESSORIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The preface says George died with his chronicle unfinished, and urged Theophanes, who protested his own lack of skill, to complete it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4144,
+     "words": "imperſectum simul reliquit"
+    },
+    {
+     "line": 4148,
+     "words": "Ille contra plura hortatus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "Theophanes says he searched many books and brought together what earlier historians and speakers recorded, adding nothing of his own, arranged year by year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4154,
+     "words": "Multis siquidem voluminibus"
+    },
+    {
+     "line": 4186,
+     "words": "ex proprio penu nil depromentes"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a year-by-year chronicle from Diocletian to the second year of Michael and his son Theophylact, with tables of rulers and patriarchs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3723,
+     "words": "AB ANNO DIOCLETIANE PRIMO"
+    },
+    {
+     "line": 4183,
+     "words": "a Diocletiani temporibus ad Michaelis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface addresses a reader who wants past events set out ready to find by year, and asks that reader's prayers for an unlearned sinner.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4204,
+     "words": "ineruditis et peccatoribus a Domino bene precabi"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The chronicle reaches 813, and the seventeenth-century editor Goar puts Theophanes's death in exile in 818, so it was written between.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3829,
+     "words": "num C. 813, num. 8"
+    },
+    {
+     "line": 344,
+     "words": "Theophanem nostrum Leonis Armeni"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer defends venerating images and speaks of iconoclast rulers in strongly hostile terms, such as 'impious Constantine'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77053,
+     "words": "Eodem eliam anno impius Constantinus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "In the debate over peace with the Bulgars, the chronicle calls those who rejected it, with Theodore of Studios, bad counsellors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90118,
+     "words": "sed improbi consiliarii una"
+    },
+    {
+     "line": 90119,
+     "words": "cum Theodoro Studii przposito"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The chronicle is printed in Greek with a Latin version; the scan's Greek is often garbled.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3723,
+     "words": "AB ANNO DIOCLETIANE PRIMO"
+    },
+    {
+     "line": 8,
+     "words": "the Latin is readable, the Greek often garbled"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Migne reprints Goar's edition with later notes by Combefis; the notes are set into the pages among the chronicle's own text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3734,
+     "words": "Varias e Jac. Goar"
+    },
+    {
+     "line": 3748,
+     "words": "IAC. GOARI NOT."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Goar warns that the style is plain and popular, that single years' events are sometimes misplaced, and that conflicting sources are occasionally both repeated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 405,
+     "words": "quinimo plebeio pene ac vulgari stylo"
+    },
+    {
+     "line": 424,
+     "words": "Anni unius gesta in alium quandoque reponere"
+    },
+    {
+     "line": 431,
+     "words": "diversis et adversis auctoribus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The title gives the closing year of the world in two reckonings, 6305 Alexandrian and 6321 Roman, so check any printed year before using it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3725,
+     "words": "ALEXANDRINOS 6305, SECUNDUM ROMANOS VERO 6321"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Goar's text rests on several manuscripts, among them a Barberini, Vatican and Palatine copy, with variant readings printed below.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3734,
+     "words": "est codex Francisci Barberini"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "A notice in the volume quotes Henschen, who judged the chronological tables very unreliable but the year-by-year history golden.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 475,
+     "words": "juvat Godfridi Heuschenii judicium"
+    },
+    {
+     "line": 495,
+     "words": "vere aurea, omnique acceptione dignissima"
+    },
+    {
+     "line": 496,
+     "words": "historiam exhibet per annos digestam"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title and preface, lines 3719-4215; Goar's notice, lines 262-430"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How and why the chronicle was compiled",
+   "ref": "Preface (Prooemium)",
+   "lines": [
+    3719,
+    4212
+   ],
+   "anchor": {
+    "line": 4154,
+    "words": "Multis siquidem voluminibus"
+   },
+   "speaker": "Theophanes, in his preface",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "He explains George's unfinished work and request, his gathering from older writers, the year-by-year plan and tables, and asks readers' charity.",
+   "limit": "The author's own account of his method, with customary modesty; it does not name every source. Notes are interleaved."
+  },
+  {
+   "id": "p2",
+   "label": "A hostile account of Muhammad and his message",
+   "ref": "Annus mundi 6122",
+   "lines": [
+    60908,
+    61179
+   ],
+   "anchor": {
+    "line": 60908,
+    "words": "Hoc anno Muamed Saracenorum"
+   },
+   "speaker": "Theophanes, narrating from a Christian standpoint",
+   "questions": [
+    "C11.S4"
+   ],
+   "establishes": "Calls Muhammad a false prophet, tells of his trade, marriage and illness, the angel Gabriel claim, and a teaching of paradise for those who fight.",
+   "limit": "A polemical Christian account written long after; it shows what was said about Islam, not what Muslims held."
+  },
+  {
+   "id": "p3",
+   "label": "Germanus resists Leo III over images",
+   "ref": "Annus mundi 6221",
+   "lines": [
+    73562,
+    73922
+   ],
+   "anchor": {
+    "line": 73577,
+    "words": "le imperante, malum istud perpetretur"
+   },
+   "speaker": "Theophanes, with speeches by Germanus and Leo",
+   "questions": [
+    "C6.S7",
+    "C7.S4"
+   ],
+   "establishes": "The patriarch warns the emperor against removing images, is pressed to sign a decree, gives up his office, and is replaced by Anastasius.",
+   "limit": "Speeches told decades later by a defender of images; Goar's notes break into the passage."
+  },
+  {
+   "id": "p4",
+   "label": "The iconoclast council at Hieria",
+   "ref": "Annus mundi 6245",
+   "lines": [
+    77000,
+    77172
+   ],
+   "anchor": {
+    "line": 77054,
+    "words": "adversus Sanclas et venerandas imagines illegiti"
+   },
+   "speaker": "Theophanes",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "338 bishops met without Rome, Alexandria, Antioch or Jerusalem, the emperor named a new patriarch from the pulpit, and image defenders were anathematized.",
+   "limit": "An opponent's report that calls the council unlawful; its own decrees are not quoted here."
+  },
+  {
+   "id": "p5",
+   "label": "The second council of Nicaea",
+   "ref": "Annus mundi 6279-6280",
+   "lines": [
+    83740,
+    83837
+   ],
+   "anchor": {
+    "line": 83759,
+    "words": "rum synodus celebrata est, ei Ecclesia catholica"
+   },
+   "speaker": "Theophanes",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Tarasius goes to Nicaea; the seventh universal council restores the Fathers' teaching, anathematizes three patriarchs, and the emperor and his mother sign.",
+   "limit": "A supporter's short summary, not the council's acts. The Latin column is split across the page."
+  },
+  {
+   "id": "p6",
+   "label": "Death sentences for Paulicians defended",
+   "ref": "Annus mundi 6304",
+   "lines": [
+    89606,
+    89660
+   ],
+   "anchor": {
+    "line": 89637,
+    "words": "Sacerdatibus haud licere eapitalem sententiam"
+   },
+   "speaker": "Theophanes",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Michael decrees death for Paulicians and Athinganoi on the patriarch's urging; some are beheaded, and Theophanes argues from Peter and Paul against those who say priests may not.",
+   "limit": "One chronicler's position in a disputed question; he says others advised against it and it was partly blocked."
+  }
+ ]
+}

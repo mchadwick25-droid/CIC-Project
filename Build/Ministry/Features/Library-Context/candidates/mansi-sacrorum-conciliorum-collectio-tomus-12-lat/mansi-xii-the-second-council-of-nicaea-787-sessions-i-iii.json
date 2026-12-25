@@ -65,7 +65,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The Latin dates the first three sessions by Kalends of October, indiction 11, in the eighth consular year of Constantine and Irene. A margin gives 787.",
+   "statement": "The Latin dates the first three sessions to the eighth, sixth and third days before the Kalends of October, indiction 11, in the rulers' eighth consular year. A margin gives 787.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -251,10 +251,14 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The date of Gregory II's two letters is disputed. The note reports that Pagi argues for 730 rather than 726, and Labbe holds them to be Gregory's.",
+   "statement": "The two letters of Gregory II carry editors' doubts. Their first editor found much in them incoherent; Pagi argues for 730, where the margin has 726; Labbe holds them Gregory's.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 99959,
+     "words": "In lucem edidit P. Fronto Duczus"
+    },
     {
      "line": 99963,
      "words": "Has duas Gregorii If. PP. Epiftolas fcriptas anno Ch. 730."
@@ -268,7 +272,7 @@
   {
    "id": "c14",
    "field": "perspective",
-   "statement": "The acts speak for those restoring images. A bishop's statement calls the earlier gathering against images falsely named a seventh council, and anathematises those who call images idols.",
+   "statement": "The acts speak for those restoring images. A bishop's statement says the gathering called the seventh council was a false one, and anathematises those who call sacred images idols.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -346,7 +350,7 @@
    "ref": "Session I, Basil's written statement",
    "lines": [
     104267,
-    104470
+    104585
    ],
    "anchor": {
     "line": 104400,
@@ -367,7 +371,7 @@
    "ref": "Session I, questioning of bishops",
    "lines": [
     105040,
-    105300
+    105302
    ],
    "anchor": {
     "line": 105062,
@@ -378,7 +382,7 @@
     "C6.S5",
     "C6.S8"
    ],
-   "establishes": "The bishops admit they sinned and were taught badly. Tarasius asks why one did not obey for years, and the church's duty to teach is argued.",
+   "establishes": "The bishops admit they sinned and blame ignorance and bad teachers. Tarasius asks why one long in office had not obeyed; they are told bishops should teach others, not need teaching.",
    "limit": "An examination by the winning side; the answers are those of men asking to keep their sees."
   },
   {
@@ -393,7 +397,7 @@
     "line": 109368,
     "words": "adoramus . Nam abfit a nobis , ut ipfas"
    },
-   "speaker": "Pope Hadrian I, letter read in Latin translation",
+   "speaker": "Pope Hadrian I, in his letter read to the council (the Latin column)",
    "questions": [
     "C6.S2",
     "C7.S4",
@@ -441,7 +445,7 @@
     "C6.S8"
    ],
    "establishes": "Tarasius raises a rumour that some bishops harmed the devout. The synod says a bishop who struck or tortured them is unfit; Gregory denies it, and accusers may still complain.",
-   "limit": "Shows the rule the council stated and one man's denial. The text reports a rumour; it proves no particular violence."
+   "limit": "Shows the rule the council stated and one man's denial. The text reports a rumour; it proves no particular violence. Debate over receiving him goes on after these lines."
   }
  ]
 }

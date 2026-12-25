@@ -165,13 +165,23 @@
   {
    "id": "c10",
    "field": "language",
-   "statement": "The original is Greek. Migne's Greek edition, held in a damaged scan, prints the third of these orations.",
+   "statement": "The original is Greek. Migne's Greek edition, held in a damaged scan, includes the third, fourth and fifth of these orations.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 6844,
      "words": "ΘΕΟΛΟΓΙΚΟΣ ΤΡΙΤΟΣ",
+     "file": "gregory-nazianzen_orationes-27-45-pg36-grc-lat_migne1858.txt"
+    },
+    {
+     "line": 9254,
+     "words": "ΘΕΟΛΟΓΙΚΟΣ ΤΕΤΑΡΤΟΣ",
+     "file": "gregory-nazianzen_orationes-27-45-pg36-grc-lat_migne1858.txt"
+    },
+    {
+     "line": 11732,
+     "words": "ΘΕΟΛΟΓΙΚΟΣ ΠΕΜΠΤΟΣ",
      "file": "gregory-nazianzen_orationes-27-45-pg36-grc-lat_migne1858.txt"
     }
    ]
@@ -200,7 +210,7 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "On the Spirit's procession, the editors say Gregory gives no clear information about the Son's part; for him it is enough that the Spirit proceeds and is not begotten.",
+   "statement": "On the Spirit's procession, the editors say Gregory gives no clear information and is silent about procession from the Son. For him it is enough that the Spirit proceeds and is not begotten.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [

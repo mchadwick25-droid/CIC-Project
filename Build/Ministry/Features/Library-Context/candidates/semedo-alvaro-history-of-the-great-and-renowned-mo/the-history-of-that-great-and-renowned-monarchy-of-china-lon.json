@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "semedo-alvaro-history-of-the-great-and-renowned-mo/the-history-of-that-great-and-renowned-monarchy-of-china-lon",
+ "file": "semedo-alvaro_history-of-the-great-and-renowned-monarchy-of-china_london1655.txt",
+ "title": "Semedo, The History of the Great and Renowned Monarchy of China (English, London 1655)",
+ "row_ids": [
+  "semedo-alvaro_history-of-the-great-and-renowned-monarchy-of-china_london1655--history-of-china-stele",
+  "semedo-alvaro_history-of-the-great-and-renowned-monarchy-of-china_london1655--history-of-china-church-of-the-east"
+ ],
+ "work_lines": [
+  111,
+  14842
+ ],
+ "in_brief": "A Portuguese Jesuit's account of China and of his order's mission, printed in English in 1655. It includes the ancient Christian stone found in Xensi province and a persecution he lived through. A separate history of the Tartar conquest follows it. The scan is damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names F. Alvarez Semedo, a Portuguese who had lived twenty-two years in China, and says an unnamed person of quality put it into English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "Lately written in Italian by F. A l v a r e z S e m e d o"
+    },
+    {
+     "line": 125,
+     "words": "Now put into Engli/h by a Pcrfon of quality"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The history of the Tartar conquest bound after Semedo's two parts is a separate work by Martino Martini, translated from Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14878,
+     "words": "Written originally in Latin b by MArti ft Martimus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "language",
+   "statement": "The title page says the book was lately written in Italian and is now put into English. The English preface adds that it had already appeared in many other languages besides the author's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "Lately written in Italian by"
+    },
+    {
+     "line": 184,
+     "words": "it had already bin fkthedin"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Printed in London in 1655. Semedo's second part quotes a letter dated Goa, 11 November 1638, so that part was finished no earlier.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "Primed by E.Tyler for lohn Crook"
+    },
+    {
+     "line": 14834,
+     "words": "eleventh i*/ November 1638"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Semedo writes as a Jesuit reporting and defending his order's mission. He was himself held in the Nanjing persecution, and says he lay sick there for nine months.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 286,
+     "words": "of the Religious of the Company of Jefus"
+    },
+    {
+     "line": 12565,
+     "words": "lvarus Semedo (the Authour of this Relation"
+    },
+    {
+     "line": 12973,
+     "words": "Father Semedo lay continually fick nine"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The preface calls the book a brief account to inform those who wish to know about China, with a fuller relation kept for another time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 307,
+     "words": "of thofe, who defireto be informed concerning thofe parts"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Semedo says he writes from his own eyes, over twenty-two years, against fabulous reports. He also says he was by then out of China and without its books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 333,
+     "words": "taken what I write, from the infaUiblc Teftimony of mine"
+    },
+    {
+     "line": 262,
+     "words": "all Truths,takc the liberty to wander"
+    },
+    {
+     "line": 9311,
+     "words": "prefent out ol the Country, and deprived of the ufe of their books"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The English title page offers the maps and figures to satisfy the curious and to advance the trade of Great Britain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 125,
+     "words": "Now put into Engli/h by a Pcrfon of quality"
+    },
+    {
+     "line": 127,
+     "words": "and advance the Trade oi Great B RITTA IN"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "Semedo divides his work in two: first the land, people, learning and customs, then the beginnings, progress and persecutions of Christianity there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 318,
+     "words": "vide the work into two parts"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Semedo says he was among the first of his fellows to see the ancient stone, read it often, and later learned from a Jesuit, Father Fernandes, that its unfamiliar letters were Syriac.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9699,
+     "words": "was my good fortune to be one of the fir ft"
+    },
+    {
+     "line": 9724,
+     "words": "ters vi^ere Syriack, and the very fame"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The inscription appears here as rendered from Chinese by Semedo and his fellows, then put into English; his own numbered notes follow. Marginal notes point to a somewhat different version elsewhere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10021,
+     "words": "This is the Interpretation of thatZw/?r//?i/^;;5tranflared as faithfully"
+    },
+    {
+     "line": 9742,
+     "words": "diffcringfrom ] A Piologuc made by the Prieft"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Semedo holds that the stone shows Christianity planted in China in the seventh century, and argues that this was a re-planting after earlier apostolic preaching. The second point is his inference.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10111,
+     "words": "It appeareth then evidently, by the teftimony of this venerable Anti"
+    },
+    {
+     "line": 10113,
+     "words": "not to be iraagined,that it"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "His account of other peoples is polemical: he says 'our Jews' have corrupted their Bible to obscure the Redeemer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9437,
+     "words": "haps they have not corrupted it.as our Jews have done"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "A held Spanish book under Semedo's name, Imperio de la China, was published at Madrid in 1642 by Manuel de Faria i Sousa. Its notice admits that some statements there are not Semedo's.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642.txt",
+     "line": 117,
+     "words": "por el Padre Alvaro Semmedo de la"
+    },
+    {
+     "file": "semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642.txt",
+     "line": 123,
+     "words": "Publicado por Manuel de Faria i Soufa"
+    },
+    {
+     "line": 320,
+     "words": "porque fiel Padre Alvaro Semmedo no",
+     "file": "semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan of this printing is badly damaged in places, including the figures of the year the stone was found; quotations need checking against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9638,
+     "words": "InthcYcari62^.asthcv weredigging"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "This is the London printing by E. Tyler for John Crook, 1655, with maps and figures and the Tartar history added.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 140,
+     "words": "Primed by E.Tyler for lohn Crook"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "title page, epistle to the reader, preface, and the front matter of the held 1642 Spanish book, for the language Semedo himself wrote in"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Semedo writes, and his claim to have seen",
+   "ref": "Preface",
+   "lines": [
+    249,
+    345
+   ],
+   "anchor": {
+    "line": 333,
+    "words": "taken what I write, from the infaUiblc Teftimony of mine"
+   },
+   "speaker": "Alvaro Semedo",
+   "questions": [],
+   "establishes": "Semedo presents the book as a short account by a long resident, against fabulous reports, and lays out its two parts.",
+   "limit": "The author's own recommendation of his reliability; it is not independent proof of it."
+  },
+  {
+   "id": "p2",
+   "label": "Finding and first sight of the stone",
+   "ref": "Part I, chapter 31",
+   "lines": [
+    9623,
+    9727
+   ],
+   "anchor": {
+    "line": 9699,
+    "words": "was my good fortune to be one of the fir ft"
+   },
+   "speaker": "Alvaro Semedo",
+   "questions": [
+    "C12.S8"
+   ],
+   "establishes": "Workmen found an inscribed stone with a cross near the capital of Xensi province; a governor set it up in a temple's grounds, and Semedo later saw it and read it.",
+   "limit": "The scan damages the year and the city name. The account of the finding is Semedo's report of what happened before he arrived."
+  },
+  {
+   "id": "p3",
+   "label": "The stone's picture of the teachers' way of life",
+   "ref": "Part I, chapter 31, inscription sections IV and V",
+   "lines": [
+    9778,
+    9810
+   ],
+   "anchor": {
+    "line": 9803,
+    "words": "on to thefpirit, Seaven times a day they offered facrifices"
+   },
+   "speaker": "The inscription's author, in the English rendering of Semedo's book",
+   "questions": [
+    "C7.S3",
+    "C3.S5"
+   ],
+   "establishes": "The inscription tells of the Messiah and of ministers who fasted, gave what they had to the poor, praised seven times a day for living and dead, and offered every seventh day.",
+   "limit": "An inscription in praise of the faith it describes, here translated more than once; it shows ideals, not how each member lived.",
+   "read_with": "Semedo's notes on the sections follow the inscription and give his Catholic reading of them."
+  },
+  {
+   "id": "p4",
+   "label": "Muslims and Jews in China",
+   "ref": "Part I, chapter 30",
+   "lines": [
+    9353,
+    9470
+   ],
+   "anchor": {
+    "line": 9421,
+    "words": "There are likewifc ^ga^jin china"
+   },
+   "speaker": "Alvaro Semedo",
+   "questions": [
+    "C11.S1",
+    "C11.S4"
+   ],
+   "establishes": "Semedo describes Chinese Muslims and a small, fading Jewish community with a synagogue at Cai Fum Fu, as a Jesuit who wished to see their Bible and expected them to convert easily.",
+   "limit": "An outsider's account with polemic in it; the Jesuits' visit and the Jews' remarks reach us only through him."
+  },
+  {
+   "id": "p5",
+   "label": "Prisoners in the Nanjing persecution and those who kept them alive",
+   "ref": "Part II, chapter 9",
+   "lines": [
+    12979,
+    13061
+   ],
+   "anchor": {
+    "line": 13014,
+    "words": "firft lay-man who died there in prifon for his religion"
+   },
+   "speaker": "Alvaro Semedo, himself among those arrested",
+   "questions": [
+    "C9.S1",
+    "C9.S2",
+    "C12.S6"
+   ],
+   "establishes": "Two Christians died of hardship as prisoners, one after his father refused him because of his faith. Others visited the prisons daily and helped prisoners' families; women gave from their earnings.",
+   "limit": "A missionary's commemorative account of his own converts; it is one side, and it praises them."
+  },
+  {
+   "id": "p6",
+   "label": "A scholar's written profession before baptism",
+   "ref": "Part II, chapter 6",
+   "lines": [
+    11772,
+    11858
+   ],
+   "anchor": {
+    "line": 11793,
+    "words": "Kui Ignatius hern in thefecend Moon of the year"
+   },
+   "speaker": "Kui Ignatius, as quoted by Semedo",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Kui asks baptism to cancel his sins, renounces his former sect, confesses God as maker, and promises to live by God's law.",
+   "limit": "A convert's formal declaration, given to the missionaries and read here in English; it is not a record of Chinese Christians generally."
+  },
+  {
+   "id": "p7",
+   "label": "Slow accommodation of new Christians",
+   "ref": "Part II, chapter 13",
+   "lines": [
+    14700,
+    14838
+   ],
+   "anchor": {
+    "line": 14724,
+    "words": "As for the new chrifiiam^ I doubt not at all"
+   },
+   "speaker": "Alvaro Semedo",
+   "questions": [],
+   "establishes": "Semedo argues that new Christians should not be pressed at once into every church custom, citing Paul and church writers. He ends with a patriarch's warning against bringing differing religious orders into young churches.",
+   "limit": "One Jesuit's side of a contested mission question; the opposing view is not heard here."
+  }
+ ]
+}

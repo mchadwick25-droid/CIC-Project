@@ -10,7 +10,7 @@
   33870,
   39843
  ],
- "in_brief": "Jerome's two-book attack, dated by the edition to 393, on Jovinian's teaching that virgins and married believers have equal merit, that the baptised cannot be overthrown, that fasting is no better than thankful eating, and that heaven has one reward. Friends at Rome thought it praised virginity too far at marriage's expense.",
+ "in_brief": "Jerome's two-book attack, dated by the edition to 393, on Jovinian's teaching that virgins and married believers, if otherwise alike, have equal merit, that those baptised in full faith cannot be overthrown, that fasting is no better than thankful eating, and that heaven has one reward. Friends at Rome thought it praised virginity too far at marriage's expense.",
  "claims": [
   {
    "id": "c1",
@@ -174,9 +174,9 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "Jerome wrote it in Latin: the edition's notes to this work quote his Latin wording beside the English.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "Jerome wrote it in Latin, we conclude: the edition's notes to this work quote Latin wording behind the English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 36069,
@@ -204,7 +204,7 @@
   {
    "id": "c14",
    "field": "relationship",
-   "statement": "Jerome lists four points of Jovinian: equal merit of virgins, widows and wives after baptism; the baptised cannot be overthrown by the devil; thankful eating equals abstinence; one reward for all who keep their baptism.",
+   "statement": "Jerome lists Jovinian's four points: baptised virgins, widows and wives, if otherwise alike, have equal merit; the devil cannot overthrow those baptised in full faith; thankful eating equals abstinence; all keeping baptism share one reward.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -229,7 +229,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "Jovinian's second point is worded differently in different places: the baptised cannot be \"overthrown\" (Book I), cannot be \"tempted\" (Book II), or, in the editor's summary, \"cannot sin\".",
+   "statement": "Jovinian's second point is worded differently in different places: the baptised cannot be \"overthrown\" (Book I) or \"tempted\" (Book II); in the editor's summary, one baptised with Spirit and water \"cannot sin\".",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
