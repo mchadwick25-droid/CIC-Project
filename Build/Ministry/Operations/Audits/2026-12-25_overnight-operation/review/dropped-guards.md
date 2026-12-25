@@ -1,5 +1,12 @@
 # Dropped guards: W1a and W1b drafts against the originals
 
+**Recheck at W1a `033605a3`: every point listed below is fixed, and no needed guard is now missing.** The lists are kept as the record of what was found. Two small things remain, neither a safety point:
+
+- `syr.demo.woman-authority`: after the new line "I do not make them mine", the next sentence, "We cannot give you their own words", no longer shows whose words are meant. Say "the women's own words".
+- `syr.dw.death-judgment`: the guard "a claim that every teacher among us said exactly what Aphrahat said" was swapped out for the new one. The spoken text still says it. Keep both.
+
+W1b has not pushed since `9a7e582d`.
+
 Checked at W1a `8ffe4ced` and W1b `9a7e582d`: 290 drafts with an original, and 12 new records without one. A script listed every guard, limit, use note and claim guard that was removed or changed, and every removed spoken sentence about judging, harm, death, violence or the Jews. I then judged each one. Most changes are sound: the old guard rested on a claim the new evidence disproves, and a fitting guard replaces it.
 
 ## Restore: the guard is gone and is still needed
