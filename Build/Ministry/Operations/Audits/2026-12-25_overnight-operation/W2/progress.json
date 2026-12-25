@@ -1,0 +1,25 @@
+{
+ "workstream": "W2",
+ "updated_utc": "2026-12-25T06:00:07Z",
+ "done": [
+  "October baseline and record/text diff read",
+  "86 passages read in context and proposed (11 constructed worlds)"
+ ],
+ "in_progress": [
+  "unconstructed worlds",
+  "coverage inventory"
+ ],
+ "remaining": [
+  "research entries",
+  "acquisition priorities",
+  "SUMMARY.md",
+  "second check of proposals"
+ ],
+ "blockers": [],
+ "counts": {
+  "source_verified": 86
+ },
+ "paths": [
+  "proposed-associations.jsonl"
+ ]
+}
