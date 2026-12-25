@@ -10,7 +10,7 @@
   2270,
   6797
  ],
- "in_brief": "A dialogue in six books in which John Chrysostom explains to his friend Basil why he avoided being ordained and tricked Basil into it. It describes the weight of the priestly office: sacraments, discipline, elections, widows and virgins, preaching and temptation. Its date is uncertain.",
+ "in_brief": "A dialogue in six books in which John Chrysostom explains to his friend Basil why he hid from ordination and let Basil be taken. It then sets out the duties and dangers of the ministry. Later editors criticised its defence of deceit, and its date is uncertain.",
  "claims": [
   {
    "id": "c1",
@@ -72,7 +72,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Its date is unsettled. A Prolegomena editor puts it probably before John's ordination (375-381) or during his time as deacon (381-386). Socrates says he produced it as deacon.",
+   "statement": "Its date is unsettled. The Prolegomena editor puts it probably before John's ordination (375-381) or during his time as deacon (381-386). Socrates and the 1921 translator of Palladius put it in his diaconate.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -84,6 +84,11 @@
      "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
      "line": 17214,
      "words": "conferred on him the rank of deacon"
+    },
+    {
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt",
+     "line": 3433,
+     "words": "On the Priesthood and On Virginity during his diaconate"
     }
    ]
   },
@@ -109,13 +114,17 @@
   {
    "id": "c6",
    "field": "audience",
-   "statement": "In form it is a private defence made to Basil, who asks what to say to the people blaming them both.",
+   "statement": "In form it is a private defence made to Basil, who asks how to answer their critics. Chrysostom adds that it should also help people carry out the office well.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 2756,
      "words": "Tell me, then, whether there is any fair excuse"
+    },
+    {
+     "line": 4451,
+     "words": "they will also prove of no small help"
     }
    ]
   },
@@ -139,7 +148,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "The translator notes that Chrysostom speaks of the priesthood generally, so it is often hard to tell whether a passage means bishop or presbyter.",
+   "statement": "The translator notes that Chrysostom speaks of the priesthood generally, so it is not always easy to tell which of the two highest orders of ministry a passage means.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -214,6 +223,46 @@
     {
      "line": 2284,
      "words": "rev. w. r. w. stephens"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Who Basil was is disputed. Socrates makes him the Basil who became bishop of Caesarea in Cappadocia; the translator calls that a confusion, since that Basil was fifteen years older.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 17191,
+     "words": "Now John was then living on the"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 17204,
+     "words": "but afterwards ordained"
+    },
+    {
+     "line": 2482,
+     "words": "friend Basil has been confused by some"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Manuscripts differ on the office the friends were offered. The translator says most read the episcopate, but four read the priesthood, which the editor Bengel preferred.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2642,
+     "words": "is the reading of most"
+    },
+    {
+     "line": 2643,
+     "words": "which Bengel adopts"
     }
    ]
   }
@@ -322,8 +371,8 @@
    "questions": [
     "C10.S4"
    ],
-   "establishes": "The church kept a roll of widows it supported; the bishop answered for them, for strangers and the sick, and for consecrated virgins.",
-   "limit": "A supervisor's view, severe on some widows and virgins. It shows what he thought a bishop owed them, not how they saw their lives."
+   "establishes": "The church kept a roll of widows it supported. Overseers of widows, strangers and the sick need patience and skill with money, he says; answering for virgins falls to the bishop.",
+   "limit": "A supervisor's view, severe on some widows and virgins. It shows what he thought their overseers owed them, not how they saw their lives."
   },
   {
    "id": "p6",

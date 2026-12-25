@@ -1,0 +1,520 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-epistulae-124-184a-lat-goldbacher-csel44/augustine-s-epistulae-124-184a-goldbacher-s-critical-edition",
+ "file": "augustine_epistulae-124-184a-lat_goldbacher-csel44.txt",
+ "title": "Augustine's Letters 124 to 184A (Goldbacher's Latin edition)",
+ "row_ids": [
+  "augustine_epistulae-124-184a-lat_goldbacher-csel44--augustine-s-epistulae-124-184a-goldbacher-s-critical-edition"
+ ],
+ "work_lines": [
+  85,
+  40165
+ ],
+ "in_brief": "Latin letters numbered 124 to 184A, from Augustine and others, some as long as books. Recipients include officials, a widow and fellow bishops. Causes range from a Hippo uproar to the Donatist dispute. Letter 185 is not in this file.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a run of letters numbered 124 to 184A. Some are long enough to be headed as books or treatises.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "EP. CXXIV— CLXXXIV A."
+    },
+    {
+     "line": 8438,
+     "words": "LIBER DE GRATIA NOYI TESTAMENTI AD HONORATUM"
+    },
+    {
+     "line": 29538,
+     "words": "DE ORIGINE ANIMAE HOMINIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Augustine is not the only writer here. Volusianus, Marcellinus, Macedonius, Hilarius, Evodius, Jerome and Innocent of Rome have letters in this run.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4846,
+     "words": "AUGUSTINO EPISCOPO VOLUSIANUS"
+    },
+    {
+     "line": 5057,
+     "words": "PATRI AUGUSTINO MARCELLINUS"
+    },
+    {
+     "line": 21343,
+     "words": "AUGUSTINO MACEDONIUS"
+    },
+    {
+     "line": 24322,
+     "words": "COLENDO AUGUSTINO EPISCOPO HILARIUS"
+    },
+    {
+     "line": 26500,
+     "words": "EVODIUS ET FRATRES QUI MECUM SUNT"
+    },
+    {
+     "line": 29320,
+     "words": "MARCELLINO ET ANAPSYCHIAE"
+    },
+    {
+     "line": 38063,
+     "words": "INNOCENTIUS AURELIO ET OMNIBUS SANCTIS EPISCOPIS"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Some letters are sent by many. Letter 128 comes from Aurelius, Silvanus and all the Catholic bishops; others come to Innocent from councils at Carthage and Milevis.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1612,
+     "words": "MARCELLINO AURELIUS, SILVANUS ET"
+    },
+    {
+     "line": 35390,
+     "words": "QUI IN CONCILIO ECCLESIAE"
+    },
+    {
+     "line": 36028,
+     "words": "EX CONCILIO MILEVITANO IN DOMINO SALUTEM"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Recipients include Proba, a widow who had asked Augustine to write about prayer, the married couple Armentarius and Paulina, the official Marcellinus and fellow bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2114,
+     "words": "RELIGIOSAE FAMULAE DEI PROBAE"
+    },
+    {
+     "line": 2117,
+     "words": "Et petisse te et promisisse me recolens, ut de orando deo"
+    },
+    {
+     "line": 2123,
+     "words": "quod enim maius oportuit esse negotium uidui"
+    },
+    {
+     "line": 1018,
+     "words": "FILIIS ARMENTARIO ET PAULINAE"
+    },
+    {
+     "line": 4376,
+     "words": "MARCELLINO AUGUSTINUS EPISCOPUS"
+    },
+    {
+     "line": 26981,
+     "words": "ET CONSACERDOTI MEO EVODIO"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Each letter has its own cause, such as an uproar over ordaining Pinianus, a coming conference with the Donatists, or questions about teachings heard at Syracuse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 455,
+     "words": "sancto fratri nostro filio tuo Piniano"
+    },
+    {
+     "line": 1617,
+     "words": "tempore ipsius conlationis"
+    },
+    {
+     "line": 24332,
+     "words": "quidam Christiani apud Syracusas exponunt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The older English translation held here dates Letter 124 to 411, and Letters 130, 133 and 138 to 412.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 44181,
+     "words": "Letter CXXIV. ( a.d. 411.)"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 44894,
+     "words": "Letter CXXX. ( a.d. 412.)"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 45895,
+     "words": "Letter CXXXIII. ( a.d. 412.)"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 46960,
+     "words": "Letter CXXXVIII. ( a.d. 412.)"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The same translation dates Letter 151 to 413 or 414, Letters 159 and 166 to 415, and Letter 180 to 416.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 49137,
+     "words": "Letter CLI. ( a.d. 413 OR"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 49942,
+     "words": "Letter CLIX. ( a.d. 415.)"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 50880,
+     "words": "Letter CLXVI. ( a.d. 415.)"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 53163,
+     "words": "Letter CLXXX. ( a.d. 416.)"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "In Letter 173 Augustine, as bishop of the Catholic church, writes to Donatus, a Donatist presbyter who resents being forced toward what Augustine calls salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34648,
+     "words": "DONATO PRESBYTERO PARTIS DONATI"
+    },
+    {
+     "line": 34655,
+     "words": "displicet tibi, quia traheris ad salutem"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The letters are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "DOMINIS IN DOMINO INSIGNIBUS ET SANCTITATE CARISSIMIS"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Alois Goldbacher's critical Latin edition, CSEL volume 44 (1904), with manuscript variants at the foot of the pages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Epistulae, Pars III (Ep. CXXIV-CLXXXIV A) (CSEL 44)"
+    },
+    {
+     "line": 30,
+     "words": "EX RECENSIONE AL. GOLDBACHER."
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1904"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The edition's note says Letter 184A was first published from a manuscript called Gottuicensis, by Abbot Gottfried Bessel at Vienna in 1732 and 1733.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39951,
+     "words": "Haec epistula ex codice Gottuicensi primum edita est"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Letter 185, on the correction of the Donatists, is not in this file; it opens the next part of Goldbacher's edition.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "This file does NOT include Letter 185"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The English translator says Marcellinus, who receives Letter 133, later fell victim to the Donatists' revenge, and that Letter 151 records how he died.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 45906,
+     "words": "fell at length a victim to their revenge"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 45911,
+     "words": "worth given in Letter CLI."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The Latin is a machine-read scan. Some words and headings are misspelled, and page headers, line numbers and manuscript notes break into the letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the file's own OCR carries the usual scan-level noise"
+    },
+    {
+     "line": 4314,
+     "words": "YOLUSIANO AUGUSTINUS EPISCOPUS"
+    },
+    {
+     "line": 8438,
+     "words": "DE GRATIA NOYI TESTAMENTI"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The edition says the Maurists, earlier editors, brought some letters in from other works: 128 and 129 from the Carthage conference records, 146 and 168 from Augustine's book on the proceedings about Pelagius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1635,
+     "words": "Ep. CXXVIII et CXXIX in actis collationis Carthaginensis"
+    },
+    {
+     "line": 14855,
+     "words": "Haec epistula ex Aug. libro de gestis Pelagii"
+    },
+    {
+     "line": 33051,
+     "words": "Haec epistula ex Aug. libro de gestis Pelagii"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Letter 171A is only a fragment. The edition says it survives in Primasius's commentary on the Apocalypse, and that the Maurists took it from there and set it among the letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34249,
+     "words": "Fragmentum epistulae Augustini ad Maximum scriptae in Primasii"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "the Latin letter headings and the closing lines of Letter 184A; the English translation's date lines were checked only for the letters named"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A crowd presses for Pinianus to be ordained",
+   "ref": "Letter 126, to Albina",
+   "lines": [
+    427,
+    1014
+   ],
+   "anchor": {
+    "line": 690,
+    "words": "pecuniae? primo quia ad plebem, quae clamabat"
+   },
+   "speaker": "Augustine, bishop of Hippo",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A Hippo congregation loudly pressed for Pinianus to be ordained presbyter. He offered and swore an oath about staying there, and Augustine answers the charge that greed for money drove the people and clergy.",
+   "limit": "Augustine's own defence of his church and himself, written to Albina; other people's views appear only as he reports them."
+  },
+  {
+   "id": "p2",
+   "label": "Catholic bishops offer to share or give up their sees",
+   "ref": "Letter 128",
+   "lines": [
+    1609,
+    1827
+   ],
+   "anchor": {
+    "line": 1716,
+    "words": "Poterit quippe unusquisque nostrum honoris sibi socio"
+   },
+   "speaker": "Aurelius, Silvanus and all the Catholic bishops",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The bishops will claim no office if the Donatists prove their case. If Catholics prove theirs, Donatist bishops may share sees; where people reject two bishops, both step down for one new one.",
+   "limit": "An official offer from one party to the presiding official, before the hearing; it does not show what happened next."
+  },
+  {
+   "id": "p3",
+   "label": "What to pray for, and long or short prayer",
+   "ref": "Letter 130, to Proba, secs. 9-24",
+   "lines": [
+    2703,
+    3700
+   ],
+   "anchor": {
+    "line": 2708,
+    "words": "quod sic itaque dici breuiter potest: Ora beatam uitam"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Augustine tells Proba to pray for the happy life, explains why prayer need not be wordy yet may be long, and says other words are free if they ask what the Lord's Prayer contains.",
+   "limit": "One bishop's counsel to one widow who asked him; it is teaching, not a record of how people actually prayed."
+  },
+  {
+   "id": "p4",
+   "label": "Asking a judge not to repay violence in kind",
+   "ref": "Letter 133, to Marcellinus",
+   "lines": [
+    4373,
+    4595
+   ],
+   "anchor": {
+    "line": 4434,
+    "words": "nolumus tamen passiones seruorum dei quasi uice"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C9.S4",
+    "C9.S5"
+   ],
+   "establishes": "After confessions of a killing and maiming of clergy, Augustine asks that the Donatist offenders not be executed or mutilated, but restrained or put to useful work.",
+   "limit": "One bishop's plea about particular prisoners, written before he knew their punishment. He accepts legal coercion, and approves that the confessions were drawn out by beating with rods rather than by harsher torture."
+  },
+  {
+   "id": "p5",
+   "label": "Turning the other cheek, the state and soldiers",
+   "ref": "Letter 138, to Marcellinus, secs. 10-15",
+   "lines": [
+    7299,
+    7711
+   ],
+   "anchor": {
+    "line": 7668,
+    "words": "Nam si Christiana disciplina omnia bella culparet"
+   },
+   "speaker": "Augustine, answering objections Marcellinus passed on",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Augustine reads non-retaliation as an inner readiness, allows firm correction and war waged with good will, and argues the Gospel did not tell soldiers to leave service.",
+   "limit": "Augustine's argument to an official against stated objections; it is not a ruling of the church or a report of soldiers' practice."
+  },
+  {
+   "id": "p6",
+   "label": "Can the rich enter the kingdom?",
+   "ref": "Letter 157, to Hilarius, secs. 23-39",
+   "lines": [
+    25636,
+    26408
+   ],
+   "anchor": {
+    "line": 25637,
+    "words": "inquirendum, hoc enim posuisti illos dicere, diuitem manentem"
+   },
+   "speaker": "Augustine, answering a view Hilarius reported from Syracuse",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Augustine rejects the claim that the rich cannot be saved without selling all, yet says he embraced that counsel himself and urges others to it.",
+   "limit": "Augustine's side of an argument. The strict view appears as Hilarius reported it and as Augustine states it, not in a text by those who held it."
+  },
+  {
+   "id": "p7",
+   "label": "A doctor's dream about life after death",
+   "ref": "Letter 159, to Evodius",
+   "lines": [
+    26978,
+    27295
+   ],
+   "anchor": {
+    "line": 27144,
+    "words": "noster Gennadius, notissimus fere omnibus"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S7"
+   ],
+   "establishes": "Augustine retells what the physician Gennadius told him: a youth in dreams showed that one sees without bodily eyes, so life continues after death.",
+   "limit": "A second-hand dream story; Augustine says anyone is free to believe it or not, and that he cannot explain how such sights happen."
+  },
+  {
+   "id": "p8",
+   "label": "Infants, inherited guilt and where souls come from",
+   "ref": "Letter 166, to Jerome, secs. 6-10",
+   "lines": [
+    30046,
+    30412
+   ],
+   "anchor": {
+    "line": 30048,
+    "words": "ubi contraxerit anima reatum, quo trahitur in condemnationem"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S2",
+    "C3.S7"
+   ],
+   "establishes": "Augustine holds that infants who die unbaptised are condemned, and asks Jerome how this is just if God creates each soul new at birth.",
+   "limit": "Augustine's question, open on the soul's origin though firm on baptism. He credits Jerome with the view that souls are made new, and quotes him on infants' guilt; Jerome is heard only through Augustine."
+  }
+ ]
+}

@@ -10,7 +10,7 @@
   90,
   90137
  ],
- "in_brief": "Augustine's Latin letters, with many written to him, in the Benedictine editors' dated order, reprinted by Migne in 1861. Its numbers are the usual way to cite them. An appendix holds letters wrongly given his name. The held text is uncorrected scan.",
+ "in_brief": "Augustine's Latin letters, with many written to him, in the order of date worked out by his Benedictine editors and reprinted by Migne in 1861. An older English editor says writers cite the letters by this order. An appendix holds letters wrongly given his name. The held text is uncorrected scan.",
  "claims": [
   {
    "id": "c1",
@@ -121,13 +121,17 @@
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "The Maurists say they removed countless errors using manuscripts, but some letters rested on a single manuscript of poor quality.",
+   "statement": "The Maurists say some letters rested on a single, poorly corrected manuscript. Manuscripts differed greatly in their order, and few held even half the letters.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 352,
      "words": "unico duntaxat codice MS. coque non satis emendato continerentur"
+    },
+    {
+     "line": 363,
+     "words": "media saltem cx parte S. Doctoris contineant Epistolas"
     }
    ]
   },
@@ -148,7 +152,7 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "The held Latin volumes of Goldbacher's later edition use the same letter numbers for Letters 93 and 130.",
+   "statement": "In the held Latin volumes of Goldbacher's later edition, Letters 93, 130, 189 and 228 carry the same numbers as here.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -161,19 +165,33 @@
      "file": "augustine_epistulae-124-184a-lat_goldbacher-csel44.txt",
      "line": 2177,
      "words": "epistularum CXXX."
+    },
+    {
+     "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+     "line": 4796,
+     "words": "Iam rescripseram caritati tuae"
+    },
+    {
+     "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+     "line": 18026,
+     "words": "Caritati tuae misso"
     }
    ]
   },
   {
    "id": "c10",
    "field": "uncertainty",
-   "statement": "The dates are the editors' reconstruction. They say scholars disputed some letters' dates, and the NPNF editor leaves their accuracy open.",
+   "statement": "The order of dates is the editors' reconstruction. They say it sometimes rests on conjecture and expect it holds mistakes; the NPNF editor leaves its accuracy open.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 241,
-     "words": "cum dc nonnullarum xlalc disputent eruditi"
+     "line": 3274,
+     "words": "sed tamen aliquando ex conjecturis"
+    },
+    {
+     "line": 3278,
+     "words": "in errata non pauca"
     },
     {
      "file": "npnf101_augustine-confessions-letters.xml",
@@ -191,7 +209,7 @@
    "anchors": [
     {
      "line": 23431,
-     "words": "quos per ordinatas a"
+     "words": "quos per ordinatas a Deo potestates cohiberi atque corrigi"
     }
    ]
   },
@@ -211,8 +229,8 @@
      "words": "Boni facio in militia merenti"
     },
     {
-     "line": 70339,
-     "words": "sed sint vobis omnia communia"
+     "line": 70275,
+     "words": "ut non solum carnales nuptias contemneretis"
     },
     {
      "line": 20184,
@@ -270,6 +288,23 @@
      "words": "Migne's two-column page can interleave columns and notes"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Not every numbered item is a letter. The editors kept some treatises that earlier editions had placed among the letters, and the public record in which Augustine names his successor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 276,
+     "words": "qui hactenus in Epistolarum ordinem relati sunt"
+    },
+    {
+     "line": 278,
+     "words": "sibi successorem designat Augustinus"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -319,7 +354,7 @@
     "C5.S1d"
    ],
    "establishes": "He credits only canonical writers with freedom from error; an apparent fault means a bad copy, a bad translator or his own misunderstanding. Other authors must persuade him.",
-   "limit": "Part of a dispute with Jerome over Paul's rebuke of Peter. It states Augustine's principle; Jerome's side is not in these lines."
+   "limit": "Part of a dispute with Jerome over Paul's rebuke of Peter. It states Augustine's principle; Jerome's view appears here only as Augustine reports and answers it."
   },
   {
    "id": "p3",
@@ -359,7 +394,7 @@
     "C14.S2"
    ],
    "establishes": "Asking does not inform God but trains desire. Fixed hours revive it, the Lord's Prayer covers every right request, and a refused petition may still be mercy.",
-   "limit": "Counsel to one wealthy widow and her household. The remark about brief prayers of brothers in Egypt is reported hearsay."
+   "limit": "One bishop's counsel to one wealthy widow. The remark about the brief prayers of brothers in Egypt is reported hearsay."
   },
   {
    "id": "p5",
@@ -398,7 +433,7 @@
     "C10.S3",
     "C8.S6"
    ],
-   "establishes": "After rebuking their revolt against their superior, he orders shared property, set prayer, fasting, plain dress, mutual correction, and love that is spiritual, not carnal, between sisters.",
+   "establishes": "After rebuking their revolt against their superior, he orders shared property, set prayer, fasting, plain dress and mutual correction. Love between sisters must be spiritual, not carnal; he condemns shameful play between women.",
    "limit": "A man's rebuke and rules for one house, not the women's own voices. The rules show what was required, not what was done."
   },
   {
@@ -435,7 +470,6 @@
    },
    "speaker": "Augustine writing to bishop Honoratus",
    "questions": [
-    "C6.S8",
     "C7.S5",
     "C4.S5"
    ],

@@ -1,0 +1,498 @@
+{
+ "schema_version": 1,
+ "work_key": "auxentius-durostorum-epistula-de-fide-vita-obitu-w/scolia-arriana-palladius-of-ratiaria-and-secundianus-at-aqui",
+ "file": "auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt",
+ "title": "Marginal treatise against Ambrose on the council of Aquileia (Maximinus, with Palladius and Secundianus)",
+ "row_ids": [
+  "auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899--scolia-arriana-palladius"
+ ],
+ "work_lines": [
+  14667,
+  16237
+ ],
+ "in_brief": "A Latin reply to Ambrose, written in a manuscript's margins, defending the bishops Palladius and Secundianus, condemned at Aquileia. The editor gives it to Maximinus. It mixes the council record, quoted writings and partisan retelling, and survives damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor Kauffmann gives the whole marginal treatise, both halves, to Maximinus, who argues for the deposed bishops Palladius and Secundianus. The headings naming him bishop he treats as a later addition.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2419,
+     "words": "Dass von ihm auch P 336"
+    },
+    {
+     "line": 3266,
+     "words": "Wenn er nun aber in der"
+    },
+    {
+     "line": 14709,
+     "words": "Maximinus [episcopus ad haec disserens] dicit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Kauffmann reports that Bessell gave Maximinus only the first half and took Palladius to be the author of the second. Kauffmann rejects this.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2418,
+     "words": "verfiel schliesslich darauf, Palladius"
+    },
+    {
+     "line": 2421,
+     "words": "seitdem wir das ganze werk übersehen"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Kauffmann identifies this Maximinus with the Arian bishop Maximinus who debated Augustine in 427-428, though he finds the writer here young and not yet a bishop.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3272,
+     "words": "identität der beiden Maximine"
+    },
+    {
+     "line": 3265,
+     "words": "kann bei abfassung seiner dissertatio noch nicht bischof"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Kauffmann places the composition in the second half of 383. He rejects Bessell's date after 438 for the first half, and the usual view that Maximinus wrote fifty years after Auxentius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2368,
+     "words": "Ich setze sie in das zweite semester"
+    },
+    {
+     "line": 2369,
+     "words": "meinung, Maximinus habe 50 jähre"
+    },
+    {
+     "line": 2429,
+     "words": "erst nach dem jähr 438 verfasst sei"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A polemical commentary: it copies passages from the opponents' record of the council of Aquileia and from Ambrose, and sets replies beside them, with speakers marked by name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14709,
+     "words": "Maximinus [episcopus ad haec disserens] dicit"
+    },
+    {
+     "line": 14773,
+     "words": "Et adieeit Ambrosius"
+    },
+    {
+     "line": 15509,
+     "words": "nunc quoniam hereticus dicit esse"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "It answers the outcome of Aquileia: it complains that Ambrose and his colleagues barred its bishops from office by imperial authority, put others in their place and asked for their churches to be taken.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15399,
+     "words": "imperatorem personant"
+    },
+    {
+     "line": 15400,
+     "words": "sacerdotium eis imperiali auctoritate interdixerunt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The writer speaks to Ambrose directly, in the second person, as the man he accuses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15993,
+     "words": "cum nee tu Ambrosi iudex esses"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Hostile to Ambrose: it charges his side with teaching three almighty, equal gods, and holds the Father principally almighty and the Son almighty as begotten by him. Kauffmann ties the writer to Rimini's creed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16067,
+     "words": "uos tres omnipotentes deos credendos"
+    },
+    {
+     "line": 16089,
+     "words": "etenim pater quidem principaliter omni-"
+    },
+    {
+     "line": 3222,
+     "words": "bezeichnen mit der formel von Rimini"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The treatise is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14686,
+     "words": "Dissertatio."
+    },
+    {
+     "line": 16216,
+     "words": "aput senatum ipsius urbis fidem"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Kauffmann lists its sources: the Aquileia record, Palladius's writing against Ambrose's On the Faith, Auxentius's letter on Ulfila, a letter under Arius's name, Cyprian, and reports from the bishops.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2230,
+     "words": "Maximinus hat für den ersten teil"
+    },
+    {
+     "line": 2273,
+     "words": "die epistula Auxenti Dorastorenm"
+    },
+    {
+     "line": 2292,
+     "words": "Von Demophilus geht Maximinus über zu Palladius"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Kauffmann says the marginal text of Paris manuscript Latin 8907 is a copy, not Maximinus's own hand. A gap divides its two halves, a binder trimmed the margins, and the writing is badly worn.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 699,
+     "words": "sind von einer und derselben band auf den rings um"
+    },
+    {
+     "line": 906,
+     "words": "bisherige annähme, wir hätten es bei unserer randschrifl"
+    },
+    {
+     "line": 2388,
+     "words": "Die dissertatio Maximini zerfallt durch eine von dem Schreiber"
+    },
+    {
+     "line": 788,
+     "words": "So vortrefflich die uncialschrift"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Kauffmann's 1899 reconstructed text marks his own additions and suspected glosses with brackets and prints doubtful readings in italics. This plain-text scan loses the italics and has many misreadings.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 374,
+     "words": "In einem dritten teil gebe ich den versuch einer textherstellung"
+    },
+    {
+     "line": 375,
+     "words": "oder von mir conjicirt, ist cursiv gesetzt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Palladius and Secundianus are heard here at second hand: through the Aquileia record, a quoted writing of Palladius, or Maximinus's retelling of what was said.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14724,
+     "words": "Hoc utique et responsa continent sancti Palladi"
+    },
+    {
+     "line": 2297,
+     "words": "Auf mündlicher berichterstattung"
+    },
+    {
+     "line": 15861,
+     "words": "ut tibi constanter a Secundiano diceretur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The account of Aquileia is partisan. It accuses the other side's record of leaving out what Palladius said; Kauffmann likewise holds Ambrose's official report incomplete.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 14908,
+     "words": "quia quod dictum est non scribitur"
+    },
+    {
+     "line": 1999,
+     "words": "Aber auch bezüglich der"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The note quoting two imperial laws is, Kauffmann says, a confused later reader's addition. He dates the laws 388 and 386, and says the second in fact protected Arian meetings.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17537,
+     "words": "Der glossator, dem wir diese an den schluss"
+    },
+    {
+     "line": 17554,
+     "words": "xvi, 4, 2 a. 388"
+    },
+    {
+     "line": 17558,
+     "words": "xvi, 4, 1 a. 386"
+    },
+    {
+     "line": 17562,
+     "words": "Denn das gesetz ist erlassen, nicht um"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Kauffmann assigns the marginal copy to sixth-century Italy, against older scholars who thought it written in the 380s. The main text it surrounds is in large fifth-century letters.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 692,
+     "words": "Der text ist in prachtvoller unciale des 5. jh."
+    },
+    {
+     "line": 742,
+     "words": "zwischen den jähren 381"
+    },
+    {
+     "line": 752,
+     "words": "und fiir das 6. Jahrhundert hat sich"
+    },
+    {
+     "line": 947,
+     "words": "Zweifellos ist also die randschrift von P in Italien"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Kauffmann's sections on the manuscript and on the treatise, lines 484-1045 and 2076-2465, for where Maximinus composed; only the copy's origin and the author's Illyrian home are discussed"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The council record opens: emperor's order and the absent Easterners",
+   "ref": "§§1-11 (p. 67-68)",
+   "lines": [
+    14688,
+    14771
+   ],
+   "anchor": {
+    "line": 14724,
+    "words": "Hoc utique et responsa continent sancti Palladi"
+   },
+   "speaker": "Ambrose, Palladius and Maximinus in turn, with an imperial order read out",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "Palladius objects that without the Eastern bishops it is no general council. Ambrose cites the emperor and a custom of separate Eastern and Western councils. Palladius and Maximinus blame Ambrose's petition.",
+   "limit": "Speeches come from the opponents' record, interrupted by Maximinus's hostile comments. The first lines are badly damaged."
+  },
+  {
+   "id": "p2",
+   "label": "Palladius is pressed to condemn Arius",
+   "ref": "§§25-34 (p. 71-72)",
+   "lines": [
+    14950,
+    15047
+   ],
+   "anchor": {
+    "line": 14986,
+    "words": "Palladius dixit: Arrium nee uidi nee scio"
+   },
+   "speaker": "Ambrose, Palladius and other bishops at Aquileia, from the record",
+   "questions": [
+    "C2.S5",
+    "C6.S5"
+   ],
+   "establishes": "Ambrose's side demands that Palladius condemn Arius's statements about the Son; Palladius says he never saw Arius and will not answer without a full council.",
+   "limit": "This is the opponents' record as Maximinus copies it, not an independent transcript. It shows one hearing."
+  },
+  {
+   "id": "p3",
+   "label": "Maximinus retells the hearing: Arius's letter and lay hearers",
+   "ref": "§§88-93 (p. 80-82)",
+   "lines": [
+    15602,
+    15686
+   ],
+   "anchor": {
+    "line": 15663,
+    "words": "congrua responderet dicens: si laicomw testimonio"
+   },
+   "speaker": "Maximinus, addressing Ambrose, reporting Palladius",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "By this account Palladius came to debate living opponents at a council, not a dead man's letter, and answered a refusal to let laymen judge bishops.",
+   "limit": "A partisan retelling addressed to Ambrose; the lines on laymen are broken and only partly readable."
+  },
+  {
+   "id": "p4",
+   "label": "Deposition, appeal to Theodosius and the ban on debate",
+   "ref": "§§70-73 and the note below them (p. 77)",
+   "lines": [
+    15380,
+    15427
+   ],
+   "anchor": {
+    "line": 15396,
+    "words": "Haec fuit ratio, ut et ibi recogitarent"
+   },
+   "speaker": "Maximinus; the note is a later reader's",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Maximinus says the Aquileia bishops barred his side from office by imperial authority and asked for their churches to be taken, and that Theodosius then issued a law matching Gratian's orders.",
+   "limit": "One side's account, damaged in places. The two laws in the note were added later, and Kauffmann judges them wrongly applied here."
+  },
+  {
+   "id": "p5",
+   "label": "Who is the true church and who holds the keys",
+   "ref": "§§74-78 (p. 78)",
+   "lines": [
+    15437,
+    15480
+   ],
+   "anchor": {
+    "line": 15474,
+    "words": "constat utique hos habere claues regni caelorum"
+   },
+   "speaker": "Maximinus",
+   "questions": [
+    "C6.S2",
+    "C6.S4",
+    "C9.S5"
+   ],
+   "establishes": "Maximinus says those who seized churches from Christians are to be judged outsiders without true baptism, and that the keys belong to those who confess Peter's faith.",
+   "limit": "A polemical claim by the losing side about the winners, not an agreed rule about the church."
+  },
+  {
+   "id": "p6",
+   "label": "Is the Son equal? 'The Father is greater'",
+   "ref": "§§104-108 (p. 83-84)",
+   "lines": [
+    15803,
+    15856
+   ],
+   "anchor": {
+    "line": 15849,
+    "words": "Rursus si aequalis patri filius"
+   },
+   "speaker": "Maximinus, recalling questions and answers between Ambrose and Palladius",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "To questions whether the Son is wise, invisible, immortal or equal God, Palladius's side answers from scripture, including the Son's words that the Father who sent him is greater.",
+   "limit": "Retold by one side, with Ambrose's replies given only in brief. The page is damaged in places."
+  },
+  {
+   "id": "p7",
+   "label": "Against Damasus: Peter's seat belongs to all bishops",
+   "ref": "§§122-124 (p. 86-87)",
+   "lines": [
+    15993,
+    16026
+   ],
+   "anchor": {
+    "line": 16004,
+    "words": "Petri sedem omnibus episcopis"
+   },
+   "speaker": "Maximinus",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Maximinus calls it arrogance for Damasus of Rome to excuse himself and others by letter. He grants Peter a primacy among the apostles, but argues Peter's see is equal and common to all bishops.",
+   "limit": "One Homoian writer's argument in a quarrel with Rome and Milan."
+  },
+  {
+   "id": "p8",
+   "label": "Challenge to debate before the Roman senate",
+   "ref": "§§139-140 (p. 90)",
+   "lines": [
+    16212,
+    16237
+   ],
+   "anchor": {
+    "line": 16216,
+    "words": "aput senatum ipsius urbis fidem"
+   },
+   "speaker": "Maximinus",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Maximinus proposes thirty or forty days of written defence before the Roman senate, open to pagans and Jews, to be sent to all churches by imperial order.",
+   "limit": "A proposal at the end of the treatise; these lines do not show that any such hearing happened."
+  }
+ ]
+}

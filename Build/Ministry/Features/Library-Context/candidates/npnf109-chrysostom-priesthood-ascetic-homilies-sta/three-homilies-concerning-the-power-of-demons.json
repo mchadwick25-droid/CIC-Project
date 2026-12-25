@@ -83,7 +83,7 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "The hearers are a large gathered congregation that applauds and shouts; he asks the weaker among them to leave quietly when they have taken in enough.",
+   "statement": "In the first homily he recalls his hearers' applause and shouts the previous Lord's Day, and invites weaker ones in the large congregation to leave when they have taken in enough.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -245,6 +245,44 @@
      "words": "He published some of his sermons himself, but most"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The second homily says he began on the devil two days before, using the swine and Job, and spoke of it again that morning to the initiated.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13482,
+     "words": "discourse concerning the Devil, which we started two days ago"
+    },
+    {
+     "line": 13483,
+     "words": "which we also addressed to the initiated, this morning when we"
+    },
+    {
+     "line": 13491,
+     "words": "we brought forward the swine, against"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The third homily's heading says the devil cannot harm the wary. The first homily calls God's providence clearer than the sun.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13827,
+     "words": "neither wicked men, nor the devil himself, are able to do"
+    },
+    {
+     "line": 13195,
+     "words": "Not so manifest is the Sun, as the providence"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -267,7 +305,7 @@
     "C2.S7"
    ],
    "establishes": "He separates sin, which God does not make, from famine, disease and death, which he says God sends as correction, like a physician.",
-   "limit": "A preacher's defence of providence. Its account of disasters as God's medicine is his argument, stated without qualification for particular sufferers."
+   "limit": "A preacher's defence of providence. That disasters are God's medicine is his argument, resting on his reading of Amos, Isaiah and Matthew."
   },
   {
    "id": "p2",
@@ -347,7 +385,7 @@
     "C10.S2"
    ],
    "establishes": "He lists five ways: condemning one's sins, forgiving others, prayer, almsgiving and humility, and says poverty bars nobody from them.",
-   "limit": "A sermon's practical list, not a church discipline or rite of penance."
+   "limit": "A sermon's practical list for daily life. It shows what he urged on hearers, not how the church dealt with penitents."
   },
   {
    "id": "p6",
@@ -406,7 +444,7 @@
     "C14.S2"
    ],
    "establishes": "He goes through Job's poverty, disease, bereavement and mockery and tells hearers to take comfort from him and give thanks in every loss.",
-   "limit": "Exhortation to endurance. It asks thankfulness of sufferers and also lets Job's complaints stand."
+   "limit": "Exhortation to endurance. He quotes Job's complaints, but tells hearers they have less excuse than Job, since the coming of Christ made the struggle easier."
   }
  ]
 }

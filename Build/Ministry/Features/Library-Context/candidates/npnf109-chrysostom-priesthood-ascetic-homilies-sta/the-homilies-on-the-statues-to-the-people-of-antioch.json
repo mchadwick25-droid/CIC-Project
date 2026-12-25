@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The headings present these as sermons of Chrysostom, preached in the Old Church of Antioch while he was still a presbyter.",
+   "statement": "The headings of the first two sermons say they were preached in the Old Church of Antioch while Chrysostom was a presbyter. The volume gives all twenty-one as his.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 24414,
      "words": "Spoken in Antioch in the Old Church"
+    },
+    {
+     "line": 1261,
+     "words": "These are his twenty-one"
     }
    ]
   },
@@ -194,8 +198,8 @@
      "words": "spoke not the Greek, but the"
     },
     {
-     "line": 31818,
-     "words": "the fourth day of the week. The day referred to"
+     "line": 24364,
+     "words": "implies a kind intention"
     }
    ]
   },
@@ -228,6 +232,36 @@
      "words": "He published some of his sermons himself, but most"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He keeps returning to one demand, that his hearers stop swearing oaths; the preface notes this in sermon after sermon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22701,
+     "words": "he again speaks as usual against oaths"
+    },
+    {
+     "line": 22715,
+     "words": "concludes by exhorting to avoid oaths"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Other writers told of these events too. An editor's note says Theodoret names the monk whose words Chrysostom reports as Macedonius, and adds that he spoke through an interpreter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34267,
+     "words": "The name of this monk was Macedonius"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -249,7 +283,7 @@
     "C9.S5"
    ],
    "establishes": "He asks hearers to rebuke those who blaspheme in the streets, to strike them if need be, and to see this care as saving the city.",
-   "limit": "One sermon's exhortation from a presbyter to private Christians. The preface itself calls it unsuited to modern usage."
+   "limit": "A presbyter's exhortation to private Christians, which he recalls in the second sermon. The preface itself calls it unsuited to modern usage."
   },
   {
    "id": "p2",
@@ -384,7 +418,7 @@
     "C9.S3"
    ],
    "establishes": "In the report, Flavian urges forgiveness from Christ's teaching, and Theodosius says that since the crucified Lord forgave, he too should forgive.",
-   "limit": "A secondhand account in a festival sermon that praises bishop and emperor. The speeches are not a record of the audience."
+   "limit": "A secondhand account in a sermon that praises bishop and emperor. The speeches reach us through Chrysostom and his palace informant."
   }
  ]
 }

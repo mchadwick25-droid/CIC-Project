@@ -1,0 +1,507 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-epistulae-critical-goldbacher-csel57-par/s-aureli-augustini-epistulae-pars-iv-epistulae-clxxxv-cclxx",
+ "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+ "title": "Augustine's Letters 185 to 270, in Goldbacher's Latin edition (CSEL 57)",
+ "row_ids": [
+  "augustine_epistulae-critical_goldbacher-csel57-pars4--s-aureli-augustini-epistulae-pars-iv-epistulae-clxxxv-cclxx"
+ ],
+ "work_lines": [
+  44,
+  24359
+ ],
+ "in_brief": "Letters 185 to 270 of Augustine's correspondence in Latin, including some written to him or jointly. They range from coercing Donatists and soldiering to grace, naming a successor, a women's community and grief. Letter 270 is by an unnamed writer. The scan's notes are often garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Most of the letters are in Augustine's name. Some are joint, such as 186, on Pelagius and grace, from Alypius and Augustine; others are written to him, such as 221 from the deacon Quodvultdeus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1680,
+     "words": "ET COEPISCOPO PAULINO ALYPIUS ET AUGUSTINUS."
+    },
+    {
+     "line": 16421,
+     "words": "AUGUSTISO EPISCOPO QUODVULTDEUS DIACONUS."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Letter 213, the record of Augustine naming Eraclius as his successor, is dated by the consuls to 26 September. The NPNF translation gives the year as A.D. 426.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13829,
+     "words": "Gloriosissimo Theodosio duodecies et Yalentiniano Augusto"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 55245,
+     "words": "Letter CCXIII."
+    },
+    {
+     "line": 13914,
+     "words": "presbyterum Eraclium mihi successorem uolo"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The NPNF translation dates Letter 189 to 418, Letters 209 and 211 to 423, and Letter 228 to 428 or 429. These are an older edition's datings.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 53658,
+     "words": "Letter CLXXXIX. ( a.d. 418.)"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 54421,
+     "words": "Letter CCIX. ( a.d. 423.)"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 54738,
+     "words": "Letter CCXI. ( a.d. 423.)"
+    },
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 56041,
+     "words": "Letter CCXXVIII. ( a.d. 428 or 429.)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The addressees vary widely. They include the soldier Boniface, bishop Celestine of Rome, a community of women, the woman Sapida and fellow bishop Honoratus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "fili dilectissime Bonifati,"
+    },
+    {
+     "line": 12890,
+     "words": "SANCTO PAPAE CAELESTINO"
+    },
+    {
+     "line": 13240,
+     "words": "contra sanctimonialinm"
+    },
+    {
+     "line": 23451,
+     "words": "DOMLVAE BELIGIOSISSUIAS ET SASCTJlE FILIAE"
+    },
+    {
+     "line": 18027,
+     "words": "SAXCTO FRATRI ET COEPT3COPO HOXORATO"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The letters answer particular needs: a bishop asks Augustine's advice in danger, Faustus says Boniface wants something written, a woman grieves her brother.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18031,
+     "words": "quod mihi inposuisti qaaerendo consiliam."
+    },
+    {
+     "line": 4800,
+     "words": "dilectissimus filius meus Faustus"
+    },
+    {
+     "line": 23486,
+     "words": "materies lacrimarum, quod germanum dilectorem"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The volume holds more than private letters. Letter 185 is called a book on correcting the Donatists, and Letter 213 is a record of church proceedings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "scripsi etiam librnin de correctioin"
+    },
+    {
+     "line": 13844,
+     "words": "Ilaee acta ttclesiastica tum i» codicibus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Letter 211 has two parts: a rebuke to a quarrelling women's community, then precepts for life in the monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13219,
+     "words": "si et me praesente tantus uester tumultus existeret,"
+    },
+    {
+     "line": 13342,
+     "words": "Haec sunt, quae ut obsernetis praecipimus in monasterio"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "According to Augustine's Retractations, quoted in the edition's notes, he wrote Letter 185 because of people who did not want the Donatists corrected by imperial laws.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "Eodem tenipore scripsi etiam librnin de correctioin"
+    },
+    {
+     "line": 69,
+     "words": "quinolebant illos legibus imperialibas corrini."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Augustine's letters give his own side. In Letters 185 and 228 he quotes a Donatist objection and a fellow bishop's worry in order to answer them. Letters written to him give their writers' views.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 825,
+     "words": "cecidisse scriptura narraret. ubi est, quod isti elamare"
+    },
+    {
+     "line": 18147,
+     "words": "Si in ecclesiis persistendum est, quid simus"
+    },
+    {
+     "line": 16421,
+     "words": "AUGUSTISO EPISCOPO QUODVULTDEUS DIACONUS."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "This is the Latin text of the letters, with a critical apparatus and no translation on the page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "COMMENTARIO CRITICO INSTRVXIT"
+    },
+    {
+     "line": 46,
+     "words": "Laudo et gratulor et admiror"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Alois Goldbacher's edition, Part IV, holds Letters 185 to 270 (CSEL 57). The preface and indexes were announced for a fifth part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "AL. GOLDBACHER."
+    },
+    {
+     "line": 34,
+     "words": "EP. CLXXXV— CCLXX."
+    },
+    {
+     "line": 628,
+     "words": "QVINTA HVIVS OPERIS TARS FRAEKATIONEM CONTINENS"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Possidius copied the whole of Letter 228, on whether clergy should flee invaders, into his Life of Augustine, saying he wished it included.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "possidius_vita-augustini_weiskotten1919.txt",
+     "line": 4207,
+     "words": "sire to have that letter of his included in this account"
+    },
+    {
+     "file": "possidius_vita-augustini_weiskotten1919.txt",
+     "line": 4202,
+     "words": "Augustine was consulted in letters by Honoratus"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Goldbacher, in 1911, says the precepts in Letter 211, given to women, were long ago transferred to men and are called a Rule. This is his view of which form came first.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 13232,
+     "words": "Regula i. e. praescripta"
+    },
+    {
+     "line": 13234,
+     "words": "in uiros antiquihts translata"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The NPNF edition says Letter 209 survives in only one manuscript and points to arguments on both sides about its genuineness. Goldbacher's apparatus lists three manuscripts.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf101_augustine-confessions-letters.xml",
+     "line": 54426,
+     "words": "For a summary of the arguments which may be"
+    },
+    {
+     "line": 12903,
+     "words": "coci. BoJleianwt 94"
+    },
+    {
+     "line": 12904,
+     "words": "cod. Vatiemm 495"
+    },
+    {
+     "line": 12905,
+     "words": "V = eod. Vaticaiiw 499"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan is uneven. Footnotes and manuscript notes are often badly garbled, so any reading or claim about manuscripts needs checking against a clean copy.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 24338,
+     "words": "Hanc tpistulam in HUronymi cpistulis"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Letter 270 is by an unnamed writer. It was once printed among Jerome's letters, but the Maurist edition says its style shows Jerome did not write it, and heads it as anonymous, to Augustine.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "augustine_epistulae-maurist-order-lat_migne-pl33.txt",
+     "line": 80348,
+     "words": "Augustino Anonymvs ( non enim Hieronymus"
+    },
+    {
+     "line": 24338,
+     "words": "Hanc tpistulam in HUronymi cpistulis"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "title pages lines 1-43 and the letters read for the passages; no editor's preface is held (announced for a later part, line 628)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why imperial law may press the Donatists back",
+   "ref": "Letter 185, sections 22-28",
+   "lines": [
+    802,
+    1052
+   ],
+   "anchor": {
+    "line": 834,
+    "words": "Cur ergo non cogeret ecclesia perditos filios."
+   },
+   "speaker": "Augustine, to Boniface",
+   "questions": [
+    "C9.S5",
+    "C6.S5",
+    "C6.S7"
+   ],
+   "establishes": "Augustine defends compulsion from Paul's conversion and 'compel them to come in'. He says he and some others first wanted only protection from violence, and reports the penalties of fines and exile, not death.",
+   "limit": "One side's defence of coercion, written by a party to the quarrel. The account of Donatist violence is Augustine's, and the objections he answers are given in his words."
+  },
+  {
+   "id": "p2",
+   "label": "Can a soldier please God?",
+   "ref": "Letter 189",
+   "lines": [
+    4796,
+    5019
+   ],
+   "anchor": {
+    "line": 4881,
+    "words": "existimare neminem deo placere posse, qui in armis"
+   },
+   "speaker": "Augustine, to Boniface",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He tells a soldier that soldiering does not shut a person out from pleasing God, that war is waged to gain peace, and that mercy is owed to the captured.",
+   "limit": "One bishop's counsel to one man, written in haste at his wish. It does not show what other Christians held about military service."
+  },
+  {
+   "id": "p3",
+   "label": "A young bishop accused of abusing his people",
+   "ref": "Letter 209",
+   "lines": [
+    12888,
+    13104
+   ],
+   "anchor": {
+    "line": 12899,
+    "words": "magnam illis cladem inprouidns et incautus mgessi."
+   },
+   "speaker": "Augustine, to Celestine of Rome",
+   "questions": [
+    "C6.S8",
+    "C14.S6",
+    "C6.S2"
+   ],
+   "establishes": "Augustine admits he harmed Fussala by putting forward Antoninus. He reports complaints, a judgment leaving Antoninus bishop with less power, and an appeal to Rome, and asks Celestine to prevent force.",
+   "limit": "Augustine's own account of a case he had a part in, written to ask for a ruling, so before the outcome. Its genuineness has been discussed (see the claims)."
+  },
+  {
+   "id": "p4",
+   "label": "Rules for a women's monastery",
+   "ref": "Letter 211, sections 5-16",
+   "lines": [
+    13342,
+    13785
+   ],
+   "anchor": {
+    "line": 13342,
+    "words": "Haec sunt, quae ut obsernetis praecipimus in monasterio"
+   },
+   "speaker": "Augustine, to the women of the monastery",
+   "questions": [
+    "C8.S1",
+    "C10.S3",
+    "C10.S7"
+   ],
+   "establishes": "Precepts on holding goods in common as in Acts, rich and poor entrants, prayer, fasting, the sick, dress, conduct toward men, quarrels and the superior's duties.",
+   "limit": "A bishop's rules for one community: what was asked of the women, not their own words or proof of how they lived."
+  },
+  {
+   "id": "p5",
+   "label": "Augustine names his successor before the people",
+   "ref": "Letter 213",
+   "lines": [
+    13827,
+    14103
+   ],
+   "anchor": {
+    "line": 13829,
+    "words": "Gloriosissimo Theodosio duodecies et Yalentiniano Augusto"
+   },
+   "speaker": "Augustine, with the people's recorded acclamations",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Minutes of Augustine naming the presbyter Eraclius to follow him, with the people's cries counted. Eraclius is to stay a presbyter for now, since Augustine's own ordination beside a living bishop broke a Nicene rule.",
+   "limit": "One church's record of one succession, taken down by its notaries. Augustine also tells briefly how Milevis received a bishop named by his predecessor. Two African cases, not a general rule."
+  },
+  {
+   "id": "p6",
+   "label": "Twelve sentences on grace",
+   "ref": "Letter 217, sections 16-17",
+   "lines": [
+    15411,
+    15495
+   ],
+   "anchor": {
+    "line": 15412,
+    "words": "Scimus nondum natos nihil egisse in nita"
+   },
+   "speaker": "Augustine, to Vitalis",
+   "questions": [
+    "C4.S1",
+    "C4.S2",
+    "C4.S3"
+   ],
+   "establishes": "A numbered list of what Augustine says Catholic Christians know: inherited death, grace not given for merit, not given to all, the judgment, and infants. He says the list covers only the question in dispute.",
+   "limit": "Augustine's statement of the Catholic position in an argument with Vitalis, who, as Augustine has heard, held that believing comes from our own will. Not an agreed creed."
+  },
+  {
+   "id": "p7",
+   "label": "Should the clergy flee when invaders come?",
+   "ref": "Letter 228",
+   "lines": [
+    18026,
+    18510
+   ],
+   "anchor": {
+    "line": 18029,
+    "words": "Caritati tuae misso eiemplo epistulae"
+   },
+   "speaker": "Augustine, to Honoratus",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "People may move to safety, but clergy must not leave those who need them; one hunted personally may flee if others serve. Augustine pictures crowds seeking baptism and penance, and suggests lots if clergy disagree.",
+   "limit": "One bishop's counsel in a time of invasion. The crowded church is what he says usually happens, not a report of one siege. He mentions Spanish bishops' conduct only briefly."
+  },
+  {
+   "id": "p8",
+   "label": "Comfort for a woman grieving her brother",
+   "ref": "Letter 263",
+   "lines": [
+    23450,
+    23582
+   ],
+   "anchor": {
+    "line": 23453,
+    "words": "Accepi, quod de iustis et piis laboribus"
+   },
+   "speaker": "Augustine, to Sapida",
+   "questions": [
+    "C12.S5",
+    "C14.S2",
+    "C3.S6"
+   ],
+   "establishes": "He accepts the tunic she wove for her dead brother, a deacon of Carthage, allows tears but not lasting grief, and points her to the resurrection, when the body will be restored.",
+   "limit": "A pastoral letter to one mourner. It shows how Augustine consoled her, not how she or others mourned."
+  }
+ ]
+}

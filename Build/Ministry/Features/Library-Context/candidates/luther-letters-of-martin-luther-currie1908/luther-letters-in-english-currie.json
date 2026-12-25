@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-letters-of-martin-luther-currie1908/luther-letters-in-english-currie",
+ "file": "luther_letters-of-martin-luther_currie1908.txt",
+ "title": "Letters of Martin Luther, selected and translated by Margaret A. Currie (1908)",
+ "row_ids": [
+  "luther_letters-of-martin-luther_currie1908--luther-letters-in-english-currie"
+ ],
+ "work_lines": [
+  31,
+  26882
+ ],
+ "in_brief": "Margaret Currie's 1908 English selection of Luther's letters, from 1507 to 1546, to friends, rulers and family. She worked from De Wette's edition and shortened a few long letters. The notes above the letters are hers, not Luther's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters are Luther's, in Margaret A. Currie's English. At least one item she prints is signed jointly with Pommer (Bugenhagen), Cruciger and Melanchthon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58,
+     "words": "SELECTED    AND   TRANSLATED"
+    },
+    {
+     "line": 23876,
+     "words": "Amen.  Martinus   Luther."
+    },
+    {
+     "line": 23878,
+     "words": "Johannes  Pommeranus."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The letters printed run from April 1507, before Luther's ordination as priest, to February 1546, shortly before his death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2567,
+     "words": "April  2  2,  1507."
+    },
+    {
+     "line": 26832,
+     "words": "February  14,  1546."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The translator lists kings, queens, princes, popes, painters, poets, warriors, humanists and theologians among Luther's correspondents. His wife, son and mother also receive letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 417,
+     "words": "Luther  numbered  kings  and  queens,  princes  and"
+    },
+    {
+     "line": 16257,
+     "words": "To   HIS  Mother"
+    },
+    {
+     "line": 14036,
+     "words": "To   HIS  Son   Hans"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "This is a translator's selection of letters in year order, chosen partly from those cited in Koestlin's and other lives of Luther and his friends.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 681,
+     "words": "In  the  selection  of  the  letters,  those  referred  to  in"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "Published in London by Macmillan in 1908. Currie says she worked throughout from De Wette's edition and put the letters into the simplest English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 689,
+     "words": "Of  course  the  text-book  all  through  has  been  De"
+    },
+    {
+     "line": 690,
+     "words": "Wette.  The  letters  have  been  rendered  into  the  simplest"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "Currie shortened a few very long letters to make room for others, so a letter here is not necessarily complete. Check a full edition before arguing from what is absent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 703,
+     "words": "A  few  very  long  letters  had  to  be  shortened"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "The notes above the letters are the translator's, built on De Wette's headings with added background. They are not Luther's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 710,
+     "words": "autobiography  of  his  life  has  been  so  far  followed"
+    },
+    {
+     "line": 712,
+     "words": "teresting  event  bearing  on  the  contents  of  the  letter,  are"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Currie says many letters lay in Latin in De Wette's volumes, and others in old German in Walch's. What is read here is her English, not Luther's wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "is,  that  they  have  lain  embedded,  many  of  them  in  Latin,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The preface says collections of Luther's letters began to appear in his lifetime, the first in 1530 with four letters, and De Wette's edition later gathered over two thousand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "In  Luther's  lifetime  collections  of  his  letters  began  to"
+    },
+    {
+     "line": 107,
+     "words": "of  the  2,324  letters  published  in  1826,  in  his  first  five"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "Currie says she made the translation because no collection of Luther's letters existed in English, only a small volume of letters to women.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 676,
+     "words": "in  English,  There  is  no  such  collection.  The  small"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The letters give Luther's own side of each matter, written to particular people at particular moments. The other side of the correspondence is heard mainly through his replies.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 14238,
+     "words": "Grace  and  peace,  dear  Herr  Philip  !  I  have  read  the"
+    },
+    {
+     "line": 14319,
+     "words": "the  adversary.  But  you  do  not  say  definitely  what"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The translator admires Luther, yet names his part in the peasant rising and in Landgrave Philip's double marriage as the two greatest blots on his career, offering partial explanations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 629,
+     "words": "From  these  letters  may  also  be  seen  the  two  greatest"
+    },
+    {
+     "line": 630,
+     "words": "blots  on  Luther's  career  :  the  part  he  took  in  the  peasant"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "The letters come from several places, among them Wittenberg, the Coburg castle during the 1530 Diet of Augsburg, and Eisleben in 1546.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 259,
+     "words": "letters  ;  but  those  from  Coburg  Castle  are  not  a  whit  less"
+    },
+    {
+     "line": 26628,
+     "words": "feld  land.     He  preached  on  Sunday,  January  31,  in  Eisleben."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The preface has at least one wrong date: it gives Justus Jonas's birth as 1593, though it has him defending the Ninety-five Theses. Check dates before relying on them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 465,
+     "words": "Justus  Jonas  may  be  placed  next.  He  was  born  in"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ's righteousness for one's own sin",
+   "ref": "To George Spenlein, April 7, 1516",
+   "lines": [
+    2751,
+    2838
+   ],
+   "anchor": {
+    "line": 2771,
+    "words": "its  own  righteousness  and  seek  comfort"
+   },
+   "speaker": "Luther, writing to a fellow Augustinian",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Luther urges a fellow friar to despair of his own works, take Christ as his righteousness, and bear patiently with erring brothers.",
+   "limit": "Private counsel from a friar to a friar, before the indulgence dispute. It is not a full statement of later Lutheran teaching."
+  },
+  {
+   "id": "p2",
+   "label": "Protest to an archbishop over indulgence preaching",
+   "ref": "To Albrecht of Mayence, October 31, 1517",
+   "lines": [
+    3398,
+    3502
+   ],
+   "anchor": {
+    "line": 3421,
+    "words": "Indulgence  for  the  rebuilding  of  St.  Peter's"
+   },
+   "speaker": "Luther, to Archbishop Albrecht",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "Luther complains that simple people believe buying indulgence letters secures salvation, asks the archbishop to change the preaching, and encloses his theses.",
+   "limit": "Luther reports preaching he says he had not heard. The door-nailing story is in the translator's note, not in the letter."
+  },
+  {
+   "id": "p3",
+   "label": "Faith, anxiety and where the church is",
+   "ref": "To Melanchthon, June 29, 1530",
+   "lines": [
+    14231,
+    14324
+   ],
+   "anchor": {
+    "line": 14288,
+    "words": "called  faith,  and  includes  all  one  does  not  see"
+   },
+   "speaker": "Luther, from the Coburg, to Melanchthon",
+   "questions": [
+    "C14.S4",
+    "C6.S4"
+   ],
+   "establishes": "Luther tells an anxious colleague that faith covers what cannot be seen or understood, that others' faith can support him, and that the gospel cannot be conceded.",
+   "limit": "Encouragement to one colleague in the middle of the Augsburg negotiations. The note's \"Apology\" appears to mean the Augsburg Confession, read on June 25."
+  },
+  {
+   "id": "p4",
+   "label": "A garden story for his young son",
+   "ref": "To his son Hans, June 19, 1530",
+   "lines": [
+    14036,
+    14078
+   ],
+   "anchor": {
+    "line": 14041,
+    "words": "son  !  I  am  very  pleased  to  see  you  so  diligent"
+   },
+   "speaker": "Luther, to his son Hans",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Luther encourages his son to pray and learn, and pictures a garden where good, praying children play, dance and ride ponies.",
+   "limit": "A father's story shaped for a small child. It should not be read as his teaching about heaven or about how salvation is gained."
+  },
+  {
+   "id": "p5",
+   "label": "Consoling his dying mother",
+   "ref": "To his mother, May 20, 1531",
+   "lines": [
+    16257,
+    16333
+   ],
+   "anchor": {
+    "line": 16306,
+    "words": "your  own  works  and  regard  our  Saviour"
+   },
+   "speaker": "Luther, to his mother",
+   "questions": [
+    "C4.S1",
+    "C14.S1"
+   ],
+   "establishes": "Luther calls her sickness a sign of God's fatherly love and bids her trust Christ, not her works, Mary or the saints, against sin and death.",
+   "limit": "One son's deathbed consolation. Its account of earlier piety, Christ as harsh judge, is Luther's polemical view."
+  },
+  {
+   "id": "p6",
+   "label": "Counsel to a man weary of life, and his wife",
+   "ref": "To Jonas and Frau von Stockhausen, November 27, 1532",
+   "lines": [
+    17205,
+    17308
+   ],
+   "anchor": {
+    "line": 17281,
+    "words": "beware  of  leaving  the  man  a  moment  alone"
+   },
+   "speaker": "Luther, to a man longing for death and to his wife",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "Luther treats the longing for death as the devil's work, tells him to resist and listen to others, and tells her not to leave him alone or with means of harm.",
+   "limit": "Sixteenth-century pastoral advice, including diverting him with stories that might be false. It is not guidance for anyone in danger today."
+  },
+  {
+   "id": "p7",
+   "label": "His daughter Magdalene's death",
+   "ref": "To Crodel, Jonas and Amsdorf, September to October 1542",
+   "lines": [
+    23926,
+    24070
+   ],
+   "anchor": {
+    "line": 23983,
+    "words": "I  fancy  that  you  have  heard  that  my  beloved  Magdalene"
+   },
+   "speaker": "Luther, to friends",
+   "questions": [
+    "C12.S4",
+    "C12.S5",
+    "C3.S6"
+   ],
+   "establishes": "Luther fetches her brother to the dying girl, then says she is reborn into Christ's kingdom, yet he and his wife cannot think of her without sobs.",
+   "limit": "One family's grief in Luther's words. The September 23 letter to Jonas turns to her only after other business."
+  },
+  {
+   "id": "p8",
+   "label": "Luther on the Jews in his last weeks",
+   "ref": "To Katherine, February 1 to 7, 1546",
+   "lines": [
+    26624,
+    26772
+   ],
+   "anchor": {
+    "line": 26648,
+    "words": "endeavour  to  banish  the  Jews"
+   },
+   "speaker": "Luther, to his wife",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Luther blames a chill half-jokingly on Jews in a village, says he must try to get them banished and will speak of them from the pulpit.",
+   "limit": "Private, partly joking letters, but the stated aim of banishment is not presented as a joke. They give only Luther's side."
+  }
+ ]
+}

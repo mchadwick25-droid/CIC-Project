@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-de-exhortatione-martyrii-lat-hartel1868-cs/ad-fortunatum-the-tei-title-reads-de-exhortatione-martyrii-c",
+ "file": "cyprian_de-exhortatione-martyrii-lat_hartel1868-csel3-tei.txt",
+ "title": "To Fortunatus: an exhortation to martyrdom (Latin)",
+ "row_ids": [
+  "cyprian_de-exhortatione-martyrii-lat_hartel1868-csel3-tei--ad-fortunatum-the-tei-title-reads-de-exhortatione-martyrii"
+ ],
+ "work_lines": [
+  104,
+  1486
+ ],
+ "in_brief": "Cyprian's handbook of scripture passages for preparing Christians to face persecution, compiled at Fortunatus's request. Thirteen headings run from the folly of idols to the reward of those who suffer. Scholars held here disagree about which persecution it expects.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition prints the work under Cyprian's name. Jerome also cites what Cyprian said to Fortunatus about the number seven.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: Cyprian of Carthage (d. 258); Wilhelm von Hartel"
+    },
+    {
+     "file": "npnf206_jerome-principal-works.xml",
+     "line": 10190,
+     "words": "Cyprian said to Fortunatus about the number seven"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The writer says Fortunatus asked him to gather exhortations from scripture, because persecution pressed and Antichrist's time was drawing near, so that the brethren would be ready to fight.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Desiderasti, Fortunate carissime, ut quoniam pressurarum"
+    },
+    {
+     "line": 113,
+     "words": "hortamenta conponerem quibus milites Christi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "He calls it a compendium: headings first, then the Lord's words under them. He offers it less as a treatise of his own than as material for others to work up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "conpendium feci, ut propositis titulis"
+    },
+    {
+     "line": 159,
+     "words": "ut non tam tractatum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is sent to Fortunatus, whom he calls brother, and expects him to pass it to others so that they can shape the material for themselves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "frater carissime"
+    },
+    {
+     "line": 168,
+     "words": "ceteris quoque, ut conficere et ipsi"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Who Fortunatus was is disputed. Benson calls him a layman. Von Soden thinks him probably a bishop; Bardenhewer says he seems to have headed a church community.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 16205,
+     "words": "at the request of a layman"
+    },
+    {
+     "file": "vonsoden_prosopographie-afrikanischer-episkopat-deu_1909.txt",
+     "line": 870,
+     "words": "wahrscheinlich war auch dieser F. Bischof"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1493,
+     "words": "an der Spitze einer kirchlichen Gemeinschaft"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The date is disputed. Bardenhewer and Benson tie it to Valerian's persecution (257). Koch puts it in spring 253, before Gallus's, and reports Wohleb placing it early under Decius.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1491,
+     "words": "nur die um die Mitte des Jahres 257"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 16204,
+     "words": "after Valerian's Edict for persecution"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9511,
+     "words": "Die Spruchsammlung ad Fort. ist also im"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7899,
+     "words": "Dagegen sucht Leo Wohleb"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Pontius's Life asks who but Cyprian would have raised up such martyrs by exhortation. Bardenhewer takes this to mean our work; Koch thinks it probably does not.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 40690,
+     "words": "quis martyres tautos exhortatione diuini sermonis erigeret"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1506,
+     "words": "Der Schrift Ad Fortunatum gedenkt Pontius"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9518,
+     "words": "gehen wohl nicht auf unsere Spruchsammlung"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Bardenhewer compares its method with Cyprian's Ad Quirinum: both set out theses and then support them with biblical quotations.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1641,
+     "words": "enge verwandt mit der Anlage der"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer speaks of a people and army entrusted to him by God, whom he must prepare with constant exhortation against the devil's weapons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 125,
+     "words": "commissum nobis diuinitus populum et exercitum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "He reads his time as the world's end: Antichrist's hour is beginning to approach, and nearly six thousand years have passed since the devil first attacked humankind.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "antichristi tempus infestum adpropinquare iam coepit"
+    },
+    {
+     "line": 131,
+     "words": "sex <lb/> milia annorum iam paene conplentur"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin, and this file gives the Latin text, not a translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This file is a machine-corrected transcription of Hartel's 1868 Vienna edition (CSEL 3), shared under CC BY-SA 4.0. Its variant readings are not tied to the lines they annotate.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "Rights: CC BY-SA 4.0"
+    },
+    {
+     "line": 8,
+     "words": "the Leipzig project's machine-corrected transcription of the printed edition"
+    },
+    {
+     "line": 9,
+     "words": "not tied to the lines they annotate"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Hartel's printed page lists six manuscripts for this work; one of them lacks the preface and the opening of the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 11470,
+     "words": "deest in eo praefatio et c. 1"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 11473,
+     "words": "codex Reginensis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Götz argued from an ancient line count that the work had been interpolated. Bardenhewer reports this and calls the judgement hasty.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1499,
+     "words": "Voreilig wollte Götz"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the whole work (lines 104-1486) and the file header; Benson (lines 27774-27822) assigns it to Cyprian's time at Curubis as his own inference"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Martyrdom as a second and greater baptism",
+   "ref": "Preface, ch. 4",
+   "lines": [
+    174,
+    208
+   ],
+   "anchor": {
+    "line": 197,
+    "words": "dedimus ad aliud quoque singulos praeparemus"
+   },
+   "speaker": "Cyprian, in his own words",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Cyprian calls death for the faith a baptism greater than water baptism, after which no one sins and which joins the believer at once to God; believers should pray for it.",
+   "limit": "His own exhortation in the face of expected persecution. It shows how he urged martyrdom, not how ordinary believers received the idea."
+  },
+  {
+   "id": "p2",
+   "label": "God does not easily forgive idolaters",
+   "ref": "Ch. 4",
+   "lines": [
+    447,
+    489
+   ],
+   "anchor": {
+    "line": 448,
+    "words": "NON FACILE IGNOSCERE DEVM IDOLOLATRIS"
+   },
+   "speaker": "Cyprian, addressing Fortunatus, largely in quoted scripture",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Under this heading he strings together Old Testament cases where prayer for those who sinned against God is refused.",
+   "limit": "A heading with quotations, about God's forgiveness. These lines do not set out whether or how the church readmitted those who fell."
+  },
+  {
+   "id": "p3",
+   "label": "The command to kill idolaters, turned to Christian suffering",
+   "ref": "Ch. 5",
+   "lines": [
+    491,
+    578
+   ],
+   "anchor": {
+    "line": 532,
+    "words": "quodsi ante aduentum Christi circa Deum colendum"
+   },
+   "speaker": "Cyprian, addressing Fortunatus, largely in quoted scripture",
+   "questions": [
+    "C5.S7a"
+   ],
+   "establishes": "He quotes Deuteronomy's command to kill those who urge idolatry, says such precepts bind all the more after Christ, and draws the lesson that Christians must be ready to suffer and die.",
+   "limit": "One author's use of a violent text, written with persecution in view. The consequence he spells out for Christians here is confession and suffering."
+  },
+  {
+   "id": "p4",
+   "label": "The seven Maccabee brothers and their mother as the church",
+   "ref": "Ch. 11",
+   "lines": [
+    1042,
+    1085
+   ],
+   "anchor": {
+    "line": 1069,
+    "words": "ita et istic septem fratrum numerus"
+   },
+   "speaker": "Cyprian, addressing Fortunatus, largely in quoted scripture",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "He reads the number seven through creation, Revelation and Paul's letters, so that the brothers stand for seven churches and their mother for the one church founded on the rock.",
+   "limit": "An example of his figural reading of scripture in an exhortation; it is not a rule he states for reading every text."
+  },
+  {
+   "id": "p5",
+   "label": "Eleazar refuses the pretence that would save him",
+   "ref": "Ch. 11",
+   "lines": [
+    1212,
+    1251
+   ],
+   "anchor": {
+    "line": 1212,
+    "words": "Ac ne qui uel libelli uel alicuius rei"
+   },
+   "speaker": "Cyprian, addressing Fortunatus, largely in quoted scripture",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Warning against accepting a certificate or any other way of deceiving, Cyprian holds up Eleazar, who would not even pretend to eat forbidden food, since others would be misled and God cannot be deceived.",
+   "limit": "A biblical example aimed at his own people. It shows what he demanded, not how many took certificates or what happened to them."
+  },
+  {
+   "id": "p6",
+   "label": "Rewards for martyrs and for the faithful who do not die",
+   "ref": "Ch. 12",
+   "lines": [
+    1291,
+    1414
+   ],
+   "anchor": {
+    "line": 1376,
+    "words": "nec solos animaduersos et interfectos"
+   },
+   "speaker": "Cyprian, addressing Fortunatus, largely in quoted scripture",
+   "questions": [
+    "C9.S2",
+    "C3.S6"
+   ],
+   "establishes": "Reward is not only for the executed: one who keeps faith, leaves everything and follows Christ is honoured among the martyrs, and Revelation's promise of reigning with Christ reaches the steadfast too.",
+   "limit": "His reading of the promises. Koch understands the leaving of all as flight or exile; the Latin speaks of forsaking everything one has and following Christ."
+  },
+  {
+   "id": "p7",
+   "label": "What the persecuted gain: paradise and seeing God",
+   "ref": "Ch. 13",
+   "lines": [
+    1416,
+    1486
+   ],
+   "anchor": {
+    "line": 1459,
+    "words": "cluduntur in persecutionibus terrae, sed patet caelum"
+   },
+   "speaker": "Cyprian, opening from Paul, then in his own words",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Suffering now is small beside coming glory: a quick passage to God, paradise regained and a share with Christ. Faith ready for martyrdom is rewarded even if God's summons comes first.",
+   "limit": "The closing exhortation of a work written to steady people for persecution; it is hope urged, not experience reported."
+  },
+  {
+   "id": "p8",
+   "label": "Why persecution comes, and why not to fear it",
+   "ref": "Chs. 9-10",
+   "lines": [
+    761,
+    896
+   ],
+   "anchor": {
+    "line": 887,
+    "words": "quare in persecutionibus nemo cogitet"
+   },
+   "speaker": "Cyprian, addressing Fortunatus, largely in quoted scripture",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Persecution tests God's people, as a furnace tries pottery; in it one should think of God's help, not the devil's threat, and help comes according to the Lord's promises and one's faith.",
+   "limit": "His answer concerns suffering under persecution, not sickness or every kind of evil."
+  }
+ ]
+}

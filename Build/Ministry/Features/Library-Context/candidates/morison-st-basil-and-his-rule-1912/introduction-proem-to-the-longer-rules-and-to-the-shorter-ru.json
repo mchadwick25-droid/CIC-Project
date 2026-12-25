@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "work_key": "morison-st-basil-and-his-rule-1912/introduction-proem-to-the-longer-rules-and-to-the-shorter-ru",
+ "file": "morison_st-basil-and-his-rule_1912.txt",
+ "title": "Basil's prefaces to the Longer Rules and the Shorter Rules (Morison's translation)",
+ "row_ids": [
+  "morison_st-basil-and-his-rule_1912--introduction-proem-to-the-longer-rules-and-to-the-shorter"
+ ],
+ "work_lines": [
+  9062,
+  9730
+ ],
+ "in_brief": "Two openings by Basil to his question-and-answer rules for the ascetic life, translated by E. F. Morison in 1912. The longer one urges hearers to repent and keep every commandment. The shorter one invites private questions. Morison and Clarke, the 1925 translator, disagree on their dates.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "These are Basil's introductions to the Longer and Shorter Rules, which set out monastic principles as questions and answers. Morison prints the two introductions as Appendices A and B.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9066,
+     "words": "Introduction to the Longer Rules."
+    },
+    {
+     "line": 9666,
+     "words": "Introduction to the Shorter Rules"
+    },
+    {
+     "line": 1436,
+     "words": "forth in fifty-five rules or precepts, drawn up in the"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 1112,
+     "words": "orders in F. 54. The questions and answers seem to have been"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Both sets of Rules are Basil's. Morison says this is universally allowed, and Clarke in 1925 says the authenticity of the group that includes them had never been seriously challenged.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1396,
+     "words": "are universally allowed to have been written by Basil."
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 620,
+     "words": "since their authenticity has never been seriously challenged."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Longer Rules: Morison places them in Basil's Pontic retreat, later revised. Clarke says the date cannot be fixed with certainty and argues for about 363-365.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1430,
+     "words": "The Longer Rules 2 were, no doubt, written during"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 1012,
+     "words": "There is no evidence enabling us to fix the date of the Longer"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 1036,
+     "words": "In favour of an earlier date, 363-865"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Shorter Rules: Morison thinks they were probably composed in the retreat years and revised after ordination. Clarke dates them to Basil's time as bishop, citing wording in this preface.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1456,
+     "words": "They were probably composed during the years of"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 1098,
+     "words": "The Shorter Rules were given during Basil"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The Longer preface says \"this place\" gives quiet away from the outside world's tumult. Clarke judges that such quiet suits a Pontic monastery better than the community at Caesarea.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9086,
+     "words": "time is most convenient for us, and this place provides quiet"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 1048,
+     "words": "(b) The complete retirement and quiet mentioned in 8278"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The Longer preface addresses people gathered in one place who share one aim, the life of piety, and who want to learn about salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9070,
+     "words": "Christ, we who have set before ourselves one"
+    },
+    {
+     "line": 9074,
+     "words": "one place. And while you indeed are plainly desirous"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Clarke holds that the Shorter Rules come from an all-night conference with monks, or rather with heads of communities. The preface itself speaks of hours of the night still remaining.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 1102,
+     "words": "He is holding an all-night conference with the"
+    },
+    {
+     "line": 9712,
+     "words": "rather pass the hours of the night which remain in careful"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "In both prefaces Basil takes a gathering free from outside troubles as the moment to teach. The Longer urges repentance and keeping every commandment; the Shorter invites private questions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9086,
+     "words": "time is most convenient for us, and this place provides quiet"
+    },
+    {
+     "line": 9704,
+     "words": "quiet hours of your life. Seeing, then, that God has"
+    },
+    {
+     "line": 9132,
+     "words": "is the day of salvation.' 1 This is the time of repentance,"
+    },
+    {
+     "line": 9596,
+     "words": "perfect in every commandment, according to"
+    },
+    {
+     "line": 9700,
+     "words": "which you hear in public, must also ask privately concerning"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Basil speaks in the first person as a teacher with a duty: he must declare God's judgements, and those entrusted with the word must work to perfect their hearers' souls.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9078,
+     "words": "I for my part must proclaim the judgements of God,"
+    },
+    {
+     "line": 9680,
+     "words": "Wherefore it behoves us who have been entrusted with the"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "Clarke says the Longer Rules are discourses on the ascetic life that read like unprepared addresses taken down in shorthand.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 1070,
+     "words": "ascetic life. They read like extempore addresses, taken down by"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "Basil wrote in Greek. Morison read the ascetic writings for a dictionary of early Christian Greek and made the English of the appendices himself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "of St. Basil for the Lexicon of Patristic Greek which"
+    },
+    {
+     "line": 158,
+     "words": "English, and I have therefore used my own rendering"
+    },
+    {
+     "line": 168,
+     "words": "in quotation and in the Appendix"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Morison's 1912 version is his own; he says these ascetic writings had never been put into English. Clarke's 1925 translation also has both prefaces and says its Longer one is indebted to Morison's.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "The Ascetica have never yet been translated into"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 11698,
+     "words": "This section is translated by E. F. Morison, St. Basil and his Rule,"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 19084,
+     "words": "that we who have been entrusted with the ministry of the word"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Clarke reports that some manuscripts run the two sets together without the Shorter preface. Rufinus's Latin version opens with the Shorter preface, then uses a closing part of the Longer one.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 19120,
+     "words": "In some MSS. F. and B."
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 19124,
+     "words": "to form one corpus. R. begins his version with this preface and then"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 12156,
+     "words": "Rufinus begins at this point."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan, with page headers and footnotes inside the prose and some misread characters. Check exact wording and references before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9720,
+     "words": "* Pa. xciv. io."
+    },
+    {
+     "line": 9722,
+     "words": "* Dent. zxzi. 7."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Translations differ on wording. In the Longer preface Morison has Basil proclaim the judgements of God, where Clarke has the righteous acts of God. Compare both before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9078,
+     "words": "I for my part must proclaim the judgements of God,"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 11644,
+     "words": "I for my part must proclaim the righteous"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Morison takes \"woe is unto me, if I preach not the Gospel\" in the Longer preface as a sign Basil was already ordained. Clarke answers that a familiar scripture quotation must not be pressed.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 9616,
+     "words": "necessity is laid upon me, and woe is unto me, if I preach"
+    },
+    {
+     "line": 1470,
+     "words": "See Appendix A, p. 146 : ' Woe is unto me, if I preach not the"
+    },
+    {
+     "file": "basil_ascetic-works-longer-shorter-rules_clarke1925.txt",
+     "line": 1032,
+     "words": "bishops. But the quotation of a familiar passage from Scripture"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "dependency",
+   "looked_in": "Morison's preface and chapter III (lines 110-175, 1230-1480) and both appendices (lines 9062-9730)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Repent now, while there is time",
+   "ref": "Longer Rules, preface, section 1",
+   "lines": [
+    9068,
+    9172
+   ],
+   "anchor": {
+    "line": 9100,
+    "words": "I beseech you, therefore, through the love of our Lord"
+   },
+   "speaker": "Basil, addressing those gathered with him",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Basil urges his hearers to change their lives now, warning of judgement, eternal punishment or eternal life, and the fire of Gehenna for those lacking good works.",
+   "limit": "One preacher's exhortation to people already committed to the life of piety; it warns and urges rather than arguing about what hell is."
+  },
+  {
+   "id": "p2",
+   "label": "One commandment kept is not enough",
+   "ref": "Longer Rules, preface, section 2",
+   "lines": [
+    9174,
+    9304
+   ],
+   "anchor": {
+    "line": 9222,
+    "words": "But we, thinking perhaps that we have fulfilled one"
+   },
+   "speaker": "Basil, speaking to and with his hearers",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Basil argues that the commandments are joined together, so keeping one or most of them does not excuse breaking others.",
+   "limit": "Basil's teaching for an ascetic gathering; it is not a full account of grace or forgiveness."
+  },
+  {
+   "id": "p3",
+   "label": "Faith, and three reasons for obeying",
+   "ref": "Longer Rules, preface, section 3",
+   "lines": [
+    9306,
+    9450
+   ],
+   "anchor": {
+    "line": 9370,
+    "words": "profiteth me nothing'. 2 And, to sum up, I perceive that"
+   },
+   "speaker": "Basil, raising objections and answering them",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Basil answers that calling on the Lord is not enough without doing God's will from love, and that obedience from fear, for reward, or from a child's love each leaves no commandment aside.",
+   "limit": "The opening lines state objections in order to answer them; do not quote them as Basil's own view."
+  },
+  {
+   "id": "p4",
+   "label": "God is both merciful and judge",
+   "ref": "Longer Rules, preface, section 4",
+   "lines": [
+    9452,
+    9602
+   ],
+   "anchor": {
+    "line": 9538,
+    "words": "nor mercilessly unjust. For God is both merciful and just."
+   },
+   "speaker": "Basil",
+   "questions": [
+    "C2.S2",
+    "C4.S1"
+   ],
+   "establishes": "Basil holds that God is merciful and also just, so his kindness must not become an excuse for sloth. Those who do not do works according to God's will, he says, cannot be saved.",
+   "limit": "An exhortation to disciplined hearers, built from quoted scripture; one teacher's balance of mercy and judgement, not a full account of grace."
+  },
+  {
+   "id": "p5",
+   "label": "Bring what you lack before everyone",
+   "ref": "Longer Rules, preface, closing",
+   "lines": [
+    9604,
+    9650
+   ],
+   "anchor": {
+    "line": 9604,
+    "words": "If, therefore, any one think that he be lacking"
+   },
+   "speaker": "Basil, as teacher",
+   "questions": [],
+   "establishes": "Basil asks anyone who feels something is missing to raise it for common examination, and names a shared danger for a silent teacher and careless hearers.",
+   "limit": "Shows how Basil framed questioning at this one gathering; a single preface is not evidence of a regular practice."
+  },
+  {
+   "id": "p6",
+   "label": "Ask privately as well as hearing publicly",
+   "ref": "Shorter Rules, preface",
+   "lines": [
+    9668,
+    9718
+   ],
+   "anchor": {
+    "line": 9684,
+    "words": "of your souls. But though sometimes we must needs bear"
+   },
+   "speaker": "Basil, as one entrusted with the ministry of the word",
+   "questions": [],
+   "establishes": "Basil says teachers sometimes speak before the whole Church but must often be open to private questions on faith and conduct, and hearers should ask.",
+   "limit": "A short invitation to questions; it shows the teacher's intention, not how widely the practice was followed. Clarke's wording is looser: at other times teachers \"may\" allow private questions."
+  }
+ ]
+}

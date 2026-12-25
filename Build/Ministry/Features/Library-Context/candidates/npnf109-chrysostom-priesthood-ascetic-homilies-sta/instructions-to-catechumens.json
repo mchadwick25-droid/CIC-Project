@@ -10,7 +10,7 @@
   11514,
   12618
  ],
- "in_brief": "Two addresses to people soon to be baptized, printed under Chrysostom's name. The first explains baptism and attacks oath-taking. The second urges a changed life, plain dress among women, and an end to omens and amulets.",
+ "in_brief": "Two addresses to people soon to be baptized, printed under Chrysostom's name. The first explains why baptism is called regeneration and attacks oath-taking. The second urges changed habits before baptism and speaks against women's jewels, omens and amulets.",
  "claims": [
   {
    "id": "c1",
@@ -96,7 +96,7 @@
   {
    "id": "c6",
    "field": "place",
-   "statement": "The second instruction recalls families pleading in court for people who had reviled the emperor. This suggests Antioch after the statue riot, which the volume dates to 387.",
+   "statement": "The second instruction recalls mothers and wives pleading at court for people who had reviled the emperor. This may point to Antioch after the statue riot, which the volume dates to 387.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -105,8 +105,8 @@
      "words": "happens now. When, then, they who thought fit to revile the emperor"
     },
     {
-     "line": 1262,
-     "words": "vices. These are his twenty-one"
+     "line": 1264,
+     "words": "They were preached during Lent 387"
     }
    ]
   },
@@ -198,7 +198,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The account of the renunciation formula from the Apostolic Constitutions, about candidates facing west, is the translator's note, not part of the address.",
+   "statement": "The Apostolic Constitutions' longer renunciation formula, and candidates facing west to say it, come from the translator's note, not the address.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -207,14 +207,60 @@
      "words": "converts at baptism. A specimen of this vow may be read in the"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c13",
    "field": "occasion",
-   "looked_in": "title page and both instructions, lines 11514-12618"
+   "statement": "Both prepare candidates for coming baptism. The first says the church's forefathers fixed this season for initiation, and that after instruction candidates go barefoot in one garment to hear the exorcisers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11674,
+     "words": "why in the world our fathers"
+    },
+    {
+     "line": 11676,
+     "words": "and for what reason, after the instruction from us"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "By their headings, the first explains why baptism is called regeneration and warns against oaths; the second concerns women's adornment, omens, amulets and incantations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11561,
+     "words": "and for what"
+    },
+    {
+     "line": 12048,
+     "words": "To those about to be illuminated; and concerning"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The second instruction tells hearers to correct their habits before baptism, and calls the craze for pearls a pomp of Satan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12241,
+     "words": "cease speaking, if any has not rectified the defects in his morals"
+    },
+    {
+     "line": 12500,
+     "words": "For the frenzy about pearls is a pomp of Satan"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -302,7 +348,7 @@
    "ref": "Second Instruction, 3",
    "lines": [
     12292,
-    12345
+    12349
    ],
    "anchor": {
     "line": 12340,
@@ -310,11 +356,11 @@
    },
    "speaker": "Chrysostom",
    "questions": [
-    "C8.S3",
-    "C13.S1"
+    "C8.S3"
    ],
-   "establishes": "Unlike an army, the heavenly King takes slaves, the aged and the maimed; no one, not even the devil, can injure a faithful soul.",
-   "limit": "Speaks of access to grace and virtue. These lines call slavery not one's own doing and do not argue for or against freeing anyone."
+   "establishes": "Unlike an army, the heavenly King takes slaves, the aged and the maimed. No one, not even the devil, can injure a faithful soul unless the person injures it himself.",
+   "limit": "Speaks of access to grace and virtue. These lines call slavery not one's own doing and do not argue for or against freeing anyone.",
+   "read_with": "Second Instruction 5, lines 12506-12532, where he speaks of how \"we\" buy slaves as a picture of Christ buying his people."
   },
   {
    "id": "p6",
@@ -342,7 +388,7 @@
    "ref": "Second Instruction, 4",
    "lines": [
     12420,
-    12495
+    12504
    ],
    "anchor": {
     "line": 12433,
@@ -353,7 +399,7 @@
     "C10.S4",
     "C10.S2"
    ],
-   "establishes": "He urges women to give ornaments to Christ through the poor, and to adorn themselves instead with modesty and kindness.",
+   "establishes": "He urges women to give ornaments to Christ through the poor, and to adorn themselves instead with modesty and kindness. Gold, he says, was given to feed the poor.",
    "limit": "Moral exhortation aimed at women's dress and marriage, with the period's assumptions about husbands; it does not show how hearers responded."
   },
   {
@@ -371,10 +417,11 @@
    "speaker": "Chrysostom",
    "questions": [
     "C13.S6",
-    "C7.S1"
+    "C7.S1",
+    "C13.S1"
    ],
-   "establishes": "Candidates renounce Satan and his pomp; the preacher condemns omens, amulets with coins of Alexander and incantations, rejecting the defence that the woman who uses them is a Christian.",
-   "limit": "Shows that such practices were found close enough to his hearers to be rebuked; it is the preacher's judgement of them."
+   "establishes": "Candidates renounce Satan and his pomp. The preacher condemns omens, amulets with coins of Alexander, and incantations, even when the woman chanting them is a Christian using God's name.",
+   "limit": "The preacher's own judgement. He describes such practices as his hearers' own, but does not show how common they were. He also tells them to use the renunciation and sign of the cross as protection."
   }
  ]
 }

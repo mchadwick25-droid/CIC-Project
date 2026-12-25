@@ -1,0 +1,495 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-opera-omnia-critical-hartel-csel3-pars1-2/an-address-to-demetrianus-ad-demetrianum",
+ "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+ "title": "To Demetrianus: Cyprian's reply to a pagan accuser (Latin, Hartel's edition)",
+ "row_ids": [
+  "cyprian_apologetic-treatises-in-hartel-csel3-lat-latin-apologists--an-address-to-demetrianus-ad-demetrianum"
+ ],
+ "work_lines": [
+  12656,
+  13438
+ ],
+ "in_brief": "A Latin reply by Cyprian to Demetrianus, who said Christians were to blame for wars, plague, famine and drought. It lays the blame on pagan sins and persecution and urges repentance. It is one side of a quarrel, and its date is disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Lactantius names Cyprian as the writer of this reply. Bardenhewer (1914) holds that secure, rejecting Aubé's doubt (1885) and Götz's guess that later additions had enlarged the text.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt",
+     "line": 23251,
+     "words": "non est exsecutus in ea oratione, qua Demetrianum sicut"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1277,
+     "words": "Mit Unrecht hat B. Aube"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1281,
+     "words": "Vermutung,  der  überlieferte  Text  der  Schrift  sei  durch"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The date is disputed. An ANF note gives 252 and Bardenhewer thinks probably 252. Koch (1926) argues for a later date, after On the Mortality and the persecution under Gallus.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 45608,
+     "words": "[Written <span class=\"sc\" id=\"iv.v.v-p2.1\">a.d</span>. 252.]"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1269,
+     "words": "Die Abfassung der"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7724,
+     "words": "Für eine spätere Abfassung der Schrift ad Demetr."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The text speaks of recent ruin, with losses of wealth and soldiers. Bardenhewer suggests Decius's death in 251 and its aftermath; Koch says it may instead mean events of 253.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13138,
+     "words": "sic granditer nuper secuta defensio est ruinis rerum"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1270,
+     "words": "mag der Ende 251 erfolgte Tod"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7682,
+     "words": "Sie können aber auch"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The writer says he had often kept silent. He answers because Demetrianus says many blame Christians for wars, plague, famine and drought, and silence might look like admitting guilt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12701,
+     "words": "plurimos conqueri et quod bella crebrius surgant, quod lues"
+    },
+    {
+     "line": 12705,
+     "words": "criminationes falsas contemnimus refutare"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The reply is addressed to Demetrianus, who the writer says had often come to him to argue, and to others whom, he supposes, Demetrianus may have stirred up against Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12706,
+     "words": "respondeo igitur et tibi, Demetriane, pariter et"
+    },
+    {
+     "line": 12678,
+     "words": "nam cum ad me saepe studio magis contradicendi quam uoto"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "In chapter 17, used for dating, Hartel prints a recent 'ruin of things' (rerum). His notes record 'of kings' (regum) from printed editions, and the ANF notes that reading too.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13138,
+     "words": "sic granditer nuper secuta defensio est ruinis rerum"
+    },
+    {
+     "line": 13158,
+     "words": "rerum WMBV, aerum R (a in ras.), regum v"
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 46077,
+     "words": "Or, according to some, “of kings.”"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Bardenhewer argues from the constant use of Scripture that the work aimed less at pagans than at weak Christians who were open to pagan accusations.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1255,
+     "words": "die fort und fort auf die heiligen"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Who Demetrianus was is disputed. The ANF summary calls him proconsul of Africa; Benson calls him a magistrate and cites Pearson against 'proconsul'; Bardenhewer rejects a high Roman official.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 45610,
+     "words": "Cyprian, in Reply to Demetrianus the Proconsul of Africa"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15480,
+     "words": "utterances  of  an  aged  magistrate,  Demetrian"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15525,
+     "words": "Pearson  exposes  the  older  state-"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1260,
+     "words": "An einen hochgostcllten römischen Beamten zu denken"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a reply to an accusation that turns the blame onto pagan sins and persecution, and ends by urging pagans to repent and believe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12788,
+     "words": "ista accidunt, quod dii uestri a"
+    },
+    {
+     "line": 13303,
+     "words": "itaque dum tempus est ad ueram et aeternam salu-"
+    },
+    {
+     "line": 13383,
+     "words": "hortamur, dum facultas adest"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "This is one side of a quarrel, a Christian's sharp attack on a hostile pagan. Its picture of pagan conduct and of Demetrianus's charges is the writer's own.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12665,
+     "words": "Oblatrantem te et aduersus Deum qui unus et uerus est ore"
+    },
+    {
+     "line": 12989,
+     "words": "insuper Dei seruos et"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12665,
+     "words": "Oblatrantem te et aduersus Deum qui unus et uerus est ore"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is the text in Hartel's Vienna edition (CSEL 3, part 1, 1868), in a raw scan. The Latin mostly reads well; the footnotes of manuscript variants are badly garbled in places.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Pars I 1868, Pars II 1871"
+    },
+    {
+     "line": 9,
+     "words": "the apparatus criticus (the dense textual-variant footnotes) carries meaningfully more OCR noise"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Hartel's headnote says codex Seguierianus is missing text in chapters 1-2 and 17-26 of this work, and that he used manuscripts M and B for those parts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12657,
+     "words": "S = codex Seguierianus j desunt c. 1"
+    },
+    {
+     "line": 12662,
+     "words": "MB ad recensenda ea quae in S desunt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Lactantius faults Cyprian for answering a man who thought Scripture false with Scripture rather than reasoned argument. Jerome reports the criticism; Benson (1897) defends Cyprian's choice.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt",
+     "line": 23255,
+     "words": "qua materia non est usus ut debuit"
+    },
+    {
+     "file": "jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt",
+     "line": 35250,
+     "words": "narrante mordetur, cur aduersus Demetrianura scribens"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15743,
+     "words": "prince  of  critics  because"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The ANF summary says the tract partly imitates Tertullian's Apology and To Scapula and Minucius Felix's Octavius. Benson sees contact with To Scapula but a sharply different tone.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 45633,
+     "words": "In this tract Cyprian partly imitates"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 15540,
+     "words": "shewing  the  appeal  to  Scapula  to  have  been  studied"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Koch observes that here, answering pagans, Cyprian shows Christian life as it aims to be; in On the Mortality, teaching Christians, he brings out their weaknesses.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 7664,
+     "words": "das Christentum so, wie es seinen Hochzielen nach ist"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the Latin text and Hartel's headnote, lines 12656-13438; Bardenhewer on this work, lines 1236-1286"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The world grown old",
+   "ref": "chs. 3-4",
+   "lines": [
+    12711,
+    12780
+   ],
+   "anchor": {
+    "line": 12715,
+    "words": "et ueritatis alienus es illud primo in loco scire debes senuisse"
+   },
+   "speaker": "Cyprian, addressing Demetrianus",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "He answers the charge by saying the world has grown old: rains, crops, mines, skills, discipline and human lifespans are failing as its end draws near.",
+   "limit": "One writer's argument against an accuser. It shows his outlook, not a measured account of harvests or lifespans."
+  },
+  {
+   "id": "p2",
+   "label": "Masters, slaves and God",
+   "ref": "ch. 8",
+   "lines": [
+    12862,
+    12883
+   ],
+   "anchor": {
+    "line": 12867,
+    "words": "seruitutem et homo hominem parere tibi et oboedire compellis,"
+   },
+   "speaker": "Cyprian, addressing Demetrianus",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Demetrianus demands obedience from a slave who shares his birth, death and nature, and beats, starves and imprisons him, yet does not acknowledge God as his own Lord.",
+   "limit": "Slaveholding serves as a comparison here. It shows a master's treatment of slaves as this writer puts it to his opponent.",
+   "read_with": "The ANF English of this chapter (anf05_hippolytus-cyprian-caius-novatian.xml, lines 45809-45819) takes 'you serve God' as a question, 'do you serve God?', and notes that some copies read 'you do not serve God'."
+  },
+  {
+   "id": "p3",
+   "label": "Greed and neglect in a time of plague",
+   "ref": "chs. 10-11",
+   "lines": [
+    12921,
+    12984
+   ],
+   "anchor": {
+    "line": 12941,
+    "words": "quasi quae nata sunt indigentibus praebeantur: pestem et luem"
+   },
+   "speaker": "Cyprian, addressing Demetrianus",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "He accuses pagans of hoarding in famine, refusing mercy to the sick, shunning funerals of the dying while seizing their property, and plundering openly.",
+   "limit": "A polemical picture of opponents' conduct, made to turn blame back on them. It is not neutral reporting."
+  },
+  {
+   "id": "p4",
+   "label": "Torture of Christians",
+   "ref": "chs. 12-13",
+   "lines": [
+    12985,
+    13056
+   ],
+   "anchor": {
+    "line": 13016,
+    "words": "iustos, Deo caros domo priuas, patrimonio spolias"
+   },
+   "speaker": "Cyprian, addressing Demetrianus",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "He says Christians lose homes and property, face chains, beasts, sword and fire, and are tortured although they freely confess; he asks why.",
+   "limit": "A Christian's protest addressed to the persecuting side. It does not show how widespread or frequent these punishments were."
+  },
+  {
+   "id": "p5",
+   "label": "The gods confess when driven from the possessed",
+   "ref": "chs. 14-15",
+   "lines": [
+    13057,
+    13094
+   ],
+   "anchor": {
+    "line": 13066,
+    "words": "si audire eos uelis et uidere, quando adiurantur a nobis"
+   },
+   "speaker": "Cyprian, addressing Demetrianus",
+   "questions": [
+    "C13.S2",
+    "C11.S2"
+   ],
+   "establishes": "He mocks gods who cannot avenge themselves, and invites Demetrianus to hear them, driven from possessed bodies by Christian adjuration, confess the coming judgment.",
+   "limit": "A claim made in argument with a pagan. It shows how this writer saw exorcism and the gods, not an independent report."
+  },
+  {
+   "id": "p6",
+   "label": "No resistance, shared troubles, prayer for opponents",
+   "ref": "chs. 17-20",
+   "lines": [
+    13118,
+    13247
+   ],
+   "anchor": {
+    "line": 13118,
+    "words": "nemo nostrum quando adprehenditur reluc-"
+   },
+   "speaker": "Cyprian, addressing Demetrianus",
+   "questions": [
+    "C9.S3",
+    "C14.S1"
+   ],
+   "establishes": "He says Christians do not resist arrest, trusting God to avenge them; they suffer the same troubles with patient hope, and pray day and night for their opponents' safety.",
+   "limit": "An apology's statement of what Christians do and why. It does not show how every Christian behaved; the prayer is joined to warnings of vengeance.",
+   "read_with": "cyprian_de-mortalitate-lat_hartel1868-csel3-tei.txt, ch. 6, where Cyprian rebukes Christians' lack of faith."
+  },
+  {
+   "id": "p7",
+   "label": "Judgment, the sign of Christ and endless punishment",
+   "ref": "chs. 22-24",
+   "lines": [
+    13256,
+    13379
+   ],
+   "anchor": {
+    "line": 13337,
+    "words": "cremabit addictos ardens semper gehenna"
+   },
+   "speaker": "Cyprian, addressing Demetrianus",
+   "questions": [
+    "C3.S1",
+    "C3.S2",
+    "C3.S7"
+   ],
+   "establishes": "He warns that only those reborn and marked with Christ's sign escape; the rest burn without end or rest, watched by those they persecuted.",
+   "limit": "A warning aimed at a hostile pagan. It is this writer's teaching on judgment, in forceful rhetorical form."
+  },
+  {
+   "id": "p8",
+   "label": "Why warn an enemy: it is not too late",
+   "ref": "chs. 25-26",
+   "lines": [
+    13380,
+    13437
+   ],
+   "anchor": {
+    "line": 13409,
+    "words": "manenti paenitentia nuUa sera est"
+   },
+   "speaker": "Cyprian, addressing Demetrianus",
+   "questions": [
+    "C4.S1",
+    "C11.S6"
+   ],
+   "establishes": "Christians may hate no one, so they urge pagans to believe. Even at death, confession and faith bring pardon; after departing there is no repentance.",
+   "limit": "An invitation to unbelievers from one Christian writer. The pardon spoken of is that of a person coming to faith."
+  }
+ ]
+}

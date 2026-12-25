@@ -10,7 +10,7 @@
   35318,
   36647
  ],
- "in_brief": "Methodius argues against Origen and others that the dead will rise in their flesh and that the world will be renewed, not destroyed. Much of the English is Photius's digest, so check who is speaking.",
+ "in_brief": "Methodius argues against Origen and others that the dead will rise in their flesh and that the body is no fetter to the soul. Much of the English is Photius's digest, so check who is speaking.",
  "claims": [
   {
    "id": "c1",
@@ -135,7 +135,7 @@
   {
    "id": "c7",
    "field": "transmission",
-   "statement": "Printed here are Part I, without a source line, a short passage on images from John of Damascus, and extracts from Photius. A Jonah fragment from the same book appears separately.",
+   "statement": "Printed here are Part I, a continuous stretch; Part II, a short passage on images from John of Damascus; and Part III, extracts from Photius. A Jonah fragment from the same book appears separately.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -315,8 +315,8 @@
   {
    "id": "c16",
    "field": "dependency",
-   "statement": "Photius's extracts report Methodius drawing on Athenagoras about the devil and on Justin about flesh and the kingdom.",
-   "basis": "text",
+   "statement": "Photius's extracts set Athenagoras beside Methodius on the devil and cite Justin on flesh and the kingdom. Harnack says Methodius knew and used works of both.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -326,6 +326,11 @@
     {
      "line": 36360,
      "words": "VI. Now Justin of Neapolis,"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 8654,
+     "words": "Werke  des  Justin,  des  Irenäus,  des  Athenagoras"
     }
    ]
   }
@@ -434,7 +439,7 @@
     "C4.S3",
     "C13.S1"
    ],
-   "establishes": "The devil was made by God and turned by envy; doing evil is in our power, but evil thoughts are not wholly so and end only at death.",
+   "establishes": "The devil was made by God and turned by envy; doing evil is in our power, but whether evil thoughts come is not; the habit of imagining evil is rooted out only by death.",
    "limit": "A digest, with puzzling bracketed attributions. Check wording against the Greek before quoting it as Methodius's own."
   },
   {
@@ -492,8 +497,9 @@
    "questions": [
     "C3.S5"
    ],
-   "establishes": "The reported view: after death the soul has a form like the body's. Methodius replies that only God is bodiless; souls are rational bodies with visible form.",
-   "limit": "The speaker changes midway. The first paragraph is a view under attack, not Methodius's teaching."
+   "establishes": "The reported view: after death the soul may have a form like the body's. Methodius replies that God alone is bodiless; souls are rational bodies, with members visible to reason.",
+   "limit": "The speaker changes midway. The first paragraph is a view under attack, not Methodius's teaching.",
+   "read_with": "Part III, V, lines 36304-36312: before the resurrection our souls are with God."
   }
  ]
 }

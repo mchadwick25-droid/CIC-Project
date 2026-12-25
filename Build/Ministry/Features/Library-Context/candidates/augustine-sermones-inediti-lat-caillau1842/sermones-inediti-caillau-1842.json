@@ -1,0 +1,471 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-sermones-inediti-lat-caillau1842/sermones-inediti-caillau-1842",
+ "file": "augustine_sermones-inediti-lat_caillau1842.txt",
+ "title": "Caillau's unpublished sermons ascribed to Augustine (Paris, nineteenth century)",
+ "row_ids": [
+  "augustine_sermones-inediti-lat_caillau1842--sermones-inediti-caillau-1842"
+ ],
+ "work_lines": [
+  34,
+  66413
+ ],
+ "in_brief": "A bound Paris collection of Latin sermons printed under Augustine's name, with prefaces and a defence by their editors. The first supplement's editors set apart some sermons they judged falsely ascribed, and the work was attacked at the time. The scan is very noisy, so check wording against the page before quoting.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume is chiefly Latin sermons, grouped under Scripture, church seasons, saints and other subjects, with some treatises.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3795,
+     "words": "SERMONES DE SCRIPTIMIA."
+    },
+    {
+     "line": 4545,
+     "words": "SKBMONES nK TKMPOHE"
+    },
+    {
+     "line": 40848,
+     "words": "DE S A N C T 1 S."
+    },
+    {
+     "line": 50856,
+     "words": "DE DIVERSIS."
+    },
+    {
+     "line": 39762,
+     "words": "De Spirituali cerumioe."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "The title page names D. A. B. Caillau as editor and the Paris bookseller Paul Mellier. The year is damaged in the scan, reading '184S'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63,
+     "words": "D. 4. B. CAILLAlJ,"
+    },
+    {
+     "line": 72,
+     "words": "APUD PAUL HELLIER, BIBLIOPOLAM,"
+    },
+    {
+     "line": 3,
+     "words": "Publisher: Paris: Paul Mellier"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "The first supplement's dedication is signed by two clergymen, Caillau and B. Saint-Yves, and the preface that follows speaks as 'we'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3189,
+     "words": "A. It. CAIU.At',"
+    },
+    {
+     "line": 3192,
+     "words": "It. SA1N*I'-YVES,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This copy holds separately headed parts, among them a defence of the edition, a first supplement and a fourth supplement, whose title page is dated 1839.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 88,
+     "words": "VIIVDICIiE SERMONUM SANCTI AUGUSTINI"
+    },
+    {
+     "line": 3108,
+     "words": "SDPPi.EMENTUM 1."
+    },
+    {
+     "line": 54776,
+     "words": "SUPPLEMENTUM QUARTUM,"
+    },
+    {
+     "line": 54800,
+     "words": "M. DCCC. XXXIX."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The sermons are issued under Augustine's name, but the first supplement's preface says a number judged falsely ascribed to him were put in an appendix.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3346,
+     "words": "eidem falso tributus, quos in appmdicem rejecimus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "That preface gives three tests of a genuine sermon: an old manuscript naming its author, nothing against the writer's mind or style, and much that agrees with them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3353,
+     "words": "Tres scilicet"
+    },
+    {
+     "line": 3355,
+     "words": "veteres codibes nomen sancti ciijuslibet doctoris"
+    },
+    {
+     "line": 3373,
+     "words": "sermonem ipsum nihil contiocre"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The editor sometimes overrules the Benedictine editors of Saint-Maur: two sermons on the tree of knowledge that they placed in an appendix are restored to Augustine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3806,
+     "words": "appendicem a 3iaunrus"
+    },
+    {
+     "line": 3826,
+     "words": "duos illos sermones Augustino restituimus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The work was attacked in its own day. Guillon, bishop of Morocco, wrote against it in 1837; the defence printed here chiefly answers a Latin dissertation which, it says, raises only the same objections.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "Reverendus io Christo Paler UD. Guillon"
+    },
+    {
+     "line": 117,
+     "words": "Gaume , in- 8 °, a^uo 1837"
+    },
+    {
+     "line": 110,
+     "words": "Restat igitnr ut pauca dicamus de latina dis*"
+    },
+    {
+     "line": 111,
+     "words": "qux nibil aliad profert quam difficultates ab"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The first supplement's preface traces its sixty and more sermons all, or nearly all, to Monte Cassino's library, and puts its manuscripts mostly in the eleventh century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3295,
+     "words": "Jam in isto volumine"
+    },
+    {
+     "line": 3296,
+     "words": "fere omnes ex bibliotheca Montis-Cassini"
+    },
+    {
+     "line": 3417,
+     "words": "instatem pleronimque ad undecimum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The fourth supplement reprints twenty-five sermons Michael Denis took from a twelfth-century Vienna manuscript, and ten from Monte Cassino first edited by Fraja Frangipane.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54780,
+     "words": "e membraneis ssc. XII. Bibliolb. Paiat. Vindob."
+    },
+    {
+     "line": 54781,
+     "words": "recens editos ab Octario Fraja"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Denis says he marked his previously unpublished sermons by a number in the margin and cited the Maurist edition for those already printed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54861,
+     "words": "quo io o|>eribua D. Doctori* habetur"
+    },
+    {
+     "line": 54862,
+     "words": "Inedito* ut illico ditcemas, linguU* numerum,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A note on one Monte Cassino sermon suggests shortened copies spread from Arles under Caesarius, and that the Cassino manuscript keeps together what printed editions lacked.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63620,
+     "words": "earius AnlaUnti»"
+    },
+    {
+     "line": 63628,
+     "words": "quibus firmalut"
+    },
+    {
+     "line": 63630,
+     "words": "Interea Sermo Arelate concisus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "Several sermons printed from Denis's manuscript are addressed to people newly baptized at Easter, called infants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55631,
+     "words": "Sacramento aitaris ad infantes"
+    },
+    {
+     "line": 56413,
+     "words": "ad vos, modo nati Infanta, parruli"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Some sermons are tied to particular days, such as the feast of the Scillitan martyrs and the preacher's own anniversary as bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 58331,
+     "words": "/« Sataii ^lartrrum ScilUianarum"
+    },
+    {
+     "line": 63642,
+     "words": "anniversarias dies iste impingit"
+    },
+    {
+     "line": 64174,
+     "words": "uatabs hodie Episcopi"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The sermons and the editors' prefaces and notes are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3828,
+     "words": "Deus ; « Ex omni ligno quod ust"
+    },
+    {
+     "line": 54859,
+     "words": "Indicem Sermonum LVI,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan is very noisy, with about one word in five or six misread. Check any wording against the page image before quoting it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The OCR is noisy (about one word in five or six is misread"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "front matter, lines 80-3460, and the headings and openings of the sermons cited as passages"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Three tests of authenticity",
+   "ref": "Supplement I, preface, sections IX-XIII",
+   "lines": [
+    3351,
+    3401
+   ],
+   "anchor": {
+    "line": 3353,
+    "words": "Tres scilicet"
+   },
+   "speaker": "The editors of the first supplement, writing as 'we'",
+   "questions": [],
+   "establishes": "The preface sets out how its editors judged which sermons are genuine, and says manuscripts give strong probability, not complete certainty.",
+   "limit": "A nineteenth-century editorial method, stated by those who used it. It does not settle the authorship of any single sermon."
+  },
+  {
+   "id": "p2",
+   "label": "The tree of knowledge was good",
+   "ref": "Supplement I, Scripture sermons, Sermon I",
+   "lines": [
+    3798,
+    4058
+   ],
+   "anchor": {
+    "line": 3865,
+    "words": "III. Sed dixit'* abijuis ralnmnialor"
+   },
+   "speaker": "The preacher, answering objectors whose arguments he reports",
+   "questions": [
+    "C2.S7",
+    "C4.S3"
+   ],
+   "establishes": "The preacher argues that God did not make death in the tree: the tree was good, and Adam met death through his own refusal to obey.",
+   "limit": "Restored to Augustine here against the Maurists' appendix; the head note says some gave it to Ambrose. Variant notes crowd the pages."
+  },
+  {
+   "id": "p3",
+   "label": "The newly baptized told what the altar holds",
+   "ref": "Fourth supplement, Sermon III, on the sacrament of the altar, to the newly baptized",
+   "lines": [
+    55628,
+    55748
+   ],
+   "anchor": {
+    "line": 55681,
+    "words": "III. Accipite itaque, et edite Corpus Christi"
+   },
+   "speaker": "The preacher, to the newly baptized",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The preacher says the bread and cup are Christ's body and blood, that those who receive and live obediently become his body, and that each must examine himself.",
+   "limit": "One address from Denis's manuscript, printed under Augustine's name. It shows one preacher's teaching, not every congregation's."
+  },
+  {
+   "id": "p4",
+   "label": "One loaf, and the words of the liturgy",
+   "ref": "Fourth supplement, Sermon VI, on the sacrament of the altar, to the newly baptized",
+   "lines": [
+    56171,
+    56319
+   ],
+   "anchor": {
+    "line": 56180,
+    "words": "I. iloc, quod videtis, chaiissimi"
+   },
+   "speaker": "The preacher, to the newly baptized",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "The preacher says the word makes bread and wine Christ's body and blood, likens enrolment, exorcism and baptism to breadmaking, and explains the responses, the Lord's Prayer and the kiss of peace.",
+   "limit": "Denis's list says part of it was already printed as Sermon 229. It describes the rite as this preacher knew it."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism held outside the Church",
+   "ref": "Fourth supplement, Sermon VIII, on the octave of Easter",
+   "lines": [
+    56402,
+    56637
+   ],
+   "anchor": {
+    "line": 56552,
+    "words": "III. Jam ergo nobis non dicunt"
+   },
+   "speaker": "The preacher, quoting and answering people baptized outside his Church",
+   "questions": [
+    "C4.S5",
+    "C6.S4"
+   ],
+   "establishes": "Those who return are not baptized again, the preacher says, yet baptism held apart from the Church's unity and love does not save.",
+   "limit": "A polemical answer from one side of a church division. The other side speaks only through the preacher's report."
+  },
+  {
+   "id": "p6",
+   "label": "Do not deny Christ for any good",
+   "ref": "Fourth supplement, Sermon XVI, on the Scillitan martyrs",
+   "lines": [
+    58322,
+    58650
+   ],
+   "anchor": {
+    "line": 58344,
+    "words": "I. Mahtyues sancti, icstcs Dei"
+   },
+   "speaker": "The preacher, with imagined speeches of a persecutor and a believer",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "The preacher holds up the martyrs to be imitated, and says Christ must not be denied for luxuries, necessities, or fear of a friend's displeasure.",
+   "limit": "A feast-day exhortation. The dialogue with a persecutor is the preacher's own staging, not a record of a trial."
+  },
+  {
+   "id": "p7",
+   "label": "A bishop on judgment, despair and delay",
+   "ref": "Fourth supplement, Monte Cassino Sermon II, on the preacher's own anniversary",
+   "lines": [
+    63607,
+    64280
+   ],
+   "anchor": {
+    "line": 63639,
+    "words": "I. UoDtCRHts dies"
+   },
+   "speaker": "The preacher, speaking as bishop; he voices hearers' excuses",
+   "questions": [
+    "C3.S1",
+    "C4.S4"
+   ],
+   "establishes": "He fears giving account for his people, rejects both despair and easy trust in God's mercy, and urges them not to put off turning to God.",
+   "limit": "One preacher's warning to his own people. Editors' notes on manuscripts and variants are mixed into the pages."
+  }
+ ]
+}

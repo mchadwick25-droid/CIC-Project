@@ -10,7 +10,7 @@
   10422,
   10682
  ],
- "in_brief": "A sermon at Antioch on the bishop and martyr Babylas. The preacher leaves his life to older teachers and tells what followed his death: Julian ordered the body moved from Daphne, fire struck Apollo's shrine, and the city turned out to meet the relics.",
+ "in_brief": "A sermon at Antioch on the bishop and martyr Babylas. The preacher leaves his life to older teachers and tells what followed his death: Julian moved the body from Daphne, fire struck Apollo's shrine, and the city turned out to meet the relics.",
  "claims": [
   {
    "id": "c1",
@@ -226,6 +226,61 @@
     {
      "line": 1768,
      "words": "He published some of his sermons himself, but most"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He tells the story as the martyr's victory: Apollo's oracle blamed the dead for its silence, Julian moved only Babylas, the god's image burned, and the city poured out to meet the relics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10597,
+     "words": "leaving all the other dead, he only moved that"
+    },
+    {
+     "line": 10611,
+     "words": "a thunderbolt came from above upon the head of his image"
+    },
+    {
+     "line": 10639,
+     "words": "all our city poured forth into the road"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The preacher and the editor differ on the fire. The sermon says a thunderbolt from above, sent by God, burned the image; Stephens calls the fire mysterious in its origin.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 10611,
+     "words": "a thunderbolt came from above upon the head of his image"
+    },
+    {
+     "line": 9902,
+     "words": "A fire, mysterious in"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Schaff also mentions a 'book on the martyr Babylas' that Chrysostom wrote at Antioch. This short festival sermon should not be taken for that book.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1283,
+     "words": "the excellent book on the martyr Babylas"
+    },
+    {
+     "line": 9799,
+     "words": "The following have"
     }
    ]
   }

@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-opera-sect-v-pars-iii-lat-zycha1900-csel/de-bono-coniugali-on-the-good-of-marriage-csel-41-scan",
+ "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+ "title": "Augustine, On the Good of Marriage (Latin scan, CSEL 41)",
+ "row_ids": [
+  "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41--de-bono-coniugali-on-the-good-of-marriage-csel-41-scan"
+ ],
+ "work_lines": [
+  10743,
+  12810
+ ],
+ "in_brief": "Augustine's Latin treatise holds that marriage is a real good, though continence, giving up sex, is better. It treats children, faithfulness, the lasting bond, the patriarchs' many wives and obedience. He later tied it to the teaching of Jovinian.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine wrote it. His Retractations says he published a book titled On the Good of Marriage.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10664,
+     "words": "librum edidi, cuius inscriptio est: de bono coniugali"
+    },
+    {
+     "line": 10743,
+     "words": "DE BONO CONIVGALI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Augustine's review places it among works written as bishop, followed by his book On Holy Virginity, which he says he wrote without delay.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 1685,
+     "words": "quis opuscula mea ordine, quo scripta sunt, legerit"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 9007,
+     "words": "Librorum, quos episcopus elaboraui, primi duo sunt ad"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10781,
+     "words": "Posteaquam scripsi de bono coniugali"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A 1924 German handbook dates it about 401; the preface printed with the old English translation also says it was finished about 401.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 3201,
+     "words": "aus dem Jahre 401"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 32385,
+     "words": "finished about the year 401"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Augustine says whispers of Jovinian's teaching remained, and it was boasted that no one could answer him without blaming marriage, so he wrote this book.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10607,
+     "words": "louiniani heresis sacrarum uirginum meritum aequando"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10662,
+     "words": "lactabatur louiniano responderi non potuisse"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a treatise that argues from reason and Scripture that marriage is a good and can be defended against all false charges.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12230,
+     "words": "Bonum, inquam, sunt nuptiae et contra oranes calum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Near the end he addresses married people, the widowed or continent who have vowed to God, and boys and girls dedicating their virginity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12740,
+     "words": "Nostros autem qui coniuges habent"
+    },
+    {
+     "line": 12765,
+     "words": "Pueros quoque ac uirgines integritatem ipsam deo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He holds that marriage is not good merely by contrast with fornication: marriage and continence are both goods, and continence is the better.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11268,
+     "words": "non sic dicimus bonum, ut in fomi"
+    },
+    {
+     "line": 11278,
+     "words": "sed duo bona sunt conubium et con"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He names the goods of marriage as children, faithfulness and the sacrament, which among God's people forbids remarriage while the other spouse lives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12645,
+     "words": "etiam in sanctitate sacraraenti"
+    },
+    {
+     "line": 12669,
+     "words": "proles, fides, sacramentura"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He answers Manichaeans and others who accused the Old Testament fathers over their several wives, saying these broke no nature, custom or law then.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12710,
+     "words": "haereticis quidem, siue Mani"
+    },
+    {
+     "line": 12715,
+     "words": "neque contra naturam committitur"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "In the Retractations he explains a sentence about lust and says he does not quite approve a remark about Abraham's readiness to offer his son.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10706,
+     "words": "Dixi etiam quodam loco"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10718,
+     "words": "non satis approbo"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "He leaves open how the first humans would have had children had they not sinned, noting that many different opinions exist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10793,
+     "words": "plures enim de hac re sententiae diuersaeque extiterunt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Zycha sorts the manuscripts of this work into three families; his list includes a sixth-century copy from Corbie.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1326,
+     "words": "omnes autem codices in tres familias abeunt"
+    },
+    {
+     "line": 1164,
+     "words": "De codice Corbeiensi 13367 s. VI"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "This is Joseph Zycha's Latin edition in CSEL 41 (Vienna, 1900), held as an uncorrected scan with the manuscript notes mixed in. A corrected transcription is also held.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "ex recensione Iosephi Zycha"
+    },
+    {
+     "line": 4,
+     "words": "1900 (title page: MDCCCC"
+    },
+    {
+     "line": 9,
+     "words": "with their printed apparatus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10745,
+     "words": "Quoniam unusquisque homo humani generis pars est"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat (with Latin apparatus criticus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "He ranks obedience to God's commands above continence: an obedient married woman is to be preferred to a less obedient virgin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12519,
+     "words": "maius enim bonum est oboedientiae quam"
+    },
+    {
+     "line": 12578,
+     "words": "quapropter non solum oboediens inoboedienti"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "In the Retractations he says the question of how children would have been born without sin was put off here and explained well enough in later writings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 10703,
+     "words": "res uidetur, quaestio magna dilata est"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the opening, lines 10743-10780, the ending, lines 12765-12810, and Retractations lines 10605-10725"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why marriage is good",
+   "ref": "sections 1-3",
+   "lines": [
+    10743,
+    10943
+   ],
+   "anchor": {
+    "line": 10748,
+    "words": "naturale bonum, uim quoque amicitiae"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Man and wife are the first bond of human society. The good lies in children and also in companionship, which lasts when bodily desire has faded.",
+   "limit": "An ideal of marriage from a bishop's treatise, not evidence of how marriages were lived."
+  },
+  {
+   "id": "p2",
+   "label": "Sex, concubines and the lasting bond",
+   "ref": "sections 4-7",
+   "lines": [
+    10945,
+    11245
+   ],
+   "anchor": {
+    "line": 11142,
+    "words": "gratia non habet culpam"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Sex for children is faultless, for desire with a spouse a pardonable fault, adultery deadly. Separation does not dissolve the bond, and he doubts remarriage is allowed.",
+   "limit": "He weighs hard cases, including concubines, with caution. On remarriage after adultery he says he does not see how."
+  },
+  {
+   "id": "p3",
+   "label": "Two goods, one better",
+   "ref": "sections 8-9",
+   "lines": [
+    11267,
+    11413
+   ],
+   "anchor": {
+    "line": 11278,
+    "words": "sed duo bona sunt conubium et con"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Marriage and continence are both good, continence better. Marriage is sought for children and friendship, and it is better not to need it.",
+   "limit": "Augustine's own ranking, argued from Scripture. It states an ideal, not what most Christians did or thought."
+  },
+  {
+   "id": "p4",
+   "label": "What if everyone gave up marriage?",
+   "ref": "section 10",
+   "lines": [
+    11415,
+    11465
+   ],
+   "anchor": {
+    "line": 11415,
+    "words": "quid? si, inquiunt, omnes"
+   },
+   "speaker": "Augustine, answering objectors he quotes",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Asked how the human race would survive if all abstained, he wishes all would, from love and a pure heart, since God's city would fill sooner. Now only those who cannot abstain should marry.",
+   "limit": "A reply to a supposed case, resting on Paul's words. The next section insists that marrying is no sin."
+  },
+  {
+   "id": "p5",
+   "label": "One husband, one wife, and ordination",
+   "ref": "section 21",
+   "lines": [
+    12031,
+    12097
+   ],
+   "anchor": {
+    "line": 12037,
+    "words": "redactum est, ut ecclesiae dispensatorem non liceat ordinari"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S6",
+    "C8.S4"
+   ],
+   "establishes": "In his time marriage joins one man and one woman, and a church minister may be ordained only if husband of one wife. He praises those who count a wife taken before baptism too.",
+   "limit": "States a rule and one stricter reading of it. His reason is what marriage signifies, not that a second marriage is sin."
+  },
+  {
+   "id": "p6",
+   "label": "Continence in the heart: Abraham and the unmarried",
+   "ref": "sections 25-27",
+   "lines": [
+    12243,
+    12479
+   ],
+   "anchor": {
+    "line": 12243,
+    "words": "Continentia quippe non corporis, sed animi uirtus"
+   },
+   "speaker": "Augustine, with an imagined scoffer",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "A virtue may exist without showing in action. The continent Christian should not claim to be better than Abraham, though celibate chastity is better than married.",
+   "limit": "The taunt 'are you better than Abraham?' belongs to opponents he is answering."
+  },
+  {
+   "id": "p7",
+   "label": "Obedience above virginity",
+   "ref": "sections 29-30",
+   "lines": [
+    12516,
+    12579
+   ],
+   "anchor": {
+    "line": 12574,
+    "words": "multas sacras uirgines nouimus uerbosas"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "An obedient married woman is to be preferred to a less obedient virgin. He says he knows many consecrated virgins who are talkative, prying, drunken, quarrelsome, greedy or proud.",
+   "limit": "A moral comparison from one bishop's observation, not a survey of consecrated women."
+  },
+  {
+   "id": "p8",
+   "label": "The three goods summed up",
+   "ref": "section 32",
+   "lines": [
+    12624,
+    12708
+   ],
+   "anchor": {
+    "line": 12651,
+    "words": "quemadmodum si fiat ordinatio cleri ad plebem congregandam"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Children and faithfulness belong to all peoples, the sacrament to God's people. Marriage holds without children, as ordination remains even without a gathered congregation or after removal for fault.",
+   "limit": "The remark on removed clergy is a comparison made to explain marriage, not a treatment of discipline."
+  }
+ ]
+}

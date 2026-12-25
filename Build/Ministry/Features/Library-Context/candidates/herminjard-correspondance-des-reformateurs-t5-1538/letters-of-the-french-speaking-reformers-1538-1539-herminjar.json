@@ -1,0 +1,380 @@
+{
+ "schema_version": 1,
+ "work_key": "herminjard-correspondance-des-reformateurs-t5-1538/letters-of-the-french-speaking-reformers-1538-1539-herminjar",
+ "file": "herminjard_correspondance-des-reformateurs-t5-1538-1539-fra-lat_1878.txt",
+ "title": "Letters of the French-speaking reformers, 1538-1539 (Herminjard, volume 5)",
+ "row_ids": [
+  "herminjard_correspondance-des-reformateurs-t5-1538-1539-fra-lat_1878--letters-of-the-french-speaking-reformers-1538-1539-herminjard-5"
+ ],
+ "work_lines": [
+  294,
+  22906
+ ],
+ "in_brief": "Herminjard's 1878 edition of French and Latin letters and papers, mainly from 1538 and 1539, after Farel and Calvin were banished from Geneva. Many hands speak, including their successors and opponents. Some pieces are only extracts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume is a collection of letters and related papers, numbered in order, each headed with sender, recipient, place and date and the source of the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 297,
+     "words": "CALVIN  et  FAREL  au  Syiiode  de  Zurich"
+    },
+    {
+     "line": 1795,
+     "words": "GUILLAUME  FAREL  à  l'Église"
+    },
+    {
+     "line": 1798,
+     "words": "Copie  contemporaine"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A.-L. Herminjard gathered and published the pieces, with historical and biographical notes. The letters themselves are by many hands, among them reformers, city councils and a cardinal.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "RECUEILLIE  ET  PUBLIEE"
+    },
+    {
+     "line": 10451,
+     "words": "LES  MINISTRES  DE  GENÈVE"
+    },
+    {
+     "line": 13177,
+     "words": "JACQUES  SADOLET"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The main sequence covers 1538 and 1539. An appendix to volumes one to five adds pieces from earlier years, the first dated 1524.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 242,
+     "words": "TOME     CINQUIÈME"
+    },
+    {
+     "line": 18965,
+     "words": "DES  TOMES  I,  II,  III,  IV,  V"
+    },
+    {
+     "line": 18972,
+     "words": "De  Bâle,  26  mars  1524"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "It is not only the exiled reformers who speak. The Geneva ministers who replaced Farel and Calvin, and Cardinal Sadoleto, appear in their own letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10459,
+     "words": "Nous  avons  lousjours  estimé  que  fussiez  certains  de  la  fidélité"
+    },
+    {
+     "line": 13177,
+     "words": "JACQUES  SADOLET"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Much of the correspondence follows the banishment of Farel and Calvin from Geneva on 23 April 1538, which the editor ties to their refusal to adopt Bern's ceremonies at once.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 318,
+     "words": "Farel  et  Calvin  avaient  été  bannis  de"
+    },
+    {
+     "line": 319,
+     "words": "pour  n'avoir  pas  voulu"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Readers differ from piece to piece: a synod, a whole church, a city council, a colleague, or the Queen of Navarre.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1795,
+     "words": "GUILLAUME  FAREL  à  l'Église  de  Genève"
+    },
+    {
+     "line": 10451,
+     "words": "au  Coiiseil  de  Ge'iîève"
+    },
+    {
+     "line": 14930,
+     "words": "à  Marguerite  de  Navarre"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The letters are chiefly in French and Latin. At least one German letter is given as extracts in the editor's French translation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 306,
+     "words": "nos  facile  admissuros"
+    },
+    {
+     "line": 1802,
+     "words": "La  grâce,  paix  et  miséricorde  de  Dieu"
+    },
+    {
+     "line": 16371,
+     "words": "(Traduit  de    l'allemand.    Extraits.)"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This is the fifth volume, printed at Geneva, Basel and Lyon by H. Georg in 1878. Its closing pages correct some of its own notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 247,
+     "words": "GENÈVE,  BALE,  LYON"
+    },
+    {
+     "line": 254,
+     "words": "1878  Tous  di'oits"
+    },
+    {
+     "line": 22907,
+     "words": "ADDITIONS  ET  CORRFXTIONS"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The texts come from different witnesses: autographs, old copies and early printed editions. Calvin's June 1539 letter to Geneva survives in Beza's Latin, though composed in French.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17032,
+     "words": "J.  Calvini  Epp.  et  Resp.  1575"
+    },
+    {
+     "line": 17058,
+     "words": "Le  manuscrit  original  de  cette  lettre"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Not every piece is complete. Dentière's Epistle has passages left out, and only the opening of Sadoleto's long letter to Geneva is reproduced.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15092,
+     "words": "(Extraits  de  l'Épistre.)"
+    },
+    {
+     "line": 13206,
+     "words": "dont  nous  reproduisons  plus  bas  le"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Some dates are the editor's reasoning. He places the Morges reconciliation signed by Calvin in March 1539; later editors of Calvin thought Calvin's signature no earlier than autumn 1541.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12251,
+     "words": "(Morges,  12  mars  1539"
+    },
+    {
+     "line": 12423,
+     "words": "Les  nouveaux  éditeurs  des  Calvini  Opéra  pensent"
+    },
+    {
+     "line": 12426,
+     "words": "être  antérieurs  à  l'automne  de  1541"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Number 785 is Marie Dentière's printed Epistle to Marguerite of Navarre, included among the letters in abridged form.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14930,
+     "words": "à  Marguerite  de  Navarre"
+    },
+    {
+     "line": 15092,
+     "words": "(Extraits  de  l'Épistre.)"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "a statement of the editor's rules for spelling and transcription: front matter of this volume, lines 60-293"
+  },
+  {
+   "field": "place",
+   "looked_in": "a single place of writing for the collection: the headings differ piece by piece; chronological list, lines 23620-23790"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Farel and Calvin set out terms on ceremonies and church order",
+   "ref": "No. 708, Zurich synod, 1538",
+   "lines": [
+    294,
+    497
+   ],
+   "anchor": {
+    "line": 306,
+    "words": "nos  facile  admissuros"
+   },
+   "speaker": "Calvin and Farel, in articles for the Zurich synod",
+   "questions": [
+    "C7.S2",
+    "C7.S4",
+    "C6.S1"
+   ],
+   "establishes": "Terms on ceremonies and return: they would admit fonts and work toward unleavened bread; they ask for parishes, excommunication, lawful calling of ministers, more frequent communion and sung psalms.",
+   "limit": "A statement by two banished ministers to a synod. It shows what they asked for, not what Geneva or Bern then did."
+  },
+  {
+   "id": "p2",
+   "label": "Farel urges Geneva to repent and not to seek revenge",
+   "ref": "No. 720, Farel to the church of Geneva, June 1538",
+   "lines": [
+    1793,
+    2010
+   ],
+   "anchor": {
+    "line": 1919,
+    "words": "Ne  criés ne  contre"
+   },
+   "speaker": "Guillaume Farel",
+   "questions": [
+    "C14.S5",
+    "C10.S4"
+   ],
+   "establishes": "He reads the city's trouble as God's judgement, recalls Claude Pâte's care of the poor, asks each to accuse himself and to pity and gently warn those at fault.",
+   "limit": "One exiled pastor's counsel to his former church. His picture of the city's state is his own."
+  },
+  {
+   "id": "p3",
+   "label": "Calvin's first letter to the Geneva church from exile",
+   "ref": "No. 748, Calvin to the church of Geneva, October 1538",
+   "lines": [
+    6101,
+    6333
+   ],
+   "anchor": {
+    "line": 6180,
+    "words": "Si  nous  nous  ar restons  à  batailler  contre  les  hommes"
+   },
+   "speaker": "John Calvin",
+   "questions": [
+    "C14.S5",
+    "C14.S1",
+    "C7.S3"
+   ],
+   "establishes": "He tells them their fight is with Satan rather than men, to examine their own faults as God's discipline, admits failings of his own, and urges steady prayer.",
+   "limit": "Calvin defends his own ministry here while counselling; it is one party's account of the split."
+  },
+  {
+   "id": "p4",
+   "label": "The replacement ministers complain to the Council",
+   "ref": "No. 763, Geneva ministers to the Council, December 1538",
+   "lines": [
+    10449,
+    10598
+   ],
+   "anchor": {
+    "line": 10502,
+    "words": "journellement  réputéz"
+   },
+   "speaker": "Morand, de Marcourt, Bernard and de la Mare",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The ministers who followed Farel and Calvin say many call them unfaithful and papists, ask for the charges in writing, and ask the Council to find others, staying until then.",
+   "limit": "The successors' own defence, addressed to their employers. It does not test the charges."
+  },
+  {
+   "id": "p5",
+   "label": "Articles of reconciliation between the ministers",
+   "ref": "No. 771, Morges, March 1539",
+   "lines": [
+    12244,
+    12440
+   ],
+   "anchor": {
+    "line": 12284,
+    "words": "Primo  fatentur  fratres  Genevenses"
+   },
+   "speaker": "Articles agreed between the Geneva ministers and ministers in Bern's lands, with Calvin's added assent",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The Geneva ministers grant they should have consulted Farel, Calvin and Coraud, and promise repairs to discipline, care of the poor and schooling; the others receive them as brothers.",
+   "limit": "An agreement among ministers, known from an old copy. When Calvin signed is disputed, as the notes explain."
+  },
+  {
+   "id": "p6",
+   "label": "Calvin asks Geneva not to reject its present pastors",
+   "ref": "No. 798, Calvin to the church of Geneva, June 1539",
+   "lines": [
+    17027,
+    17297
+   ],
+   "anchor": {
+    "line": 17197,
+    "words": "neque  auctor  velim  esse  tyrannidis"
+   },
+   "speaker": "John Calvin, in Beza's Latin translation",
+   "questions": [
+    "C6.S1",
+    "C14.S5"
+   ],
+   "establishes": "He asks them to honour ministers who teach the gospel despite faults, keeps the people's right to examine pastors, and denies that one who does not teach the Word counts as pastor.",
+   "limit": "Calvin's pastoral advice in one quarrel. The French original is lost; this is a translation."
+  }
+ ]
+}

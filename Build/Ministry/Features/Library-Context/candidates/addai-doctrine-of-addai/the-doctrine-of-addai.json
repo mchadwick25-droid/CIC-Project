@@ -10,7 +10,7 @@
   19,
   93
  ],
- "in_brief": "A Syriac story, here in English, of how King Abgar wrote to Jesus and the apostle Addai brought the faith to Edessa. It is the church's account of its own beginnings, with sermons, a farewell charge and a tale of the cross. It is sharply hostile to Jews.",
+ "in_brief": "A Syriac story, here in English, of how King Abgar sent to Jesus and the apostle Addai brought the faith to Edessa. It is that church's account of its own beginnings, with sermons, a farewell charge and a tale of the cross. An 1886 editor calls it a legend. It is sharply hostile to Jews.",
  "claims": [
   {
    "id": "c1",
@@ -101,7 +101,7 @@
   {
    "id": "c6",
    "field": "relationship",
-   "statement": "Eusebius quotes an earlier-attested form, which he says came from Edessa's archives: there Jesus answers Abgar in a letter. Here Jesus answers by word of mouth and adds a blessing on the city.",
+   "statement": "Eusebius quotes a version he says came from Edessa's archives, where Jesus answers Abgar by letter. Here Jesus speaks his answer, Hannan writes it down, and it adds a blessing on the city.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -118,13 +118,17 @@
     {
      "line": 27,
      "words": "Thy city shall be blessed, and no enemy shall again become master of it for ever"
+    },
+    {
+     "line": 29,
+     "words": "as His words were put by him in writing"
     }
    ]
   },
   {
    "id": "c7",
    "field": "uncertainty",
-   "statement": "The age of the Abgar letters is disputed. McGiffert, annotating Eusebius, thought them very likely forged soon after a late second-century Christian Abgar; Lardner put the story in Eusebius's time or shortly before.",
+   "statement": "The letters' origin was argued over. McGiffert calls them forged, probably soon after a late second-century Christian Abgar; Lardner puts the story near Eusebius's time; Cureton, Wright reports, thought them genuine.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -137,13 +141,18 @@
      "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
      "line": 60828,
      "words": "fiction of some Christian at Edessa, in the time of Eusebius or not"
+    },
+    {
+     "file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+     "line": 60875,
+     "words": "He was himself firmly persuaded"
     }
    ]
   },
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "A pilgrim account by Etheria (Egeria) reports that Edessa's bishop read her the two letters and told her the Lord had promised that no enemy would enter the city.",
+   "statement": "In a pilgrim account by Etheria (Egeria), Edessa's bishop reads her the two letters and tells how Abgar, besieged by Persians, prayed on the Lord's promise that no enemy would enter the city.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -162,7 +171,7 @@
   {
    "id": "c9",
    "field": "dependency",
-   "statement": "The long story of Protonice finding the cross is, Duchesne judged, probably a once separate episode, only loosely tied to the narrative around it.",
+   "statement": "Duchesne judged the story of Protonice finding the cross certainly Edessene in origin, probably once separate, and only loosely tied to the narrative around it.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -175,13 +184,18 @@
      "file": "liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt",
      "line": 28603,
      "words": "lien assez faible avec la narration où il est enchâssé"
+    },
+    {
+     "file": "liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt",
+     "line": 28664,
+     "words": "La légende de Protonicé"
     }
    ]
   },
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Duchesne reports that Phillips first published the Syriac from a sixth-century manuscript at Saint Petersburg, and that other manuscripts hold fragments of the same work.",
+   "statement": "Duchesne reports that Phillips first published the Syriac from a sixth-century manuscript. The footnotes add that one leaf, lost early, was replaced by a rough copy of the twelfth or thirteenth century.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -194,6 +208,10 @@
      "file": "liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt",
      "line": 28621,
      "words": "d'après un ms. du vi° siècle, conservé à"
+    },
+    {
+     "line": 143,
+     "words": "its place is now supplied by a rudely written leaf"
     }
    ]
   },
@@ -201,7 +219,7 @@
    "id": "c11",
    "field": "edition",
    "statement": "This English translation from the Syriac, attributed by the file's added header to George Phillips (1876), was transcribed by Roger Pearse in 2003, with footnotes moved to the end.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -268,13 +286,27 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The footnotes call the paragraph on Palut's ordination at Antioch a later insertion, since Addai had already made Palut an elder.",
+   "statement": "The footnotes, following Cureton, call the paragraph on Palut's ordination at Antioch a later insertion, since Addai had already made Palut an elder.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 269,
      "words": "must have been introduced into the text at a later period"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Duchesne, writing in 1886, calls the work a legend of the origins of the church of Edessa.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt",
+     "line": 28599,
+     "words": "légende des ori"
     }
    ]
   }
@@ -305,9 +337,10 @@
    "speaker": "The narrator, quoting Abgar's letter and Jesus' spoken reply",
    "questions": [
     "C16.S2",
-    "C2.S8"
+    "C2.S8",
+    "C6.S9"
    ],
-   "establishes": "Abgar invites Jesus; Jesus promises a disciple and a blessing on the city; Hannan paints a likeness that the king receives with honour.",
+   "establishes": "Abgar invites Jesus; Jesus promises a disciple and a blessing on the city; Hannan paints a likeness that the king receives with honour; Addai then arrives.",
    "limit": "Edessa's own story of its beginnings, told in the story's voice. It is evidence for what the book's community told, not an outside record of Jesus."
   },
   {
@@ -327,7 +360,8 @@
     "C1.S2",
     "C1.S3",
     "C2.S3",
-    "C4.S1"
+    "C4.S1",
+    "C3.S1"
    ],
    "establishes": "Christ is the Son of God who took a body and was crucified for all; Father, Son and Spirit are worshipped; hearers are urged to turn and face a coming judgment.",
    "limit": "A speech composed within the story and put in an apostle's mouth. It shows the teaching the book presents as apostolic."
@@ -347,7 +381,6 @@
    "speaker": "Addai, addressing the whole city",
    "questions": [
     "C11.S2",
-    "C2.S3",
     "C4.S1"
    ],
    "establishes": "Addai names Nebo, Bel and other cults, rejects worship of anything created, says he preaches without violence, and calls hearers to believe and be baptized.",
@@ -371,7 +404,7 @@
     "C11.S1"
    ],
    "establishes": "An emperor's wife takes Golgotha from Jewish control, identifies the true cross when it revives her daughter, and orders a church built over the site.",
-   "limit": "A legend with a hostile picture of Jews. The footnotes note it matches most details of the story told of Helena."
+   "limit": "A legend with a hostile picture of Jews. The footnotes find it the same in most details as the story told of Helena, and say a later leaf fills a gap in the manuscript here."
   },
   {
    "id": "p5",
@@ -391,9 +424,10 @@
     "C9.S5",
     "C10.S4",
     "C10.S6",
-    "C5.S1a"
+    "C5.S1a",
+    "C1.S7"
    ],
-   "establishes": "Converts are baptized without force; ministers read scripture daily and live purely; king and nobles supply the church and the poor; the Diatessaron is read.",
+   "establishes": "Converts, Jews among them, are baptized without force; ministers read scripture daily and are told to live purely; king and nobles supply the church and the poor; the Diatessaron is read.",
    "limit": "An idealised picture of beginnings. It shows what the book held a church should be, not a checked record of the first century."
   },
   {
@@ -434,7 +468,7 @@
     "C3.S5"
    ],
    "establishes": "Only the Law, Prophets, Gospel, Paul's letters and Acts are to be read in church; souls do not die, but recompense needs the body too.",
-   "limit": "One text's list and teaching, placed in an apostle's mouth. It does not show what every Syriac church read or taught."
+   "limit": "One text's list and teaching, placed in an apostle's mouth. The footnotes think Paul's letters and Acts were probably not yet written in Addai's time. It does not show what every Syriac church read."
   },
   {
    "id": "p8",

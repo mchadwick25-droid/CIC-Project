@@ -1,0 +1,451 @@
+{
+ "schema_version": 1,
+ "work_key": "calvin-institutes-christian-religion-vol1-beveridg/institutes-of-the-christian-religion-book-i-of-the-knowledge",
+ "file": "calvin_institutes-christian-religion-vol1_beveridge1845.txt",
+ "title": "Institutes of the Christian Religion, Book I: knowing God the Creator",
+ "row_ids": [
+  "calvin_institutes-christian-religion-vol1_beveridge1845--institutes-of-the-christian-religion-book-i-of-the-knowledge"
+ ],
+ "work_lines": [
+  6558,
+  16962
+ ],
+ "in_brief": "Book I of John Calvin's Institutes, in Beveridge's 1845 English, treats knowing God as Creator. Calvin's 1559 letter says the work is meant to prepare candidates for ministry to study Scripture. Calvin argues against opponents, including those who rest Scripture's authority on the Church, and over images of God.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This is Book First of John Calvin's Institutes, on knowing God the Creator, in eighteen chapters, in Henry Beveridge's English translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67,
+     "words": "BY HENRY BEVERIDGE"
+    },
+    {
+     "line": 6293,
+     "words": "OF THE KNOWLEDGE OF GOD THE CREATOE."
+    },
+    {
+     "line": 6295,
+     "words": "Eighteen Chapters."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Calvin's letter to the reader, prefixed to the last edition he revised, is dated at Geneva on 1 August 1559.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5975,
+     "words": "[prefixed to the last edition, revised by the author.]"
+    },
+    {
+     "line": 6086,
+     "words": "Geneva, 1st August 1559."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Beveridge holds that the first edition was printed at Basle in 1536. He argues against others who infer an earlier one, of 1535 or before, from words of Calvin's own.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 211,
+     "words": "is that which was printed at Basle in 1536"
+    },
+    {
+     "line": 212,
+     "words": "there must have been an edition of a date not later than"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "Calvin says every edition after the first brought some improvement, but he was never satisfied until the work was arranged in its present order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5991,
+     "words": "but in every subsequent one the work has received some"
+    },
+    {
+     "line": 5994,
+     "words": "arranged in the order in which it now appears"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Calvin says his object here is to prepare candidates for the sacred office for the study of Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6063,
+     "words": "been, so to prepare and train candidates for the sacred office,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "Calvin calls it a summary of religion in all its parts, ordered to show readers what to look for in Scripture and where to place what it contains.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6067,
+     "words": "of religion in all its parts, and digested it"
+    },
+    {
+     "line": 6069,
+     "words": "to ascertain both what he ought chiefly to look for in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Calvin argues against opponents. He rejects the view that Scripture matters only as far as the Church grants it, and attacks Papists over images of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8493,
+     "words": "A most pernicious error has very generally prevailed"
+    },
+    {
+     "line": 10001,
+     "words": "accurately than the Papists, who prate about there having"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Book I deliberately treats knowledge of God as Creator only. Calvin leaves knowledge of God as Redeemer in Christ to later.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6809,
+     "words": "I speak only of that simple and primitive"
+    },
+    {
+     "line": 6823,
+     "words": "of these the former is now to be considered"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "This text is English translated from Latin. The translator says he also made constant use of the French version Calvin revised, printed at Geneva in 1562.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2180,
+     "words": "plain English, and so made accessible to every class of"
+    },
+    {
+     "line": 2215,
+     "words": "Constant use has"
+    },
+    {
+     "line": 2216,
+     "words": "also been made of the last French translation, revised by"
+    },
+    {
+     "line": 2217,
+     "words": "Calvin himself, and printed at Geneva in 1562. The Latin"
+    },
+    {
+     "line": 1950,
+     "words": "This must settle the question in favour of a Latin original"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Beveridge sees no ground for the charge that the text was altered after Calvin died. He used a 1559 copy, but took the 1671 Amsterdam edition as standard, with all its headings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2183,
+     "words": "There seems no ground for the allegation"
+    },
+    {
+     "line": 2186,
+     "words": "adulteration, the Translator availed himself of a copy of the"
+    },
+    {
+     "line": 2195,
+     "words": "as the standard ; and, accordingly, all the headings of books,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The footnotes are not all Calvin's Latin text: some give wording added in his French version, and Beveridge also took over notes from Tholuck's edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2211,
+     "words": "Tholuck, who has added a few occasional notes"
+    },
+    {
+     "line": 2232,
+     "words": "original, any difference of meaning or of expression which"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The outline titled Method and Arrangement, printed before Book I, is not Calvin's: it comes from an epitome of the Institutes by Gaspar Olevian.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6098,
+     "words": "METHOD A^^D ARUAXGE3IEXT,"
+    },
+    {
+     "line": 6102,
+     "words": "[from ax epitome of the institutions, by gaspar olevian.]"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held file is raw, uncorrected machine-read text of the Edinburgh 1845 volume, so words and punctuation are often garbled and need checking against a page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "OCR quality: Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "Beveridge quotes Calvin's later account of the first, much shorter version: he published it at Basle to defend persecuted believers in France from slander and win them sympathy abroad.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 260,
+     "words": "The occasion of my publishing"
+    },
+    {
+     "line": 262,
+     "words": "affront from my brethren"
+    },
+    {
+     "line": 266,
+     "words": "The work then published was not the dense and laboured"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "The last revision was printed at Geneva by Robert Stephen in 1559. Its title page says the work was now first arranged in four books and so enlarged as almost to be new.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1872,
+     "words": "edition printed at Geneva under Calvin's own eye by Robert"
+    },
+    {
+     "line": 1893,
+     "words": "in libros quatuor nunc primum digesta"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A sense of God is planted in every human mind",
+   "ref": "Book I, ch. 3",
+   "lines": [
+    6937,
+    7112
+   ],
+   "anchor": {
+    "line": 6959,
+    "words": "That there exists in tlie human mind"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C2.S1"
+   ],
+   "establishes": "Calvin argues that all people have some sense of God, and answers the charge that religion was invented by a crafty few to control the rest.",
+   "limit": "Calvin's argument, resting on heathen writers and examples he chooses; it is not evidence about what all peoples actually believe.",
+   "read_with": "Chapter 4 says this knowledge is stifled or corrupted."
+  },
+  {
+   "id": "p2",
+   "label": "Creation is not enough: Scripture works like glasses",
+   "ref": "Book I, ch. 6, sec. 1",
+   "lines": [
+    8190,
+    8262
+   ],
+   "anchor": {
+    "line": 8242,
+    "words": "aided by glasses, begin to read distinctly"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Calvin says God's works leave people without excuse, but Scripture, like glasses for weak eyes, is needed to show the true God clearly.",
+   "limit": "Calvin's teaching about knowing God as Creator; knowledge of God as Redeemer is deferred to Book II."
+  },
+  {
+   "id": "p3",
+   "label": "Scripture's authority, the Church, and the Spirit",
+   "ref": "Book I, ch. 7",
+   "lines": [
+    8433,
+    8796
+   ],
+   "anchor": {
+    "line": 8493,
+    "words": "A most pernicious error has very generally prevailed"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C5.S1b",
+    "C5.S1e",
+    "C6.S4"
+   ],
+   "establishes": "Calvin denies that Scripture's authority depends on the Church's decision and rests certainty on the Spirit's inward testimony. He reads Augustine as saying only that the Church's authority leads unbelievers towards the gospel.",
+   "limit": "A controversial case by one Reformer; the opposing view appears only as Calvin states it, and his reading of Augustine is his own."
+  },
+  {
+   "id": "p4",
+   "label": "Against those who leave Scripture for new revelations",
+   "ref": "Book I, ch. 9",
+   "lines": [
+    9394,
+    9597
+   ],
+   "anchor": {
+    "line": 9419,
+    "words": "Those who, rejecting Scripture, imagine that they have"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Calvin holds that the Spirit does not give new revelations but seals on the heart the teaching already in the written Word, and the two cannot be separated.",
+   "limit": "Aimed at people Calvin calls giddy men and enthusiasts, described only by him; the section heading names them Libertines."
+  },
+  {
+   "id": "p5",
+   "label": "Images in churches",
+   "ref": "Book I, ch. 11, sec. 12-13",
+   "lines": [
+    10438,
+    10535
+   ],
+   "anchor": {
+    "line": 10438,
+    "words": "I am not, however, so superstitious as to think that"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C2.S8",
+    "C7.S4"
+   ],
+   "establishes": "Calvin allows painting and sculpture but not images of God, and judges it better to keep images out of churches, citing the early centuries and Augustine.",
+   "limit": "His claim that churches had no images for five hundred years is made in argument, not checked here. He writes against Papists who defend images.",
+   "read_with": "Sections 1-11 give the longer case; sections 14-16 answer the council that approved images."
+  },
+  {
+   "id": "p6",
+   "label": "One God in three persons: why the words",
+   "ref": "Book I, ch. 13, sec. 2-6",
+   "lines": [
+    11067,
+    11365
+   ],
+   "anchor": {
+    "line": 11070,
+    "words": "distinctly sets it before us as existing in three persons."
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C2.S3",
+    "C2.S5"
+   ],
+   "establishes": "Calvin defends the words Trinity and Person as explaining what Scripture says. He says the ancient Church used 'consubstantial' to expose Arius, and defines a person as a distinct subsistence in the one essence.",
+   "limit": "A theologian's definition and his own telling of the Arian dispute, hostile to Arius. The proofs that Son and Spirit are God follow in later sections.",
+   "read_with": "Sections 7-20."
+  },
+  {
+   "id": "p7",
+   "label": "Providence when harm comes",
+   "ref": "Book I, ch. 17, sec. 7-11",
+   "lines": [
+    16015,
+    16332
+   ],
+   "anchor": {
+    "line": 16061,
+    "words": "If any thing adverse befalls him"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Calvin counsels the believer to look to God in adversity, to keep using ordinary means and blame wrongdoers, and to find in providence relief from fear of chance.",
+   "limit": "Counsel built on Calvin's doctrine that nothing happens apart from God's appointment. Section 8 also calls all adversity God's curse and a call to repentance, which a sufferer may find harsh.",
+   "read_with": "Chapter 16."
+  },
+  {
+   "id": "p8",
+   "label": "Does God cause the sins of the wicked?",
+   "ref": "Book I, ch. 18, sec. 3-4",
+   "lines": [
+    16718,
+    16961
+   ],
+   "anchor": {
+    "line": 16743,
+    "words": "Their first objection"
+   },
+   "speaker": "Calvin",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "Calvin says God is the author of what objectors say he merely permits, yet his will is one. The wicked stay guilty because they act from their own purpose, not in obedience.",
+   "limit": "Calvin's reply to objections, which appear as he frames them; he leans on Augustine and admits the matter exceeds human understanding.",
+   "read_with": "Sections 1-2 argue that God does more than permit."
+  }
+ ]
+}

@@ -245,16 +245,36 @@
      "words": "How happens this, since thou"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The 1890 editors rest the text on a damaged ninth-century Paris manuscript, the Agobardinus, and on Gagny's printing of 1545, which first published the work.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 489,
+     "words": "A = Parisin.  1622  saec.  IX  siue  Agobardinus",
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
+    },
+    {
+     "line": 547,
+     "words": "De  testimonio  animae  (AB)",
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
+    },
+    {
+     "line": 295,
+     "words": "est  Tertulliani  editio  ab  Ioanne  Gangneio",
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
    "looked_in": "the work and its notes, lines 14722-15165"
-  },
-  {
-   "field": "transmission",
-   "looked_in": "the work and its notes, lines 14722-15165, and the apparatus at the opening of the 1890 Latin text"
   }
  ],
  "passages": [
@@ -296,8 +316,8 @@
     "C13.S1",
     "C4.S2",
     "C3.S1",
-    "C3.S6",
-    "C12.S5"
+    "C3.S2",
+    "C3.S6"
    ],
    "establishes": "Curses point to demons and Satan, who trapped the first man, whose sin passed condemnation to all. He teaches judgement, endless bliss or misery and the body's return, citing talk of the dead.",
    "limit": "One writer's statement of the teaching, set beside pagan habits he reads in his own way."

@@ -59,7 +59,7 @@
    "field": "date",
    "statement": "Bardenhewer's 1924 handbook dates the book to the beginning of 413.",
    "basis": "other_source",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
@@ -157,7 +157,7 @@
   {
    "id": "c9",
    "field": "audience",
-   "statement": "He writes against a view held among fellow Christians. He calls those who think otherwise brothers and urges them to give up their opinion.",
+   "statement": "He writes against a view held among fellow Christians. He calls those who think otherwise brothers and says they ought to give up their opinion.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -204,7 +204,7 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "This is Zycha's text in volume 41 of the Vienna corpus, printed 1900, with the manuscript variants below the page. The file is an uncorrected scan.",
+   "statement": "This is Zycha's text in volume 41 of the Vienna corpus, 1900, with manuscript variants below the page. The file is an uncorrected scan; a machine-corrected transcription of the work is also held.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -215,6 +215,11 @@
     {
      "line": 4,
      "words": "Publication Date: 1900"
+    },
+    {
+     "file": "augustine_de-fide-et-operibus-lat_zycha1900-csel41-tei.txt",
+     "line": 8,
+     "words": "machine-corrected transcription of the CSEL scan"
     }
    ]
   },
@@ -228,6 +233,10 @@
     {
      "line": 452,
      "words": "II. DE FIDE ET OPERIBVS."
+    },
+    {
+     "line": 454,
+     "words": "Codex olim Corbeiensis nunc Parisinus"
     },
     {
      "line": 497,
@@ -257,10 +266,9 @@
    },
    "speaker": "Augustine, reporting the view he opposes",
    "questions": [
-    "C7.S1",
-    "C4.S5"
+    "C7.S1"
    ],
-   "establishes": "Some held that all should be baptised, even those who refused to leave evil living, and taught morals afterwards; Augustine says pity for people caught in unlawful marriages drove them.",
+   "establishes": "Some held that all should be baptised, even those who refused to leave evil living, and taught morals afterwards; Augustine suggests that pity for people caught in unlawful marriages moved them.",
    "limit": "This is an opponent's position as Augustine states it, with his guess at their motive. It is not his own view."
   },
   {
@@ -269,7 +277,7 @@
    "ref": "sections 6-7",
    "lines": [
     4078,
-    4221
+    4176
    ],
    "anchor": {
     "line": 4127,
@@ -285,10 +293,10 @@
   {
    "id": "p3",
    "label": "Teaching candidates before baptism",
-   "ref": "sections 9-10",
+   "ref": "sections 8-9",
    "lines": [
-    4222,
-    4339
+    4178,
+    4283
    ],
    "anchor": {
     "line": 4277,
@@ -296,11 +304,10 @@
    },
    "speaker": "Augustine, answering his opponents' objection",
    "questions": [
-    "C7.S1",
-    "C7.S5"
+    "C7.S1"
    ],
    "establishes": "Catechumens were taught faith and conduct before baptism, more intensely once they gave in their names as candidates; he mentions fasting, exorcisms and abstaining from marital relations in those days.",
-   "limit": "Augustine arguing for a practice he knows; it describes what he expects of candidates, not what every church or candidate did."
+   "limit": "Augustine arguing from a practice he and his readers had been through; it does not show what every church or candidate did."
   },
   {
    "id": "p4",
@@ -378,7 +385,7 @@
     "C8.S4",
     "C10.S7"
    ],
-   "establishes": "He says prostitutes, actors and others in openly shameful trades were not admitted unless they broke with them, and discusses doubtful marriage cases, including a faithful concubine.",
+   "establishes": "He says prostitutes, actors and others in openly shameful trades were not admitted unless they broke with them, and discusses doubtful marriage cases, including a concubine who vows to know no other man.",
    "limit": "His account of church custom and his judgement of hard cases; he calls some marriage questions obscure and leaves them open."
   },
   {
@@ -396,9 +403,11 @@
    "speaker": "Augustine",
    "questions": [
     "C4.S1",
-    "C7.S1"
+    "C7.S1",
+    "C4.S5",
+    "C7.S5"
    ],
-   "establishes": "He sums up: tolerate the wicked without dropping discipline, teach candidates how to live as well as what to believe, and promise no eternal life to faith without works.",
+   "establishes": "He wants both baptism and a Christian life, and names remedies for sins: exclusion, penance, private correction, the Lord's Prayer. He concludes: bear with the wicked, teach conduct, promise nothing to dead faith.",
    "limit": "His own summary of his argument in this book; read it with his other works for his teaching on grace."
   }
  ]

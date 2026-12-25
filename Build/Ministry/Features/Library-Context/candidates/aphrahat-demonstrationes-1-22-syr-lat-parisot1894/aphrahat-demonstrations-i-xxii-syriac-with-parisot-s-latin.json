@@ -1,0 +1,524 @@
+{
+ "schema_version": 1,
+ "work_key": "aphrahat-demonstrationes-1-22-syr-lat-parisot1894/aphrahat-demonstrations-i-xxii-syriac-with-parisot-s-latin",
+ "file": "aphrahat_demonstrationes-1-22-syr-lat_parisot1894.txt",
+ "title": "Aphrahat's Demonstrations I to XXII (Parisot's Latin)",
+ "row_ids": [
+  "aphrahat_demonstrationes-1-22-syr-lat_parisot1894--aphrahat-demonstrations-i-xxii-syriac-with-parisot-s-latin-2",
+  "aphrahat_demonstrationes-1-22-syr-lat_parisot1894--aphrahat-demonstrations-i-xxii-syriac-with-parisot-s-latin"
+ ],
+ "work_lines": [
+  4268,
+  59669
+ ],
+ "in_brief": "Twenty-two Syriac discourses by Aphrahat, the Persian Sage, read here only in Parisot's Latin. The author dates ten to 336-337 and twelve to 343-344. They answer a correspondent on faith and Christian life, and the later ones argue largely against Jewish teaching.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Parisot presents these as the work of Aphrahat, the Persian Sage, also called James; the author does not give his name, and later writers and copyists supply it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1171,
+     "words": "Aphraates, qui propriam celavit personam"
+    },
+    {
+     "line": 630,
+     "words": "qui de se ipso expresse siluerat"
+    },
+    {
+     "line": 529,
+     "words": "Aphraates, in libro Paradisi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Gennadius, writing about 495, and an Armenian version of nineteen pieces credited this work to James of Nisibis. Parisot rejects this and holds that a shared by-name caused the mistake.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 508,
+     "words": "quo falsae Gennadii et Armenorum adsertiones eum spoliaverant"
+    },
+    {
+     "line": 1446,
+     "words": "ad annum 495 persequitur"
+    },
+    {
+     "line": 1599,
+     "words": "Aphraatis tractatus numero undeviginti"
+    },
+    {
+     "line": 1656,
+     "words": "neminique dubium erit quin e cognomine utrique communi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Parisot argues the author was a monk and held church rank, probably as a bishop. He grants that two key passages are ambiguous, and reports recent doubt that he was a monk.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 892,
+     "words": "eam auctoris nostri condicionem in dubitationem nuper tentaverint"
+    },
+    {
+     "line": 965,
+     "words": "dubiae esse significationis"
+    },
+    {
+     "line": 1005,
+     "words": "iure inferimus virum in sacra hierarchia"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The author dates the first ten to year 648 of Alexander and the other twelve to 655, which Parisot converts to 336-337 and 343-344. Demonstration XIV is itself dated February 655.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59308,
+     "words": "Decem priores exaravi anno sexcentesimo"
+    },
+    {
+     "line": 59312,
+     "words": "duodecim autem illas posteriores anno sexcentesimo"
+    },
+    {
+     "line": 813,
+     "words": "Macedonis confectas (336-337 post Christum)"
+    },
+    {
+     "line": 42450,
+     "words": "Scripta est epistola haec mense februario"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Parisot reports that Georgius, bishop of the Arabs, sharply criticised the author's teaching on soul and spirit. Parisot largely defends that, but calls the author's view that souls sleep after death an error.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2823,
+     "words": "Iniquiorem ergo se iudicem praebet Georgius"
+    },
+    {
+     "line": 2842,
+     "words": "At magis a veritate deflexit Aphraates"
+    },
+    {
+     "line": 2856,
+     "words": "Praedicto autem errore de hypnopsychia suscepto"
+    },
+    {
+     "line": 517,
+     "words": "Ita Georgii, episcopi Arabum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "Parisot concludes that the author lived under the Persian king, and that Roman Nisibis was not his home. A late copyist calls him bishop of Saint Matthew's, a monastery near Mosul.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 741,
+     "words": "minime vero potuit Nisibi tanquam in patria sede habitare"
+    },
+    {
+     "line": 742,
+     "words": "certis Demonstrationum locis colligimus eum sub ditione regis Persidis"
+    },
+    {
+     "line": 646,
+     "words": "Sapiens Aphraates est lacobus, episcopus sancti Matthaei"
+    },
+    {
+     "line": 773,
+     "words": "e regione urbis Mossulensis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The edition opens with an inquirer's letter, which is not Aphrahat's writing, asking what faith rests on and what works it needs. The first Demonstration answers it and promises things not asked.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4349,
+     "words": "Ante omnia autem, quod mihi magis est necessarium"
+    },
+    {
+     "line": 4468,
+     "words": "Accepi, carissime, tuas litteras"
+    },
+    {
+     "line": 4480,
+     "words": "alia quae non petisti, Deo invocato, te edocebo"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Parisot takes the correspondent to be a monk set over others. At the close the author says he wrote for brothers, children of God's Church, wherever the writings travel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1175,
+     "words": "declarat. Virum enim monachum"
+    },
+    {
+     "line": 59155,
+     "words": "Hasce commentationes conscripsi fratribus nostris"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The work is twenty-two set-topic pieces, each opening with the next letter of the Syriac alphabet, in two groups. A twenty-third stands outside that series and is in another volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1110,
+     "words": "Dissertationes viginti duae , secundum alphabetum digestae"
+    },
+    {
+     "line": 59306,
+     "words": "Sermones illos viginti duo ad ordinem"
+    },
+    {
+     "line": 1111,
+     "words": "addita alia vigesima tertia extra ordinem"
+    },
+    {
+     "line": 10,
+     "words": "Demonstration XXIII is in tomus II (1907)"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The author says he wrote according to the mind of the whole Church, not one man's opinion, and that another wise teacher may explain some points differently.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59322,
+     "words": "consignata, non secundum unius"
+    },
+    {
+     "line": 59455,
+     "words": "a nobis relatas aliter ab alio"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The later group argues largely against Jewish teaching and practice, in sharp terms, including that a bill of divorce stands against the Jews. This is one Christian side of a dispute.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29956,
+     "words": "est adversum vos libellus repudii"
+    },
+    {
+     "line": 1262,
+     "words": "Aliter de ceteris dicendum erit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "Parisot says the author wrote a pure and polished Syriac, as his own native speech. This edition's Latin is a translation of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 762,
+     "words": "syriaco, et quidem pure et culte"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Parisot's 1894 edition prints the Syriac, checked against British Museum manuscripts and Wright's 1869 text, beside his own Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4188,
+     "words": "Dum ad duos illos codices Nitrianos"
+    },
+    {
+     "line": 490,
+     "words": "anno 1869 Londini textum syriacum edidit"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1894"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Parisot dates the oldest British Museum copies to 474, for the first ten, written at Edessa, and 510. Gwynn's English volume dates the second 512. A third is sixth-century by its script.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3607,
+     "words": "septembri 474) in urbe Edessa"
+    },
+    {
+     "line": 3769,
+     "words": "anni 510 post Christum"
+    },
+    {
+     "line": 3398,
+     "words": "saeculum sextum prodit"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 13079,
+     "words": "contains the first ten, and is dated 474"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 13080,
+     "words": "a second, dated 512, containing the remaining"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The held editors differ on his origin. Parisot says neither his name nor the title Persian Sage proves Persian birth; Gwynn's English volume holds that he was Persian by nationality.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 761,
+     "words": "At neque ex appellatione Sapientis Persae"
+    },
+    {
+     "file": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml",
+     "line": 13261,
+     "words": "That the author was of Persian nationality"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Only the Latin is readable in this scan. Parisot's word for monks covers several Syriac names, most often one meaning literally 'sons of the covenant', people vowed to continence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10,
+     "words": "only the Latin pages are usable"
+    },
+    {
+     "line": 3286,
+     "words": "verum ad coenobitas appellandos"
+    },
+    {
+     "line": 3291,
+     "words": "Sed saepius vocantur"
+    },
+    {
+     "line": 3292,
+     "words": "filii foederis"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What faith includes, and the works that belong on it",
+   "ref": "Demonstration I, 17-20",
+   "lines": [
+    6151,
+    6527
+   ],
+   "anchor": {
+    "line": 6359,
+    "words": "Haecautem est fides : ut homo"
+   },
+   "speaker": "Aphrahat (in Parisot's Latin)",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "States faith as belief in God the maker, the law, the Spirit in the prophets, Christ, resurrection and baptism, then lists conduct that faith requires.",
+   "limit": "One teacher's summary to an inquirer, not an agreed creed; Parisot says it is not a confession formula."
+  },
+  {
+   "id": "p2",
+   "label": "The dead sleep until the Judge comes",
+   "ref": "Demonstration VIII, 18-23",
+   "lines": [
+    24181,
+    24630
+   ],
+   "anchor": {
+    "line": 24367,
+    "words": "Fides autem nostra docet homines"
+   },
+   "speaker": "Aphrahat (in Parisot's Latin)",
+   "questions": [
+    "C3.S5",
+    "C3.S1"
+   ],
+   "establishes": "Compares death to sleep: the just rest gladly, the wicked uneasily, and nobody has yet received reward or punishment. That waits for the Judge. The Spirit the just received returns to the Lord meanwhile.",
+   "limit": "One author's teaching, which Parisot counts an error. Parisot notes that the Armenian version drops sections 21-22 and sends souls of the just to God and sinners to gehenna."
+  },
+  {
+   "id": "p3",
+   "label": "Christ's Passover: the supper, the three days, the date",
+   "ref": "Demonstration XII, 5-8",
+   "lines": [
+    30122,
+    30672
+   ],
+   "anchor": {
+    "line": 30142,
+    "words": "6. Manducavit igitur Salvator noster"
+   },
+   "speaker": "Aphrahat (in Parisot's Latin)",
+   "questions": [
+    "C7.S6",
+    "C7.S2",
+    "C11.S1"
+   ],
+   "establishes": "Recounts the supper words, puts the supper on the fourteenth and the passion on the fifteenth, counts the three days from the supper, and contrasts Christian keeping with the Jewish Passover.",
+   "limit": "A polemical argument from one Persian writer; his timing of the passion and three days is his own reckoning."
+  },
+  {
+   "id": "p4",
+   "label": "Charges against church leaders, sent to Seleucia-Ctesiphon",
+   "ref": "Demonstration XIV, 1-3",
+   "lines": [
+    33095,
+    33557
+   ],
+   "anchor": {
+    "line": 33340,
+    "words": "3. Surrrexerunt enim in populo nostro"
+   },
+   "speaker": "Bishops, presbyters, deacons and church gathered, in a letter Aphrahat says he wrote (Parisot's Latin)",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "A letter in the name of a gathering of clergy and church accuses leaders 'in our people' of greed, lending at interest, unjust judging and feeding themselves instead of the flock.",
+   "limit": "One side of a quarrel, told largely in scripture's words; the accusations are sweeping and are not proof of each leader's conduct."
+  },
+  {
+   "id": "p5",
+   "label": "Answering Jews who object to calling Jesus God",
+   "ref": "Demonstration XVII, 1-8",
+   "lines": [
+    45259,
+    46123
+   ],
+   "anchor": {
+    "line": 45259,
+    "words": "daeos [instituimus] , qui contra populum"
+   },
+   "speaker": "Aphrahat (in Parisot's Latin)",
+   "questions": [
+    "C1.S2",
+    "C11.S1"
+   ],
+   "establishes": "Quotes the objection, firmly holds that Jesus is God come from God, then argues that scripture itself gives the names god and son to people, so the titles are not strange.",
+   "limit": "The objection is reported by Aphrahat in order to answer it; it is not a Jewish writer's own text. Scan noise breaks up the Latin of sections 2 and 3."
+  },
+  {
+   "id": "p6",
+   "label": "Why to give to the poor",
+   "ref": "Demonstration XX, 1-5",
+   "lines": [
+    50686,
+    51124
+   ],
+   "anchor": {
+    "line": 50686,
+    "words": "1. Magnum et laudabile est donum"
+   },
+   "speaker": "Aphrahat (in Parisot's Latin)",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "Praises giving from one's own labour and gathers commands on the poor, wages and strangers, ending with the judgment, where feeding or neglecting the poor is feeding or neglecting Christ.",
+   "limit": "Exhortation built from quotations; it shows what was urged, not what people actually gave."
+  },
+  {
+   "id": "p7",
+   "label": "Comfort for those persecuted now",
+   "ref": "Demonstration XXI, 21-23",
+   "lines": [
+    56192,
+    56671
+   ],
+   "anchor": {
+    "line": 56192,
+    "words": "21. Hasce tibi commentationes"
+   },
+   "speaker": "Aphrahat (in Parisot's Latin)",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Says he wrote to comfort those now persecuted for Jesus. Lists sufferers from Abel to the apostles, recalls Diocletian's persecution in the West, and says the like has happened in his own time.",
+   "limit": "Written inside a dispute with Jews; the lines just before say that those who persecuted Jesus took his blood on themselves and on their sons. The last lines are partly lost in scan noise."
+  },
+  {
+   "id": "p8",
+   "label": "Death, Adam and Christ breaking the house of the dead",
+   "ref": "Demonstration XXII, 1-5",
+   "lines": [
+    56695,
+    57075
+   ],
+   "anchor": {
+    "line": 56877,
+    "words": "4. Quando autem advenit lesus, in-"
+   },
+   "speaker": "Aphrahat (in Parisot's Latin)",
+   "questions": [
+    "C1.S3"
+   ],
+   "establishes": "Teaches that death reigned from Adam, that Jesus died, entered death's realm, broke its gates and left a promise of life that undoes it.",
+   "limit": "A vivid dramatic telling with speeches given to Death; it is preaching imagery, not a systematic account of the dead."
+  }
+ ]
+}

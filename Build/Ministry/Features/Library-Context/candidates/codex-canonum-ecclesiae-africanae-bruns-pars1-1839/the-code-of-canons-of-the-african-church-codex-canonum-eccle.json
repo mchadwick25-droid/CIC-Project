@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "work_key": "codex-canonum-ecclesiae-africanae-bruns-pars1-1839/the-code-of-canons-of-the-african-church-codex-canonum-eccle",
+ "file": "codex-canonum-ecclesiae-africanae_bruns-pars1-1839.txt",
+ "title": "The Code of Canons of the African Church (Carthage, 419), Latin text",
+ "row_ids": [
+  "codex-canonum-ecclesiae-africanae_bruns-pars1-1839--the-code-of-canons-of-the-african-church-codex-canonum-2",
+  "codex-canonum-ecclesiae-africanae_bruns-pars1-1839--the-code-of-canons-of-the-african-church-codex-canonum"
+ ],
+ "work_lines": [
+  11001,
+  14108
+ ],
+ "in_brief": "A Latin record of an African church council at Carthage, with numbered canons, earlier African decisions and letters. It covers a dispute with Rome over appeals, measures about Donatists, and canons on grace. It gives the African bishops' side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A record of an African church council: minutes with speeches, items numbered to 138, acts of earlier African councils, and letters exchanged with other churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11001,
+     "words": "CODEX CANONUM ECCLESIAE"
+    },
+    {
+     "line": 11721,
+     "words": "Kecitata sunt etiam in ista synodo diversa concilia"
+    },
+    {
+     "line": 13954,
+     "words": "CXXXVIII. Incipit epistola concilii, Africani ad papam"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The opening session at Carthage is dated by consuls, after the consulship of Honorius (twelfth) and Theodosius. An editorial note gives the year of the collection as 419.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11003,
+     "words": "P est censulablum gloriosissimerum imperatomm, Honorii XII."
+    },
+    {
+     "line": 11013,
+     "words": "Codicem canonum, ex diversis ecclesiae Africanae conciliis anno"
+    },
+    {
+     "line": 11050,
+     "words": "Chr. 419 collectum, ex mss. codd."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The speakers include Aurelius of Carthage, who opens the session, Alypius of Thagaste, Augustine of Hippo, and Faustinus of Potentia, legate of the Roman church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11019,
+     "words": "im seoretario basilico Fausti, cum Aurelius papa"
+    },
+    {
+     "line": 11722,
+     "words": "transactis temporibus Aurelii"
+    },
+    {
+     "line": 11136,
+     "words": "Et cum recitaret, Alypius"
+    },
+    {
+     "line": 11230,
+     "words": "Cumque recitarentur *) , Augustinus episcopus"
+    },
+    {
+     "line": 11046,
+     "words": "Faustinus episcopus plebis Potentinae,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "At the session, instructions from Zosimus of Rome to his legates were read. They quoted as Nicene a rule on bishops' appeals to Rome, which the Africans questioned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11124,
+     "words": "Daniel notarius recitavit Commonitorium : Fratri Faustino et"
+    },
+    {
+     "line": 11130,
+     "words": "lta enim dixerunt fratres in Nicaeno"
+    },
+    {
+     "line": 11140,
+     "words": "adhuc tamen me movet, quomodo"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Bruns's note identifies the appeal rule, quoted in Zosimus's instructions as Nicene, with a canon of the council of Sardica.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11132,
+     "words": ".. Placuit autem, ut sr episcopus accusatus fuerit ete. Cono."
+    },
+    {
+     "line": 11226,
+     "words": "Osius Episcopus dixit: Quid. me adliuo moveat etc. Conc."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The record gives the African bishops' side. In the closing letter they say the Nicene copies from Alexandria and Constantinople contain nothing about envoys sent from Rome to judge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14070,
+     "words": "aliqui tamquam a tuae sanctitatis latere mittantur, nulla"
+    },
+    {
+     "line": 14073,
+     "words": "Nicaeni concilü exinde transmisistis , in concilüs verioribus,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Besides its own minutes and canons, it holds letters to Boniface and Celestine, bishops of Rome, and instructions for envoys to the emperors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13711,
+     "words": "Bonifacium urbis Romae episcopum per Faustinum"
+    },
+    {
+     "line": 13954,
+     "words": "CXXXVIII. Incipit epistola concilii, Africani ad papam"
+    },
+    {
+     "line": 12670,
+     "words": "Commonitorium fratribus Theasio et Evodio, legatis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The letter to Celestine calls Boniface his predecessor and reports that the priest Apiarius, whose case had gone to Rome, confessed to the charges after a three-day hearing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14079,
+     "words": "praedecessori*) vestro a nobis"
+    },
+    {
+     "line": 14022,
+     "words": "in confessionem cunctorum objectorum flagitiorum"
+    },
+    {
+     "line": 14013,
+     "words": "tamen laboriosissimo agitato judicio"
+    },
+    {
+     "line": 13983,
+     "words": "quem tua sanctitas credens appellasse"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The session took into its acts canons from earlier African councils, held while Aurelius was bishop of Carthage, including a council at Hippo.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11721,
+     "words": "Kecitata sunt etiam in ista synodo diversa concilia"
+    },
+    {
+     "line": 11725,
+     "words": "De concilio, quod Hippone Regio factum est."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Many canons appear here only as a heading or opening words with a reference to an earlier council. The full wording must be sought elsewhere.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11355,
+     "words": "Univershm concilium dixit: Deo propitio, pari professione"
+    },
+    {
+     "line": 11750,
+     "words": "XXXV. Ut episcopi vel clerici non. facile filios suos"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Bruns's 1839 Latin edition repeats the African councils from Mansi's collection, with variant readings in footnotes. Neander wrote the preface.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 233,
+     "words": "Concilia igitur Orientalia atque Africana"
+    },
+    {
+     "line": 67,
+     "words": "CUM PRAEFATIONE D."
+    },
+    {
+     "line": 11054,
+     "words": "bunc codicem ad utramque editionem Justellianam et mss. nonnullos"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editorial note says Justel had published the collection from manuscripts, and that the text printed was checked against his editions and further manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11052,
+     "words": "ruptum ediderat Chr. Justellus"
+    },
+    {
+     "line": 11054,
+     "words": "bunc codicem ad utramque editionem Justellianam et mss. nonnullos"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The text is in Latin. The bishops also speak of Greek copies of the Nicene canons and ask for authentic copies from eastern churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11141,
+     "words": "remus Graeca exemplaria hujus synodi Nicaenae"
+    },
+    {
+     "line": 13829,
+     "words": "si aliis etiam tuae placuerit sanctitati"
+    },
+    {
+     "line": 13823,
+     "words": "quia hic in nullo codice Graeco"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This copy is a raw scan: words and names are often garbled, and footnotes break into the text. Check exact wording against a clean copy before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11003,
+     "words": "P est censulablum gloriosissimerum imperatomm, Honorii XII."
+    },
+    {
+     "line": 11355,
+     "words": "Univershm concilium dixit: Deo propitio"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Opening session: Rome's instructions and the Nicene question",
+   "ref": "Opening session",
+   "lines": [
+    11001,
+    11301
+   ],
+   "anchor": {
+    "line": 11124,
+    "words": "Daniel notarius recitavit Commonitorium : Fratri Faustino et"
+   },
+   "speaker": "Council minutes: Aurelius, the legate Faustinus, Alypius, Augustine and others",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "African bishops say they will keep Nicaea, question a rule Rome quotes as Nicene, and propose asking eastern churches for authentic copies.",
+   "limit": "One council's minutes, kept by the African side. Alypius and Augustine accept the disputed points only provisionally, while the Nicene text is checked."
+  },
+  {
+   "id": "p2",
+   "label": "Those baptised as children among the Donatists",
+   "ref": "Canon 57",
+   "lines": [
+    11946,
+    12014
+   ],
+   "anchor": {
+    "line": 11950,
+    "words": "Unde quoniam superiori concilio"
+   },
+   "speaker": "A single voice addressing the council, not named in these lines",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Those baptised as children among Donatists, received by laying on of hands and not rebaptised, should not be barred from becoming clergy.",
+   "limit": "A Catholic ruling about Donatists, argued from a shortage of clergy. It is not the Donatists' own account of their baptism."
+  },
+  {
+   "id": "p3",
+   "label": "Gentle dealing with Donatists and receiving their clergy",
+   "ref": "Canons 66-69",
+   "lines": [
+    12015,
+    12104
+   ],
+   "anchor": {
+    "line": 12017,
+    "words": "Deinde pertractatis et consideratis omnibus quae utilitati"
+   },
+   "speaker": "The African council's decisions",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The council chooses gentle dealing, asks judges to record Donatist divisions, tells Rome and others it needs to receive Donatist clergy in rank, and sends envoys.",
+   "limit": "Catholic policy at one stage of the quarrel. Calling Donatists in error is the council's judgement, and later canons here ask for legal pressure."
+  },
+  {
+   "id": "p4",
+   "label": "Envoys ask the emperors to act against Donatists",
+   "ref": "Canon 93",
+   "lines": [
+    12658,
+    12776
+   ],
+   "anchor": {
+    "line": 12670,
+    "words": "Commonitorium fratribus Theasio et Evodio, legatis"
+   },
+   "speaker": "The council's written instructions to its envoys Theasius and Evodius",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "The bishops ask imperial protection against Circumcellion violence, fines for heretic ordinations and on landholders who host them, and limits on gifts and inheritance for persisting Donatists.",
+   "limit": "The Catholic bishops' own request and their account of Donatist violence. It shows what was asked, not what the emperors granted."
+  },
+  {
+   "id": "p5",
+   "label": "Canons on infant baptism, original sin and grace",
+   "ref": "Canons 108-116",
+   "lines": [
+    13117,
+    13326
+   ],
+   "anchor": {
+    "line": 13137,
+    "words": "Item placuit, ut quicumque parvulos recentes ab uteris"
+   },
+   "speaker": "A council at Carthage, under a heading against Pelagius and Caelestius",
+   "questions": [
+    "C4.S2",
+    "C4.S1"
+   ],
+   "establishes": "Anathemas on those who say Adam would have died anyway, deny original sin in infants, or say commandments can be kept without grace.",
+   "limit": "Condemnations framed by one side. They state what may not be said and do not give the opponents' arguments."
+  },
+  {
+   "id": "p6",
+   "label": "Letter to Boniface on Apiarius and appeals",
+   "ref": "Canon 134",
+   "lines": [
+    13710,
+    13848
+   ],
+   "anchor": {
+    "line": 13741,
+    "words": "domine frater. Apiarius"
+   },
+   "speaker": "Aurelius, Valentinus and the African council, to Boniface of Rome",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The council reports restoring Apiarius and says it will observe the two rules Rome cited, on appeals and clergy cases, until the Nicene text is checked.",
+   "limit": "A courteous interim letter from the Africans. It records their position, not Rome's reply."
+  },
+  {
+   "id": "p7",
+   "label": "Letter to Celestine against hearing African cases in Rome",
+   "ref": "Canon 138",
+   "lines": [
+    13954,
+    14108
+   ],
+   "anchor": {
+    "line": 14070,
+    "words": "aliqui tamquam a tuae sanctitatis latere mittantur"
+   },
+   "speaker": "The African council, writing to Celestine of Rome",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The council asks Rome not to readmit those Africans have excommunicated or send envoys to judge, holding that cases belong in their own provinces.",
+   "limit": "One regional church's letter in one dispute. It argues from Nicaea about jurisdiction; it is not a statement on everything Rome's bishop may do."
+  },
+  {
+   "id": "p8",
+   "label": "Divorce and remarriage; approved prayers",
+   "ref": "Canons 102-103",
+   "lines": [
+    12973,
+    12991
+   ],
+   "anchor": {
+    "line": 12977,
+    "words": "ut secundum evangelicam et apostolicam"
+   },
+   "speaker": "An African council's canons",
+   "questions": [
+    "C8.S4",
+    "C7.S3"
+   ],
+   "establishes": "Separated spouses are not to marry another but remain so or be reconciled; prayers used at the altar should be ones approved or gathered by the prudent.",
+   "limit": "Rules that show what bishops wanted, not what people did. The scan is damaged in places and the prayer canon has variant wordings."
+  }
+ ]
+}

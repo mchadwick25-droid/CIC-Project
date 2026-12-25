@@ -121,7 +121,7 @@
   {
    "id": "c7",
    "field": "uncertainty",
-   "statement": "The editor's footnote says the tract shows no trace of Montanism. The Neander and Kaye chronologies printed in the same volume both place it among Tertullian's Montanist writings.",
+   "statement": "The American editor says the tract shows no trace of Montanism. In the tables printed in the same volume, Neander lists it among the Montanist writings and Kaye among the probably Montanist.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -136,6 +136,14 @@
     {
      "line": 1143,
      "words": "III. Montanist (probably)."
+    },
+    {
+     "line": 1088,
+     "words": "33. Ad Scapulam."
+    },
+    {
+     "line": 1145,
+     "words": "28. Ad Scapulam."
     }
    ]
   },
@@ -199,7 +207,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "He tells of persecuting rulers who lost their sight, fell sick or were painfully reminded of their sin, as warnings. The link to God's anger is his reading of events.",
+   "statement": "He tells of persecuting rulers who lost their sight, fell sick or remembered their sin at the end. God's anger is his reading of events; the editor notes that Kaye judges such stories unfavourably.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -210,6 +218,10 @@
     {
      "line": 8777,
      "words": "Vigellius Saturninus, who first here used the sword against us"
+    },
+    {
+     "line": 8776,
+     "words": "who speaks unfavourably of them"
     }
    ]
   },
@@ -229,16 +241,68 @@
      "words": "Pudens, too, at once dismissed a Christian"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The English \"fundamental human right\" is the translator's wording. The held Latin says it is a matter of human law and natural power for each person to worship what he thinks right.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8685,
+     "words": "a fundamental human right, a privilege of nature"
+    },
+    {
+     "line": 51271,
+     "words": "iuris et naturalis potestatis est",
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Oehler's 1853 introduction lists copies in fifteenth-century manuscripts at Vienna and Florence. He rates the Vienna one a poorer copy, much corrected.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 305,
+     "words": "Vindobonensis",
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+    },
+    {
+     "line": 311,
+     "words": "10.  Ad  Scapulam",
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+    },
+    {
+     "line": 323,
+     "words": "Liber  notae  peioris",
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+    },
+    {
+     "line": 388,
+     "words": "chartac.  saec.  XV",
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+    },
+    {
+     "line": 393,
+     "words": "9.  Ad  Scapulam",
+     "file": "tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+    }
+   ]
   }
  ],
  "gaps": [
   {
-   "field": "transmission",
-   "looked_in": "the work and its notes, lines 8640-8964, and the heading of Oehler's apparatus for Ad Scapulam"
-  },
-  {
    "field": "place",
    "looked_in": "the work, lines 8655-8913: it speaks of Carthage but no line read states where it was written"
+  },
+  {
+   "field": "date",
+   "looked_in": "the year of Scapula's governorship: a note in Oehler's 1853 edition, lines 51210-51232, gives one, but the scan is damaged there"
   }
  ],
  "passages": [
@@ -259,7 +323,7 @@
     "C9.S3"
    ],
    "establishes": "Each should worship by conviction, and compelled sacrifice does the gods no service. Christians honour the emperor as second to God and offer prayer, not blood, for his safety.",
-   "limit": "A plea from a persecuted side, made to a Roman official. It states what this writer claims for his community, not how Christians later used power."
+   "limit": "A plea from a persecuted side, made to a Roman official. It states what this writer claims for his community."
   },
   {
    "id": "p2",

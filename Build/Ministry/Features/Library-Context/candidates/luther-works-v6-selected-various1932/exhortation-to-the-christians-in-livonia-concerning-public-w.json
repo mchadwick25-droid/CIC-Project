@@ -1,0 +1,368 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v6-selected-various1932/exhortation-to-the-christians-in-livonia-concerning-public-w",
+ "file": "luther_works-v6-selected_various1932.txt",
+ "title": "Exhortation to the Christians in Livonia on worship and unity (1525)",
+ "row_ids": [
+  "luther_works-v6-selected_various1932--exhortation-to-the-christians-in-livonia"
+ ],
+ "work_lines": [
+  7222,
+  7701
+ ],
+ "in_brief": "Luther writes to Christians and preachers in Livonia after hearing of faction over worship practices. External ceremonies are free and do not save, he says, but love requires preachers to give up private preferences, agree on a common use, and teach that it is not a command of God.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition's editor says Luther wrote this letter; the writer speaks of Wittenberg and of hearing of the trouble from witnesses.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7274,
+     "words": "In response to this, Luther wrote the letter"
+    },
+    {
+     "line": 7428,
+     "words": "However I have heard through credible witnesses"
+    },
+    {
+     "line": 7700,
+     "words": "At Wittenberg on the Saturday after Trinity Sunday"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The letter is headed June 17, 1525, and was signed off at Wittenberg on the Saturday after Trinity Sunday.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7409,
+     "words": "June 17, 1525"
+    },
+    {
+     "line": 7700,
+     "words": "At Wittenberg on the Saturday after Trinity Sunday"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "The text disagrees with itself: the heading says 1525 but the closing line prints 1529. The editor's account of June 1525 supports the heading, so 1529 is probably an error.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7701,
+     "words": "the year 1529."
+    },
+    {
+     "line": 7409,
+     "words": "June 17, 1525"
+    },
+    {
+     "line": 7271,
+     "words": "he went to Wittenberg, arriving in"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It is addressed to all the Christians in Livonia together with their pastors and preachers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7412,
+     "words": "To all beloved Christians in Livonia"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer has heard that faction has arisen because some preachers teach and act each according to his own judgment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7429,
+     "words": "faction and disunion have arisen among you also"
+    },
+    {
+     "line": 7431,
+     "words": "according to whatever each one thinks"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The editor says Melchior Hoffmann, a lay preacher at Dorpat whose theological fitness the Evangelical Council doubted, came to Wittenberg in June 1525 seeking Luther's help.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7241,
+     "words": "Melchior Hoffmann is the central figure"
+    },
+    {
+     "line": 7267,
+     "words": "But the Council was not satisfied"
+    },
+    {
+     "line": 7270,
+     "words": "After his first efforts had"
+    },
+    {
+     "line": 7252,
+     "words": "gone to Dorpat"
+    },
+    {
+     "line": 7271,
+     "words": "he went to Wittenberg, arriving in"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a pastoral letter of exhortation; the writer calls it his sincere exhortation and, following Paul, entreats rather than commands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7690,
+     "words": "This sincere exhortation of mine"
+    },
+    {
+     "line": 7500,
+     "words": "Therefore in the manner in which St. Paul treated his"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The editor says the letter does not commend Hoffmann but exhorts clergy and people to unity and a common practice that builds up everyone.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7290,
+     "words": "His letter is not a commendation of Hoffmann"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "The general introduction says Luther's call for uniformity looks on the surface opposite to his earlier assertions; the introduction to this letter calls it a further development, not a retraction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1418,
+     "words": "It is an imixirtant document"
+    },
+    {
+     "line": 7322,
+     "words": "Without retracting his former statement"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editor says Bugenhagen added a letter of his own and Hoffmann was allowed to add one alongside Luther's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7275,
+     "words": "To it, Bugenhagen, who was well acquainted"
+    },
+    {
+     "line": 7286,
+     "words": "added a letter of his own"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The edition gives a German title, \"Vermahnung an die Christen in Liefland\", above its English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7398,
+     "words": "VERMAHNUNG AN DIE CHRISTEN IN LIEFLAND"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The English is in Volume VI of the Philadelphia Edition (1932), with an introduction signed by Paul Zeller Strodach.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Philadelphia: A. J. Holman Company"
+    },
+    {
+     "line": 7393,
+     "words": "PAUL ZELLER STRODACH"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "The argument leans on Paul: Philippians 2, 1 Corinthians and Romans 15, with the example of Christ as servant.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7506,
+     "words": "But he says in Philippians 2"
+    },
+    {
+     "line": 7562,
+     "words": "as St. Paul says, I Qirinthians 14:40"
+    },
+    {
+     "line": 7583,
+     "words": "just as Paul says in Romans IS : 2"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "External rites add nothing to salvation and are free, the letter says, yet love binds preachers to agree one practice and to teach that it is not a required command.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7540,
+     "words": "Now even if the external regulations in the services"
+    },
+    {
+     "line": 7556,
+     "words": "even if the external uses and regulations are free"
+    },
+    {
+     "line": 7591,
+     "words": "do not accept such common uses as required commands"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Faction in Livonia and the two dangers",
+   "ref": "Opening complaint",
+   "lines": [
+    7428,
+    7478
+   ],
+   "anchor": {
+    "line": 7469,
+    "words": "For if one espouses and ordains a universal custom"
+   },
+   "speaker": "The writer (Luther, per the editor)",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Having heard of disunion among preachers, he says councils once forced one observance on everyone and burdened souls. A binding universal custom harms the freedom of faith; ordaining nothing breeds as many factions as heads.",
+   "limit": "His reading of a distant situation from credible witnesses, he says; his remark on councils is a brief judgement, not a history of them."
+  },
+  {
+   "id": "p2",
+   "label": "Settle differences by exhortation and a common decision",
+   "ref": "Appeal to preachers",
+   "lines": [
+    7500,
+    7554
+   ],
+   "anchor": {
+    "line": 7546,
+    "words": "Therefore I pray all of you, my dear"
+   },
+   "speaker": "The writer (Luther, per the editor)",
+   "questions": [
+    "C6.S3",
+    "C6.S8"
+   ],
+   "establishes": "Paul exhorted rather than commanded his factions; external forms add nothing to salvation, yet preachers should give up private opinions and agree one practice for their district.",
+   "limit": "One reformer's advice to the preachers of one region, urging a friendly common decision; it does not show whether they reached one."
+  },
+  {
+   "id": "p3",
+   "label": "Free in faith, bound by love",
+   "ref": "Faith's liberty and love's service",
+   "lines": [
+    7556,
+    7587
+   ],
+   "anchor": {
+    "line": 7559,
+    "words": "taking love into consideration, you are"
+   },
+   "speaker": "The writer (Luther, per the editor)",
+   "questions": [],
+   "establishes": "External usages may in conscience be changed freely, but love forbids using that liberty in ways that offend and disturb the common people.",
+   "limit": "An argument about ceremonies only; it should be read with what follows on not making them necessary.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "A common use, taught as not necessary to salvation",
+   "ref": "Instruction to preachers",
+   "lines": [
+    7589,
+    7623
+   ],
+   "anchor": {
+    "line": 7611,
+    "words": "Therefore make and hold mass, sing and read"
+   },
+   "speaker": "The writer (Luther, per the editor)",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Preachers must teach that agreed usages are not required by God, yet hold mass, sing and read in the same way everywhere for the people's sake.",
+   "limit": "Advice for Livonia in 1525; it says what preachers ought to do, not what they then did."
+  },
+  {
+   "id": "p5",
+   "label": "Factions will remain, but oppose them",
+   "ref": "Closing admonition",
+   "lines": [
+    7625,
+    7688
+   ],
+   "anchor": {
+    "line": 7658,
+    "words": "God has given you the true Word"
+   },
+   "speaker": "The writer (Luther, per the editor)",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Discord is to be expected like tares among grain; he reads it as a sign the true Word is present and a test, yet still urges diligence against it.",
+   "limit": "A theological interpretation of conflict from one side, including its judgment of the papacy and of those it calls fanatics."
+  }
+ ]
+}

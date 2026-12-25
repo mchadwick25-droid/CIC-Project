@@ -1,0 +1,477 @@
+{
+ "schema_version": 1,
+ "work_key": "basil-opera-omnia-pg29-grc-lat-migne1857/basil-opera-omnia-pg-29-greek-hexaemeron-psalm-homilies-psal",
+ "file": "basil_opera-omnia-pg29-grc-lat_migne1857.txt",
+ "title": "Basil: Genesis and Psalm sermons and Against Eunomius, books 1-3 (Greek, Migne PG 29)",
+ "row_ids": [
+  "basil_opera-omnia-pg29-grc-lat_migne1857--hexaemeron-psalm-homilies-against-eunomius-pg-29-greek"
+ ],
+ "work_lines": [
+  59650,
+  113507
+ ],
+ "in_brief": "Greek sermons on Genesis and the Psalms, including one against lending at interest, and three books answering Eunomius on the Son and Spirit. Against Eunomius is one side of a dispute. The scan text must be checked against the page before quoting.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1894 English volume calls the Hexaemeron nine homilies delivered by Basil on the opening chapters of Genesis.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 15083,
+     "words": "is the title of nine"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The same volume says the first three books Against Eunomius are generally accepted as Basil's and the last two sometimes doubted. This record stops after Book III.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 3437,
+     "words": "The work under this title comprises five books"
+    },
+    {
+     "line": 113534,
+     "words": "ΤΟΥ͂ ΑΥ̓ΤΟΥ͂ ΑΝΤΙΡΡΗΤΙΚΟΣ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "A footnote at Book III reports a note in manuscript margins: some say this discourse is not Basil's, because certain expressions in it seem too harsh.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112188,
+     "words": "Τινές φασι τοῦτον τὸν λόγον μὴ εἶναι τοῦ"
+    },
+    {
+     "line": 112190,
+     "words": "τραχύτερα εἶναι δοχοῦντα"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The 1894 volume says seventeen Psalm homilies are published as Basil's. The second on Psalm 28 and that on Psalm 37 are commonly rejected, and the Benedictine edition omits them from its group.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 4796,
+     "words": "as published"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 4798,
+     "words": "second Homily on"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 4800,
+     "words": "These are omitted from the group"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The file holds sermons, on Genesis and on Psalms, one of them against lenders at interest, and a written refutation of Eunomius's defence, whose third book is on the Holy Spirit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 59651,
+     "words": "ΕΙΣ ΤῊΝ ΕΞΛΗΜΕΡΟΝ"
+    },
+    {
+     "line": 79855,
+     "words": "τεσσαρεσκαιδεχάτου ψαλμοῦ, καὶ κατὰ τοχιζόν"
+    },
+    {
+     "line": 98136,
+     "words": "ἈΝΑΤΡΕΠΤΙΚΟΣ"
+    },
+    {
+     "line": 112090,
+     "words": "ΠΕΡῚ ΤΟΥ͂ ΑΓΙΟΥ͂ ΠΝΕΥΜΑΤΟΣ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The 1894 volume reports Maran's date of 364 for publishing the three books Against Eunomius, when Basil was about thirty-four.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 3459,
+     "words": "The year 364 is assigned for the date of the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The 1894 editor says when and where the Hexaemeron sermons were preached is quite uncertain. He calls them Lenten sermons, given morning and evening.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 15085,
+     "words": "When and where they were delivered is quite"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "On the Psalm homilies, the 1894 volume reports Maran's view that none shows signs of preaching as bishop. It finds the arguments for placing two of them in Basil's time as presbyter a little far-fetched.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 4803,
+     "words": "thinks that none"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 4811,
+     "words": "Both arguments seem a little far-fetched"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "In the third Genesis homily the preacher says many craftsmen, who barely earn their food by the day's work, stand round him and make him shorten his sermon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63443,
+     "words": "τεχνῖται τῶν βαναύσων τεχνῶν"
+    },
+    {
+     "line": 63465,
+     "words": "περιεστήχασιν ἡμᾶς, οἵ τὸν λόγον ἡμῖν"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The 1894 volume says Basil on the whole prefers the simpler sense of scripture, yet uses allegory when he thinks fit. One sermon's refusal of allegory is not his whole practice.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 4827,
+     "words": "Basil is on the whole for the simpler sense"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 4829,
+     "words": "how to use allegory when"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Basil says he writes, though untrained in this work, for love of those who told him to and for safety, as denial of the Only-begotten's divinity was entering the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98226,
+     "words": "τὴν ἄρνησιν τῆς θεότητος τοῦ Μονογενοῦς"
+    },
+    {
+     "line": 98231,
+     "words": "διὰ τε τὴν ὑμετέραν τῶν ἐπιταξάντων ἀγάπην"
+    },
+    {
+     "line": 98235,
+     "words": "καίτοι παντελῶς ἀγύμναστοι τοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Against Eunomius is one side of a dispute. Basil quotes his opponent to answer him, and says he could show him to be a liar, ignorant, insolent and blasphemous.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98357,
+     "words": "Πολλὰ τοίνυν ἔχων αὐτὸν"
+    },
+    {
+     "line": 98358,
+     "words": "Ψεύστην, ἀμαθῆ, ὑδριστὴν"
+    },
+    {
+     "line": 112112,
+     "words": "᾿Αρχούντων δὲ ἡμῖν τοσούτων"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "On reading Genesis, the preacher says he knows the rules of allegory, not from his own discovery but from others' work, and rejects readings where water is not water.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73885,
+     "words": "ἑστιῶντα τοὺς φίλους. Οἶδα νό"
+    },
+    {
+     "line": 73888,
+     "words": "τὸ ὕδωρ οὐχ ὕδωρ λέγουσιν"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The Book III sentence ranking the Spirit second to the Son was disputed at the Council of Florence. A footnote, badly scanned, records a longer form saying the Spirit has its being from the Son.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 112256,
+     "words": "᾿Αξιώματι μὲν γὰρ δεύτερον τοῦ Υἱοῦ"
+    },
+    {
+     "line": 112257,
+     "words": "τοῦ τὸ εἶναι ἔχον"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 11982,
+     "words": "a dispute arose at the Council of Florence"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The works are printed in Greek with a Latin column. The file header says the Latin is garbled and unusable in this scan, and the Greek has recognition errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: grc (Greek column;"
+    },
+    {
+     "line": 8,
+     "words": "Greek legible at the passages sampled, with Google-OCR errors"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Graeca 29, dated 1857 by the archive catalogue, in uncorrected scan text. Nothing is quotable until checked against the page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "1857 (archive.org catalogue date"
+    },
+    {
+     "line": 8,
+     "words": "SCAN QUALITY: second witness only."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "npnf208 prolegomena lines 3437-3470 and 4796-4815, Hexaemeron introduction lines 15083-15100; the Greek openings cited here"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Working craftsmen among the hearers of a Genesis sermon",
+   "ref": "Hexaemeron, Homily 3.1",
+   "lines": [
+    63367,
+    63482
+   ],
+   "anchor": {
+    "line": 63443,
+    "words": "τεχνῖται τῶν βαναύσων τεχνῶν"
+   },
+   "speaker": "The preacher, Basil",
+   "questions": [
+    "C10.S7",
+    "C7.S4"
+   ],
+   "establishes": "Day-labouring craftsmen attend and want brevity. The preacher answers that time lent to God is repaid, and asks them to set aside everyday worries.",
+   "limit": "One sermon's hearers on one day, seen by the preacher. It does not show who made up the whole church."
+  },
+  {
+   "id": "p2",
+   "label": "Refusing allegory: grass means grass",
+   "ref": "Hexaemeron, Homily 9.1",
+   "lines": [
+    73867,
+    74029
+   ],
+   "anchor": {
+    "line": 73885,
+    "words": "ἑστιῶντα τοὺς φίλους. Οἶδα νό"
+   },
+   "speaker": "The preacher, Basil",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b",
+    "C5.S4"
+   ],
+   "establishes": "The preacher takes plants, fish and beasts as written. He says Moses passed over the earth's shape and measure as useless to us, and objects to those who add their own ideas.",
+   "limit": "One preacher's stated method in this sermon, aimed at other interpreters. It shows that allegorical reading was also practised. The 1894 volume says he used allegory himself when he thought fit."
+  },
+  {
+   "id": "p3",
+   "label": "The Psalms as a shared remedy, made to be sung",
+   "ref": "Homily on Psalm 1",
+   "lines": [
+    75613,
+    75856
+   ],
+   "anchor": {
+    "line": 75616,
+    "words": "Πᾶσα Τραφὴ θεόπνευστος"
+   },
+   "speaker": "The preacher, Basil",
+   "questions": [
+    "C7.S4",
+    "C5.S2a"
+   ],
+   "establishes": "Scripture is a common dispensary for souls, and the Psalms gather every kind of teaching. Melody was added so that people learn while singing, even at home and in the marketplace.",
+   "limit": "A preacher's praise of the Psalms. His remark that psalms are sung at home and in the marketplace is part of that praise, not a measured report of what people did."
+  },
+  {
+   "id": "p4",
+   "label": "Against lending at interest: the lender and the borrower",
+   "ref": "Second homily on Psalm 14 (15), section 1",
+   "lines": [
+    79852,
+    80101
+   ],
+   "anchor": {
+    "line": 79859,
+    "words": "Χθὲς εἰς τὸν τεσσαρεσχαιδέχατον ψαλμὸν"
+   },
+   "speaker": "The preacher, Basil, voicing an imagined lender",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "Scripture condemns interest. The preacher calls it inhuman to profit from a poor man's need, and pictures the lender feigning poverty until interest and pledges are offered.",
+   "limit": "The lender's friendly words are the preacher's dramatisation, not a real quotation. It is moral preaching, not a church rule."
+  },
+  {
+   "id": "p5",
+   "label": "Advice to borrowers, then to the rich",
+   "ref": "Second homily on Psalm 14 (15), to the end",
+   "lines": [
+    80469,
+    81103
+   ],
+   "anchor": {
+    "line": 80868,
+    "words": "᾿Αχούετε, οἱ πλούσιοι"
+   },
+   "speaker": "The preacher, Basil, with imagined objections from hearers",
+   "questions": [
+    "C10.S5",
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "Work or beg before borrowing, he advises. The borrowers he sees are not the needy, whom no one trusts, but lavish spenders. The rich must lend expecting nothing back; pitying the poor lends to God.",
+   "limit": "One preacher's counsel; on working or begging he says he is not laying down law. Objections voiced as hearers' words are raised to be answered."
+  },
+  {
+   "id": "p6",
+   "label": "Why Basil writes against Eunomius",
+   "ref": "Against Eunomius, Book I.1",
+   "lines": [
+    98142,
+    98364
+   ],
+   "anchor": {
+    "line": 98248,
+    "words": "Ἔστι δὲ ὁ μὲν πρῶτος εἰπεῖν"
+   },
+   "speaker": "Basil",
+   "questions": [],
+   "establishes": "Basil would have kept silent if all held to the gospel and apostolic tradition. As far as he knows, Aetius the Syrian first taught the Son unlike in essence; Eunomius completed it.",
+   "limit": "A hostile account of opponents by a party to the dispute."
+  },
+  {
+   "id": "p7",
+   "label": "God's essence is beyond us; we know him by his works",
+   "ref": "Against Eunomius, Book I.13-14",
+   "lines": [
+    103140,
+    103455
+   ],
+   "anchor": {
+    "line": 103367,
+    "words": "ἐνεργειῶν τοῦ Θεοῦ ἀναγομένους ἡμᾶς"
+   },
+   "speaker": "Basil, answering Eunomius",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Eunomius claims too much, Basil says: God's essence is beyond every created mind. From God's activities and creatures we learn his goodness and wisdom; salvation needs confessing that he is.",
+   "limit": "Basil's argument in a controversy. His report of what Eunomius claims is an opponent's report."
+  },
+  {
+   "id": "p8",
+   "label": "The Holy Spirit: lower rank would not mean a third nature",
+   "ref": "Against Eunomius, Book III.1-2",
+   "lines": [
+    112105,
+    112679
+   ],
+   "anchor": {
+    "line": 112112,
+    "words": "᾿Αρχούντων δὲ ἡμῖν τοσούτων"
+   },
+   "speaker": "Basil, after quoting Eunomius",
+   "questions": [
+    "C2.S4",
+    "C2.S3"
+   ],
+   "establishes": "Eunomius calls the Spirit third in rank, order and nature. Basil answers that lower order or dignity does not make a different nature, as with angels. The Spirit is holy by nature, not a creature.",
+   "limit": "The opening quoted block is Eunomius. Basil allows the lower rank as a concession. The wording of that sentence was later disputed, and a footnote reports doubt about his authorship of this book."
+  }
+ ]
+}

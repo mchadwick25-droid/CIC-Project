@@ -10,7 +10,7 @@
   32564,
   33956
  ],
- "in_brief": "A short Latin discourse under Augustine's name on what true patience is. It sets patience for a good cause against endurance driven by lust or crime, and argues that true patience is God's gift, not a product of free will alone. Some have doubted its authorship on grounds of style.",
+ "in_brief": "A short Latin discourse, in form a sermon, on what true patience is. It holds that only a good cause makes endurance patience, and argues that true patience is God's gift, not a product of free will alone. Erasmus denied it was Augustine's on grounds of style; the Benedictine editors kept it on the strength of Augustine's own letter.",
  "claims": [
   {
    "id": "c1",
@@ -19,6 +19,11 @@
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "words": "MEMBRORUMQUE CHR18TI DARIO",
+     "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+     "line": 18759
+    },
     {
      "words": "Misi et alios libros, qnos non petisti",
      "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
@@ -47,20 +52,35 @@
      "words": "they feel themselves bound to retain it among the genuine works by",
      "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
      "line": 42651
+    },
+    {
+     "line": 41284,
+     "words": "suumque  esse  agnoscit  in  epistola  231",
+     "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "Our inference: if the Darius letter means this work, it existed before that letter was written. Bardenhewer (1924) lists it among pulpit discourses from various times and gives it no year.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "Date unsettled. The Benedictine editors conjecture before 420, since it does not answer the Donatists' appeal to Razis, begun that year. A list in the held NPNF volume says 418; Bardenhewer (1924) gives no year.",
+   "basis": "editor",
+   "confidence": "Contested",
    "anchors": [
     {
-     "words": "patieutia. de continentia. de prouideutia",
-     "file": "augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
-     "line": 18986
+     "line": 41293,
+     "words": "non  respondetur  ad  Razix  exemplum",
+     "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt"
+    },
+    {
+     "line": 41294,
+     "words": "conjectare  hinc  licet  habitum  esse  sermonem  ante  id  tempus",
+     "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt"
+    },
+    {
+     "line": 2598,
+     "words": "<i>De patientia</i> (418)",
+     "file": "npnf101_augustine-confessions-letters.xml"
     },
     {
      "words": "Kanzel vortrage aus verschiedenen Zeiten",
@@ -90,13 +110,17 @@
   {
    "id": "c5",
    "field": "audience",
-   "statement": "The speaker addresses his hearers as \"dearly beloved\" (carissimi) and urges them to consider how much people endure for things they love wrongly.",
+   "statement": "The speaker addresses \"dearly beloved\" (carissimi), and calls on \"holy ones\" (sancti) to hear what the Scriptures command about patience.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "words": "Intueamiir  itaque,  carissimi,  quanta  in  laboribus",
      "line": 32654
+    },
+    {
+     "line": 33154,
+     "words": "Audiant  ergo  sancti  de  scripturis  sanctis"
     }
    ]
   },
@@ -197,7 +221,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "Zycha's preface describes several manuscripts of this work and says the Leiden copy he had collated suffers from many gaps.",
+   "statement": "Zycha's preface lists several manuscripts. He makes the Leiden copy (its date is garbled in this scan) the foundation of his text, though he says it suffers from several gaps.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -208,6 +232,10 @@
     {
      "words": "tamen  codex  compluribus",
      "line": 2103
+    },
+    {
+     "line": 2166,
+     "words": "pro  fundamento  textus  constitutionis  L  ponendus  est"
     }
    ]
   },
@@ -229,12 +257,51 @@
      "line": 42656
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "It teaches that only the cause shows whether endurance is patience: bearing hardship for crime or desire is to be called hardness, not patience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32755,
+     "words": "sed  miranda  duritia,  neganda  patien"
+    },
+    {
+     "line": 32768,
+     "words": "quam  non  ostendit  nisi  causa"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The Benedictine editors take the people rebuked for killing themselves to be Donatists. The chapter itself speaks only of those who bring death on themselves and seek martyrs' glory.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 41292,
+     "words": "Donatistx  sibi  ipsis  mortem  afferentes",
+     "file": "augustine_opera-minora-catechetica-lat_migne-pl40.txt"
+    },
+    {
+     "line": 33069,
+     "words": "Hunc  intueantur,  qui  sibi  ingerunt  mortem"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
    "looked_in": "the Latin text's opening, closing and cited chapters, lines 32564-33956; Zycha's preface, lines 2092-2140; the NPNF103 translator's preface; the Bardenhewer 1924 slice"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the event or day for which it was given: the Latin text, lines 32564-33956; the Benedictine preface in the Migne PL 40 file, lines 41266-41312; the NPNF103 translator's preface"
   }
  ],
  "passages": [
@@ -271,10 +338,9 @@
    },
    "speaker": "Augustine, retelling biblical examples",
    "questions": [
-    "C14.S1",
     "C13.S1"
    ],
-   "establishes": "The devil may attack directly, as with Job, who lost goods, children and health yet held that the power to harm came from God.",
+   "establishes": "Patience may be of the mind alone, as when David bore insults and Christ bore with Judas, or in bodily suffering, as with the martyrs. Job held fast when God let the devil strike him.",
    "limit": "A sermon's use of Job and martyr sufferings as examples; it is not a report of any particular persecution.",
    "read_with": "p3"
   },
@@ -295,8 +361,27 @@
     "C9.S2",
     "C3.S7"
    ],
-   "establishes": "Augustine argues that Job did not kill himself, that self-killing is loss of patience, and that even under persecution it would earn a woe, not a crown.",
-   "limit": "His argument against a group he does not name here; do not identify them from this passage alone. It concerns self-killing sought as martyrdom or escape."
+   "establishes": "Augustine argues that Job, in all his pain, did not kill himself; that killing oneself is loss of patience and worse than other killing; that even under persecution it earns a woe, not a crown.",
+   "limit": "His severe judgement on people who kill themselves and seek martyrs' glory, made in controversy. The chapter does not name their party; the Benedictine editors call them Donatists."
+  },
+  {
+   "id": "p7",
+   "label": "Suffering borne humbly as the way back to paradise",
+   "ref": "ch. 11",
+   "lines": [
+    33154,
+    33176
+   ],
+   "anchor": {
+    "line": 33171,
+    "words": "hoc  enim  iustum  est,  ut  qui  de  pristina  felicitate"
+   },
+   "speaker": "Augustine, quoting Ecclesiasticus and Proverbs",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Scripture tells God's servants to expect testing, like gold in fire. Augustine adds that people sent out of paradise for grasping at pleasure are justly received back through humble endurance of troubles.",
+   "limit": "One short explanation, addressed to the faithful about bearing trouble; it is not an answer to why a particular person suffers."
   },
   {
    "id": "p4",
@@ -337,7 +422,7 @@
     "C4.S6"
    ],
    "establishes": "Grace goes before all human merit, even faith; the righteous before Christ were justified by faith in the Christ still to come, and no one is righteous without it.",
-   "limit": "A strong statement of one side of Augustine's teaching on grace, inside a sermon on patience; not a full account of it."
+   "limit": "A compressed argument from Paul and John inside a discourse on patience; it is one preacher's teaching on grace, not a full account of it."
   },
   {
    "id": "p6",
@@ -353,7 +438,8 @@
    },
    "speaker": "Augustine, about schismatics who suffer rather than deny Christ",
    "questions": [
-    "C6.S4"
+    "C6.S4",
+    "C3.S7"
    ],
    "establishes": "A schismatic's endurance rather than deny Christ is praised as better than denial, and as God's gift, but of the kind Abraham gave his concubines' sons, not the inheritance.",
    "limit": "A Catholic judgment on separated Christians; he says it will perhaps make their judgment more tolerable, not that they reach the kingdom."

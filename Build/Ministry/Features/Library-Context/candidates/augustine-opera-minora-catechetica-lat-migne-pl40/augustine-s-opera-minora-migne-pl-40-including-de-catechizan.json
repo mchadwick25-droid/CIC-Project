@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The volume ends with an appendix it labels as falsely attributed writings. Do not take a work there as Augustine's merely because it stands in his volume.",
+   "statement": "Over half the volume is an appendix of works its editors label falsely attributed to Augustine. Their preface gives several to others, such as Guigo the Carthusian and Hugh of Saint Victor.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -47,23 +47,35 @@
     {
      "line": 49524,
      "words": "SUBDITITIA QUiEDAM OPUSCULA"
+    },
+    {
+     "line": 589,
+     "words": "Hugoni Victorino vindicatur libellus"
+    },
+    {
+     "line": 591,
+     "words": "Guigoni Carthusiano"
     }
    ]
   },
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "The Maurist editors judge the first creed sermon wholly Augustine's but not the other three, although manuscripts and earlier printings gave him all four.",
+   "statement": "Doubtful works also stand before the appendix. The editors judge the first creed sermon wholly Augustine's, but not the other three, nor the sermons on the fourth day, the Flood and barbarian times.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 42328,
-     "words": "Quatuor isti sermones conjunctim vulgati alias"
-    },
-    {
      "line": 42329,
      "words": "Augustinum omnino refert : non ita vero tres alii"
+    },
+    {
+     "line": 42344,
+     "words": "loco typis minutioribus impressi , ut sermo dc quarta Feria"
+    },
+    {
+     "line": 42349,
+     "words": "Stilus certe horum trium aeque rudis"
     }
    ]
   },
@@ -146,7 +158,7 @@
   {
    "id": "c8",
    "field": "occasion",
-   "statement": "The Enchiridion answers Laurentius, who asked for a small book to keep at hand on what to hold and which heresies to avoid.",
+   "statement": "The Enchiridion answers Laurentius, who asked for a small book to keep at hand on what chiefly to hold and what to avoid because of the various heresies.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -184,7 +196,7 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "The works give one Latin Christian teacher's side of arguments. In On Faith and Works, for instance, opposing views appear as Augustine reports them in order to refute them.",
+   "statement": "Augustine's own works here give one Latin Christian teacher's side of arguments. In On Faith and Works, for instance, opposing views appear as he reports them in order to refute them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -272,18 +284,20 @@
   },
   {
    "id": "c15",
-   "field": "relationship",
-   "statement": "In Care for the Dead, Augustine refers to the first book of his City of God and repeats from it a passage on unburied bodies.",
-   "basis": "text",
-   "confidence": "Documented",
+   "field": "date",
+   "statement": "Other held editions date the catechising book. The 1926 editor reports that the Benedictines put it about 400 and that Wundt preferred about 405, after the Confessions.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 40170,
-     "words": "Unde in primo iibro de Civitate"
+     "file": "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
+     "line": 1229,
+     "words": "Wundt, however, disagrees with the Benedictine edi"
     },
     {
-     "line": 40177,
-     "words": "Totum itaque istum de sepultura locum"
+     "file": "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
+     "line": 1231,
+     "words": "would place it about 405, after the Confessiones"
     }
    ]
   },
@@ -307,10 +321,6 @@
  ],
  "gaps": [
   {
-   "field": "date",
-   "looked_in": "a date for the catechising book: the volume's preface and contents, lines 282-600, and the surviving opening, lines 21133-21270"
-  },
-  {
    "field": "place",
    "looked_in": "preface lines 536-600 and the admonitions read for On Faith and Works, Care for the Dead and the creed sermons"
   }
@@ -322,7 +332,7 @@
    "ref": "De catechizandis rudibus, ch. 25-26",
    "lines": [
     23384,
-    23520
+    23527
    ],
    "anchor": {
     "line": 23398,
@@ -354,7 +364,7 @@
     "C4.S1",
     "C8.S4"
    ],
-   "establishes": "Some would baptise people who openly mean to stay in adultery or with a prostitute, and teach morals afterwards. Augustine answers that tolerating bad members does not cancel church discipline.",
+   "establishes": "Some would baptise people who openly mean to stay in adultery or with a prostitute, teach morals afterwards, and count them saved through fire. Augustine answers that tolerating bad members does not cancel church discipline.",
    "limit": "The opening view is his opponents', as he reports it. These chapters begin his case; they do not give all of it."
   },
   {
@@ -394,16 +404,16 @@
     "C13.S7",
     "C3.S5"
    ],
-   "establishes": "He weighs reports of the dead asking for burial and of a dead father showing a son a receipt, and argues an image may appear while the person knows nothing of it.",
+   "establishes": "He weighs reports of the dead asking for burial and of a dead father showing a son a receipt. He argues an image may appear, perhaps through angels, while the person knows nothing of it.",
    "limit": "His own reasoning about reports, some heard second-hand. He says he does not know how such things happen."
   },
   {
    "id": "p5",
    "label": "What is good about marriage",
-   "ref": "De bono coniugali, ch. 3-5",
+   "ref": "De bono coniugali, ch. 3-6",
    "lines": [
     25466,
-    25621
+    25661
    ],
    "anchor": {
     "line": 25484,
@@ -414,8 +424,8 @@
     "C8.S5",
     "C8.S4"
    ],
-   "establishes": "Marriage is good not only for children but for companionship of man and woman; both owe fidelity; it restrains desire and puts it to honourable use.",
-   "limit": "Augustine's argument about what marriage should be, not evidence of how couples lived. The work also ranks continence higher, according to the editors' summary."
+   "establishes": "Marriage is good not only for children but companionship; both owe fidelity; it puts desire to honourable use. Sex beyond the wish for children is a pardonable fault within marriage, and abstaining is better still.",
+   "limit": "Augustine's argument about what marriage should be, not evidence of how couples lived. The scan prints some columns out of order, so sentences break off and resume later."
   },
   {
    "id": "p6",
@@ -435,7 +445,7 @@
     "C7.S5",
     "C6.S4"
    ],
-   "establishes": "Baptism forgives all sins, the Lord's Prayer daily light ones, and public penance grave ones such as adultery; heretics are not baptised again.",
+   "establishes": "The church is one, true and catholic, against all heresies. Baptism forgives all sins, the Lord's Prayer daily light ones, and public penance grave ones such as adultery; heretics are not baptised again.",
    "limit": "What candidates were told in one sermon. The scan is rough here; check wording against the page."
   },
   {

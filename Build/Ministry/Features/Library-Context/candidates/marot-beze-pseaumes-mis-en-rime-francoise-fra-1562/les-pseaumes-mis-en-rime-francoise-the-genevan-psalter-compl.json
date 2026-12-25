@@ -1,0 +1,506 @@
+{
+ "schema_version": 1,
+ "work_key": "marot-beze-pseaumes-mis-en-rime-francoise-fra-1562/les-pseaumes-mis-en-rime-francoise-the-genevan-psalter-compl",
+ "file": "marot-beze_pseaumes-mis-en-rime-francoise-fra_1562.txt",
+ "title": "The Psalms in French verse (the Genevan Psalter, complete edition of 1562)",
+ "row_ids": [
+  "marot-beze_pseaumes-mis-en-rime-francoise-fra_1562--les-pseaumes-mis-en-rime-francoise-the-genevan-psalter-2",
+  "marot-beze_pseaumes-mis-en-rime-francoise-fra_1562--les-pseaumes-mis-en-rime-francoise-the-genevan-psalter"
+ ],
+ "work_lines": [
+  42,
+  31000
+ ],
+ "in_brief": "The 150 psalms in French verse by Clement Marot and Theodore de Beze, printed in 1562 with music, forms of prayer and sacraments, and a catechism. Opening letters defend prayer and song in the people's tongue and encourage persecuted believers. The held scan is very rough in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "French verse psalms to Psalm 150, with music, then the Commandments and Simeon's song in verse, forms for prayer, baptism, supper, marriage and sick visits, a catechism and further prayers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22221,
+     "words": "PSEAVME CL. TH. DE BE."
+    },
+    {
+     "line": 22275,
+     "words": "IN DES PSEAVMES."
+    },
+    {
+     "line": 22770,
+     "words": "FORME des , PRIERES"
+    },
+    {
+     "line": 24933,
+     "words": "CATECHISME C’cjl a dire"
+    },
+    {
+     "line": 30245,
+     "words": "EXERCICE DES"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Psalm headings carry initials, CL. MA. on some and TH. DE BE. on others, matching Clement Marot and Theodore de Beze, whom a 1911 editor names as the two versifiers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3017,
+     "words": "PSEAVME XIX. CL. MA."
+    },
+    {
+     "line": 3381,
+     "words": "PSEAVME XXI. TH. DE BE."
+    },
+    {
+     "line": 429,
+     "words": "THEODORE DE BEZE"
+    },
+    {
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+     "line": 31184,
+     "words": "mis  en  rime  francois  par  Clément  Marot"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Beza's verse letter says Marot sang up to a third of David's songs and died with only a third of the work done; Beza then took it up.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 586,
+     "words": "De louer Dieu, Maroc auecfa Mufe"
+    },
+    {
+     "line": 600,
+     "words": "Las! tu es mort fans auoir auancé"
+    },
+    {
+     "line": 615,
+     "words": "Que i’entrepren,& quiie fuis auffi."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The unsigned prose letter is probably Calvin's: an 1858 editor of his letters says fifty psalms printed at Geneva in 1543 had a preface by Calvin, found again in later editions.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 20463,
+     "words": "with a preface by Calvin, which is found"
+    },
+    {
+     "line": 422,
+     "words": "De Gcjicuc, ce 10. de"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The title page gives Francois Perrin as printer, for Antoine Vincent, the year 1562, and the King's privilege.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "Par François Perrin,"
+    },
+    {
+     "line": 78,
+     "words": "M. D. L X I I."
+    },
+    {
+     "line": 81,
+     "words": "Aucc primlcge du Roy."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The prose letter is dated at Geneva on 10 June. The scan garbles the year, probably 1543, the year an 1858 editor gives for a Geneva edition with Calvin's preface.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 422,
+     "words": "De Gcjicuc, ce 10. de"
+    },
+    {
+     "file": "calvin_letters-vol1_bonnet1858.txt",
+     "line": 20462,
+     "words": "The same year fifty Psalms were printed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "An 1883 editor says Beza continued Marot's translation at Calvin's urging, with 34 psalms appearing in 1552. He dates the first complete edition 1562; an 1858 editor agrees, but places it at Lyons.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt",
+     "line": 27227,
+     "words": "La  traduction  des  Psaumes  qu'il  entreprit"
+    },
+    {
+     "file": "calvin_letters-vol2_bonnet1858.txt",
+     "line": 15975,
+     "words": "complete edition, for the use of the Reformed Churches, appeared at Lyons in 1562"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Beza dedicates his work to the Church of our Lord as a little flock, and speaks directly to those held in dark prisons for the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 429,
+     "words": "THEODORE DE BEZE"
+    },
+    {
+     "line": 434,
+     "words": "e tî t troupeau"
+    },
+    {
+     "line": 543,
+     "words": "Yous,enfërrés,qtii en priions obfcures."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The prose letter says a formulary of prayers and sacraments was published for this church's use and for others who want to know what form believers should follow.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 257,
+     "words": "il nous a femblé bonde faire publier coin"
+    },
+    {
+     "line": 262,
+     "words": "Eglifeimaisauffi à tous ceux qui defirerôt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The book speaks from the Reformed side: its prayers ask help for brothers scattered under the tyranny of Antichrist and persecuted by the Gospel's enemies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23018,
+     "words": "Singulièrement, nous te recôman"
+    },
+    {
+     "line": 23025,
+     "words": "perfecutez par les ennemis de ton"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The prose letter argues that public prayers must be in a tongue the people understand, and that sung prayer has great power to stir hearts when rightly ordered.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "les oraifons fe facenr en langue"
+    },
+    {
+     "line": 285,
+     "words": "ce , que le chanta grande force & vigueur"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The psalms are French verse; Beza says Marot began so that God might be praised by the French people with heart and voice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 593,
+     "words": "A celle fin que du peuple François"
+    },
+    {
+     "line": 598,
+     "words": "Dieu fift loué,& de coeur & de voix"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held text is uncorrected scan output: title leaves and the royal privilege are largely unreadable, and music notation breaks up the verses. Check wording against page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 33,
+     "words": "NOTE ON THIS TRANSCRIPTION"
+    },
+    {
+     "line": 86,
+     "words": "Icgc du Roy»"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The held text stops after a sickbed prayer at the catchword LES, so more may have followed in the printed book than this copy shows.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 30993,
+     "words": "vray Dieu à perpétuité, Audi foit il."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Marot put thirty psalms into French, then twenty more after fleeing to Geneva, the Reformed church history says. A 1911 editor adds that a 1542 Geneva edition held five by Calvin.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt",
+     "line": 3101,
+     "words": "trefheureufement  en  langue  Françoife  trente  Pfeamnes"
+    },
+    {
+     "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt",
+     "line": 3122,
+     "words": "où  il  en  traduit  encores  vingt"
+    },
+    {
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+     "line": 31180,
+     "words": "It  contained  Marot's  thirty  psalms,  with  five  others  by  Calvin"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Do not use the file header's note that Marot versified roughly Psalms 1-49. The headings mix the two men throughout: Psalm 16 is marked for Beza, Psalms 137 and 138 for Marot.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "Clement Marot (Versifier, Psalms 1-49 approx.)"
+    },
+    {
+     "line": 2516,
+     "words": "PSEAVME XVI. TH. DE BE."
+    },
+    {
+     "line": 20785,
+     "words": "P S E A V M E CXXX VIL"
+    },
+    {
+     "line": 20858,
+     "words": "PSEAVME CXXXVIII. CL. MA."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and privilege, lines 44-110, for the town of printing (scan damaged; the library's own header, line 10, gives Geneva)"
+  },
+  {
+   "field": "date",
+   "looked_in": "Beza's verse letter, lines 429-699, for a date of composition"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why prayers and sacraments must be understood",
+   "ref": "Prose letter to all Christians, first part",
+   "lines": [
+    114,
+    275
+   ],
+   "anchor": {
+    "line": 172,
+    "words": "les oraifons fe facenr en langue"
+   },
+   "speaker": "Unsigned writer for the church; probably Calvin",
+   "questions": [
+    "C7.S4",
+    "C7.S3",
+    "C12.S2"
+   ],
+   "establishes": "Public prayers must be in the people's known tongue, and sacraments need teaching with them; bringing Latin where it was not understood is called great impudence.",
+   "limit": "A Reformed argument, probably of 1543, against worship in Latin. It states what should be done, not what every congregation did."
+  },
+  {
+   "id": "p2",
+   "label": "Singing psalms: its power, its limits and its use",
+   "ref": "Prose letter to all Christians, second part",
+   "lines": [
+    276,
+    427
+   ],
+   "anchor": {
+    "line": 276,
+    "words": "Quant eft des prières publiques"
+   },
+   "speaker": "Unsigned writer for the church; probably Calvin",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Sung prayer is defended as ancient and stirring; church song needs weight and majesty; David's psalms are the best songs, also for homes and fields.",
+   "limit": "A programme and a defence by one writer. It does not report how singing sounded or how widely people took it up."
+  },
+  {
+   "id": "p3",
+   "label": "Beza's verse letter to the suffering little flock",
+   "ref": "Beza, to the Church of our Lord",
+   "lines": [
+    429,
+    699
+   ],
+   "anchor": {
+    "line": 557,
+    "words": "S us do ne, amis"
+   },
+   "speaker": "Theodore de Beze, in verse",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Beza sees fires burning, a wolf with three crowns, and a troop crossing the sea to a king who receives them. He urges prisoners facing cruel death to sing as witness before God.",
+   "limit": "Poetry of exhortation by one author. Its pictures of suffering are vivid but general, not a report of particular events."
+  },
+  {
+   "id": "p4",
+   "label": "Psalm 137: exiles in Babylon and the curse on Babylon",
+   "ref": "Psalm 137",
+   "lines": [
+    20785,
+    20857
+   ],
+   "anchor": {
+    "line": 20790,
+    "words": "C'çfl le Cantique des Preftres"
+   },
+   "speaker": "The exiled singers of the psalm, in French verse",
+   "questions": [
+    "C5.S7"
+   ],
+   "establishes": "The French church's verse keeps the psalm's ending whole, calling happy the one who dashes Babylon's children against the hard stone.",
+   "limit": "A sung version of the biblical psalm. The verses carry the curse as the psalm has it; they are not evidence of how singers understood or applied it."
+  },
+  {
+   "id": "p5",
+   "label": "Prayer for rulers, pastors, the afflicted and the persecuted",
+   "ref": "Forms of church prayers, Sunday prayer",
+   "lines": [
+    22852,
+    23186
+   ],
+   "anchor": {
+    "line": 23018,
+    "words": "Singulièrement, nous te recôman"
+   },
+   "speaker": "The minister, praying for the congregation",
+   "questions": [
+    "C7.S3",
+    "C9.S1"
+   ],
+   "establishes": "The prayer asks for rulers, especially this city's, for pastors, all people, the sick and afflicted, and persecuted brothers; later it asks to seek enemies' good.",
+   "limit": "A set form for Sunday worship. It shows what was to be prayed, not how any minister or hearer acted."
+  },
+  {
+   "id": "p6",
+   "label": "The Supper: who is barred and how Christ is received",
+   "ref": "Manner of celebrating the Supper",
+   "lines": [
+    24123,
+    24411
+   ],
+   "anchor": {
+    "line": 24200,
+    "words": "nottre Seigneur Iefus Chrift, iexcô,"
+   },
+   "speaker": "The minister, in a set form",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The minister bars named kinds of sinners and invites the weak who repent. Christ truly shares his body and blood, spiritually; hearts should rise to heaven, not seek him enclosed in bread or wine.",
+   "limit": "A Reformed form of service with its own explanation. Its list of excluded sinners is general and does not show who was actually refused."
+  },
+  {
+   "id": "p7",
+   "label": "Baptising infants before the assembly",
+   "ref": "Form for administering baptism",
+   "lines": [
+    23724,
+    24121
+   ],
+   "anchor": {
+    "line": 23730,
+    "words": "on doit apporter les enfâns"
+   },
+   "speaker": "The minister and the form's instructions",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Children are brought on Sunday at catechism time or other gatherings, baptism is explained as forgiveness and new birth, and added ceremonies such as chrism and lights are rejected.",
+   "limit": "A set Reformed form with its own defence against other practice. It shows the order laid down for bringing infants, not how each baptism was carried out."
+  },
+  {
+   "id": "p8",
+   "label": "A believer's prayer in captivity under Antichrist",
+   "ref": "Prayer of the faithful held in captivity",
+   "lines": [
+    30624,
+    30747
+   ],
+   "anchor": {
+    "line": 30656,
+    "words": "malheureute captiuité où le luis"
+   },
+   "speaker": "A believer praying in the first person",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The speaker calls captivity under Antichrist a just punishment, confesses fearing human threats more than God's voice, and asks for a way out to serve God freely.",
+   "limit": "A model prayer, not one person's record. It speaks of a servitude borne on souls, so do not assume a jail. The same prayer also stands earlier, after the visiting of the sick."
+  }
+ ]
+}

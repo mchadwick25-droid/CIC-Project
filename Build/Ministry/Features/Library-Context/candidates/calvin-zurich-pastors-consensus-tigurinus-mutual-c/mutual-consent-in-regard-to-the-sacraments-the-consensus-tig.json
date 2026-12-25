@@ -10,7 +10,7 @@
   60,
   2060
  ],
- "in_brief": "Calvin and the pastors of Zurich set out their agreed teaching on baptism and the Lord's Supper in twenty-six short articles, with letters and a longer defence. It is their own case, partly sharp polemic, read here in an uncorrected scan of an 1844 English translation.",
+ "in_brief": "Calvin and the pastors of Zurich set out agreed teaching on baptism and the Lord's Supper in twenty-six short articles, with letters and a longer defence. It is their own case, partly sharp polemic. One later editor says Bern refused to sign, and editors disagree on when the articles were first printed. The text here is an uncorrected scan of an 1844 English translation.",
  "claims": [
   {
    "id": "c1",
@@ -99,9 +99,9 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The printed letters are dated 1 August 1549 (Calvin), 30 August 1549 (Zurich) and 28 November 1554 (Calvin). The title page reads M.D.LIV (1554).",
+   "statement": "The letters are dated 1 August 1549, 30 August 1549 and 28 November 1554; Niemeyer's Latin text dates the last 13 Kalends of December, which is 19 November. The title page reads 1554.",
    "basis": "text",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 146,
@@ -116,6 +116,11 @@
      "words": "28th November 1554"
     },
     {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 18595,
+     "words": "Genevae 13, Cal. Decembris"
+    },
+    {
      "line": 81,
      "words": "NOW PUBLISHED BY THOSE WHO FRAMED IT. M.D.LIV."
     }
@@ -124,13 +129,28 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "Calvin's letter of November 1554 says that a brief statement of the agreement had been printed four years earlier.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "Held texts disagree on when the articles were first printed. Niemeyer (1840) cites reports of 1549 and 1551; Bonnet's 1858 edition calls 1549 wrong and gives 1551. In 1554 Calvin says four years earlier.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 301,
      "words": "Four years ago we caused to be printed a brief statement"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2225,
+     "words": "Edita est haec Confessio lat. et germ. demum anno 1551"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2222,
+     "words": "iam nunc ab ipsis Authoribus edita"
+    },
+    {
+     "file": "calvin_letters-vol2_bonnet1858.txt",
+     "line": 14302,
+     "words": "Some have erroneously fixed on 1549 as the date of this publication"
     }
    ]
   },
@@ -175,7 +195,7 @@
   {
    "id": "c9",
    "field": "audience",
-   "statement": "Calvin addresses the 1554 letter to the pastors of Zurich, Berne, Basle, Schaffhausen, the Grisons, St. Gall, Bienne, Mulhouse and Neuchatel.",
+   "statement": "Calvin addresses the 1554 letter to the pastors of Zurich, Berne, Basle, Schaffhausen, Coire and the Grisons, St. Gall, Bienne, Mulhouse and Neuchatel.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -188,17 +208,21 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "This is the agreeing parties' own presentation and defence of their teaching. Zurich's expectation that other Swiss ministers would agree is stated there as a confidence, not a recorded result.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "This is the agreeing parties' own presentation and defence. In 1549 Zurich only expects other Swiss ministers to agree; the later Exposition claims the common consent of pastors in Switzerland and the Grisons.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 264,
+     "words": "Nor are we diffi"
+    },
     {
      "line": 265,
      "words": "ministers of other churches in Switzerland will"
     },
     {
-     "line": 1017,
-     "words": "We published a brief compendium, which"
+     "line": 1018,
+     "words": "attests our doctrine on the sacraments, and contains the"
     }
    ]
   },
@@ -222,27 +246,39 @@
   {
    "id": "c12",
    "field": "dependency",
-   "statement": "The Exposition repeatedly calls on Augustine as a witness, for example that Christ alone baptizes inwardly and that a sacrament is a kind of visible word.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "Niemeyer (1840) says Calvin sent the pastors of Bern twenty articles on the sacraments in 1549, and prints them as the first outline of this agreement.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 1204,
-     "words": "assent to the words of Augustine"
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2015,
+     "words": "misitque Bernensis ecclesiae pastoribus epistolam, additis viginti"
     },
     {
-     "line": 1413,
-     "words": "What we subjoin from Augustine"
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2156,
+     "words": "illi prima quasi consensus"
     }
    ]
   },
   {
    "id": "c13",
    "field": "language",
-   "statement": "A translator's footnote marks Calvin's 1554 letter to the Swiss pastors as translated from the French.",
-   "basis": "editor",
+   "statement": "Niemeyer's 1840 collection prints the Heads, letters and Exposition in Latin. A footnote in the English says the 1554 letter was translated from the French.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 17957,
+     "words": "Quum Christus sit finis Legis, et eius agnitio totam in se"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 18599,
+     "words": "CONSENSIONIS CAPITUM EXPOSITIO"
+    },
     {
      "line": 304,
      "words": "From the French."
@@ -252,7 +288,7 @@
   {
    "id": "c14",
    "field": "edition",
-   "statement": "This is Henry Beveridge's English translation in Tracts Relating to the Reformation, volume II (Edinburgh, Calvin Translation Society, 1844), here as a bounded extract.",
+   "statement": "This is Henry Beveridge's English translation in Tracts Relating to the Reformation, volume II (Edinburgh, 1844), held as a bounded extract. The text is uncorrected machine reading, with scanning errors left standing.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -267,19 +303,39 @@
     {
      "line": 34,
      "words": "this file is a bounded extract"
+    },
+    {
+     "line": 27,
+     "words": "Raw, uncorrected djvu OCR"
     }
    ]
   },
   {
    "id": "c15",
-   "field": "caution",
-   "statement": "The file is uncorrected machine-read text of the 1844 printing, with scanning errors left standing. Check wording against page images before quoting.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "field": "relationship",
+   "statement": "Niemeyer (1840) says that, of the Swiss churches, only Bern refused to sign the articles. Good (1913) says Basle's Myconius complained that Basle had not been consulted.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 27,
-     "words": "Raw, uncorrected djvu OCR"
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2171,
+     "words": "Soli Bernenses in epistola"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 2178,
+     "words": "Quamobrem articulis non subscripserunt"
+    },
+    {
+     "file": "good-james-i_history-of-the-swiss-reformed-church-since-the-reformation_1913.txt",
+     "line": 2764,
+     "words": "the Tigurine Confession was adopted (1549)"
+    },
+    {
+     "file": "good-james-i_history-of-the-swiss-reformed-church-since-the-reformation_1913.txt",
+     "line": 2766,
+     "words": "he complained that Basle had not been consulted"
     }
    ]
   },
@@ -308,7 +364,7 @@
  "gaps": [
   {
    "field": "language",
-   "looked_in": "file header lines 1-58, title pages and letters lines 60-642, Heads and Exposition lines 644-2060, for the original language of the Heads, Exposition and 1549 letters"
+   "looked_in": "for which language each piece was first written in: this file, lines 1-2060; Niemeyer 1840, lines 1993-2255 and 17877-18625; Bonnet 1858, lines 14302-14308"
   },
   {
    "field": "uncertainty",
@@ -369,7 +425,7 @@
     "C7.S2"
    ],
    "establishes": "The sacraments testify and seal grace; signs and realities are distinct but not disjoined; the whole power to act remains with God's Spirit.",
-   "limit": "A negotiated statement by Reformed pastors in Switzerland; it speaks for those who agreed it, not for all Protestants of the time."
+   "limit": "A negotiated statement by the pastors of Zurich and Geneva; it speaks for those who agreed it, not for all Protestants of the time."
   },
   {
    "id": "p4",
@@ -389,7 +445,7 @@
     "C4.S5",
     "C7.S1"
    ],
-   "establishes": "God works only in the elect; sacraments do not confer grace on all; believers commune without them; baptism's benefit lasts through life.",
+   "establishes": "God works only in the elect; sacraments do not confer grace on all; believers also receive Christ before and without them. Those baptised as infants may be regenerated later, even in old age.",
    "limit": "States the signers' position and rejects a view it assigns to the sophists; it does not give the opposing side's own account."
   },
   {
@@ -408,8 +464,9 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Rejects local presence, a strictly literal reading of 'This is my body', transubstantiation and worship of Christ in the bread.",
-   "limit": "The signers' teaching, framed against other positions; its labels for opponents are polemical."
+   "establishes": "Rejects local presence, a strictly literal reading of 'This is my body', transubstantiation, placing Christ under or with the bread, and worshipping him in it. Christ's body is in heaven.",
+   "limit": "The signers' teaching, framed against other positions; its labels for opponents are polemical.",
+   "read_with": "The Exposition's longer argument about 'This is my body', lines 1939-2038"
   },
   {
    "id": "p6",

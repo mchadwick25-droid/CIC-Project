@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-opera-sect-v-pars-iii-lat-zycha1900-csel/de-fide-et-symbolo-on-faith-and-the-creed-csel-41-scan",
+ "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+ "title": "Augustine, On Faith and the Creed (CSEL 41 Latin scan)",
+ "row_ids": [
+  "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41--de-fide-et-symbolo-on-faith-and-the-creed-csel-41-scan"
+ ],
+ "work_lines": [
+  2307,
+  3724
+ ],
+ "in_brief": "Augustine's explanation of the creed, first given as a presbyter to African bishops meeting at Hippo and later made into a book. It works through God, Christ, the Spirit, the church, forgiveness and the resurrection, guarding the creed against heretics.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "occasion",
+   "statement": "Augustine says that, as a presbyter, he discussed faith and the creed before the bishops of a council of all Africa at their order, then made it a book at friends' urging.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6128,
+     "words": "Per idem tempus coram episcopis hoc mihi iuhentibus, qui"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6132,
+     "words": "in librum contuli, in quo de rebus ipsis"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 26873,
+     "words": "presbyter, was requested to deliver in public by the bishops"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Augustine claims the discourse as his own in the Retractations and gives its opening words, which match this text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6122,
+     "words": "DE FIDE ET SYMBOLO LIBER VNVS."
+    },
+    {
+     "line": 2309,
+     "words": "Quoniam scriptum eat et apostolicae disciplinae"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The council before which he spoke met at Hippo Regius.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6129,
+     "words": "plenarium totius Africae concilium Hippone Kegio habebant,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Bardenhewer's 1924 handbook dates the address to 8 October 393. The older English translation's notice also puts the council in 393.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 1451,
+     "words": "den  Augustinus  am  8.  Oktober  393"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 26878,
+     "words": "the year 393"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The first hearers were bishops. The opening also has in view beginners reborn in Christ, to whom the short creed is given before it is explained at length.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6128,
+     "words": "coram episcopis hoc mihi iuhentibus"
+    },
+    {
+     "line": 2324,
+     "words": "ut incipientibus atque"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "An exposition of the creed, clause by clause. It is meant to guard what the creed holds against heretics, not to replace the words that are memorised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2360,
+     "words": "sed tractatio fidei ad muniendum symbolum"
+    },
+    {
+     "line": 2362,
+     "words": "memoriae mandanda et reddenda tradatur,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Augustine confesses Father, Son and Holy Spirit as one God of one substance, not three gods, and not one person taking turns.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3424,
+     "words": "ut deum dicamus patrem, deum filium, deum spiritum sanctum,"
+    },
+    {
+     "line": 3425,
+     "words": "neque tres deos, sed istam trinitatem unum deum,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "He says the learned had not yet discussed the Holy Spirit fully enough to grasp what is proper to him, and he reports others' views on it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3232,
+     "words": "De spiritu autem sancto nondum tam copiose"
+    },
+    {
+     "line": 3422,
+     "words": "quapropter siue ista uera sit"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "In the Retractations he warns that his words about the risen body no longer being flesh and blood must not be read as denying that the flesh's substance will exist.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6144,
+     "words": "sed quisquis ea sic accipit, ut existimet ita corpus terrenum,"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6188,
+     "words": "constat apostolum non carnis substantiam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2309,
+     "words": "Quoniam scriptum eat et apostolicae disciplinae"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Zycha's text in volume 41 of the Vienna corpus, 1900, in an uncorrected scan with variants interleaved. A second scan of the volume and Salmond's English translation are also held.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Title: Corpus scriptorum ecclesiasticorum Latinorum, vol. XXXXI"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 26845,
+     "words": "A Treatise on Faith and the Creed."
+    },
+    {
+     "file": "augustine_de-fide-et-symbolo-de-opere-monachorum-et-al-lat_zycha-csel41.txt",
+     "line": 1,
+     "words": "Sancti Aureli Augustini De fide et symbolo"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Zycha says the manuscripts are not many, and that a Verona manuscript of the eighth or ninth century easily excels them in age and quality.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 277,
+     "words": "Omnes libros manu scriptos, quorum numerus non magnus"
+    },
+    {
+     "line": 278,
+     "words": "est, et uetustate et bonitate codex Yeronensis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Augustine says the book discusses the matters of the creed without setting out the connected wording that candidates memorise. It should not be read as giving the exact text of the creed.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6132,
+     "words": "in librum contuli, in quo de rebus ipsis"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 6133,
+     "words": "tamen non fiat uerborum illa contextio, quae tenenda memoriter"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why a creed, and why explain it",
+   "ref": "section 1",
+   "lines": [
+    2309,
+    2365
+   ],
+   "anchor": {
+    "line": 2321,
+    "words": "est autem catholica fides in symbolo"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S3",
+    "C7.S1"
+   ],
+   "establishes": "The creed is a short form of faith memorised by believers, given to beginners; longer explanation guards it against heretics who hide their errors under its words.",
+   "limit": "His account of the creed's use as he opens the book. It shows the practice he knows, not where the creed came from."
+  },
+  {
+   "id": "p2",
+   "label": "God made all things from nothing",
+   "ref": "section 2",
+   "lines": [
+    2366,
+    2458
+   ],
+   "anchor": {
+    "line": 2366,
+    "words": "Conati sunt enim quidam persuadere deum patrem"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C5.S4"
+   ],
+   "establishes": "Against people who held that God shaped the world from a nature he did not make, he argues that even formless matter was made by God from nothing.",
+   "limit": "A short argument about creation and scripture against a view he reports but does not name the holders of here."
+  },
+  {
+   "id": "p3",
+   "label": "Born of a woman",
+   "ref": "sections 9-10",
+   "lines": [
+    2741,
+    2837
+   ],
+   "anchor": {
+    "line": 2741,
+    "words": "Detestandi autem etiam illi sunt, qui dominum nostrum"
+   },
+   "speaker": "Augustine, against those who deny Christ a human mother",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He holds that Christ had Mary as his mother, that his birth honoured both sexes, and that the womb could not defile the Word.",
+   "limit": "Polemic: the opponents' view appears only as he states it. He does not name them in these lines; Zycha's note identifies those who honour the sun as Manichees."
+  },
+  {
+   "id": "p4",
+   "label": "Seated at the right hand, and images of God",
+   "ref": "section 14",
+   "lines": [
+    2932,
+    2976
+   ],
+   "anchor": {
+    "line": 2939,
+    "words": "tale enim simu"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S8"
+   ],
+   "establishes": "The Father has no human shape; the right hand means supreme blessedness, and it is wrong for a Christian to set up such an image of God in a temple or in the heart.",
+   "limit": "Said of picturing God the Father in human form. It is not a ruling on every kind of picture."
+  },
+  {
+   "id": "p5",
+   "label": "Three, yet one God: spring, river and drink",
+   "ref": "sections 16-17",
+   "lines": [
+    3020,
+    3138
+   ],
+   "anchor": {
+    "line": 3043,
+    "words": "Nec mirum, quod haec de ineffabili natura"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "He shows from water in spring, river and cup, and from a tree, how three can bear one name, while warning that these are not likenesses of God's nature.",
+   "limit": "Teaching examples with their limits stated by the author; keep the limits when quoting them."
+  },
+  {
+   "id": "p6",
+   "label": "The Holy Spirit as love and gift",
+   "ref": "sections 19-20",
+   "lines": [
+    3232,
+    3459
+   ],
+   "anchor": {
+    "line": 3232,
+    "words": "De spiritu autem sancto nondum tam copiose"
+   },
+   "speaker": "Augustine, reporting and weighing what others hold",
+   "questions": [
+    "C2.S4",
+    "C2.S3"
+   ],
+   "establishes": "Some call the Spirit the gift and love that joins Father and Son; Augustine reports their proofs and says that, true or not, faith in one God in three must be held.",
+   "limit": "A report of an opinion he leaves open here. Do not quote the proofs as his settled teaching."
+  },
+  {
+   "id": "p7",
+   "label": "The catholic church and forgiveness",
+   "ref": "sections 21-22",
+   "lines": [
+    3460,
+    3519
+   ],
+   "anchor": {
+    "line": 3473,
+    "words": "nam haeretici et schismatici congregationes suas ecclesias"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Heretics and schismatics both call their gatherings churches; he says the first wound the faith and the second break love, and that the forgiven must forgive.",
+   "limit": "One side of a church quarrel, speaking about groups outside its communion."
+  },
+  {
+   "id": "p8",
+   "label": "The resurrection of the flesh",
+   "ref": "sections 23-24",
+   "lines": [
+    3520,
+    3708
+   ],
+   "anchor": {
+    "line": 3619,
+    "words": "Besurget igitur corpus secundum christianam fidem,"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "This visible flesh will rise and be changed into a heavenly body; he answers doubt by the step-by-step change of elements and by God's power.",
+   "limit": "He later warned against reading this as denying that the flesh's substance remains.",
+   "read_with": "Augustine's Retractations on this book (CSEL 36)"
+  }
+ ]
+}

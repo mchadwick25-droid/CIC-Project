@@ -253,28 +253,45 @@
      "words": "bus. Qui vero postea ab his dissensere, ut schismatici"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor reports a quarrel over Facundus's words on the Eucharist: some, Cave among them, read him as denying that bread and wine are changed. The editor and Sirmond reject that reading.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 41703,
+     "words": "Sacramentum corporis et sanguinis"
+    },
+    {
+     "line": 41709,
+     "words": "ea tamen avide arripuerunt"
+    }
+   ]
   }
  ],
  "gaps": [],
  "passages": [
   {
    "id": "p1",
-   "label": "Why and how the books were written",
-   "ref": "Preface",
+   "label": "In what sense bread and cup are called Christ's body and blood",
+   "ref": "Book IX, ch. 5",
    "lines": [
-    41869,
-    41936
+    59293,
+    59372
    ],
    "anchor": {
-    "line": 41882,
-    "words": "rem Constantinopoli scripsi. Quo necdum finito ac"
+    "line": 59303,
+    "words": "proprie corpus ejus sit panis, et poculum sanguis"
    },
    "speaker": "Facundus",
    "questions": [
-    "C6.S3"
+    "C7.S2"
    ],
-   "establishes": "He wrote for Justinian; then the Roman bishop arrived, stopped the debate and asked each bishop for a written answer, which Facundus had seven days to give.",
-   "limit": "His own account of his circumstances, written as preface to his defence."
+   "establishes": "The consecrated bread and cup are called Christ's body and blood, he says, not as properly being them but as holding their mystery; believers are rightly said to receive his body and blood.",
+   "limit": "A comparison made in passing, to defend older teachers who spoke of Christ receiving adoption. The editor's note among these lines argues for a different sense from the one some readers took."
   },
   {
    "id": "p2",
@@ -387,8 +404,7 @@
    },
    "speaker": "Facundus, partly quoting his own earlier statement to Vigilius",
    "questions": [
-    "C6.S3",
-    "C6.S5"
+    "C6.S3"
    ],
    "establishes": "He recalls asking to prove Chalcedon had received Ibas's letter, being refused, and bishops then pressed separately to give written verdicts while opponents looked on.",
    "limit": "A hostile witness remembering, from hiding, a hearing that went against him."
@@ -406,9 +422,7 @@
     "words": "placeat. Si autem. videtur quia nos Donatistis similes"
    },
    "speaker": "Facundus",
-   "questions": [
-    "C6.S4"
-   ],
+   "questions": [],
    "establishes": "Answering Mocianus's use of Augustine, he says Donatists left over no decree against the faith, while Africans now avoid those who decreed against Chalcedon.",
    "limit": "One side's defence of a split; Mocianus's case is heard only through Facundus."
   }

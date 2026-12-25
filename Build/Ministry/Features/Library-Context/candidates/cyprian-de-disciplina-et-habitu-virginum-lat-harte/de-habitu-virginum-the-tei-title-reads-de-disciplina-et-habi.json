@@ -1,0 +1,408 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-de-disciplina-et-habitu-virginum-lat-harte/de-habitu-virginum-the-tei-title-reads-de-disciplina-et-habi",
+ "file": "cyprian_de-disciplina-et-habitu-virginum-lat_hartel1868-csel3-tei.txt",
+ "title": "On the Dress of Virgins (Cyprian)",
+ "row_ids": [
+  "cyprian_de-disciplina-et-habitu-virginum-lat_hartel1868-csel3-tei--de-habitu-virginum-the-tei-title-reads-de-disciplina-et"
+ ],
+ "work_lines": [
+  105,
+  952
+ ],
+ "in_brief": "A Latin treatise by Cyprian urging dedicated virgins to live modestly. It warns against rich dress, cosmetics, wedding parties and mixed baths, asks the wealthy to give to the poor, and praises virginity as urged but not commanded.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The file gives this work to Cyprian under Hartel's editing. Augustine quotes it as Cyprian's, calling it a celebrated encomium on virginity.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "<author>Cyprian, Saint</author>"
+    },
+    {
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+     "line": 55183,
+     "words": "encomium on virginity from"
+    },
+    {
+     "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
+     "line": 55290,
+     "words": "shouldst dye it the color of flame."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The Life of Cyprian ascribed to the deacon Pontius asks who else would have restrained virgins to fitting modesty and dress. The ANF edition takes this as summing up this treatise.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 40679,
+     "words": "ad congruentem pudicitiae disciplinam et habitum"
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 42955,
+     "words": "deacon Pontius, in his life of Cyprian"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The 1922 Schanz-Hosius-Krueger history puts it, in all probability, at the start of Cyprian's work as bishop, giving 248/49 (the scan is damaged there). A bracketed ANF note gives 248.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 32381,
+     "words": "Aller Wahrscheinlichkeit nach wird man"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 32383,
+     "words": "bischöflichen Wirksam"
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 42986,
+     "words": "[Written, a.d. 248."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It turns to virgins of the church and speaks of those who have dedicated themselves to Christ, withdrawing from desires of the flesh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "Nunc nobis ad nirgines sermo est"
+    },
+    {
+     "line": 221,
+     "words": "quae se Christo dicauerint"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Its warning against dyes and face paint goes beyond virgins and widows: married women too, indeed all women, should be admonished.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 626,
+     "words": "sed et nuptas puto et omnes omnino feminas admonendas"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The complaints it answers include rich virgins defending the use of their wealth, and some attending weddings with their loose talk and drinking.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 346,
+     "words": "Sed sunt aliquae diuites"
+    },
+    {
+     "line": 727,
+     "words": "quasdam non pudet nubentibus interesse"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a treatise of exhortation: it praises discipline, then addresses virgins directly, urging them to listen as to a parent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Disciplina custos spei, retinaculum fidei"
+    },
+    {
+     "line": 792,
+     "words": "Audite itaque uirgines, ut parentem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author says he urges the virgins with affection rather than with power, being very conscious of his own lowliness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 211,
+     "words": "ad has loquimur, has adhortamur adfectu"
+    },
+    {
+     "line": 212,
+     "words": "potius quam potestate"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It holds that the Lord does not command continence but urges it, and that the will remains free.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 886,
+     "words": "nec hoc iubet Dominus sed hortatur"
+    },
+    {
+     "line": 887,
+     "words": "quando maneat uoluntatis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Koch (1926) calls the kinship of this work with Tertullian's On the Apparel of Women well known.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 3937,
+     "words": "Verwandtschaft der Schriften de hab. virg."
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 3938,
+     "words": "Tertullians de cultu feminarum"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is in Latin and quotes scripture in Latin at length, for example the Psalms in its opening section.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "in psalmis loquitur Spiritus sanctus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This file is a Leipzig machine-corrected transcription of Hartel's 1868 Vienna text (CSEL 3), under a share-alike licence; it is not a fresh human edition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "Rights: CC BY-SA 4.0"
+    },
+    {
+     "line": 8,
+     "words": "OCR corrected by the project, not a fresh human edition"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Variant readings are kept here only as notes not tied to their lines. Check quotations against the printed apparatus in the scanned Hartel volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "keeps the variant-reading footnotes only as unaligned <note> text"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 6967,
+     "words": "Wiirzeburgensis"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "this text, lines 105-256 and 792-952, and the file header, lines 1-9"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sin no more after healing",
+   "ref": "section 2",
+   "lines": [
+    152,
+    199
+   ],
+   "anchor": {
+    "line": 193,
+    "words": "nulla sit uenia ultra delinquere"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Reads Christ's 'sin no more' as binding the baptised of both sexes and every age: the fault was less before knowing God, and there is no pardon for going on sinning afterwards.",
+   "limit": "One exhortation to holy living in a treatise on virgins. These lines do not set out a procedure for penance or restoration."
+  },
+  {
+   "id": "p2",
+   "label": "The virgins and their vow",
+   "ref": "sections 3-4",
+   "lines": [
+    204,
+    256
+   ],
+   "anchor": {
+    "line": 208,
+    "words": "inlustrior portio gregis Christi"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Praises dedicated virgins as the more illustrious part of Christ's flock and the church's joy, and applies the promise of continence to women as well as men.",
+   "limit": "Praise and warning addressed to virgins; it shows what is urged on them, not their own account of the life."
+  },
+  {
+   "id": "p3",
+   "label": "What a wealthy virgin should do with money",
+   "ref": "sections 7-11",
+   "lines": [
+    346,
+    501
+   ],
+   "anchor": {
+    "line": 485,
+    "words": "patrimonio tuo Deum faenera, Christum ciba"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "Answers rich virgins: true wealth is in Christ; use money to feed the poor and lay up treasure in heaven; a large estate is a temptation unless put to good use.",
+   "limit": "Addressed to well-off virgins in an argument about dress. It urges a right use of wealth; it is not a rule for all members or a record of practice."
+  },
+  {
+   "id": "p4",
+   "label": "Paint, dye and God's workmanship",
+   "ref": "sections 14-17",
+   "lines": [
+    591,
+    720
+   ],
+   "anchor": {
+    "line": 634,
+    "words": "opus Dei est omne quod nascitur, diaboli quodcumque mutatur"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [
+    "C12.S2"
+   ],
+   "establishes": "Traces ornament and cosmetics to fallen angels, calls painting and dyeing an assault on God's work for all women, and would keep virgins who persist apart from the others.",
+   "limit": "One writer's rigorous argument about dress and cosmetics. That such things were condemned suggests some used them; it does not show how many."
+  },
+  {
+   "id": "p5",
+   "label": "Weddings and mixed baths",
+   "ref": "sections 18-20",
+   "lines": [
+    724,
+    788
+   ],
+   "anchor": {
+    "line": 741,
+    "words": "Quid uero quae promiscuas balneas adeunt"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Warns virgins off wedding feasts and mixed bathing, answers the plea of going only to wash, and grieves that the church often mourns virgins who fall.",
+   "limit": "A writer's complaint about some virgins. It is evidence that he knew of such conduct, not a measure of how common it was."
+  },
+  {
+   "id": "p6",
+   "label": "The narrow way and the second reward",
+   "ref": "section 21",
+   "lines": [
+    792,
+    835
+   ],
+   "anchor": {
+    "line": 825,
+    "words": "secundus sexagenarius"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Urges virgins on by the narrow way: martyrs bear the first fruit, a hundredfold, and virgins the second, sixtyfold.",
+   "limit": "A ranking used to encourage virgins, placing them second to the martyrs. It is spoken as exhortation, not set out as a full order of merit."
+  },
+  {
+   "id": "p7",
+   "label": "Free from the sentence on Eve",
+   "ref": "sections 22-23",
+   "lines": [
+    837,
+    903
+   ],
+   "anchor": {
+    "line": 859,
+    "words": "uos ab hac sententia liberae estis"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Tells virgins they are free of childbirth's pains and a husband's rule, already share the angels' likeness, and that continence is urged, not commanded.",
+   "limit": "Exhortation to women already vowed. Its picture of marriage serves to praise their choice."
+  },
+  {
+   "id": "p8",
+   "label": "New birth in baptism and the farewell",
+   "ref": "sections 23-24",
+   "lines": [
+    903,
+    952
+   ],
+   "anchor": {
+    "line": 908,
+    "words": "hominem illic ueterem gratia lauacri salutaris exponunt"
+   },
+   "speaker": "Cyprian, in his own voice",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "Says all who come to baptism put off the old self and are cleansed by a second birth, then asks older and younger virgins to teach and spur one another.",
+   "limit": "Baptism is mentioned in passing to exalt virgins' holiness; it is not a full teaching on baptism."
+  }
+ ]
+}

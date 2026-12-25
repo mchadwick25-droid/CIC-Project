@@ -1,0 +1,461 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-epistulae-1-123-lat-goldbacher-csel34/augustine-s-epistulae-1-123-goldbacher-s-critical-edition",
+ "file": "augustine_epistulae-1-123-lat_goldbacher-csel34.txt",
+ "title": "Augustine's Letters 1 to 123 (Goldbacher's Latin edition)",
+ "row_ids": [
+  "augustine_epistulae-1-123-lat_goldbacher-csel34--augustine-s-epistulae-1-123-goldbacher-s-critical-edition"
+ ],
+ "work_lines": [
+  83,
+  46720
+ ],
+ "in_brief": "A Latin edition of Augustine's correspondence, numbers 1 to 123, including letters written to him. They are addressed to particular people and churches, each exchange with its own occasion. The held file is uncorrected scan text with the editor's manuscript notes mixed in.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The collection is Augustine's correspondence, not only his own writing. It includes letters to him, for example from Nebridius, from Paulinus and Therasia, and from Jerome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 696,
+     "words": "AUGUSTINO NEBRIDIUS."
+    },
+    {
+     "line": 6718,
+     "words": "DOMINO FRATRI SANCTO ET UNANIMO AUGUSTINO PAULINUS ET THERASIA PECCATORES."
+    },
+    {
+     "line": 10499,
+     "words": "HIERONYMUS IN CHRISTO SALUTEM."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Some letters are joint ones, such as a letter to Aurelius sent in the names of Alypius and Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11314,
+     "words": "AURELIO ALYPIUS ET AUGUSTINUS IN DOMINO SALUTEM."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "These are letters, but some work as treatises. Augustine later counted his two replies to Januarius (Letters 54 and 55) among his books.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10471,
+     "words": "Libri duo, quorum est titulus: ad inquisitiones lanuari,",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    },
+    {
+     "line": 15472,
+     "words": "prior epistula est; habet quippe in capite, quis ad quem scribat; sed"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "There is no single occasion. Each exchange has its own, such as a correspondent's questions on church practice or a scandal involving a presbyter at Hippo.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15404,
+     "words": "Ad ea, quae me interrogasti, mallem prius nosse, quid"
+    },
+    {
+     "line": 24842,
+     "words": "Proinde, carissimi, in isto scandalo, quo de Bonifatio"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Readers differ from letter to letter: single persons such as Bishop Aurelius, the whole church at Hippo, or the leading men of the colony of Sufes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3059,
+     "words": "AURELIO EPISCOPO AUGUSTINUS PRESBYTER."
+    },
+    {
+     "line": 24726,
+     "words": "PLEBI ECCLESIAE HIPPONIENSIS, CUI SERVIO, IN DILECTIONE"
+    },
+    {
+     "line": 14589,
+     "words": "SUFETANAE AUGUSTINUS EPISCOPUS."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The 1872 English edition, following the Benedictine dating, puts Letter 1 in 386 and Letter 123 in 410. Its editor leaves open whether such dates are accurate.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21898,
+     "words": "<span class=\"c9\" id=\"vii.1.I-p2.1\">a.d.</span> 386.)",
+     "file": "npnf101_augustine-confessions-letters.xml"
+    },
+    {
+     "line": 44140,
+     "words": "<span class=\"c9\" id=\"vii.1.CXXIII-p2.1\">a.d.</span> 410.)",
+     "file": "npnf101_augustine-confessions-letters.xml"
+    },
+    {
+     "line": 21814,
+     "words": "the date assigned by the Benedictine editors can be accepted as",
+     "file": "npnf101_augustine-confessions-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This is Alois Goldbacher's critical edition, CSEL 34, in two parts (1895 and 1898). Its preface was put off until the whole work was finished and is not in these volumes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31,
+     "words": "AL. GOLDBACHER."
+    },
+    {
+     "line": 41,
+     "words": "MDCCCLXXXXV."
+    },
+    {
+     "line": 6889,
+     "words": "MDCCCLXXXXVIII."
+    },
+    {
+     "line": 94,
+     "words": "OPERE PERFECTO SVBSEQYETYR PRAEFATIO."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The letters are printed in Latin, with no translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 129,
+     "words": "HERMO GENI ANO AUGUSTINUS,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "In the Donatist quarrel Augustine writes as a party. To Vincentius he says that restraining and correcting the Donatists through the authorities ordained by God seems to him not useless.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30689,
+     "words": "tistae nimium inquieti sunt, quos per ordinatas a deo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The held 1872 English translation follows the Benedictine edition and does not translate every letter. Some letters found in this Latin edition are therefore missing from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21805,
+     "words": "In the present volume we have, as usual, followed",
+     "file": "npnf101_augustine-confessions-letters.xml"
+    },
+    {
+     "line": 21844,
+     "words": "one hundred and sixty are translated",
+     "file": "npnf101_augustine-confessions-letters.xml"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Goldbacher lists manuscript witnesses at the head of letters or groups of letters, and they differ. Letter 22's list, for instance, begins with a ninth-century Paris codex.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3076,
+     "words": "P = cod. Parisinus 12193 s. IX."
+    },
+    {
+     "line": 25810,
+     "words": "Idem codices, qui in ep. LXXXI; sed desunt in H et I"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is scan text with its errors left uncorrected, and the editor's notes of variant readings break into the letters page by page. Check wording and figures carefully.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing else altered, no OCR error corrected"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Augustine later revisited Letter 102's answer on why Christ came so late. He said he had there avoided the fuller argument about grace and predestination.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21161,
+     "words": "I so said for the sake of escaping this more careful and elaborate argument about grace",
+     "file": "npnf105_augustine-anti-pelagian-writings.xml"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Some letters rest on thin evidence. Goldbacher prints Letter 92A for the first time, from one Cheltenham manuscript. He takes Letter 79 from earlier printed editions, having found no manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30657,
+     "words": "Epistula XCII A in uno codice Cheltenhamensi 2173 (E) inuenta nunc"
+    },
+    {
+     "line": 25508,
+     "words": "Epistulam LXXIX., quam Maurini in uno codice Vaticano se"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Letter 102 answers questions partly credited to Porphyry. Augustine later wrote that a friend had said so, but he did not think this was the famous Porphyry of Sicily.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11371,
+     "words": "earum a Porfyrio philosopho propositas dixit, sed non esse",
+     "file": "augustine_retractationes-lat_knoll-csel36.txt"
+    },
+    {
+     "line": 36264,
+     "words": "Item alia proposuerunt, quae dicerent de Porphyrio contra"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where each letter was written: title pages and first letter, lines 13-200, and the headings of the letters used here"
+  },
+  {
+   "field": "date",
+   "looked_in": "Goldbacher's own dating of the letters: the front matter, lines 13-128 and 6858-6930; the preface is deferred"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Drinking at the martyrs' graves, and offerings for the dead",
+   "ref": "Letter 22, sections 2 to 6",
+   "lines": [
+    3125,
+    3336
+   ],
+   "anchor": {
+    "line": 3177,
+    "words": "comissationes enim et ebrietates ita concessae et licitae"
+   },
+   "speaker": "Augustine, then a presbyter, writing to Bishop Aurelius",
+   "questions": [
+    "C13.S5",
+    "C12.S5",
+    "C3.S5"
+   ],
+   "establishes": "He deplores drunken feasting in the martyrs' honour and as comfort for the dead. He wants a council's action, gentle teaching, and modest offerings for the departed, which he says do help them somewhat.",
+   "limit": "One presbyter's complaint and plan about African custom. These lines show the practice he opposed and what he proposed, not the outcome.",
+   "read_with": "Letter 29 in this file, which tells how such feasting was stopped at Hippo on one festival"
+  },
+  {
+   "id": "p2",
+   "label": "Local customs differ: follow the church you are in",
+   "ref": "Letter 54, sections 1 to 5",
+   "lines": [
+    15401,
+    15732
+   ],
+   "anchor": {
+    "line": 15558,
+    "words": "ait mihi: 'Cum Romam uenio, ieiuno sabbato; cum hic sum,"
+   },
+   "speaker": "Augustine to Januarius, reporting Ambrose's advice",
+   "questions": [
+    "C7.S6",
+    "C7.S2",
+    "C7.S8",
+    "C5.S1d"
+   ],
+   "establishes": "He sorts practices into those of scripture, those kept worldwide and traced to apostles or councils, and local ones such as Sabbath fasting and frequency of communion, where one follows the local church.",
+   "limit": "Augustine's rule for matters he judges not against faith or morals. The apostolic or conciliar origin of worldwide customs is his inference, stated as such."
+  },
+  {
+   "id": "p3",
+   "label": "Only the canonical authors are free from error",
+   "ref": "Letter 82, sections 2 to 7",
+   "lines": [
+    25847,
+    26114
+   ],
+   "anchor": {
+    "line": 25950,
+    "words": "nullum eorum auctorem scribendo errasse aliquid firmissime"
+   },
+   "speaker": "Augustine writing to Jerome",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "He believes no canonical author erred; where something seems untrue he blames the copy, the translator or his own understanding. Other writers he accepts only when persuaded. So Paul did not write falsely about Peter.",
+   "limit": "One side of a disagreement with Jerome over Galatians. It states Augustine's principle; here Jerome's case appears only as Augustine reports it.",
+   "read_with": "Letter 75 in this file, Jerome's own reply to Augustine's criticisms"
+  },
+  {
+   "id": "p4",
+   "label": "Why Augustine came to support coercion of the Donatists",
+   "ref": "Letter 93, sections 16 to 18",
+   "lines": [
+    31500,
+    31625
+   ],
+   "anchor": {
+    "line": 31521,
+    "words": "nam mea primitus sententia non erat nisi neminem"
+   },
+   "speaker": "Augustine writing to Vincentius",
+   "questions": [
+    "C9.S5",
+    "C6.S7"
+   ],
+   "establishes": "He says he first held that nobody should be forced into unity, only persuaded. Examples of towns brought over by imperial laws, his own among them, changed his mind.",
+   "limit": "The advocate's own account of the results, written to a man of the opposing side. The grateful converts he quotes are given in his words, not theirs."
+  },
+  {
+   "id": "p5",
+   "label": "Why infants are baptised, and whose faith counts",
+   "ref": "Letter 98, sections 1 to 5",
+   "lines": [
+    34602,
+    34976
+   ],
+   "anchor": {
+    "line": 34608,
+    "words": "respondeo tantam illius sacramenti, hoc est baptismi salutaris"
+   },
+   "speaker": "Augustine answering Bishop Boniface's question",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C4.S2"
+   ],
+   "establishes": "He holds baptism frees the child from guilt drawn from Adam, one Spirit joins child and sponsors, later pagan rites by parents do not undo it, and the whole church offers the child.",
+   "limit": "One bishop's theological answer. It also shows that some parents sought baptism for bodily health, and some exposed baptised children to pagan rites."
+  },
+  {
+   "id": "p6",
+   "label": "A scandal among Hippo's clergy",
+   "ref": "Letter 78",
+   "lines": [
+    24723,
+    25476
+   ],
+   "anchor": {
+    "line": 24842,
+    "words": "Proinde, carissimi, in isto scandalo, quo de Bonifatio"
+   },
+   "speaker": "Augustine writing to his church at Hippo",
+   "questions": [
+    "C6.S8",
+    "C14.S6",
+    "C13.S5"
+   ],
+   "establishes": "Unable to judge between a presbyter, whom he inclines to believe, and another of his household, he has both agree to visit a saint's shrine. He explains his earlier silence and admits failures in monasteries.",
+   "limit": "The case is unresolved in the letter. It is the bishop's account of his own handling, not an independent record."
+  },
+  {
+   "id": "p7",
+   "label": "Why God lets the faithful suffer in the invasions",
+   "ref": "Letter 111, sections 1 to 3",
+   "lines": [
+    41083,
+    41355
+   ],
+   "anchor": {
+    "line": 41129,
+    "words": "totus quippe mundus tantis affligitur cladibus, ut"
+   },
+   "speaker": "Augustine writing to the presbyter Victorianus",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "He reports disasters across the world and violence near Hippo by Donatist clergy and Circumcellions, and answers critics: these things were foretold, and even Azariah in Daniel confessed sins while suffering.",
+   "limit": "A pastor's answer at one moment. The account of Donatist violence is from their opponent."
+  },
+  {
+   "id": "p8",
+   "label": "What of those who lived before Christ?",
+   "ref": "Letter 102, question 2",
+   "lines": [
+    36262,
+    36628
+   ],
+   "anchor": {
+    "line": 36420,
+    "words": "crediderunt eumque utcumque intellexerunt et secundum eius"
+   },
+   "speaker": "Augustine to Deogratias, answering an objection reported as Porphyry's",
+   "questions": [
+    "C4.S6",
+    "C11.S5"
+   ],
+   "establishes": "He says all who from the beginning believed in Christ and lived justly were saved through him. Those the message never reached were foreknown as people who would not believe, and so not worthy.",
+   "limit": "An apologetic reply to pagan questions. Augustine later explained that \"worthy\" did not mean by their own merits, and restated the passage in terms of predestination.",
+   "read_with": "On the Predestination of the Saints, chapters 17 to 19, in the held English volume of anti-Pelagian writings; Retractations, Book II, on the six questions against the pagans"
+  }
+ ]
+}

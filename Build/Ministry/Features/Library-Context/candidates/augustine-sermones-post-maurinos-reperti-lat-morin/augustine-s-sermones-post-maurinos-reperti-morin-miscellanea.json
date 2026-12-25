@@ -1,0 +1,458 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-sermones-post-maurinos-reperti-lat-morin/augustine-s-sermones-post-maurinos-reperti-morin-miscellanea",
+ "file": "augustine_sermones-post-maurinos-reperti-lat_morin1930.txt",
+ "title": "Augustine's sermons found after the Maurist edition (Morin's Latin collection, 1930)",
+ "row_ids": [
+  "augustine_sermones-post-maurinos-reperti-lat_morin1930--augustine-s-sermones-post-maurinos-reperti-morin-miscellanea"
+ ],
+ "work_lines": [
+  1,
+  68931
+ ],
+ "in_brief": "Germain Morin's 1930 Latin collection of sermons he judged to carry real Augustinian authority, found after the older Maurist edition. They show a preacher addressing particular people on particular days. Morin warns that some texts are damaged or partial, and his closing lists include rejected pieces.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Morin prints these as sermons of real Augustinian authority found after the Maurist edition: 138, chosen out of at least 640 new sermons published under Augustine's name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 274,
+     "words": "quamur, sexcenti et quadraginta post Maurinos"
+    },
+    {
+     "line": 280,
+     "words": "centum octo et triginta"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Morin warns that not all carry the same weight. Some came down whole with good support; in others he suspects missing parts and corrupted sentences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 282,
+     "words": "alii enim sani et integri optima"
+    },
+    {
+     "line": 284,
+     "words": "detruncata membra, depravatas periodos merito suspicamur"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The volume holds sermons and also fragments of sermons. Morin chose to gather fragments, so that they would not be lost while better manuscripts were lacking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 287,
+     "words": "etiam fragmenta colligere, ne pereant"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The sermons are not from one date. Morin places the sermon on the convert Faustinus at Carthage on 23 June 401, and an ordination sermon shortly after the Carthage conference of 411.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 45424,
+     "words": "Habita est haec oratio, sicut in adnotationibus demonstravi"
+    },
+    {
+     "line": 45425,
+     "words": "dominico die 23 iunii an. 401"
+    },
+    {
+     "line": 43590,
+     "words": "nam paullo post collationem Carthaginiensem an. 411 habitus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The hearers differ from sermon to sermon. They include candidates for baptism, the newly baptised, and a congregation at Bulla Regia, where Morin says Augustine preached while travelling.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33949,
+     "words": "qui nomina vestra dedistis ad baptismum"
+    },
+    {
+     "line": 1686,
+     "words": "compellit nos admonere infantiam vestram"
+    },
+    {
+     "line": 6561,
+     "words": "Augustinus in itinere positus Bullae Regiae rogatu episcopi habuit"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The sermons answer particular days and events, such as the handing over of the creed, Easter, martyrs' feasts, a bishop's ordination and a pagan's turn to the faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34010,
+     "words": "Symbolum est ergo breviter conplexa regula fidei"
+    },
+    {
+     "line": 1683,
+     "words": "DE SACRAMENTIS IN DIE PASCHAE"
+    },
+    {
+     "line": 15876,
+     "words": "Admonet nos et sollemnitas martyrum"
+    },
+    {
+     "line": 43599,
+     "words": "hodie quippe vobis in dono et misericordia"
+    },
+    {
+     "line": 45444,
+     "words": "IN CONVERSIONE CUIUSDAM FAUSTINI PAGANI"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is a bishop addressing his hearers. Opponents and offenders are heard here as the preacher presents them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44150,
+     "words": "domini episcopus vobis loquor"
+    },
+    {
+     "line": 7204,
+     "words": "clerici et episcopi non nisi propter"
+    },
+    {
+     "line": 4841,
+     "words": "quorum saltationes recenti et prope hesterna memoria"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The sermons are in Latin, and Morin's preface and notes are in Latin too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 43597,
+     "words": "Hodie caritati vestrae, ex quo nos deus dignatus est perducere"
+    },
+    {
+     "line": 398,
+     "words": "Augustino eiusque operibus contexuerint"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Germain Morin's collection, the first volume of Miscellanea Agostiniana, printed at Rome for the 1500th anniversary of Augustine's death. Morin signed the preface at Munich on 26 August 1930.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "MISCELLANEA AUGUSTINIANA inscribenda"
+    },
+    {
+     "line": 403,
+     "words": "Scribebam Monaci Bavarorum die xxvi Augusti"
+    },
+    {
+     "line": 51,
+     "words": "TIPOGRAFIA POLIGLOTTA VATICANA"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Morin re-edits sermons first published by others, such as Denis, Frangipane and Wilmart, and by himself. He took very few from Caillau, Liverani and Monte Cassino, and none from four further publishers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 227,
+     "words": "Michael Denis, sermones XXV"
+    },
+    {
+     "line": 263,
+     "words": "Germanus Morin, sermones XVII"
+    },
+    {
+     "line": 267,
+     "words": "Andreas Wilmart, sermones XIII"
+    },
+    {
+     "line": 277,
+     "words": "omnino in collectione nostra invenies, quippe cum nullus in"
+    },
+    {
+     "line": 279,
+     "words": "8. 10. paucissima recepi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Morin's 34 Guelferbytanus sermons come from manuscript 4096 of that name, damaged at beginning and end. A catalogue put it in the tenth century; Morin follows two scholars who say ninth, from north Germany.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 32558,
+     "words": "qui librum saeculo 1x, et quidem in Germania septentrionali"
+    },
+    {
+     "line": 32559,
+     "words": "Constat modo 194 foliis"
+    },
+    {
+     "line": 32507,
+     "words": "quos ex codice Guelferbytano 4096"
+    },
+    {
+     "file": "augustine_sermones-guelferbytani-lat_morin1917.txt",
+     "line": 153,
+     "words": "Nam licet ibi saeculo X adsignetur"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The closing list of opening words covers post-Maurist sermons in general, including rejected ones. Capitals mark genuine sermons printed here; a cross marks a sermon of a later age. Check a title's status before citing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56000,
+     "words": "Initia litteris capitalibus excusa"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Do not trust an older collection wholesale. Of the sermons Caillau defended as genuine, Morin says barely a dozen did not call for rejection at first sight.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18823,
+     "words": "vix duodecim deprehendi ego"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This is an uncorrected scan. Headings, numbers and Greek are often garbled, and notes run into the page text, so check wording against the page before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "so scan notices, library stamps and OCR errors remain as scanned"
+    },
+    {
+     "line": 279,
+     "words": "num tag. 06: rr 12"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Morin first printed the Guelferbytanus sermons in 1917, in an edition also held here. This volume reissues them after a second revision, with one sermon moved in from the earlier appendix.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32545,
+     "words": "priore librario comiter annuente secundis curis in vulgus profero"
+    },
+    {
+     "line": 32518,
+     "words": "Primum quidem tres tantum et triginta"
+    },
+    {
+     "file": "augustine_sermones-guelferbytani-lat_morin1917.txt",
+     "line": 1,
+     "words": "Tractatus sive Sermones inediti ex codice Guelferbytano 4096"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A bishop is a servant: sermon at an ordination",
+   "ref": "Guelferbytanus 32",
+   "lines": [
+    43583,
+    44545
+   ],
+   "anchor": {
+    "line": 43672,
+    "words": "servi vestri sumus: servi vestri, sed"
+   },
+   "speaker": "Augustine as Morin identifies him, preaching at a bishop's ordination",
+   "questions": [
+    "C6.S1",
+    "C6.S8",
+    "C6.S4",
+    "C6.S6"
+   ],
+   "establishes": "A bishop is a servant; one who seeks honour above the flock's good is no bishop, and better unmarried. Hearers should follow a bad bishop's sound teaching. He pleads with Donatists for a worldwide church.",
+   "limit": "One bishop's ideal of the office, not a record of how bishops behaved. The case against the Donatists is one side of a quarrel."
+  },
+  {
+   "id": "p2",
+   "label": "The creed explained to those preparing for baptism",
+   "ref": "Guelferbytanus 1",
+   "lines": [
+    33917,
+    34634
+   ],
+   "anchor": {
+    "line": 34479,
+    "words": "IN REMISSIONEM PECCATORUM. Haec"
+   },
+   "speaker": "The preacher, to candidates for baptism",
+   "questions": [
+    "C7.S1",
+    "C4.S5",
+    "C3.S6"
+   ],
+   "establishes": "Candidates receive the creed and will give it back in eight days. Baptism wipes away past sins, the daily Lord's Prayer serves for later ones, and the raised flesh will know no pain.",
+   "limit": "Instruction for candidates from one preacher's church. Morin's note defends its genuineness, once doubted because earlier printed texts gave the creed in different words; this manuscript's wording differs from theirs."
+  },
+  {
+   "id": "p3",
+   "label": "The Eucharist explained to the newly baptised",
+   "ref": "Denis 3",
+   "lines": [
+    1672,
+    1863
+   ],
+   "anchor": {
+    "line": 1761,
+    "words": "Sicut in vos hoc convertitur"
+   },
+   "speaker": "The preacher, to the newly baptised on Easter day",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He tells them to see in the bread what hung on the cross and in the cup what flowed from Christ's side, and that by obedient, devout living they are turned into Christ's body.",
+   "limit": "A short address by one preacher to new members. Morin's note says it strongly confirms belief in Christ's real presence; that is the 1930 editor's reading, not a settled one."
+  },
+  {
+   "id": "p4",
+   "label": "A pagan turns Christian and the people are asked not to judge",
+   "ref": "Morin 1",
+   "lines": [
+    45415,
+    45743
+   ],
+   "anchor": {
+    "line": 45576,
+    "words": "Plus amate hominem, quam prius oderatis"
+   },
+   "speaker": "The preacher, bidden by one he calls lord and father (Morin: Bishop Aurelius of Carthage), about the convert Faustinus",
+   "questions": [
+    "C7.S1",
+    "C14.S5"
+   ],
+   "establishes": "After Christians had shouted against Faustinus, the preacher asks them to welcome him, leave his heart to God and love him more than they had hated his error.",
+   "limit": "One occasion and the preacher's account of it. The saying given to Faustinus, that he wants to be a Christian and not to hold high office, is the preacher's report."
+  },
+  {
+   "id": "p5",
+   "label": "Where to store wealth: giving to Christ through the poor",
+   "ref": "Frangipane 3",
+   "lines": [
+    15854,
+    16499
+   ],
+   "anchor": {
+    "line": 16193,
+    "words": "ipse tibi dicit, Pasce me in terra"
+   },
+   "speaker": "The preacher, on a martyrs' feast that fell on a Sunday",
+   "questions": [
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "He tells the rich to be generous and share. Wealth moved to heaven is kept safe, and whoever gives on earth feeds Christ in his members.",
+   "limit": "Exhortation, not evidence of how much people gave. Morin prefers this form of the text to a shorter, damaged one printed earlier."
+  },
+  {
+   "id": "p6",
+   "label": "Against the theatre at Bulla Regia",
+   "ref": "Denis 17",
+   "lines": [
+    6558,
+    7367
+   ],
+   "anchor": {
+    "line": 7275,
+    "words": "nemo ibi intrat"
+   },
+   "speaker": "The preacher, a visitor speaking at the local bishop's request",
+   "questions": [
+    "C12.S1",
+    "C10.S1"
+   ],
+   "establishes": "He says Christians at Bulla still attend and support the theatre while nearby towns have stopped, and urges them to stay away. Earlier he takes up renouncing possessions and the rich young man.",
+   "limit": "A rebuke from one preacher. His claims about Bulla and its neighbours are his own, made to shame his hearers into change."
+  },
+  {
+   "id": "p7",
+   "label": "How to honour martyrs: no dancing at their memorials",
+   "ref": "Denis 13",
+   "lines": [
+    4557,
+    5352
+   ],
+   "anchor": {
+    "line": 4841,
+    "words": "Qui erant, et quorum filii erant"
+   },
+   "speaker": "The preacher, on the feast of Laurence, at Carthage according to a manuscript Morin cites",
+   "questions": [
+    "C13.S5",
+    "C12.S1"
+   ],
+   "establishes": "He faults those who drink and dance at martyrs' memorials, recalls that dancing at Cyprian's site was lately forbidden and caused uproar, and says true children of martyrs imitate their faith.",
+   "limit": "The preacher's side of a local quarrel over festive custom. It shows the custom existed and was contested."
+  }
+ ]
+}

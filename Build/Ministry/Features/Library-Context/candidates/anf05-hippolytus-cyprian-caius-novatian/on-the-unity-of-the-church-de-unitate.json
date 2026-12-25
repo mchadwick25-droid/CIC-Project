@@ -158,13 +158,21 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The American editor calls sentences on Peter's primacy and chair spurious additions and gives them only in footnotes. He says the Benedictine edition prints the interpolated reading.",
+   "statement": "The American editor calls sentences on Peter's primacy and chair spurious. He keeps them out of the main text, printing them in footnotes and Elucidation II, and says the Benedictine edition prints the interpolated reading.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 42264,
      "words": "is interpolated]: “And the primacy is given to Peter"
+    },
+    {
+     "line": 42276,
+     "words": "Who deserts the chair of Peter, upon"
+    },
+    {
+     "line": 56369,
+     "words": "Et primatus Petro datur"
     },
     {
      "line": 56380,

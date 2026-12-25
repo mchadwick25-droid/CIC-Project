@@ -1,0 +1,476 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-nazianzen-second-invective-against-julian/second-invective-against-julian-the-emperor-oration-5",
+ "file": "gregory-nazianzen_second-invective-against-julian_king1888.txt",
+ "title": "Second Invective Against Julian the Emperor (Oration 5)",
+ "row_ids": [
+  "gregory-nazianzen_second-invective-against-julian_king1888--second-invective-against-julian-the-emperor-oration-5"
+ ],
+ "work_lines": [
+  15,
+  101
+ ],
+ "in_brief": "Gregory Nazianzen's second attack on the dead emperor Julian, in King's 1888 English. It tells how he says God repaid Julian: the failed rebuilding of the Temple, the Persian campaign and his death. It also urges Christians to keep a sober festival and not take revenge.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The file names Gregory Nazianzen as author. The speaker writes in the first person, and near the end sends these words to the dead Julian from both Basil and Gregory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Creator: Gregory Nazianzen (translated by C. W. King)"
+    },
+    {
+     "line": 95,
+     "words": "These words Basil and Gregory send thee"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It calls itself the second part of an attack on Julian, showing God repaying wickedness: the failed Temple rebuilding, the Persian campaign, his death. It ends as a pillar holding him up to infamy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "I mean to subjoin to what has been already said, a narrative of the just dispensations"
+    },
+    {
+     "line": 23,
+     "words": "they began to debate about rebuilding the Temple"
+    },
+    {
+     "line": 31,
+     "words": "he marches against"
+    },
+    {
+     "line": 101,
+     "words": "Here is a pillar 34 for thee, raised by our hands"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "It was composed after Julian's death and burial, while the successor chosen in the army camp still ruled: the speaker defends him as the present emperor.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "of the blame of which convention if anyone acquits the late and charges the present emperor"
+    },
+    {
+     "line": 51,
+     "words": "the city of Tarsus received him"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The translator's note on the Temple story judges that this account was written only a few months after the event.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "It is plain from this account, written but a few months after the occurrence"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "A later editor of Gregory's works, in the held Nicene and Post-Nicene volume, says both invectives were delivered at Nazianzus after the Emperor's death.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+     "line": 23312,
+     "words": "These were delivered at Nazianzus after the death of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The speaker writes as persecution has ended: persecutors are now jeered in public. He urges Christians to keep a sober festival and to forgo retaliation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "First, therefore, brethren, let us keep a festival"
+    },
+    {
+     "line": 89,
+     "words": "let us detest all thoughts of retaliation"
+    },
+    {
+     "line": 91,
+     "words": "Those that persecuted us are hooted by mobs and cities"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It is cast as a speech to a Christian gathering of men and women, young and old. It also turns often to address the dead Julian directly.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "Men and women, young and old, all ye that have been admitted to this tribunal"
+    },
+    {
+     "line": 95,
+     "words": "thou best and wisest of men"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The speaker writes as one of the Christians Julian opposed, attacking him without reserve and treating his death as God's deliberate judgment.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63,
+     "words": "Thus he has met with an end well suited to his folly, for God did not show His wonted long-suffering"
+    },
+    {
+     "line": 65,
+     "words": "These are the \"tales of us Galileans----of us, the vile and abject;\""
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The speaker says he lived alongside Julian at Athens and judged his character then from his restless manner; he tells this after Julian's reign.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "ever since I lived with this person at Athens"
+    },
+    {
+     "line": 63,
+     "words": "I saw the man before his actions exactly what I afterwards found him in his actions"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The church historian Socrates quotes this work's description of Julian at Athens, naming it Gregory's Second Oration against the Pagans.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 11803,
+     "words": "Second Oration against the Pagans"
+    },
+    {
+     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+     "line": 11826,
+     "words": "no good was portended by a neck seldom"
+    },
+    {
+     "line": 61,
+     "words": "A sign of no good seemed to me to be his neck unsteady"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Against Julian it sets the earlier emperor, his predecessor, as pious; that emperor's shaking of the true faith is blamed on his subordinates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "this, nevertheless, must be laid to the charge of his subordinates' stupidity and unsoundness"
+    },
+    {
+     "line": 49,
+     "words": "had finished his course with a holy end"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The work speaks of the Jews with open hostility, calling them Julian's accomplices and credulous haters of Christians. This is polemic, not a neutral report about them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "making his accomplice in his machinations their well-known credulity"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is Greek. This file is an English translation; the held Migne volume prints the Greek, including the closing message from Basil and Gregory.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gregory-nazianzen_orationes-pg35-grc-lat_migne1857.txt",
+     "line": 51911,
+     "words": "Ταῦτά σοι Βασίλειος χαὶ"
+    },
+    {
+     "line": 3,
+     "words": "C. W. King, \"Julian the Emperor: Containing Gregory Nazianzen's Two Invectives"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The file is C. W. King's 1888 translation of Oration 5, transcribed by Roger Pearse. Section 30 is misnumbered 80, and some Greek words appear as garbled letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "transcribed by Roger Pearse, 2003"
+    },
+    {
+     "line": 77,
+     "words": "80. Give me thy reasons, both as an emperor"
+    },
+    {
+     "line": 23,
+     "words": "(to i9ero_n)"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Section 13 mixes comments into the text: the Lampridius remark and closing \"concluding reflection\" are not in the held Greek. King also omits the Greek report that some credit a Saracen with the killing.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "This tale about the jester is borrowed from Lampridius"
+    },
+    {
+     "line": 41,
+     "words": "reflection is for once very appropriate"
+    },
+    {
+     "file": "gregory-nazianzen_orationes-pg35-grc-lat_migne1857.txt",
+     "line": 48287,
+     "words": "τῶν γελοιαστῶν βαρδάρων τινὰ"
+    },
+    {
+     "file": "gregory-nazianzen_orationes-pg35-grc-lat_migne1857.txt",
+     "line": 48290,
+     "words": "Σαρακηνῶν τινι"
+    },
+    {
+     "file": "gregory-nazianzen_orationes-pg35-grc-lat_migne1857.txt",
+     "line": 48349,
+     "words": "τοῦτο τὴν χατὰ τῶν ἑαυτοῦ ὁπλάγχνων πληγὴν"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The end notes are the translator's or his editor's, mostly hostile to Gregory and sympathetic to Julian. Read them as Victorian argument, not as part of the work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "mostly hostile to Gregory's rhetoric and sympathetic to Julian"
+    },
+    {
+     "line": 123,
+     "words": "This first, and true account, the preacher tells in order to save his own conscience"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "the text, lines 15-101, for a named day or event of delivery"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The attempt to rebuild the Temple, the fire and the signs",
+   "ref": "Oration 5, sections 3-7",
+   "lines": [
+    21,
+    29
+   ],
+   "anchor": {
+    "line": 23,
+    "words": "they began to debate about rebuilding the Temple"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C13.S3",
+    "C11.S1"
+   ],
+   "establishes": "Gregory tells of Julian urging the Jews to rebuild the Temple, a fire that stopped them, a cross in the sky, marks on clothes, and frightened people seeking baptism.",
+   "limit": "A hostile Christian's account, partly resting on what he says people report. Its portrayal of Jews is polemic. Section 4 has garbled Greek."
+  },
+  {
+   "id": "p2",
+   "label": "Differing stories of Julian's death",
+   "ref": "Oration 5, sections 13-14",
+   "lines": [
+    41,
+    43
+   ],
+   "anchor": {
+    "line": 41,
+    "words": "thenceforward, one and the same story is not told by all"
+   },
+   "speaker": "Gregory",
+   "questions": [],
+   "establishes": "Gregory separates what all report from differing accounts of the fatal wound. He then tells that the wounded Julian tried to have his body thrown into the river, to be thought a god.",
+   "limit": "His own sorting of reports, shaped to show judgment on Julian. Two comments in section 13, on Lampridius and on the liver, are not in the held Greek, which adds a Saracen version King omits."
+  },
+  {
+   "id": "p3",
+   "label": "Two imperial funerals",
+   "ref": "Oration 5, sections 16-18",
+   "lines": [
+    47,
+    51
+   ],
+   "anchor": {
+    "line": 47,
+    "words": "nocturnal chants, and torchlight folldwings"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Describes Christian funeral honours, with chants and torches, for the earlier emperor, his burial in the Church of the Apostles, and the jeering escort given Julian's body.",
+   "limit": "A deliberately one-sided contrast about two emperors, not an account of ordinary burial. The angelic music is given as a popular story."
+  },
+  {
+   "id": "p4",
+   "label": "Julian as a student at Athens",
+   "ref": "Oration 5, sections 23-24",
+   "lines": [
+    61,
+    63
+   ],
+   "anchor": {
+    "line": 61,
+    "words": "ever since I lived with this person at Athens"
+   },
+   "speaker": "Gregory",
+   "questions": [],
+   "establishes": "Gregory describes Julian's gestures and speech at Athens and says he then foretold what an evil the Roman world was breeding.",
+   "limit": "A recollection written after Julian's reign and death by his opponent; the foresight is the speaker's own claim."
+  },
+  {
+   "id": "p5",
+   "label": "Crying out to God under persecution",
+   "ref": "Oration 5, sections 26-28",
+   "lines": [
+    67,
+    73
+   ],
+   "anchor": {
+    "line": 71,
+    "words": "we uttered those expostulations unto God"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C14.S3",
+    "C14.S2",
+    "C14.S1"
+   ],
+   "establishes": "Recalls how Christians pleaded and complained to God in psalm words, explains God's delay as leaving room for repentance or greater judgment, and turns to lament for the wicked.",
+   "limit": "Looking back after deliverance, one Christian orator's account of that prayer and of why God waited."
+  },
+  {
+   "id": "p6",
+   "label": "How to keep the festival of deliverance",
+   "ref": "Oration 5, sections 34-35",
+   "lines": [
+    85,
+    87
+   ],
+   "anchor": {
+    "line": 87,
+    "words": "let us keep a festival, not with cheerfulness of face"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Urges his hearers to stay chastened and to celebrate with hymns, psalms and purity of life, not garlands, lamps, drink or theatre applause.",
+   "limit": "One preacher's exhortation for one occasion; it shows what he wanted, not what hearers did."
+  },
+  {
+   "id": "p7",
+   "label": "No revenge on former persecutors",
+   "ref": "Oration 5, sections 36-37",
+   "lines": [
+    89,
+    91
+   ],
+   "anchor": {
+    "line": 89,
+    "words": "Let us not use the occasion unsparingly"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C9.S5",
+    "C14.S5"
+   ],
+   "establishes": "Asks Christians to forgo confiscation, lawsuits, exile and beatings, to forgive, to win opponents by example and to leave vengeance to God.",
+   "limit": "A plea that he expects many to find hard. It still looks for punishment of the persecutors in the world to come.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p8",
+   "label": "The punishment awaiting Julian",
+   "ref": "Oration 5, section 38",
+   "lines": [
+    93,
+    93
+   ],
+   "anchor": {
+    "line": 93,
+    "words": "Julian, your king of this fraternity, shall be reckoned amongst these"
+   },
+   "speaker": "Gregory",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Speaks of punishments in the world to come and places Julian at the head of the sinners, using Julian's own side's underworld stories.",
+   "limit": "Polemic aimed at one man. The speaker leaves open whether the old underworld tales are truth or fable foreshadowing truth."
+  }
+ ]
+}

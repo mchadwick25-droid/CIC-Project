@@ -1,0 +1,497 @@
+{
+ "schema_version": 1,
+ "work_key": "kempis-opera-omnia-vallis-liliorum-epistulae-lat-p/opera-omnia-vallis-liliorum-and-further-minor-works",
+ "file": "kempis_opera-omnia-vallis-liliorum-epistulae-lat_pohl1918.txt",
+ "title": "Thomas a Kempis: Valley of Lilies and other short Latin works, songs and letters (Pohl, volume 4)",
+ "row_ids": [
+  "kempis_opera-omnia-vallis-liliorum-epistulae-lat_pohl1918--opera-omnia-vallis-liliorum-and-further-minor-works"
+ ],
+ "work_lines": [
+  179,
+  22717
+ ],
+ "in_brief": "Volume four of Pohl's Latin edition of Thomas a Kempis gathers short devotional treatises, songs and letters. The advice comes from inside religious life: prayer, silence, books, community and perseverance. The songs' authorship is uncertain, and the held scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is volume four of Pohl's seven-volume Latin collected works: the last part of the ascetic treatises, nine short ones with songs and letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "VOLVMEN QVARTVM"
+    },
+    {
+     "line": 64,
+     "words": "RELIQVI IX TRACTATVLI ASCETICI"
+    },
+    {
+     "line": 50,
+     "words": "VOLVMINIBVS SEPTEM EDIDIT"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It prints, in order, Little Garden of Roses, Valley of Lilies, Consolation of the Poor, six further short works through Hospital of the Poor, songs, a work on solitude, and letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "HORTVLVS ROSARVM"
+    },
+    {
+     "line": 93,
+     "words": "HOSPITALE PAVPERVM"
+    },
+    {
+     "line": 9951,
+     "words": "CANTICA Thomae a K. Opera"
+    },
+    {
+     "line": 19206,
+     "words": "INCIPIT EPISTVLA AD QVENDAM A"
+    },
+    {
+     "line": 21278,
+     "words": "INCIPIT EPISTVLA INCITATIVA AD"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Pohl publishes the volume as the work of Thomas Hemerken a Kempis, a canon regular of the order of Saint Augustine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "THOMAE HEMERKEN A KEMPIS"
+    },
+    {
+     "line": 44,
+     "words": "CANONICI REGVLARIS ORDINIS S. AVGVSTINI"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "A contemporary of his community, continuing Thomas's chronicle, wrote that he composed various little books to build up the young, plain in style and strong in effect.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_chronicle-of-mount-st-agnes_arthur1906.txt",
+     "line": 3428,
+     "words": "composed divers little books for the edification of the young"
+    },
+    {
+     "file": "kempis_chronicle-of-mount-st-agnes_arthur1906.txt",
+     "line": 240,
+     "words": "by an anonymous writer, and carry on the chronicle"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Pohl calls the songs his hardest problem. He says nothing records which or how many Thomas wrote, and he disputes other editors' choices.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 25549,
+     "words": "longe difficillimam, quaestionem"
+    },
+    {
+     "line": 25556,
+     "words": "Cantica quae, qualia quotve fuerint,"
+    },
+    {
+     "line": 28322,
+     "words": "a Thoma compositos esse, quippe qui in"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Thomas was invested at Mount St Agnes in 1406 and died there in 1471. His community's continuator says he was then in his ninety-second year.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_chronicle-of-mount-st-agnes_arthur1906.txt",
+     "line": 1189,
+     "words": "In the year of the Lord 1406, on the Feast of Corpus Christi"
+    },
+    {
+     "file": "kempis_chronicle-of-mount-st-agnes_arthur1906.txt",
+     "line": 3392,
+     "words": "In the year of the Lord 1471"
+    },
+    {
+     "file": "kempis_chronicle-of-mount-st-agnes_arthur1906.txt",
+     "line": 3414,
+     "words": "died our most beloved Brother Thomas Hemerken"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The writer often speaks to people in vowed or common life: monks, clerics, the devout, and anyone entering a monastery or devout congregation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5855,
+     "words": "INCIPIT BREVE EPITAPHIVM"
+    },
+    {
+     "line": 5881,
+     "words": "O monache quid facis in cella"
+    },
+    {
+     "line": 8895,
+     "words": "quicumque monasterium vel devotam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The Valley of Lilies is headed as written for the comfort of the troubled. The long letter on silence is addressed to a man released from an office.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2300,
+     "words": "INCIPIT VALLIS LILIORVM AD LAVDEM"
+    },
+    {
+     "line": 19206,
+     "words": "INCIPIT EPISTVLA AD QVENDAM A"
+    },
+    {
+     "line": 19221,
+     "words": "Arissime cum esses in"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The advice is written from inside religious life and prizes the cell, silence and withdrawal from the world's noise.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3618,
+     "words": "Igitur cellam et silentium dilige"
+    },
+    {
+     "line": 7759,
+     "words": "DE ORNATV CLAVSTRI BENE"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The works in this volume are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "Language: lat"
+    },
+    {
+     "line": 2300,
+     "words": "INCIPIT VALLIS LILIORVM AD LAVDEM"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Michael Joseph Pohl edited this volume from manuscripts and the oldest printed editions; Herder published it at Freiburg in 1918.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100,
+     "words": "AD CODICVM MANV SCRIPTORVM EDITIONVMQVE"
+    },
+    {
+     "line": 107,
+     "words": "MICHAEL IOSEPHVS POHL"
+    },
+    {
+     "line": 123,
+     "words": "Friburgi Brisgoviae die 27 Februarii 1918"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "For the Valley of Lilies, Pohl found no manuscript independent of the old printed editions, except that he could use one for chapter fifteen.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25498,
+     "words": "tamen ne unum quidem eius codicem ex"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Pohl reports that five other short treatises here likewise lack useful independent witnesses beyond one old printed edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25518,
+     "words": "Neque melius habent tractatuli hi"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text: page heads are garbled and margin line numbers run into the Latin. Check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "Body text unaltered including its own OCR errors"
+    },
+    {
+     "line": 2332,
+     "words": "G3eX53eX53 VALLIS LILIORVM"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The Hospital of the Poor reports sayings of Florentius of Deventer and an exchange involving Gerard Groote. The chronicle's continuator says Thomas heard Florentius as a youth.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8469,
+     "words": "Dixit devotus sacerdos dominus"
+    },
+    {
+     "line": 8474,
+     "words": "Cum venerabilis magister Gerardus"
+    },
+    {
+     "file": "kempis_chronicle-of-mount-st-agnes_arthur1906.txt",
+     "line": 3419,
+     "words": "he was an hearer of Florentius at Deventer"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The prologue pairs the Valley of Lilies with the Little Garden of Roses. An English translation of both, printed at Baltimore in 1867, is also held.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2199,
+     "words": "Iste libellus potest nominari Vallis liliorum"
+    },
+    {
+     "file": "kempis_little-garden-of-roses-and-valley-of-lilies_1867.txt",
+     "line": 1,
+     "words": "The Little Garden of Roses and Valley of Lilies"
+    },
+    {
+     "file": "kempis_little-garden-of-roses-and-valley-of-lilies_1867.txt",
+     "line": 3,
+     "words": "Publisher: Baltimore: John Murphy, 1867"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a composition date for any single work: title pages and contents, lines 41-180; the letters, lines 21255-22717; Pohl's notes on the witnesses and songs, lines 25378-25780 and 28300-28590"
+  },
+  {
+   "field": "place",
+   "looked_in": "where each work was written: title pages, the openings and endings of the works, and the letters, lines 21255-22717"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Praising God when prayer is dry",
+   "ref": "Valley of Lilies, ch. 2",
+   "lines": [
+    2399,
+    2467
+   ],
+   "anchor": {
+    "line": 2410,
+    "words": "Quando sentis te aridum frigidum et"
+   },
+   "speaker": "The writer, addressing the reader",
+   "questions": [
+    "C2.S6",
+    "C7.S3"
+   ],
+   "establishes": "Dry, cold, sad prayer is no reason to despair or stop calling on Jesus. Many devout people have been left dry for long periods, to learn patience and compassion.",
+   "limit": "One devotional writer's counsel to a reader. It explains dryness as God's training; it is not a report of anyone's particular experience."
+  },
+  {
+   "id": "p2",
+   "label": "Copying and guarding the house's books",
+   "ref": "Doctrinale of the Young, chs. 3-5",
+   "lines": [
+    7584,
+    7758
+   ],
+   "anchor": {
+    "line": 7593,
+    "words": "Vbi? In libraria nostra: multis sacris"
+   },
+   "speaker": "The writer, praising the community's library and its scribes",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "Sacred books are treasures to be copied correctly from a good exemplar, unhurriedly, and kept locked and safe from damp, fire, theft, dirt and worms.",
+   "limit": "A religious writer's ideal for a house library and its copyists. It shows what was urged, not how many books there were or who outside could use them."
+  },
+  {
+   "id": "p3",
+   "label": "Florentius and Groote on reading Scripture",
+   "ref": "Hospital of the Poor, ch. 2",
+   "lines": [
+    8446,
+    8520
+   ],
+   "anchor": {
+    "line": 8469,
+    "words": "Dixit devotus sacerdos dominus"
+   },
+   "speaker": "The writer, retelling sayings of Florentius and of Gerard Groote",
+   "questions": [
+    "C5.S2b"
+   ],
+   "establishes": "Florentius calls Old and New Testament alike God's work. Groote tells a disciple that varied and mystical senses occur to him in each psalm verse, through the holy teachers.",
+   "limit": "Two brief remembered sayings, retold to introduce five spiritual loaves. The writer does not say here how he learned them."
+  },
+  {
+   "id": "p4",
+   "label": "Kindness toward a weak brother",
+   "ref": "Hospital of the Poor, ch. 7",
+   "lines": [
+    8811,
+    8882
+   ],
+   "anchor": {
+    "line": 8835,
+    "words": "Semper plus lucratus sum pietate: quam"
+   },
+   "speaker": "The writer, citing Florentius",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "No one should despise the weak, since anyone may fall. Florentius is quoted as always gaining more by kindness than by rigour and fear.",
+   "limit": "Counsel for life among brothers. 'Infirm' covers weakness that may be moral as well as bodily. The scan breaks the text at a page turn."
+  },
+  {
+   "id": "p5",
+   "label": "Silence must not become rigid singularity",
+   "ref": "Letter on solitude and silence",
+   "lines": [
+    20221,
+    20324
+   ],
+   "anchor": {
+    "line": 20244,
+    "words": "cavendum est ne rigide et"
+   },
+   "speaker": "The writer, to a man released from office",
+   "questions": [],
+   "establishes": "One should love silence but not refuse a brother a needed word. Rigid silence in a shared house harms concord and can end badly; those living among many must also be companionable.",
+   "limit": "One writer's advice to one addressee about religious community life. Elsewhere in the same stretch he still praises the quiet of the cell."
+  },
+  {
+   "id": "p6",
+   "label": "Comfort for a tempted man",
+   "ref": "Letter for the comfort of one tempted",
+   "lines": [
+    21967,
+    22250
+   ],
+   "anchor": {
+    "line": 22013,
+    "words": "Omnia ista solent bonis accidere:"
+   },
+   "speaker": "The writer, to a dear brother under temptation",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "Feeling more tempted than others, inconstant, falling, dry and with little appetite for virtue often happens to good and very devout people. He urges patience, trust, scripture and the cross.",
+   "limit": "A private letter of encouragement in a religious setting. It treats spiritual struggle; it is not about illness of mind."
+  },
+  {
+   "id": "p7",
+   "label": "A new convert, old friends and the world",
+   "ref": "Letter on conversion and perseverance",
+   "lines": [
+    22308,
+    22531
+   ],
+   "anchor": {
+    "line": 22481,
+    "words": "Sed solent quidam homines sine spiritu"
+   },
+   "speaker": "The writer, to a newly entered brother; objectors are quoted and answered",
+   "questions": [
+    "C3.S7",
+    "C12.S6"
+   ],
+   "establishes": "He warns against regret for friends and careers. To the objection that only religious are saved, he answers that whoever lives justly and keeps God's commandments will not be denied salvation.",
+   "limit": "The writer strongly prefers leaving the world. The objectors' words are quoted to be answered; he says they have no excuse for their sins."
+  },
+  {
+   "id": "p8",
+   "label": "Praying for the dead",
+   "ref": "Letter on the loving memory of the dead",
+   "lines": [
+    22532,
+    22717
+   ],
+   "anchor": {
+    "line": 22555,
+    "words": "Nos debemus libenter pro eis et pro"
+   },
+   "speaker": "The writer, to a beloved brother",
+   "questions": [
+    "C3.S5",
+    "C12.S5"
+   ],
+   "establishes": "He urges prayer, vigils and Mass for parents, friends and all the faithful dead, who cannot pass to rest until purged; some pray for them before eating.",
+   "limit": "One writer's late medieval Latin Christian teaching and practice, in a letter. The mealtime custom is reported only of some people he knows."
+  }
+ ]
+}

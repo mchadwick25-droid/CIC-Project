@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The volume's editor reports that Neander dates it about 197, before the author turned Montanist, while Kaye finds some expressions in it that savour of Montanism.",
+   "statement": "The volume's editor reports Neander's date of about 197, before the author turned Montanist. Kaye finds expressions in it that savour of Montanism, and his table lists it as probably Montanist.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -47,6 +47,14 @@
     {
      "line": 6534,
      "words": "dates this treatise"
+    },
+    {
+     "line": 1143,
+     "words": "III. Montanist (probably)."
+    },
+    {
+     "line": 1146,
+     "words": "29. De Spectaculis."
     }
    ]
   },
@@ -87,7 +95,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Some argue that enjoying sights and sounds offends no God, and some Christians hold that no scripture plainly forbids the shows. The writer answers both.",
+   "statement": "Pagans press some believers with the argument that enjoying sights and sounds does not offend God, and some Christians hold that scripture does not plainly forbid the shows. The writer answers both.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -258,14 +266,59 @@
      "words": "Another case, too, is well known"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Kaye takes the New Jerusalem of the last chapter as \"decisive proof\" of Montanism. The American editor cannot see this, and calls the work practically orthodox.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7608,
+     "words": "New Jerusalem gives Bp. Kaye"
+    },
+    {
+     "line": 7611,
+     "words": "I cannot see it, here"
+    },
+    {
+     "line": 6533,
+     "words": "must be regarded as practically orthodox"
+    }
+   ]
+  },
+  {
+   "id": "c15",
    "field": "transmission",
-   "looked_in": "the work and its notes, lines 6519-7673, and the apparatus at the opening of the 1890 Latin text"
+   "statement": "The 1890 editors use one damaged ninth-century Paris manuscript, the Agobardinus, Gagny's printing of 1545, which first published the work, and some readings from a lost manuscript of John Clement.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 489,
+     "words": "A = Parisin.  1622  saec.  IX  siue  Agobardinus",
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
+    },
+    {
+     "line": 541,
+     "words": "De  spectaculis  (ABC)",
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
+    },
+    {
+     "line": 295,
+     "words": "est  Tertulliani  editio  ab  Ioanne  Gangneio",
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
+    },
+    {
+     "line": 388,
+     "words": "unus  nominandus  est  codex",
+     "file": "tertullian_opera-pars1-lat_reifferscheid-wissowa-csel20.txt"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -282,7 +335,7 @@
    "speaker": "The writer, quoting arguments in order to answer them",
    "questions": [
     "C2.S7",
-    "C5.S2",
+    "C5.S2b",
     "C12.S1"
    ],
    "establishes": "Things God made can be turned against him by a corrupter. He grants scripture gives no command in the words circus or theatre, but applies the first psalm's warning to every show.",
@@ -325,7 +378,7 @@
     "C11.S2",
     "C12.S1"
    ],
-   "establishes": "Circus, temple, street or bath may be entered for an honest reason. What defiles is joining in the idol worship or going as a spectator.",
+   "establishes": "Circus and temple may be entered for an honest reason unconnected with their rites; streets, baths and houses are not free of idols either. What defiles is joining the worship or going as a spectator.",
    "limit": "A rule offered by one teacher; it shows the line he drew, not how others behaved."
   },
   {
@@ -423,7 +476,7 @@
     "C3.S1",
     "C3.S8"
    ],
-   "establishes": "He expects the Lord soon, the saints raised and a new Jerusalem, and pictures rulers, persecutors, philosophers and performers burning while he looks on with joy.",
+   "establishes": "He expects the Lord soon, the saints raised and a new Jerusalem. He pictures himself looking on with joy as rulers, persecutors, philosophers and performers burn, and most of all those who raged against Christ.",
    "limit": "Deliberately vivid rhetoric closing an argument about spectacles. It is one writer's picture of judgement."
   }
  ]

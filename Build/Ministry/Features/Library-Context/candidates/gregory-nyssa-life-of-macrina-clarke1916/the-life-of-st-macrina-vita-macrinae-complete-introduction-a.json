@@ -1,0 +1,491 @@
+{
+ "schema_version": 1,
+ "work_key": "gregory-nyssa-life-of-macrina-clarke1916/the-life-of-st-macrina-vita-macrinae-complete-introduction-a",
+ "file": "gregory-nyssa_life-of-macrina_clarke1916.txt",
+ "title": "The Life of St. Macrina, by Gregory of Nyssa",
+ "row_ids": [
+  "gregory-nyssa_life-of-macrina_clarke1916--the-life-of-st-macrina-vita-macrinae-complete-introduction"
+ ],
+ "work_lines": [
+  12,
+  418
+ ],
+ "in_brief": "Gregory of Nyssa's account of his sister Macrina, addressed to the monk Olympius: her upbringing, the community she led, her death and burial. It is an admiring brother's portrait, so her words come through him. This is Clarke's 1916 English translation, with his introduction.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Gregory of Nyssa writes in his own name about his sister, the eldest child of their mother.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "Gregory, felt a desire to visit Macrina"
+    },
+    {
+     "line": 108,
+     "words": "she was the earliest born of my mother's womb"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The work is addressed to the monk Olympius. Gregory says it has the form of a letter but has grown to the length of a book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102,
+     "words": "[TO THE MONK OLYMPIUS]"
+    },
+    {
+     "line": 106,
+     "words": "its bulk exceeds that of a letter"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Gregory says talk with Olympius at Antioch turned to Macrina, and Olympius told him to write, so that her life would not be forgotten.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "I ran across you in the city of Antioch"
+    },
+    {
+     "line": 108,
+     "words": "I thought it well to obey you"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Gregory visited Macrina after a synod at Antioch, in the ninth month or a little longer after Basil's death. The 1916 translator dates Basil's death to 1 January 379 and the synod to that September.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "It was the ninth month or a little longer after this disaster"
+    },
+    {
+     "line": 52,
+     "words": "On January 1, 379, Basil died"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "From Gregory's arrival at the monastery the style turns plain. The translator calls this convincing proof of a true account written soon after the events; it is an argument from style alone.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 64,
+     "words": "when Gregory gets to grips with his subject"
+    },
+    {
+     "line": 64,
+     "words": "is a convincing proof that he is giving a true account"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a life story told in order, from Macrina's birth to her burial, with a soldier's tale of a healing near the end. Gregory says he writes in an unstudied, simple style.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "to tell her story in unstudied and simple style"
+    },
+    {
+     "line": 348,
+     "words": "He told me a story of a marvellous episode"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "An admiring brother speaks. He says what he told of her came from personal experience, not others' reports, and presents her as surpassing her sex.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "our talk was an accurate description of what we had learned by personal experience"
+    },
+    {
+     "line": 108,
+     "words": "who so surpassed her sex"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Not everything is eyewitness. Gregory was younger than Macrina, her speeches reach us in his telling, and he reports the healing tales from others.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "she was the earliest born of my mother's womb"
+    },
+    {
+     "line": 228,
+     "words": "Such was the prayer; we need not doubt"
+    },
+    {
+     "line": 310,
+     "words": "This,\" she replied, \"has been left on the body"
+    },
+    {
+     "line": 352,
+     "words": "With this prelude he began his narrative"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Gregory's dialogue On the Soul and the Resurrection also sets a talk with Macrina at this visit. The translator says Gregory there purports to reproduce the conversation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38087,
+     "words": "Basil, great amongst the saints, had departed from this life to God",
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt"
+    },
+    {
+     "line": 412,
+     "words": "Gregory purports to reproduce this conversation"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The translation is from Greek. In 1916 the translator found no critical edition and used the text in Migne's Patrologia Graeca, volume 46.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 60,
+     "words": "There is as yet no critical edition"
+    },
+    {
+     "line": 60,
+     "words": "the text given in Migne's Patrologia Graeca"
+    },
+    {
+     "line": 62,
+     "words": "very few exceptions there is little margin for doubt as to the meaning of the Greek"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "In this 1916 English version W. K. Lowther Clarke leaves out a synonym in a few places and occasionally recasts a sentence freely. The paragraph headings are his addition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "a synonym that adds nothing to the sense has been omitted"
+    },
+    {
+     "line": 62,
+     "words": "Occasionally a sentence has been"
+    },
+    {
+     "line": 68,
+     "words": "a number of paragraph headings provided"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The translator notes that fourth-century writers often call Christianity \"philosophy\". The word can mean the Christian religion generally or ascetic life in particular.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "It is employed in a twofold sense"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Gregory says he holds back a connected account of further healings, exorcisms and predictions, lest unbelievers be harmed by disbelieving God's gifts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 384,
+     "words": "Healings of diseases, and castings out of demons"
+    },
+    {
+     "line": 388,
+     "words": "lest the unbeliever should be injured"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The translator says it is unknown how far this double monastery followed Basil's rules, and unclear whether Basil's own community across the river still existed when Gregory visited.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "We do not know to what extent it conformed"
+    },
+    {
+     "line": 80,
+     "words": "It is not clear whether Basil's monastery"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Gregory says he met Olympius at Antioch on his way to Jerusalem. The translator links that meeting to the Antioch council, and says the Jerusalem journey came only a year or two later.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "on my way to Jerusalem in pursuance of a vow"
+    },
+    {
+     "line": 58,
+     "words": "who had been with him at the Council of Antioch"
+    },
+    {
+     "line": 402,
+     "words": "The intention was not fulfilled until a year or two later"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The translator places Macrina's community at Annesi in Pontus, on the family estate by the Iris. He describes a double monastery, with Macrina over the women and Peter over the men.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "his sister Macrina in the monastery at Annesi"
+    },
+    {
+     "line": 78,
+     "words": "his mother Emmelia and sister Macrina were living on the family estate"
+    },
+    {
+     "line": 80,
+     "words": "the men presided over by Peter, the women by Macrina"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Gregory wrote the book: introduction, lines 30-84; narrative opening and ending, lines 102-108 and 344-390"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "introduction, lines 56-68; footnotes, lines 400-418"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A girl taught from scripture and the Psalter",
+   "ref": "Macrina's Childhood",
+   "lines": [
+    118,
+    120
+   ],
+   "anchor": {
+    "line": 120,
+    "words": "Psalter was her constant companion"
+   },
+   "speaker": "Gregory, narrating",
+   "questions": [
+    "C8.S7",
+    "C7.S3"
+   ],
+   "establishes": "Macrina's mother taught her Wisdom and other scripture instead of the poets, and she recited the Psalter at set times and through the day.",
+   "limit": "One well-off family's way with one daughter, told by a brother who praises it. It does not show how children generally were taught."
+  },
+  {
+   "id": "p2",
+   "label": "Refusing remarriage after her betrothed died",
+   "ref": "Her Betrothal; Death of the Young Man",
+   "lines": [
+    122,
+    128
+   ],
+   "anchor": {
+    "line": 128,
+    "words": "resolved to remain single henceforward"
+   },
+   "speaker": "Gregory, narrating and reporting Macrina",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "When she reached twelve, her father chose a young man and meant to betroth her once old enough. When he died, she treated the plan as a marriage and stayed single.",
+   "limit": "Macrina's own unusual stand as her brother tells it; her parents went on bringing her proposals.",
+   "read_with": "Lines 130-132 continue with her resolve to stay with her mother."
+  },
+  {
+   "id": "p3",
+   "label": "Household becomes a community of women",
+   "ref": "Mother and Daughter; Peter",
+   "lines": [
+    156,
+    164
+   ],
+   "anchor": {
+    "line": 158,
+    "words": "on a footing of equality with the staff of maids"
+   },
+   "speaker": "Gregory, narrating",
+   "questions": [
+    "C8.S1",
+    "C8.S3",
+    "C7.S3",
+    "C10.S4"
+   ],
+   "establishes": "Macrina led her mother to share the maids' food and kind of bed, in a life of poverty, prayer and hymns. In a famine her brother Peter supplied food for crowds at the retreat.",
+   "limit": "An idealised picture of one aristocratic household turned retreat. It is Gregory's account, not the maids' own words, and sharing food and beds is not the same as being freed.",
+   "read_with": "Line 138 tells of treating slave girls as sisters."
+  },
+  {
+   "id": "p4",
+   "label": "Grief without the usual lament",
+   "ref": "Macrina the One Support of her Mother",
+   "lines": [
+    148,
+    154
+   ],
+   "anchor": {
+    "line": 154,
+    "words": "tear her dress, or lament over the trouble"
+   },
+   "speaker": "Gregory, narrating",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "At news of Naucratius's death their mother collapsed. Macrina kept steady and helped her mother recover; the mother did not tear her dress or raise funeral chants.",
+   "limit": "Gregory praises restraint and calls open lament womanish. His account also shows that mother and daughter felt the loss deeply.",
+   "read_with": "Lines 242-268: when Macrina herself dies, the sisters cry aloud and Gregory weeps with them."
+  },
+  {
+   "id": "p5",
+   "label": "Macrina's dying prayer",
+   "ref": "Macrina's Dying Prayer",
+   "lines": [
+    228,
+    234
+   ],
+   "anchor": {
+    "line": 230,
+    "words": "place of refreshment, where is the water of rest"
+   },
+   "speaker": "Macrina, as reported by Gregory",
+   "questions": [
+    "C3.S5",
+    "C3.S6",
+    "C7.S3"
+   ],
+   "establishes": "The prayer speaks of bodies resting until the last trumpet, bodies transformed, an angel leading to refreshment among the holy Fathers, and a plea for forgiveness.",
+   "limit": "Gregory reports a whispered prayer he says bystanders could just hear; the wording reaches us only through him.",
+   "read_with": "Line 224 tells of her last morning."
+  },
+  {
+   "id": "p6",
+   "label": "Poverty found while preparing her body",
+   "ref": "Vestiana and Lampadia; marks on the body",
+   "lines": [
+    274,
+    298
+   ],
+   "anchor": {
+    "line": 284,
+    "words": "There is the cloak, there is the head-covering"
+   },
+   "speaker": "Gregory, with Lampadia and Vestiana speaking",
+   "questions": [
+    "C12.S5",
+    "C13.S5",
+    "C8.S2"
+   ],
+   "establishes": "Lampadia, a deaconess leading the sisters, says a cloak, head covering and worn shoes were all Macrina's wealth. Macrina wore an iron cross and an iron ring, said to hold a particle of the Cross.",
+   "limit": "Speeches as Gregory reports them, about one woman's possessions. The relic in the ring is Vestiana's statement. The lines name one deaconess and do not explain her duties.",
+   "read_with": "Lines 300-316 describe dressing the body."
+  },
+  {
+   "id": "p7",
+   "label": "Vigil, procession and burial",
+   "ref": "The All-night Vigil to the Family Grave",
+   "lines": [
+    320,
+    342
+   ],
+   "anchor": {
+    "line": 326,
+    "words": "I divided the visitors according to sex"
+   },
+   "speaker": "Gregory, narrating",
+   "questions": [
+    "C12.S5",
+    "C7.S7",
+    "C7.S4"
+   ],
+   "establishes": "Her funeral had an all-night vigil with hymns, men and women placed apart, psalms sung by both, a procession with tapers, prayers, and burial beside her mother.",
+   "limit": "The funeral of a revered leader from a noted family, with a district bishop and clergy; not a picture of every burial.",
+   "read_with": "Lines 242-268 give the sisters' lament before it."
+  },
+  {
+   "id": "p8",
+   "label": "A soldier's child healed",
+   "ref": "The Soldier's Story",
+   "lines": [
+    354,
+    380
+   ],
+   "anchor": {
+    "line": 374,
+    "words": "it is the healing that comes from prayer"
+   },
+   "speaker": "A soldier, as reported by Gregory",
+   "questions": [
+    "C13.S3",
+    "C2.S6"
+   ],
+   "establishes": "A soldier tells that Macrina kissed his daughter, saw her diseased eye and promised a cure. On the way home the parents found the eye healed, and the mother credited prayer.",
+   "limit": "The story of a relative and friend, retold by Gregory as a marvel. It shows what was believed and told, not a checked medical report.",
+   "read_with": "Lines 384-388: Gregory on why he leaves out further wonders."
+  }
+ ]
+}

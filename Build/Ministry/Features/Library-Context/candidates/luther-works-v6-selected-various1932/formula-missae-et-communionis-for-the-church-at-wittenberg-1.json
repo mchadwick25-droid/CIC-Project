@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v6-selected-various1932/formula-missae-et-communionis-for-the-church-at-wittenberg-1",
+ "file": "luther_works-v6-selected_various1932.txt",
+ "title": "Formula of Mass and Communion for the Church at Wittenberg",
+ "row_ids": [
+  "luther_works-v6-selected_various1932--formula-missae"
+ ],
+ "work_lines": [
+  2788,
+  5900
+ ],
+ "in_brief": "Luther's Latin order for mass and communion, written for Wittenberg and addressed to Nicholas Hausmann of Zwickau. It keeps much of the old service, removes the Offertory, the Canon and the idea of sacrifice, and gives both bread and cup. Luther forbids no one another method.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is headed as Martin Luther's, written at Wittenberg, and addressed to Nicholas Hausmann.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3660,
+     "words": "By Martin Luther"
+    },
+    {
+     "line": 3666,
+     "words": "in Christ D. Nicholas Hausman"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The heading gives 1523. Strodach reports that Luther sent Hausmann a printed copy on December 4 of that year.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3662,
+     "words": "MDXXIII* To the Venerable"
+    },
+    {
+     "line": 2825,
+     "words": "Luther sent Hausmann a printed copy"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Luther says Hausmann had often asked for it, so he would now set out a devout way of saying mass and giving communion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3718,
+     "words": "most excellent Nicoks, .since you Itavc rcqucstwl"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It sets out an order for the mass and communion with reasons, and Luther forbids no one to follow another method.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3724,
+     "words": "nor forbidding any one to embrace or follow"
+    },
+    {
+     "line": 3989,
+     "words": "let the order be in this manner"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is addressed to Hausmann, called bishop of the church at Zwickau, about the Wittenberg church's rites, which he and others may imitate if they please.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3667,
+     "words": "Bishop of the Church at Zwi"
+    },
+    {
+     "line": 4520,
+     "words": "This much, 0 best Nicolas"
+    },
+    {
+     "line": 4523,
+     "words": "which example, if it pleases you and others"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Luther says he does not mean to abolish the whole formal worship of God, but to cleanse what is in use.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3732,
+     "words": "to almlish entirely the whole formal cuttuif"
+    },
+    {
+     "line": 3741,
+     "words": "to cleanse tliat which is in use"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He rejects the Offertory, the whole Canon and every idea that the Mass is a sacrifice, in sharp language against bishops and priests.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3944,
+     "words": "Therefore repudiating all"
+    },
+    {
+     "line": 3946,
+     "words": "together with tlie entire Cokom"
+    },
+    {
+     "line": 3776,
+     "words": "that mangled and abominable thing"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Strodach judges the Formula to be the Roman order of mass, simplified and reformed rather than a new liturgy.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3270,
+     "words": "His Formula is the Roman Ordo simplified"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "It was published in Latin only, the editor says, and two German translations soon followed, one by Paul Speratus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3528,
+     "words": "had been published in Latin only"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Strodach translated from an original print, checking the Jena and Weimar editions and German translations in his own library.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3564,
+     "words": "The translation has been made from an original print"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "A sentence about the Mass as sacrifice is printed with \"not\" supplied in brackets; the editor says the original print omitted it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3810,
+     "words": "tluil the Mass is (not)"
+    },
+    {
+     "line": 4693,
+     "words": "non: not; omitted in original print"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The text says bread and wine are prepared during the Creed or after the Canon. Strodach thinks \"Canon\" probably a misprint; the Jena edition has a word meaning \"after the sermon\".",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4974,
+     "words": "Probably a printer's mistake"
+    },
+    {
+     "line": 3950,
+     "words": "During the Creed or after the Canon"
+    },
+    {
+     "line": 4987,
+     "words": "This of course solves the difficulty"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Luther says both bread and cup should be given to the people, following Christ's institution, without waiting for a council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4320,
+     "words": "according to the institution of Christ"
+    },
+    {
+     "line": 4329,
+     "words": "Nor should this matter be delayed"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Luther says the Words of Consecration must be kept uncorrupted, but other rites are free, must not be made law, and may differ between churches without judging.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4111,
+     "words": "Wherefore it is not right that one"
+    },
+    {
+     "line": 4118,
+     "words": "different people make use of different rites"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In this text \"bishop\" often means the minister who leads the service, not a ruler over many churches: Luther writes of \"the minister or bishop\".",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4164,
+     "words": "the office of the minister or bishop"
+    },
+    {
+     "line": 2800,
+     "words": "pastor primarius of the Marien"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The order did not stay fixed. Strodach says Luther later gave up the elevation and communing himself, both of which this order keeps.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5202,
+     "words": "Later he included"
+    },
+    {
+     "line": 5339,
+     "words": "seems to have discontinued the practice"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Luther moves now, and slowly",
+   "ref": "preface",
+   "lines": [
+    3672,
+    3730
+   ],
+   "anchor": {
+    "line": 3673,
+    "words": "have tried by means of books"
+   },
+   "speaker": "Luther, to Nicholas Hausmann",
+   "questions": [],
+   "establishes": "Luther says he had avoided force and sudden change for the sake of weak believers, and now thinks something must be dared.",
+   "limit": "Luther's own account of his caution and motive in 1523; it also scorns people who chase novelty."
+  },
+  {
+   "id": "p2",
+   "label": "How additions grew around the Lord's Supper",
+   "ref": "historical sketch",
+   "lines": [
+    3731,
+    3819
+   ],
+   "anchor": {
+    "line": 3743,
+    "words": "masses and the communion of bread and wine"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S8",
+    "C7.S2"
+   ],
+   "establishes": "Luther holds the Supper was first kept simply, approves early additions such as psalms and Kyrie, and condemns the Canon and sacrifice.",
+   "limit": "Luther's polemical history, not an independent account; the editor thinks he probably confused Cyprian with a later pope, and the scan is rough."
+  },
+  {
+   "id": "p3",
+   "label": "Feasts, saints' days and the church year",
+   "ref": "first part of the order",
+   "lines": [
+    3820,
+    3847
+   ],
+   "anchor": {
+    "line": 3829,
+    "words": "abrogating completely the festivals of all"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Wittenberg seeks to keep only Sundays and the Lord's festivals, dropping saints' days; others may act as conscience or others' weakness suggests.",
+   "limit": "One church's practice as Luther states it in 1523; it lays no rule on others."
+  },
+  {
+   "id": "p4",
+   "label": "The Offertory and Canon removed; the order of communion",
+   "ref": "eighth part and sections I to VIII",
+   "lines": [
+    3925,
+    4078
+   ],
+   "anchor": {
+    "line": 3925,
+    "words": "there follows that complete abomination"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Luther drops Offertory and Canon, keeps the words of institution and, for the weak, the elevation, and gives an order for communion.",
+   "limit": "An order Luther sets out for Wittenberg; at the close he says its rites are only partly in place. It is not a report of one service."
+  },
+  {
+   "id": "p5",
+   "label": "Who may receive, and private confession",
+   "ref": "Concerning the Communion of the People",
+   "lines": [
+    4161,
+    4309
+   ],
+   "anchor": {
+    "line": 4181,
+    "words": "notice must first be given to the bishop"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "Communicants give notice and are asked whether they understand the Supper; open sinners are excluded unless changed. Private confession is useful but not required, and fasting is left free.",
+   "limit": "Luther's recommendation to a pastor; he says these matters of gathering should not be made law."
+  },
+  {
+   "id": "p6",
+   "label": "Bread and cup for all, without waiting for a council",
+   "ref": "on both kinds",
+   "lines": [
+    4310,
+    4399
+   ],
+   "anchor": {
+    "line": 4321,
+    "words": "both fornts he"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C6.S3",
+    "C7.S2"
+   ],
+   "establishes": "Luther says both bread and wine should now be given, as Christ instituted. He would rather take one kind or neither than take both on a council's authority.",
+   "limit": "A fiercely polemical argument against Luther's opponents; the lines about them are his accusations."
+  },
+  {
+   "id": "p7",
+   "label": "German hymns, and no law on rites",
+   "ref": "close of the order",
+   "lines": [
+    4400,
+    4456
+   ],
+   "anchor": {
+    "line": 4400,
+    "words": "to be in the vernacular, which the people should sing"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Luther wants as many songs as possible in the people's language, lacks poets, and says liberty should rule in such matters.",
+   "limit": "A wish and a first step in 1523, naming a few hymns; it does not show how widely they were sung."
+  },
+  {
+   "id": "p8",
+   "label": "Daily prayers, readings and preaching for the other days",
+   "ref": "weekdays",
+   "lines": [
+    4457,
+    4519
+   ],
+   "anchor": {
+    "line": 4463,
+    "words": "boys be accustomed to reading and hearing"
+   },
+   "speaker": "Luther",
+   "questions": [
+    "C7.S4",
+    "C7.S3"
+   ],
+   "establishes": "On other days the Hours continue without Mass, with psalms, readings and vernacular exposition, so that boys learn Scripture.",
+   "limit": "Luther's plan for Wittenberg; he leaves details to the bishop's choice."
+  }
+ ]
+}

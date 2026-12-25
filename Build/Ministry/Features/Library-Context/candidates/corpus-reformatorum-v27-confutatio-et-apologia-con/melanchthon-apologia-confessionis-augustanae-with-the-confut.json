@@ -1,0 +1,390 @@
+{
+ "schema_version": 1,
+ "work_key": "corpus-reformatorum-v27-confutatio-et-apologia-con/melanchthon-apologia-confessionis-augustanae-with-the-confut",
+ "file": "corpus-reformatorum_v27-confutatio-et-apologia-confessionis-augustanae-lat-deu_bindseil1859.txt",
+ "title": "Melanchthon's Apology of the Augsburg Confession, printed after the Confutation it answers",
+ "row_ids": [
+  "corpus-reformatorum_v27-confutatio-et-apologia-confessionis-augustanae-lat-deu_bindseil1859--melanchthon-apologia-confessionis-augustanae-with-the-confutatio-it-answers-corpus-reformatorum-27"
+ ],
+ "work_lines": [
+  3651,
+  45391
+ ],
+ "in_brief": "Philip Melanchthon's defence of the Augsburg Confession against the Catholic answer read in 1530. The volume prints the Confutation first, then a shorter early form of the defence and a much fuller Latin one published in 1531.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Melanchthon says the princes ordered him and others to prepare a defence; he added to it while printing and put his own name to this fuller version.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29099,
+     "words": "lusserant autem me et"
+    },
+    {
+     "line": 29136,
+     "words": "quam autem initio Anologiam instituimus"
+    },
+    {
+     "line": 29138,
+     "words": "Quare menm nonen"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "By Melanchthon's account, after the Confutation was read the Emperor asked the princes to accept it; they could not get a copy except on conditions they could not take.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29074,
+     "words": "Principum praelegi, postulauit a nostris"
+    },
+    {
+     "line": 29083,
+     "words": "non potaenint id inqpctrare nosOi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The first defence had only the headings and arguments that some on his side noted during the reading. Melanchthon says he has lately seen the Confutation itself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29121,
+     "words": "Quidam enim ex"
+    },
+    {
+     "line": 29177,
+     "words": "PrfneipibuB, qoM t<t debeo ▼eneroT. «Sed Tidi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Melanchthon says the Lutheran side offered the Apology to the Emperor, who would not receive it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29123,
+     "words": "Hanc Apologiam obtulerant"
+    },
+    {
+     "line": 29126,
+     "words": "Venim Caesarea"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Bindseil says the shorter Apology was offered on 22 September 1530, and Melanchthon first published the much fuller Latin one about mid-April 1531.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27226,
+     "words": "qnam raodo recndendaRi cnravinins, d. 22."
+    },
+    {
+     "line": 27233,
+     "words": "Hoc opus latinum priori longe ubcrius fere medio Aprili 1531"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The volume holds two Apologies: the shorter first one, in Latin and German, and the enlarged Latin one. Check which a quotation comes from.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17147,
+     "words": "APOLOGIA PRIOIL"
+    },
+    {
+     "line": 27307,
+     "words": "APOLOGIA LATINA AMPLIOR."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a theological defence that takes the Confession's articles in turn, stating what the Confutation condemned and answering it, often at great length.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29738,
+     "words": "In quarto. quinto, sexto"
+    },
+    {
+     "line": 37837,
+     "words": "In articulo dnodecimo probant"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Melanchthon addresses the printed book to the reader, and within it speaks directly to the Emperor Charles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29066,
+     "words": "PHILIPPUS MELANCHTflON LECTORI SALUTEM"
+    },
+    {
+     "line": 37843,
+     "words": "Qaid hic Cai*ole Caesar"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It speaks for the Lutheran side. Melanchthon says his quarrel is with the theologians and monks who wrote the Confutation, not with the Emperor or princes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29150,
+     "words": "quid videtur dictum asperius"
+    },
+    {
+     "line": 29151,
+     "words": "est, me cum Theoloffis ac Monachis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The tone is polemical: in the article on praying to saints it calls the opponents asses. Its accounts of their views are an adversary's accounts.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 41357,
+     "words": "Nec vident isti"
+    },
+    {
+     "line": 41358,
+     "words": "asini apnd Hierooymom contra Vigilantiam"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The enlarged Apology was written by Melanchthon in Latin only; Bindseil says Justus Jonas turned it into German.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27249,
+     "words": "Hoc maius opus a Melanthone tantura laUne scriptum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Bindseil's 1859 volume reprints the enlarged Latin text from the first printing of 1531, in quarto, with variants from later printings and Luther's notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29054,
+     "words": "fix Bditione priBGip* WittmbcrgcMi a. 1581"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Bindseil prints the Confutation first in this volume, because the Apology was written to refute it and looks to it almost everywhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 646,
+     "words": "Melanthonia Apologiae bnius Confesaionia praemittenda"
+    },
+    {
+     "line": 647,
+     "words": "quod illa ad hanc refutandam scripta fcre nbique"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Melanchthon on how the Apology came about",
+   "ref": "Preface to the reader",
+   "lines": [
+    29066,
+    29214
+   ],
+   "anchor": {
+    "line": 29070,
+    "words": "Postquam Confessio Principum nostroram"
+   },
+   "speaker": "Melanchthon",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Tells how the Confutation was read, why the Lutherans could not accept it, how the defence was offered and refused, and why he enlarged it.",
+   "limit": "A participant's own account, written to justify his side. The scan is uncorrected and footnotes interrupt it."
+  },
+  {
+   "id": "p2",
+   "label": "What original sin is",
+   "ref": "Apology, article on original sin",
+   "lines": [
+    29234,
+    29735
+   ],
+   "anchor": {
+    "line": 29236,
+    "words": "Secnndum articulum de peccato Originis"
+   },
+   "speaker": "Melanchthon",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Defends describing inherited sin as lacking power to fear and trust God together with a lasting inclination to wrong desire, not only wrong acts.",
+   "limit": "The Lutheran case against this Confutation and against scholastic teachers as Melanchthon describes them."
+  },
+  {
+   "id": "p3",
+   "label": "Justification by faith: the opening argument",
+   "ref": "Apology, on justification",
+   "lines": [
+    29736,
+    29960
+   ],
+   "anchor": {
+    "line": 29738,
+    "words": "In quarto. quinto, sexto"
+   },
+   "speaker": "Melanchthon",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "States what was condemned, divides Scripture into law and promises, and argues that if reason's works merit forgiveness, Christ is not needed.",
+   "limit": "Only the start of a very long article; its conclusions and replies to objections come later."
+  },
+  {
+   "id": "p4",
+   "label": "What the church is",
+   "ref": "Apology, on the church",
+   "lines": [
+    36947,
+    37140
+   ],
+   "anchor": {
+    "line": 36949,
+    "words": "Seplimiiiii aiticiiliim confessfonls nostrae"
+   },
+   "speaker": "Melanchthon",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Grants that wicked people and hypocrites share outwardly in the church, yet defines it chiefly as a fellowship of faith and the Spirit, known by gospel and sacraments.",
+   "limit": "A Lutheran definition given in answer to the Confutation; do not take it as what other parties held."
+  },
+  {
+   "id": "p5",
+   "label": "Repentance as contrition and faith",
+   "ref": "Apology, on repentance",
+   "lines": [
+    37835,
+    37960
+   ],
+   "anchor": {
+    "line": 37837,
+    "words": "In articulo dnodecimo probant"
+   },
+   "speaker": "Melanchthon",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Says the opponents accept forgiveness for those who fall after baptism but reject faith as a part of repentance, and calls earlier teaching on repentance confused.",
+   "limit": "The opening of the article only; its picture of scholastic teaching is a critic's."
+  },
+  {
+   "id": "p6",
+   "label": "Honouring the saints without calling on them",
+   "ref": "Apology, article XXI",
+   "lines": [
+    41341,
+    41580
+   ],
+   "anchor": {
+    "line": 41345,
+    "words": "Articolnm XXI. simplidter damnant"
+   },
+   "speaker": "Melanchthon",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Allows that saints may be honoured and pray for the church in general, but holds that Scripture gives no command or promise for calling on them.",
+   "limit": "The Lutheran side of the dispute. Its claim about what early writers said is Melanchthon's own."
+  },
+  {
+   "id": "p7",
+   "label": "Why priests may marry",
+   "ref": "Apology, on the marriage of priests",
+   "lines": [
+    42024,
+    42779
+   ],
+   "anchor": {
+    "line": 42024,
+    "words": "DE CONIVGIO SACERDOTVM."
+   },
+   "speaker": "Melanchthon",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Argues that compulsory celibacy conflicts with divine and natural law and with councils' canons, and says no one should be forced to remain unmarried.",
+   "limit": "Sharply polemical about the opponents' morals and motives; those charges are not established by these lines."
+  },
+  {
+   "id": "p8",
+   "label": "Keeping the Mass, rejecting its mechanical effect",
+   "ref": "Apology, on the Mass",
+   "lines": [
+    42780,
+    42930
+   ],
+   "anchor": {
+    "line": 42780,
+    "words": "Inicio hoc iterum praefandum est"
+   },
+   "speaker": "Melanchthon",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "Says Lutherans keep the Mass, weekly and on feasts, but deny that performing it earns grace or forgiveness for the living or the dead.",
+   "limit": "This describes the Lutheran churches as their defender presents them; the argument continues for many pages."
+  }
+ ]
+}

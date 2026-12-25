@@ -1,0 +1,482 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-ad-donatum-lat-hartel1868-csel3-tei/ad-donatum-csel-3-latin-text-tei",
+ "file": "cyprian_ad-donatum-lat_hartel1868-csel3-tei.txt",
+ "title": "Cyprian, To Donatus (Latin text)",
+ "row_ids": [
+  "cyprian_ad-donatum-lat_hartel1868-csel3-tei--ad-donatum-csel-3-latin-text-tei"
+ ],
+ "work_lines": [
+  109,
+  713
+ ],
+ "in_brief": "Cyprian's address to his friend Donatus, set in gardens at harvest time. He tells how baptism changed him, paints the violence and corruption of the world around him, and urges Donatus to prayer and reading. Older scholars date it about 246.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Augustine, preaching on Cyprian's feast day, quotes this work's account of conversion as Cyprian's own words, written to a friend.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_sermones-ad-populum-lat_migne-gaume1841-t5.txt",
+     "line": 102008,
+     "words": "Scribens enim nd amiciin suum"
+    },
+    {
+     "file": "augustine_sermones-ad-populum-lat_migne-gaume1841-t5.txt",
+     "line": 102019,
+     "words": "2, ad Donatum)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is an address to one friend in which only the writer speaks; Bardenhewer notes touches of dramatic setting that never become a dialogue.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 771,
+     "words": "Ad Donatum betitelt sich ein Monolog des Verfassers an"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 775,
+     "words": "Die Unterhaltung wird immer nur von einer Seite"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writer says Donatus has reminded him of a promise. The vintage holiday and the pleasant autumn gardens, he says, make this the right time and place to keep it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Bene admones, Donate carissime: nam et promisisse me"
+    },
+    {
+     "line": 111,
+     "words": "indulgente uindemia solutus animus in quietem"
+    },
+    {
+     "line": 113,
+     "words": "et mulcendis sensibus ac fouendis ad lenes auras blandientis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Pontius, the biographer, suggests Cyprian could not have written his works had he not fled in 250. Some inferred that he dated this one later; Bardenhewer says that goes too far.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 850,
+     "words": "die  Flucht  ergriff,  weil  er  sonst  nicht  mehr  in  der  Lage  gewesen"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 854,
+     "words": "sei  erst  nach  250  verfaßt  worden"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Bardenhewer puts it about 246, soon after Cyprian's conversion or baptism; the Ante-Nicene editor and Benson also tie it to 246.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 833,
+     "words": "nach der Bekehrung oder nach der Taufe des Verfassers, um 246,"
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 27552,
+     "words": "had written his Epistle to Donatus shortly after his baptism"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 2628,
+     "words": "We may perhaps assume that Cyprian received baptism a.d. 246."
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 2631,
+     "words": "In the autumn    holidays next ensuing"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It speaks to Donatus. Bardenhewer judges it was meant for wider circles, to justify the writer's conversion and invite others to take the same step.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 829,
+     "words": "Jedenfalls ist die Schrift auf weitere"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Bardenhewer leaves open whether a real event lies behind the scene and whether Donatus was a historical person.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 828,
+     "words": "als historische Persönlichkeit zu gelten hat, steht dahin"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It is a convert's account: the writer contrasts his former darkness with the new life he says came through the water of rebirth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "Ego cum in tenebris atque in nocte caeca iacerem"
+    },
+    {
+     "line": 242,
+     "words": "sed postquam undae genetalis auxilio superioris aeui"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The writer grants that he may seem to pick out the worse things to show. He turns next to what the world thinks good, and says that too must be shunned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 528,
+     "words": "Sed nos uideamur eligere fortasse peiora et studio destruendi"
+    },
+    {
+     "line": 531,
+     "words": "quae ignorantia saecularis bona opinatur ostendam. illic etiam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Koch, building on Schwenke, finds the harvest-holiday setting and the close at sunset shaped on the Octavius of Minucius Felix.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 3468,
+     "words": "erinnert die Einkleidung dieser"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 3604,
+     "words": "Wie der Eingang, so ist auch der Schluß des Monologs"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Augustine quotes the vine-arbour sentence as overabundant eloquence, and says Cyprian showed he could write so but afterwards did not.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+     "line": 7613,
+     "words": "tale aliquid in epistola beatissimi Cypiiani, quod"
+    },
+    {
+     "file": "augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+     "line": 7620,
+     "words": "Petamus hanc sedem; dant"
+    },
+    {
+     "file": "augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt",
+     "line": 7638,
+     "words": "iste vir sanctus et posse se ostendit sic dicere"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "A short note of 'Donatus to Cyprian' is disputed as the work's true opening: Hartel's apparatus calls it fictitious, Götz and others defended it, Bardenhewer rejects it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 266,
+     "words": "praemusum epistolium Ulud ficticium"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 861,
+     "words": "Götz versucht das bisher allgemein für unecht gehaltene Briefchen oder"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 875,
+     "words": "Die Unechtheit der vier Zeilen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The text is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Hartel's 1868 Vienna text (CSEL 3) in a machine-corrected Leipzig transcription; its variant footnotes are kept but not tied to the lines.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the Leipzig project's machine-corrected transcription of the printed edition"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The transcription has visible errors, such as 'An ta' and 'pretiis ant' where the scan reads 'An tu' and 'pretiis aut'. Check quotations against the scan.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 616,
+     "words": "An ta uel illos putas tutos"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 503,
+     "words": "An tu uel illos putas tutos"
+    },
+    {
+     "line": 658,
+     "words": "nec ad hoc pretiis ant ambitu"
+    },
+    {
+     "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+     "line": 539,
+     "words": "nec ad boc pretiis aut"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "It closes by urging Donatus, already enrolled in the heavenly army, to keep discipline through steady prayer or reading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 668,
+     "words": "Tu tantum, quem iam spiritalibus castris caelestis militia signauit"
+    },
+    {
+     "line": 670,
+     "words": "sit tibi uel oratio adsidua uel lectio."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "for the town or region of the gardens: the whole Latin text, lines 109-713"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "From darkness to second birth",
+   "ref": "sections 3-4",
+   "lines": [
+    194,
+    256
+   ],
+   "anchor": {
+    "line": 244,
+    "words": "postquam caelitus spiritu hausto in nonum me hominem natiuitas"
+   },
+   "speaker": "The writer, about himself",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "He had doubted anyone could be born again and shed old habits; after the saving water and the Spirit, what seemed impossible became possible.",
+   "limit": "One convert's retrospective account in polished rhetoric. The habits listed in section 3 are general types, though he says he too was held by many errors."
+  },
+  {
+   "id": "p2",
+   "label": "God's gift and its power",
+   "ref": "sections 4-5",
+   "lines": [
+    256,
+    335
+   ],
+   "anchor": {
+    "line": 295,
+    "words": "manat iugiter, exuberat afluenter: nostrum tantum"
+   },
+   "speaker": "The writer, to Donatus",
+   "questions": [
+    "C4.S1",
+    "C13.S2"
+   ],
+   "establishes": "All power is God's gift, received as far as faith has room; it enables healing of minds and forcing unclean spirits to confess and leave.",
+   "limit": "A new believer's exhortation. It asks for watchful innocence and says the body is not yet changed; it speaks of this power over spirits in general terms."
+  },
+  {
+   "id": "p3",
+   "label": "War, robbery and the arena",
+   "ref": "sections 6-7",
+   "lines": [
+    339,
+    389
+   ],
+   "anchor": {
+    "line": 348,
+    "words": "madet orbis mutuo sanguine: et homicidium"
+   },
+   "speaker": "The writer, inviting Donatus to look down on the world",
+   "questions": [
+    "C9.S4",
+    "C12.S1"
+   ],
+   "establishes": "Killing by individuals is called a crime, but a virtue when done publicly. Gladiator shows teach and praise killing; some fight beasts by choice while their families watch.",
+   "limit": "A moral indictment in rhetorical colours. Its subject is public violence, not whether a Christian may serve as a soldier."
+  },
+  {
+   "id": "p4",
+   "label": "What the theatre teaches",
+   "ref": "section 8",
+   "lines": [
+    393,
+    443
+   ],
+   "anchor": {
+    "line": 423,
+    "words": "adulterium discitur dum uidetur, et lenocinante ad uitia"
+   },
+   "speaker": "The writer, to Donatus",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Tragedy keeps old crimes alive, mimes teach adultery, male performers are made womanish, and spectators imitate the gods they watch doing wrong.",
+   "limit": "A Christian's attack on the stage, not a neutral report of what plays contained or how audiences behaved."
+  },
+  {
+   "id": "p5",
+   "label": "Crime inside the law courts",
+   "ref": "section 10",
+   "lines": [
+    480,
+    524
+   ],
+   "anchor": {
+    "line": 494,
+    "words": "quis inter haec uero subueniat? patronus? sed praeuaricatur"
+   },
+   "speaker": "The writer, to Donatus",
+   "questions": [],
+   "establishes": "Among the posted laws he sees torture, faithless advocates, judges who sell verdicts, forged wills and false witnesses.",
+   "limit": "Sweeping rhetoric about public courts, with no named case. It should not be read as a measured account of Roman justice."
+  },
+  {
+   "id": "p6",
+   "label": "The anxious rich",
+   "ref": "section 12",
+   "lines": [
+    575,
+    612
+   ],
+   "anchor": {
+    "line": 585,
+    "words": "auro 80 alligatum teneri et possideri magis, quam possidere"
+   },
+   "speaker": "The writer, to Donatus",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "The very rich, having pushed the poor off their land, sleep badly, give nothing to the needy, and are owned by their wealth.",
+   "limit": "An attack on hoarding and greed, not a teaching on property as such. In line 585 the transcription prints 'auro 80' where the scan reads 'auro se'."
+  },
+  {
+   "id": "p7",
+   "label": "The one secure peace",
+   "ref": "section 14",
+   "lines": [
+    631,
+    664
+   ],
+   "anchor": {
+    "line": 661,
+    "words": "facile est. ut sponte sol radiat, dies luminat, fons rigat, imber"
+   },
+   "speaker": "The writer, to Donatus",
+   "questions": [
+    "C12.S7",
+    "C4.S1"
+   ],
+   "establishes": "Safety lies only in leaving the world's storms for God's harbour; the gift costs no money or canvassing and is given freely.",
+   "limit": "An ideal held up by a recent convert. The transcription misreads a few words in lines 655-658; check them against the scan."
+  },
+  {
+   "id": "p8",
+   "label": "Prayer, reading and psalms at supper",
+   "ref": "sections 15-16",
+   "lines": [
+    668,
+    713
+   ],
+   "anchor": {
+    "line": 670,
+    "words": "sit tibi uel oratio adsidua uel lectio. nunc cum Deo loquere,"
+   },
+   "speaker": "The writer, to Donatus",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Donatus is urged to keep praying or reading, speaking with God and hearing him, and to sing psalms at a sober evening meal.",
+   "limit": "Advice to one friend and a scene of a private supper, not evidence of a congregation's set worship."
+  }
+ ]
+}

@@ -1,0 +1,524 @@
+{
+ "schema_version": 1,
+ "work_key": "zwingli-latin-works-correspondence-vol1-jackson191/the-latin-works-and-the-correspondence-of-huldreich-zwingli",
+ "file": "zwingli_latin-works-correspondence-vol1_jackson1912.txt",
+ "title": "Zwingli's Latin works and correspondence, Volume I: early writings, 1510-1522",
+ "row_ids": [
+  "zwingli_latin-works-correspondence-vol1_jackson1912--the-latin-works-and-the-correspondence-of-huldreich-zwingli"
+ ],
+ "work_lines": [
+  1,
+  13111
+ ],
+ "in_brief": "A 1912 English collection of early pieces by Zwingli, the Zurich preacher, dated 1510 to 1522, with a friend's life of him. It includes poems, a plague song, and arguments about food in Lent, war for pay, clergy marriage and Scripture. Some pieces are joint, and the editor gives one section to other writers.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers separate pieces, among them Myconius's life of Zwingli, poems, a war report, a song, an essay on food, a letter, a warning, petitions and a reply to a bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 564,
+     "words": "ORIGINAL LIFE OF ZWINGLI"
+    },
+    {
+     "line": 605,
+     "words": "A CHRISTIAN SONG WRITTEN BY HULDREICH ZWINGLI WHEN"
+    },
+    {
+     "line": 649,
+     "words": "PETITION OF CERTAIN PREACHERS OF SWITZERLAND TO THE"
+    },
+    {
+     "line": 673,
+     "words": "DEFENCE CALLED ARCHETELES, IN WHICH ANSWER IS MADE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The opening life is by Oswald Myconius, a close friend, not Zwingli. He wrote it in Latin in 1532, after Zwingli's death. It is openly admiring, and the editor corrects some of its facts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 684,
+     "words": "The life of Huldreich Zwingli by Oswald Myconius"
+    },
+    {
+     "line": 718,
+     "words": "I will not deny that I knew Zwingli"
+    },
+    {
+     "line": 1550,
+     "words": "XII. — Zwingli perishes in the Second Cappel War"
+    },
+    {
+     "line": 734,
+     "words": "the year 1487 [correctly January i, 1484]"
+    },
+    {
+     "line": 877,
+     "words": "This is a mistake. The transcript was made at Einsiedeln"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Section VII is not safely Zwingli's. Jackson gives its Advice on the Pope to Erasmus and its Defence of Luther to Thomas Blarer. The older editors, Schuler and Schulthess, took both as Zwingli's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 417,
+     "words": "I have also inserted a treatise attributed"
+    },
+    {
+     "line": 3030,
+     "words": "its authors were Erasmus, and for"
+    },
+    {
+     "line": 421,
+     "words": "The grounds for its inclusion by Schuler and"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The two 1522 marriage petitions speak for a group. The one to the bishop carries eleven names, Zwingli's last. The one to the Confederates is from \"some of the priests\" and is left unsigned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7559,
+     "words": "Balthasar Trachsel,"
+    },
+    {
+     "line": 7621,
+     "words": "some of the priests"
+    },
+    {
+     "line": 8927,
+     "words": "we have wished to sign our"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The editor's headings date Zwingli's pieces from autumn 1510 to August 1522, with the poems first and the Archeteles, the reply to the bishop, last.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1651,
+     "words": "(Autumn 1510)"
+    },
+    {
+     "line": 3508,
+     "words": "(April i6, 1522)"
+    },
+    {
+     "line": 8944,
+     "words": "(August 22-3, 1522)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The food essay answers the 1522 Lent quarrel, when some Zurich people ate meat and the city council was drawn in. The editor says it expands a sermon of 23 March.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3516,
+     "words": "This is, as Egli has demonstrated, the expansion of a sermon"
+    },
+    {
+     "line": 3617,
+     "words": "that the honourable Council"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The Archeteles replies to an admonition the Bishop of Constance sent to the Great Minster chapter. It did not name Zwingli, but he took himself to be its target.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8954,
+     "words": "This is Zwingli's reply to the admonition"
+    },
+    {
+     "line": 8956,
+     "words": "Zwingli was not mentioned in it"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The warning to Schwyz followed a painful military loss there. The editor identifies it as the defeat at Bicocca, where Swiss soldiers fought for hire in the French army.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6149,
+     "words": "a sad and painful loss"
+    },
+    {
+     "line": 6168,
+     "words": "The reference is to the crushing defeat of the French Army"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Readers differ by piece: Christians at Zurich, the governor, council and assembly of Schwyz, the Bishop of Constance, the Swiss Confederates, and, for the war report, Joachim Watt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3563,
+     "words": "To all pious Christians at Zurich"
+    },
+    {
+     "line": 6141,
+     "words": "Gracious and dear Lords, Amman"
+    },
+    {
+     "line": 7619,
+     "words": "TO the pious, provident, honourable, wise, members of"
+    },
+    {
+     "line": 2003,
+     "words": "Huldreich Zwingli to Joachim Watt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Other voices speak inside Zwingli's pieces. The letter to Fabricius gives the bishop's delegate's speech from Zwingli's notes, the Archeteles reprints the bishop's admonition, and its closing verses are Conrad Grebel's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5507,
+     "words": "since I had my note-book at hand"
+    },
+    {
+     "line": 9412,
+     "words": "Admofiition Sent to the Chapter of the Great Minster"
+    },
+    {
+     "line": 9868,
+     "words": "HULDREICH ZWINGLI'S REPLY."
+    },
+    {
+     "line": 13089,
+     "words": "In gratitude for the restoration of the Gospel."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The 1512 war report defends the Swiss who fought as allies of Pope Julius II. The editor says Zwingli then thought aiding the Pope commendable and later changed his mind.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1995,
+     "words": "The Swiss had been the allies of the Pope"
+    },
+    {
+     "line": 2051,
+     "words": "SINCE the defamation of our Brothers-in-arms"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The petition to the Confederates denies having anything in common with Luther, yet allows he may share their source. Myconius says Zwingli urged people to read Luther's books but kept away from them himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8041,
+     "words": "If Luther has drunk where we have drunk"
+    },
+    {
+     "line": 1019,
+     "words": "more sedulously thumbed by all. Zwingli himself kept"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The originals are Latin and German. Henry Preble translated the Latin treatises; Lawrence McLouth and Walter Lichtenstein translated from the German.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 355,
+     "words": "These translators are Mr. Henry Preble of New York City"
+    },
+    {
+     "line": 358,
+     "words": "who have made the renderings from the German"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Samuel Macauley Jackson's 1912 volume translates Zwingli's matter from the first 327 pages of the newer critical edition, and adds Myconius's life and section VII. The held text is uncorrected scan text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 407,
+     "words": "In this volume, will be found, in English translation"
+    },
+    {
+     "line": 417,
+     "words": "I have also inserted a treatise attributed"
+    },
+    {
+     "line": 362,
+     "words": "mission of the editors and publishers"
+    },
+    {
+     "line": 25,
+     "words": "OCR quality: Raw, uncorrected djvu OCR"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Three sections are not Zwingli's own writing. III and V are editor's notes on lost Dialogues and his copy of Paul's letters. VIII is a reported statement and Bullinger's account of his preaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2520,
+     "words": "copy either in manuscript or print is extant"
+    },
+    {
+     "line": 2787,
+     "words": "PauHne Epistles made from Erasmus's Greek Testament"
+    },
+    {
+     "line": 3445,
+     "words": "The first text is"
+    },
+    {
+     "line": 3452,
+     "words": "He does not appear to have published any tract"
+    },
+    {
+     "line": 3457,
+     "words": "A WOMAN told him that in a certain house"
+    },
+    {
+     "line": 3447,
+     "words": "Heinrich BuUinger's Reformationsgeschichte"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Most of the translations were first made from the older Schuler and Schulthess text. The translators then revised them with the newer edition in hand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "Most of the translations which appear in this volume were"
+    },
+    {
+     "line": 354,
+     "words": "willing to revise their translations with the new text in hand"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a single place of writing for the collection: preface and contents, lines 87-680; only separate pieces carry places"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Zwingli's song in the plague",
+   "ref": "VI, Christian Song",
+   "lines": [
+    2818,
+    3017
+   ],
+   "anchor": {
+    "line": 2840,
+    "words": "Help, Lord God, help"
+   },
+   "speaker": "Zwingli, in verse; the editor's note introduces it",
+   "questions": [
+    "C12.S4",
+    "C7.S3"
+   ],
+   "establishes": "In three stages of illness he calls on Christ for help, leaves life or death to God, and on recovering promises to speak God's praise and teaching.",
+   "limit": "One sick man's experience in verse, which the editor calls a memorial of his illness, in an English version. It shows his words, not a general Zurich practice."
+  },
+  {
+   "id": "p2",
+   "label": "When to use freedom about food and when to hold back",
+   "ref": "IX, Choice and Liberty Respecting Food, ten points",
+   "lines": [
+    4938,
+    4997
+   ],
+   "anchor": {
+    "line": 4944,
+    "words": "I. What clearly affects the divine truth"
+   },
+   "speaker": "Zwingli, teaching Christians at Zurich",
+   "questions": [
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "He will not yield where God's truth and commands are at stake, but would spare neighbours needless offence and avoid uproar. Eating meat, and working on holy days after worship, he counts as indifferent.",
+   "limit": "One preacher's rules during a live quarrel over Lent. They argue a case and do not show how people acted."
+  },
+  {
+   "id": "p3",
+   "label": "Who belongs to the church outside which none is saved",
+   "ref": "X, Letter to Erasmus Fabricius, point 10",
+   "lines": [
+    5919,
+    5940
+   ],
+   "anchor": {
+    "line": 5932,
+    "words": "it is fixed beyond controversy that outside"
+   },
+   "speaker": "Zwingli, reporting his own answer to the bishop's delegates",
+   "questions": [
+    "C6.S4",
+    "C6.S2"
+   ],
+   "establishes": "He says the church's foundation is the rock that gave Peter his name. Everyone anywhere who confesses the Lord Jesus and believes God raised him will be saved; outside that church none is.",
+   "limit": "His own account of his reply to an opponent, written afterwards. The delegate's appeal is given only as Zwingli reports it."
+  },
+  {
+   "id": "p4",
+   "label": "Against fighting for foreign lords for pay",
+   "ref": "XI, Solemn Warning to Schwyz, second danger",
+   "lines": [
+    6598,
+    6623
+   ],
+   "anchor": {
+    "line": 6611,
+    "words": "But how do you explain the fact"
+   },
+   "speaker": "Zwingli, writing to the governor, council and assembly of Schwyz",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He says war suspends ordinary law, and hired men ravage innocent countries, sometimes for clergy lords. He could put up with force used only against the disobedient, but speaking as Christians, war never becomes us.",
+   "limit": "A political appeal to one canton. It argues mainly against war for foreign pay; its broad words on war should be read with the whole piece."
+  },
+  {
+   "id": "p5",
+   "label": "Why priests should be free to marry",
+   "ref": "XII, Petition to the Bishop of Constance",
+   "lines": [
+    7162,
+    7306
+   ],
+   "anchor": {
+    "line": 7273,
+    "words": "for a Christian no third possibility besides chastity or"
+   },
+   "speaker": "Eleven priests, Zwingli among them, addressing their bishop",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "They say priests in general, themselves included, have failed to keep chastity, that it is God's gift which not all receive, and ask the bishop to let those who need it marry.",
+   "limit": "A group pleading its own cause. The editor says these petitions confuse chastity with celibacy. Claims about clergy and Scripture are the signers' argument."
+  },
+  {
+   "id": "p6",
+   "label": "Testing every teaching by Christ's word",
+   "ref": "XIV, Archeteles, opening",
+   "lines": [
+    9232,
+    9300
+   ],
+   "anchor": {
+    "line": 9268,
+    "words": "a touchstone, I find none"
+   },
+   "speaker": "Zwingli, to the Bishop of Constance",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "He tells how he came to trust the Lord's words above human ones and to accept or reject each doctrine by that test.",
+   "limit": "His own account of his turning, told in self-defence in a controversy. It is not an outside record of how it happened."
+  },
+  {
+   "id": "p7",
+   "label": "Zwingli's account of his preaching at Zurich",
+   "ref": "XIV, Archeteles, reply to section XXII",
+   "lines": [
+    10744,
+    10846
+   ],
+   "anchor": {
+    "line": 10755,
+    "words": "For three years ago now"
+   },
+   "speaker": "Zwingli, answering the charge of faction",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "He lists the books he preached in turn, from Matthew to Hebrews, says why he chose them, and how he calls his flock to trust God alone.",
+   "limit": "A preacher's defence of his own work. He speaks of what he preached, not of how hearers received each part."
+  },
+  {
+   "id": "p8",
+   "label": "How Zwingli studied and expounded Scripture",
+   "ref": "Original Life of Zwingli, section IV",
+   "lines": [
+    853,
+    901
+   ],
+   "anchor": {
+    "line": 888,
+    "words": "he compared Scripture with Scripture"
+   },
+   "speaker": "Oswald Myconius, Zwingli's friend and first biographer",
+   "questions": [
+    "C5.S2"
+   ],
+   "establishes": "Zwingli learned Greek, prayed for the Spirit, compared Scripture with Scripture, explained the dark by the clear, and tested older church writers by the canonical books.",
+   "limit": "An admiring friend's account written after Zwingli's death. He places all this at Glarus, but the editor says the copy of Paul's letters was made at Einsiedeln in 1517. It is not Zwingli's own statement."
+  }
+ ]
+}

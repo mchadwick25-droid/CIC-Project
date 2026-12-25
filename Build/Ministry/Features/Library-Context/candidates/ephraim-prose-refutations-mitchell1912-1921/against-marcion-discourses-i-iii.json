@@ -1,0 +1,464 @@
+{
+ "schema_version": 1,
+ "work_key": "ephraim-prose-refutations-mitchell1912-1921/against-marcion-discourses-i-iii",
+ "file": "ephraim_prose-refutations_mitchell1912-1921.txt",
+ "title": "Ephraim's three discourses against Marcion",
+ "row_ids": [
+  "ephraim_prose-refutations_mitchell1912-1921--against-marcion-discourses-i-iii",
+  "ephraim_prose-refutations_mitchell1912-1921--against-marcion-discourses-i-iii-2"
+ ],
+ "work_lines": [
+  1538,
+  1888
+ ],
+ "in_brief": "Three prose discourses by Ephraim against Marcion's teaching of a Maker and a Stranger God. They argue, largely from the Bible, about justice, grace, John the Baptist, law and purchase. Marcionite views appear only as Ephraim reports them. The surviving text has many gaps.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Burkitt, who completed the edition, holds all the pieces in this part of the manuscript, the three tracts against Marcion among them, to be Ephraim's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2592,
+     "words": "though |cxii they are all by S. Ephraim"
+    },
+    {
+     "line": 2594,
+     "words": "come three tracts against Marcion"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "These are three prose discourses against Marcion's two Gods, the Maker and the Stranger. They argue about justice, grace, law and purchase, quoting objections in order to answer them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1539,
+     "words": "ANOTHER (DISCOURSE) AGAINST THE (FALSE) TEACHINGS"
+    },
+    {
+     "line": 1834,
+     "words": "ANOTHER DISCOURSE AGAINST MARCION."
+    },
+    {
+     "line": 1862,
+     "words": "\"But,\" it is said, \"He paid our debt by His death.\""
+    },
+    {
+     "line": 1603,
+     "words": "that [these] two Gods, namely the Maker and the Stranger"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "Only Ephraim's side is given. Marcion's followers are heard in the objections and sayings Ephraim reports so that he can refute them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1551,
+     "words": "The followers [of Marcion] therefore name our God 'the Just One'"
+    },
+    {
+     "line": 1878,
+     "words": "we are obliged to say these things for their refutation"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Ephraim often turns to address Marcion by name, and elsewhere speaks to a single listener, 'thou'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1559,
+     "words": "acknowledge, O Marcion, the justice of Him"
+    },
+    {
+     "line": 1852,
+     "words": "thou mayest hear from us abundantly"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Ephraim says he repeats unseemly words only to refute the Marcionites, for their good if they are persuaded.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1878,
+     "words": "we are obliged to say these things for their refutation"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The edition's table, following the Edessa chronicle, puts Ephraim's death on 9 June 373. If these discourses are his, they are no later than that.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2579,
+     "words": "S. EPHRAIM died"
+    },
+    {
+     "line": 2581,
+     "words": "these statements are taken from the Chronicon Edessenum"
+    },
+    {
+     "line": 2706,
+     "words": "Ephraim died in 373, so that his Refutations appeared"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Ephraim wrote in Syriac; the held text is an English translation from the Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2706,
+     "words": "that he writes in Syriac. He is only a little later"
+    },
+    {
+     "line": 1308,
+     "words": "Professor Bevan and I have therefore completed the text and the translation"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The translation was begun by C. W. Mitchell and completed, after his death in 1917, by A. A. Bevan and F. C. Burkitt, and published in 1921.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1308,
+     "words": "Professor Bevan and I have therefore completed the text and the translation"
+    },
+    {
+     "line": 1308,
+     "words": "After Mr. Mitchell's death at the Front (3rd May, 1917)"
+    },
+    {
+     "line": 11,
+     "words": "Other Writings\" (1921)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The text survives in a sixth-century British Museum manuscript whose leaves were washed and written over in 823; Mitchell read the faded writing with the help of a reagent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2590,
+     "words": "are the contents of a sixth-century MS. in the British Museum"
+    },
+    {
+     "line": 1318,
+     "words": "were turned into a Palimpsest in 823 A.D."
+    },
+    {
+     "line": 1320,
+     "words": "apply a reagent to the illegible portions of the palimpsest"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "All three pieces have gaps, and the second opens after lost text. The editors mark places they could not read or translate, and rebuilt one passage from a page Burkitt could not read.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1653,
+     "words": "Short lacunae are indicated in the translation by dots"
+    },
+    {
+     "line": 1824,
+     "words": "I cannot translate or amend p. 115, ll. 5-7."
+    },
+    {
+     "line": 1748,
+     "words": "about which Zechariah says, 'Lo ! thy King cometh unto thee,'"
+    },
+    {
+     "line": 1679,
+     "words": "The Palimpsest is to me (F. C. B.) illegible"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Burkitt argues that Ephraim is not refuting Marcion from Marcion's own Gospel, but quotes the Gospel loosely in the form used by his own church, the Diatessaron.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2634,
+     "words": "Ephraim was, as usual, quoting the Diatessaron loosely from memory"
+    },
+    {
+     "line": 2636,
+     "words": "is not attempting to confute Marcion out of his own recension of the Gospel"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Burkitt sees signs of Marcionite texts or sayings here: the Greek-based spelling 'Isu' for Jesus, and lines marked in Syriac as quotations.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2634,
+     "words": "When Ephraim uses this Marcionite transliteration he is evidently basing his argument on Marcionite texts"
+    },
+    {
+     "line": 2638,
+     "words": "Two things the Marcionites proclaim about our Lord"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Burkitt says these tracts tell more about Syriac-speaking Marcionites than any other surviving source, yet add little fresh, since they show Marcionites much like those elsewhere.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2628,
+     "words": "These treatises tell us more about Syriac-speaking Marcionites than is told in any other extant source"
+    },
+    {
+     "line": 2652,
+     "words": "add little fresh to what we knew already about Marcion"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Burkitt judges Ephraim unsympathetic but not unfair to opponents, while warning that the surviving Catholic writer is both judge and advocate.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2612,
+     "words": "though he is unsympathetic he is not unfair"
+    },
+    {
+     "line": 2608,
+     "words": "is both judge and advocate"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "Burkitt finds the argument with Marcion more biblical than those with Bardaisan and Mani. Much of it turns on John the Baptist and on the voice at the Transfiguration.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2640,
+     "words": "is its more Biblical character"
+    },
+    {
+     "line": 2634,
+     "words": "he goes on to discuss the message of John the Baptist to ISU"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the three discourses, lines 1538-1888, Burkitt's Introductory Essay, lines 2585-2952, and the Vol. II preface, lines 1307-1349"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why suffering does not prove the Maker a different God",
+   "ref": "Discourse I, Syriac pp. 54-57",
+   "lines": [
+    1551,
+    1557
+   ],
+   "anchor": {
+    "line": 1551,
+    "words": "He promises enjoyments to those who keep His commandments"
+   },
+   "speaker": "Ephraim, stating and answering a Marcionite objection",
+   "questions": [
+    "C14.S1",
+    "C2.S2",
+    "C11.S7"
+   ],
+   "establishes": "Against the charge that the Maker afflicts his own, Ephraim says the Maker's goodness also reaches Marcionites, and that believers' sufferings resemble those of the prophets and the righteous.",
+   "limit": "One controversialist's answer to an opponent. It argues from scripture and contrast, not from a general account of suffering."
+  },
+  {
+   "id": "p2",
+   "label": "Adam, justice and grace",
+   "ref": "Discourse I, Syriac pp. 57-61",
+   "lines": [
+    1559,
+    1563
+   ],
+   "anchor": {
+    "line": 1561,
+    "words": "God turned in [the way] of grace and tempered the harshness of justice"
+   },
+   "speaker": "Ephraim",
+   "questions": [
+    "C2.S2",
+    "C11.S7"
+   ],
+   "establishes": "Ephraim holds that one God was both just and gracious to Adam: death was decreed, then delayed, and life everlasting given through Jesus.",
+   "limit": "Reads Genesis to defeat the Marcionite two Gods. The text is damaged at points."
+  },
+  {
+   "id": "p3",
+   "label": "Christ's laws and Christ's healings",
+   "ref": "Discourse III, Syriac pp. 122-130",
+   "lines": [
+    1842,
+    1856
+   ],
+   "anchor": {
+    "line": 1854,
+    "words": "He created the creatures in accordance with His own perfection"
+   },
+   "speaker": "Ephraim, quoting a Marcionite saying to turn it",
+   "questions": [
+    "C2.S2",
+    "C11.S7"
+   ],
+   "establishes": "Jesus changed laws but healed bodies back to their natural form, which Ephraim takes to show he belongs to the Creator; laws varied because people did not keep the law written on the heart.",
+   "limit": "An argument from the healings, against Marcionites. It speaks of law in general and is not a full account of the Old Testament."
+  },
+  {
+   "id": "p4",
+   "label": "Did Jesus pay our debt by buying us?",
+   "ref": "Discourse III, Syriac pp. 131-138",
+   "lines": [
+    1862,
+    1878
+   ],
+   "anchor": {
+    "line": 1878,
+    "words": "what thief is there who will steal a precious pearl"
+   },
+   "speaker": "Ephraim, with Marcionite replies he reports",
+   "questions": [
+    "C1.S3",
+    "C11.S7"
+   ],
+   "establishes": "Ephraim argues that if Christ truly died, our real debt was truly paid, and that a Stranger who took people by force from the Maker would be a robber, not a purchaser.",
+   "limit": "Polemic against a Marcionite idea of purchase. The Marcionite side is in Ephraim's words."
+  },
+  {
+   "id": "p5",
+   "label": "Maker and Stranger have one will",
+   "ref": "Discourse I, Syriac pp. 73-76",
+   "lines": [
+    1601,
+    1605
+   ],
+   "anchor": {
+    "line": 1603,
+    "words": "are both of them angry at the same thing"
+   },
+   "speaker": "Ephraim",
+   "questions": [
+    "C2.S2",
+    "C11.S7"
+   ],
+   "establishes": "Ephraim argues that both supposed Gods are pleased by fasting and prayer and angry at adultery and theft, so their one will shows one God.",
+   "limit": "Argument aimed at Marcion's two Gods. Gaps break the opening lines."
+  },
+  {
+   "id": "p6",
+   "label": "The witness of the Scriptures",
+   "ref": "Discourse I, Syriac pp. 50-54",
+   "lines": [
+    1541,
+    1549
+   ],
+   "anchor": {
+    "line": 1547,
+    "words": "the Jews themselves, who by means of their true Scriptures"
+   },
+   "speaker": "Ephraim",
+   "questions": [
+    "C11.S1",
+    "C5.S3a",
+    "C11.S7"
+   ],
+   "establishes": "Ephraim appeals to Jews, royal archives and rival teachings as witnesses to the Church's Scriptures, and says the Church in turn refutes the Jews.",
+   "limit": "A claim made in controversy, in a damaged text. The appeal to ancient archives is Ephraim's own, not checked evidence; Burkitt says it now only raises a smile."
+  },
+  {
+   "id": "p7",
+   "label": "David's son and David's lord",
+   "ref": "Discourse II, Syriac pp. 104-105",
+   "lines": [
+    1754,
+    1760
+   ],
+   "anchor": {
+    "line": 1760,
+    "words": "are there then two Messiahs or two natures"
+   },
+   "speaker": "Ephraim, addressing Marcion",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Ephraim says one Messiah, not two, is both David's son and David's lord: two natures are mingled as one, Messiah in his manhood and lord in his Godhead.",
+   "limit": "A short, badly damaged passage. Key words, including part of the statement on the two natures, are the editors' restoration."
+  },
+  {
+   "id": "p8",
+   "label": "Whose voice spoke at the Transfiguration?",
+   "ref": "Discourse I, Syriac pp. 94-95",
+   "lines": [
+    1631,
+    1633
+   ],
+   "anchor": {
+    "line": 1631,
+    "words": "seeing that the voice came from the heaven of the Maker"
+   },
+   "speaker": "Ephraim",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Ephraim argues that the voice, the mountain, the cloud and the prophets all belonged to the Maker, so the scene shows Jesus to be the Maker's Son and not the Stranger's.",
+   "limit": "A debating point against Marcionites, mocking their account in places. Burkitt calls a point of this kind a good debating point."
+  }
+ ]
+}

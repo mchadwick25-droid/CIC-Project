@@ -68,7 +68,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The events fall in 399, the year of Eutropius's consulship, according to a note on Socrates' account.",
+   "statement": "The events fall in 399. A note on Socrates gives that year, and the chronicle of Marcellinus lists Eutropius as consul in it.",
    "basis": "other_source",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -80,12 +80,12 @@
     {
      "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
      "line": 17363,
-     "words": "that of Theodore his colleague being"
+     "words": "for that year. 399 a.d."
     },
     {
-     "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
-     "line": 17363,
-     "words": "for that year. 399 a.d."
+     "file": "chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt",
+     "line": 5217,
+     "words": "399 Xn. THEODORI ET EVTROPII"
     }
    ]
   },
@@ -109,7 +109,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "They are sermons: the first turns Eutropius's fall into a lesson and a plea for mercy; the second treats the Church, wealth, baptism and a psalm.",
+   "statement": "They are sermons. The first turns Eutropius's fall into a lesson and a plea for mercy; the second treats the Church, wealth, baptism, different ways of life and a psalm.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -120,13 +120,29 @@
     {
      "line": 18324,
      "words": "For observe the Church"
+    },
+    {
+     "line": 18000,
+     "words": "Have ye seen the wealth"
+    },
+    {
+     "line": 18511,
+     "words": "recast him in baptism"
+    },
+    {
+     "line": 18737,
+     "words": "carved out divers roads"
+    },
+    {
+     "line": 18961,
+     "words": "Hearken O daughter and behold"
     }
    ]
   },
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The preacher defends his own act: some blamed him for admitting a man who had attacked the Church, and he had withstood those seeking him.",
+   "statement": "The preacher defends his own act. He answers hearers who may blame him for sheltering a man who had attacked the Church, and says he withstood those seeking him.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -160,13 +176,17 @@
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "Homily II insists Eutropius was taken outside the church. A note on Socrates says Zosimus, who reports he was dragged out of it, is mistaken.",
+   "statement": "How Eutropius was taken is disputed. Homily II says he was taken outside the church, yet also that former flatterers dragged him from it. A note on Socrates rejects Zosimus's report of a forced removal.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 17915,
      "words": "the Church he would not have been surrendered"
+    },
+    {
+     "line": 18096,
+     "words": "dragged him themselves from the church"
     },
     {
      "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
@@ -178,7 +198,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Socrates and Sozomen report that the sermon against the fallen man drew blame on John, as adding insult to misfortune.",
+   "statement": "Socrates calls the sermon an invective that seemed to add insult to cruelty. Sozomen says John's enemies reproached him for rebuking a man in misfortune. In Homily I John denies insulting him.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -191,6 +211,10 @@
      "file": "npnf202_socrates-sozomen-ecclesiastical-histories.xml",
      "line": 43135,
      "words": "hence took occasion to cast reproach on him"
+    },
+    {
+     "line": 17699,
+     "words": "not by way of reproaching"
     }
    ]
   },
@@ -214,17 +238,23 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The sermons' original language is Greek; the translator's notes quote the Greek wording behind his English.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The sermons' original language is Greek. The Greek text is also held, in a rough scan of Migne's Patrologia Graeca, volume 52.",
+   "basis": "other_source",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "file": "john-chrysostom_opera-pg52-epistulae-grc-lat_migne1862.txt",
+     "line": 659,
+     "words": "τῆς ματαιοτήτων, καὶ πάντα ματαιότης"
+    },
+    {
+     "file": "john-chrysostom_opera-pg52-epistulae-grc-lat_migne1862.txt",
+     "line": 1298,
+     "words": "μὲν λειμὼν χαὶ παοάδεισος, πολὺ δὲ"
+    },
     {
      "line": 17907,
      "words": "τόπον μὀνον ‡λλὰ καὶ τρόπον"
-    },
-    {
-     "line": 18177,
-     "words": "slightly altered by"
     }
    ]
   },
@@ -278,8 +308,10 @@
     "words": "for the sake of the Church, for the sake of the altar"
    },
    "speaker": "Chrysostom, preaching",
-   "questions": [],
-   "establishes": "He reports the emperor calming soldiers who wanted execution, and urges hearers who pray to be forgiven to seek the man's life.",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "He reports the emperor calming soldiers who wanted execution. He urges hearers, who pray to be forgiven as they forgive, to ask that the man's life be spared.",
    "limit": "The account of the emperor comes from a preacher seeking his favour. It is a plea made while the man's fate was still open."
   },
   {
@@ -299,7 +331,7 @@
     "C6.S2"
    ],
    "establishes": "He says soldiers sought the refugee and were withstood; he applies Christ's words to Peter about the rock to the Church, its laws and life.",
-   "limit": "A sermon's reading of the verse in one crisis. It does not discuss the bishop of Rome."
+   "limit": "A sermon's use of the verse in one crisis, to show that the Church cannot be overthrown. It is not an explanation of Peter's office or of Rome."
   },
   {
    "id": "p4",
@@ -326,7 +358,7 @@
    "label": "Human words for God",
    "ref": "Homily II, chs. 7-8",
    "lines": [
-    18249,
+    18240,
     18322
    ],
    "anchor": {

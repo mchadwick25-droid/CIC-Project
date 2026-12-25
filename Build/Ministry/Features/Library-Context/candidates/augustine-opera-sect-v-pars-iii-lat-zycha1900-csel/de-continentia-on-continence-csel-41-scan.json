@@ -72,7 +72,7 @@
   {
    "id": "c4",
    "field": "uncertainty",
-   "statement": "The same older note says it does not appear in the Retractations, probably because it is a sermon, and rejects Erasmus's ascription of it to Hugo.",
+   "statement": "The older Benedictine note, abridged in the English edition, says the work is unnoticed in the Retractations, probably because it is a discourse, and rejects Erasmus's ascription of it to Hugo on grounds of style.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -125,7 +125,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "A large part argues against the Manichaeans, who held two opposed natures. Augustine answers that flesh and spirit are both good, though now at war.",
+   "statement": "A large part argues against the Manichaeans, who, as Augustine reports them, held two opposed natures. He answers that flesh and spirit are both good, though now at war.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -189,6 +189,25 @@
      "words": "Cum  nullus  codicum  ad  crisin  adhibitorum"
     }
    ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Against Erasmus, the same Benedictine note cites early witnesses: Possidius mentions the work, and it is quoted by Eugippius and in a collection under the name of Bede or Florus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 31049,
+     "words": "c. 10, mentions it,"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 31051,
+     "words": "Collectanea</i> of Bede or Florus"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -220,7 +239,7 @@
    },
    "speaker": "Augustine",
    "questions": [],
-   "establishes": "Continence is God's gift, and it must guard not only the body but the inner mouth of the heart, where consent to sin is already a deed before God.",
+   "establishes": "Continence is God's gift, and it must guard not only the body but the inner mouth of the heart. Whoever consents to sin there is already guilty under God's laws, though no deed follows.",
    "limit": "A teaching discourse; it sets out Augustine's definition, not common usage."
   },
   {
@@ -240,7 +259,7 @@
     "C4.S1"
    ],
    "establishes": "The law shows sin but cannot overcome it; grace gives what the law commands, and under grace a person can refuse consent to wrong desire.",
-   "limit": "Augustine's exposition of Romans and Galatians."
+   "limit": "Augustine's exposition, drawn mostly from Paul's letter to the Romans."
   },
   {
    "id": "p3",
@@ -259,7 +278,7 @@
     "C7.S5"
    ],
    "establishes": "Even good fighters receive wounds of sin, for which they daily pray for forgiveness; before God, excuses are useless and only true confession serves.",
-   "limit": "Speaks of the Christian life in general; it describes no formal penance."
+   "limit": "It speaks of the Christian life in general: daily prayer for forgiveness and honest confession before God."
   },
   {
    "id": "p4",
@@ -283,7 +302,7 @@
   },
   {
    "id": "p5",
-   "label": "Two wills from one fall, not two natures",
+   "label": "One divided nature, not two natures",
    "ref": "ch. 8.21",
    "lines": [
     9830,
@@ -298,7 +317,7 @@
     "C4.S2",
     "C11.S7"
    ],
-   "establishes": "The war of flesh against spirit is a division in one nature, the penalty of Adam's fall, and will end when evil is wholly removed and both are healed.",
+   "establishes": "The war of flesh against spirit is a division in one nature, the penalty of Adam's fall. For those freed by grace it will end when evil is wholly removed and both are healed.",
    "limit": "Augustine's account of the fall, argued against a rival teaching."
   },
   {
@@ -315,9 +334,10 @@
    },
    "speaker": "Augustine, addressing the Manichaeans",
    "questions": [
-    "C11.S7"
+    "C11.S7",
+    "C8.S2"
    ],
-   "establishes": "Using Paul's three pairs (Christ and church, husband and wife, spirit and flesh), he argues that each member of each pair is good, and that bodily nature is not from the devil.",
+   "establishes": "Using Paul's three pairs (Christ and church, husband and wife, spirit and flesh), he argues both members are good, one set over, one fittingly subject; flesh and both sexes are God's work.",
    "limit": "A polemic: the Manichaean positions are stated by an opponent."
   },
   {
@@ -337,7 +357,7 @@
     "C8.S5"
    ],
    "establishes": "Continence moderates desire even within marriage, keeping intercourse to what is owed to a spouse's weakness or ordered to having children.",
-   "limit": "Brief and prescriptive; it says nothing about how couples behaved."
+   "limit": "Brief and prescriptive. The same lines claim that some men avoid their wives while using magic to reach other men's wives; that is Augustine's charge, not a general report."
   }
  ]
 }

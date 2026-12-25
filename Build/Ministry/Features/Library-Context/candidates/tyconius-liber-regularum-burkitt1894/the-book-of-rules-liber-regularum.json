@@ -10,7 +10,7 @@
   6734,
   12239
  ],
- "in_brief": "Seven Latin rules for reading scripture by Tyconius, an African Donatist who disagreed with his own party. Burkitt dates it before 383. It treats Christ and the church as one body, holding good and bad together. The held file is uncorrected scan text.",
+ "in_brief": "Seven Latin rules for reading scripture by Tyconius, whom Burkitt calls a member of the Donatist church at odds with his own party. Burkitt infers a date before 383. The rules begin with Christ and his body, the church. Augustine passed them on with praise and a warning. The held file is uncorrected scan text.",
  "claims": [
   {
    "id": "c1",
@@ -50,6 +50,10 @@
      "words": "brings us to 383 AD at the latest"
     },
     {
+     "line": 667,
+     "words": "therefore it would seem that"
+    },
+    {
      "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
      "line": 42527,
      "words": "This man flourished at"
@@ -58,25 +62,29 @@
   },
   {
    "id": "c3",
-   "field": "place",
-   "statement": "Rule VI says that what Daniel spoke of is being carried out in Africa, which points to an African setting for the writer.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "field": "caution",
+   "statement": "Burkitt warns that Tyconius's 'recapitulation' is not what we usually mean by the word. It joins a type and its fulfilment, and he says missing this has caused misunderstanding since Augustine.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 10882,
-     "words": "dixit in Africa geritur, neque in eodem tempore finis"
+     "line": 574,
+     "words": "This is by no means identical with what we usually mean"
     },
     {
-     "line": 345,
-     "words": "Tyconius the African lived"
+     "line": 575,
+     "words": "the neglect of the distinction has given"
+    },
+    {
+     "line": 580,
+     "words": "Biblical writer is speaking both of the type and the antitype"
     }
    ]
   },
   {
    "id": "c4",
    "field": "audience",
-   "statement": "The preface speaks to any reader who will accept the rules, so that someone walking through the vast forest of prophecy may be kept from going astray.",
+   "statement": "The preface has any reader in view: if the rules are received without envy, whoever walks through the vast forest of prophecy will be kept from going astray.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -304,8 +312,8 @@
     },
     {
      "file": "npnf102_augustine-city-of-god-christian-doctrine.xml",
-     "line": 53019,
-     "words": "One Tichonius, who, although"
+     "line": 53024,
+     "words": "laid down seven rules"
     }
    ]
   },
@@ -323,11 +331,20 @@
     {
      "line": 207,
      "words": "influence of previous writers in it"
+    },
+    {
+     "line": 207,
+     "words": "But it profoundly influenced"
     }
    ]
   }
  ],
- "gaps": [],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where in Africa he wrote: Burkitt's introduction, lines 343-460 and 608-670; Gennadius's notice of Tyconius; the preface to the rules"
+  }
+ ],
  "passages": [
   {
    "id": "p1",
@@ -335,7 +352,7 @@
    "ref": "Preface and Rule I, opening",
    "lines": [
     6737,
-    6915
+    6919
    ],
    "anchor": {
     "line": 6737,
@@ -344,10 +361,9 @@
    "speaker": "Tyconius",
    "questions": [
     "C5.S2a",
-    "C5.S2c",
-    "C6.S4"
+    "C5.S2c"
    ],
-   "establishes": "A prophecy may speak of the Lord and then of his church; reason must tell which. Against unnamed people, he says Christ filled the world through his body, not by power alone.",
+   "establishes": "A prophecy may speak of the Lord and then of his church; reason must tell which. Against unnamed people, he says the growing stone that fills the world is Christ's body, not simply his power.",
    "limit": "One writer's method. The people he answers are called only 'some'. The scan mixes manuscript notes into the Latin."
   },
   {
@@ -364,11 +380,10 @@
    },
    "speaker": "Tyconius",
    "questions": [
-    "C14.S5",
-    "C6.S4"
+    "C14.S5"
    ],
    "establishes": "The Lord's body has a right and a left part. Scripture passes from one to the other and back, so one body is addressed both as beloved and as blameworthy.",
-   "limit": "A rule for reading texts, argued from Isaiah, the Song, the Gospels and Paul. It does not describe any particular congregation."
+   "limit": "A rule for reading texts, describing no particular congregation. Augustine objected to its name: what will not be with Christ in eternity is not really his body."
   },
   {
    "id": "p3",
@@ -376,7 +391,7 @@
    "ref": "Rule III, opening",
    "lines": [
     7371,
-    7700
+    7718
    ],
    "anchor": {
     "line": 7374,
@@ -391,7 +406,7 @@
   },
   {
    "id": "p4",
-   "label": "God's promise to Abraham does not hang on free choice",
+   "label": "God's promise to Abraham does not wait on human choice",
    "ref": "Rule III",
    "lines": [
     8072,
@@ -405,17 +420,17 @@
    "questions": [
     "C4.S3"
    ],
-   "establishes": "Against some who make the promise depend on keeping the law, he argues that God foreknew those he promised; a conditional promise would not be firm, nor Abraham's faith whole.",
+   "establishes": "Against some who make the promise depend on keeping the law, he argues that God promised people he foreknew would come by free choice. A promise hanging on their choice would not be firm.",
    "limit": "He answers people he calls only 'some'. Later in this rule he also guards free choice, so read the two together.",
-   "read_with": "Lines 8370-8380, where he denies that some were made for death apart from free choice."
+   "read_with": "Lines 8370-8373, where he denies that God's arrangement, and not free choice, made some for death and others for life."
   },
   {
    "id": "p5",
    "label": "False brothers remain until the harvest",
    "ref": "Rule III, close",
    "lines": [
-    8430,
-    8621
+    8444,
+    8619
    ],
    "anchor": {
     "line": 8521,
@@ -435,8 +450,8 @@
    "label": "Antichrist shown by hatred of the brother",
    "ref": "Rule VI",
    "lines": [
-    10872,
-    11106
+    10877,
+    11105
    ],
    "anchor": {
     "line": 10882,
@@ -456,7 +471,7 @@
    "ref": "Rule IV",
    "lines": [
     8622,
-    8960
+    8932
    ],
    "anchor": {
     "line": 8625,
@@ -468,7 +483,7 @@
     "C5.S2b"
    ],
    "establishes": "A prophecy about one city or nation can pass, sometimes unmarked, to the whole world; Ezekiel's promise of return is read as also gathering all nations.",
-   "limit": "Tyconius's own method, which he grounds in the Spirit's way of speaking, not in the rhetoric of the schools."
+   "limit": "Tyconius's own method, which he grounds in the Spirit's way of speaking, not in the art of human rhetoric."
   },
   {
    "id": "p8",
@@ -476,7 +491,7 @@
    "ref": "Rule VII, opening",
    "lines": [
     11108,
-    11320
+    11279
    ],
    "anchor": {
     "line": 11111,
@@ -484,10 +499,11 @@
    },
    "speaker": "Tyconius",
    "questions": [
-    "C13.S1"
+    "C5.S2a",
+    "C5.S2b"
    ],
    "establishes": "What holds for Christ and his body holds for the devil: words about Babylon's king pass between the devil and the wicked people who make up his body.",
-   "limit": "A rule for reading prophecy, drawn from Isaiah and Ezekiel. It is not practical advice on facing temptation."
+   "limit": "A rule for reading prophecy, argued here chiefly from Isaiah 14. It is not practical advice on facing temptation."
   }
  ]
 }

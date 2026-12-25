@@ -1,0 +1,452 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-opera-sect-v-pars-iii-lat-zycha1900-csel/de-cura-pro-mortuis-gerenda-on-care-to-be-had-for-the-dead-c",
+ "file": "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+ "title": "On Care to Be Had for the Dead",
+ "row_ids": [
+  "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41--de-cura-pro-mortuis-gerenda-on-care-to-be-had-for-the-dead-c"
+ ],
+ "work_lines": [
+  30611,
+  32481
+ ],
+ "in_brief": "Asked by Paulinus whether burial near a saint helps the dead, Augustine answers that prayer, the altar and alms can help, and burial place only by prompting prayer. Unburied Christians lose nothing. He also weighs dreams and martyrs' help.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "In his Retractations Augustine lists this as his book, written when he was asked by letter whether burial at a saint's memorial helps the dead.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13584,
+     "words": "Librum  de  cura  pro  mortuis  gerenda  scripsi"
+    },
+    {
+     "file": "augustine_retractationes-lat_knoll-csel36.txt",
+     "line": 13585,
+     "words": "gatus  litteris  fuissem,  utrum  prosit  cuique  post  mortem"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It is addressed to Paulinus, whom Augustine calls his venerable fellow bishop, and answers Paulinus's letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30613,
+     "words": "Diu sanctitati tuae, coepiscope uenerande Pauline"
+    },
+    {
+     "line": 30614,
+     "words": "rescriptorum debitor fui"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "A widow, Flora, had asked Paulinus to have her dead son Cynegius buried in the basilica of the confessor Felix. It was done, and Paulinus put the question to Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30616,
+     "words": "filiae nostrae religiosissimae Florae"
+    },
+    {
+     "line": 30622,
+     "words": "nis Cynegii, quod matemo et pio affectu"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Bardenhewer (1924) puts it about 421. The older Benedictine note places it after the Enchiridion, which it says was not finished before 421.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt",
+     "line": 1535,
+     "words": "um  421  verfaßte  Abhandlung"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 43516,
+     "words": "next after the"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 43517,
+     "words": "finished earlier than A.D. 421"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a book in the form of a letter of reply, ending with Augustine asking to hear how Paulinus receives it, and naming its bearer Candidianus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32470,
+     "words": "diutius loquendi tecum. hunc ergo librum"
+    },
+    {
+     "line": 32474,
+     "words": "scilicet et conpresbyter noster Candidianus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Prayers, the sacrifice of the altar and alms help the dead only if they lived so as to be able to be helped.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32419,
+     "words": "altaris siue orationum siue elemosynarum sacrificiis"
+    },
+    {
+     "line": 32421,
+     "words": "prosint, sed eis tantum quibus dum uiuunt conparatur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Being left unburied does faithful Christians no harm, yet the bodies of the dead are not to be despised or thrown aside.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30853,
+     "words": "multa itaque corpora christianorum terra"
+    },
+    {
+     "line": 30916,
+     "words": "Nec ideo tamen contemnenda et abicienda sunt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Burial near a martyr benefits the dead only in that it stirs the living to commend them in prayer to that martyr's help.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32461,
+     "words": "apud memorias martyrum sepelitur, hoc tantum mihi uidetur"
+    },
+    {
+     "line": 32464,
+     "words": "afifectus pro illo supplicationis augeatur"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "On how martyrs help those who pray to them, Augustine says the question is beyond his understanding and he does not dare decide it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32187,
+     "words": "Quamquam ista quaestio uires intellegentiae meae uincit"
+    },
+    {
+     "line": 32232,
+     "words": "per angelos suscipientes personam martyrum, definire non"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He copies into this work a passage on burial from the first book of his City of God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30771,
+     "words": "habent quid faciant? unde in primo libro de"
+    },
+    {
+     "line": 31014,
+     "words": "quam propterea ex alio libro meo in istum transtuli"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "For the burning of martyrs' bodies in Gaul he cites Eusebius's church history, which he says Rufinus put into Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31201,
+     "words": "Legimus in ecclesiastica historia"
+    },
+    {
+     "line": 31202,
+     "words": "sit Eusebius et in latinam linguam uertit Kufinus"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "The held text is Zycha's edition (CSEL 41, 1900). He built it on two Laon manuscripts, but says that hope failed him and he often had to turn to three others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2060,
+     "words": "In hoc opusculo ductu IZ codicum uerba refinxi"
+    },
+    {
+     "line": 2064,
+     "words": "qua spe deceptus sum; nam iusto frequentius ad BNT"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The work is in Latin. The held copy is scanned text with variant notes mixed into the pages, so wording needs checking against the print.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30613,
+     "words": "Diu sanctitati tuae, coepiscope uenerande Pauline"
+    },
+    {
+     "line": 6,
+     "words": "lat (with Latin apparatus criticus"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He grants that the dead may learn something of events here from the newly dead, from angels, or by God's Spirit revealing it, though not by their own nature.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32048,
+     "words": "postea uero audire ab eis"
+    },
+    {
+     "line": 32074,
+     "words": "angelis, qui rebus, quae aguntur hic"
+    },
+    {
+     "line": 32086,
+     "words": "etiam futura spiritu dei reuelante"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The older Benedictine note says Augustine quotes the opening two paragraphs of this work in his book On Eight Questions of Dulcitius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 43517,
+     "words": "The first two paragraphs of this"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 43518,
+     "words": "will be found quoted by Augustin"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the work's opening and ending (lines 30611-30665, 32466-32481), the Retractations entry, the praefatio section (lines 1989-2091)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The question and the short answer",
+   "ref": "chs. 1.1-1.3",
+   "lines": [
+    30613,
+    30751
+   ],
+   "anchor": {
+    "line": 30662,
+    "words": "Sed cum haec ita sint, quomodo huic opinioni"
+   },
+   "speaker": "Augustine, restating Paulinus's question",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Prayers for the dead help those whose earthly life made them able to be helped; Augustine appeals to Maccabees and to the whole church's custom of commending the dead at the altar.",
+   "limit": "A bishop's answer to a bishop, and his reading of church custom."
+  },
+  {
+   "id": "p2",
+   "label": "The unburied lose nothing",
+   "ref": "chs. 2.3-4",
+   "lines": [
+    30753,
+    30915
+   ],
+   "anchor": {
+    "line": 30853,
+    "words": "multa itaque corpora christianorum terra"
+   },
+   "speaker": "Augustine, quoting his City of God",
+   "questions": [
+    "C3.S6",
+    "C12.S5"
+   ],
+   "establishes": "Against poetic ideas and pagan taunts, he holds that unburied Christians are not harmed or cut off, because God can raise their bodies; funeral pomp comforts the living more than it helps the dead.",
+   "limit": "Much of this is copied from City of God and written as a defence against critics."
+  },
+  {
+   "id": "p3",
+   "label": "Why bodies are still buried with honour",
+   "ref": "ch. 3.5",
+   "lines": [
+    30916,
+    31017
+   ],
+   "anchor": {
+    "line": 30916,
+    "words": "Nec ideo tamen contemnenda et abicienda sunt"
+   },
+   "speaker": "Augustine, quoting his City of God",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "Care for the bodies of the faithful is a duty of affection and a witness to belief in the resurrection, with examples from patriarchs, Tobit and the burial of the Lord.",
+   "limit": "A theological case; it does not describe how burials were carried out."
+  },
+  {
+   "id": "p4",
+   "label": "What burial beside a martyr does",
+   "ref": "chs. 4.6-5.7",
+   "lines": [
+    31018,
+    31150
+   ],
+   "anchor": {
+    "line": 31100,
+    "words": "defunctis etiam tacitis nominibus eorum"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S5",
+    "C13.S5"
+   ],
+   "establishes": "Burial at a memorial helps by reminding the living to pray and commend the dead to the martyr; the church also prays for all the faithful departed, even those with no family left.",
+   "limit": "Augustine's account of what the church does and why.",
+   "read_with": "p8"
+  },
+  {
+   "id": "p5",
+   "label": "The dead seen in dreams",
+   "ref": "chs. 10.12-11.13",
+   "lines": [
+    31505,
+    31699
+   ],
+   "anchor": {
+    "line": 31611,
+    "words": "cum Mediolani essemus"
+   },
+   "speaker": "Augustine, reporting stories he heard",
+   "questions": [
+    "C13.S7"
+   ],
+   "establishes": "He argues that the dead need not know they appear in dreams, any more than living people do, and suggests such visions come through angels by God's permission or order.",
+   "limit": "The debt and rhetoric-teacher stories are reports; his explanation is offered as what he would believe, not as settled.",
+   "read_with": "p6"
+  },
+  {
+   "id": "p6",
+   "label": "His mother does not visit him",
+   "ref": "chs. 13.16-17",
+   "lines": [
+    31886,
+    31998
+   ],
+   "anchor": {
+    "line": 31900,
+    "words": "querentur in somnis, ut de aliis taceam, me ipsum pia mater"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S7",
+    "C3.S5"
+   ],
+   "establishes": "He reasons that if the dead shared in the living world his devoted mother would not leave him a single night, and concludes from scripture that the departed do not see what happens here.",
+   "limit": "His own conclusion, which he later qualifies for what the dead may learn from the newly dead, from angels or by God's Spirit.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p7",
+   "label": "How martyrs help",
+   "ref": "chs. 16.19-20",
+   "lines": [
+    32132,
+    32238
+   ],
+   "anchor": {
+    "line": 32187,
+    "words": "Quamquam ista quaestio uires intellegentiae meae uincit"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "He affirms that martyrs do help, reports that Felix was seen when barbarians attacked Nola, and will not decide whether martyrs are present themselves, or angels act in their person, or both.",
+   "limit": "The appearance at Nola rests on witnesses he calls certain; the mechanism he leaves open."
+  },
+  {
+   "id": "p8",
+   "label": "What helps the dead",
+   "ref": "ch. 18.22",
+   "lines": [
+    32417,
+    32464
+   ],
+   "anchor": {
+    "line": 32422,
+    "words": "prosint. sed quia non discernimus, qui sint"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The church should offer altar sacrifice, prayer and alms for all the baptized dead, since it cannot tell who will benefit; better some receive what does not help than any go without.",
+   "limit": "Augustine's counsel on practice for the baptized dead: one bishop's advice, not a record of what was done."
+  }
+ ]
+}

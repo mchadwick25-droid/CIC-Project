@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "ephraim-prose-refutations-mitchell1912-1921/against-mani",
+ "file": "ephraim_prose-refutations_mitchell1912-1921.txt",
+ "title": "Ephraim's prose discourse against Mani",
+ "row_ids": [
+  "ephraim_prose-refutations_mitchell1912-1921--against-mani",
+  "ephraim_prose-refutations_mitchell1912-1921--against-mani-2"
+ ],
+ "work_lines": [
+  2399,
+  2522
+ ],
+ "in_brief": "A prose tract by Ephraim against Manichaean teaching, with attacks on Bardaisan too. It argues about evil, mixture, creation and the refining of Light. Opponents are heard through Ephraim, and the end is lost.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Burkitt, who completed the edition, holds all the pieces in this part of the manuscript, this tract against Mani among them, to be Ephraim's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2592,
+     "words": "though |cxii they are all by S. Ephraim"
+    },
+    {
+     "line": 2594,
+     "words": "Finally there is a prose tract against Mani"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a prose tract of argument against Manichaean teaching on evil, mixture, creation and the refining of Light. It also attacks Bardaisan and his school.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2594,
+     "words": "Finally there is a prose tract against Mani"
+    },
+    {
+     "line": 2594,
+     "words": "some direct quotations from lost works by Bardaisan and his school"
+    },
+    {
+     "line": 2472,
+     "words": "prove about Bardaisan and Mani that there is no sense in their teaching"
+    },
+    {
+     "line": 2452,
+     "words": "proclaim a refining and cleansing of all Rivers"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Burkitt says it is quite distinct from the Five Discourses to Hypatius, which also attack Mani.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2594,
+     "words": "this work is quite distinct from the Discourses to Hypatius"
+    },
+    {
+     "line": 403,
+     "words": "THE SECOND (DISCOURSE) TO HYPATIUS AGAINST MANI AND MARCION AND BARDAISAN"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Manichaean teaching is heard only as Ephraim reports it, often in order to mock it. He speaks against it from belief in one God who creates from nothing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2464,
+     "words": "though he is talking nonsense"
+    },
+    {
+     "line": 2448,
+     "words": "God in the Beginning made the Earth from nothing"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The writer argues against 'they' and 'thou', and at one point addresses Mani by name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2424,
+     "words": "But which of the natures is greater, O Mani"
+    },
+    {
+     "line": 2442,
+     "words": "How dost thou compel me to believe that there exists a God"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Burkitt says Ephraim died in 373, so his refutations came less than a century after Mani's death. The edition's table puts the deaths in 373 and 273.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2706,
+     "words": "Ephraim died in 373, so that his Refutations appeared"
+    },
+    {
+     "line": 2578,
+     "words": "killed by Bahram (Varanes I)"
+    },
+    {
+     "line": 2579,
+     "words": "S. EPHRAIM died"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Ephraim wrote in Syriac; the held text is an English translation from the Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2706,
+     "words": "that he writes in Syriac. He is only a little later"
+    },
+    {
+     "line": 1308,
+     "words": "Professor Bevan and I have therefore completed the text and the translation"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "The translation was begun by C. W. Mitchell and completed, after his death in 1917, by A. A. Bevan and F. C. Burkitt, and published in 1921.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1308,
+     "words": "Professor Bevan and I have therefore completed the text and the translation"
+    },
+    {
+     "line": 1308,
+     "words": "After Mr. Mitchell's death at the Front (3rd May, 1917)"
+    },
+    {
+     "line": 11,
+     "words": "Other Writings\" (1921)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The text survives in a sixth-century British Museum manuscript whose leaves were washed and written over in 823; Mitchell read the faded writing with the help of a reagent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2590,
+     "words": "are the contents of a sixth-century MS. in the British Museum"
+    },
+    {
+     "line": 1318,
+     "words": "were turned into a Palimpsest in 823 A.D."
+    },
+    {
+     "line": 1320,
+     "words": "apply a reagent to the illegible portions of the palimpsest"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The ending is lost, probably no more than two pages of the Syriac, and there are many gaps within the tract.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2522,
+     "words": "The end of this Discourse is not preserved in the Palimpsest"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Ephraim quotes sayings from the people he answers, including a line he gives as from a hymn by Bardaisan's son.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2498,
+     "words": "For he says thus in his Hymn"
+    },
+    {
+     "line": 2452,
+     "words": "and 'a pair of Initiates refine,' they say"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Burkitt says the Manichaeism described here is essentially what the Acta Archelai and Titus of Bostra describe, valuable for being early and in Syriac.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2706,
+     "words": "is essentially the same religion that is described and controverted in the Acta Archelai"
+    },
+    {
+     "line": 2706,
+     "words": "that he writes in Syriac. He is only a little later"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Burkitt judges Ephraim unsympathetic but not unfair to opponents, while warning that the surviving Catholic writer is both judge and advocate.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2612,
+     "words": "though he is unsympathetic he is not unfair"
+    },
+    {
+     "line": 2608,
+     "words": "is both judge and advocate"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Some Manichaean names in the passage on Hermes and Plato cannot be read. The editors note illegible words and infer that the figure called Splenditenens was named there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2552,
+     "words": "(Splenditenens) was named"
+    },
+    {
+     "line": 2554,
+     "words": "Two words illegible"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Burkitt argued in 1921 that Mani's system drew more on Western, Greek and Christian sources than recent scholars allowed, and counted Mani's title 'Paraclete' in this tract as support.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2755,
+     "words": "That Mani did call himself the 'Paraclete' is confirmed by Ephraim"
+    },
+    {
+     "line": 2761,
+     "words": "is much larger than the scholars of the last sixty years"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the tract, lines 2399-2522, Burkitt's Introductory Essay, lines 2585-2952, and the Vol. II preface, lines 1307-1349"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the opening and surviving body of the tract, lines 2399-2522, and Burkitt's Introductory Essay, lines 2585-2952"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who gave the commandment against adultery?",
+   "ref": "Syriac pp. 190-192",
+   "lines": [
+    2404,
+    2406
+   ],
+   "anchor": {
+    "line": 2404,
+    "words": "why did he say 'Thou shalt not commit adultery,'"
+   },
+   "speaker": "Ephraim, questioning Mani",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Ephraim presses the Manichaean account of the Archon: if it is from the evil side, why did it forbid adultery, and who could be undoing its commands?",
+   "limit": "A chain of debating questions against a ruler-figure in Mani's system, not a full account of that system."
+  },
+  {
+   "id": "p2",
+   "label": "Evil, free will and faith in one God",
+   "ref": "Syriac pp. 199-202",
+   "lines": [
+    2438,
+    2442
+   ],
+   "anchor": {
+    "line": 2440,
+    "words": "The diseases of the Body, are they from mixtures?"
+   },
+   "speaker": "Ephraim, answering an opponent's objection",
+   "questions": [
+    "C2.S7",
+    "C11.S7"
+   ],
+   "establishes": "Challenged on why evil is among God's works, Ephraim says evils can serve cures, as in medicine, refuses to blame the Giver of free will, and sets creation from nothing against uncreated Entities.",
+   "limit": "One side of an argument. The translation is compressed and hard to follow in places."
+  },
+  {
+   "id": "p3",
+   "label": "Can a few Initiates refine all the Light?",
+   "ref": "Syriac pp. 204-207",
+   "lines": [
+    2450,
+    2454
+   ],
+   "anchor": {
+    "line": 2450,
+    "words": "set out with Five to do that for which Five Hundred"
+   },
+   "speaker": "Ephraim, quoting Manichaean sayings",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Ephraim ridicules the claim that a few scattered Initiates can refine the Light mixed through rivers, crops, fish, birds and the whole world.",
+   "limit": "Mockery of an opponent's teaching; it shows how Ephraim argued, and only indirectly what Manichaeans did."
+  },
+  {
+   "id": "p4",
+   "label": "Hermes, Plato, Jesus and Mani",
+   "ref": "Syriac pp. 208-211",
+   "lines": [
+    2462,
+    2466
+   ],
+   "anchor": {
+    "line": 2462,
+    "words": "that 'they are Heralds of that Good One to the world,'"
+   },
+   "speaker": "Ephraim, reporting the Manichaean claim",
+   "questions": [
+    "C11.S7",
+    "C11.S3"
+   ],
+   "establishes": "Ephraim reports a claim that Hermes, Plato and Jesus proclaimed Mani's teaching. He answers that their disciples teach nothing of the kind. Jesus raised the dead; Hermes and Plato disbelieved bodily resurrection.",
+   "limit": "Ephraim's report of Manichaean claims, with gaps and uncertain names."
+  },
+  {
+   "id": "p5",
+   "label": "Bardaisan on the names of the months and the elements",
+   "ref": "Syriac pp. 221-224",
+   "lines": [
+    2494,
+    2500
+   ],
+   "anchor": {
+    "line": 2498,
+    "words": "For he says thus in his Hymn"
+   },
+   "speaker": "Ephraim, quoting Bardaisan and his son's hymn",
+   "questions": [],
+   "establishes": "Ephraim quotes Bardaisan's explanations of month names, a line from his son's hymn about the Mother of Life, and Bardaisan's colours for the elements.",
+   "limit": "Short quotations chosen by an opponent to show inconsistency."
+  }
+ ]
+}

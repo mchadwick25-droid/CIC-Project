@@ -10,7 +10,7 @@
   20025,
   22296
  ],
- "in_brief": "A case against heretics arguing from Scripture. It holds that Christ gave one faith to the apostles, who passed it to their churches, so later teachings are false and their teachers have no right to the Scriptures. It is a partisan work, harsh about opponents.",
+ "in_brief": "A case against letting heretics argue from Scripture. It holds that Christ gave one faith to the apostles, who passed it to their churches, so later teachings are false and their teachers have no right to the Scriptures. It is a partisan work, harsh about opponents.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "One view in this volume, the American editor's, is that it was written before Tertullian turned Montanist. Neander's and Kaye's chronologies also place it among his earlier writings.",
+   "statement": "The American editor holds that it was written in orthodoxy, before Tertullian turned Montanist. Neander's table also lists it as pre-Montanist, and Kaye's as probably so.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -41,8 +41,16 @@
      "words": "the Prescription comes logically first, because, written in"
     },
     {
+     "line": 1059,
+     "words": "I. Pre-Montanist."
+    },
+    {
      "line": 1072,
      "words": "14. De Præscr. Hæreticorum."
+    },
+    {
+     "line": 1095,
+     "words": "I. Pre-Montanist (probably)."
     },
     {
      "line": 1105,
@@ -123,6 +131,10 @@
     {
      "line": 20759,
      "words": "doubt.  Accordingly, we oppose to them this step above all others"
+    },
+    {
+     "line": 22137,
+     "words": "In adopting this expression from the Roman Law"
     }
    ]
   },
@@ -146,17 +158,22 @@
   {
    "id": "c8",
    "field": "place",
-   "statement": "The writer counts himself with the churches of Africa, speaking of Rome's fellowship with \"our\" churches there.",
+   "statement": "Praising Rome, the writer names its fellowship with churches in Africa, and seems to count himself among them. The \"our\" before \"churches\" is the translator's; the held Latin has only \"African churches\".",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 21684,
-     "words": "what she has learned, what taught, what fellowship has had with even"
+     "line": 21676,
+     "words": "from which there comes even into our own hands"
     },
     {
      "line": 21685,
      "words": "(our) churches in Africa"
+    },
+    {
+     "line": 2209,
+     "words": "Africanis  quoque  ecclesiis",
+     "file": "tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt"
     }
    ]
   },
@@ -172,8 +189,8 @@
      "words": "Where was Marcion"
     },
     {
-     "line": 21390,
-     "words": "notorious and more public"
+     "line": 21391,
+     "words": "however, a certain man"
     },
     {
      "line": 22117,
@@ -207,7 +224,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "The American editor says he removed the translator's brackets and that the translator's chapter headings were sometimes condensed, so headings in this volume are not Tertullian's words.",
+   "statement": "The American editor replaced many of the translator's brackets with italics or parentheses around added words, and condensed some of the translator's chapter headings.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -271,6 +288,27 @@
      "words": "Christian rule and faith shall be, there will likewise be the true"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The volume explains the title in two ways. A note calls \"prescription\" a legal demurrer or formal objection; the American editor prefers \"the Rule of Faith asserted against Heresies\".",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 20037,
+     "words": "or formal objection. The genitive"
+    },
+    {
+     "line": 22145,
+     "words": "the Prescriptive Rule against Heresies"
+    },
+    {
+     "line": 22146,
+     "words": "the Rule of Faith asserted against"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -312,7 +350,7 @@
     "C11.S3"
    ],
    "establishes": "Philosophy, he argues, breeds heresy: he traces teachers to Plato, the Stoics and others, and wants no Stoic or Platonic Christianity.",
-   "limit": "An attack on philosophy as used by his opponents. One writer's sharp rhetoric against philosophy as he saw it used; it is not a study of the schools he names."
+   "limit": "One writer's sharp rhetoric against philosophy as he saw his opponents use it. It is not a study of the schools he names."
   },
   {
    "id": "p3",

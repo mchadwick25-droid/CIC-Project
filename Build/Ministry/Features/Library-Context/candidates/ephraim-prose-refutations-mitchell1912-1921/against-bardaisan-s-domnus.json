@@ -1,0 +1,395 @@
+{
+ "schema_version": 1,
+ "work_key": "ephraim-prose-refutations-mitchell1912-1921/against-bardaisan-s-domnus",
+ "file": "ephraim_prose-refutations_mitchell1912-1921.txt",
+ "title": "Ephraim against Bardaisan's 'Of Domnus'",
+ "row_ids": [
+  "ephraim_prose-refutations_mitchell1912-1921--against-bardaisan-s-domnus",
+  "ephraim_prose-refutations_mitchell1912-1921--against-bardaisan-s-domnus-2"
+ ],
+ "work_lines": [
+  1350,
+  1493
+ ],
+ "in_brief": "A prose argument by Ephraim against a lost work of Bardaisan, on bodies, space, names and sight. It quotes the opponent only in pieces and gives Ephraim's side. The surviving text comes from a washed and overwritten manuscript and has many gaps.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading calls this a discourse by the blessed saint Ephraim; Burkitt, completing the edition in 1921, holds all seven pieces of this part to be Ephraim's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1352,
+     "words": "A DISCOURSE MADE BY THE BLESSED SAINT [P. 1] EPHRAIM"
+    },
+    {
+     "line": 2592,
+     "words": "though |cxii they are all by S. Ephraim"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "Burkitt calls it a polemic against 'Of Domnus'. It is a prose argument taking up points about bodies, space, names and sight.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1352,
+     "words": "AGAINST THE DISCOURSE WHICH IS CALLED \"OF DOMNUS,\""
+    },
+    {
+     "line": 2592,
+     "words": "The first of these is directed against certain opinions of Bardaisan about Space and Perception"
+    },
+    {
+     "line": 2594,
+     "words": "Following Ephraim's polemic against Bardaisan's Domnus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "The heading says Bardaisan composed 'Of Domnus' against the Platonists. Burkitt calls Bardaisan's work lost and says what its title signified is not certain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1352,
+     "words": "WHICH WAS COMPOSED BY BARDAISAN AGAINST THE PLATONISTS"
+    },
+    {
+     "line": 2592,
+     "words": "It is not even certain what the title 'Of Domnus' for the lost work of Bardaisan really signified"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Ephraim says Bardaisan calumniated Plato by giving him other people's questions. A damaged, partly restored passage says he cannot keep from arguing against these errors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1384,
+     "words": "yet it cannot refrain from argument about them"
+    },
+    {
+     "line": 1374,
+     "words": "in (his) simplicity he hastened to calumniate Plato"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Ephraim says the questions about bodies and incorporeals are Stoic ones, which Albinus set out in his book 'Concerning the Incorporeal', as philosophers do before refuting their opponents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1372,
+     "words": "they are the inquiries of the Stoics which Albinus"
+    },
+    {
+     "line": 1372,
+     "words": "set forth first the inquiries of their own party"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Burkitt doubts that Ephraim knew Greek. He treats this tract as the exception within Ephraim's genuine works, but thinks its report of Greek writers may still rest on hearsay.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2672,
+     "words": "did S, Ephraim himself know Greek?"
+    },
+    {
+     "line": 2672,
+     "words": "apart from the Domnus treatise"
+    },
+    {
+     "line": 2672,
+     "words": "as based on hearsay"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is one side of a quarrel. Burkitt says Ephraim takes single debating points rather than the whole system, but does not seem to misquote his opponents.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2606,
+     "words": "single debating points are taken"
+    },
+    {
+     "line": 2612,
+     "words": "He does not seem actually to misrepresent the theories of his opponents"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The writer speaks to one hearer or reader, whom he calls 'my beloved' at the start and later 'O hearer'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1354,
+     "words": "KNOW, O my beloved"
+    },
+    {
+     "line": 1392,
+     "words": "note carefully with thy mind, 0 hearer"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The edition's table puts Ephraim's death in 373, so the piece, if his, is no later. Burkitt counts about a century and a half between 'Of Domnus' and Ephraim's refutations.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2579,
+     "words": "S. EPHRAIM died"
+    },
+    {
+     "line": 2672,
+     "words": "in the century and a half which elapsed between the publication of Domnus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Ephraim wrote in Syriac. The held text is an English translation of the Syriac; Greek philosophical terms appear within it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2706,
+     "words": "that he writes in Syriac. He is only a little later"
+    },
+    {
+     "line": 1372,
+     "words": "that is to say, corporeal and incorporeal things"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The translation was begun by C. W. Mitchell and, after his death in 1917, completed and published in 1921 by A. A. Bevan and F. C. Burkitt.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1308,
+     "words": "Professor Bevan and I have therefore completed the text and the translation"
+    },
+    {
+     "line": 1308,
+     "words": "After Mr. Mitchell's death at the Front (3rd May, 1917)"
+    },
+    {
+     "line": 11,
+     "words": "Other Writings\" (1921)"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The text survives in a sixth-century British Museum manuscript whose leaves were washed and written over in 823; Mitchell read the faded writing with the help of a reagent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2590,
+     "words": "are the contents of a sixth-century MS. in the British Museum"
+    },
+    {
+     "line": 1318,
+     "words": "were turned into a Palimpsest in 823 A.D."
+    },
+    {
+     "line": 1320,
+     "words": "apply a reagent to the illegible portions of the palimpsest"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text has many gaps, marked by dots and asterisks, and the translation supplies words in brackets. Read short phrases with care.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1497,
+     "words": "Short lacunae are indicated in the translation by dots"
+    },
+    {
+     "line": 1368,
+     "words": "we (?) blame the speaker"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The manuscript heads this whole second part 'Of Domnus'. Burkitt says that is a scribe's fancy: the six pieces after this one have nothing to do with 'Domnus'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2592,
+     "words": "the title is merely a scribe's fancy"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Burkitt calls Ephraim's refutations wholly critical and destructive, but makes a partial exception for this one, where Ephraim to some extent gives his own philosophy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2612,
+     "words": "except to a certain extent in the treatise against Bardaisan's Domnus"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Burkitt suggests why Space matters here: he thinks Space itself was the seventh of the uncreated Entities that Ephraim says Bardaisan taught. This is his own guess.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2656,
+     "words": "it appears to me that the Seventh Entity is Space itself"
+    },
+    {
+     "line": 2658,
+     "words": "If Space be the Seventh Entity of Bardaisan"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the discourse, lines 1350-1493, Burkitt's Introductory Essay, lines 2585-2952, and the Vol. II preface, lines 1307-1349"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Right measure, and admitting what one does not know",
+   "ref": "Syriac pp. 1-6",
+   "lines": [
+    1354,
+    1370
+   ],
+   "anchor": {
+    "line": 1354,
+    "words": "it is right for us to know the (just) Measure"
+   },
+   "speaker": "Ephraim",
+   "questions": [],
+   "establishes": "Ephraim praises right measure and says great sages confess when they do not know, while arrogant people claim knowledge they cannot have.",
+   "limit": "A preface to a controversy, aimed at his opponent. The text breaks off several times within it."
+  },
+  {
+   "id": "p2",
+   "label": "Plato, the Stoics and things without bodies",
+   "ref": "Syriac pp. 6-8",
+   "lines": [
+    1372,
+    1376
+   ],
+   "anchor": {
+    "line": 1372,
+    "words": "the Platonists say that there are sw&mata"
+   },
+   "speaker": "Ephraim, quoting a sentence from Bardaisan's book",
+   "questions": [
+    "C11.S3",
+    "C11.S7"
+   ],
+   "establishes": "Ephraim quotes 'Of Domnus' on corporeal and incorporeal things and argues Bardaisan confused Stoic teaching with Plato's.",
+   "limit": "Ephraim's account of an opponent's lost book and of Greek schools. Burkitt thinks such Greek learning may be second-hand."
+  },
+  {
+   "id": "p3",
+   "label": "Whether Space is a body",
+   "ref": "Syriac pp. 9-18",
+   "lines": [
+    1390,
+    1410
+   ],
+   "anchor": {
+    "line": 1392,
+    "words": "the Space in which all bodies exist has no body or substance"
+   },
+   "speaker": "Ephraim",
+   "questions": [],
+   "establishes": "Ephraim argues that Space has a name and a meaning but no body or measurements, against the Bardaisanite saying that Space has been measured.",
+   "limit": "Philosophical argument from one side, with gaps. It is about Space; God is mentioned only in passing, in a damaged sentence."
+  },
+  {
+   "id": "p4",
+   "label": "Names, meanings and what the senses reach",
+   "ref": "Syriac pp. 26-31",
+   "lines": [
+    1434,
+    1450
+   ],
+   "anchor": {
+    "line": 1440,
+    "words": "it is here that Bardaisan erred and went astray"
+   },
+   "speaker": "Ephraim",
+   "questions": [],
+   "establishes": "Ephraim says meanings are perceived by the mind, not carried as bodies, and faults Bardaisan for saying notions are audible.",
+   "limit": "A technical argument about language and perception, damaged in places."
+  },
+  {
+   "id": "p5",
+   "label": "Sight, human contrivances and a mocked grammatical argument",
+   "ref": "Syriac pp. 43-49",
+   "lines": [
+    1483,
+    1491
+   ],
+   "anchor": {
+    "line": 1491,
+    "words": "Bardaisan juggled 12 even by names"
+   },
+   "speaker": "Ephraim, quoting short sayings of Bardaisan",
+   "questions": [
+    "C11.S7"
+   ],
+   "establishes": "Ephraim says contrivance helps the senses and makes Nature follow the will, and ridicules Bardaisan for building a theory of sight on whether Aramaic nouns are masculine or feminine.",
+   "limit": "A polemicist's selection of an opponent's words. Much of the preceding page is lost."
+  }
+ ]
+}

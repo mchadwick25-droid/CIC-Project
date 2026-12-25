@@ -1,0 +1,389 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf111-chrysostom-homilies-acts-romans/homilies-on-the-epistle-to-the-romans",
+ "file": "npnf111_chrysostom-homilies-acts-romans.xml",
+ "title": "Chrysostom's Homilies on the Epistle to the Romans",
+ "row_ids": [
+  "npnf111_chrysostom-homilies-acts-romans--homilies-on-the-epistle-to-the-romans"
+ ],
+ "work_lines": [
+  37698,
+  58935
+ ],
+ "in_brief": "Sermons by John Chrysostom working through Paul's letter to the Romans. The Oxford preface argues they were preached at Antioch, before he became bishop. He speaks from a warm attachment to Paul, to hearers who mostly have families to care for. Some footnotes correct him.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition's title gives the homilies to St. John Chrysostom, Archbishop of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37700,
+     "words": "the homilies of st. john chrysostom"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The Oxford preface argues they were preached before he became bishop of Constantinople. In Homily 8 he says that he and his hearers are under the same shepherd, which it takes to mean one bishop.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37762,
+     "words": "But Tillemont has detected even surer indications"
+    },
+    {
+     "line": 37763,
+     "words": "In his exortation to"
+    },
+    {
+     "line": 43241,
+     "words": "we be under the same shepherd"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The preface also argues for Antioch: he seems to address people with ready access to where Paul taught and was bound, which does not fit Constantinople.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37769,
+     "words": "Besides, he seems to address persons"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The preface records an objection that he calls himself pastor in Homily 29, and admits the reference to Paul's binding might mean another place.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37765,
+     "words": "It has been objected that he speaks of himself as Pastor"
+    },
+    {
+     "line": 37772,
+     "words": "binding of St. Paul there mentioned"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preacher says most of those gathered have children, wives and households to care for.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37907,
+     "words": "since the greater"
+    },
+    {
+     "line": 37909,
+     "words": "themselves the bringing up of children"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He says he grieves that not all know Paul as they should, and traces many evils, heresy included, to ignorance of Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37890,
+     "words": "people do not know this man"
+    },
+    {
+     "line": 37915,
+     "words": "For from this it is that our countless evils have"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "An opening Argument and thirty-two numbered sermons expound Romans in order. The Oxford preface calls the work one of Chrysostom's closest and most argumentative commentaries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37724,
+     "words": "Commentary on the Epistle to the Romans is one of the"
+    },
+    {
+     "line": 37880,
+     "words": "The Argument"
+    },
+    {
+     "line": 58473,
+     "words": "Homily XXXII"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The preacher describes a continual attachment to Paul and warm affection for him as the source of what he knows of him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37896,
+     "words": "even I am acquainted with as much as I do know"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The sermons are translated from a Greek original; the editors' notes quote the Greek where the sense is in question.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37831,
+     "words": "The present Translation is from"
+    },
+    {
+     "line": 42543,
+     "words": "Chrysostom understands"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "J. B. Morris translated from Savile's text; W. H. Simcox revised it by Field's Greek text; George B. Stevens revised and annotated the American volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37831,
+     "words": "The present Translation is from"
+    },
+    {
+     "line": 37851,
+     "words": "The Benedictine text having been"
+    },
+    {
+     "line": 37712,
+     "words": "GEORGE B. STEVENS"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The preface says Chrysostom was cited against original sin and that Augustine answered with other passages of his, one from Homily 10. The preface concludes he held no Pelagian doctrine on this point.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 37785,
+     "words": "St. Augustin, adv."
+    },
+    {
+     "line": 37797,
+     "words": "sufficient to make it"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Stevens says he added critical notes that sometimes correct the preacher. Notes signed G.B.S. are his and are not Chrysostom's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 414,
+     "words": "they are added by way of correction to what is stated in the text"
+    },
+    {
+     "line": 427,
+     "words": "These notes are distinguished"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Stevens says the Greek text of these homilies is in good enough state that the author's meaning is rarely in doubt. He says the opposite of parts of the Acts homilies in the same volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 452,
+     "words": "In the Homilies on Romans the state of the text"
+    },
+    {
+     "line": 403,
+     "words": "The imperfect state of the"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The opening homily dates Paul's letters by the preacher's own reasoning and counts Hebrews among them. Stevens's footnote says modern scholarship parts from him on Hebrews.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37963,
+     "words": "Hebrews from thence likewise"
+    },
+    {
+     "line": 37988,
+     "words": "Except in assigning the Epistle to the Hebrews to"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Faith greater than works: Abraham",
+   "ref": "Homily VIII, on Rom. 4",
+   "lines": [
+    42472,
+    42718
+   ],
+   "anchor": {
+    "line": 42509,
+    "words": "Jews kept turning over and over the fact"
+   },
+   "speaker": "The preacher, expounding Paul; Jewish claims are voiced to be answered",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He argues that Abraham was justified by faith, that this glorifies God more than works do, and that the believer too contributes something.",
+   "limit": "One homily on Romans 4; it speaks of works in an argument about Paul's opponents. Stevens's note on modern justification debate is the editor's."
+  },
+  {
+   "id": "p2",
+   "label": "Adam's sin, death, and what 'made sinners' means",
+   "ref": "Homily X, on Rom. 5",
+   "lines": [
+    43950,
+    44235
+   ],
+   "anchor": {
+    "line": 44203,
+    "words": "To me it seems to mean liable"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "He reads 'many were made sinners' as made liable to punishment and death through Adam, and holds that another's disobedience could not by itself make one a sinner.",
+   "limit": "Stevens's footnotes stand among these lines. The Oxford preface cites other writings, and this homily on Rom. 5:14, to show he was no Pelagian; do not treat these lines as his whole view."
+  },
+  {
+   "id": "p3",
+   "label": "The potter and the clay: God's choice and free will",
+   "ref": "Homily XVI, on Rom. 9",
+   "lines": [
+    49931,
+    50125
+   ],
+   "anchor": {
+    "line": 50093,
+    "words": "does not deprive us of free-will, but shows"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "He holds that the potter image asks for obedience, not loss of free will; vessels of wrath and mercy are so by their own choice, with grace needed.",
+   "limit": "Chrysostom's interpretation of a disputed chapter. It states his position, not that of every early Christian teacher."
+  },
+  {
+   "id": "p4",
+   "label": "Same-sex relations in Romans 1",
+   "ref": "Homily IV, on Rom. 1:26-27",
+   "lines": [
+    39737,
+    39970
+   ],
+   "anchor": {
+    "line": 39745,
+    "words": "All these affections then were vile, but chiefly the mad lust after"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C8.S6"
+   ],
+   "establishes": "He condemns relations between men and between women as contrary to nature, born of luxury and not knowing God. He says such a man deserves to be driven out and stoned, and points to Sodom.",
+   "limit": "One preacher's polemic on one passage, in severe and degrading language. It shows what he preached, not how any particular person was treated. The footnotes on Greek customs are the editors'."
+  },
+  {
+   "id": "p5",
+   "label": "Women who laboured for the gospel; Junia among apostles",
+   "ref": "Homily XXXI, on Rom. 16",
+   "lines": [
+    57938,
+    58073
+   ],
+   "anchor": {
+    "line": 58040,
+    "words": "great encomium this is! But they were of note owing to their works"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "He praises Mary's labour and calls Junia worthy of the name of apostle. He takes Paul's ban to cover public teaching from the clergy's platform, not women's private teaching, as when Priscilla instructed Apollos.",
+   "limit": "His reading of these names. Stevens argues in a note for a man, Junias, and against a woman apostle; that is the editor's view."
+  },
+  {
+   "id": "p6",
+   "label": "Phoebe the deaconess",
+   "ref": "Homily XXX, on Rom. 16:1",
+   "lines": [
+    57566,
+    57614
+   ],
+   "anchor": {
+    "line": 57572,
+    "words": "added her rank, by mentioning her being"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C6.S6",
+    "C8.S2"
+   ],
+   "establishes": "He says Paul dignifies Phoebe by naming her first, calling her sister, and stating her rank as deaconess. She helped many, Paul included, and men and women alike should imitate her.",
+   "limit": "A few lines expounding Paul's words about one woman of Paul's day. They should not be used to describe deaconesses in the preacher's own church."
+  },
+  {
+   "id": "p7",
+   "label": "Opening appeal to know Paul and teach one's household",
+   "ref": "The Argument (opening homily)",
+   "lines": [
+    37884,
+    38129
+   ],
+   "anchor": {
+    "line": 38082,
+    "words": "Let us too then, in imitation of"
+   },
+   "speaker": "The preacher",
+   "questions": [],
+   "establishes": "He says he hears Paul read twice a week, and often three or four times when martyrs are remembered. He urges hearers to put their households, friends and neighbours in order.",
+   "limit": "A preacher's appeal. It dates Paul's letters by his own reasoning, and Stevens's footnotes on that reasoning are not his."
+  }
+ ]
+}

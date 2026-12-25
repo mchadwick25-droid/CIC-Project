@@ -1,0 +1,513 @@
+{
+ "schema_version": 1,
+ "work_key": "amphilochius-iconium-opera-pg39-grc-lat-migne1858/amphilochius-of-iconium-orations-homilies-and-synodical-lett",
+ "file": "amphilochius-iconium_opera-pg39-grc-lat_migne1858.txt",
+ "title": "Amphilochius of Iconium: orations, homilies and Synodical Letter (Greek)",
+ "row_ids": [
+  "amphilochius-iconium_opera-pg39-grc-lat_migne1858--opera-pg-39-greek"
+ ],
+ "work_lines": [
+  2254,
+  9479
+ ],
+ "in_brief": "Greek sermons, a synodical letter and extracts printed under the name of Amphilochius, bishop of Iconium, in Migne's volume 39. Several sermons mark feasts; the letter defends Nicaea and the Holy Spirit. The editor seems to have kept only five of eight orations once printed as his. The Latin column is garbled, so check the Greek against page images before quoting.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume heads this opening block of orations and homilies with the name of Amphilochius, bishop of Iconium.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2254,
+     "words": "ἈΜΦΙΛΟΧΙΟΥ͂ ἘΠΙΣΚΟΠΟΥ͂ ΙΚΟΝΙΟΥ͂"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The block holds festal orations, sermons on Lazarus and on a sinful woman, a synodical letter, a section of sayings and extracts, and a Mid-Pentecost homily.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2255,
+     "words": "ΛΟΓΟΙΚΑῚΙ ΟΜΙΛΙΑΙ"
+    },
+    {
+     "line": 4138,
+     "words": "Εἰς τὸν τετραήμερον' Λάζαρον."
+    },
+    {
+     "line": 6639,
+     "words": "ἘΠΙΣΤΟΛΗ ΣΥΝΟΔΙΚΗ"
+    },
+    {
+     "line": 6980,
+     "words": "ΡΗΣΕΙΣ ΚΑΙ ἘΚΛΟΓΑΙ"
+    },
+    {
+     "line": 8683,
+     "words": "ΕΙΣ ΤῊΝ ΜΕΣΟΠΕΝΤΗΚΌΣΤΗΝ"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Headings and openings tie several sermons to feasts or holy days: the Nativity, the Lord's meeting in the Temple, Holy Saturday and Mid-Pentecost.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2292,
+     "words": "Εἰς τὰ γενέθλια τοῦ μεγάλον"
+    },
+    {
+     "line": 2983,
+     "words": "Εἷς τὴν ὑπαπαντὴν τοῦ Κυρίου"
+    },
+    {
+     "line": 6319,
+     "words": "Εἰς τὴν ἡμέραν τοῦ ἁγίου Σαδδάτου"
+    },
+    {
+     "line": 8683,
+     "words": "ΕΙΣ ΤῊΝ ΜΕΣΟΠΕΝΤΗΚΌΣΤΗΝ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The sermons address hearers directly as brothers or beloved, and refer to Gospel words the hearers have just heard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2723,
+     "words": "Διὸ, ἀδελφοὶ, μαχαρίας χλέσεως"
+    },
+    {
+     "line": 3439,
+     "words": "χονες γὰρ ἀρτίως τοῦ εὐαγγελιστοῦ Λουχᾶ"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The synodical letter answers questions that its recipients sent jointly in writing; it says Satan has lately stirred doubt in some about the Spirit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6662,
+     "words": "διὰ τῶν γραμμάτων ποιήσασθαι τὴν ἐρώτησιν"
+    },
+    {
+     "line": 6828,
+     "words": "πρόσφατον ὁ Σατανᾶς διασαλεύειν τὰς"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The letter addresses \"your holy Church\", praises the zeal of good shepherds there, and speaks of the struggles its readers bore for orthodoxy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6747,
+     "words": "τὴν ἁγίαν ὑμῶν Ἐκχκχλησίαν"
+    },
+    {
+     "line": 6658,
+     "words": "λιχῆς χαραχτῆρα, χαὶ ποιμένων ἀγαθῶν ζῆλον, καὶ"
+    },
+    {
+     "line": 6903,
+     "words": "Ἐμάθομεν γὰρ ὅσους ἄθλους"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The letter says bodily illness kept bishop Basil from the synod, and that through his treatise on this question he speaks with the writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6689,
+     "words": "Βασίλειον, χαὶ παρόντα δέξασθαι τῇ συνόδῳ"
+    },
+    {
+     "line": 6691,
+     "words": "Ἐπεὶ δὲ ἐχεῖνον ἀῤῥωστία"
+    },
+    {
+     "line": 6749,
+     "words": "περὶ ταύτης (89) ἰδικῶς αὐτῷ"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The editor's Latin notice appears to date the letter to 377, amid doubts linked to Macedonius. The scan is damaged: the year prints as 577.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 382,
+     "words": "δίυτ (πι), 577 οοηβ"
+    },
+    {
+     "line": 384,
+     "words": "Μαοδάοηϊ ἰιοογοϑὶπι"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The letter holds to the faith of Nicaea and teaches belief in the Spirit as in Father and Son, against Sabellius, Anomoeans, Arians and Spirit-fighters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6756,
+     "words": "τὴν ἐχτεθεῖσαν ὑπὸ τῶν Πατέρων"
+    },
+    {
+     "line": 6823,
+     "words": "εἰς Πατέρα καὶ Υἱὸν πιστεύειν"
+    },
+    {
+     "line": 6841,
+     "words": "καὶ τὴν Σαδελλίου νόσον"
+    },
+    {
+     "line": 6844,
+     "words": "τῶν Πνευματομάχων ἐμφραγῆναι"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is Greek with a facing Latin column. The repository header reports the Latin garbled and the Greek carrying OCR errors; check the page image before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "amphilochius-iconium_opera-pg39-grc-lat_migne1858.txt",
+     "line": 6,
+     "words": "the parallel Latin translation column is garbled"
+    },
+    {
+     "file": "amphilochius-iconium_opera-pg39-grc-lat_migne1858.txt",
+     "line": 8,
+     "words": "SCAN QUALITY: second witness only."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Graeca, volume 39, where writings of Amphilochius and Nectarius are added alongside the works of Didymus of Alexandria.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "Series Graeca, Tomus 39"
+    },
+    {
+     "line": 209,
+     "words": "ΔΟΟΣΡΟΝΤ 5. ἈΜΡΗΠΟΘΗΙ ἸΟΟΝΙΕΝΘΙ5"
+    },
+    {
+     "line": 194,
+     "words": "ΔΙΔΥΜΟΥ͂ ΤΟΥ ΑΛΕΞΑΝΔΡΕΩΣ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The extracts are gathered from quotations in other writers and councils; their headings name, for instance, Theodoret and the Second Council of Nicaea.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7046,
+     "words": "Αριά εὐπιάεηι Τἠδοαοτίίαπι"
+    },
+    {
+     "line": 8461,
+     "words": "Ἐκ οοποϊο Νίοδδιο ι1"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "A damaged editorial note appears to take the Mid-Pentecost homily from a Moscow publication of 1776, made from a manuscript.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8698,
+     "words": "1776, ἰη-8., οχ σοάϊοα"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The preaching attacks Jews in hostile terms: Holy Saturday's sermon speaks of their madness, and the Mid-Pentecost homily calls them lawless and likens them to barking dogs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6366,
+     "words": "τὴν τῶν Ἰουδαίων μανίαν"
+    },
+    {
+     "line": 9420,
+     "words": "ἀνόμων Ἰουδαίων αἰτιωμένων τὸν Κύριον"
+    },
+    {
+     "line": 9422,
+     "words": "χράδδατόν σου; χαὶ δίχην χυνῶν"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The Latin notice, taken from Gallandi's library, is badly scanned. It appears to say that Combefis printed eight orations under Amphilochius's name, and that only five were selected here.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 315,
+     "words": "Βἰυιοιίθοα (αἰαπάϊαπα"
+    },
+    {
+     "line": 643,
+     "words": "Εχ οεἴο αὐϊοπὶ ογαιϊοηθυ8 4118 δὺῦ ΑΠῈΡ]}1]06}}}}"
+    },
+    {
+     "line": 644,
+     "words": "αυΐηαυθ ἰδπίυπι"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "An editor's note gives another heading for the letter, \"To Amphilochius, Basil\". The damaged Latin appears to reject Basil as author and call it Amphilochius's synodical letter to bishops of another province.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6696,
+     "words": "(85) ᾿ΑμφιΔοχίου. ΑἸ. ᾿Αμφιλοχίῳ Βασίλειος."
+    },
+    {
+     "line": 6698,
+     "words": "ξειι! ρδίθθὶὶ ; 564 6δὶ δυπούϊΐεα Απῃρἢ!}!06}}}}, 40,"
+    },
+    {
+     "line": 6700,
+     "words": "τοὶ δἰιογίυθ ργουϊηοΐα. φυΐ εἶγοῦ Μδοθάοηϊ! ἢ αΓὸ"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "A date for each sermon: the editor's notice, lines 300-560 (damaged Latin), and the passages read."
+  },
+  {
+   "field": "place",
+   "looked_in": "Where the sermons were preached: sermon openings and endings, lines 2254-9479 in part, and the editor's notice, lines 300-560."
+  },
+  {
+   "field": "uncertainty",
+   "looked_in": "Why five orations were kept and three set aside, and whether each sermon is his: editor's notice, lines 643-653, too damaged to settle it."
+  },
+  {
+   "field": "dependency",
+   "looked_in": "Beyond the letter's use of Nicaea and Basil: sermon passages read between lines 2254 and 9479."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Living so that outsiders glorify God",
+   "ref": "Oration 1 (Nativity), closing exhortation",
+   "lines": [
+    2723,
+    2980
+   ],
+   "anchor": {
+    "line": 2939,
+    "words": "μεμιγμβένους ἐν τοῖς ἔθνεσιν ἀφῆχεν"
+   },
+   "speaker": "The preacher, to his hearers",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "Christians are left among the nations as lights, so that others may turn by seeing them: gentle with the violent, calm over money, sober when invited to pleasures, refusing even to swear.",
+   "limit": "One preacher's exhortation, showing the conduct he asks for, not how his hearers behaved. Latin columns interrupt the Greek."
+  },
+  {
+   "id": "p2",
+   "label": "Virginity and marriage both honoured",
+   "ref": "Oration 2 (meeting in the Temple), opening",
+   "lines": [
+    2983,
+    3057
+   ],
+   "anchor": {
+    "line": 3048,
+    "words": "Ταῦτα δὲ λέγοντες, ἀγαπητοὶ"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "After praising virginity as free and angelic, he praises honourable marriage as its root, and denies setting the two at war; neither stands without piety.",
+   "limit": "He says the Lord does not weigh one against the other. One sermon's teaching, not evidence of how his hearers lived."
+  },
+  {
+   "id": "p3",
+   "label": "A sinful woman decides, then weeps",
+   "ref": "Oration 4, on the sinful woman",
+   "lines": [
+    5178,
+    5455
+   ],
+   "anchor": {
+    "line": 5377,
+    "words": "οὐδὲν γὰρ παρ᾽ ἡμῶν"
+   },
+   "speaker": "The preacher, partly voicing the woman's thoughts in an imagined soliloquy",
+   "questions": [
+    "C1.S8",
+    "C4.S1"
+   ],
+   "establishes": "She reasons that one who receives tax collectors will not refuse her, and that God wants only a change of mind; her tears confess her sins and serve as a bath of repentance.",
+   "limit": "A dramatised Gospel scene, not a description of church penance. The inner speech is the preacher's invention."
+  },
+  {
+   "id": "p4",
+   "label": "The debt cancelled and washed away",
+   "ref": "Oration 4, on the two debtors",
+   "lines": [
+    6000,
+    6075
+   ],
+   "anchor": {
+    "line": 6062,
+    "words": "Θεὸς οὐδὲν παρ᾽ ἡμῶν ζητεῖ"
+   },
+   "speaker": "The preacher, expounding Jesus' parable",
+   "questions": [
+    "C4.S1",
+    "C4.S5"
+   ],
+   "establishes": "God tears up the bond of sin and washes its traces away in baptism's water. He asks only repentance, wants people always to run to it, and forgives the willing who cannot repay.",
+   "limit": "A sermon's exposition of one parable, not a full account of grace, works or repentance after baptism."
+  },
+  {
+   "id": "p5",
+   "label": "Death swallows Christ and gives back",
+   "ref": "Oration 5, Holy Saturday, opening",
+   "lines": [
+    6319,
+    6378
+   ],
+   "anchor": {
+    "line": 6360,
+    "words": "Κατέπιε; χατέπιεν ἀγνοήσας"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C1.S3",
+    "C1.S4",
+    "C11.S1"
+   ],
+   "establishes": "Christ lies among the dead loosing death's bonds; Death swallowed him unawares and gave up many with him; he rises after despoiling Hades.",
+   "limit": "Festal rhetoric. It mocks Jewish and Greek objectors and calls the crucifixion Jewish madness."
+  },
+  {
+   "id": "p6",
+   "label": "Nicaea, the Spirit and baptism",
+   "ref": "Synodical Letter, the answer",
+   "lines": [
+    6753,
+    6921
+   ],
+   "anchor": {
+    "line": 6851,
+    "words": "οὕτως ἡμᾶς βαπτίζειν"
+   },
+   "speaker": "A synod, in a letter printed under Amphilochius's name",
+   "questions": [
+    "C2.S3",
+    "C2.S4",
+    "C2.S5"
+   ],
+   "establishes": "Nicaea stands; it said little, though enough, on the Spirit, since none then asked. Three persons, one nature and godhead. Baptise as taught, believe as baptised, glorify as believed.",
+   "limit": "A synod's position in a live dispute. Its account of why Nicaea said little is the writers' explanation."
+  },
+  {
+   "id": "p7",
+   "label": "Did God suffer? An answer",
+   "ref": "Extracts, from a sermon on 'let this cup pass'",
+   "lines": [
+    7495,
+    7507
+   ],
+   "anchor": {
+    "line": 7499,
+    "words": "θεὸς γάρ εἰμι χαὶ ἄνθρωπος"
+   },
+   "speaker": "The preacher, speaking in Christ's person to a heretic",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Christ is God and man: miracles show the one, sufferings the other; the suffering belongs to the flesh, not to the Word who cannot suffer.",
+   "limit": "A short extract preserved by a later quoter; its wider argument is not here."
+  },
+  {
+   "id": "p8",
+   "label": "My teaching is not mine",
+   "ref": "Mid-Pentecost homily, on John 7",
+   "lines": [
+    8702,
+    8784
+   ],
+   "anchor": {
+    "line": 8774,
+    "words": "ἀπαράλλακτον τῆς οὐσίας"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C1.S2",
+    "C2.S3"
+   ],
+   "establishes": "Jesus' words that his teaching is the Father's show one unvarying being, and one teaching of Father, Son and Spirit.",
+   "limit": "A brief exposition of one saying, inside a homily that also attacks Jews. The scan's opening words are broken up by the Latin column."
+  }
+ ]
+}

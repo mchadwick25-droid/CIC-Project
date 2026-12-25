@@ -1,0 +1,509 @@
+{
+ "schema_version": 1,
+ "work_key": "eunomius-first-apology-whiston1711/the-first-apology-liber-apologeticus",
+ "file": "eunomius_first-apology_whiston1711.txt",
+ "title": "Eunomius's First Apology (his defence of his teaching)",
+ "row_ids": [
+  "eunomius_first-apology_whiston1711--the-first-apology-liber-apologeticus",
+  "eunomius_first-apology_whiston1711--the-first-apology-liber-apologeticus-2"
+ ],
+ "work_lines": [
+  18,
+  110
+ ],
+ "in_brief": "Eunomius defends himself against censure. He sets out a short creed, then argues that God alone is unbegotten and that the Son does not share his substance. This English translation is from 1711. Basil wrote against the work and called its form as a defence a pretence.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The file heads the work as Eunomius's Apologetick, against which Basil the Great wrote his Confutation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "EUNOMIUS's APOLOGETICK;"
+    },
+    {
+     "line": 20,
+     "words": "Against which, BASIL the Great wrote his Confutation."
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 3496,
+     "words": "Somewhere about this period he wrote the work entitled"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The writer calls the work both an apology for himself and his side and a confutation of their adversaries. It states a short creed and then explains it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36,
+     "words": "we write an Apology for our selves, and a Confutation of our Adversaries"
+    },
+    {
+     "line": 36,
+     "words": "by first setting down our Faith, and then explaining its meaning"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The writer says many people have subjected him and his side to ill-grounded censures and indignities in words and actions, and he writes to show the falsehood of these charges.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22,
+     "words": "endur'd ill-grounded Censures and Indignities, both in Words and Actions, from many Persons"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The writer addresses those who hear the work now and those who read it later. Near the end he appeals to his own age and to all who share the same Mysteries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "both you who shall hear what we say at prefent, and you who shall afterward light upon this Apology"
+    },
+    {
+     "line": 106,
+     "words": "all others that are Partakers of the same Mysteries with us"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The NPNF Basil editor puts the writing near Julian's accession, after Eunomius lost the see of Cyzicus; a note there says before 365. Gregory of Nyssa puts it very long after Eunomius's trial.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 3489,
+     "words": "The accession of Julian"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 3496,
+     "words": "Somewhere about this period he wrote the work entitled"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 11719,
+     "words": "365) against which St. Basil"
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 3723,
+     "words": "though written so very long after"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer holds that God is one, unbegotten and beyond compare, and that the Unbegotten is God's very substance, not a mere word or a lack of something.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "he must himself be the Unbegotten Substance"
+    },
+    {
+     "line": 42,
+     "words": "is not a bare Imagination, nor us'd by way of Privation"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He rejects likeness of substance between Father and Son and will not call the Son consubstantial. He speaks of the Son's likeness to the Father in operation, which is will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 86,
+     "words": "lay aside the Notion of Likeness as to Substance"
+    },
+    {
+     "line": 102,
+     "words": "Nor do we acknowledg him consubstantial"
+    },
+    {
+     "line": 94,
+     "words": "not as to Substance, but as to Operation, which is also his Will"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Basil wrote against this work; Philostorgius says Apollinaris did too. A note in the NPNF Gregory volume says Eunomius answered Basil in an Apology for the Apology, not extant, which Gregory of Nyssa then attacked.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 2830,
+     "words": "Eunomius' pamphlet, Apologia Apologiæ,' itself a reply to Basil's"
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 3081,
+     "words": "His Apologia Apologiæ,' which he wrote in answer to Basil's 5"
+    },
+    {
+     "file": "philostorgius_ecclesiastical-history_walford1855.txt",
+     "line": 316,
+     "words": "wrote against the Apology of Eunomius; but that Eunomius replied to him in five books"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Photius, a later and hostile reader, says a little work by Eunomius was admired by his adherents and kept secret until Basil got it and refuted it. An NPNF note identifies it as this Apology.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 11982,
+     "words": "Read a little work by Eunomius"
+    },
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 11984,
+     "words": "efforts were made to keep it secret"
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 3074,
+     "words": "The book of Eunomius which"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work was in Greek: Basil's reply quotes its words in Greek as it answers them, and the NPNF editor of Basil also cites its Greek.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "basil_opera-omnia-pg29-grc-lat_migne1857.txt",
+     "line": 98711,
+     "words": "Αἰτοῦμαι δὲ πρὸ πάντων ὑμᾶς, τούς τε"
+    },
+    {
+     "file": "basil_opera-omnia-pg29-grc-lat_migne1857.txt",
+     "line": 99321,
+     "words": "Ἡ μὲν οὖν ἁπλουστέρα καὶ"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 3511,
+     "words": "καὶ κοινὴ πάντων"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This copy is William Whiston's English translation of 1711, re-edited by Roger Pearse in 2002, who added chapter numbers from Vaggione's edition and omitted Whiston's many references to the Apostolic Constitutions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "translated by William Whiston, 1711; re-edited with Vaggione's chapter numbering by Roger Pearse"
+    },
+    {
+     "line": 112,
+     "words": "I have omitted the copious references to the Apostolic Constitutions"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Chapter XXVIII is a separate creed, headed in Vaggione's words as a Eunomian confession appended to the manuscripts. Whiston calls it Eunomius's own large Creed; an NPNF editor counts twenty-eight chapters in the Apology.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "A Eunomian Confession of Faith appended to the manuscripts of the Apology"
+    },
+    {
+     "line": 158,
+     "words": "This subtitle copied from Vaggione's edition, by whom it was composed"
+    },
+    {
+     "line": 156,
+     "words": "See Eunomius's large Creed, here to be added"
+    },
+    {
+     "file": "npnf208_basil-letters-select-works.xml",
+     "line": 3497,
+     "words": "in twenty-eight chapters, to which Basil"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The English copy has visible errors: chapter IX reads 'Incarnation' where the argument is about being incorruptible, and chapter X prints 'Onbegotten'. Check exact wording before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "destructive of that Perfection of Incarnation"
+    },
+    {
+     "line": 46,
+     "words": "this Character of Onbegotten"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "A note to the heading says that in the manuscript it reads 'The Impious Eunomius'.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "Note, In the MS, 'tis The Impious Eunomius"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Basil calls the defence a pretence, since Eunomius names no accusers, judges or court. Gregory of Nyssa quotes Eunomius answering that he was condemned by default and was compelled to write.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "basil_opera-omnia-pg29-grc-lat_migne1857.txt",
+     "line": 98551,
+     "words": "δὲ αὐτοῦ ἡ περὶ τὴν ἀπολογίαν σχηνὴ"
+    },
+    {
+     "file": "basil_opera-omnia-pg29-grc-lat_migne1857.txt",
+     "line": 98592,
+     "words": "τίνες οἱ δικασταὶ"
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 3522,
+     "words": "that we were condemned by default"
+    },
+    {
+     "file": "npnf205_gregory-nyssa-dogmatic-treatises.txt",
+     "line": 3737,
+     "words": "compelled to do so on behalf of those who went security for me"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He argues that names such as Unbegotten and Begotten signify the substances themselves, so that those who own the different names ought also to own different substances.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "those Characters are significative of the Substances themselves"
+    },
+    {
+     "line": 68,
+     "words": "from that difference of Characters, to have own'd the difference of their Substances"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the whole file eunomius_first-apology_whiston1711.txt; the Basil prolegomena in npnf208, lines 3465-3515; the NPNF Gregory note at npnf205, lines 3070-3090; Basil's opening questions in PG 29, lines 98545-98720; Gregory of Nyssa's reply in npnf205, lines 3485-3760"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The rule of tradition and the short creed",
+   "ref": "chs. IV-VI",
+   "lines": [
+    28,
+    36
+   ],
+   "anchor": {
+    "line": 28,
+    "words": "Sacred Tradition which has obtain'd originally from our forefathers"
+   },
+   "speaker": "Eunomius",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Eunomius takes the forefathers' sacred tradition as a rule, recites a short creed, and says it is not enough to answer the charges against him without fuller explanation.",
+   "limit": "His own statement of method in his own defence. It shows what he claims, not whether the forefathers held his reading."
+  },
+  {
+   "id": "p2",
+   "label": "God as the Unbegotten",
+   "ref": "chs. VII-VIII",
+   "lines": [
+    38,
+    42
+   ],
+   "anchor": {
+    "line": 38,
+    "words": "One God, not made either by himself, or by another"
+   },
+   "speaker": "Eunomius",
+   "questions": [
+    "C2.S1"
+   ],
+   "establishes": "He argues that God was made neither by himself nor by another, that nothing is before him, and that he is the Unbegotten Substance.",
+   "limit": "One writer's philosophical argument, in a 1711 English translation. It is the ground for his view of the Son.",
+   "read_with": "p3"
+  },
+  {
+   "id": "p3",
+   "label": "The Son begotten by the Father's will",
+   "ref": "chs. XI-XV",
+   "lines": [
+    48,
+    58
+   ],
+   "anchor": {
+    "line": 48,
+    "words": "The Father, who sent me, is Greater than I"
+   },
+   "speaker": "Eunomius",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He denies the Son is equal to the Father, citing 'greater than I', and says the Son was begotten when he was not, before all things, by the Father's will.",
+   "limit": "Eunomius's position, which his opponents attacked. Chapter XV also sets the Son above all creatures; read the whole stretch.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "The argument from Scripture",
+   "ref": "chs. XXI-XXII",
+   "lines": [
+    78,
+    86
+   ],
+   "anchor": {
+    "line": 80,
+    "words": "we will demonstrate what we aim at out of the Scriptures themselves"
+   },
+   "speaker": "Eunomius",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He argues from Scripture that the Father alone is the only true God and the cause of the Son, while saying he does not take away the Son's divinity, wisdom or immortality.",
+   "limit": "His own selection and reading of texts. The clause on the Son's divinity must be kept with the subordination it accompanies."
+  },
+  {
+   "id": "p5",
+   "label": "Against the Greeks on God's activity",
+   "ref": "chs. XXII-XXIII",
+   "lines": [
+    86,
+    92
+   ],
+   "anchor": {
+    "line": 88,
+    "words": "as to these Greeks, which never looked on the difference of"
+   },
+   "speaker": "Eunomius",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "He rejects what he calls Greek sophistry that ties God's operation to his substance, and holds that God's will is his truest operation.",
+   "limit": "A polemic using 'Greeks' for a line of thought he opposes. It is one side only, and his own argument is itself closely reasoned."
+  },
+  {
+   "id": "p6",
+   "label": "The Holy Spirit, third in order and nature",
+   "ref": "ch. XXV",
+   "lines": [
+    96,
+    96
+   ],
+   "anchor": {
+    "line": 96,
+    "words": "he is the Third in Dignity and Order"
+   },
+   "speaker": "Eunomius",
+   "questions": [
+    "C2.S4",
+    "C2.S3"
+   ],
+   "establishes": "He holds the Spirit third in dignity, order and nature, made at the Father's command by the Son: a real being, not merely an energy, without creating power but fully able to sanctify and teach.",
+   "limit": "Eunomius's teaching in his own defence. He says he follows holy men, not the opinions of the many, and mocks those who call the Comforter only an energy."
+  },
+  {
+   "id": "p7",
+   "label": "His summary of the faith",
+   "ref": "chs. XXVI-XXVII",
+   "lines": [
+    98,
+    106
+   ],
+   "anchor": {
+    "line": 98,
+    "words": "we will contract the Sum of what has been said into a short compass"
+   },
+   "speaker": "Eunomius",
+   "questions": [
+    "C2.S5",
+    "C2.S3",
+    "C1.S2"
+   ],
+   "establishes": "He sums up: one unbegotten God; the Son made by him and not consubstantial; the Spirit subject to Christ and Christ to God; birth from Mary, death, rising and coming judgement.",
+   "limit": "His own summary, ending in an appeal to readers and a warning of judgement. It speaks for him and those with him."
+  },
+  {
+   "id": "p8",
+   "label": "The appended Eunomian confession",
+   "ref": "ch. XXVIII",
+   "lines": [
+    108,
+    110
+   ],
+   "anchor": {
+    "line": 110,
+    "words": "not communicating any thing of his own Substance to him that was begotten"
+   },
+   "speaker": "An appended Eunomian confession; Whiston ascribes it to Eunomius",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "The confession states that the Father made the Son by will and not from his own substance, and made the Spirit, first of the Son's works, through the Son's power.",
+   "limit": "A text headed as appended to the Apology's manuscripts. Treat it as a Eunomian confession and do not quote it as surely part of the Apology itself."
+  }
+ ]
+}

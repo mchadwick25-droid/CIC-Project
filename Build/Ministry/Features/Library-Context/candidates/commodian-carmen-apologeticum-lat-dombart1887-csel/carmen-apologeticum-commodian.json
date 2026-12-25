@@ -1,0 +1,566 @@
+{
+ "schema_version": 1,
+ "work_key": "commodian-carmen-apologeticum-lat-dombart1887-csel/carmen-apologeticum-commodian",
+ "file": "commodian_carmen-apologeticum-lat_dombart1887-csel-tei.txt",
+ "title": "Commodian's verse exposition of the faith (Carmen apologeticum)",
+ "row_ids": [
+  "commodian_carmen-apologeticum-lat_dombart1887-csel-tei--carmen-apologeticum-commodian"
+ ],
+ "work_lines": [
+  106,
+  3357
+ ],
+ "in_brief": "A long Latin poem by a convert, usually identified as Commodian, teaching about God, Christ and the end of the world, with sharp attacks on Jews. It survives in one damaged manuscript. Its date and homeland are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A long Latin verse exposition of Christian teaching, running from God and Christ to the last things, with satirical digressions. Monceaux calls it a didactic poem in a preaching tone, not a defence.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 38545,
+     "words": "L’autre ouvrage de Commodien est un poème suivi"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 38557,
+     "words": "contenu5 *. Le poème n’est pas une Apologie"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 38561,
+     "words": "un poème didactique, sur le ton de la prédication"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The poem survives in one manuscript, written about the eighth century, with no title or author's name at its start. Its last page is very badly damaged. The usual title comes from modern editing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 977,
+     "words": "Carmen  apologeticum  uno  codice  ms.  continetur"
+    },
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 985,
+     "words": "Extrema  pagina  situ  et  tineis  tam  male  habita"
+    },
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 991,
+     "words": "in  altero  autem  folii  latere  (182v)  nullo  uel"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 38555,
+     "words": "Carmen apologeticum adversus Judaeos et gentes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The manuscript does not name the poet. Harnack judges it very probable, on internal grounds, that he is Commodian, author of the Instructions, a work that does name Commodian in an acrostic.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24476,
+     "words": "jede  Überschrift  fehlt  und  dessen  verlöschte  Subscriptio"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24483,
+     "words": "Instruktionen  verbunden,  daß  die  Identität  der  Verfasser"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24468,
+     "words": "Titel  „Instructiones\"  trägt,  von  Commodian  ist"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The poet says he once strayed in ignorance and was turned by reading the book of the law. He says he is neither a prophet nor an appointed teacher.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "Errabam ignarus spatians, spe captus inani"
+    },
+    {
+     "line": 144,
+     "words": "Adgressusque fui tradito in codice legis"
+    },
+    {
+     "line": 282,
+     "words": "Non sum ego uates nec doctor iussus ut essem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Whether he was a bishop is disputed. The manuscript's faded closing note mentions a holy bishop, without a name. Harnack finds that very precarious evidence; Monceaux thinks the poet a layman.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 13249,
+     "words": "EXPLICIT  TRACTAT VS  SANCTI  EPISC"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24529,
+     "words": "daß  er  Bischof  war,  ist  sehr  prekär"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 38104,
+     "words": "il a toutes les allures d’un laïque"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The date is disputed: Dombart (1887) says mid-third century; Harnack (1904) 260 to about 350, probably soon after Diocletian's persecution; Monceaux (1905) very probably 305 to 313; Brewer (1906) finished in 466.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 150,
+     "words": "media  fere  parte  tertii  post  Christum  saeculi"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24899,
+     "words": "Zeit  260— c.  350  zuzuweisen"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24901,
+     "words": "nach  der  diokletianischen  Verfolgung  entstanden"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 37769,
+     "words": "été composés certainement après 260 et avant 313"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 37770,
+     "words": "blement, entre 305 et 31 3"
+    },
+    {
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt",
+     "line": 197,
+     "words": "Aus  Vers  807 — 812  des  Carmen  Apol."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Where he came from and wrote is unsettled. Monceaux argues for Africa; Brewer has him come from Gaza in Syria and live at Arles; Harnack rejects Gaza and says the province cannot be fixed.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 37960,
+     "words": "Au contraire, tout nous reporte vers l’Afrique"
+    },
+    {
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt",
+     "line": 1,
+     "words": "ein arelatensischer Laiendichter aus der Mitte"
+    },
+    {
+     "file": "brewer_kommodian-von-gaza-deu_1906.txt",
+     "line": 266,
+     "words": "Seine  Herkunft  aus  Gaza  in  Syrien"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24902,
+     "words": "des  Abendlandes  der  Verf.  gehört"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The poet says he sets out what the prophets foretold, teaches the untaught where to place their hope, and calls those still straying to find a safe harbour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 278,
+     "words": "Interdum subicio, qualiter praelegi prophetas"
+    },
+    {
+     "line": 283,
+     "words": "Sed pando praedicta uatum oberrantibus austris"
+    },
+    {
+     "line": 312,
+     "words": "Quaerite iam portum, ubi sunt pericula nulla"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "He addresses people still in error, urges high and low alike to read the scriptures, and also argues at length against the Jews.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "Suadeo nunc ergo altos sic"
+    },
+    {
+     "line": 359,
+     "words": "Rectum iter uobis, qui adhuc erratis inanes"
+    },
+    {
+     "line": 1173,
+     "words": "Illi autem miseri, qui fabulas uanas adornant"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "A convert's polemic, very hostile to Jews, whom it calls killers of prophets and of Christ. Yet it foretells a hidden, blameless Jewish people returning with God. It shows Christian argument, not actual Jewish life.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 685,
+     "words": "Esaiam serrant, lapidant Hieremiam erecti"
+    },
+    {
+     "line": 2135,
+     "words": "Semper homicidae semper manibusque cruentis"
+    },
+    {
+     "line": 3303,
+     "words": "Quem cruce fixerunt; sed denuo"
+    },
+    {
+     "line": 2820,
+     "words": "Sunt autem Iudaei, trans Persida flumine clausi"
+    },
+    {
+     "line": 2871,
+     "words": "Siccato fluuio repetet in terra Iudaea"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The poem says one God is called Father, Son and Spirit, and that the Father came in the Son. Harnack describes the author's view of Christ as sharply modalist.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 393,
+     "words": "Qui pater et filius dicitur et spiritus sanctus"
+    },
+    {
+     "line": 825,
+     "words": "Hic pater in filio uenit, Deus unus ubique"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24636,
+     "words": "(scharfer  Modalismus)"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Dombart holds that the poet followed Cyprian closely, and Monceaux says most of his biblical quotations come from Cyprian's collection of testimonies.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 210,
+     "words": "praecipuus  Cyprianus  fuit"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 38798,
+     "words": "la plupart de ses citations dans le recueil commode"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "His link with Lactantius is disputed. Dombart makes Lactantius the later writer; Harnack thinks the poet probably used Lactantius, and Monceaux likewise takes the poet for the borrower.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 205,
+     "words": "At  Lactantium  aetate  non"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24888,
+     "words": "daß  Commodian  den  Lactantius  benutzt  hat"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 37764,
+     "words": "c’est donc Commodien qui est l’emprunteur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Gennadius reports that Commodian, converted through reading, wrote rough verse against pagans; Harnack thinks this probably covers both poems. Dombart cites a list under Pope Gelasius's name rejecting Commodian's works as apocryphal.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 42428,
+     "words": "in barely tolerable semi-versified language"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24519,
+     "words": "Entscheiden  läßt  sich  nicht"
+    },
+    {
+     "file": "commodian_carmina-lat_dombart-csel15.txt",
+     "line": 162,
+     "words": "Commodiani  opuscula  apocrypha  uocantur"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The poem is in Latin verse, far from classical usage. Harnack holds the popular style deliberate, written for ordinary people.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 106,
+     "words": "Quis poterit unum proprie Deum nosse caelorum"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 24554,
+     "words": "Die  vulgäre  Sprache  ist  gewollt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "This is a machine-corrected transcription of Dombart's 1887 edition. Misread letters and editors' brackets remain, so quotations should be checked against the held scan text of the printed book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "machine-corrected transcription of the CSEL scan"
+    },
+    {
+     "line": 141,
+     "words": "Paene fni factus herbas incantando"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a statement by the poet of where he wrote: the preamble, lines 106-365, and the ending, lines 3025-3357; Dombart's preface, lines 145-160, says little is known"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A convert's opening: error, the law, and advice to the rich",
+   "ref": "lines 1-30",
+   "lines": [
+    106,
+    195
+   ],
+   "anchor": {
+    "line": 144,
+    "words": "Adgressusque fui tradito in codice legis"
+   },
+   "speaker": "The poet, in the first person",
+   "questions": [
+    "C6.S9",
+    "C10.S1"
+   ],
+   "establishes": "He tells of straying, of light from reading the law, and urges all to read. Riches given by God he does not blame, only the one puffed up by them.",
+   "limit": "One convert's account of himself in verse, not a dated record. Some lines are damaged."
+  },
+  {
+   "id": "p2",
+   "label": "One God, called Father, Son and Spirit",
+   "ref": "lines 89-130",
+   "lines": [
+    365,
+    478
+   ],
+   "anchor": {
+    "line": 367,
+    "words": "Est Deus omnipotens, unus, a semetipso creatus"
+   },
+   "speaker": "The poet teaching",
+   "questions": [
+    "C2.S3",
+    "C2.S2"
+   ],
+   "establishes": "One almighty God, hidden even from angels, is called Father, Son and Holy Spirit, and shows himself as he wishes, becoming man for man.",
+   "limit": "One poet's wording, which Harnack calls modalist. It is not evidence of what churches generally taught. Some words are editors' supplements."
+  },
+  {
+   "id": "p3",
+   "label": "The tree of death and the tree of life",
+   "ref": "lines 313-344",
+   "lines": [
+    959,
+    1054
+   ],
+   "anchor": {
+    "line": 997,
+    "words": "Cuius de peccato morimur sic et omnis"
+   },
+   "speaker": "The poet, drawing on Genesis, Moses and Isaiah",
+   "questions": [
+    "C1.S3",
+    "C4.S2"
+   ],
+   "establishes": "Christ suffered to overthrow the ancient robber and raise Adam. All die through Adam's sin; whoever believes tastes the tree of life by the Lord's cross.",
+   "limit": "A poetic explanation of the cross by one writer. It speaks of death coming through Adam's sin; do not press it to settle whether guilt is inherited."
+  },
+  {
+   "id": "p4",
+   "label": "Against Jewish washings and keeping both ways",
+   "ref": "lines 677-704",
+   "lines": [
+    2039,
+    2100
+   ],
+   "anchor": {
+    "line": 2039,
+    "words": "Adhuc infatuant profanos balneis ire"
+   },
+   "speaker": "The poet, about the Jews and those drawn to them",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He says Jews lead outsiders to ritual bathing while these still serve idols, then tells the hearer to choose one of two ways.",
+   "limit": "Hostile polemic. It suggests some people mixed Jewish practice with idol worship, but gives one opponent's picture in general terms."
+  },
+  {
+   "id": "p5",
+   "label": "Classics, law courts and gain against following God",
+   "ref": "lines 579-616",
+   "lines": [
+    1762,
+    1861
+   ],
+   "anchor": {
+    "line": 1767,
+    "words": "Vergilius legitur, Cicero aut Terentius item"
+   },
+   "speaker": "The poet, rebuking worldly learning and ambition",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "Virgil, Cicero and Terence teach nothing about life; lawyers chase fees; and whoever follows God gets an insulting name from such people.",
+   "limit": "A poet's satire, not a record of courts or schools. The poet himself knew classical authors, according to Dombart and Harnack."
+  },
+  {
+   "id": "p6",
+   "label": "Resurrection hope and the coming seventh persecution",
+   "ref": "lines 791-822",
+   "lines": [
+    2369,
+    2466
+   ],
+   "anchor": {
+    "line": 2417,
+    "words": "Sed erit initium septima persecutio nostra"
+   },
+   "speaker": "The poet, foretelling",
+   "questions": [
+    "C3.S8",
+    "C3.S6"
+   ],
+   "establishes": "After six thousand years the dead rise free of pain. Before that comes a seventh persecution; Goths under a king march on Rome and treat Christians as brothers.",
+   "limit": "A forecast in verse, not a report of events. Scholars use these lines to argue for very different dates, so none rests on them securely."
+  },
+  {
+   "id": "p7",
+   "label": "Nero returns, and a second Antichrist from the East",
+   "ref": "lines 823-936",
+   "lines": [
+    2468,
+    2780
+   ],
+   "anchor": {
+    "line": 2596,
+    "words": "Mittunt et edicta per iudices omnes ubique"
+   },
+   "speaker": "The poet, foretelling",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Nero returns; prophets die; edicts require incense and wreaths; his rule lasts three and a half years. An eastern king then destroys Rome. The poet calls Nero Antichrist for Christians, the other for Jews.",
+   "limit": "One poet's expectation, hostile to Jews and to Rome. It may borrow from persecutions already known, and cannot be used as a record of any one of them."
+  },
+  {
+   "id": "p8",
+   "label": "Fire, resurrection and judgement at the end",
+   "ref": "lines 999-1058",
+   "lines": [
+    3025,
+    3357
+   ],
+   "anchor": {
+    "line": 3080,
+    "words": "His tantum proficiet, qui fuerint Christo notati"
+   },
+   "speaker": "The poet, foretelling",
+   "questions": [
+    "C3.S1",
+    "C3.S6"
+   ],
+   "establishes": "Fire falls on the world; only those marked for Christ are helped. The righteous rise to meet him, while unbelievers burn below.",
+   "limit": "One poet's picture of the end. The last page of the single manuscript is badly damaged, and many words here are editors' restorations."
+  }
+ ]
+}

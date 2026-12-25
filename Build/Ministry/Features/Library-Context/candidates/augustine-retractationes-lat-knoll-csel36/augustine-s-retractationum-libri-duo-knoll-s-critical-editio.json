@@ -7,10 +7,10 @@
   "augustine_retractationes-lat_knoll-csel36--augustine-s-retractationum-libri-duo-knoll-s-critical"
  ],
  "work_lines": [
-  1100,
+  1115,
   13793
  ],
- "in_brief": "Late in life Augustine went back through his books in the order he wrote them, explaining and correcting what he had said. Pius Knöll's Latin edition of 1902 prints it with manuscript notes. He says he could not call back copies already in others' hands.",
+ "in_brief": "Late in life Augustine went back through his books, as far as he could in the order he wrote them, explaining and correcting what he had said. Pius Knöll's Latin edition of 1902 prints the text with manuscript notes. Augustine says he could not call back copies already in others' hands.",
  "claims": [
   {
    "id": "c1",
@@ -32,9 +32,9 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Knöll dates the start of the review to 427, when Augustine was about in his seventy-fourth year.",
+   "statement": "Knöll dates the start of the review to 427, when Augustine was in about his seventy-fourth year.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 90,
@@ -92,7 +92,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a critical review by an author of his own books, letters and treatises, marking with a censor's severity what now displeases him.",
+   "statement": "An author's critical review of his own works. The prologue plans to go through books, letters and sermons with a judge's severity, marking what displeases him; the two volumes reach only the books.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -103,6 +103,10 @@
     {
      "line": 1512,
      "words": "tractatibus cum quadam iudiciaria seueritate recenseam"
+    },
+    {
+     "line": 13731,
+     "words": "antequam epistulas et sermones in populum"
     }
    ]
   },
@@ -206,12 +210,12 @@
   {
    "id": "c11",
    "field": "genre",
-   "statement": "He treats works in the order he wrote them, as far as he can, so that a reader may see how he progressed by writing.",
+   "statement": "He means to show, as far as he can, the order in which his works were written, so that a reader may perhaps see how he progressed by writing.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1682,
+     "line": 1684,
      "words": "inueniet enim fortasse, quomodo scribendo profecerim"
     },
     {
@@ -257,7 +261,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "Knöll sorts the manuscripts into two families. He puts first a Corbie book now in St Petersburg, and names a Vercelli book as easily foremost in age in the other.",
+   "statement": "Knöll sorts the manuscripts into two families. In one he ranks a Corbie book, by then in St Petersburg, first in age and quality. In the other a Vercelli book is easily the oldest.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -279,8 +283,8 @@
    "id": "c15",
    "field": "caution",
    "statement": "This copy is an uncorrected machine scan. Manuscript variants run into the pages among Augustine's words, and some words are garbled.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 1510,
@@ -289,6 +293,27 @@
     {
      "line": 8,
      "words": "nothing else altered, no OCR error corrected"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Knöll numbers the chapters straight through both books. In Book II the earlier printed editions start again at 1, so his chapter 44, on baptism, is their Book II, chapter 18.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9028,
+     "words": "XXVII om. BFHNPQ, 1 v"
+    },
+    {
+     "line": 10365,
+     "words": "om. BFPQ, XVIII v"
+    },
+    {
+     "line": 1112,
+     "words": "consensus editionum"
     }
    ]
   }
@@ -320,7 +345,7 @@
   {
    "id": "p2",
    "label": "Free will, grace and the origin of evil",
-   "ref": "Book I, on De libero arbitrio",
+   "ref": "Book I, ch. 8, on De libero arbitrio",
    "lines": [
     3247,
     3885
@@ -336,13 +361,13 @@
     "C4.S2",
     "C4.S3"
    ],
-   "establishes": "Against Pelagian use of his early book, Augustine says grace was not then in question, and that the will is not freed from slavery to sin unless God's grace frees it.",
+   "establishes": "Augustine recalls concluding that evil arose only from free choice. Against Pelagians, he says no one lives rightly unless God's grace frees the will, and calls inborn ignorance and difficulty a just punishment.",
    "limit": "His later defence of an earlier work written against Manichees. It gives his reading of himself, not the Pelagians' case in their own words."
   },
   {
    "id": "p3",
    "label": "The true religion before Christ",
-   "ref": "Book I, on De vera religione",
+   "ref": "Book I, ch. 12, on De vera religione",
    "lines": [
     4549,
     4598
@@ -352,16 +377,14 @@
     "words": "nam res ipsa, quae nunc Christiana"
    },
    "speaker": "Augustine",
-   "questions": [
-    "C4.S6"
-   ],
+   "questions": [],
    "establishes": "Augustine says what is now called the Christian religion existed among the ancients from the start of the human race, and took the name Christian after Christ came.",
    "limit": "A brief correction of one phrase. It does not say who among the ancients was saved, or how."
   },
   {
    "id": "p4",
    "label": "Peter and the rock",
-   "ref": "Book I, on Contra epistulam Donati",
+   "ref": "Book I, ch. 20, on Contra epistulam Donati",
    "lines": [
     6893,
     7085
@@ -374,14 +397,14 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "Augustine reports he once took the rock as Peter, later often as Christ whom Peter confessed, and leaves the reader to choose the more likely.",
+   "establishes": "Augustine reports that here he took the rock as Peter, as Ambrose's verses do. Later he very often took it as Christ, whom Peter confessed. He leaves the reader to choose the likelier.",
    "limit": "One bishop's two readings of Matthew 16. He does not rule between them here.",
    "read_with": "The same chapter also corrects what he had said about Donatus."
   },
   {
    "id": "p5",
    "label": "A song against the Donatists for ordinary people",
-   "ref": "Book I, on the Psalm against the Donatists",
+   "ref": "Book I, ch. 19, on the Psalm against the Donatists",
    "lines": [
     6830,
     6889
@@ -398,7 +421,7 @@
   {
    "id": "p6",
    "label": "How grace prevailed over free choice",
-   "ref": "Book II, on the books to Simplician",
+   "ref": "Book II, ch. 27, on the books to Simplician",
    "lines": [
     9001,
     9069
@@ -412,13 +435,13 @@
     "C4.S1",
     "C4.S3"
    ],
-   "establishes": "Augustine says that in answering on Romans 9 he worked hard for the free choice of the will, but God's grace won.",
+   "establishes": "Answering on Romans 9, Augustine says, he worked hard for the will's free choice, but God's grace won. He cites Paul: 'What do you have that you did not receive?'",
    "limit": "His later summary of his first work as a bishop. The full argument is in the books to Simplician."
   },
   {
    "id": "p7",
    "label": "Changing his mind on forcing schismatics",
-   "ref": "Book II, on Contra partem Donati",
+   "ref": "Book II, ch. 31, on Contra partem Donati",
    "lines": [
     9383,
     9396
@@ -429,8 +452,7 @@
    },
    "speaker": "Augustine",
    "questions": [
-    "C9.S5",
-    "C6.S7"
+    "C9.S5"
    ],
    "establishes": "Augustine says he once disliked forcing schismatics into communion by secular power, because he had not yet seen what impunity dared or what discipline could improve.",
    "limit": "This is the later Augustine explaining why he changed his mind. These lines are not a full case for coercion.",
@@ -439,7 +461,7 @@
   {
    "id": "p8",
    "label": "Church without spot; baptism and the thief",
-   "ref": "Book II, on De baptismo",
+   "ref": "Book II, ch. 44, on De baptismo",
    "lines": [
     10334,
     10449

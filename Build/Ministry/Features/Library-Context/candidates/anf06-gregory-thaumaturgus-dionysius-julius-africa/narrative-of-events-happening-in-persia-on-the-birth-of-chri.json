@@ -10,7 +10,7 @@
   13249,
   13556
  ],
- "in_brief": "A legend in which Persian temple statues announce Christ's birth and the Magi tell of their visit to Mary and the child. The volume prints it under Julius Africanus, but its own editorial matter doubts that he wrote it.",
+ "in_brief": "A legend in which Persian temple statues announce Christ's birth and the Magi tell of their visit to Mary and the child. The volume prints it under Julius Africanus, but a preface it reprints denies that the chronographer wrote it.",
  "claims": [
   {
    "id": "c1",
@@ -74,7 +74,7 @@
   {
    "id": "c4",
    "field": "perspective",
-   "statement": "It speaks from the Persian side: statues and pagan gods admit the coming of a greater power, and the Magi then tell their journey in the first person.",
+   "statement": "It tells the story from the Persian side: statues and pagan gods admit the coming of a greater power, and the Magi then tell their journey in the first person.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -175,7 +175,7 @@
   },
   {
    "id": "c10",
-   "field": "dependency",
+   "field": "relationship",
    "statement": "The story pictures Christ as a single fish taken with the hook of Divinity; a note explains the Greek initials that spell the word for fish.",
    "basis": "editor",
    "confidence": "Documented",
@@ -204,6 +204,48 @@
     {
      "line": 14641,
      "words": "Roberts and Donaldson should be credited with this"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The author the preface proposes depends on the Cesti being another man's work. Harnack in 1904 holds that the doubts about Africanus's authorship of the Cesti are refuted.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13280,
+     "words": "consummate learning and sharpest judgment, while the author of the"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5561,
+     "words": "Ebenso  sind  die  Bedenken  gegen  die"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5563,
+     "words": "eines  Christen  unwürdig  —  widerlegt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Harnack sets aside some writings, which he does not name, credited to Africanus through confusion with \"Aphroditianus\". He does not say whether he means this narrative.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5577,
+     "words": "Aufschriften,  die"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 5579,
+     "words": "gehe  ich  nicht  ein"
     }
    ]
   }
@@ -240,7 +282,7 @@
     "C16.S2"
    ],
    "establishes": "The preface rejects the chronographer's authorship, finds nothing worthy of him in the story, and suggests the author of the Cesti, held to be another Africanus.",
-   "limit": "One writer's sharp judgment, resting on the story's quality; it is not a dating or a manuscript argument."
+   "limit": "One writer's sharp judgment, resting on the story's quality. Harnack in 1904 rejects the premise that the Cesti belong to another man."
   },
   {
    "id": "p2",

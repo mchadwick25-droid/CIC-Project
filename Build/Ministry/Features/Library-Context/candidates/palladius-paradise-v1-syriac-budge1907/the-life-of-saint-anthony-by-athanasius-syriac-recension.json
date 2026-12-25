@@ -231,7 +231,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The file's header calls this Life abridged. By our count, though, its 14,800 or so words cover what the Greek-based English tells in about 10,100 (sections 1 to 38).",
+   "statement": "The file's header calls this Life abridged. By our count, though, its 14,800 or so words cover what the Greek-based English tells in about 10,600 (prologue and sections 1 to 38).",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -245,8 +245,8 @@
     },
     {
      "file": "npnf204_athanasius-select-works-letters.xml",
-     "line": 31214,
-     "words": "Antony you must know"
+     "line": 31151,
+     "words": "in foreign parts by our Father among the Saints"
     },
     {
      "file": "npnf204_athanasius-select-works-letters.xml",
@@ -362,7 +362,7 @@
     "C13.S1"
    ],
    "establishes": "Temptation is pictured as the devil's personal attack through property, family, comfort and lust, resisted by prayer, thought of judgement and the Sign of the Cross.",
-   "limit": "A hagiographic account of one ascetic's struggle. The Enemy's speech is the narrator's presentation. Antony's words tie the devil's black appearance to evil and weakness; that is this text's imagery."
+   "limit": "A hagiographic account of one ascetic's struggle. The Enemy's speech is the narrator's. Antony's words tie the black form to the devil's nature and the boy's form to his weakness; that is this text's imagery."
   },
   {
    "id": "p4",
@@ -415,7 +415,7 @@
     "line": 679,
     "words": "Everything, therefore, is given into our own power to do"
    },
-   "speaker": "Antony, addressing monks",
+   "speaker": "Narrator at the opening of line 675, then Antony addressing monks",
    "questions": [
     "C4.S1",
     "C4.S3"

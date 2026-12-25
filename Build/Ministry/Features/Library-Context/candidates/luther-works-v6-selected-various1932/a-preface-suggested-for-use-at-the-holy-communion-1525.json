@@ -1,0 +1,283 @@
+{
+ "schema_version": 1,
+ "work_key": "luther-works-v6-selected-various1932/a-preface-suggested-for-use-at-the-holy-communion-1525",
+ "file": "luther_works-v6-selected_various1932.txt",
+ "title": "A short address to communicants, sent to Nicolaus Hausmann (1525)",
+ "row_ids": [
+  "luther_works-v6-selected_various1932--preface-for-the-holy-communion"
+ ],
+ "work_lines": [
+  7036,
+  7219
+ ],
+ "in_brief": "Luther sends Hausmann, pastor at Zwickau, a covering letter and, on a separate slip, an address in German to people about to take communion. He offers it for use meanwhile, unless Hausmann wants to arrange a better one. It warns those who doubt, and open sinners not resolved to stop, to stay away.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The covering letter is signed Martin Luther. The edition's translator-editor, Paul Zeller Strodach, says Luther wrote the suggested Preface on a separate sheet sent with it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7162,
+     "words": "Martin Luther"
+    },
+    {
+     "line": 7065,
+     "words": "the letter was another sheet on which Luther had written"
+    },
+    {
+     "line": 7121,
+     "words": "PAUL ZELLER STRODACH"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The letter is dated at Wittenberg on Laetare Sunday, 1525; the edition gives this as March 26.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7160,
+     "words": "Wittenberg, on Laetare Sunday, 1525."
+    },
+    {
+     "line": 7065,
+     "words": "dated Laetare Sunday (March 26), 1525"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The letter goes to Nicolaus Hausmann, pastor at Zwickau. The address on the slip speaks to \"Dearest Friends in Christ\", people coming to the Lord's Supper.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7139,
+     "words": "To Nicolaus Hausmann, Pastor at Zwickau."
+    },
+    {
+     "line": 7173,
+     "words": "Dearest Friends in Christ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Strodach says Hausmann had sent Luther examples of several vernacular Masses in March 1525, seeking criticism and advice, and that this letter is Luther's reply.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7058,
+     "words": "In March, 1525, he sent examples of a number of"
+    },
+    {
+     "line": 7064,
+     "words": "Luther’s reply to Hausmann"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Luther offers the address provisionally: he wants it quite short, and meanwhile Hausmann may use this one if he does not want to arrange a better one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7153,
+     "words": "I desire the Preface to be quite short, and, meanwhile"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a pastoral exhortation in letter and slip form. Strodach calls it a suggestion or model, not a finished form, meant to take the place of the historic liturgical Preface.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7047,
+     "words": "It is not to be"
+    },
+    {
+     "line": 7069,
+     "words": "this is not the historic"
+    },
+    {
+     "line": 7070,
+     "words": "intended to displace the historic Preface"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Strodach criticizes the address as not eucharistic but preparatory, not liturgical but homiletical, and says it does not meet Luther's own principles of liturgical reform.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7096,
+     "words": "It is not cucharistic but preparatory"
+    },
+    {
+     "line": 7103,
+     "words": "But the method considered is neither harmonious"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The slip says the Preface began in Latin and gives a form that may be said in German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7167,
+     "words": "began there in Latin"
+    },
+    {
+     "line": 7171,
+     "words": "said in German as follows"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The English is in Volume VI of the Philadelphia Edition (1932). The introduction is signed by Strodach, and the Contents page credits him with the translation, though that page is badly scanned.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Philadelphia: A. J. Holman Company"
+    },
+    {
+     "line": 88,
+     "words": "Translation (P. Z. Strodach)"
+    },
+    {
+     "line": 7121,
+     "words": "PAUL ZELLER STRODACH"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "In the same letter Luther says the Catechism has been entrusted to its authors and that he still owes a reply against The Free Will, which the edition's note assigns to Erasmus.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7148,
+     "words": "The Catechism, as I said before, has been entrusted"
+    },
+    {
+     "line": 7149,
+     "words": "I still owe a reply against The Free Will"
+    },
+    {
+     "line": 7216,
+     "words": "HOLY COMMUNION * By Erasmua"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The address tells those who doubt, and those who stay in open sins without resolving to stop, not to come; one who fell through weakness and seeks amendment is not refused.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7192,
+     "words": "he should realize that tliis Supper"
+    },
+    {
+     "line": 7198,
+     "words": "But such as remain fast in open sins"
+    },
+    {
+     "line": 7205,
+     "words": "Still if someone has fallen through weakness"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Because faith cannot be seen and is known only to God, the address leaves it to the conscience of the person who comes; it says each must judge himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7194,
+     "words": "Which faith, since we cannot see it and it is known only"
+    },
+    {
+     "line": 7208,
+     "words": "each one must judge"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "language",
+   "looked_in": "the original language of the covering letter: introduction and letter, lines 7041-7162"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The covering letter: returned Masses and singing in German",
+   "ref": "Letter to Hausmann, March 26, 1525",
+   "lines": [
+    7134,
+    7162
+   ],
+   "anchor": {
+    "line": 7143,
+    "words": "it does not please me at all that the Latin notes"
+   },
+   "speaker": "Martin Luther, writing to Nicolaus Hausmann",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Luther agrees the returned Masses may be sung, objects to keeping Latin notes over German text, and offers a short Preface for use meanwhile.",
+   "limit": "One letter of advice to one pastor about particular drafts he had sent; it does not describe how any congregation actually sang."
+  },
+  {
+   "id": "p2",
+   "label": "The address to communicants: faith, open sin and who should stay away",
+   "ref": "The slip accompanying the letter",
+   "lines": [
+    7165,
+    7212
+   ],
+   "anchor": {
+    "line": 7198,
+    "words": "But such as remain fast in open sins"
+   },
+   "speaker": "Luther, in a form of words for the minister to say",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The Supper is a memorial of Christ's death for sins. Doubters and unrepentant open sinners are told to stay away; those who fell through weakness and seek amendment are not refused; each must judge himself.",
+   "limit": "A proposed form, not evidence of practice. It is preparatory exhortation. It calls the Supper both a memorial and a communion of Christ's body and blood, without explaining here how the two fit.",
+   "read_with": "p1"
+  }
+ ]
+}

@@ -1,0 +1,508 @@
+{
+ "schema_version": 1,
+ "work_key": "beza-histoire-ecclesiastique-t1-fra-baum-cunitz188/histoire-ecclesiastique-des-eglises-reformees-au-royaume-de",
+ "file": "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883.txt",
+ "title": "Church History of the Reformed Churches in the Kingdom of France, volume 1",
+ "row_ids": [
+  "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883--histoire-ecclesiastique-des-eglises-reformees-tome-premier",
+  "beza_histoire-ecclesiastique-t1-fra_baum-cunitz1883--histoire-ecclesiastique-des-eglises-reformees-tome-premier-2"
+ ],
+ "work_lines": [
+  108,
+  48420
+ ],
+ "in_brief": "A French history of the Reformed churches, printed in 1580 without an author's name and written openly from their side. This volume, a nineteenth-century reprint, runs from the 1520s to 1562 and includes the Discipline of the 1559 Paris synod. Beza's authorship is disputed, and Reuss finds the first three books made up almost wholly of extracts from older works.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1580 title page reproduced here gives a printer and a city but no author's name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "De l' Imprimerie de lean Remy."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Reuss, in Tome 3 (1889), judges that Beza did not do the compiling himself. Beza directed it closely, through des Gallars, Goulart or others, and probably wrote the preface.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 2002,
+     "words": "Ce ne fut pas, à coup sûr,",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    },
+    {
+     "line": 2005,
+     "words": "selon ses vues, soit par Nicolas des Gallars",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    },
+    {
+     "line": 2011,
+     "words": "il en écrivit probablement la préface",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Reuss reports older disagreement: Soldan in 1855 held that Beza was certainly not the true author; de Polenz then claimed the work for him. Reuss himself finds the arguments on neither side decisive.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1210,
+     "words": "n'en est certainement pas le véritable auteur",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    },
+    {
+     "line": 1266,
+     "words": "Polenz revendiquait énergiquement pour Bèze",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    },
+    {
+     "line": 1854,
+     "words": "semblent décisifs pour établir que Bèze est, ou n'est pas",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Reuss traces the work to the 1563 national synod of Lyon, which asked the churches to collect their memorable events and send the accounts to Geneva.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1887,
+     "words": "les Eglises seront adverties de faire un recueil fidèle",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    },
+    {
+     "line": 1900,
+     "words": "d'en envoyer les relations à nos révérends frères",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The editors note that much of a history attributed to Régnier de la Planche is inserted here unnamed. Reuss calls the first three books almost wholly extracts, chiefly from it and Crespin's martyr history.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 487,
+     "words": "on trouve une si grande partie insérée ici"
+    },
+    {
+     "line": 2429,
+     "words": "d'extraits pris de droite et de gauche",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The title announces events from 1521 to 1563, and the title page is dated 1580.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "accroiflement d'icelles depuis l'an M. D. XX I. iufques"
+    },
+    {
+     "line": 116,
+     "words": "en l'année M. D. LXIII. leur reiglement ou difcipline"
+    },
+    {
+     "line": 132,
+     "words": "A ANVERS. 1580."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The title page names Antwerp and the printer Jean Remy. Reuss says that, despite this, the book is well known to have appeared in Geneva.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "De l' Imprimerie de lean Remy."
+    },
+    {
+     "line": 2012,
+     "words": "vit enfin sortir des presses genevoises cette",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    },
+    {
+     "line": 430,
+     "words": "Malgré l'indication d'Anvers",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The preface says the writer is not neutral but on the side of the Religion, and calls God to witness that nothing has been invented or put forward without good attestation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 467,
+     "words": "comme neutre, ains comme eftant du cofté de la Religion"
+    },
+    {
+     "line": 469,
+     "words": "j'appelle le Dieu de vérité en tefmoin que je n'ay ici rien forgé"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The preface praises Sleidan, Foxe and Crespin but finds this not enough on the rebirth and government of the renewed churches, and hopes to show others the way for France.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 414,
+     "words": "Voyant donc ce deffaut, & defirant de monilrer"
+    },
+    {
+     "line": 415,
+     "words": "le chemin à ceux qui pourront"
+    },
+    {
+     "line": 365,
+     "words": "font dignes de trefgrande & perpétuelle louange"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The writer wants to encourage those whose eyes God has opened to keep to their path, and to wake those whose eyes have so far been closed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 556,
+     "words": "de mettre devant les yeux de ceux aufquels"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "It is a history of the French Reformed churches, told as plain narrative by reigns and books. The preface says political affairs are brought in only as far as necessity required.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 453,
+     "words": "que je n'ay rien entremeflé de l'eftat politique"
+    },
+    {
+     "line": 476,
+     "words": "du ftile d'une fimple & nue narrative"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The work is in sixteenth-century French. In this scanned text the old long s often appears as f, so exact wording should be checked against the page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "la vie des hommes û courte"
+    },
+    {
+     "line": 114,
+     "words": "de France, en laquelle eft defcrite au vray"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The file is a nineteenth-century annotated reprint. Baum began it and Cunitz took it over after Baum's illness; his dedication is dated August 1882. The numbered footnotes are the editors', not the 1580 writer's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "avait commencé à en préparer la publication"
+    },
+    {
+     "line": 105,
+     "words": "Strasbourg, août 1882."
+    },
+    {
+     "line": 93,
+     "words": "J'ai cru devoir alors mettre la main à l'œuvre"
+    },
+    {
+     "line": 481,
+     "words": "grand nombre de documents et de mémoires réunis par l'auteur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The volume does not stop at Book IV. Book V goes back over the months from December 1560 to March 1562, this time province by province, by Parlement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39853,
+     "words": "contetiant les chqfes advenues, Jelon l'ordre des Parlemens"
+    },
+    {
+     "line": 39862,
+     "words": "depuis le cinquiefnie de Décembre"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Reuss finds the materials only lightly revised: some passages were written before October 1562, others after Charles IX died, with awkward joins, wrong cross-references and contradictions of detail.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2182,
+     "words": "des contradictions de détail",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    },
+    {
+     "line": 2195,
+     "words": "ont été rédigées à des",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    },
+    {
+     "line": 2201,
+     "words": "combien superficielle",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    },
+    {
+     "line": 2215,
+     "words": "certainement rédigé avant",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    },
+    {
+     "line": 2235,
+     "words": "on fait mention de la mort de Charles IX",
+     "file": "beza_histoire-ecclesiastique-t3-fra_baum-cunitz-reuss1889.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The History has the first synod meet at Paris on 26 May 1559 and signs its Discipline on 28 May. The editors report 25 May in other records, and call 19 May a copyist's error.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10493,
+     "words": "favoir le vingtfixiefme de May"
+    },
+    {
+     "line": 11546,
+     "words": "Fait à Paris, le 28 de May"
+    },
+    {
+     "line": 10521,
+     "words": "désignent le 25 mai"
+    },
+    {
+     "line": 11307,
+     "words": "Cette date se trouvant en contradiction"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The preface: side taken, sources and aim",
+   "ref": "Preface",
+   "lines": [
+    136,
+    584
+   ],
+   "anchor": {
+    "line": 474,
+    "words": "la fimple vérité de mes mémoires"
+   },
+   "speaker": "The unnamed writer of the preface",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "The writer states a side, says the narrative follows carefully sought and publicly attested memoirs, and explains why the civil war is not passed over.",
+   "limit": "A claim about method by the work itself, not a test of its accuracy. Footnotes on these pages are the nineteenth-century editors'."
+  },
+  {
+   "id": "p2",
+   "label": "The church at Meaux organised, raided and punished",
+   "ref": "Book I, year 1546",
+   "lines": [
+    3924,
+    4087
+   ],
+   "anchor": {
+    "line": 3989,
+    "words": "quatorze furent condamnés"
+   },
+   "speaker": "The History's narrator",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "A congregation at Meaux chose a wool-carder as minister; sixty were seized without resisting, and fourteen were tortured and burned, naming none of their brethren.",
+   "limit": "A Reformed account honouring its martyrs; what was said and endured is that side's testimony. The editors say it is drawn from Crespin's martyr history, so the two are not independent witnesses."
+  },
+  {
+   "id": "p3",
+   "label": "How the church of Paris began, 1555",
+   "ref": "Book II",
+   "lines": [
+    6535,
+    6620
+   ],
+   "anchor": {
+    "line": 6571,
+    "words": "efleu par l'affemblée, après le jeufne & prières"
+   },
+   "speaker": "The History's narrator",
+   "questions": [
+    "C6.S1",
+    "C7.S1"
+   ],
+   "establishes": "A father's plea for baptism without Roman ceremonies led the gathering to choose La Rivière as minister by election after fasting and prayer, with elders and deacons.",
+   "limit": "One congregation's beginning as the Reformed remembered it. The footnote linking the pattern to Calvin's Strasbourg church is the editors'."
+  },
+  {
+   "id": "p4",
+   "label": "How the first national synod came about",
+   "ref": "Book II, year 1559",
+   "lines": [
+    10470,
+    10571
+   ],
+   "anchor": {
+    "line": 10562,
+    "words": "Ce rapport eftant fait à l'Eglife de Paris"
+   },
+   "speaker": "The History's narrator",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Ministers at Poitiers saw a need for a common confession and discipline; the churches were consulted and met at Paris, chosen for secrecy, not for any pre-eminence.",
+   "limit": "The History's account of motives. Long editors' notes interrupt it and run on after it; Calvin's unease about a confession is reported there, from his letters, not by the narrator."
+  },
+  {
+   "id": "p5",
+   "label": "Confession of 1559 on church, sacraments and rulers",
+   "ref": "Book II, Confession of Faith, articles 28-40",
+   "lines": [
+    11095,
+    11284
+   ],
+   "anchor": {
+    "line": 11207,
+    "words": "Nous confelfons que la fainde Cène"
+   },
+   "speaker": "The Confession adopted by the synod, in the first person plural",
+   "questions": [
+    "C7.S2",
+    "C7.S1",
+    "C9.S3",
+    "C6.S4"
+   ],
+   "establishes": "The churches reject Roman assemblies without repeating their baptism, and confess equal pastors, baptism of believers' infants, real spiritual feeding on Christ, and obedience even to unbelieving magistrates, provided God's rule stays whole.",
+   "limit": "The churches' formal teaching as this History prints it; the editors report that printed versions of the Confession differ."
+  },
+  {
+   "id": "p6",
+   "label": "The first Discipline: ministers, elders, deacons, marriage",
+   "ref": "Book II, Discipline of 1559",
+   "lines": [
+    11285,
+    11548
+   ],
+   "anchor": {
+    "line": 11335,
+    "words": "Que les Miniflres feront efleus au Confilloire"
+   },
+   "speaker": "The synod, signed by François de Morel as president",
+   "questions": [
+    "C6.S1",
+    "C8.S4",
+    "C7.S5",
+    "C9.S2"
+   ],
+   "establishes": "Rules of 1559: ministers elected in consistory and presented to the people; elders and deacons not perpetual; public penance, even for denial under persecution; parental consent for young people's marriages; change by general synod.",
+   "limit": "Rules laid down, not evidence of how each church practised them. The text varies between surviving copies, according to the editors."
+  },
+  {
+   "id": "p7",
+   "label": "Beza on Christ's presence at Poissy",
+   "ref": "Book IV, Colloquy of Poissy, 1561",
+   "lines": [
+    28409,
+    28746
+   ],
+   "anchor": {
+    "line": 28517,
+    "words": "autant que le plus haut ciel ejl ejloigné de la terre"
+   },
+   "speaker": "Theodore Beza, speaking for the Reformed ministers, then the narrator",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Beza says Christ's body is as far from the bread as highest heaven from earth, yet believers truly share in it spiritually, by faith. Prelates murmur, and some cry blasphemy; he is allowed to finish.",
+   "limit": "A speech to king and prelates, printed by the speaker's own side. It states the Reformed position in a dispute, not the Roman one."
+  },
+  {
+   "id": "p8",
+   "label": "The massacre at Vassy, 1 March 1562",
+   "ref": "Book IV, end",
+   "lines": [
+    39514,
+    39838
+   ],
+   "anchor": {
+    "line": 39617,
+    "words": "la tuerie commença"
+   },
+   "speaker": "The History's narrator",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "The account says the Duke of Guise's men attacked a Reformed congregation gathered peacefully in a barn for preaching, names dead and wounded, and calls it the first beginning of the civil wars.",
+   "limit": "A Reformed account; its blame and motives are one side's. It calls the congregation unarmed, apart from two strangers with swords. The editors point to a report from Guise himself and another Catholic one."
+  }
+ ]
+}

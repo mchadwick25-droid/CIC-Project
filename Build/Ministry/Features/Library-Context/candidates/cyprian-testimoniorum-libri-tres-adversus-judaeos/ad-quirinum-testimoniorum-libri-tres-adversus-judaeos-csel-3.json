@@ -1,0 +1,505 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-testimoniorum-libri-tres-adversus-judaeos/ad-quirinum-testimoniorum-libri-tres-adversus-judaeos-csel-3",
+ "file": "cyprian_testimoniorum-libri-tres-adversus-judaeos-lat_hartel1868-csel3-tei.txt",
+ "title": "To Quirinus: three books of scripture testimonies (often called 'Against the Jews')",
+ "row_ids": [
+  "cyprian_testimoniorum-libri-tres-adversus-judaeos-lat_hartel1868-csel3-tei--ad-quirinum-testimoniorum-libri-tres-adversus-judaeos-csel-3"
+ ],
+ "work_lines": [
+  108,
+  7516
+ ],
+ "in_brief": "Cyprian's Latin handbook for Quirinus: headed statements backed by Bible quotations. Two books argue that Christians replaced the Jews and that Christ was foretold; a separate third gives rules of Christian conduct. Older scholars date it before the persecution of 250. The third book was questioned but defended. Scholars warn that this edition prints a corrected Bible wording, not always Cyprian's own.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The prefaces greet Quirinus in Cyprian's name. Koch calls the first two books' genuineness undisputed; Monceaux cites an ancient list, later writers and the matching biblical text.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 110,
+     "words": "CVPRIANVS QVIRINO FILIO SALVTEM."
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 14065,
+     "words": "En tout cas, l'authenticité des Testimonia est certaine."
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9558,
+     "words": "Testimonien, ist die Echtheit der beiden"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Cyprian says Quirinus had urgently asked for divine teachings from the scriptures. A second preface says Quirinus asked for headings from scripture on the Christian way of life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "Obtemperandum fuit, fili carissime, desiderio tuo spiritali"
+    },
+    {
+     "line": 3257,
+     "words": "petisti, ut ad instruendum te excerperem de scripturis"
+    },
+    {
+     "line": 3258,
+     "words": "sanctis quaedam capitula ad religiosam sectae nostrae disciplinam"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a handbook of headed propositions, each backed by Bible quotations. Cyprian says he may seem less to have treated the subject than to have supplied material for others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "capitulis et adnexis necessaria quaeque colligerem"
+    },
+    {
+     "line": 147,
+     "words": "tam tractasse quam tractantibus materiam praebuisse uideamur."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The first book sets out to show that the Jews departed from God and lost his favour, and that Christians from all nations took their place. It argues one Christian side.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "quo ostendere enisi sumus, Iudaeos secundum quae fuerant ante"
+    },
+    {
+     "line": 154,
+     "words": "et pridem data et in posterum promissa fuerat, perdidisse, successisse"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The second book treats the mystery of Christ, as one foretold in scripture. The third gathers rules of conduct and discipline for Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "item libellus"
+    },
+    {
+     "line": 157,
+     "words": "alius continet Christi sacramentum, quod idem uenerit, qui secundum"
+    },
+    {
+     "line": 3258,
+     "words": "sanctis quaedam capitula ad religiosam sectae nostrae disciplinam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It is addressed to Quirinus, called a dearest son, and offered to help a reader form the first outlines of faith. Cyprian adds that its brevity helps readers remember.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "Obtemperandum fuit, fili carissime"
+    },
+    {
+     "line": 148,
+     "words": "sed et legentibus breuitas eiusmodi plurimum prodest"
+    },
+    {
+     "line": 159,
+     "words": "quibus intellegi et cognosci posse praedictus est: quae legenti"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "Monceaux thinks Quirinus is very probably the wealthy Quirinus who later sent aid to Christians in the Numidian mines. The martyrs' letters name a Quirinus as sending gifts.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 15789,
+     "words": "Très probablement, on doit l'identifier avec"
+    },
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 40888,
+     "words": "those of our beloved Quirinus, which you sent to be distributed by"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Older scholars date it early: 248 (an Ante-Nicene Fathers editor), 246 to 248 (Bardenhewer), before the persecution of 250 (Monceaux, Koch). Bardenhewer adds that sure signs of date are lacking.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "anf05_hippolytus-cyprian-caius-novatian.xml",
+     "line": 50422,
+     "words": "[Addressed to Quirinus, and dated"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 14201,
+     "words": "et le Quod idola dii non sint paraissent antérieurs à l'année 250."
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 10906,
+     "words": "unserer Untersuchung, daß die Test. vor der decischen"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1677,
+     "words": "angegebene  Datum,  246"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The first preface announces two books only; the third has its own. Monceaux says it was composed afterwards. Schanz's handbook (1922) says it cannot be strictly proved whether Cyprian or another joined them.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 151,
+     "words": "sum uero libellos duos pari qualitate moderatos"
+    },
+    {
+     "line": 3254,
+     "words": "CVPRIANVS QVIRINO FILIO SALVTEM."
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 15956,
+     "words": "partie du plan primitif. Il a été composé après coup"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 33327,
+     "words": "streng erweisen; doch spricht"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The third book's genuineness was questioned, notably by Glaue in 1907. Monceaux, Bardenhewer and Koch defend it. Bardenhewer reports that this book had received some larger insertions.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9595,
+     "words": "unbestritten. Gegen das dritte Buch aber sind Bedenken"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9618,
+     "words": "Spuren dieses Buches, und es ist durch und durch"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 15959,
+     "words": "sans raison l'authenticité de ce dernier livre"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1700,
+     "words": "größeren  Interpolationen,  welche  dieses  dritte  Buch  erfahren  hat"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The title is disputed. Hartel thinks the original was 'To Quirinus'; Benson (1897) thinks 'Testimonies' probably Cyprian's own. Monceaux says 'against the Jews' fits only the first book.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 133,
+     "words": "esse fateatur. inde non inmerito conicias genuinum operis titulum fuisse"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 3123,
+     "words": "was  of  Cyprian's  own  giving"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 15822,
+     "words": "ment impropre; car il ne convient qu'au"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The Schanz handbook reports that, because the collection was used as a Bible concordance, its quotations were revised in transmission to the Bible wording then current.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 33504,
+     "words": "als biblische Konkordanz in der Ueberlieforun"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The main text is a machine-corrected transcription of Hartel's 1868 Vienna edition. Its footnoted variants are not tied to the lines; check quotations against the scanned printed volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "The text is the Leipzig project's machine-corrected transcription of the printed edition"
+    },
+    {
+     "line": 9,
+     "words": "keeps the variant-reading footnotes only as unaligned"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "This text is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Monceaux says Cyprian's later collection for Fortunatus, on exhorting to martyrdom, follows the method begun here, though there the author speaks more in his own voice.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 16226,
+     "words": "à peu près, on le voit, la méthode inaugurée par les Testimonia."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Koch (1926) says Hartel followed a line of copies whose Bible text had been systematically corrected, while Cyprian's own wording stands in the notes. Schanz's handbook likewise prefers manuscript L to A.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 9777,
+     "words": "steht bei Hartel in den Noten. Er selber folgt einer"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 33507,
+     "words": "Rezensenten schon hervorhoben, der Cod L"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "both prefaces (main file lines 108-187 and 3250-3270) and Monceaux's account of the work, lines 15728-16240"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why and how the first two books were made",
+   "ref": "Preface to Books I and II",
+   "lines": [
+    108,
+    168
+   ],
+   "anchor": {
+    "line": 112,
+    "words": "Obtemperandum fuit, fili carissime, desiderio tuo spiritali"
+   },
+   "speaker": "Cyprian, to Quirinus",
+   "questions": [
+    "C5.S2c"
+   ],
+   "establishes": "A digest of scripture made at Quirinus's request, in two books: on the Jews and Christians, and on Christ as foretold. He urges fuller reading of the old and new scriptures.",
+   "limit": "An author's statement of purpose to one recipient. It covers the first two books, not the third."
+  },
+  {
+   "id": "p2",
+   "label": "The one way Jews could be forgiven, as argued here",
+   "ref": "Book I, ch. 24",
+   "lines": [
+    1255,
+    1297
+   ],
+   "anchor": {
+    "line": 1256,
+    "words": "QVOD SOLO HOC IVDAEI ACCIPERE VENIAM POSSINT DELICTORVM SVORVM"
+   },
+   "speaker": "Cyprian's heading, with scripture quoted under it",
+   "questions": [
+    "C11.S1",
+    "C3.S7"
+   ],
+   "establishes": "The heading says Jews can gain pardon only by washing away the blood of the slain Christ in his baptism, entering the church and obeying his commands.",
+   "limit": "One writer's Christian polemic about Jews. It is not evidence of what Jews themselves held, or of actual dealings between the two communities."
+  },
+  {
+   "id": "p3",
+   "label": "Christ as both human and God, a mediator",
+   "ref": "Book II, ch. 10",
+   "lines": [
+    1989,
+    2039
+   ],
+   "anchor": {
+    "line": 1990,
+    "words": "QVOD ET HOMO ET DEVS CHRISTVS EX VTROQVE GENERE CONCRETVS"
+   },
+   "speaker": "Cyprian's heading, with scripture quoted under it",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Christ is stated to be both man and God, formed of both kinds, so that he could mediate between us and the Father; scripture passages follow.",
+   "limit": "A heading with proof texts, not an argued doctrine. It is one writer's selection and arrangement."
+  },
+  {
+   "id": "p4",
+   "label": "Good works and almsgiving",
+   "ref": "Book III, chs. 1-2",
+   "lines": [
+    3672,
+    3956
+   ],
+   "anchor": {
+    "line": 3673,
+    "words": "DE BONO OPERIS ET MIBERICORDIAE."
+   },
+   "speaker": "Scripture quoted under Cyprian's headings",
+   "questions": [
+    "C10.S2",
+    "C4.S7",
+    "C10.S4"
+   ],
+   "establishes": "Passages gathered to commend works of mercy and feeding and clothing the needy, including that alms put out sin; even a small gift with a ready will is accepted.",
+   "limit": "A selection of texts for instruction. It does not show how much was given or how relief was organised."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism, lost grace and sin the church cannot remit",
+   "ref": "Book III, chs. 25-28",
+   "lines": [
+    5182,
+    5281
+   ],
+   "anchor": {
+    "line": 5183,
+    "words": "AD REGNVM DEI, NISI BAPTIZATVS ET RENATVS QVIS FVERIT"
+   },
+   "speaker": "Cyprian's headings, with scripture quoted under them",
+   "questions": [
+    "C4.S5",
+    "C4.S4",
+    "C4.S8"
+   ],
+   "establishes": "Headings say none enters God's kingdom unless baptised; baptism and eucharist are not enough without deeds; grace can be lost; one who sins against God cannot be forgiven in the church.",
+   "limit": "Short headings with proof texts. Koch reports that scholars dispute how strictly ch. 28 is meant: some soften it by Cyprian's later work for Fortunatus, while he takes it at full force."
+  },
+  {
+   "id": "p6",
+   "label": "The choice to believe or not",
+   "ref": "Book III, ch. 52",
+   "lines": [
+    5916,
+    5946
+   ],
+   "anchor": {
+    "line": 5917,
+    "words": "CREDENDI VEL NON CREDENDI LIBERTATEM IN ARBITRIO POSITAM."
+   },
+   "speaker": "Cyprian's heading, with scripture quoted under it",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "The heading states that freedom to believe or not lies in one's own choice, supported from Deuteronomy, Isaiah and Luke.",
+   "limit": "A bare thesis with three short texts, given without argument. It is one writer's heading, not a worked-out teaching on grace or predestination."
+  },
+  {
+   "id": "p7",
+   "label": "Marriage with non-Christians refused",
+   "ref": "Book III, ch. 62",
+   "lines": [
+    6464,
+    6511
+   ],
+   "anchor": {
+    "line": 6465,
+    "words": "MATRIMONIVM CVM GENTILIBVS NON IVNGENDVM."
+   },
+   "speaker": "Cyprian's heading, with scripture quoted under it",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "The heading forbids joining in marriage with gentiles, supported by Old Testament examples and Paul, including that a widow may remarry only in the Lord.",
+   "limit": "A rule as one writer states it. It does not show how often mixed marriages happened."
+  },
+  {
+   "id": "p8",
+   "label": "Believing slaves and their masters",
+   "ref": "Book III, chs. 72-73",
+   "lines": [
+    6722,
+    6741
+   ],
+   "anchor": {
+    "line": 6723,
+    "words": "SERVOS CVM CREDIDERINT PLVS DOMINIS CARNALIBVS SERVIRE DEBERE."
+   },
+   "speaker": "Cyprian's headings, quoting Ephesians",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Slaves who have come to believe should serve earthly masters all the more; masters should be gentler, since both have one Lord in heaven.",
+   "limit": "Two short headings, each with one Pauline quotation. They show teaching, not the lives of enslaved people."
+  }
+ ]
+}

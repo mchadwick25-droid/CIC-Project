@@ -10,7 +10,7 @@
   22169,
   22286
  ],
- "in_brief": "Innocent, bishop of Rome, urges John to patience. To the clergy and people of Constantinople he calls John's expulsion unjust, rejects replacing a living bishop, holds to the canons of Nicaea and says a synod is needed.",
+ "in_brief": "Innocent, bishop of Rome, consoles John and urges patience. To the clergy and people of Constantinople he calls John's expulsion unjust, rejects replacing a living bishop, holds to the canons of Nicaea and says a synod is needed.",
  "claims": [
   {
    "id": "c1",
@@ -185,6 +185,59 @@
      "words": "the deputation never succeeded in getting an audience with the"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "To the clergy and people Innocent says no one may be ordained in a living bishop's place, and that such an ordination does not remove the bishop's rank.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22242,
+     "words": "fathers; or rather that they were prevented by the fact that no one"
+    },
+    {
+     "line": 22244,
+     "words": "For a spurious ordination cannot deprive the"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Innocent says the Catholic Church is bound to obey only the canons of Nicaea, and that a synod is the only means of calming the storm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22248,
+     "words": "were defined at Nicæa, to which alone the Catholic Church is bound"
+    },
+    {
+     "line": 22267,
+     "words": "A synodical decision of them is necessary"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Palladius's Dialogue gives a further letter, to Theophilus. In it Innocent keeps communion with John and tells Theophilus to bring his charge before a synod under Nicaea's canons.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt",
+     "line": 2476,
+     "words": "Brother Theophilus, we recognize both you and"
+    },
+    {
+     "file": "palladius_dialogue-life-of-chrysostom_moore1921.txt",
+     "line": 2485,
+     "words": "from communion with John. If then you are sure"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -222,11 +275,10 @@
    },
    "speaker": "Innocent to the clergy and people of Constantinople",
    "questions": [
-    "C6.S1",
-    "C6.S8"
+    "C6.S1"
    ],
    "establishes": "Innocent says John was put out unheard and without charge, and that ordaining another over a living bishop cannot take away his rank.",
-   "limit": "A Roman bishop's judgement formed from John's supporters' reports; it states a principle and does not show that the East accepted it."
+   "limit": "A Roman bishop's judgement, formed from the clergy's letters and from bishops who had fled to Rome. It states a principle and does not show that the East accepted it."
   },
   {
    "id": "p3",

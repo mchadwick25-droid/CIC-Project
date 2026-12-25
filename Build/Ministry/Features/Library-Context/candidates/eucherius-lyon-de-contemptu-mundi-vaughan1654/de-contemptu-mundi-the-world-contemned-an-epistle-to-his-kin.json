@@ -1,0 +1,512 @@
+{
+ "schema_version": 1,
+ "work_key": "eucherius-lyon-de-contemptu-mundi-vaughan1654/de-contemptu-mundi-the-world-contemned-an-epistle-to-his-kin",
+ "file": "eucherius-lyon_de-contemptu-mundi_vaughan1654.txt",
+ "title": "On contempt for the world: Eucherius's letter to his kinsman Valerianus",
+ "row_ids": [
+  "eucherius-lyon_de-contemptu-mundi_vaughan1654--de-contemptu-mundi-the-world-contemned-an-epistle-to-his"
+ ],
+ "work_lines": [
+  244,
+  1116
+ ],
+ "in_brief": "A letter from Eucherius urging his relative Valerian to leave riches, honours and secular business. It is read here in Henry Vaughan's 1654 English, with his bracketed notes inside it. A Latin text is held in Barralis's 1613 volume, and it shows that some of the wording is Vaughan's own.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is in the name of Eucherius. Gennadius lists a single letter on contempt for the world by Eucherius, bishop of Lyons, to his relative Valerianus.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 244,
+     "words": "EUCHERIUS TO HIS KINSMEN VALERIANUS"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43291,
+     "words": "wrote to his relative Valerianus"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43290,
+     "words": "church at Lyons, wrote to his relative"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Vaughan, the 1654 translator, says Eucherius was a Roman senator who was converted, left the Senate, and lived in a poor cell by the river Druentium.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 214,
+     "words": "The author Eucherius was a Roman senator"
+    },
+    {
+     "line": 215,
+     "words": "lived in a poor cell by the river Druentium"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Vaughan's note inside the letter dates it to 435. The letter counts 1,185 years from Rome's first foundation; the Latin in Barralis's volume says about 1,185.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 848,
+     "words": "the first foundation of the Roman Empire"
+    },
+    {
+     "line": 854,
+     "words": "This letter was written in the year of our Lord 435"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35522,
+     "words": "huius centefimus &c oiflogefimus quintus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Valerian is addressed as a kinsman who, through his father and father-in-law, already held very high worldly honours and illustrious titles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 264,
+     "words": "by the hands of your father and father-in-law"
+    },
+    {
+     "line": 265,
+     "words": "the highest pinacles of temporal honours"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Vaughan says it is not certainly known who Valerian was. He reports that some identify him with a prefect Priscus Valerianus, others with a Valerian whose homilies survive.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 223,
+     "words": "What this Valerian was"
+    },
+    {
+     "line": 225,
+     "words": "Priscus Valerianus, the prefect"
+    },
+    {
+     "line": 226,
+     "words": "that Valerian whose Homilies now extant were published"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The writer says the tie of love and blood moved him to write at unusual length, to set the cause of Valerian's soul before him and commend his own way of life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 250,
+     "words": "hath enforced me to enlarge myself in this Epistle"
+    },
+    {
+     "line": 252,
+     "words": "the cause of your own soul"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a letter of exhortation, urging Valerian to leave riches, honours and secular business. Vaughan names the refuge \"Christian religion\"; the Latin in Barralis says \"our profession\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 175,
+     "words": "Parenetical Epistle written by"
+    },
+    {
+     "line": 528,
+     "words": "suffice to have been spoken against riches"
+    },
+    {
+     "line": 453,
+     "words": "utterly forsake and renounce both it, and its occupations"
+    },
+    {
+     "line": 1106,
+     "words": "secure harbour of Christian religion"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35712,
+     "words": "in quendam profeffionis noftrx"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer speaks from inside a way of life he calls our profession, and says he has considered more what he wishes for Valerian than what he can do himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 253,
+     "words": "assert the work of our profession"
+    },
+    {
+     "line": 274,
+     "words": "considered more what I wish to see practised in you"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Vaughan speaks of the style of the original, and Barralis prints the letter in Latin. The main file here is Vaughan's English.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 219,
+     "words": "The piece itself"
+    },
+    {
+     "line": 184,
+     "words": "Translated into English by Henry VAUGHAN"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35101,
+     "words": "BEni alligantur vinculo fanguinis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Henry Vaughan's 1654 translation. A later editor, N. Redington, says it is reissued with slightly modernized spelling and punctuation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "Translated into English by Henry VAUGHAN"
+    },
+    {
+     "line": 153,
+     "words": "reissued with slightly modernized spelling and punctuation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Bracketed notes signed by Vaughan stand inside the letter, giving dates, comments and biography. They are the translator's words, not the letter's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 446,
+     "words": "An excellent dilemma"
+    },
+    {
+     "line": 661,
+     "words": "Hilarius about this time"
+    },
+    {
+     "line": 854,
+     "words": "This letter was written in the year of our Lord 435"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Vaughan's note makes Hilary bishop of Orleans after Honoratus. Gennadius says Arles. A Lerins monk's notice printed by Barralis takes the letter's first Hilary as that monk, later bishop of Arles.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 662,
+     "words": "Honoratius, he was elected his successor"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43390,
+     "words": "church at Arles"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43400,
+     "words": "Life of Saint Honoratus,"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35838,
+     "words": "quem tunc Eucherius monachum meminit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Vaughan says Rosweyde published the piece at Antwerp in 1621 and that Erasmus had written notes on it long before. Barralis's volume of 1613 also prints it, in Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "Heribert Ros-weyd published this piece at Antwerp"
+    },
+    {
+     "line": 213,
+     "words": "and Erasmus — long before"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35101,
+     "words": "BEni alligantur vinculo fanguinis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Vaughan, following Helvicus, puts Eucherius in the see of Lyons in 443 and says some place him \"a century lower\". The NPNF note says bishop about 435, died 450.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "He sate Bishop in the chair of Lyons"
+    },
+    {
+     "line": 218,
+     "words": "Some will have him a century"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 43290,
+     "words": "Bishop about 435, died 450."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Vaughan's English names St. Augustine as the one whose words are quoted about the unlearned taking heaven. The Latin in Barralis and in Brandt's Lactantius says only \"one of ours\".",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "another of our profession"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35397,
+     "words": "quod quidam nofirum ait, cum"
+    },
+    {
+     "file": "lactantius_de-opificio-de-ira-carmina-lat_brandt-csel27-1.txt",
+     "line": 11432,
+     "words": "quidam nostrorum ait, cum se a saeculo"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "A Lerins monk, Dionysius Faucherius, whose notice Barralis prints, reports that some had made two men named Eucherius. He argues that one man wrote both to Valerian and to Hilary.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35768,
+     "words": "non  efi  quod  ex  vno  duos"
+    },
+    {
+     "file": "barralis_chronologia-sanctorum-insulae-lerinensis-lat_1613.txt",
+     "line": 35731,
+     "words": "NACHVS  LERINENSIS"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the letter was written: Vaughan's introduction and the letter, lines 205-1116; Gennadius's chapter on Eucherius; the letter and notice in Barralis, lines 35097-35841"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "God made us for himself; care of the soul first",
+   "ref": "Early in the letter",
+   "lines": [
+    278,
+    331
+   ],
+   "anchor": {
+    "line": 289,
+    "words": "vinely apprehends the purpose of God in making man"
+   },
+   "speaker": "The letter writer, Eucherius, addressing Valerian",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "The writer says God made humanity for himself, and that care of the soul comes before care of the body.",
+   "limit": "One writer's exhortation to an honoured relative, in a 1654 English rendering. It states what he holds, not how others lived."
+  },
+  {
+   "id": "p2",
+   "label": "Against riches and worldly honours",
+   "ref": "Section on riches and honours",
+   "lines": [
+    477,
+    575
+   ],
+   "anchor": {
+    "line": 486,
+    "words": "be more pernicious? They are seldom gotten without injustice"
+   },
+   "speaker": "The letter writer, Eucherius, addressing Valerian",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Riches are seldom got without injustice and are uncertain to pass on; honours go to good and bad alike; of fallen kings' possessions, only faith and piety went with them.",
+   "limit": "A rhetorical case addressed to one high-ranking man to move him to renounce worldly pursuits. The bracketed remark that every rich man is a tyrant or a tyrant's son is Vaughan's, not the letter's."
+  },
+  {
+   "id": "p3",
+   "label": "Learned and eminent people who left the world",
+   "ref": "Roll of examples",
+   "lines": [
+    609,
+    692
+   ],
+   "anchor": {
+    "line": 631,
+    "words": "Clement the Roman, of the stock of the Caesars"
+   },
+   "speaker": "The letter writer, Eucherius, addressing Valerian",
+   "questions": [],
+   "establishes": "The writer names learned or high-ranking people who took up this life, among them Clement, Basil, Paulinus, Hilarius and Petronius, cites church history for Gregory of Pontus's miracles, and points to pious kings.",
+   "limit": "Examples chosen to persuade an educated noble, in the writer's telling. The bracketed note on Hilarius is Vaughan's, and so is the name St. Augustine; the Latin in Barralis has only \"one of ours\"."
+  },
+  {
+   "id": "p4",
+   "label": "Rome's empire as preparation for the gospel",
+   "ref": "Digression on the Gentiles",
+   "lines": [
+    825,
+    859
+   ],
+   "anchor": {
+    "line": 827,
+    "words": "subject to the Roman power, and that the dispersed multitude"
+   },
+   "speaker": "The letter writer, Eucherius, addressing Valerian",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "The writer holds that God allowed Rome to grow and unite peoples so that the faith could spread more easily.",
+   "limit": "His own reading of history, offered in a digression. The bracketed year is Vaughan's note."
+  },
+  {
+   "id": "p5",
+   "label": "The world is old and near its end",
+   "ref": "Argument from the world's decay",
+   "lines": [
+    883,
+    929
+   ],
+   "anchor": {
+    "line": 884,
+    "words": "seeing the world itself is now drawing towards its dissolution"
+   },
+   "speaker": "The letter writer, Eucherius, addressing Valerian",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "The writer says the world is near its end, citing plagues, war, signs in the sky, earthquakes and the apostolic saying that the ends of the world have come.",
+   "limit": "One writer's conviction about his own time, used to press Valerian to act. It gives no date for the end."
+  },
+  {
+   "id": "p6",
+   "label": "Hope fixed on Christ and the life to come",
+   "ref": "Promise of the life to come",
+   "lines": [
+    931,
+    973
+   ],
+   "anchor": {
+    "line": 963,
+    "words": "uncertain authors, but upon our Lord and Master Jesus Christ"
+   },
+   "speaker": "The letter writer, Eucherius, addressing Valerian",
+   "questions": [
+    "C1.S3",
+    "C1.S2"
+   ],
+   "establishes": "Christ, both God and Man, reconciled humanity to God and by his passion absolved the world from sin; hope rests on his promise.",
+   "limit": "A brief confession within an exhortation, not a worked-out teaching. The translation's wording is Vaughan's."
+  },
+  {
+   "id": "p7",
+   "label": "Leave philosophy; hear these maxims from Scripture",
+   "ref": "Against philosophers; collected precepts",
+   "lines": [
+    974,
+    1056
+   ],
+   "anchor": {
+    "line": 1013,
+    "words": "no worldly cause so great, as to make"
+   },
+   "speaker": "The letter writer, Eucherius, addressing Valerian",
+   "questions": [
+    "C11.S3",
+    "C9.S4"
+   ],
+   "establishes": "The writer rejects the philosophers Valerian enjoyed and offers short precepts, among them that no worldly cause makes a person's death lawful or needful.",
+   "limit": "The precepts are given as the sense, not the exact words, of the church's teaching. The line on killing is one unexplained maxim."
+  },
+  {
+   "id": "p8",
+   "label": "Leave the storm of business for a safe harbour",
+   "ref": "Close of the letter",
+   "lines": [
+    1089,
+    1116
+   ],
+   "anchor": {
+    "line": 1104,
+    "words": "Take up your eyes from the Earth and look about you"
+   },
+   "speaker": "The letter writer, Eucherius, addressing Valerian",
+   "questions": [],
+   "establishes": "The writer argues from God's gifts to all to greater rewards for the just, then calls Valerian out of secular business into a quiet harbour secluded from the world.",
+   "limit": "The closing appeal of one persuasive letter. \"Harbour of Christian religion\" is Vaughan's wording; the Latin in Barralis has \"harbour of our profession\"."
+  }
+ ]
+}

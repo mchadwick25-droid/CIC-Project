@@ -10,7 +10,7 @@
   15788,
   15939
  ],
- "in_brief": "Three short extracts from Theognostus, a third-century Alexandrian teacher, all preserved by Athanasius. One treats the Son's origin from the Father; two treat blasphemy against the Spirit. Later writers judged his teaching very differently.",
+ "in_brief": "Three short extracts from Theognostus, a third-century Alexandrian writer, all preserved by Athanasius. One treats the Son's origin from the Father; two treat blasphemy against the Spirit. Later writers judged his teaching very differently.",
  "claims": [
   {
    "id": "c1",
@@ -133,7 +133,7 @@
   {
    "id": "c7",
    "field": "caution",
-   "statement": "In the first fragment the italic words, on the Son being neither the Father nor alien, were inserted by Routh from a chain of comments on Hebrews ascribed to Theognostus.",
+   "statement": "In the first fragment the italic words, on the Son being neither the Father nor alien, were inserted by Routh. He took them from a chain of comments on Hebrews, which ascribes them to Theognostus.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -241,13 +241,23 @@
   {
    "id": "c13",
    "field": "relationship",
-   "statement": "The notice says Photius makes clear that he was a disciple of Origen, or at least a devoted student of his works.",
+   "statement": "The notice infers from Photius that he was Origen's disciple, or at least a devoted student of his works. Photius's own entry likens his teaching to Origen's and suggests he may have been defending him.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 15813,
      "words": "That he was a disciple of Origen, or at"
+    },
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 10865,
+     "words": "and has charge of beings endowed with reason. Like Origen"
+    },
+    {
+     "file": "photius_library-v1_freese1920.txt",
+     "line": 10867,
+     "words": "by the same impiety, or (one might say) eager to exert himself"
     }
    ]
   },
@@ -327,14 +337,13 @@
     "line": 15907,
     "words": "third is meant the doctrine committed to us with"
    },
-   "speaker": "Theognostus, quoted by Athanasius; bracketed and footnoted remarks are editorial",
+   "speaker": "Theognostus, partly quoted and partly paraphrased by Athanasius; bracketed and footnoted remarks are editorial",
    "questions": [
     "C4.S8",
-    "C4.S4",
-    "C2.S4"
+    "C4.S4"
    ],
    "establishes": "Those who despise the Spirit's teaching find no pardon: not because the Spirit ranks above the Son, but because the perfected, unlike the imperfect, have no excuse.",
-   "limit": "One teacher's view, which Athanasius quotes in order to weigh it and, per his editor, reject its reading. The extracts begin mid-argument."
+   "limit": "One teacher's view. Athanasius reports it, and the editor of his works says he goes on to reject it. The extracts begin mid-argument."
   }
  ]
 }

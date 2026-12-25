@@ -1,0 +1,450 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-sermones-ad-populum-lat-migne-gaume1841/sermones-ad-populum-classes-i-iv-maurist-edition-migne-print",
+ "file": "augustine_sermones-ad-populum-lat_migne-gaume1841-t5.txt",
+ "title": "Augustine's sermons to the people, classes I to IV (Maurist text printed by Migne)",
+ "row_ids": [
+  "augustine_sermones-ad-populum-lat_migne-gaume1841-t5--sermones-ad-populum-classes-i-iv-maurist-edition-migne"
+ ],
+ "work_lines": [
+  699,
+  117118
+ ],
+ "in_brief": "Latin sermons to the people under Augustine's name, sorted by the Maurist editors into Scripture, church seasons, saints and various subjects. The editors set doubtful and spurious sermons apart. This scan is badly misread, so check any wording against a page image or a cleaner text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "This is volume five of the works of Augustine, edited by the Benedictines of Saint-Maur, in a printing by J.-P. Migne.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "E CONGREGATIONE S. MAURI."
+    },
+    {
+     "line": 49,
+     "words": "ACCURANTE J.-P. MIGNE,"
+    },
+    {
+     "line": 106538,
+     "words": "E CONGREGATIONE S. MADRI."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "The scan is full of misread letters, even in headings. Its wording should not be quoted until checked against the page image or a clean text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 106615,
+     "words": "CLASSIS IV. DE DirERSIS."
+    },
+    {
+     "line": 71213,
+     "words": "CL^SSIS II. DE TEMPORE."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "They are sermons to the people, arranged by the editors in four classes: on Old and New Testament Scripture, on church seasons, on saints, and on various subjects.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "SERMONES AD POPULUM"
+    },
+    {
+     "line": 683,
+     "words": "DE SCRIPTURIS VETERIS ET NOYI"
+    },
+    {
+     "line": 687,
+     "words": "SECUNDA, SERMONES DE TEMPORE."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The editors present these four classes as Augustine's, moving doubtful sermons to a fifth class and spurious ones to an appendix.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 692,
+     "words": "His in quinta Classe succedunt sermones dubii"
+    },
+    {
+     "line": 694,
+     "words": "demum sermones suppositiiii."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "The editors judged authorship by style, by Possidius's list of Augustine's works and by manuscripts, among other tests. They grant they may have erred, but trust no clearly genuine or spurious sermon is misplaced.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 329,
+     "words": "Primum omnium slili"
+    },
+    {
+     "line": 462,
+     "words": "Alia nobis Possidii suppeditavit Indiculus"
+    },
+    {
+     "line": 476,
+     "words": "innumeros manuscriplos quos consuluimus"
+    },
+    {
+     "line": 553,
+     "words": "Cum autem hi censores omnium"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The editors report that some sermons were taken down by stenographers as spoken, and that others were dictated, citing Possidius and Augustine's Retractations.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "nolarios adhibens, eliam ea quce dicebantur excepla describebal"
+    },
+    {
+     "line": 338,
+     "words": "illos exlrcmo Ketractalionum capile"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The editors say Caesarius of Arles reused and adapted Augustine's sermons, and that older collections include spurious pieces, some in Caesarius's style.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "Ilarum trium nulla non habct subdilitios"
+    },
+    {
+     "line": 530,
+     "words": "Ilinc procul dubio breviores illi"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The order is the Maurists' own. They moved the sermons from the tenth volume to the fifth and arranged them anew, so older books number them differently.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "Eosdem bic exliibemus novum in ordinem"
+    },
+    {
+     "line": 179,
+     "words": "e tomo decimo ubi legebantur anlea"
+    },
+    {
+     "line": 27867,
+     "words": "Alias, 42 inler Homilias 50."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The editors say Augustine preached these through forty years, some while a presbyter and others at a riper age.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 335,
+     "words": "diversitate per quadraginta annos"
+    },
+    {
+     "line": 336,
+     "words": "Intcrhos alii ab co per sacerdolium suum composili"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "In a sermon on his clergy the preacher speaks of himself as now grown old.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112447,
+     "words": "per actatem modo senui."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "place",
+   "statement": "Citing Possidius, the editors say he preached not only to his own people at Hippo but often at Carthage and elsewhere in Africa.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 123,
+     "words": "non apud suos lantum Hipponenses, sed apud Cartbaginenscs"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The hearers are church congregations, at times including candidates for baptism and the newly baptized.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 27828,
+     "words": "ud Competenles."
+    },
+    {
+     "line": 78483,
+     "words": "Ad populum et acl Infantes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Many sermons belong to particular days: Easter, Pentecost, martyrs' feasts and the anniversary of the preacher's own ordination.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78481,
+     "words": "IndiePascbse, i."
+    },
+    {
+     "line": 89471,
+     "words": "in die Pentecostes"
+    },
+    {
+     "line": 89596,
+     "words": "ln Kalali marlyruin Frucluos"
+    },
+    {
+     "line": 106406,
+     "words": "quando anniver"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "In places the preacher speaks as his people's bishop. Headings set some sermons against Manichees and Pelagians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 106424,
+     "words": "Vobis enim sum"
+    },
+    {
+     "line": 65476,
+     "words": "Conlra Pelagianos."
+    },
+    {
+     "line": 702,
+     "words": "ccntra Manichceos"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The sermons are printed in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 700,
+     "words": "De eo quod scriplum est"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Lord's Prayer taught to candidates for baptism",
+   "ref": "Sermon 58, chs. 1-2",
+   "lines": [
+    27826,
+    27864
+   ],
+   "anchor": {
+    "line": 27859,
+    "words": "Hoc dicil imperator, hoc dicit mendicus"
+   },
+   "speaker": "Augustine, to candidates for baptism",
+   "questions": [
+    "C7.S3",
+    "C8.S3"
+   ],
+   "establishes": "The candidates receive the Lord's Prayer after giving back the Creed. Emperor, beggar, slave and master all say 'Our Father', so a master should not scorn his slave as a brother.",
+   "limit": "One preacher's teaching to candidates. It asks masters to own their slaves as brothers in prayer; it is not evidence that they did, or that slaves were freed."
+  },
+  {
+   "id": "p2",
+   "label": "The sin against the Holy Spirit",
+   "ref": "Sermon 71, chs. 22-24",
+   "lines": [
+    32998,
+    33104
+   ],
+   "anchor": {
+    "line": 33050,
+    "words": "Ipsius autcm Spiriius blasplicinia illa"
+   },
+   "speaker": "Augustine",
+   "questions": [
+    "C4.S8"
+   ],
+   "establishes": "He explains the unforgivable sin as resisting, with an unrepentant heart to the end of life, the forgiveness given by the Spirit in the church's unity.",
+   "limit": "His own interpretation, which he calls a very difficult question. It denies that groups outside the church have the Spirit, so it speaks for one side of a church division."
+  },
+  {
+   "id": "p3",
+   "label": "God made you without you, but not justify without you",
+   "ref": "Sermon 169, ch. 11",
+   "lines": [
+    65976,
+    66018
+   ],
+   "anchor": {
+    "line": 66010,
+    "words": "non te justilicat sine te"
+   },
+   "speaker": "Augustine, against Pelagians",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Righteousness is wholly from God, yet not given to people asleep or unwilling: the one who made you without you does not justify you without you.",
+   "limit": "A sermon headed against the Pelagians, so it argues one side of a dispute. It is one passage, not his whole teaching on grace and will."
+  },
+  {
+   "id": "p4",
+   "label": "The baptized warned against adultery and concubines",
+   "ref": "Sermon 224, chs. 1-3",
+   "lines": [
+    78479,
+    78613
+   ],
+   "anchor": {
+    "line": 78596,
+    "words": "concubina mea est. 0 sancle"
+   },
+   "speaker": "Augustine, with an imagined hearer's objections",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He tells baptized men that any woman besides a wife, a slave concubine included, is forbidden, and says such offenders are rebuked and put out of communion where known.",
+   "limit": "The objector's lines are voiced to be answered. A bishop's demand shows what he preached, not how his hearers lived; he says that, for all his rebukes, he does not reform them."
+  },
+  {
+   "id": "p5",
+   "label": "The bread and cup explained to the newly baptized",
+   "ref": "Sermon 272",
+   "lines": [
+    89470,
+    89572
+   ],
+   "anchor": {
+    "line": 89531,
+    "words": "mysterium veslrum in mensa Dominica"
+   },
+   "speaker": "Augustine, to the newly baptized",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The bread and cup are Christ's body and blood, seen one way and understood another; the hearers are Christ's body, and receive their own mystery, a sign of unity.",
+   "limit": "A short Pentecost address by one bishop. It speaks both of Christ's body on the table and of the hearers as that body. The editors note that Fulgentius copied it into a letter."
+  },
+  {
+   "id": "p6",
+   "label": "Martyrs honoured, God alone worshipped",
+   "ref": "Sermon 273, chs. 1-4",
+   "lines": [
+    89594,
+    89722
+   ],
+   "anchor": {
+    "line": 89676,
+    "words": "colis? Et ille : Ego non colo Fructuosum"
+   },
+   "speaker": "Augustine, quoting the martyrs' replies read aloud at the feast",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "At the feast of Fructuosus and his deacons, he uses Eulogius's answer: honour the martyrs, worship with them the God they worshipped; temple and sacrifice belong to God alone.",
+   "limit": "Teaching at one feast. The martyr words come from an account read to the congregation; it shows what the preacher wanted understood, not every believer's practice."
+  },
+  {
+   "id": "p7",
+   "label": "A bishop's burden: bishop for you, Christian with you",
+   "ref": "Sermon 340",
+   "lines": [
+    106377,
+    106512
+   ],
+   "anchor": {
+    "line": 106425,
+    "words": "opiscopus, voliiscum sum Chrislianus"
+   },
+   "speaker": "Augustine on his ordination anniversary",
+   "questions": [
+    "C6.S8",
+    "C6.S1"
+   ],
+   "establishes": "He fears the honour of office, asks prayer, and says 'for you I am bishop, with you I am a Christian', then lists the pastor's daily duties.",
+   "limit": "The editors judge the part from section 2 onward sounds less like Augustine than Caesarius. Use section 1 with more confidence than what follows."
+  },
+  {
+   "id": "p8",
+   "label": "The bishop's clergy and their common property",
+   "ref": "Sermon 355",
+   "lines": [
+    112022,
+    112452
+   ],
+   "anchor": {
+    "line": 112144,
+    "words": "in sociciate nosira habere aliquid proprium"
+   },
+   "speaker": "Augustine, to his people",
+   "questions": [
+    "C10.S3",
+    "C10.S6"
+   ],
+   "establishes": "Augustine describes his clergy's shared life on the model of Acts, a presbyter who kept property and made a will, and why the church declined some inheritances.",
+   "limit": "His own public account of his household, given partly to answer criticism. It concerns his clergy, not what ordinary members were required to do."
+  }
+ ]
+}

@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "auxentius-durostorum-epistula-de-fide-vita-obitu-w/epistula-de-fide-vita-et-obitu-wulfilae",
+ "file": "auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt",
+ "title": "Auxentius's letter on the faith, life and death of Ulfila",
+ "row_ids": [
+  "auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899--epistula-de-fide-vita-et-obitu-wulfilae"
+ ],
+ "work_lines": [
+  15112,
+  15325
+ ],
+ "in_brief": "Auxentius, bishop of Durostorum and Ulfila's pupil, praises his dead teacher: what he taught about Father, Son and Spirit, how he led Christians out of Gothic land into Roman land, and the creed he left. It reaches us as a fragment quoted by Maximinus.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Maximinus introduces it as a letter of Auxentius, bishop of Durostorum. The writer says Ulfila received him from his parents as a young pupil, taught him scripture and raised him as a son.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15109,
+     "words": "inperatoris, epistula decla"
+    },
+    {
+     "line": 15338,
+     "words": "recitatum est ab Auxentio episkopo"
+    },
+    {
+     "line": 15235,
+     "words": "qui me a prima"
+    },
+    {
+     "line": 15237,
+     "words": "carnaliter et spiritaliter ut filium suum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It was written after Ulfila died. Kauffmann places that death at Constantinople in June 383 and the letter soon after, and rejects dating it to 381.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3735,
+     "words": "im Juni 383 zu Constantinopel verstorben"
+    },
+    {
+     "line": 3478,
+     "words": "an, dass kurz nach dem tod"
+    },
+    {
+     "line": 2376,
+     "words": "das jähr 381 als das concilsjahr"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Kauffmann supposes Auxentius sent the letter from Constantinople, after being ordained there to succeed Ulfila at Durostorum.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3478,
+     "words": "von Constantinopel hat abgehen lassen"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The address is lost with the opening. Kauffmann looks for the recipients among the Arians of Moesia, and rejects Bessell's view that Ulfila's teaching was set out for the emperor Theodosius.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3456,
+     "words": "adresse fehlt der anfang"
+    },
+    {
+     "line": 3477,
+     "words": "unter den Arianern"
+    },
+    {
+     "line": 3474,
+     "words": "darstellung der lehre seines meisters für kaiser Theodosius"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The writer honours his dead teacher: he says he cannot praise Ulfila worthily yet dares not stay silent, and the surviving part closes with the creed Ulfila left at death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15234,
+     "words": "Quem condigne laudare non"
+    },
+    {
+     "line": 15302,
+     "words": "per testamentum fidem suam describtam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A tribute in letter form: Ulfila's teaching, his life and death, and his final confession of faith, with many comparisons to David, Joseph, Moses, Elisha and Jesus.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15243,
+     "words": "Dauid triginta annorum rex"
+    },
+    {
+     "line": 15290,
+     "words": "ad similitudinem Elisei prophetae"
+    },
+    {
+     "line": 15304,
+     "words": "Ego ülfila episkopus et confessor"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "A loyal disciple's view: the Father alone is unbegotten and the Son is like the Father according to scripture. The Homoousian, Homoiousian and other rival positions are condemned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15117,
+     "words": "sciens hunc solum uerum deum, solum esse"
+    },
+    {
+     "line": 15174,
+     "words": "filium similem esse patri suo"
+    },
+    {
+     "line": 15171,
+     "words": "Quapropter Homousianorum sectam destruebat"
+    },
+    {
+     "line": 15172,
+     "words": "Omoeusion autem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The letter is in Latin. It says Ulfila preached in Greek, Latin and Gothic and left several treatises and many interpretations in those three languages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15212,
+     "words": "grecam et latinam et goticam linguam"
+    },
+    {
+     "line": 15221,
+     "words": "plures traclatus et multas interpretationes"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The letter reaches us as a fragment quoted in Maximinus's marginal treatise. Kauffmann says the opening and the end are lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15108,
+     "words": "Nam et ad orientem perrexisse"
+    },
+    {
+     "line": 3455,
+     "words": "ist uns das aus dieser epistüla latidatoria"
+    },
+    {
+     "line": 3456,
+     "words": "und es entgeht uns auch der schluss"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Kauffmann reports Luft's view that only the first part is word for word and the rest is Maximinus's excerpt from another work of Auxentius. Kauffmann rejects it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3480,
+     "words": "versichert, die epistüla sei"
+    },
+    {
+     "line": 3481,
+     "words": "nur bis P 306"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Kauffmann's 1899 reconstructed text, with brackets for his additions and suspected glosses. The plain-text scan loses his italics for doubtful readings and contains misreadings.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 374,
+     "words": "In einem dritten teil gebe ich den versuch einer textherstellung"
+    },
+    {
+     "line": 375,
+     "words": "oder von mir conjicirt, ist cursiv gesetzt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The letter ties Ulfila's years to scripture: ordained at thirty, as David, Joseph and Jesus began at thirty, and forty years as bishop. Read the figures with that pattern in mind.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 15241,
+     "words": "de lectore triginta annorum episkopus est ordinatus"
+    },
+    {
+     "line": 15249,
+     "words": "sicuti Josef in Aegypto triginta annorum"
+    },
+    {
+     "line": 15280,
+     "words": "quadraginta annorum spatium"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Maximinus later distinguishes this Auxentius of Durostorum from the Auxentius of Milan who died without a successor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16231,
+     "words": "Dorostorensi, an de Mediolanensi"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Kauffmann trusts the letter as history, but says everything in it is drawn larger than life on biblical models, and its biblical reckoning of years must first be turned into historical dates.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3529,
+     "words": "hältnisse sind daher im vergrösserten massstab gegeben"
+    },
+    {
+     "line": 3536,
+     "words": "durchaus zuverlässigen geschichtsquelle"
+    },
+    {
+     "line": 3537,
+     "words": "biblische Zeitrechnung"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Kauffmann thinks it almost doubtful whether Ulfila left the creed in Latin, as we have it. Editors also read some of its words differently.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3736,
+     "words": "Es mag freilich fast"
+    },
+    {
+     "line": 17406,
+     "words": "43 anm. Jostes Beitr. 22, 170; Caspari"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Ulfila's teaching on the Father and the Son",
+   "ref": "§§42-46 (p. 73-74)",
+   "lines": [
+    15112,
+    15169
+   ],
+   "anchor": {
+    "line": 15130,
+    "words": "Secundum traditionem et auctoritatem diuinarum scribturarum"
+   },
+   "speaker": "Auxentius, reporting what Ulfila preached",
+   "questions": [
+    "C1.S2",
+    "C2.S3",
+    "C2.S5"
+   ],
+   "establishes": "By this report the Father alone is unbegotten and created and begot the Son. The Son is God and maker of all creation, second to the Father, who is the Son's God.",
+   "limit": "A disciple's summary of his teacher's preaching, with sharp words for Homoousian believers; page footnotes interrupt it."
+  },
+  {
+   "id": "p2",
+   "label": "Rival parties condemned and the one church",
+   "ref": "§§47-53 (p. 74)",
+   "lines": [
+    15171,
+    15218
+   ],
+   "anchor": {
+    "line": 15178,
+    "words": "Praedicatione uel expositione sua omnes haereticos"
+   },
+   "speaker": "Auxentius, reporting Ulfila",
+   "questions": [
+    "C2.S5",
+    "C6.S4",
+    "C6.S5"
+   ],
+   "establishes": "Ulfila rejected Homoousian, Homoiousian, Macedonian and many other groups as not Christian, and held there is one church and other assemblies are Satan's.",
+   "limit": "One community's boundary as a follower states it; it is not a fair account of those condemned."
+  },
+  {
+   "id": "p3",
+   "label": "The Holy Spirit in third rank",
+   "ref": "§§50-52 (p. 74)",
+   "lines": [
+    15188,
+    15209
+   ],
+   "anchor": {
+    "line": 15196,
+    "words": "Uno enim deo ingenito extante"
+   },
+   "speaker": "Auxentius, reporting Ulfila",
+   "questions": [
+    "C2.S3",
+    "C2.S4"
+   ],
+   "establishes": "The Spirit is made by the Father through the Son, is not to be called God or Lord, and serves Christ as illuminator, sanctifier and teacher.",
+   "limit": "This is Ulfila's doctrine as his pupil gives it, against other views of his day."
+  },
+  {
+   "id": "p4",
+   "label": "Ulfila's ordination, the persecution and the crossing",
+   "ref": "§§55-60 (p. 75)",
+   "lines": [
+    15234,
+    15281
+   ],
+   "anchor": {
+    "line": 15270,
+    "words": "uehementer ipsa persecutione"
+   },
+   "speaker": "Auxentius",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Ulfila was ordained from reader at thirty. After seven years, under persecution by a Gothic judge, he led many confessors across the Danube into Roman land under Constantius.",
+   "limit": "A pupil's praise, told in Exodus patterns. The martyrs are spoken of generally, as many servants and handmaids of Christ."
+  },
+  {
+   "id": "p5",
+   "label": "Death at Constantinople and Ulfila's creed",
+   "ref": "§§61-63 (p. 75-76)",
+   "lines": [
+    15283,
+    15325
+   ],
+   "anchor": {
+    "line": 15304,
+    "words": "Ego ülfila episkopus et confessor"
+   },
+   "speaker": "Auxentius, then Ulfila's creed in the first person",
+   "questions": [
+    "C1.S2",
+    "C2.S3",
+    "C2.S4"
+   ],
+   "establishes": "Ulfila fell ill on reaching Constantinople and left a creed: one unbegotten Father, an only-begotten Son who is Lord and God yet subject to the Father, and a Spirit subject to the Son.",
+   "limit": "The creed reaches us inside the pupil's letter inside another man's treatise; its last line is damaged."
+  }
+ ]
+}

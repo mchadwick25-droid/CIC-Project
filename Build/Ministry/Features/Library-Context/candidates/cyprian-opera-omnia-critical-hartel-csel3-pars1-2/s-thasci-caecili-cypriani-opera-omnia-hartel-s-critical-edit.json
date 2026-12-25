@@ -1,0 +1,503 @@
+{
+ "schema_version": 1,
+ "work_key": "cyprian-opera-omnia-critical-hartel-csel3-pars1-2/s-thasci-caecili-cypriani-opera-omnia-hartel-s-critical-edit",
+ "file": "cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+ "title": "Cyprian's works in Hartel's critical Latin edition: the treatises and the letters",
+ "row_ids": [
+  "cyprian_opera-omnia-critical_hartel-csel3-pars1-2--s-thasci-caecili-cypriani-opera-omnia-hartel-s-critical"
+ ],
+ "work_lines": [
+  11,
+  30941
+ ],
+ "in_brief": "Hartel's Vienna edition of Cyprian, bishop of Carthage, in Latin: his treatises, a council's record on baptism, and a collection of letters, some written by others. It is a raw scan with garbled footnotes in places. Some attributions and one passage on Peter are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The two volumes hold treatises in Part I, ending with a council's record of bishops' opinions, and Cyprian's collected letters in Part II.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "THASCI CAECILI CYPRIANI AD DONATUM."
+    },
+    {
+     "line": 15567,
+     "words": "SENTENTIAE EPISCOPORVM"
+    },
+    {
+     "line": 16455,
+     "words": "THASCI CAECILI CYPRIANI B-PI8TVLAE."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Not every page is Cyprian's writing. Bardenhewer counts 81 letters: 65 by Cyprian, 13 written to him, and 3 neither by him nor to him.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1776,
+     "words": "neueren  Ausgaben  81  Nummern:  65  von  Cyprian  geschriebene"
+    },
+    {
+     "line": 26109,
+     "words": "CYPEIANVS ET CETERI COLLEGAE QVI IN CONCILIO ADFVERVNT"
+    },
+    {
+     "line": 29698,
+     "words": "FIRMILIANVS CYPRIANO PRATEI IN DOMINO S."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The closing record of the treatises volume gives the opinions of many bishops, met at Carthage from three African provinces, on baptising heretics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15571,
+     "words": "Cum in unum Cartaginem conuenissent kalendis Septembribus"
+    },
+    {
+     "line": 15570,
+     "words": "HAESETICIS BAPTIZANDIS."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The short tract Quod idola dii non sint is doubtful. Jerome praised it as Cyprian's; Bardenhewer judges it a compilation by a pseudo-Cyprian, though he reports Bayard defended it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1726,
+     "words": "Cyprianus  quod  idola  dii  non  sint"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1755,
+     "words": "so  wird  auf  einen  Pseudo-Cyprian  zu  erkennen"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1767,
+     "words": "Latin  de  St.  Cyprien"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Bardenhewer places all the letters within Cyprian's time as bishop, from 248 or 249 to his beheading on 14 September 258.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2150,
+     "words": "Ausnahme,  fallen  in  die  Zeit"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 372,
+     "words": "September  258  auf  der"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Readers differ from piece to piece: single persons such as Donatus and Quirinus, clergy and congregations, and confessors held at the mines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1158,
+     "words": "CYPKIANVS QYIKINO FILIO SALVTEM."
+    },
+    {
+     "line": 16501,
+     "words": "CYPRIANVS PRESBYTERIS ET DIACONIBVS ET PLEBI PVRNIS"
+    },
+    {
+     "line": 30360,
+     "words": "COMPRESBYTERIS ET DIACONIBVS ET CETERIS FRATRIBVS IN"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Many pieces answer pressing troubles: those who gave way in persecution, Novatian's rival party, the baptism of heretics, and Valerian's orders against clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22601,
+     "words": "causam lapsorum distuli"
+    },
+    {
+     "line": 22522,
+     "words": "cum Nouatiano te non"
+    },
+    {
+     "line": 15570,
+     "words": "HAESETICIS BAPTIZANDIS."
+    },
+    {
+     "line": 30820,
+     "words": "sunt in uero ita se habent, rescripsisse Valerianum ad senatum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Most of the letters are Cyprian's own, so his side is heard most. In one to Rome's clergy, having heard his conduct was reported unfairly, he gives his own account.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 18841,
+     "words": "Quoniam conperi, fratres carissimi, minus simpliciter"
+    },
+    {
+     "line": 18844,
+     "words": "uobis actus nostri et disciplinae et diligentiae ratio"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1776,
+     "words": "65  von  Cyprian  geschriebene"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The text is Latin. Von Soden holds that Firmilian's letter, number 75, shows translation from Greek in its genuine parts, though he thinks it was reworked and added to.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "file": "vonsoden_cyprianische-briefsammlung-deu_1904.txt",
+     "line": 12938,
+     "words": "interpolierte und redigierte"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Wilhelm Hartel's Vienna edition, Part I of 1868 and Part II of 1871, from a photographic reprint. Part III, with spurious works and the Life, is held separately.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Pars I 1868, Pars II 1871; photomechanically reprinted"
+    },
+    {
+     "line": 9,
+     "words": "Does NOT include CSEL 3 Pars III"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "This is raw scan text. The Latin mostly reads well, but the dense footnotes of manuscript variants are garbled in places, so check any variant against a page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the apparatus criticus (the dense textual-variant footnotes) carries meaningfully more OCR noise"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "Bardenhewer (1914) called Hartel's the newest and best complete edition, though not the last word. He judged its notes on chapter 4 of On the Unity very inadequate and largely wrong.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 721,
+     "words": "neueste  und  beste  Gesamtausgabe  verdanken  wir  W.  Hartel"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 727,
+     "words": "stellt  diese  Ausgabe  allen  Vorgängerinnen"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1150,
+     "words": "nicht  nur  sehr  unzureichend,  sondern  auch"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Hartel built the text from many manuscripts, listed by letters. Some he dates to the sixth or seventh century; one Verona book is lost, its readings taken from a collation and editors' notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "tS= codex olim Seguierianus, nunc Parisinus 10592"
+    },
+    {
+     "line": 56,
+     "words": "F=codex Veronensis, saec. VII (?)j libri perditi scripturas"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Bardenhewer says Cyprian's writings survive complete apart from some letters; several letters by him, and many more to him, are known to be lost.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 600,
+     "words": "berechtigen  uns  zu  der  Behauptung"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1786,
+     "words": "Aus  den  vorliegenden  Briefen  ist  zu  ersehen"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Chapter 4 of On the Unity of the Church survives in two forms, one stressing Peter's primacy more. Bardenhewer (1914) accepts Chapman's case that Cyprian wrote both; Koch (1910) argued against it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1127,
+     "words": "Kapitel  ist  in  doppelter"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1178,
+     "words": "Gegen  die  These  Chapmans  von  der  Echtheit"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "Bardenhewer says the letters' numbering is broadly in order of time, but not reliable in detail. He finds no datable reference in letters 1, 2, 3, 4 and 63.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2152,
+     "words": "stehende  Reihenfolge  der  Briefe  chronologische  Geltung"
+    },
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 2161,
+     "words": "Die  Briefe  1,  2,  3,  4  und  63"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "one place of writing for the whole collection: the title pages and headnotes, lines 1-66 and 16430-16500, and Bardenhewer's survey, lines 2495-2600"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "what the collection as a whole draws on: the title pages and headnotes, lines 1-66, and Bardenhewer's survey, lines 596-735"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Cyprian's account of being born again",
+   "ref": "To Donatus, chs. 3-4",
+   "lines": [
+    139,
+    219
+   ],
+   "anchor": {
+    "line": 139,
+    "words": "Ego cum in tenebris atque in nocte caeca iacerem"
+   },
+   "speaker": "Cyprian, writing to Donatus",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "He recalls doubting that a man could be reborn through the washing of water and change his habits, then finding after it that what seemed impossible could be done.",
+   "limit": "His own account of his turning, shaped for a friend. It gives one convert's experience, not what every baptised person found."
+  },
+  {
+   "id": "p2",
+   "label": "The one Church as mother",
+   "ref": "On the Unity of the Church, chs. 5-7",
+   "lines": [
+    7851,
+    7968
+   ],
+   "anchor": {
+    "line": 7900,
+    "words": "habere non potest Deum patrem qui ecclesiam non habet"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "He argues the episcopate and Church are one, like sun and rays or tree and branches, and that whoever lacks the Church as mother cannot have God as Father.",
+   "limit": "One bishop's argument against division in his own day. It does not speak to later church divisions."
+  },
+  {
+   "id": "p3",
+   "label": "Why persecution came: a long peace gone slack",
+   "ref": "On the Lapsed, chs. 5-7",
+   "lines": [
+    8759,
+    8843
+   ],
+   "anchor": {
+    "line": 8764,
+    "words": "et quia traditam nobis diuinitus disciplinam pax longa"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C14.S1",
+    "C6.S8",
+    "C9.S2"
+   ],
+   "establishes": "He reads the persecution as God testing a household slack from long peace: greed for property, faithless clergy, mixed marriages, bishops leaving their flocks for business; then many gave way.",
+   "limit": "A pastor's moral reading of the crisis, sharply drawn. It is not a measured survey of how Christians had been living."
+  },
+  {
+   "id": "p4",
+   "label": "Why the Lord's Prayer says 'our'",
+   "ref": "On the Lord's Prayer, ch. 8",
+   "lines": [
+    9871,
+    9911
+   ],
+   "anchor": {
+    "line": 9871,
+    "words": "Ante omnia pacis doctor adque unitatis magister"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He teaches that the teacher of peace did not want prayer made only for oneself: the prayer is public and common, offered for the whole people, who are one.",
+   "limit": "Cyprian's explanation of the prayer's wording. It is teaching, not a description of how services were run."
+  },
+  {
+   "id": "p5",
+   "label": "Why Christians die in the plague too",
+   "ref": "On Mortality, chs. 8-10",
+   "lines": [
+    10948,
+    11033
+   ],
+   "anchor": {
+    "line": 10948,
+    "words": "At enim quosdam mouet quod aequaliter cum gentilibus"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C14.S1",
+    "C12.S4"
+   ],
+   "establishes": "To those troubled that the disease takes Christians like pagans, he answers that they share the same flesh and its troubles, and should bear them patiently, as Job and Tobit did.",
+   "limit": "A bishop's consolation during an epidemic. It reports the complaint only as he states it."
+  },
+  {
+   "id": "p6",
+   "label": "Almsgiving and sins after baptism",
+   "ref": "On Works and Alms, chs. 1-2",
+   "lines": [
+    13450,
+    13512
+   ],
+   "anchor": {
+    "line": 13482,
+    "words": "Loquitur in scripturis Spiritus sanctus et dicit : eleemosynis"
+   },
+   "speaker": "Cyprian",
+   "questions": [
+    "C4.S7",
+    "C10.S2"
+   ],
+   "establishes": "He teaches that Christ's blood cleansed earlier sins at baptism, and that almsgiving and works of mercy are God's provision for washing away sins contracted afterwards.",
+   "limit": "One third-century bishop's teaching, stated as exhortation. Later disputes about merit are not in view."
+  },
+  {
+   "id": "p7",
+   "label": "Water and wine together in the cup",
+   "ref": "Letter 63.13-14",
+   "lines": [
+    25883,
+    25967
+   ],
+   "anchor": {
+    "line": 25883,
+    "words": "Nam quia nos omnes portabat Christus"
+   },
+   "speaker": "Cyprian, writing to Caecilius",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Against those offering water alone, he holds that the cup needs both: water for the people, wine for Christ's blood, following what Christ did.",
+   "limit": "His case against a practice some were following. The passage shows the practice was not uniform."
+  },
+  {
+   "id": "p8",
+   "label": "Infants need not wait eight days",
+   "ref": "Letter 64",
+   "lines": [
+    26109,
+    26263
+   ],
+   "anchor": {
+    "line": 26139,
+    "words": "ad causam infantium pertinet, quos dixisti"
+   },
+   "speaker": "Cyprian and colleagues in council, writing to Fidus",
+   "questions": [
+    "C7.S1",
+    "C4.S2",
+    "C4.S5"
+   ],
+   "establishes": "The bishops reject waiting until the eighth day: no one born should be denied grace, and an infant, having contracted only Adam's ancient contagion, receives forgiveness more easily.",
+   "limit": "One council's decision, sent by Cyprian and his colleagues to Fidus, who held otherwise. It does not show what every church did."
+  }
+ ]
+}

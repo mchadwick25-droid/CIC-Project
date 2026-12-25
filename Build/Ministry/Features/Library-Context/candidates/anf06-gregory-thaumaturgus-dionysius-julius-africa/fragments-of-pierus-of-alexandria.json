@@ -70,10 +70,14 @@
   {
    "id": "c4",
    "field": "uncertainty",
-   "statement": "The held Eusebius translator, McGiffert, thinks Photius probably wrong that Pierius headed the school, since Eusebius places Achillas over it. Harnack in 1904 calls the matter obscure.",
+   "statement": "Whether he headed the school is disputed. This volume's translator thinks he seems to have; McGiffert thinks Photius probably wrong, since Eusebius places Achillas over it; Harnack in 1904 calls the matter obscure.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 15976,
+     "words": "third century, and seems to have been for a considerable period"
+    },
     {
      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
      "line": 43070,
@@ -146,13 +150,17 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Photius judges Pierius by what is established in the church of his own day: pious on Father and Son, but dangerous and impious on the Spirit, whom Pierius ranked lower in glory.",
+   "statement": "Photius judges Pierius by what the church of his own day holds: pious on Father and Son, apart from speaking of two substances, but dangerous on the Spirit, whom Pierius ranked lower in glory.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 16045,
      "words": "things outside what is now established in the Church"
+    },
+    {
+     "line": 16050,
+     "words": "piously, except that he speaks of two substances and two natures"
     },
     {
      "line": 16057,
@@ -167,7 +175,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "Bracketed notes in this edition tell the reader to take Photius with a grain of salt, and call him no authority on the matter of images.",
+   "statement": "Bracketed notes in this edition say Photius must often be taken with a grain of salt, and call him no authority on images.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -184,7 +192,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The translator says the Greek is evidently corrupt where Photius reports Pierius on the cherubim and Jacob's pillar, so that sentence should not be pressed.",
+   "statement": "The translator says the Greek is evidently corrupt where Photius reports Pierius on the cherubim and Jacob's pillar.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -219,7 +227,7 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "The translator notes disagreement over whether Pierius wrote a commentary on 1 Corinthians: Lardner thought the passage was expounded in some other work, Fabricius held the opposite.",
+   "statement": "The translator notes disagreement over whether Pierius wrote a commentary on 1 Corinthians: Lardner thought not, Fabricius held the opposite. Harnack in 1904 calls such a commentary quite unlikely, despite how Jerome's words look.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -230,16 +238,25 @@
     {
      "line": 15995,
      "words": "Fabricius holds the opposite"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4395,
+     "words": "ganz  unwahrscheinlich"
     }
    ]
   },
   {
    "id": "c13",
    "field": "language",
-   "statement": "Pierius wrote in Greek: Photius discusses his Greek style and his use of Greek theological terms. The English here translates Jerome's Latin and Photius's Greek report.",
+   "statement": "The notes quote Photius's Greek behind this English. That Pierius himself wrote in Greek is our inference from Photius's remarks on his style and his terms for substance and nature.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
+    {
+     "line": 16076,
+     "words": "text here is evidently corrupt. It runs thus"
+    },
     {
      "line": 16039,
      "words": "style he is perspicuous and clear"
@@ -284,13 +301,28 @@
   {
    "id": "c16",
    "field": "uncertainty",
-   "statement": "The translator's notice in this edition says Pierius seems to have been president of the Catechetical school at Alexandria for a considerable period.",
-   "basis": "editor",
+   "statement": "Photius repeats a report that Pierius was martyred; Jerome says he ended his life at Rome. McGiffert prefers Jerome, and Harnack thinks he confessed Christ in the persecution but was not killed.",
+   "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 15976,
-     "words": "third century, and seems to have been for a considerable period"
+     "line": 16032,
+     "words": "they say, endured the conflict"
+    },
+    {
+     "file": "npnf203_theodoret-jerome-gennadius-rufinus.xml",
+     "line": 40985,
+     "words": "rest of his life at Rome"
+    },
+    {
+     "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+     "line": 43058,
+     "words": "The last statement is at variance with Jerome"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 4297,
+     "words": "Confessor  (nicht  Märtyrer)"
     }
    ]
   }
@@ -339,10 +371,9 @@
    },
    "speaker": "Photius, reporting on the book; bracketed and footnoted remarks are editorial",
    "questions": [
-    "C2.S3",
     "C2.S4"
    ],
-   "establishes": "Photius praises the style, accepts Pierius on Father and Son, faults him for ranking the Spirit below them, and reports speculation on pre-existent souls.",
+   "establishes": "Photius praises the style, accepts Pierius on Father and Son apart from his talk of two substances, faults him for ranking the Spirit below them, and reports speculation on pre-existent souls.",
    "limit": "A later critic's summary and verdict, not Pierius's words. It measures him by later standards, and the final sentences rest on damaged Greek."
   }
  ]

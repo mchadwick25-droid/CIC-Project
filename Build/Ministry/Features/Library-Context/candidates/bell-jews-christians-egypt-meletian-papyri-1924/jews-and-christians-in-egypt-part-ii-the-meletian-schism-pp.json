@@ -1,0 +1,485 @@
+{
+ "schema_version": 1,
+ "work_key": "bell-jews-christians-egypt-meletian-papyri-1924/jews-and-christians-in-egypt-part-ii-the-meletian-schism-pp",
+ "file": "bell_jews-christians-egypt-meletian-papyri_1924.txt",
+ "title": "Letters and a contract from a Meletian monastery in Egypt (Bell, Part II)",
+ "row_ids": [
+  "bell_jews-christians-egypt-meletian-papyri_1924--jews-and-christians-in-egypt-part-ii-the-meletian-schism-pp",
+  "bell_jews-christians-egypt-meletian-papyri_1924--jews-and-christians-in-egypt-part-ii-the-meletian-schism-pp--melitian"
+ ],
+ "work_lines": [
+  3135,
+  7244
+ ],
+ "in_brief": "Papyrus letters and one contract linked to a Meletian monastery in Egypt, edited by H. I. Bell in 1924 with English translations. Nearly all the letters are to a priest, Apa Paiéous. The papers include a contract of 334 and a report of violence by Athanasius's supporters. That report gives one side only.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The papyri come from several writers, among them Callistus, Heriéous, Charisius and Pennes. H. I. Bell prepared the Greek texts and W. E. Crum edited the three Coptic letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "Mr. W. E. Crum has kindly edited"
+    },
+    {
+     "line": 4686,
+     "words": "my beloved brother Apa Paiéou and Patabeit, priests, Callistus"
+    },
+    {
+     "line": 5567,
+     "words": "Heriéous greeting in the Lord"
+    },
+    {
+     "line": 6443,
+     "words": "Apa Paiéous, Charisius very many"
+    },
+    {
+     "line": 6630,
+     "words": "Apa Paiéous, Pennes, very many greetings"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The contract (papyrus 1913) is dated Phamenoth 23 in the consulship of Optatus and Paulinus, which Bell gives as 19 March 334.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3585,
+     "words": "PAPYRUS 1913.—19 March, A.D. 334."
+    },
+    {
+     "line": 3898,
+     "words": "In the consulship of Flavius Optatus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Bell says the letters are undated. He puts the whole collection probably in 330-340, and judges it highly probable that Callistus wrote in May or June 335.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3463,
+     "words": "The letters are all undated"
+    },
+    {
+     "line": 3467,
+     "words": "probably the whole collection dates from the decennium 330-40"
+    },
+    {
+     "line": 4346,
+     "words": "to make it highly probable"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The contract places the monastery of Hathor in the eastern desert of the Upper Cynopolite nome. Bell concludes Paiéous lived there, since a Coptic letter calls him Paiéous of P-hathor.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3901,
+     "words": "the eastern desert of the Upper Cynopolite"
+    },
+    {
+     "line": 3487,
+     "words": "In the Coptic letter 1920 just referred to Paiéous is"
+    },
+    {
+     "line": 3950,
+     "words": "There can be no doubt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Bell reports that, with one certain and one doubtful exception, all the pieces are letters to (or by) a priest, Apa Paiéous, alone or with others. The contract addresses the monastery's Priors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3459,
+     "words": "all are letters addressed"
+    },
+    {
+     "line": 3900,
+     "words": "to the Priors of the monastery of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The matters are practical and pressing: appointing a deputy, reporting violence, raising money for a debtor, asking for prayers, sending food, and ordering a cloak.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3907,
+     "words": "it is necessary for me to appoint a deputy"
+    },
+    {
+     "line": 4687,
+     "words": "We wish you to know the events"
+    },
+    {
+     "line": 5572,
+     "words": "besought us to make application"
+    },
+    {
+     "line": 6158,
+     "words": "you may lift up your hands"
+    },
+    {
+     "line": 6449,
+     "words": "behold I have sent you dates"
+    },
+    {
+     "line": 6802,
+     "words": "respecting the fashion"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "These are private papyrus letters and one legal contract, printed with Greek or Coptic text, English translation, and long introductions and notes by the editors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3461,
+     "words": "Of the two exceptions, one"
+    },
+    {
+     "line": 6443,
+     "words": "To the most valued and beloved father"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Bell stresses that the papyri come from the Meletian side. He values Callistus's letter as a check on the partial tradition of the party that later triumphed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3456,
+     "words": "the papyri which follow are the more valuable"
+    },
+    {
+     "line": 3535,
+     "words": "it supplements the biased and partial evidence"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Bell warns that Callistus gives one side only. The facts, he says, can hardly be doubted, but there may have been a justification the letter does not show.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4383,
+     "words": "Yet it must not be forgotten that the letter of Callistus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Callistus blames Athanasius's adherents for a raid with soldiers, and apparently Athanasius himself for imprisonments and banishments. Bell says Athanasius passes over such charges in silence, and concludes they were partly true.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4693,
+     "words": "So the adherents of Athanasius, hearing of it"
+    },
+    {
+     "line": 4736,
+     "words": "for he carried off a Bishop"
+    },
+    {
+     "line": 4356,
+     "words": "says nothing of those which accused him of violence"
+    },
+    {
+     "line": 4357,
+     "words": "these charges were in part"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Bell holds the schism began over how to readmit the lapsed, not doctrine. He discounts Athanasius's statement that Meletius was deposed partly for sacrificing to idols.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3167,
+     "words": "The schism had no doctrinal origin"
+    },
+    {
+     "line": 3154,
+     "words": "that Meletius was"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The contract's maker is Pageus, priest of Hipponon. Bell thinks it unlikely that this name is the same as Paiéous, the man to whom the letters are sent.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3899,
+     "words": "Aurelius Pageus son of Horus"
+    },
+    {
+     "line": 3941,
+     "words": "cannot suppose Paiéous to have called himself"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Bell is unsure whether letter 1921 is from Paiéous, as its address says, or to him. He thinks 1922 probably belongs to this archive, but says this is doubtful.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6885,
+     "words": "it is apparently a letter from, not to"
+    },
+    {
+     "line": 7106,
+     "words": "Hence it must be considered doubtful"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The texts are Greek and Coptic. Bell counts three Coptic letters and calls the Greek mostly of a vulgar, or colloquial, kind.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3522,
+     "words": "three of the letters are in"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The British Museum acquired the papyri in 1922 and 1923. Many are damaged: in the contract, the list of the deputy's duties is badly rubbed, and restorations are partly conjectural.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "a part of a joint purchase"
+    },
+    {
+     "line": 3457,
+     "words": "They were acquired on two occasions"
+    },
+    {
+     "line": 3778,
+     "words": "precisely this portion of the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "edition",
+   "statement": "This is Bell's 1924 edition in scanned text, with badly garbled Greek and Coptic. The scan often prints papyrus number 1913, the contract, as 1918, which is Charisius's letter.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "OCR quality: the interlinear Greek/Coptic apparatus"
+    },
+    {
+     "line": 3585,
+     "words": "PAPYRUS 1913.—19 March"
+    },
+    {
+     "line": 3461,
+     "words": "one (1918) is a contract"
+    },
+    {
+     "line": 6376,
+     "words": "PAPYRUS 1918."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where each letter was written: Bell's introduction and the introductions and translations of papyri 1913-1922, lines 3135-7244"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Bell on how the Meletian schism began",
+   "ref": "Part II, introduction",
+   "lines": [
+    3138,
+    3319
+   ],
+   "anchor": {
+    "line": 3167,
+    "words": "The schism had no doctrinal origin"
+   },
+   "speaker": "H. I. Bell, the 1924 editor",
+   "questions": [
+    "C9.S2",
+    "C6.S3"
+   ],
+   "establishes": "Bell's account: a quarrel in the persecution over readmitting the lapsed, between Peter of Alexandria and Meletius; rival clergy; then the Council of Nicaea's compromise.",
+   "limit": "A modern editor's reconstruction of 1924 from conflicting sources, not the papyri speaking. Bell notes that the later Meletian schism at Antioch is a different one. The scan is rough in the footnotes."
+  },
+  {
+   "id": "p2",
+   "label": "A priest appoints a deputy before going to Caesarea",
+   "ref": "Papyrus 1913, translation",
+   "lines": [
+    3898,
+    3922
+   ],
+   "anchor": {
+    "line": 3902,
+    "words": "Whereas sacred Imperial letters have been sent up"
+   },
+   "speaker": "Aurelius Pageus, priest, in a legal contract",
+   "questions": [
+    "C6.S3",
+    "C6.S1"
+   ],
+   "establishes": "Constantine summoned bishops, priests and others, Pageus included, to Caesarea; the monks approved his brother Gerontius to run the monastery's affairs until he returned.",
+   "limit": "One monastery's legal document, with gaps and doubtful words; Bell calls the phrase on the meeting's purpose uncertain. It shows a summons and an appointment, not what happened at Caesarea or whether Pageus went."
+  },
+  {
+   "id": "p3",
+   "label": "Callistus reports soldiers beating Meletian brethren",
+   "ref": "Papyrus 1914, translation",
+   "lines": [
+    4686,
+    4763
+   ],
+   "anchor": {
+    "line": 4693,
+    "words": "So the adherents of Athanasius, hearing of it"
+   },
+   "speaker": "Callistus, writing to Apa Paiéou and Patabeit",
+   "questions": [
+    "C9.S5",
+    "C14.S6"
+   ],
+   "establishes": "Callistus reports drunken soldiers brought by Athanasius's adherents, brethren beaten and thrown out of Nicopolis, a bishop, priest and deacon imprisoned, and seven bishops made to leave the country.",
+   "limit": "One partisan's account of events at Alexandria. Parts are broken or obscure. He attributes the raid to Athanasius's adherents; the later measures he lays on \"he\", whom Bell takes to be Athanasius.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p4",
+   "label": "Bell weighs Callistus's charges against Athanasius",
+   "ref": "Introduction to papyrus 1914",
+   "lines": [
+    4345,
+    4396
+   ],
+   "anchor": {
+    "line": 4383,
+    "words": "Yet it must not be forgotten that the letter of Callistus"
+   },
+   "speaker": "H. I. Bell, the 1924 editor",
+   "questions": [
+    "C16.S1",
+    "C16.S3"
+   ],
+   "establishes": "Bell says the Meletian letter shows the other side, finds the violence charges partly true, yet warns it is one-sided and faults both parties' conduct.",
+   "limit": "An editor's judgement from 1924, including his date of 335. It should not be quoted as the voice of any ancient writer."
+  },
+  {
+   "id": "p5",
+   "label": "An appeal to free a debtor's children",
+   "ref": "Papyrus 1915, translation",
+   "lines": [
+    5567,
+    5594
+   ],
+   "anchor": {
+    "line": 5569,
+    "words": "Since therefore our brother Pamonthius"
+   },
+   "speaker": "Heriéous, writing to Paiéous",
+   "questions": [
+    "C10.S4",
+    "C10.S2"
+   ],
+   "establishes": "A former wine-dealer, ruined by officials' demands and debt, has had his young children carried off; Heriéous asks help to recover them, citing the duty to support the weak.",
+   "limit": "One case and one appeal; bracketed and doubtful words remain. A second letter on the same case, papyrus 1916 (translated just after), says the senders have already given beyond their means."
+  },
+  {
+   "id": "p6",
+   "label": "A man asks for prayer after a transgression",
+   "ref": "Papyrus 1917, translation",
+   "lines": [
+    6151,
+    6194
+   ],
+   "anchor": {
+    "line": 6158,
+    "words": "you may lift up your hands to our Master God"
+   },
+   "speaker": "Horion, writing to Apa Paiéou",
+   "questions": [
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "The writer asks Paiéou to pray with lifted hands for his sins, after a fall, and to have others pray for him, cell to cell.",
+   "limit": "One man's request in confused Greek; several phrases are uncertain. The fault itself is not clearly stated."
+  },
+  {
+   "id": "p7",
+   "label": "Food sent to Apa Paiéous",
+   "ref": "Papyrus 1918, translation",
+   "lines": [
+    6443,
+    6454
+   ],
+   "anchor": {
+    "line": 6449,
+    "words": "behold I have sent you dates"
+   },
+   "speaker": "Charisius, writing to Apa Paiéous",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Charisius sends dates, lentil meal, grapes and sweet olives, offers to send more, and hopes to visit.",
+   "limit": "One dispatch on one occasion. Bell takes it to illustrate one way the monks were supplied; it does not by itself show what they usually ate."
+  }
+ ]
+}

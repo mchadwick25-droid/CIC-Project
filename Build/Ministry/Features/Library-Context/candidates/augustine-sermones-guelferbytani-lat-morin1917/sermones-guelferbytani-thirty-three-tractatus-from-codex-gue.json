@@ -1,0 +1,488 @@
+{
+ "schema_version": 1,
+ "work_key": "augustine-sermones-guelferbytani-lat-morin1917/sermones-guelferbytani-thirty-three-tractatus-from-codex-gue",
+ "file": "augustine_sermones-guelferbytani-lat_morin1917.txt",
+ "title": "Thirty-three sermons from the Wolfenbuettel manuscript, edited as Augustine's (Morin 1917)",
+ "row_ids": [
+  "augustine_sermones-guelferbytani-lat_morin1917--sermones-guelferbytani-thirty-three-tractatus-from-codex"
+ ],
+ "work_lines": [
+  1775,
+  10292
+ ],
+ "in_brief": "Thirty-three Latin sermons on church feasts, rites and saints, edited by Germain Morin in 1917 from one ninth-century manuscript that names no sure author. Morin judged them Augustine's. He rebuilt one from several witnesses, and issued them again in 1930. The held scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A set of thirty-three sermons, headed by subject: among them the creed, the Passion, Easter week, saints and martyrs, a bishop's ordination and a Gospel story.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1775,
+     "words": "TRACTATVS TRIQINTA TRES"
+    },
+    {
+     "line": 8364,
+     "words": "DE NATALE SANCTORUM SCILITANORUM"
+    },
+    {
+     "line": 9170,
+     "words": "DE ORDINATIONE EPISCOPI"
+    },
+    {
+     "line": 9975,
+     "words": "DE MULIERE CANANEA"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The manuscript came down with no sure author named. Morin counts thirty-two items in it, new at least in part, as undoubtedly Augustine's; others he judges altered, or by other writers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "inter Wissemburgenses sine"
+    },
+    {
+     "line": 1687,
+     "words": "32 baud minus Augustini fetus sunt indubitati"
+    },
+    {
+     "line": 1669,
+     "words": "9 genuinis licet et ipsi accensendi"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Morin says he once doubted that the sermon on the Canaanite woman was Augustine's, because of the psalm wording it quotes, and later set that doubt aside.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1592,
+     "words": "a me aliquando dubitatum fuit"
+    },
+    {
+     "line": 1598,
+     "words": "tiquiorem translationem pertinere"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Sermon XXI is Morin's restoration: he cut what he judged interpolations and built the text from three witnesses. The manuscript's own opening differs from the printed one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1097,
+     "words": "uel breuem allocutionem primum ab integro"
+    },
+    {
+     "line": 5849,
+     "words": "sermo in G exorditur"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Sermon XI came down badly disordered. Morin distinguishes at least seven fragments in it and says its sentences are often damaged by gaps.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 726,
+     "words": "septem saltern in ea fragmenta"
+    },
+    {
+     "line": 746,
+     "words": "tot inter rimas hiatusque sententiarum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with many misread letters, and footnotes break into the sermons. Check wording against a page image before quoting.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "nothing stripped, normalized or corrected"
+    },
+    {
+     "line": 9986,
+     "words": "quoniam in te conf isa est"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Morin edits from Wolfenbuettel codex Guelferbytanus 4096, which he dates to the ninth century in north Germany. It has lost leaves at beginning and end.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 156,
+     "words": "saeculo IX, et quidem in Qermania"
+    },
+    {
+     "line": 158,
+     "words": "initio et fine mutilus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Morin's 1917 first edition prints the Latin with his commentary. He leaves out the closing 'amen', which he thinks the compiler added.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Morin's first edition of the 33 sermons"
+    },
+    {
+     "line": 2416,
+     "words": "cum compositoris homiliarii"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Morin conjectures that Caesarius of Arles put together the manuscript's whole collection of ninety-five items, about the time of the siege of Arles in 508.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1656,
+     "words": "Summa igitur totius descriptionis"
+    },
+    {
+     "line": 1747,
+     "words": "collectionem sub idem tempus confectam"
+    },
+    {
+     "line": 1749,
+     "words": "hoc quoque inter cetera s. episcopus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The ordination sermon recalls a speech at 'our conference' with the Donatists. Morin dates the sermon shortly after the Carthage conference of 411.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 9822,
+     "words": "gestis collationis nostrae clamauit"
+    },
+    {
+     "line": 1497,
+     "words": "post collationem Garthaginiensem an. 411"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "place",
+   "statement": "The sermon on the Scillitan martyrs is headed as given in the Basilica Novarum. Morin takes it to have been preached at Carthage on their feast.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 8365,
+     "words": "IN BASILICA NOVARUM"
+    },
+    {
+     "line": 1376,
+     "words": "Carthagine recurrente Scillitanorum sollemnitate"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The sermons address church gatherings, including candidates who have given in their names for baptism, the newly baptised, and a congregation about to receive a new bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1870,
+     "words": "qui nomina uestra dedistis"
+    },
+    {
+     "line": 3125,
+     "words": "jos in nouam uitam regenerati"
+    },
+    {
+     "line": 9176,
+     "words": "dei episcopus ordinatur"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The preacher speaks from within the Catholic church and argues sharply against Donatists, other heretics and Jews. His account of them is one side's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2476,
+     "words": "Peiores autem ludaeis heretici"
+    },
+    {
+     "line": 7555,
+     "words": "Heretici autem et"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The sermons are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 1775,
+     "words": "TRACTATVS TRIQINTA TRES"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "Many sermons are tied to a church occasion: handing over the creed, Easter night and week, martyrs' and apostles' days, Cyprian's feast, or an ordination.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2303,
+     "words": "Ad octo dies reddituri estis"
+    },
+    {
+     "line": 2727,
+     "words": "DE NOCTE SANCTA I."
+    },
+    {
+     "line": 7062,
+     "words": "DE NATALE SANCTI CYPRIANI I."
+    },
+    {
+     "line": 9176,
+     "words": "dei episcopus ordinatur"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Nine more texts from the manuscript follow as an appendix. In 1930 Morin issued the sermons again and accepted a thirty-fourth as Augustine's, the seventh in that appendix.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10303,
+     "words": "TRACTATVS NOVEM"
+    },
+    {
+     "file": "augustine_sermones-post-maurinos-reperti-lat_morin1930.txt",
+     "line": 32506,
+     "words": "In quibus profecto principem locum obtinent"
+    },
+    {
+     "file": "augustine_sermones-post-maurinos-reperti-lat_morin1930.txt",
+     "line": 32530,
+     "words": "quadam scrupulositate praeoccupatus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "dates for the other sermons and for the set as preached: Morin's preface, lines 148-1760"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The creed handed to candidates for baptism",
+   "ref": "I, De symbolo",
+   "lines": [
+    1864,
+    2312
+   ],
+   "anchor": {
+    "line": 2303,
+    "words": "Ad octo dies reddituri estis"
+   },
+   "speaker": "The preacher, to candidates for baptism",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Candidates are to give the creed back in eight days, taught by those who sponsor them, and not be afraid: one who slips in a word must not slip in faith.",
+   "limit": "One preacher's instruction for one rite; it shows what candidates were asked to do here, not how every church did it."
+  },
+  {
+   "id": "p2",
+   "label": "Bread and cup explained to the newly baptised",
+   "ref": "VII, De dominica sanctae Paschae",
+   "lines": [
+    3123,
+    3254
+   ],
+   "anchor": {
+    "line": 3136,
+    "words": "accedit sanctificatio, et panis"
+   },
+   "speaker": "The preacher, to the newly baptised",
+   "questions": [
+    "C7.S2",
+    "C7.S1"
+   ],
+   "establishes": "Sanctification makes the bread and wine the body and blood of Christ; many grains in one loaf picture the church's unity. The people's Amen and responses are explained.",
+   "limit": "An Easter address by one preacher. It shows how he explained the rite to beginners, not every teaching about it."
+  },
+  {
+   "id": "p3",
+   "label": "What a bishop is: servant of many",
+   "ref": "XXXII, De ordinatione episcopi, sections 1-7",
+   "lines": [
+    9170,
+    9503
+   ],
+   "anchor": {
+    "line": 9182,
+    "words": "seruum esse multorum"
+   },
+   "speaker": "A bishop preaching at another bishop's ordination",
+   "questions": [
+    "C6.S1",
+    "C6.S6"
+   ],
+   "establishes": "A bishop must serve those he leads; one who seeks only the title is not truly a bishop. The text on 'husband of one wife' is read, with no wife held better.",
+   "limit": "A bishop's ideal of his own office, spoken at one ordination. It does not show how bishops behaved."
+  },
+  {
+   "id": "p4",
+   "label": "When a bishop lives badly",
+   "ref": "XXXII, De ordinatione episcopi, sections 8-10",
+   "lines": [
+    9504,
+    9712
+   ],
+   "anchor": {
+    "line": 9640,
+    "words": "Si ergo et mali possunt dicere bona"
+   },
+   "speaker": "The preacher, to the congregation at an ordination",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "The people's hope must not rest in any bishop. Do the good a bad bishop teaches, not what he does; his life is no excuse for theirs.",
+   "limit": "One bishop's answer to unworthy leaders. It speaks to what the people should do, in a sermon at an ordination."
+  },
+  {
+   "id": "p5",
+   "label": "An appeal against the Donatist separation",
+   "ref": "XXXII, De ordinatione episcopi, sections 11-12",
+   "lines": [
+    9713,
+    9851
+   ],
+   "anchor": {
+    "line": 9821,
+    "words": "Aduocatus ipsorum, defensor ipsorum"
+   },
+   "speaker": "A Catholic preacher, about the Donatists",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Bad bishops give no ground for leaving. The Gospel shows Christ's church spread through all nations, not confined to Africa; the preacher says he wants to share it, not possess it alone.",
+   "limit": "A Catholic case in a live quarrel. Donatist objections appear only as the preacher frames them."
+  },
+  {
+   "id": "p6",
+   "label": "Martyrs do not throw themselves to death",
+   "ref": "XXVIII, De natale sancti Cypriani 3",
+   "lines": [
+    7473,
+    7912
+   ],
+   "anchor": {
+    "line": 7644,
+    "words": "Praecipitate uos, angeli uos suscipiunt"
+   },
+   "speaker": "A preacher on Cyprian's feast, against the Donatists",
+   "questions": [
+    "C9.S2",
+    "C13.S5"
+   ],
+   "establishes": "Seeking one's own death, as by leaping from heights, is called the devil's suggestion. Cyprian did not offer himself, yet confessed Christ when tried. The preacher trusts the saints' prayers to help the living.",
+   "limit": "Hostile testimony about Donatist practice; the preacher's charges are not an account by those accused."
+  },
+  {
+   "id": "p7",
+   "label": "The rich man, Lazarus and what was condemned",
+   "ref": "XXX, De natale sanctorum Scillitanorum, sections 3-5",
+   "lines": [
+    8547,
+    8835
+   ],
+   "anchor": {
+    "line": 8698,
+    "words": "non in diuite illo diui"
+   },
+   "speaker": "The preacher, to the congregation on a martyrs' feast",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "The rich man was punished for cruelty, pride and unbelief, not for wealth; Abraham was rich too. Have what you can, without greed, and use it in faithfulness.",
+   "limit": "One sermon's reading of a parable, which also warns the poor that poverty without faith saves nobody."
+  },
+  {
+   "id": "p8",
+   "label": "Praying, struggling with desire, and things to avoid",
+   "ref": "XXXIII, De muliere Cananea",
+   "lines": [
+    9975,
+    10232
+   ],
+   "anchor": {
+    "line": 10190,
+    "words": "Cauete ebriositatem"
+   },
+   "speaker": "The preacher, to the congregation",
+   "questions": [
+    "C7.S3",
+    "C10.S5",
+    "C13.S6"
+   ],
+   "establishes": "Ask persistently; fight desire with God's help and pray daily for pardon. Among things to shun he lists amulets, spells, usury and dealings with moneylenders.",
+   "limit": "One preacher's exhortation. A list of warnings shows what he opposed, not how common it was."
+  }
+ ]
+}

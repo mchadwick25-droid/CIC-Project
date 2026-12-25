@@ -1,0 +1,476 @@
+{
+ "schema_version": 1,
+ "work_key": "cassian-institutes-and-contra-nestorium-petschenig/john-cassian-de-institutis-coenobiorum-the-institutes-latin",
+ "file": "cassian_institutes-and-contra-nestorium_petschenig1888.txt",
+ "title": "Cassian's Institutes of the monasteries and the eight principal faults (Latin)",
+ "row_ids": [
+  "cassian_institutes-and-contra-nestorium_petschenig1888--institutes-latin"
+ ],
+ "work_lines": [
+  7786,
+  20409
+ ],
+ "in_brief": "Cassian's Latin handbook on monastic customs of the East and on eight principal faults, written at Bishop Castor's request for a new monastery. This 1888 critical text prints all twelve books, including Book VI. The held scan has many reading errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Petschenig prints the work as John Cassian's. He thinks Cassianus, the name in manuscripts, Gennadius and Cassiodorus, was the author's true name, and that John was added later.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 171,
+     "words": "uidetur  fuisse  (Jassiauus"
+    },
+    {
+     "line": 93,
+     "words": "IOHANNIS  CASSIANI"
+    },
+    {
+     "line": 213,
+     "words": "tamquam  sanctius  additum  uidetur"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Birthplace is disputed. A notice from Gennadius, printed by Petschenig, calls Cassian a Scythian by nation; Petschenig doubts this, concludes he was born in Gaul, and suspects Provence, saying this cannot be proved.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7685,
+     "words": "Cassianus  natione  Scytha"
+    },
+    {
+     "line": 305,
+     "words": "Cassianus  iu  prouincia"
+    },
+    {
+     "line": 306,
+     "words": "Proveuce  appellatur,  natus  erat"
+    },
+    {
+     "line": 304,
+     "words": "conuinci  euim  iu  hac  re"
+    },
+    {
+     "line": 322,
+     "words": "Cassiauum  natione  Gallum  fuisse"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Petschenig says Cassian returned from the East, was made a presbyter at Marseilles, lived there for the rest of his life and wrote his works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 527,
+     "words": "Massiliaeque  presbyter  factus"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Petschenig dates the work between 419 and 426, with a question mark on 419, because it addresses Bishop Castor as still alive.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 618,
+     "words": "Hoc  opus  intra  annos  419?"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface says Castor, wishing to found Eastern and above all Egyptian monastic ways in a province without such monasteries, asked Cassian to set out what he saw in Egypt and Palestine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7844,
+     "words": "in  prouincia  siquidom  coenobioruni"
+    },
+    {
+     "line": 7851,
+     "words": "poscis  praecipisque"
+    },
+    {
+     "line": 7852,
+     "words": "instituta  monasteriorum,  quae  por  Aogyptum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface addresses Bishop Castor and wants the account explained in plain language to the brothers in Castor's new monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7807,
+     "words": "boatissime  papa  Castor"
+    },
+    {
+     "line": 7856,
+     "words": "simplici  sormono  fratribus  in  nouolio"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The preface promises monastic customs and rules, and the origins, causes and cures of eight principal faults. It sets aside stories of miracles and wonders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7950,
+     "words": "signorumque  narrationcm  studebo  contexere"
+    },
+    {
+     "line": 7955,
+     "words": "instituta  eorum  tantummodo  ac  monasteriorum  regulas"
+    },
+    {
+     "line": 7956,
+     "words": "uitiorum,  quae  octo  ab  eis  designantur"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Cassian writes from what he tried, learned and saw among these monks from his youth. He says that after many years away he can no longer recall it all in full.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7863,
+     "words": "a  puoritia  nostra  intor  oosdom"
+    },
+    {
+     "line": 7892,
+     "words": "possumus  ad  intogrum  rctincrc"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He holds the Egyptian and Palestinian rules better than any new arrangement in Gaul, but will soften what climate or habits make too hard there, using Palestinian or Mesopotamian customs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7969,
+     "words": "nequaquam  credens"
+    },
+    {
+     "line": 8000,
+     "words": "institutis  monasteriorum,  quae  per  Palaestinam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The work here is in Latin. Petschenig argues from its style that Cassian had been taught Latin from early childhood.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "Latina  erat  lingua"
+    },
+    {
+     "line": 7789,
+     "words": "Ueteris  instrumenti  narrat  historia"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Michael Petschenig's critical Latin text (CSEL 17, 1888), with apparatus and prolegomena. It prints all twelve books, including Book VI on fornication, which the held NPNF English version leaves out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "RECENSVIT  ET  COMMENTARIO  CRITICO"
+    },
+    {
+     "line": 13870,
+     "words": "LIBER  SEXTUS."
+    },
+    {
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+     "line": 21566,
+     "words": "altogether the translation of this book"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is an uncorrected scan. Letters are often misread and footnotes and page headings break into the text, so check wording against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Not re-transcribed or corrected; OCR noise"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Petschenig reports that the two oldest manuscripts, of the seventh century, held only Books V to XII, and infers these were issued separately, by Cassian or soon after him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 612,
+     "words": "antiquissimis  enim  codicibus  Casinensi"
+    },
+    {
+     "line": 613,
+     "words": "tantum  libri  V — XII  continebantur"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The preface names Basil and Jerome among earlier writers on these matters. Cassian will take up what predecessors left untouched, since, he says, they tried to describe things heard rather than experienced.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7908,
+     "words": "sanctum  Basiliuni  ct  Hioronymuni"
+    },
+    {
+     "line": 7947,
+     "words": "iutacta  relicta  sunt  ab  anterioribus"
+    },
+    {
+     "line": 7948,
+     "words": "audita  potius  quam  experta"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Cassian says these books deal with outward conduct and community rules, while the planned conferences will deal with inner discipline, perfection of heart and the life of hermits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8988,
+     "words": "ad  exterioris  hominis  obseruantiam"
+    },
+    {
+     "line": 8989,
+     "words": "illi  uero  ad  disciplinam  interioris"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Petschenig quotes Cassiodorus commending Cassian to monks, yet warning that Prosper rightly faulted him on free will. The NPNF translator says Prosper's criticism was aimed at the Conferences, a separate work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6546,
+     "words": "suscepta  esse  in  primis  Cassiodorius"
+    },
+    {
+     "line": 6565,
+     "words": "de  libero  arbitrio  a  beato  Prospero"
+    },
+    {
+     "file": "npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+     "line": 15773,
+     "words": "objectionable tenets by a direct criticism of"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Twelve psalms: the singer who vanished",
+   "ref": "Book II, chs. 5-6",
+   "lines": [
+    8742,
+    8880
+   ],
+   "anchor": {
+    "line": 8742,
+    "words": "Nam  cum  in  primordiis  fidei"
+   },
+   "speaker": "Cassian, reporting a story of the early Egyptian fathers",
+   "questions": [
+    "C7.S3",
+    "C7.S8"
+   ],
+   "establishes": "Cassian says early monks, taught by Mark's rule, met to fix the number of psalms; one sang eleven and a twelfth with alleluia, then vanished. They took it as angelic teaching.",
+   "limit": "A founding story told long after, to support one rule; it shows what Cassian presents as tradition, not what happened in Mark's time."
+  },
+  {
+   "id": "p2",
+   "label": "How Egyptian monks prayed and sang",
+   "ref": "Book II, chs. 7-11",
+   "lines": [
+    8881,
+    9109
+   ],
+   "anchor": {
+    "line": 8891,
+    "words": "apud  illos  ergo  non  ita  est"
+   },
+   "speaker": "Cassian, comparing Egyptian practice with habits in his own region",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "Monks pray standing, kneel briefly, then rise with hands spread. One sings a psalm in sections while others sit; prayers are short and frequent. Cassian never heard his province's sung Gloria in the East.",
+   "limit": "Cassian's admiring account of monastic services, set against faults he sees around him; it does not describe ordinary congregations."
+  },
+  {
+   "id": "p3",
+   "label": "Testing and receiving a newcomer",
+   "ref": "Book IV, chs. 3-7",
+   "lines": [
+    10359,
+    10519
+   ],
+   "anchor": {
+    "line": 10359,
+    "words": "intra  coenobii  recipi  disciplinam"
+   },
+   "speaker": "Cassian, who says he mixes Egyptian and Tabennesiote rules",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "A candidate waits ten days or more outside amid insults, gives up every coin and his own clothes, and serves guests for a year before joining the brothers under an elder.",
+   "limit": "A rule for entering a monastery, not for becoming a Christian; it is Cassian's blended account for a new monastery, not one community's own rule book."
+  },
+  {
+   "id": "p4",
+   "label": "No single rule of fasting fits everyone",
+   "ref": "Book V, ch. 5",
+   "lines": [
+    12276,
+    12327
+   ],
+   "anchor": {
+    "line": 12276,
+    "words": "super  ieiuniorum  modo"
+   },
+   "speaker": "Cassian, passing on a definition he says was handed down to him",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Time, amount and kind of food differ with bodily strength, age and sex, and sickness or old age matters; one rule of restraint is that nobody eats to fullness.",
+   "limit": "Advice for monks fighting gluttony, on how much each should eat; it is not evidence for the church's common fast days or for penance.",
+   "read_with": "Book V, ch. 6, on overeating."
+  },
+  {
+   "id": "p5",
+   "label": "Chastity: more than fasting, and a gift",
+   "ref": "Book VI, chs. 1-6",
+   "lines": [
+    13982,
+    14209
+   ],
+   "anchor": {
+    "line": 13982,
+    "words": "Secundum  nobis  traditione  patrum"
+   },
+   "speaker": "Cassian, giving the fathers' teaching on the second fault",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Fasting alone cannot win chastity; it needs prayer, meditation on scripture, manual work and humility, with attention to the heart. Cassian calls it God's special gift, beyond human strength.",
+   "limit": "Written for monks about their own celibacy. The English version in NPNF leaves this book out; this Latin scan has errors.",
+   "read_with": "Book VI, chs. 7-23, on dreams, fasting and watchfulness."
+  },
+  {
+   "id": "p6",
+   "label": "Despairing sorrow and useful sorrow",
+   "ref": "Book IX, chs. 9-13",
+   "lines": [
+    17023,
+    17096
+   ],
+   "anchor": {
+    "line": 17023,
+    "words": "detestabilius  tristitiae  genus"
+   },
+   "speaker": "Cassian, in his own teaching voice",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "One sorrow drives to despair, as with Cain and Judas; another, over sin or longing for perfection, is gentle and patient. The remedy is hope and thought on promised blessedness.",
+   "limit": "Moral teaching for monks about a fault; it is not a medical account of depression and should not be read as one."
+  },
+  {
+   "id": "p7",
+   "label": "Work that fed guests and prisoners",
+   "ref": "Book X, chs. 22-23",
+   "lines": [
+    18235,
+    18257
+   ],
+   "anchor": {
+    "line": 18235,
+    "words": "per  Aegyptum  patres  eruditi"
+   },
+   "speaker": "Cassian, praising the Egyptian fathers",
+   "questions": [
+    "C10.S4",
+    "C10.S7"
+   ],
+   "establishes": "Egyptian monks took no gifts for their food, fed visiting brothers, and sent food to famine districts in Libya and to prisoners. Cassian says monasteries in his region stay small for lack of such work.",
+   "limit": "Cassian's praise, used to rebuke idleness in his own region; the scale of the giving rests on his word here."
+  },
+  {
+   "id": "p8",
+   "label": "Effort and grace in reaching perfection",
+   "ref": "Book XII, chs. 13-18",
+   "lines": [
+    19471,
+    19787
+   ],
+   "anchor": {
+    "line": 19489,
+    "words": "Nec  hoc  dico  ut  humanos"
+   },
+   "speaker": "Cassian, saying he states the opinion of the elders, not his own",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Perfection needs human effort, yet effort cannot reach it without God's grace, which is ready once good will is offered. God sometimes draws people to salvation unwilling and turns free will towards virtue.",
+   "limit": "Argued against pride in monks, as the elders' view. Cassiodorus, quoted by Petschenig, warned readers about Cassian's teaching on free will.",
+   "read_with": "Book XII, chs. 9-12."
+  }
+ ]
+}

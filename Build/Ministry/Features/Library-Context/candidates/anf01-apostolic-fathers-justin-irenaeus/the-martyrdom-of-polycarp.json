@@ -152,7 +152,7 @@
     {
       "id": "c9",
       "field": "date",
-      "statement": "The year of death is disputed: an ANF note says about 167; McGiffert says 154-156, probably 155. The translators' notice says the letter is commonly placed mid-century, but some date it much later.",
+      "statement": "The year of death is disputed: an ANF note says about 167; McGiffert says probably 155, a date he calls almost universally accepted. The translators' notice says some date the letter much later than mid-century.",
       "basis": "editor",
       "confidence": "Contested",
       "anchors": [
@@ -163,6 +163,11 @@
         {
           "line": 23049,
           "words": "between 154 and 156 (probably in 155)",
+          "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
+        },
+        {
+          "line": 23054,
+          "words": "and the date is now almost universally accepted",
           "file": "npnf201_eusebius-church-history-life-of-constantine.xml"
         },
         {

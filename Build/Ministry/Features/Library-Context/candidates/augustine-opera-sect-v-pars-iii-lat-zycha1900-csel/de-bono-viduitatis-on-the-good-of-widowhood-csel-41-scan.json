@@ -134,7 +134,7 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "One section warns against talk that denies the need to pray against temptation. Augustine calls those behind it enemies of the grace of Christ.",
+   "statement": "One section warns against talk that denies the need to pray against temptation. He calls some behind it enemies of Christ's grace, but adds that dear friends are caught in the error without malice.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -145,6 +145,10 @@
     {
      "line": 17388,
      "words": "inimici gratiae Christi, per quos snadetur"
+    },
+    {
+     "line": 17487,
+     "words": "quosdam fratres nostros amicissimos"
     }
    ]
   },
@@ -219,6 +223,42 @@
      "words": "lat (with Latin apparatus criticus"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The English edition's note reports an objection: the fourth Council of Carthage judged vowed widows who marry guilty of adultery, while Augustine here treats such marriages as real. It thinks the two can be reconciled.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 35783,
+     "words": "An objection has been raised"
+    },
+    {
+     "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+     "line": 35790,
+     "words": "are not wholly irreconcileable"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Near the end he mentions a letter on prayer he wrote to Juliana's aged mother, and directs her daughter, a vowed virgin, to his book On Holy Virginity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18016,
+     "words": "ut matri uestrae iam"
+    },
+    {
+     "line": 18022,
+     "words": "uirgo autem sancta proles uestra"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -263,7 +303,7 @@
    "questions": [
     "C8.S4"
    ],
-   "establishes": "He judges that a vowed woman who marries commits a grave fall, yet her marriage is a real marriage, and husbands and wives should not be separated as adulterers.",
+   "establishes": "He judges a vowed woman's lapse into marriage worse than adultery, yet her marriage is a real marriage. Husbands and wives should not be separated as if they were adulterers.",
    "limit": "Augustine's own judgement against others' opinion. It does not show what discipline any church applied."
   },
   {
@@ -288,16 +328,16 @@
   {
    "id": "p4",
    "label": "Grace, free will and prayer",
-   "ref": "chs. 17.21-22",
+   "ref": "chs. 17.21-18.22",
    "lines": [
     17363,
-    17465
+    17542
    ],
    "anchor": {
     "line": 17388,
     "words": "inimici gratiae Christi, per quos snadetur"
    },
-   "speaker": "Augustine, reporting and answering unnamed opponents",
+   "speaker": "Augustine, reporting and answering unnamed opponents, some of them his friends",
    "questions": [
     "C4.S1",
     "C4.S3"
@@ -319,8 +359,7 @@
    },
    "speaker": "Augustine",
    "questions": [
-    "C10.S2",
-    "C7.S3"
+    "C10.S2"
    ],
    "establishes": "He urges widows toward reading, prayer, psalms and good works, warns that love of money can replace desire, and commends alms to the poor with fasting and vigils that do not harm health.",
    "limit": "Pastoral counsel written to a household with property; it shows what he advised, not what widows did."

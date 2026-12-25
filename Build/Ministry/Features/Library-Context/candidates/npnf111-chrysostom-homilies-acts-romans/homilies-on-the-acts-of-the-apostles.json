@@ -1,0 +1,410 @@
+{
+ "schema_version": 1,
+ "work_key": "npnf111-chrysostom-homilies-acts-romans/homilies-on-the-acts-of-the-apostles",
+ "file": "npnf111_chrysostom-homilies-acts-romans.xml",
+ "title": "Chrysostom's Homilies on the Acts of the Apostles",
+ "row_ids": [
+  "npnf111_chrysostom-homilies-acts-romans--homilies-on-the-acts-of-the-apostles"
+ ],
+ "work_lines": [
+  897,
+  37697
+ ],
+ "in_brief": "Fifty-five sermons on Acts, which the edition says John Chrysostom preached at Constantinople as archbishop. The preacher explains the book and presses moral lessons on his hearers. They reach us from another's notes, unrevised, and in places the text is badly confused.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The edition's heading gives the work to St. John Chrysostom, Archbishop of Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 910,
+     "words": "By St. John"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "The Oxford preface reports that Erasmus hinted a doubt that the work was Chrysostom's, finding its style clipped and abrupt. His Latin was made mostly from the later, smoothed Greek text.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 668,
+     "words": "In his Preface, however, he considerably abates the severity"
+    },
+    {
+     "line": 670,
+     "words": "quod stylus concisum quiddam et abruptum"
+    },
+    {
+     "line": 658,
+     "words": "came into the hands of Erasmus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "In Homily 44 the preacher says 'we' have now passed three years exhorting the hearers, often every third or seventh day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31830,
+     "words": "we also have now"
+    },
+    {
+     "line": 31838,
+     "words": "night and day exhorting you, but doing this, often every third day"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Oxford preface says the course began in the Easter weeks of Chrysostom's third year as archbishop, A.D. 400. The note on the heading says only the second or third year.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 580,
+     "words": "in the Easter weeks of the third year"
+    },
+    {
+     "line": 583,
+     "words": "400), the Capital of the East was"
+    },
+    {
+     "line": 914,
+     "words": "in the second or third year of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "An editors' note on the heading says the sermons were preached at Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 914,
+     "words": "Sermons were preached at Constantinople"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preacher addresses a congregation in which, he complains, many put off baptism until their last breath.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1806,
+     "words": "many are putting off their"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The preacher says many people do not even know this book exists, so he has taken it up to bring it into view.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 940,
+     "words": "persons this Book is so little known"
+    },
+    {
+     "line": 960,
+     "words": "For this reason especially I have taken this"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "These fifty-five sermons expound and exhort. The Oxford preface praises their moral sections on subjects such as delayed baptism, prayer, alms and oaths.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 883,
+     "words": "Ethica it is perhaps not too much to affirm"
+    },
+    {
+     "line": 887,
+     "words": "subjects of which they treat: for example, On the delay of Baptism"
+    },
+    {
+     "line": 37236,
+     "words": "Homily LV. Acts XXVIII"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The preacher speaks as a bishop: he describes a bishop's burdens from his own experience and counts himself among 'us bishops'.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3243,
+     "words": "otherwise than it is, but as I find it in my own actual experience"
+    },
+    {
+     "line": 3387,
+     "words": "wishing to put us bishops to shame"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The sermons are translated from Greek. The English was first made from Savile's printed text, then corrected by H. Browne to match an older text he restored.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 549,
+     "words": "Translation was originally made from Savile"
+    },
+    {
+     "line": 554,
+     "words": "restored the Text and corrected the Translation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the 1889 American revision, by George B. Stevens, of the Oxford translation by Walker, Sheppard and Browne.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 392,
+     "words": "preparation of this volume of Chrysostom"
+    },
+    {
+     "line": 495,
+     "words": "rev. J. WALKER"
+    },
+    {
+     "line": 466,
+     "words": "George B. Stevens"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The Oxford preface says the sermons were not written beforehand; the text comes from notes taken during preaching, never revised by the preacher.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 590,
+     "words": "were originally prepared in writing: certainly these were not"
+    },
+    {
+     "line": 592,
+     "words": "the preaching, can never have been revised by the Preacher"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editors say two very different Greek texts survive. They translated the older, rougher one and judge the smoother one a later reworking.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 641,
+     "words": "For there is another and a"
+    },
+    {
+     "line": 724,
+     "words": "that it is the work of some scribe"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Stevens warns that the reports of the sermons are often hopelessly confused, so that the preacher's meaning cannot be fixed with confidence. He limits this to part of the exposition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 404,
+     "words": "original text of the Homilies on Acts is a serious"
+    },
+    {
+     "line": 408,
+     "words": "only a part of the exposition"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Oxford editors rearranged many passages they judged out of order, and marked the manuscript order with letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 807,
+     "words": "attempts we have indicated by letters the order"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The Oxford preface gives Cassiodorus as the earliest to mention these homilies. He had fifty-five of them, by John, Bishop of Constantinople, put into Latin; that version is lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 611,
+     "words": "The earliest mention of our"
+    },
+    {
+     "line": 616,
+     "words": "This version unfortunately is lost"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Against putting off baptism until death",
+   "ref": "Homily I",
+   "lines": [
+    1617,
+    1884
+   ],
+   "anchor": {
+    "line": 1643,
+    "words": "wicked. And the Laver of Baptism helps not a whit"
+   },
+   "speaker": "The preacher, answering hearers' excuses, which he voices himself",
+   "questions": [
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "He holds that sins after baptism are punished more heavily, that repentance still offers forgiveness, and that delaying baptism to the deathbed is wrong.",
+   "limit": "One preacher's urging to his own hearers. The quoted excuses are voiced to be answered. Stevens's footnote on early baptism teaching is the editor's, not the sermon's."
+  },
+  {
+   "id": "p2",
+   "label": "A bishop's burdens and the scramble for office",
+   "ref": "Homily III",
+   "lines": [
+    3180,
+    3428
+   ],
+   "anchor": {
+    "line": 3197,
+    "words": "Did you but know that a Bishop is bound"
+   },
+   "speaker": "The preacher, speaking of bishops, himself included",
+   "questions": [
+    "C6.S8",
+    "C6.S1"
+   ],
+   "establishes": "He says men seek the bishop's office for dignity and ease, that it brings blame and anxiety, and that canvassing for it is like Simon Magus.",
+   "limit": "A rhetorical warning from one officeholder. It shows what he criticised, not how common it was. The report may be imperfect in places."
+  },
+  {
+   "id": "p3",
+   "label": "A thought experiment: sharing all goods in the city",
+   "ref": "Homily XI",
+   "lines": [
+    9046,
+    9231
+   ],
+   "anchor": {
+    "line": 9129,
+    "words": "This was also a help to them against"
+   },
+   "speaker": "The preacher, explaining Acts 4 and addressing his city",
+   "questions": [
+    "C10.S3",
+    "C12.S3"
+   ],
+   "establishes": "He imagines the city's Christians, whom he guesses at a hundred thousand, pooling all property as in Acts. He puts the poor at no more than fifty thousand, and hopes to lead his hearers there.",
+   "limit": "The figures are his open guesses for a proposal, not a census. He says he depicts it in words, since hearers have no mind to do it. The long footnote on Acts is Stevens's."
+  },
+  {
+   "id": "p4",
+   "label": "Landowners urged to build churches on their estates",
+   "ref": "Homily XVIII",
+   "lines": [
+    14081,
+    14432
+   ],
+   "anchor": {
+    "line": 14090,
+    "words": "For ought not each individual believer"
+   },
+   "speaker": "The preacher, addressing landowning hearers",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "He asks estate owners to build a church and support a presbyter for their peasants, and lists the spiritual and practical gains to the owner.",
+   "limit": "An appeal to rural estate owners, not a report that it was done. It should not be stretched to cover city churches."
+  },
+  {
+   "id": "p5",
+   "label": "Grief, the dead, and help through prayers and alms",
+   "ref": "Homily XXI",
+   "lines": [
+    16796,
+    17111
+   ],
+   "anchor": {
+    "line": 17012,
+    "words": "departed, not in vain the prayers, not in vain the almsdeeds"
+   },
+   "speaker": "The preacher, with imagined mourners' questions",
+   "questions": [
+    "C3.S5",
+    "C12.S5"
+   ],
+   "establishes": "He teaches that prayers, alms and Eucharistic offerings can ease the lot of one who died in sin, though alms given by others count for less than one's own. Such help should replace mourning.",
+   "limit": "His teaching in one sermon. The deacon's cry he quotes is his report of the service; editors' footnotes on liturgy are theirs."
+  },
+  {
+   "id": "p6",
+   "label": "What office the Seven of Acts 6 held",
+   "ref": "Homily XIV",
+   "lines": [
+    10865,
+    11050
+   ],
+   "anchor": {
+    "line": 10991,
+    "words": "neither Deacons nor Presbyters is their"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C6.S6",
+    "C6.S1"
+   ],
+   "establishes": "He holds that the Seven were chosen by the people, ordained with prayer for one task, and that their title was neither deacon nor presbyter.",
+   "limit": "His own reading of Acts 6. The editors find the Greek hard here and explain their choice in a footnote. Stevens's contrary view, that this was the start of the diaconate, is his own."
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+{
+ "schema_version": 1,
+ "work_key": "melanchthon-apology-augsburg-confession-bente-dau1/the-apology-of-the-augsburg-confession",
+ "file": "melanchthon_apology-augsburg-confession_bente-dau1921.txt",
+ "title": "Melanchthon's Apology of the Augsburg Confession",
+ "row_ids": [
+  "melanchthon_apology-augsburg-confession_bente-dau1921--the-apology-of-the-augsburg-confession"
+ ],
+ "work_lines": [
+  92,
+  10466
+ ],
+ "in_brief": "Melanchthon's Latin defence of the Augsburg Confession against the Confutation, printed in 1531, here in English. It argues at length that sinners are forgiven for Christ's sake through faith. It is one side's case. This copy gives only the end of the preface.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Melanchthon says the Lutheran princes told him and others to prepare an Apology. He added to it as it was printed, so he put his name to it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 3401,
+     "words": "commanded  me  and  some  others  to  pre-"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 3428,
+     "words": "as  it  passed  through  the  press,  I"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 3429,
+     "words": "have  made  some  additions.     Wherefore  I  give  my  name,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "It answers the Confutation, a reply to the Augsburg Confession read before the princes. Melanchthon says the Lutheran princes could not get a copy on terms they could accept.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 3375,
+     "words": "read  in  the  assembly  of  the  princes"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 3379,
+     "words": "that  a  copy  of  the  confutation  be  furnished  them"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 3385,
+     "words": "not  obtain,  unless  on  the  most  perilous  conditions"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "An earlier draft, written from notes on the Confutation, was offered to the Emperor, who refused it. Reu says it is not the Apology printed among the Lutheran confessions.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6216,
+     "words": "since the author had been compelled. to work from notes"
+    },
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6219,
+     "words": "thing whereupon the Emperor refused the document"
+    },
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6222,
+     "words": "which is not to be confused with the Apology found in the Sym"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The full Apology was printed in Latin at Wittenberg in 1531. Reu, writing in 1930, dates it to late April or May, with the German version following, probably that autumn.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6824,
+     "words": "appeared at the end of April or May 1531 at George Rhau"
+    },
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6827,
+     "words": "the German text followed, probably in the fall of 1531"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a defence of the Augsburg Confession, article by article. Accepted articles usually get brief treatment; disputed ones get long argument, above all that forgiveness comes freely, for Christ's sake, through faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "The First Article of our Confession our adversaries approve"
+    },
+    {
+     "line": 554,
+     "words": "In the Fourth, Fifth, Sixth, and, below, in the Twentieth Article"
+    },
+    {
+     "line": 555,
+     "words": "they condemn us, for teaching that men obtain remission of sins, not"
+    },
+    {
+     "line": 7119,
+     "words": "Article XVII: _Of Christ's Return to Judgment._"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The preface greets a reader. In the body Melanchthon asks the Emperor to hear the Lutherans with patience on justification.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "Philip Melanchthon Presents His Greeting to the Reader"
+    },
+    {
+     "line": 568,
+     "words": "His Imperial Majesty to hear us with forbearance"
+    },
+    {
+     "line": 7742,
+     "words": "Therefore, most excellent Emperor Charles for the sake of the glory"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is one side's case in a live quarrel. Opponents' views appear as Melanchthon reports them, sometimes with abuse; he calls them asses over their use of Jerome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7387,
+     "words": "Nor do those asses see that in Jerome"
+    },
+    {
+     "line": 156,
+     "words": "of the _Confutation_ were deficient not only in judgment, but also in"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The Apology was first published in Latin. The held file is an English translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6826,
+     "words": "only the Latin text was first published"
+    },
+    {
+     "line": 32,
+     "words": "Translated by F. Bente and  W. H. T. Dau"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The held text is the English of F. Bente and W. H. T. Dau. The file's header links it, by its style and its translators, to the Concordia Triglotta of 1921.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "Translated by F. Bente and  W. H. T. Dau"
+    },
+    {
+     "line": 9,
+     "words": "Print Basis: Triglot Concordia: The Symbolical Books"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Justus Jonas made the German version. Reu calls it a devotional recasting of the Latin and thinks its differences probably come from Melanchthon; Jacobs calls it more paraphrase than translation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6460,
+     "words": "The German translation, which was more of a devotional recast"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 333,
+     "words": "a  paraphrase  than  a  translation,  differing  sometimes  from  the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The held file's introduction is only the close of Melanchthon's preface. The held Jacobs translation gives the whole preface, with the story of how the Apology came to be written.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "Philip Melanchthon Presents His Greeting to the Reader.  Wherefore we"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 3372,
+     "words": "After  the  Confession  of  our  princes  was  publicly  read"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 3460,
+     "words": "Wherefore  we  believe  that  troubles"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Many passages stand in square brackets, including the whole closing section. Jacobs brackets one of the same remarks and elsewhere uses brackets for the other language's text, so these may come from the German.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 639,
+     "words": "[I myself have heard"
+    },
+    {
+     "line": 10397,
+     "words": "[As regards the slander and complaint of the adversaries"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 4062,
+     "words": "[I  myself  have  heard  a  great  preacher"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 347,
+     "words": "The  chief  variations  of  the  alternate  language"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Some body headings carry two article numbers, and the contents list is uneven about which it gives: its Part Eighteen, 'Article Seven', is headed Article XIII (VII). Cite by article heading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 70,
+     "words": "Part Eighteen: Article Seven of the Augustana"
+    },
+    {
+     "line": 6415,
+     "words": "Article XIII (VII): _Of the Number and Use of the Sacraments._"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Melanchthon put out a revised Latin edition in summer 1531. Reu says it extended some discussions and dropped a quotation from Theophylact about the bread being changed, with hardly any other doctrinal change.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6456,
+     "words": "also to quote the Bulgarian Theophylact who speaks of a"
+    },
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6457,
+     "words": "was dropped from the second"
+    },
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 10556,
+     "words": "As early as the summer of 1531"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Reu says Melanchthon first issued it as his own work. Evangelicals soon took it as a public confession, and theologians signed it with the Augsburg Confession at Schmalkald in 1537.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6488,
+     "words": "mererly a private"
+    },
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6503,
+     "words": "by the Evangelicals as a public confession of their faith"
+    },
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6513,
+     "words": "Evangelical estates, it was officially signed with the Augs"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Reu, quoting Kolde, reports Melanchthon already at work expanding the draft on the way home from Augsburg, at Altenburg. Shortly afterwards he saw a first copy of the Confutation itself.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6390,
+     "words": "rection in mind. For, as Miatthesius reported, he was at work on it"
+    },
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6391,
+     "words": "on the return to Wittenberg"
+    },
+    {
+     "file": "reu_augsburg-confession-collection-of-sources_1930.txt",
+     "line": 6395,
+     "words": "he also saw the first copy of the Confutation"
+    },
+    {
+     "file": "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "line": 3448,
+     "words": "recently  seen  the  confutation"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "header and front matter of the Bente and Dau file, lines 1-133, for a statement of which Latin or German text is translated and what the square brackets mark"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Forgiveness through faith, not merit",
+   "ref": "Article IV (II), Of Justification, end of the second part",
+   "lines": [
+    834,
+    888
+   ],
+   "anchor": {
+    "line": 867,
+    "words": "reconciliation, which is received, not by works, but by faith alone"
+   },
+   "speaker": "Melanchthon, for the Lutheran side",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Melanchthon argues that people cannot fulfil God's Law by their own strength. Forgiveness is promised freely for Christ's sake and received by faith alone; faith brings the Holy Ghost, so they may then fulfil it.",
+   "limit": "A Lutheran argument of 1531 against the Confutation's authors, whose teaching is given in Melanchthon's words. Bracketed additions stand among the sentences."
+  },
+  {
+   "id": "p2",
+   "label": "Sin that remains after Baptism",
+   "ref": "Article II (I), Of Original Sin",
+   "lines": [
+    398,
+    441
+   ],
+   "anchor": {
+    "line": 403,
+    "words": "after Baptism.  He always wrote thus, namely, that Baptism removes"
+   },
+   "speaker": "Melanchthon, for the Lutheran side",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Defending Luther, Melanchthon says Baptism removes the guilt of original sin while wrong desire remains; this desire is truly sin but is not charged to those in Christ. He appeals to Augustine and Paul.",
+   "limit": "Melanchthon's account of Luther's view and of Augustine. The opponents' position, that the remaining desire is a penalty and not sin, is reported by him."
+  },
+  {
+   "id": "p3",
+   "label": "What the church is",
+   "ref": "Articles VII and VIII, Of the Church",
+   "lines": [
+    4183,
+    4316
+   ],
+   "anchor": {
+    "line": 4209,
+    "words": "originally a fellowship of faith and of the Holy Ghost in hearts"
+   },
+   "speaker": "Melanchthon, for the Lutheran side",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The church is first a fellowship of faith and the Spirit, known by pure Gospel teaching and the Sacraments. The wicked mix with it outwardly but are not living members. It is no outward government.",
+   "limit": "The Lutheran definition, set against the Confutation. It is a theological argument, not a report of how congregations behaved."
+  },
+  {
+   "id": "p4",
+   "label": "Why infants are baptized",
+   "ref": "Article IX, Of Baptism",
+   "lines": [
+    4694,
+    4731
+   ],
+   "anchor": {
+    "line": 4712,
+    "words": "Word and Sacraments.  Therefore it is necessary to baptize little"
+   },
+   "speaker": "Melanchthon, for the Lutheran side",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Melanchthon holds that Baptism is necessary to salvation and that little children are to be baptized, since the promise is for them. He gives reasons against the Anabaptists and calls their view wicked.",
+   "limit": "A short article on a point the opponents approved. The Anabaptists' case is not given in their own words."
+  },
+  {
+   "id": "p5",
+   "label": "Christ's body and blood in the Supper",
+   "ref": "Article X, Of the Holy Supper",
+   "lines": [
+    4737,
+    4782
+   ],
+   "anchor": {
+    "line": 4741,
+    "words": "truly and substantially present, and are truly tendered"
+   },
+   "speaker": "Melanchthon, for the Lutheran side",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Melanchthon defends the true and substantial presence of Christ's body and blood with the bread and wine, citing Paul, the Roman and Greek churches and Cyril.",
+   "limit": "The testimonies are his selection. Jacobs's index identifies 'Vulgarius' as Theophylact; Reu says a quotation from him was dropped from the second edition. A doctrinal defence, not an account of a service."
+  },
+  {
+   "id": "p6",
+   "label": "Honouring the saints but not praying to them",
+   "ref": "Article XXI, on the invocation of saints",
+   "lines": [
+    7376,
+    7591
+   ],
+   "anchor": {
+    "line": 7376,
+    "words": "The Twenty-first Article they absolutely condemn, because we do not"
+   },
+   "speaker": "Melanchthon, for the Lutheran side",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Melanchthon approves three honours: thanking God for the saints, strengthened faith and imitation. He grants that saints in heaven pray for the church, but rejects calling on them or trusting their merits, including Mary's.",
+   "limit": "Polemic. Practices and sayings of the opponents, including a scene at a deathbed, are told by Melanchthon to make his case."
+  },
+  {
+   "id": "p7",
+   "label": "Christians in civil office, war and property",
+   "ref": "Article XVI, Of Political Order",
+   "lines": [
+    6999,
+    7114
+   ],
+   "anchor": {
+    "line": 7003,
+    "words": "bear civil office, sit in judgment, determine matters by the imperial"
+   },
+   "speaker": "Melanchthon, for the Lutheran side",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Christians may hold office, judge, punish, fight in just wars, swear oaths and own property. The Gospel does not bring a new civil law; private redress is forbidden, public justice is commanded.",
+   "limit": "A statement of Lutheran teaching on an article the opponents accepted, aimed here at monastic ideas, Carlstadt and Wyclif. Bracketed expansions stand among the sentences."
+  },
+  {
+   "id": "p8",
+   "label": "The Mass offered for the dead",
+   "ref": "Of the Mass for the Dead",
+   "lines": [
+    9394,
+    9553
+   ],
+   "anchor": {
+    "line": 9481,
+    "words": "ancients speak of prayer for the dead, which we do not prohibit"
+   },
+   "speaker": "Melanchthon, for the Lutheran side",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Melanchthon rejects applying the Lord's Supper to free souls from purgatory, but says the Lutherans do not prohibit prayer for the dead, which the ancients speak of.",
+   "limit": "An argument about the Mass more than a full teaching on what follows death. The reading of the Greek liturgy and the fathers is his."
+  }
+ ]
+}

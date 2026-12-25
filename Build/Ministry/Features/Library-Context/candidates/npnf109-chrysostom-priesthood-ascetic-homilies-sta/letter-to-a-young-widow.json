@@ -10,7 +10,7 @@
   9102,
   9764
  ],
- "in_brief": "Chrysostom consoles a young woman whose husband Therasius has died. He calls widowhood an honour, says her husband is safe with God, and urges her not to remarry. The 1889 translator dates it between 378 and 382.",
+ "in_brief": "Chrysostom consoles a young woman whose husband Therasius has died. He calls widowhood an honour, says her husband has gone to a better place, and urges her not to remarry. The 1889 translator dates it between 378 and 382.",
  "claims": [
   {
    "id": "c1",
@@ -24,8 +24,8 @@
      "words": "letter to a young widow"
     },
     {
-     "line": 9253,
-     "words": "who believe, but even amongst unbelievers also. For once when I was"
+     "line": 9254,
+     "words": "still a young man I know that the sophist who taught me"
     }
    ]
   },
@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "The writer waited until her first grief had eased, and wrote after hearing from her uncle that she might now listen to comfort.",
+   "statement": "The writer waited until her first grief had eased, and wrote after hearing from her uncle that one might begin to take courage.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -117,7 +117,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The writer asks her to keep her bed untouched by any other man in her husband's honour, so as to join him afterwards.",
+   "statement": "The writer asks her to keep her bed untouched by any other man in her husband's honour and to live as he did, so as to join him afterwards.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -130,26 +130,30 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "The volume's editor says Chrysostom disapproved of second marriage, not as sinful or illegal, but as below an ideal of marriage and high piety.",
+   "statement": "The volume's editor says Chrysostom disapproved of second marriage, not as sinful or illegal, but as inconsistent with an ideal view of marriage and high piety.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1286,
-     "words": "young widow on the glory of widowhood, and the duty of continuing"
+     "line": 1287,
+     "words": "He disapproved of"
     }
    ]
   },
   {
    "id": "c9",
    "field": "language",
-   "statement": "The volume's editor counts Chrysostom among the Greek Fathers, so the letter was presumably written in Greek and is read here in translation.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The volume's editor quotes the pagan teacher's exclamation from this letter in Greek; the letter is read here in English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 1742,
-     "words": "Chrysostom was the most fruitful author among the"
+     "line": 785,
+     "words": "Chrysostom himself relates this of his heathen"
+    },
+    {
+     "line": 790,
+     "words": "Ad viduam juniorem"
     },
     {
      "line": 9112,
@@ -188,6 +192,40 @@
     {
      "line": 9480,
      "words": "Doubtful, possibly first wife of Valentinian I.,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "place",
+   "statement": "The volume's editor lists the letter among works written in Chrysostom's sixteen or seventeen years of labour in Antioch, a period he heads 381 to 398.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1280,
+     "words": "During the sixteen or seventeen years of his labors"
+    },
+    {
+     "line": 1134,
+     "words": "Preacher at Antioch"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The writer argues that widow is a title of honour, not calamity, and that her husband has moved from earth to a better place.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9223,
+     "words": "this name of widow is not a title of calamity but of honour"
+    },
+    {
+     "line": 9333,
+     "words": "this death is not death, but only a kind of emigration"
     }
    ]
   }
@@ -269,7 +307,7 @@
     "C3.S6",
     "C13.S7"
    ],
-   "establishes": "If she lives as he did, she will rejoin him for endless ages; and it may be that he will visit her in visions.",
+   "establishes": "If she keeps herself for him and lives as he did, she will rejoin him for endless ages; and it may be that he will visit her in visions.",
    "limit": "Reunion is tied to a like way of life, not to the marriage bond. The visions are offered as a possibility, not promised."
   },
   {

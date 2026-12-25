@@ -1,0 +1,493 @@
+{
+ "schema_version": 1,
+ "work_key": "beza-job-expounded-legatt1589/job-expounded-by-theodore-beza-partly-in-manner-of-a-comment",
+ "file": "beza_job-expounded_legatt1589.txt",
+ "title": "Theodore Beza's commentary and paraphrase on the Book of Job (English translation, 1589)",
+ "row_ids": [
+  "beza_job-expounded_legatt1589--job-expounded-by-theodore-beza-partly-in-manner-of-a"
+ ],
+ "work_lines": [
+  95,
+  18001
+ ],
+ "in_brief": "Beza's readings on Job, in an English translation from his Latin, dedicated to Elizabeth I in 1589. He comments fully on two chapters and summarizes and paraphrases the rest. He writes as a Reformed teacher on God's justice, providence and suffering.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work presents itself as Theodore Beza's: he signs the opening dedication to Queen Elizabeth and speaks in the first person of expounding Job.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "whole true Chriftian religion, Theodore Beza"
+    },
+    {
+     "line": 442,
+     "words": "Theodore Bez A"
+    },
+    {
+     "line": 155,
+     "words": "ded the hiporie of lob in thisfchoole"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "This is an English translation from Beza's Latin. Our transcription's header says the translator is not identified on the edition's title page or front matter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5,
+     "words": "Translated out of Latine into English"
+    },
+    {
+     "line": 7,
+     "words": "Translator not identified on this edition's own title page"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Beza's dedication is dated from Geneva, under siege by a duke whose name the scan garbles, in August 1589.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 438,
+     "words": "From Geneva y bejiegedby the Duke of Saucy"
+    },
+    {
+     "line": 439,
+     "words": "n.of Atigufl. 1589."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The preface says the readings began on 23 January; the scan damages the year, which looks like 1587. The dedication says he was expounding Job when Elizabeth's enemy attacked her.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 451,
+     "words": "fore his readings vpon I oB"
+    },
+    {
+     "line": 453,
+     "words": "nuark. 1*87."
+    },
+    {
+     "line": 152,
+     "words": "fauadge enimie affailedyow"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Beza says he took up Job because troubles had kept his fellow lecturers in the school from being heard, and he meant to fill the gap.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 462,
+     "words": "panions in this fchoole, may"
+    },
+    {
+     "line": 466,
+     "words": "to fupplie this wante"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "He says he first made brief notes, then at some hearers' request planned to publish them. He calls Job a fit subject for these wretched times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "perufing them, at the requeft of fome of my hearers"
+    },
+    {
+     "line": 155,
+     "words": "as an argument mop fitt fir"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Beza dedicates the book to Elizabeth I, in his own name and that of Geneva's church, recalling her generous relief of Geneva.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 173,
+     "words": "were fit to be dedicated to none rather"
+    },
+    {
+     "line": 356,
+     "words": "but in the behalfk alfo of the whole Church"
+    },
+    {
+     "line": 141,
+     "words": "mended by the Jpoftle)yow did moft liber allie releeue"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Beza says he wrote a full commentary on the first two chapters. Before each later chapter he set a summary of its matter and argument; a paraphrase follows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 339,
+     "words": "J haue written a fit!) commentarie vpon the two firfi Chapters"
+    },
+    {
+     "line": 343,
+     "words": "fet downe befire the beginnings of all the other Chapters"
+    },
+    {
+     "line": 337,
+     "words": "behold, 1 ham aduentwred the"
+    },
+    {
+     "line": 4,
+     "words": "Partly in Manner of a Paraphrase"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "He says he uses learned writers old and new, chiefly Oecolampadius, Calvin and Mercer. He follows the Latin rendering in Mercer's commentary, but will say where he thinks it needs amending.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 480,
+     "words": "Imeane John Oecolampad'tui, John Calvin"
+    },
+    {
+     "line": 492,
+     "words": "worke of his, J my felfe am purpofed to follow"
+    },
+    {
+     "line": 494,
+     "words": "time, I ihall not hide"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Beza writes as a Reformed controversialist: he defends God's decree over all things against those who say it makes God the author of sin, and against those who deny reprobation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 760,
+     "words": "of them, who crie out that we make God the authourof"
+    },
+    {
+     "line": 766,
+     "words": "takeaway Gods cternall decree of reprobation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "He is openly hostile to Rome: he rejects the Council of Trent's rule on the Latin Bible and names the Pope alongside Satan and Antichrist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "ble andfo damnable a decree of the Councel"
+    },
+    {
+     "line": 2313,
+     "words": "Satan, Antichrift and the Pope oiRome"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Beza mentions his own earlier work: a new translation of the New Testament with notes, and paraphrases of Ecclesiastes and the Psalms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 322,
+     "words": "new teftament, which with the notes"
+    },
+    {
+     "line": 330,
+     "words": "Icfiaftes and the Pfalmes"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held file goes on past Job to Beza's paraphrase of Ecclesiastes, with its own title page naming Cambridge and John Legatt. That is a separate work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18004,
+     "words": "ECCLESIASTES,"
+    },
+    {
+     "line": 18018,
+     "words": "Paraphrafe.or ftidrt expoficion"
+    },
+    {
+     "line": 18028,
+     "words": "PRINTED BY Iohn"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The text is uncorrected scan output. The old long s often reads as f, many words are broken or garbled, and quotations need checking against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "OCR consistently misreads long s as"
+    },
+    {
+     "line": 39,
+     "words": "word, spelling, or punctuation has been altered"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "Our file's header gives the printing as Cambridge, John Legatt, 1589, taken from an Internet Archive scan. It says the title page came through the scan as near-total garbage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Print Basis: Cambridge: Printed by John Legatt, 1589"
+    },
+    {
+     "line": 20,
+     "words": "identifier jobexpth00bzet"
+    },
+    {
+     "line": 45,
+     "words": "The title page and a"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Beza argues that Job was a real man, an Edomite, most probably living about the time of the Exodus. He thinks it pointless to ask who wrote the book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 504,
+     "words": "But this is in no wife"
+    },
+    {
+     "line": 527,
+     "words": "fore take this fob for an Idumean"
+    },
+    {
+     "line": 542,
+     "words": "ned about the time that the Ifraelites were freed"
+    },
+    {
+     "line": 545,
+     "words": "that it is to no purpofe to"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "translator's name: dedication and preface, lines 95-890, the end of Job, lines 17900-18001, and the file header, lines 1-52"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What Job is about: why the godly suffer",
+   "ref": "Preface to the readings",
+   "lines": [
+    653,
+    788
+   ],
+   "anchor": {
+    "line": 661,
+    "words": "ment, who thinke that thciufticc of God"
+   },
+   "speaker": "Beza",
+   "questions": [
+    "C14.S1",
+    "C4.S3"
+   ],
+   "establishes": "Beza asks whether God is just when good people suffer, and whether fortune shows who is righteous. Job's friends wrongly took affliction as proof of sin. He denies that God's decree makes God sin's author.",
+   "limit": "Beza's own reading of Job, argued as a Reformed teacher. His opponents' objections appear only as he states them, in order to reject them."
+  },
+  {
+   "id": "p2",
+   "label": "Satan acts only with God's leave",
+   "ref": "Commentary on Job 1:6-7",
+   "lines": [
+    2568,
+    2667
+   ],
+   "anchor": {
+    "line": 2627,
+    "words": "This doftrine is full"
+   },
+   "speaker": "Beza",
+   "questions": [
+    "C2.S7",
+    "C13.S1",
+    "C14.S1"
+   ],
+   "establishes": "Satan acts from his own malice yet can do nothing without God's leave. God uses him against the wicked and to chasten or try his servants, but puts no inclination to evil into him.",
+   "limit": "One Reformed commentator's account of providence and the devil. It says evil instruments have their evil from their own corruption; how that corruption first began is not his subject here."
+  },
+  {
+   "id": "p3",
+   "label": "Grief is not sin; no prayers for the dead",
+   "ref": "Commentary on Job 1:20",
+   "lines": [
+    3807,
+    3962
+   ],
+   "anchor": {
+    "line": 3940,
+    "words": "And furely we mutt necdes make Chrift him felfe a (inner"
+   },
+   "speaker": "Beza",
+   "questions": [
+    "C12.S5",
+    "C3.S5"
+   ],
+   "establishes": "Beza defends Job's mourning against the Stoics: natural affection is not simply evil, and Christ wept. He cites Chrysostom on mourning, but rejects his prayers for the dead as unsupported by God's word.",
+   "limit": "Beza's judgement, including his claim about the earliest church. It is not evidence of what Chrysostom's own church practised beyond what Beza reports."
+  },
+  {
+   "id": "p4",
+   "label": "Good deeds without faith",
+   "ref": "Commentary on Job 1:1, on fearing God",
+   "lines": [
+    1320,
+    1455
+   ],
+   "anchor": {
+    "line": 1374,
+    "words": "denied, that their beft aftions are no better to be accounted"
+   },
+   "speaker": "Beza",
+   "questions": [
+    "C4.S6"
+   ],
+   "establishes": "Beza separates civil virtue from the Spirit's gifts. Admired pagans were better than many hypocrites and their deeds differ greatly from crimes, yet without faith their best actions count before God as sins.",
+   "limit": "A sharply Reformed position, argued from Scripture and classical examples. It speaks of the worth of deeds, not directly of any person's salvation."
+  },
+  {
+   "id": "p5",
+   "label": "Lament in misery, and its bounds",
+   "ref": "Preface on the third chapter",
+   "lines": [
+    6681,
+    6924
+   ],
+   "anchor": {
+    "line": 6877,
+    "words": "other mens/ither publife orpriuate^ we haue liber tie aifo to bcwailt"
+   },
+   "speaker": "Beza",
+   "questions": [
+    "C14.S3"
+   ],
+   "establishes": "Beza says Job sinned by giving his grief free rein, though God cleared him of gross sin. People in misery may lament to God, without striving against him and ready to bear what comes.",
+   "limit": "Beza's pastoral judgement on Job 3. He sets conditions on complaint; the passage is not a general licence for anger at God."
+  },
+  {
+   "id": "p6",
+   "label": "Wishing to die, and what follows death",
+   "ref": "Preface on the third chapter, second part",
+   "lines": [
+    6926,
+    7181
+   ],
+   "anchor": {
+    "line": 6980,
+    "words": "fir their foule is fiorthwith"
+   },
+   "speaker": "Beza",
+   "questions": [
+    "C3.S5",
+    "C3.S6"
+   ],
+   "establishes": "Godly souls, Beza holds, pass at death straight into blessedness, their bodies kept for the last day; others' souls go to torment. The godly may prefer death, but Job's wish for it went too far.",
+   "limit": "Doctrine as Beza states it, addressed to how far one may wish for death. It is not counsel for someone in present danger, and the scan is rough."
+  },
+  {
+   "id": "p7",
+   "label": "'I know that my redeemer liveth'",
+   "ref": "Summary and paraphrase of ch. 19",
+   "lines": [
+    11253,
+    11522
+   ],
+   "anchor": {
+    "line": 11282,
+    "words": "the refmeElion of our bodyes"
+   },
+   "speaker": "Beza, in his own summary, then voicing Job in paraphrase",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Beza reads Job's words as sure hope of receiving the very same flesh again and seeing God, and says Scripture gives no clearer testimony to the body's resurrection.",
+   "limit": "His interpretation. The paraphrase puts Beza's expansion into Job's mouth, so its wording is not the biblical text."
+  },
+  {
+   "id": "p8",
+   "label": "Going back to the original languages",
+   "ref": "Dedication to Elizabeth I",
+   "lines": [
+    244,
+    307
+   ],
+   "anchor": {
+    "line": 296,
+    "words": "went; infuchfort that thofe which are able"
+   },
+   "speaker": "Beza",
+   "questions": [
+    "C5.S3b"
+   ],
+   "establishes": "Beza calls the current Greek and common Latin corrupted, so truth is best drawn from the source. He condemns Trent for binding readers to the Latin; those able should consult the originals, others commentaries.",
+   "limit": "A Protestant scholar's polemic. His report of Rome's decree is his own account of it."
+  }
+ ]
+}

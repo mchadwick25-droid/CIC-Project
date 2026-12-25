@@ -10,7 +10,7 @@
   20251,
   21716
  ],
- "in_brief": "Letters John Chrysostom wrote in exile: five to the deaconess Olympias and one to presbyters of Antioch. He urges her out of deep dejection, reports his health and hardships, describes his expulsion from Caesarea and gives her church business to handle.",
+ "in_brief": "Letters John Chrysostom wrote in exile: five to the deaconess Olympias and one to presbyters of Antioch. He urges Olympias out of deep dejection, or praises her courage. He also reports his health, describes ill-treatment at Caesarea and asks her to handle church business.",
  "claims": [
   {
    "id": "c1",
@@ -70,7 +70,7 @@
   {
    "id": "c4",
    "field": "transmission",
-   "statement": "Stephens says seventeen letters to Olympias survive. This volume prints five headed to her, and adds the presbyters' letter as one specimen of many to close friends.",
+   "statement": "Stephens says seventeen letters to Olympias survive. This volume prints five of them, and adds the presbyters' letter as one specimen of many to close friends.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -87,7 +87,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "Stephens says all Chrysostom's surviving letters were written during his exile. His introduction dates the expulsion from Constantinople to 404.",
+   "statement": "Stephens says all Chrysostom's surviving letters were written during his exile, which followed his expulsion in 404. Schaff says nearly all 242 come from three years of exile.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -98,13 +98,17 @@
     {
      "line": 20323,
      "words": "After the expulsion of Chrysostom from"
+    },
+    {
+     "line": 1569,
+     "words": "His 242 extant letters are nearly all from the"
     }
    ]
   },
   {
    "id": "c6",
    "field": "date",
-   "statement": "On the second letter, which mentions a monk Pelagius, Stephens's note says it must have been written no later than 405 or 406.",
+   "statement": "Stephens dates the second letter no later than 405 or 406. He uses that date to argue that its monk Pelagius cannot be the well-known heretic, then in Rome.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -115,13 +119,17 @@
     {
      "line": 21045,
      "words": "must have been written not later than 405 or 406"
+    },
+    {
+     "line": 21046,
+     "words": "identification is impossible"
     }
    ]
   },
   {
    "id": "c7",
    "field": "uncertainty",
-   "statement": "The printed order is probably not the order of writing: the second letter looks back past Arabissus, while the fourth tells of the journey towards Cucusus.",
+   "statement": "The printed order is probably not the order of writing: the second letter looks back past his removal from Cucusus, while in the fourth he still seems to be living there.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -130,15 +138,15 @@
      "words": "what I endured after my arrival"
     },
     {
-     "line": 21305,
-     "words": "my journey so as to reach Cucusus"
+     "line": 21225,
+     "words": "grieved because you could not remove"
     }
    ]
   },
   {
    "id": "c8",
    "field": "occasion",
-   "statement": "The letters to Olympias answer her dejection. In the first he sets out to relieve her despondency over the storm that has overtaken the Church.",
+   "statement": "Three of the letters to Olympias, the first, second and fourth, answer her dejection. The third and fifth praise her courage under trial.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -147,8 +155,12 @@
      "words": "relieve the wound of thy despondency"
     },
     {
-     "line": 20357,
-     "words": "fierce black storm which has overtaken the Church"
+     "line": 21206,
+     "words": "gain no small cheerfulness from"
+    },
+    {
+     "line": 21598,
+     "words": "solitude from a consideration of thy fortitude"
     }
    ]
   },
@@ -172,7 +184,7 @@
   {
    "id": "c10",
    "field": "genre",
-   "statement": "These are personal letters that also work as treatment: he calls letters a remedy and asks her to reread them. They carry health news and requests as well.",
+   "statement": "These are personal letters also meant as treatment: he calls letters a remedy and asks her to go over them. They carry health news and requests about church business too.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -183,6 +195,10 @@
     {
      "line": 21476,
      "words": "received these letters then go over them"
+    },
+    {
+     "line": 21507,
+     "words": "Do not cease to pay attention to Maruthas"
     }
    ]
   },
@@ -274,7 +290,7 @@
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "He sent Olympias his recent treatise that no one can harm the man who does not injure himself, and asked her to go over it constantly.",
+   "statement": "He says he sent Olympias his recent treatise, that no one can harm the man who does not injure himself, and that this letter argues the same point.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -283,8 +299,8 @@
      "words": "I sent you the treatise which I have lately written"
     },
     {
-     "line": 21012,
-     "words": "go over it constantly"
+     "line": 21011,
+     "words": "contends for the same position"
     }
    ]
   }
@@ -333,7 +349,7 @@
     "C12.S4"
    ],
    "establishes": "He urges doctors and medicine, ranks bodily sickness as the hardest trial to bear, and tells her that praying for death now is not free from blame.",
-   "limit": "Advice to one sick and grieving woman who, as he reports it, wished to leave this world. It is not general medical or pastoral teaching."
+   "limit": "Advice to one sick and despondent woman who, as he reports it, wished to leave this world. It is not general medical or pastoral teaching."
   },
   {
    "id": "p3",
@@ -352,7 +368,7 @@
     "C14.S8",
     "C12.S6"
    ],
-   "establishes": "He forbids neglect of cure and harsh self-penance, promises they will meet again, describes his own hardships, and prescribes repeated reading of his treatise.",
+   "establishes": "He forbids neglect of cure and harsh self-penance, promises they will meet again, describes his own hardships, and tells her to reread, aloud if she can, what he has written as a remedy.",
    "limit": "His pressure on her includes withholding long letters unless she recovers. His hope of reunion is his own expectation."
   },
   {
