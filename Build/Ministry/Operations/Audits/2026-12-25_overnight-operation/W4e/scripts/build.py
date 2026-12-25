@@ -1,0 +1,124 @@
+"""Builds findings.jsonl, corrections, tally and rates for W4e. Run from the repo root."""
+import csv, json, re
+from collections import Counter
+from pathlib import Path
+R = Path('Build/Ministry/Operations/Audits/2026-12-25_overnight-operation'); O = R / 'W4e'
+d = json.load(open('cic-website/data/world-census.json')); M = {m['id']: m for m in d['movements']}
+F = []
+def f(item, era, title, orig, problem, typ, sev, src, lines, passage, prop, conf, unc='', status='source_verified', rec='no', known='new', support='', group='profile'):
+    F.append(dict(id='W4e-%03d' % (len(F) + 1), world='church-family-tree', era=era, item=item, title=title, group=group, original_claim=orig, problem=problem, defect_type=typ, severity=sev,
+        source_file=src, source_lines=lines, source_passage=passage, supporting_evidence=support, conflicting_evidence='', proposed_wording=prop, confidence=conf, remaining_uncertainty=unc,
+        dependencies='', known_or_new=known, status=status, candidate_file='corrections/Corrections.md', needs_new_recording=rec))
+T = 'cic/texts/'
+f('map:fabiolas-hospital', 2, "Fabiola's Hospital", 'She divorced a violently abusive husband and remarried while he lived, which the church treated as adultery;',
+  'Invented accusation. Jerome says only that the faults charged to her husband were terrible, and that he will not recount them because she herself chose to take the blame rather than expose him. He names no violence. The profile of Fabiola has it right.',
+  'invented personal accusation', 'blocking', T + 'npnf206_jerome-principal-works.xml', '17396', 'So terrible then were the faults imputed to her former husband … If I were to recount them, I should undo the heroism of the wife who chose to bear the blame of a separation rather than to blacken the character',
+  'She left her first husband for faults so terrible that Jerome will not name them, and remarried while he lived, which the church treated as adultery;', 'Documented', rec='yes', group='story')
+f('nicene-visigothic-iberia#0', 3, 'Hermenegild: Rebel to One Gregory, Martyr to the Other', 'Gregory the Great, writing in Rome a decade later from what Leander had told him in Constantinople, makes him a martyr in the Dialogues',
+  'Wrong source for the martyrdom. Gregory says he learned it from many who came from Spain. He names Leander as a friend and as the man who converted Hermenegild, not as his informant. The profile of Leander has it right.',
+  'source misattributed', 'major', T + 'gregory-great_dialogues_gardner1911.txt', '8013', 'Not long since, as I have learned of many which came from Spain, king Hermigildus … converted to the Catholic faith by the most reverent man Leander, Bishop of Seville, with whom I was not long since familiarly acquainted',
+  'Gregory the Great, writing in Rome a decade later from what many travelers from Spain had told him, makes him a martyr in the Dialogues', 'Documented', rec='yes', group='story')
+f('gothic-and-vandal-homoian-christianity#0', 3, 'The Confessors of Tipasa Speak Without Tongues', 'Procopius, the secular historian, says he saw and heard them himself in the capital;',
+  'Procopius does not say this in the passage. He says that even up to his time they were going about in Byzantium with their speech uninjured. The eyewitness claim is what makes the wonder persuasive, so the addition matters. The profile of Victor of Vita quotes him correctly. W4 verified other parts of this story, not this sentence.',
+  'eyewitness claim not in the source', 'major', T + 'procopius_wars-3-4-vandalic_dewing1916.txt', '919', 'who even up to my time were going about in Byzantium having their speech uninjured',
+  'Procopius, the secular historian, says that even in his time they were going about the capital, their speech unharmed;', 'Documented', 'The two other witnesses in the sentence, Justinian’s law and Aeneas of Gaza, were not opened.', rec='yes', group='story')
+f('map:moses-the-ethiopian', 2, 'Moses the Ethiopian', 'A runaway slave and gang leader from south of Egypt became one of the most-quoted of the Desert Fathers — and died in 405 refusing to defend himself when raiders came, because he had killed enough men in his first life.',
+  'This is the teaser. Moses did not run away: Palladius says his master drove him out, and the story’s own text says he was dismissed. The reason given for his death is also not in the saying, which has him quote “those who take the sword shall perish by the sword”. The year 405 is not in either source.',
+  'reverses its source', 'major', T + 'palladius_lausiac-history_clarke1918.txt; ' + T + 'anan-isho_paradise-v2-sayings_budge1907.txt', '333; 1464', 'His own master drove him out because of his immorality and brigandage.',
+  'A slave driven out by his master, and said to have led a band of robbers, became one of the most-quoted of the Desert Fathers. The sayings tell that when raiders came to kill him, he would not flee.', 'Documented',
+  'The saying calls the man Abba Moses, not the Ethiopian; Palladius says only that he died at Scete at seventy-five.', group='story')
+f('map:fabiolas-hospital', 2, "Fabiola's Hospital", "Everything known about her comes from Jerome's memorial letter to her kinsman Oceanus.",
+  'Jerome also wrote to Fabiola herself (Letter 64), and mentions the hostel at Portus in Letter 66. The relations line and the caveat repeat the claim (“Everything known of her rests on his eulogy”, “The sole source is Jerome, Epistle 77”), though the source list under it names Letter 66.',
+  '“only” claim untrue', 'minor', T + 'npnf206_jerome-principal-works.xml', '15188; 15231', 'Letter LXIV. To Fabiola.', "Almost everything known about her comes from Jerome's letters, above all the one he wrote to Oceanus in her memory.", 'Documented',
+  'That Oceanus was her kinsman was not found in the passages opened.', rec='yes', group='story')
+f('jovinian', 2, 'Jovinian', 'Jovinian is known only through Jerome and Ambrose.', 'Augustine also writes of him from his own time, so the “only” is untrue. The teaser’s “known only from the men who condemned him” can stand; the relations line repeats the fault. Mark ruled on 2026-11-11 that this profile comes down (Open-Gaps 207), and it is still in the published data.',
+  '“only” claim untrue', 'minor', T + 'npnf105_augustine-anti-pelagian-writings.xml', '4803-4807', 'A few years ago there lived at Rome one Jovinian', 'Jovinian is known only through men who opposed him, above all Jerome and Ambrose.', 'Documented', known='the fault is new; the ruling to take the profile down is known')
+f('peter-the-iberian', 3, 'Peter the Iberian', 'Peter the Iberian is known only through his own disciples.', 'The church historian Evagrius, on the other side of the quarrel, names him twice, and the chronicle under Zachariah’s name gives him a chapter. The profile of Timothy Aelurus tells a scene about him from that chronicle. The relations line repeats the fault.',
+  '“only” claim untrue', 'minor', T + 'evagrius-scholasticus_ecclesiastical-history_walford1846.txt; ' + T + 'zachariah-rhetor_chronicle_hamiltonbrooks1899.txt', '3440, 3628; 2677', 'Among these was Peter the Iberian; to whom was committed the episcopal helm of the city called Majumas',
+  'Most of what is known of Peter the Iberian comes from his own disciples.', 'Documented')
+f('huldrych-zwingli', 7, 'Huldrych Zwingli', 'Within two years Zurich removed its images and ended the Mass, the Latin service at the altar.', 'The debate was in January 1523. The council ended the Mass on 12 April 1525, more than two years later.',
+  'date', 'minor', T + 'zurich-council_actensammlung-zuercher-reformation-deu_egli1879.txt', '19593-19608', 'April 12 (Auf Hohenmittwoch) … soll keine Messe mehr gehalten', 'By April 1525 Zurich had removed its images and ended the Mass, the Latin service at the altar.', 'Documented', rec='yes')
+f('alcuin-of-york', 4, 'Alcuin of York', 'Mabillon argues instead that Alcuin lived on past 810.', 'The text ends on a seventeenth-century argument, and the date line repeats it (“died 804 or after 810”), as if the year were open. Old annals give 804 outright, and the card itself notes that a Tours chronicle does too. The main text does not say so.',
+  'outdated view given equal weight', 'minor', T + 'mgh-ss-2_scriptores-tomus-2-with-vita-rimberti-vita-anskarii-lat_pertz1829.txt', '19580', '804. Alcuinus abbas obiit.', 'Old annals from Trier also give 804. In the seventeenth century Mabillon argued for a year after 810.', 'Widely Accepted',
+  'The annals are a short later compilation. That 804 is the accepted year today is general knowledge; no modern study is held. If accepted, the date line becomes “met Charlemagne 780; died 804”.')
+f('ignatius-of-loyola', 7, 'Ignatius of Loyola', "At Paris he took his master's degree in March 1534.", 'Paris then began its year at Easter, so a diploma dated March 1534 falls in our 1535. The profile follows a note in the held English edition of 1900.',
+  'old-style date', 'minor', T + 'ignatius-loyola_autobiography_oconor1900.txt', '2222', 'At the University of Paris, in 1534, on the 14th of March, St. Ignatius received the degree of Master of Arts', "At Paris he took his master's degree, in 1535 by our calendar.", 'Widely Accepted',
+  'The correction rests on general knowledge. The diploma is not held; open it, or a modern edition, before release.', status='examined')
+f('ambrose-of-milan', 2, 'Ambrose of Milan', 'In 374, the people of Milan, where the western emperors then held court, were fighting over their next bishop.', 'In 374 the western emperor Valentinian I kept his court mainly at Trier and on the frontier. Milan became the usual seat a few years later. The place note repeats the phrase.',
+  'date', 'minor', '', '', '', 'In 374, the people of Milan, soon to be the seat of the western emperors, were fighting over their next bishop.', 'Widely Accepted', 'Rests on general knowledge; no held passage was found that settles where the court was that year.', status='examined', rec='yes')
+f('pliny-the-younger', 1, 'Pliny the Younger', 'He does not say what became of them, though later Christians took it that they died.', 'The tree contradicts itself. The tradition text for the same church says Pliny ordered them “led away to death”. The Latin is only “duci iussi”, ordered to be led away, so the profile is right about the word and the tradition adds to it. But the profile leaves the likely meaning out: that order is usually read as execution, and Tertullian, less than a century later, says he condemned some to death.',
+  'contradiction within the tree', 'minor', T + 'mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt; ' + T + 'anf03_tertullian.xml', '2778; 1566', 'perseverantes duci iussi … having condemned some Christians to death', 'He does not say what became of them, but the order most likely meant death, as later Christians took it.', 'Widely Accepted',
+  'That “duci” meant execution is general knowledge; no held commentary was found. In the tradition (post-apostolic-house-church) “led away to death” could become “led away, most likely to death”.', rec='yes')
+f('athanasius-of-alexandria', 2, 'Athanasius of Alexandria', 'He was also the first bishop of the church of Alexandria on this map.', 'In the relations line, not the main text. Three earlier bishops of Alexandria have profiles: Dionysius, Peter and Alexander.', '“first” claim untrue', 'minor', 'cic-website/data/world-census.json', '', 'dionysius-of-alexandria; peter-of-alexandria; alexander-of-alexandria', 'Delete the sentence.', 'Documented', 'The sentence may have been written before those profiles were added.')
+f('syriac-orthodox-west-syriac-christianity#0', 3, 'The Bishop in the Horse-Blanket', 'he covered twenty or thirty miles a day;', 'John of Ephesus says thirty or forty miles or more, in a night. The profile of Jacob has it right.', 'number', 'minor', T + 'po18_patrologia-orientalis-t18-yahya-ibn-said-histoire-ara-fra_kratchkovsky-vasiliev1924.txt', '44064', 'would pass the next night thirty or forty miles or more farther on', 'he would move on thirty or forty miles in a night;', 'Documented', rec='yes', group='story')
+f('the-english-reformation-and-elizabethan-settleme#0', 7, 'Cranmer Puts His Right Hand in the Fire First', 'Thomas Cranmer had been held at Oxford for two and a half years since Mary’s accession,', 'He was first held in the Tower of London, and moved to Oxford for the disputation of 1554.', 'place and time', 'minor', T + 'foxe_acts-and-monuments-v8_cattley-townsend1837.txt', '3367', 'he should be removed from the Tower where he was prisoner, to Oxford, there to dispute with the doctors and divines', 'Thomas Cranmer had been a prisoner for two and a half years, first in the Tower of London and then at Oxford,', 'Documented', rec='yes', group='story')
+f('aksumite-christianity-conversion-era#0', 2, 'The Emperor Writes to Aksum to Recall Its Bishop', 'the church Athanasius had consecrated a bishop for twenty-five years earlier', 'A disputed date is given as fact. Rufinus puts the consecration near the start of Athanasius’s time, but the editor of Athanasius says the story’s timeline forbids that and that a recent consecration fits the letter better. The profile of Frumentius explains the dispute.', 'contested date stated as settled', 'minor', T + 'npnf204_athanasius-select-works-letters.xml', '5676', 'the chronology of the story … forbids this altogether, while the letter of Constantius (p. 250) is most natural if the consecration of Frumentius were then a comparatively recent matter',
+  'the church for which Athanasius had consecrated a bishop some years earlier', 'Contested', rec='yes', group='story')
+f('map:olympias-the-deaconess', 2, 'Olympias the Deaconess', 'was interrogated by the prefect, fined heavily, and eventually exiled to Nicomedia;', 'The tree gives two endings. Sozomen, and the profile, have her leave the city for Cyzicus after the fine. The exile to Nicomedia is probably from the anonymous Life of Olympias, which the Library does not hold.', 'contradiction within the tree', 'minor', T + 'npnf202_socrates-sozomen-ecclesiastical-histories.xml', '44205', 'she totally disregarded the loss of her property, and quitted Constantinople for Cyzicus', 'was questioned by the prefect and fined heavily, and left the city for Cyzicus, the historian Sozomen says;', 'Contested', 'Not settled until the Life of Olympias is opened.', status='unresolved', rec='yes', group='story')
+with open(O / 'findings.jsonl', 'w') as h:
+    for r in F: h.write(json.dumps(r, ensure_ascii=False) + '\n')
+
+# the original words must be in the published data
+blob = json.dumps(d, ensure_ascii=False)
+for r in F:
+    assert json.dumps(r['original_claim'], ensure_ascii=False)[1:-1] in blob, r['id']
+
+(O / 'corrections').mkdir(exist_ok=True)
+o = ['# Proposed corrections, people profiles and the stories that contradict them', '', 'Proposed for Mark’s review. Nothing here is approved, and no live text was changed. Under `Engine/steps/changes.md` Mark rules on each fault first.', '']
+for g, t in (('profile', 'Profiles'), ('story', 'Stories about the same people')):
+    o += ['## ' + t, '']
+    for r in sorted((x for x in F if x['group'] == g), key=lambda x: ('blocking', 'major', 'minor').index(x['severity'])):
+        o += ['### %s, %s: %s (era %d)' % (r['id'], r['severity'], r['title'], r['era']), '', '`%s`. %s' % (r['item'], r['problem']), '', '- **Now:** ' + r['original_claim'], '- **Proposed:** ' + r['proposed_wording']]
+        if r['source_file']: o.append('- **Source:** `%s`%s. “%s”' % (r['source_file'], ', lines ' + r['source_lines'] if r['source_lines'] else '', r['source_passage']))
+        if r['status'] != 'source_verified': o.append('- **Status:** ' + r['status'])
+        o.append('- **New recording:** ' + r['needs_new_recording'])
+        if r['remaining_uncertainty']: o.append('- **Still uncertain:** ' + r['remaining_uncertainty'])
+        o.append('')
+(O / 'corrections/Corrections.md').write_text('\n'.join(o))
+
+# tally: sentences of each profile whose quotation was found word for word, or whose fact was seen in the source tonight
+HAND = {'melania-the-elder': '8-14,16,21-23', 'moses-the-black': '2-17,24', 'olympias-of-constantinople': '5-15,18,23', 'paula-of-rome': '10,11,14', 'fabiola-of-rome': '1-3,7,8,12,13,15', 'marcella-of-rome': '8,9,16,17,22', 'tyconius': '5,9,13-17', 'paulinus-of-milan': '1-5,17-20',
+ 'hilarion-of-gaza': '1,5,6,11,12,15-17,22', 'mesrop-mashtots': '12,14,26,28', 'peter-the-iberian': '4,5,8,16', 'alcuin-of-york': '22', 'john-of-ephesus': '1-5', 'severinus-of-noricum': '10,14-17', 'cosmas-indicopleustes': '1-3,8-10,13-18', 'evagrius-scholasticus': '1-3,15-17,21', 'ciaran-of-clonmacnois': '1-3,16,17',
+ 'jacob-baradaeus': '1-5,17-20,22', 'julian-missionary-to-the-nobadae': '16-22', 'columbanus': '9,13-15,21', 'joshua-the-stylite': '17', 'samson-of-dol': '1-5,13', 'al-baladhuri': '2-7,11-16,19,20', 'isidore-of-seville': '18-20', 'yahya-ibn-said-of-antioch': '1,4-6', 'agathon-of-alexandria': '12', 'john-iii-of-samannud': '1,2,5-7',
+ 'john-of-nikiu': '16', 'simon-i-of-alexandria': '13,14,18-23', 'alexander-ii-of-alexandria': '1-4,27-29', 'michael-i-of-alexandria': '4,5', 'timothy-i-of-baghdad': '11,12', 'thomas-of-marga': '21,22', 'babai-the-great': '19', 'elias-of-nisibis': '12-14', 'hild-of-whitby': '7-9,11,17', 'cedd-and-chad': '4,10,11,25-27', 'aidan-of-lindisfarne': '13,14',
+ 'wilfrid-of-ripon': '2-5,15', 'adomnan-of-iona': '12', 'paul-the-deacon': '1,4,5,24,25', 'pisentius-of-coptos-and-john-the-elder': '7,18', 'boniface-of-mainz': '9-11,23,24', 'didymus-the-blind': '4-7', 'socrates-of-constantinople': '2-4', 'eunomius-of-cyzicus': '43-45', 'athanasius-of-alexandria': '18,19', 'liberius-of-rome': '13', 'aetius-of-antioch': '5-7',
+ 'huldrych-zwingli': '9', 'nestorius': '28', 'patrick-of-ireland': '13-16,20', 'reccared': '24,25', 'dioscorus-of-alexandria': '8-11', 'bernard-of-clairvaux': '26,27', 'pliny-the-younger': '1,2,5-12,35', 'frumentius': '24-27', 'jovinian': '4,12', 'thomas-cranmer': '23', 'photius-of-constantinople': '28', 'jonas-of-bobbio': '6,12', 'victor-of-vita': '18,19', 'augustine-of-hippo': '35'}
+def rng(s):
+    r = set()
+    for p in s.split(','):
+        a, _, b = p.partition('-'); r |= set(range(int(a), int(b or a) + 1))
+    return r
+def sents(t):
+    t = t.replace('\n\n', ' ')
+    t = re.sub(r'([.!?]["”’\']*)\s+(?=["“‘\'A-Z])', lambda m: m.group(1) + '\0', t)
+    t = re.sub(r'\b([A-Z]\.|St\.|Dr\.|c\.)\0', r'\1 ', t)
+    return [s for s in t.split('\0') if s.strip()]
+Q = {}
+for l in open(O / 'quote-check.jsonl'):
+    r = json.loads(l)
+    if r['found']: Q.setdefault(r['item'], []).append(r['quote'])
+sample = set(json.load(open(R / 'W4/fault-rate/sample.json'))['people'])
+EASTER = {'polycrates-of-ephesus': 'mostly skipped', 'polycarp-of-smyrna': 'Easter sentences skipped', 'irenaeus-of-lyon': 'no such sentence shown'}
+bad = {}
+for r in F:
+    if r['group'] == 'profile' and r['item'] != 'athanasius-of-alexandria': bad.setdefault(r['item'], []).append(r)
+rows = []
+for m in d['movements']:
+    if m.get('kind') != 'person' or m['id'] in sample: continue
+    S = sents(m['longDescription']); hit = rng(HAND.get(m['id'], '0')) - {0}
+    for n, s in enumerate(S, 1):
+        if any(q.strip()[:40] in re.sub(r'\s+', ' ', s) for q in Q.get(m['id'], [])): hit.add(n)
+    names = bool(re.search(r'cic/texts/', json.dumps([m.get('briefSources'), m.get('card')])))
+    b = bad.get(m['id'], [])
+    rows.append(dict(item=m['id'], era=m['era'], sentences=len(S), read_with_judgment=0 if m['id'] == 'polycrates-of-ephesus' else len(S), found_in_source=len([h for h in hit if h <= len(S)]), names_source_files='yes' if names else 'no',
+        faults=len(b), worst=b[0]['severity'] if b else '', findings=' '.join(x['id'] for x in b), status='candidate_prepared' if b else 'not_examined' if m['id'] == 'polycrates-of-ephesus' else 'source_verified' if len(hit) * 2 >= len(S) else 'examined', note=EASTER.get(m['id'], '')))
+with open(O / 'tally.csv', 'w', newline='') as h:
+    w = csv.DictWriter(h, rows[0].keys()); w.writeheader(); w.writerows(rows)
+def wil(k, n, z=1.96):
+    p = k / n; c = (p + z*z/2/n) / (1 + z*z/n); e = z * ((p*(1-p)/n + z*z/4/n/n) ** .5) / (1 + z*z/n)
+    return [round(100 * x, 1) for x in (p, max(0, c - e), c + e)]
+ex = [r for r in rows if r['status'] != 'not_examined']
+era = {e: dict(profiles=len(x := [r for r in ex if r['era'] == e]), with_fault=sum(r['faults'] > 0 for r in x), serious=0, sentences=sum(r['sentences'] for r in x), found_in_source=sum(r['found_in_source'] for r in x)) for e in sorted({r['era'] for r in ex})}
+k = sum(r['faults'] > 0 for r in ex)
+out = dict(profiles_examined=len(ex), any_fault=k, any_fault_rate=wil(k, len(ex)), serious=0, serious_rate=wil(0, len(ex)), sentences=sum(r['sentences'] for r in ex), found_in_source=sum(r['found_in_source'] for r in ex), status=Counter(r['status'] for r in rows), no_files_named=[r['item'] for r in rows if r['names_source_files'] == 'no'], by_era=era, findings=Counter(r['group'] + ' ' + r['severity'] for r in F))
+json.dump(out, open(O / 'rates.json', 'w'), indent=1); print(json.dumps(out, indent=1))
