@@ -1,21 +1,24 @@
 {
  "workstream": "W1a",
- "updated_utc": "2026-12-25T06:06Z",
+ "updated_utc": "2026-12-25T06:11Z",
  "done": [
   "screening of all four worlds",
-  "all four worlds: every claim record read; highest-risk records checked against sources",
-  "first round of findings and candidates for all four worlds"
+  "all four worlds: every screened claim record read; highest-risk records checked against sources",
+  "findings and candidates for all four worlds",
+  "second pass: recurrence in sibling records, registry cards and world fronts"
  ],
- "in_progress": [
-  "second pass: where the same faults recur (registry cards, world fronts, sibling records), then remaining risk"
+ "in_progress": [],
+ "remaining": [
+  "records examined but not source-verified (see SUMMARY.md)",
+  "candidate edits for world fronts and registry cards: wording proposed in findings only",
+  "independent review"
  ],
- "remaining": [],
  "blockers": [],
  "counts": {
   "screened": 455,
   "examined": 455,
-  "source_verified": 80,
-  "candidate_prepared": 63,
+  "source_verified": 96,
+  "candidate_prepared": 73,
   "independently_checked": 0,
   "unresolved": 1
  },

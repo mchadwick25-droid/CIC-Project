@@ -31,11 +31,11 @@ text: 'Our word for the life of belief was not certainty but faith. Faith, the s
   It rests on one foundation stone and goes up piece by piece. Fasting, prayer and love are each added
   like courses of stone. A building is not finished in a day. The sage did warn against doubt. Do not
   doubt, he told his readers, or you will sink in the world as Simon sank in the sea. But he also told
-  how our Lord called to Simon as he sank, and how the Apostles themselves asked for more faith. Our poet''s
-  sharper warning was for the prying scrutinizer, the one who would take the Godhead apart like a problem
-  to be solved. Our own poet sang against that scrutiny while asking questions of his own, hymn after
-  hymn. And we did not run from hard challenges. The sage records a debater''s taunt: if your faith were
-  true, would your prayers not have stopped the persecution? He says the taunt troubled him, and he answered
+  how our Lord called to Simon as he sank, and how the Apostles themselves asked for more faith. Our poet
+  warned against the prying scrutinizer, the one who would take the Godhead apart like a problem to be
+  solved. Our own poet sang against that scrutiny while asking questions of his own, hymn after hymn.
+  And we did not run from hard challenges. The sage records a debater''s taunt: if your faith were true,
+  would your prayers not have stopped the persecution? He says the taunt troubled him, and he answered
   it from Scripture. A private inner crisis of doubt is not something we wrote about. Our faith was questioned,
   and it kept growing.'
 positions:

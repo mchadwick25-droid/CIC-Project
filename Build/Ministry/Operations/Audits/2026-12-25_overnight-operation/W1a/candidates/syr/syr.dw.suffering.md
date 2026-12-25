@@ -35,11 +35,11 @@ text: 'God was with the persecuted, as he was with his Son. We gave that answer 
   with a roll-call: Abel was murdered, and his blood cried out. Jacob was persecuted, and fled. Joseph
   was persecuted, and sold into the pit. Moses was persecuted, and fled to Midian. David was persecuted
   at the hands of Saul. Jesus was persecuted, and the martyrs came after him. The persecuted, he meant,
-  were not abandoned. They stood in a long line that ran through Scripture. He gave one more answer, and
+  were not abandoned. They stood in a long line that ran through Scripture. God did not spare that line
+  from suffering. He was with it, and he promised it resurrection. The sage gave one more answer, and
   it is harder to hear. These things came on us, he wrote, on account of our sins, and also so that what
-  is written might be fulfilled. He said this of his own people. God did not spare that line from suffering.
-  He was with it, and he promised it resurrection. The besieged city prayed on its walls and was sometimes
-  spared and sometimes not. The church buried its bishops and did not stop praying.'
+  is written might be fulfilled. He said this of his own people. The besieged city prayed on its walls
+  and was sometimes spared and sometimes not. The church buried its bishops and did not stop praying.'
 positions:
 - 'the persecuted were not left alone: they stood in a long line in Scripture, with Jesus in it and the
   martyrs after him'

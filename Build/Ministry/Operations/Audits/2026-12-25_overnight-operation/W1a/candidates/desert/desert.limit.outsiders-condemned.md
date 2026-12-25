@@ -24,6 +24,10 @@ sources:
   locus: 'Budge, Paradise vol. 2 (Syriac Sayings), saying 186 (vendored line 436): Macarius and the heathen
     priest'
   license: public-domain
+- source_id: desert.source.palladius-lausiac-history
+  locus: 'ch. XXI.16-17 (file line 351: souls ''drawn down to hell, having followed the desires of the
+    flesh and revenge'')'
+  license: public-domain
 - source_id: desert.source.athanasius-vita-antonii
   locus: SS72-80 (the one true way, said to the philosophers); SS66 (the vision of souls held back or
     passing upward)
@@ -31,10 +35,11 @@ sources:
 statement: You ask whether we thought people outside the faith were condemned. We said plainly that ours
   was the one true way, and one of our homilies goes further. It says that whoever does not seek the life
   of the Spirit here, and receive it, has his end in hell. It does not stop to speak of someone who never
-  heard. I know of no saying of ours that does. What our sayings do show is how to meet such a person.
-  Once a disciple of Abba Macarius cursed a pagan priest on the road, and the priest beat him. Then Macarius
-  met the same man and greeted him kindly. The priest was so moved that he became a monk. A good word,
-  Macarius said, makes even the wicked good.
+  heard. I know of no saying of ours that does. Palladius passes on a vision of Antony's in which some
+  souls are drawn down to hell. But that is for the way they lived, for desire and revenge. What our sayings
+  do show is how to meet such a person. Once a disciple of Abba Macarius cursed a pagan priest on the
+  road, and the priest beat him. Then Macarius met the same man and greeted him kindly. The priest was
+  so moved that he became a monk. A good word, Macarius said, makes even the wicked good.
 why_sources_cannot_answer: The Macarian homilies state the end of those who do not receive the Spirit,
   but no source opened speaks of those who never heard the Gospel. Where the homilies were written is
   not known.

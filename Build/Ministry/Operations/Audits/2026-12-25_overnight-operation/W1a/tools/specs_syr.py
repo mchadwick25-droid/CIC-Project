@@ -36,7 +36,7 @@ SPECS = {
 
 'syr.dw.doubt': {
   'edit': {'text': [("What we distrusted was not the struggling believer. It was the prying scrutinizer, the one who would take the Godhead apart like a problem to be solved.",
-      "The sage did warn against doubt. Do not doubt, he told his readers, or you will sink in the world as Simon sank in the sea. But he also told how our Lord called to Simon as he sank, and how the Apostles themselves asked for more faith. Our poet's sharper warning was for the prying scrutinizer, the one who would take the Godhead apart like a problem to be solved.")],
+      "The sage did warn against doubt. Do not doubt, he told his readers, or you will sink in the world as Simon sank in the sea. But he also told how our Lord called to Simon as he sank, and how the Apostles themselves asked for more faith. Our poet warned against the prying scrutinizer, the one who would take the Godhead apart like a problem to be solved.")],
     'positions': [("what is warned against is prying dissection of God, not the struggling questioner", "the sage warned against doubt, and told how the Lord called to Simon as he sank; the poet warned against prying into God")]},
   'set': {'sources': [S(APH, 'I (faith as a building that rises); I.17 (npnf213 lines 24959-24972: Simon doubted and began to sink; the Apostles ask for more faith; "Doubt ye not")'),
       S('ephrem-hymns-on-faith-pearl', 'the warnings against prying scrutiny'), S(APH, "XXI (the outsider's hard questions engaged)")]},
@@ -52,7 +52,7 @@ SPECS = {
   'add_sources': [S(APH, 'I.17 (npnf213 lines 24959-24972); XXI.1-2 (lines 27414-27434)')]},
 
 'syr.dw.suffering': {
-  'edit': {'text': [("God did not spare that line from suffering.", "He gave one more answer, and it is harder to hear. These things came on us, he wrote, on account of our sins, and also so that what is written might be fulfilled. He said this of his own people. God did not spare that line from suffering.")]},
+  'edit': {'text': [("He was with it, and he promised it resurrection.", "He was with it, and he promised it resurrection. The sage gave one more answer, and it is harder to hear. These things came on us, he wrote, on account of our sins, and also so that what is written might be fulfilled. He said this of his own people.")]},
   'set': {'positions': ["the persecuted were not left alone: they stood in a long line in Scripture, with Jesus in it and the martyrs after him",
       "the sage also wrote that these things came for our sins, and so that what is written might come true",
       "we do not claim that faith turns the blow aside; our prayers were answered at times with rescue and at times with endurance",
@@ -101,7 +101,7 @@ SPECS = {
 'syr.dw.one-church': {
   'edit': {'text': [("The church handled them not with councils or force, in these years, but by keeping the line clear.",
      "The church answered them mostly by keeping the line clear. It was not always peaceful. Around 362 the emperor Julian wrote that the followers of the Arian church in Edessa had attacked the followers of Valentinus. He was no friend of ours, and his letter is the one witness we have.")],
-    'positions': [("the church's response in our years was refutation and boundary, not coercion", "we answered our rivals mostly with words. But one letter says the Arians in our city once attacked the followers of Valentinus")]},
+    'positions': [("the church's response in our years was refutation and boundary, not coercion", "we met our rivals mostly with words. One letter says that the Arians of our city once attacked a rival group")]},
   'add_sources': [S('julian-letter-40', 'Letter 40, to Hecebolius (julian_letters-1-73_wright1923.txt, line 606)')],
   'note': {'means': "Rival communities who invoked Christ shared our streets and were met mainly with refutation and refused communion, though Julian reports an attack by Edessa's Arian church on the Valentinians."}},
 
@@ -130,14 +130,14 @@ SPECS = {
 
 'syr.dw.was-jesus-god': {
   'edit': {'text': [("He used a chain of Scripture's own names, not a philosopher's definition.",
-     "He used a chain of Scripture's own names, not a philosopher's definition. He was answering Jews who said we called a man God. His defence may surprise you. The name of God, he wrote, was given in Scripture even to righteous men, as God made Moses a god to Pharaoh. So it was no new thing to give it to Jesus, who came from God. He did not stop there: he set out to prove that Jesus is the Son of God and is God.")]},
+     "He used a chain of Scripture's own names, not a philosopher's definition. He was answering Jews who said we called a man God. How he argued may surprise you. The name of God, he wrote, was given in Scripture even to righteous men, as God made Moses a god to Pharaoh. So it was no new thing to give it to Jesus, who came from God. He did not stop there: he set out to prove that Jesus is the Son of God and is God.")]},
   'set': {'sources': [S(APH, "XVII.1-6 (npnf213 lines 27096-27180: 'a sure thing with us'; the name of Godhead given also to righteous men, and Moses)"),
       S('ephrem-hymns-on-faith-pearl', 'the Pearl hymns'), S('ephrem-three-homilies', 'On Our Lord (the Only-Begotten from Deity)'),
       S('ephrem-epiphany-hymns', 'the Father-with-Son-and-Spirit doxology in the baptismal cycle'), S(APH, 'VI (the second birth and the receiving of the Spirit)')]},
   'note': {'means': "We affirm Jesus as God: Aphrahat calls it a sure thing and defends the name from Scripture, which gives it even to Moses; Ephrem sings the Only-Begotten; and we name Father, Son and Spirit over baptism."}},
 
 'syr.dw.physician': {
-  'edit': {'text': [("we answered with our favorite name for him: the Physician.", "we answered with a name Aphrahat loved for him: the wise Physician.")]},
+  'edit': {'text': [("we answered with our favorite name for him: the Physician.", "we answered with a name Aphrahat gave him: the wise Physician.")]},
   'set': {'sources': [S('aphrahat-demonstrations-hallock', "VII.1-9 (one innocent; 'our wise Physician'; God does not reject the penitent; file lines 38-46)"),
       S('ephrem-three-homilies', 'On the Sinful Woman'), S('ephrem-nativity-hymns', 'Hymn I (the Shepherd from Ephrata)')]}},
 
@@ -145,11 +145,12 @@ SPECS = {
   'edit': {'exchange': [("We would call him what we called him most often: the Physician.", "We would give you one of our teacher's names for him: the wise Physician.")]}},
 
 'syr.limit.ritual-sequence': {
-  'set': {'statement': "We cannot walk you through our services step by step. We have no order of worship of our own, no manual that says what came first and what came next. What we kept is hymns and teaching: the font sung as a womb, the sealing set on each one, the covenant vow taken before the water. One old story of ours comes closer. In the Acts of Thomas, told in the country around Edessa, new believers are sealed at night. Many lamps are lit. The apostle pours oil over their heads and calls on the Spirit. He seals them in the name of Father, Son and Holy Spirit. At dawn he breaks bread and shares it with them. That is a story about an apostle in India, not a morning in our own churches. We would rather hand you these pieces honestly than arrange them into a service we cannot show you.",
+  'set': {'statement': "We cannot walk you through our services step by step. No manual of ours says what came first and what came next. A list of church laws told among us gives a few pieces. The Gospel is read last of all the Scriptures, and the people stand to hear it. The bread is baked on the day it is offered. There is a fast of forty days before the passion. Beyond that, what we kept is hymns and teaching: the font sung as a womb, the sealing set on each one, the covenant vow taken before the water. One old story of ours comes closer. In the Acts of Thomas, told in the country around Edessa, new believers are sealed at night. Many lamps are lit. The apostle pours oil over their heads and calls on the Spirit. He seals them in the name of Father, Son and Holy Spirit. At dawn he breaks bread and shares it with them. That is a story about an apostle in India, not a morning in our own churches. We would rather hand you these pieces honestly than arrange them into a service we cannot show you.",
     'sources': [S('ephrem-nisibene-hymns', 'passim - baptism and its meaning sung in hymn, never laid out as an order of service'), S(APH, 'passim - teaching on baptism and the covenant vow, with no step-by-step rite'),
+      S('ancient-syriac-documents', 'The Teaching of the Apostles, ordinances 2-8 and 27 (anf08 lines 62690-62770 and 62893-62900); date uncertain'),
       S('acts-of-thomas', 'the sealing of the king and his brother (anf08 lines 52285-52350); the bread and the blessing (lines 52400-52408)')]},
   'conf': {'formation_confidence': 'Widely Accepted'},
-  'note': {'means': "We hold the pieces of baptism but no order of worship; the Acts of Thomas tells one night of oil, sealing and broken bread as a story, not as an account of our own services."}},
+  'note': {'means': "We hold pieces of worship, a few church laws and hymns on baptism, but no full order of service; the Acts of Thomas tells one night of oil, sealing and broken bread as a story, not as an account of our own services."}},
 
 'syr.source.acts-of-thomas': {'new': {'id': 'syr.source.acts-of-thomas', 'world_id': 'syriac-edessa-nisibis', 'record_type': 'source', 'schema_version': 2, 'status': 'draft', 'register': 'emic', 'canon_cells': [],
   'confidence': {'citation_specificity': 'A', 'verification_state': 'verified-direct', 'evidentiary_weight': 'corroborating', 'formation_confidence': 'Widely Accepted', 'divergence_note': None},
@@ -177,4 +178,22 @@ SPECS = {
     ("Two dates stay open. Jacob of Nisibis died in 338 or 350, and the accounts truly conflict. Simeon bar Sabbae was martyred in 341 or about 344. Every date tied to that year stays open too.",
      "One date stays open. Simeon bar Sabbae was martyred in 341 or about 344. Every date tied to that year stays open too. Jacob of Nisibis died about 338: the city's chronicle says so, and Ephrem sings of him as buried in the city while later bishops led it. A later tale puts him on the wall in the siege of 350.")]},
   'add_sources': [S('chronicle-of-edessa', 'entries 12-18, 29, 31, 33 and 38'), S('ephrem-nisibene-hymns', 'XIII.16-21')]},
+
+'syr.demo.someone-like-me': {
+  'edit': {'exchange': [("What we cannot honestly tell you is how any one of our own towns would have actually met you. Nothing we hold speaks to that, in either direction, kinder or harsher.",
+     "We can show you a little of how that looked at the door. A list of church laws told among us says that no one who loves the Jews, or the pagans, may serve as a minister. It says that someone who came to us from them, went back, and came again was not to be received. What we cannot tell you is how any one of our own towns would have met you, face to face.")]},
+  'add_sources': [S('ancient-syriac-documents', 'The Teaching of the Apostles, ordinances 15 and 16 (anf08 lines 62813-62828); date uncertain, set in the mouths of the apostles')]},
+
+'syr.dw.failures': {
+  'edit': {'text': [("They carry a bitterness our writings never balance.", "They carry a bitterness our writings never balance. A list of church laws told among us goes further. It shuts out of the ministry anyone who loves the Jews.")]},
+  'add_sources': [S('ancient-syriac-documents', 'The Teaching of the Apostles, ordinance 15 (anf08 lines 62813-62822); date uncertain')]},
+
+'syr.limit.marriage': {
+  'edit': {'statement': [("The voices that survive are vowed celibates, and they wrote of marriage mostly from the covenant's side, to those who had renounced it.",
+     "Most of the voices we have are vowed celibates. They wrote of marriage from the covenant's side, to those who had renounced it. The dialogue from Bardaisan's school tells a little more. Christians in Parthia, it says, do not take two wives. Christians in Edessa do not kill a wife who has been unfaithful, as others there did. They part from her and leave her to God.")]},
+  'add_sources': [S('bardaisan-book-of-laws', 'the customs of Christians in Parthia and Edessa (anf08 lines 68975-68986)')],
+  'note': {'means': "Most voices we have are vowed celibates, so marriage appears mainly as what the covenanter gives up, with a few rules of Christian conduct and no account of a wedding or a home."}},
+
+'syr.story.simeon-martyrdom': {
+  'note': {'means': "The Persian church remembered Bishop Simeon of Seleucia-Ctesiphon, accused as a friend of Rome while Shapur taxed the Christians harshly, refusing to worship the sun before his execution."}},
 }

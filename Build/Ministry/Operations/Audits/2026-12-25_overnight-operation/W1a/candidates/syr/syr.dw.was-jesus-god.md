@@ -32,7 +32,7 @@ sources:
   license: public-domain
 text: 'Jesus is God, we said, in our own way of speaking. The sage calls it a sure thing: Jesus our Lord
   is God, the Son of God, the King, the King''s Son, Light of light. He used a chain of Scripture''s own
-  names, not a philosopher''s definition. He was answering Jews who said we called a man God. His defence
+  names, not a philosopher''s definition. He was answering Jews who said we called a man God. How he argued
   may surprise you. The name of God, he wrote, was given in Scripture even to righteous men, as God made
   Moses a god to Pharaoh. So it was no new thing to give it to Jesus, who came from God. He did not stop
   there: he set out to prove that Jesus is the Son of God and is God. The poet confesses the Only-Begotten

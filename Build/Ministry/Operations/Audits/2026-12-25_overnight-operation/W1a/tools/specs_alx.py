@@ -95,4 +95,11 @@ SPECS = {
 'alx.core.alexandria': {
   'edit': {'thinness': [("Others are enslaved people in Christian households.", "Others are enslaved people in Christian households. Clement tells owners to treat them as people like themselves, but we have no word from the enslaved.")]},
   'add_sources': [S('clement-paidagogos', "III.12 (anf02 lines 26725-26729: 'Domestics, too, are to be treated like ourselves; for they are human beings, as we are')")]},
+
+'alx.term.psyche': {
+  'set': {'plain_meaning': "Not a ghost trapped in a body. The soul is the better part of a person, Clement said, and the body is its dwelling. Both are God's work, and neither is evil."},
+  'edit': {'senses': [("no; this world refused that picture directly. The soul is not caged in the body, it lives and acts through it.",
+      "not quite. Clement argued against people who despised the body, and he said it is not bad by nature. But he also called the soul the better part, a guest that will one day leave its lodging. Origen's readers charged him with teaching that souls lived before their bodies.")]},
+  'add_sources': [S('clement-stromateis', "IV.26 (anf02 lines 40510-40585: 'The soul of man is confessedly the better part of man, and the body the inferior. But neither is the soul good by nature, nor ... is the body bad by nature')")],
+  'note': {'means': "Psyche meant the soul as the better part of a person, dwelling in a body that is also God's work and not evil, though Clement called it a guest that will one day leave."}},
 }

@@ -40,8 +40,8 @@ text: 'Our streets held rival communities who all invoked Christ. Marcion''s peo
   name of Christ. We knew ourselves as part of that one people, across two empires and beyond.'
 positions:
 - rival Christ-invoking communities were near neighbors, not distant abstractions
-- we answered our rivals mostly with words. But one letter says the Arians in our city once attacked the
-  followers of Valentinus
+- we met our rivals mostly with words. One letter says that the Arians of our city once attacked a rival
+  group
 - its self-understanding was one people under one name, across every border it knew
 tensions:
 - the 'one name' line is preserved in the rival's own dialogue - the record's ironies run deep, and the

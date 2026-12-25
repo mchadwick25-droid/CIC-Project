@@ -1,7 +1,7 @@
 {
- "candidates": 12,
+ "candidates": 14,
  "baseline_findings": 195,
- "overlay_findings": 202,
+ "overlay_findings": 204,
  "diff": {
   "readability": {
    "new": [],
@@ -16,6 +16,8 @@
   "status-ready": {
    "new": [
     "cappadocian.core.cappadocian: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.demo.hardest-true-thing: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.demo.someone-like-me: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.demo.where-was-god: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.dw.baptism-and-new-birth: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.dw.end-of-punishment: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",

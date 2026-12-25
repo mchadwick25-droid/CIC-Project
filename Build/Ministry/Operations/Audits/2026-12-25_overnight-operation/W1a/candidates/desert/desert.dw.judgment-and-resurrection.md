@@ -24,6 +24,9 @@ sources:
 - source_id: desert.source.athanasius-vita-antonii
   locus: 'SS66 (npnf204 lines 32838-32865: the vision of the passing of souls)'
   license: public-domain
+- source_id: desert.source.palladius-lausiac-history
+  locus: 'ch. XXI.16-17 (file line 351: the same vision, told by Cronius)'
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when:
@@ -40,7 +43,8 @@ text: 'We taught the certainty of judgment and resurrection. We did not leave be
   of the dead. We did not leave behind a developed order for how the world ends. But we did picture what
   comes to a soul after death. One night Antony saw a huge and fearful figure reaching to the clouds.
   Souls were rising past him. Some he caught and held back. Others flew above him and escaped to heaven.
-  Antony was told that he was the enemy, and that he could hold only those who had served him.'
+  Antony was told that he was the enemy, and that he could hold only those who had served him. Palladius
+  tells it too, and there the souls that are caught fall into a lake and are drawn down to hell.'
 positions:
 - judgment - each person answering for whether they kept the faith and the commandments - was taught as
   the reason to treat every day as possibly the last

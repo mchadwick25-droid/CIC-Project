@@ -39,8 +39,8 @@ text: We all taught that God judges. We did not agree on whether punishment ever
   a surgeon's knife. It hurts in order to heal. After long ages evil itself would be gone, and all creation
   would give thanks together, even the one who first brought evil in. Gregory of Nazianzus stood between
   them. He knew of a fire that cleanses and a fire that avenges, and he warned of the second. Yet he allowed
-  that some might take a more merciful view, one worthy of God. We never settled it. These were three
-  men who loved one another, and two of them were brothers.
+  that some might take a more merciful view, one worthy of God. We never settled it. Two of these three
+  were brothers, and the third was their friend.
 positions:
 - Basil held that the fire has no end. The Lord used one word for it and for life, he said
 - Gregory of Nyssa taught that punishment heals, and that evil will come to an end

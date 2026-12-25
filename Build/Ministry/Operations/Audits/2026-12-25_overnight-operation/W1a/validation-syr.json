@@ -1,0 +1,47 @@
+{
+ "candidates": 26,
+ "baseline_findings": 72,
+ "overlay_findings": 90,
+ "diff": {
+  "readability": {
+   "new": [],
+   "gone": [
+    "syr.contested.jacob-death-year: claim scores FK grade 14.0, above the ceiling of 10",
+    "syr.contested.jacob-death-year: claim scores FRE 46.1, below the floor of 60",
+    "syr.dw.cost-distance: positions[0] scores FK grade 10.4, above the ceiling of 10",
+    "syr.dw.cost-distance: positions[0] scores FRE 44.0, below the floor of 60",
+    "syr.dw.penitence-prayer: positions[2] scores FK grade 11.7, above the ceiling of 10",
+    "syr.dw.penitence-prayer: positions[2] scores FRE 32.5, below the floor of 60"
+   ]
+  },
+  "status-ready": {
+   "new": [
+    "syr.contested.jacob-death-year: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.core.syriac: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.demo.marriage-ending: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.demo.physician: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.demo.room-for-doubt: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.demo.someone-like-me: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.demo.suffering: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.demo.woman-authority: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.dw.cost-distance: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.dw.death-judgment: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.dw.doubt: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.dw.failures: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.dw.one-church: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.dw.penitence-prayer: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.dw.physician: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.dw.remains: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.dw.suffering: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.dw.was-jesus-god: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.gravity.persecution-endurance: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.limit.f5-enslaved: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.limit.marriage: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.limit.ritual-sequence: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.story.simeon-martyrdom: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "syr.voice.craft: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic"
+   ],
+   "gone": []
+  }
+ }
+}

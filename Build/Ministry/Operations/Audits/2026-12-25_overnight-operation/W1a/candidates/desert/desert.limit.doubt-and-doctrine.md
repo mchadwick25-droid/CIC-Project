@@ -33,8 +33,8 @@ statement: You ask what to do when you cannot believe, and what his death has to
   He said to God that he did not disbelieve out of wickedness, but was afraid of going wrong. Our story
   says he was shown, and believed. As for the death of Christ, a homily under Macarius's name has him
   say to the powers of death, "I paid the debts of Adam." What we do not have is anyone's own account,
-  in his own words, of losing faith and living with it unanswered. If that is where you are, I cannot
-  tell you that one of us was there before you.
+  in his own words, of losing faith and living with it unanswered. If that is where you are, I can tell
+  you how they treated the old man. They did not leave him. They prayed beside him.
 why_sources_cannot_answer: The sayings tell of a doubting elder in the third person, and the story ends
   in belief. The Macarian homilies speak of a debt paid. No first-person account of doubt left unresolved
   was found.
