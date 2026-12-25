@@ -1,0 +1,28 @@
+# R03. An angel for each person
+
+Sub-questions: C13.S4. Status: proposed; passages source_verified by W2, not independently checked.
+
+A real chain across three worlds, shown in the texts.
+
+## What the texts themselves link
+
+- The Shepherd of Hermas (Rome, by about 150) gives each person two angels.
+- Cassian (Gaul, about 426) teaches the same and names the Shepherd as his source (Conferences VIII.17, npnf211 lines 34057-34071). He names it again at XIII.12 (38127-38130).
+- Calvin (1559) calls the idea of a good and a bad angel for each person a "vulgar imagination" and will not affirm even one (Institutes I.14.7). He does not name Hermas or Cassian.
+
+## Do not treat as the same
+
+- Cassian puts the teaching in the mouth of a desert elder. That is one text for two worlds, not two witnesses.
+
+## Care
+
+October also points to Origen, Homilies on Luke 35, as a link in this chain. The Library log says volume 5 of the Lommatzsch set, added on 26 October in Latin, holds these homilies. A search tonight did not find the passage in it.
+
+## Passages
+
+| World | Source | Lines | Label | Id |
+|---|---|---|---|---|
+| rzg | John Calvin, Institutes I.14.7 | `calvin_institutes-christian-religion-vol1_beveridge1845.txt` 13361-13364 | direct | W2-rzg-006 |
+| pahc | Hermas, Shepherd of Hermas, Mandate 6.2 | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 2196-2207 | direct | W2-pahc-001 |
+| gallic | John Cassian, Conferences VIII.17 | `npnf211_sulpitius-severus-vincent-lerins-cassian.xml` 34057-34062 | direct | W2-gallic-001 |
+| desert | John Cassian, Conferences VIII.17 | `npnf211_sulpitius-severus-vincent-lerins-cassian.xml` 34057-34062 | direct | W2-desert-001 |

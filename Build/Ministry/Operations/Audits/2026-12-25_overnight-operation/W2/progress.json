@@ -1,25 +1,47 @@
 {
  "workstream": "W2",
- "updated_utc": "2026-12-25T06:00:07Z",
+ "updated_utc": "2026-12-25T06:10:02Z",
  "done": [
-  "October baseline and record/text diff read",
-  "86 passages read in context and proposed (11 constructed worlds)"
+  "October baseline and record/text diff",
+  "122 passages read and proposed, 21 worlds",
+  "coverage inventory (2,730 rows)",
+  "ten research entries",
+  "acquisition priorities",
+  "findings and controls"
  ],
  "in_progress": [
-  "unconstructed worlds",
-  "coverage inventory"
+  "second reading round: held rows with no passage yet in built worlds"
  ],
  "remaining": [
-  "research entries",
-  "acquisition priorities",
-  "SUMMARY.md",
-  "second check of proposals"
+  "final counts"
  ],
  "blockers": [],
  "counts": {
-  "source_verified": 86
+  "source_verified_passages": 122,
+  "inventory_rows_source_verified": 163,
+  "inventory_rows_screened": 976,
+  "inventory_rows_not_examined": 1591
  },
  "paths": [
-  "proposed-associations.jsonl"
+  "SUMMARY.md",
+  "acquisition-priorities.csv",
+  "acquisition-priorities.md",
+  "coverage-inventory.csv",
+  "coverage-inventory.json",
+  "examined-correct.jsonl",
+  "findings.jsonl",
+  "progress.json",
+  "proposed-associations.jsonl",
+  "research-entries/R01-the-sin-that-cannot-be-forgiven.md",
+  "research-entries/R02-lending-at-interest.md",
+  "research-entries/R03-an-angel-for-each-person.md",
+  "research-entries/R04-the-dead-in-dreams.md",
+  "research-entries/R05-people-who-never-heard-and-whether-hell-ends.md",
+  "research-entries/R06-children-who-die-unbaptized.md",
+  "research-entries/R07-women-deacons-and-women-who-preach.md",
+  "research-entries/R08-magic-charms-and-amulets.md",
+  "research-entries/R09-soldiers-and-war.md",
+  "research-entries/R10-fire-after-death.md",
+  "research-entries/README.md"
  ]
 }
