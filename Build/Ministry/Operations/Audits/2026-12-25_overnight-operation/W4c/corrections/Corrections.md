@@ -7,11 +7,12 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 ### What Gost Radin Left, and to Whom
 `the-bosnian-church#0`
 
-**W4c-137, blocking** (text). The will leaves 5,640 ducats in all, nearly all to his family, friends and servants: 2,000 to one kinswoman, Pava, and her two sons, and 1,000 to a nephew and his. The poor get 600. Half of that goes through a fellow gost to members of his own church and to “meat-eating people”, whom the editor takes to be its lay believers. The other half goes through two Catholic nobles to the sick, lame, orphaned, widowed and old. The words “poor Christians of any faith” are not in the study, and the list of feasts names about thirteen days, not four.
+**W4c-137, blocking** (text). The will leaves 5,640 ducats in all, nearly all to his family, friends and servants: 2,000 to one kinswoman, Pava, and her two sons, and 1,000 to a nephew and his. Charity gets 600. The first 300 go through a fellow gost to the blind, lame, hungry, thirsty and old, among members of his own church and “meat-eating people”, whom the editor takes to be its lay believers. The other 300 go through two Catholic nobles to the sick, lame, orphaned, widowed and old. The list of feasts names about thirteen days, not four.
 
 - Now: “It leaves five thousand ducats to be distributed, on the four great feasts, to ‘the poor, the blind, the lame, the hungry and the thirsty’, and specifies that they are to be ‘of the true apostolic faith, true krstjani and true krstjanice’ — his own church’s baptized men and women — but also ‘poor Christians of any faith’ who keep the feasts”
-- Replace with: “It disposes of 5,640 ducats, most of it to his family, friends and servants. Six hundred are for the good of his soul. Half of this is to be given, on a long list of feast days, to people ‘of the true apostolic faith, true krstjani and true krstjanice’ — his own church’s baptized men and women — and to its ordinary believers, who ate meat; the other half goes to the lame, the orphaned, the widowed and the old of Dubrovnik”
+- Replace with: “It disposes of 5,640 ducats, most of it to his family, friends and servants. Six hundred are for the good of his soul. Half of this is to be given, on a long list of feast days, to the blind, the lame, the hungry and the thirsty, and to old men and women, both ‘of the true apostolic faith, true krstjani and true krstjanice’ — his own church’s baptized men and women — and its ordinary believers, who ate meat. The other half goes to the lame, the orphaned, the widowed and the old; the will’s editor took these to be the Catholic poor of Dubrovnik”
 - Source: `cic/texts/truhelka_testamenat-gosta-radina-hrv_glasnik-zemaljskog-muzeja1911.txt`, lines 636-645; 706-716; 838-850; 885-895; 1068-1074: “Ukupna svota … iznosila je 5640 dukata … 600 dukata namijenio je na zadušnine … „ni štetnim, hromim, sirotam, udovicam, starim, ubogim i nevolnim“”
+- Still uncertain: The words about the blind, lame, hungry and thirsty were read in the will’s old Cyrillic by the independent reviewer, not by this worker, who had only the editor’s study. The words “poor Christians of any faith” were not found in the study.
 - Confidence: Documented
 
 **W4c-138, major** (text). The editor describes candles to be lit for his soul “in the temples of God”, and argues that these must be Catholic churches, because two Dubrovnik nobles were to see to it. No bequest for masses is described.
@@ -98,7 +99,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-130, major** (text). The Brethren’s own first account, of 1468, says that sixty were present and that the lot fell on three, but does not describe the drawing. The slips and the young man come from a hostile Prague professor, Koranda, some ten years or more later. In his version nine slips said “is not” and three said “is”.
 
 - Now: “Their own account of the day survives. Nine men were chosen as candidates; twelve slips of paper were prepared, nine blank and three marked ‘jest’ — ‘it is’ — and a boy drew them”
-- Replace with: “Their own account of the next year says that sixty were present and that the lot fell on three men. A later writer hostile to them adds how it was done: twelve slips of paper, nine marked ‘it is not’ and three ‘it is’, given out by a young man to the candidates”
+- Replace with: “Their own account of the next year says that more than sixty were present and that the lot fell on three men. A later writer hostile to them adds how it was done: twelve slips of paper, nine marked ‘it is not’ and three ‘it is’, given out by a young man to the candidates”
 - Source: `cic/texts/goll_quellen-bohmische-bruder-v1-deu_1878.txt`, lines 1226-1240; 1610-1632: “Die Losewahl selbst wird nicht im einzelnen beschrieben, und erst spätere Berichte ergänzen darin den ersten … neun mit den Worten „ist nicht“ und drei durch „ist“ bezeichnete Zettel, die ein Jüngling unter die Candidaten vertheilte”
 - Confidence: Contested
 
@@ -108,9 +109,9 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-131, major** (text). The held chronicle was searched for a council, for bishops and for the followers of Ewostatewos in this matter. It names the church of Debre Mitmaq, and it says that the king taught both Sabbaths from the canons of the apostles. It does not report a council there or say anything about bishops being persuaded.
 
 - Now: “The royal chronicle and the emperor’s own writings record the outcome. The bishops were persuaded — the chronicle implies commanded — to accept the observance of both Sabbaths, and the Ewostathians were readmitted and their monks ordained”
-- Replace with: “The emperor’s own writings record the outcome; the royal chronicle reports only that he taught both Sabbaths. The bishops accepted the observance of both days, and the Ewostathians were readmitted and their monks ordained”
+- Replace with: “The royal chronicle, as printed, reports only the king’s teaching on the two Sabbaths, not the council. The bishops accepted the observance of both days, and the Ewostathians were readmitted and their monks ordained”
 - Source: `cic/texts/zara-yaqob_chroniques-zara-yaeqob-baeda-maryam-gez-fra_perruchon1893.txt`, lines 1639; 1843-1880; 7037-7050; 7316-7365; 7740: “enseigna que l’on devait observer l’ancien sabbat aussi religieusement que le dimanche, ainsi que l’ont écrit les apôtres dans leurs constitutions”
-- Still uncertain: The French translation was searched, not read through. The Book of Light is not held.
+- Still uncertain: The French translation was searched, not read through. The Book of Light is not held, so what the story says of the council itself is unchecked.
 - Confidence: Documented
 
 ### Bernardino Tells the Women of Siena to Stop Talking
@@ -155,19 +156,22 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-136, major** (text). Perrin, the first of the later accounts, gives far more. He says four hundred infants were found smothered in their cradles or in their mothers’ arms, and that more than three thousand people of the valley died.
 
 - Now: “later accounts give the dead as a few hundred, including women and children”
-- Replace with: “Perrin, writing in 1619, says that four hundred infants were found smothered and that more than three thousand people died; historians think the number far too high”
+- Replace with: “Perrin, writing in 1619, says that in the neighbouring valleys it was held for certain that more than three thousand people died, and that four hundred infants were found smothered”
 - Source: `cic/texts/perrin_histoire-des-vaudois-fra_1619.txt`, lines 10912-10925: “quatre cens petits enfans estouffés en leurs berceaux … il mourut alors plus de trois mille personnes de ladite vallee”
+- Still uncertain: The story’s caveat already says that Perrin may have inflated the number.
 - Confidence: Contested
 
 ### Tovma Metsopetsi Brings the Catholicosate Home
 `armenian-cilicia-after-the-kingdom#0`
+
+> **Do not apply this one yet.** The reason is under “Still uncertain”.
 
 **W4c-139, major** (text). Nève, who studied Tovma’s book in 1855, says the reverse. Kirakos was abbot of Virap and known for good sense and learning. Tovma gave him his help, and in his book defended him against the bishops who slandered and deposed him in 1443. Tovma also wrote a separate account of the council, which is not held; the story may rest on it.
 
 - Now: “elected Kirakos of Virap, a monk from the monastery of Khor Virap, whom Tovma describes with visible disappointment as pious and unlettered”
 - Replace with: “elected Kirakos, abbot of Khor Virap. Tovma supported him, and when other bishops deposed him two years later, Tovma defended him in writing against their charges”
 - Source: `cic/texts/neve_etude-sur-thomas-de-medzoph-fra_journal-asiatique1855.txt`, lines 808-822; 2636-2645: “abbé du monastère de Virab, renommé pour sa prudence et son savoir … Thomas lui prêta son concours … il défend le catholicos Cyriaque … et il le venge des calomnies”
-- Still uncertain: Do not change the text until Tovma’s own account of 1441 has been read. The teaser, the last sentence and the caveat (“his disappointment”) rest on the same claim.
+- Still uncertain: NOT TO BE APPLIED. Nève says that Tovma helped and defended Kirakos, the reverse of the story. But Tovma also wrote separate notices on the election, which are not held. So the conflict is real but not proved. The reviewer first confirmed this as blocking and then lowered it for that reason.
 - Confidence: Contested
 
 **W4c-140, minor** (text). Nève gives seven hundred.
@@ -465,12 +469,14 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 ### Servetus at Champel, and Castellio’s Answer
 `anti-trinitarian-currents-servetus-polish-brethr#0`
 
+> **Do not apply this one yet.** The reason is under “Still uncertain”.
+
 **W4c-020, major** (text). Both sayings are Castellio’s, but they are generally placed in a later work, his reply to Calvin (Contra libellum Calvini), which was not printed until 1612. They are not in the preface to Concerning Heretics.
 
 - Now: “with a preface arguing that to kill a man is not to defend a doctrine but to kill a man, and that ‘if Christ himself came to Geneva he would be crucified’”
 - Replace with: “with a preface asking whether Christ would command such killings. In a reply to Calvin, written soon after but not printed until 1612, Castellio put it most sharply: to kill a man is not to defend a doctrine, it is to kill a man.”
 - Source: none opened; general knowledge only.
-- Still uncertain: Not judged. Neither book is in the Library and no source was opened, so this wording must not be used until both texts are read. The point rests on general knowledge.
+- Still uncertain: NOT TO BE APPLIED. The reviewer could not judge it: neither book is in the Library and no source was opened. The point may well be right. A person must check Concerning Heretics and the reply to Calvin first.
 - Confidence: Widely Accepted
 
 **W4c-021, minor** (text). The held study of the case, by Rilliet, gives the stake, chains, book and flames, and says the further details of his last moments are apocryphal.
@@ -682,43 +688,6 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Source: `cic/texts/woolman_journal-and-essays_gummere1922.txt`, lines 6345-6360: “The following summer he took the Western Shore in the same manner on foot”
 - Confidence: Documented
 
-### The Count on St Thomas, 1739
-`the-moravian-church-at-herrnhut#0`
-
-**W4c-047, major** (text). Spangenberg says they were in prison because they refused to swear an oath in a case of theft. The marriage was a second complaint, raised while Zinzendorf was there. The Reformed minister objected to the baptisms.
-
-- Now: “were in jail on a charge concerning the legality of that marriage and of Martin's ordination”
-- Replace with: “had been in jail for three months, because they would not swear an oath in a case of theft. The authorities also refused to accept Freundlich’s marriage, which Martin had performed”
-- Source: `cic/texts/spangenberg_life-of-zinzendorf_jackson1838.txt`, lines 13363-13385; 13440-13450: “The brethren were required, in consequence, to take an oath, but on their declining it … they were imprisoned from week to week”
-- Still uncertain: Spangenberg was read in a shortened English version of 1838. Oldendorp’s own chapters on the mission are not in the Library: the held volume covers the islands and their people.
-- Confidence: Widely Accepted
-
-**W4c-048, minor** (text). The English Spangenberg says a house and small plantation were bought during this visit, in February 1739. It does not mention people bought with it.
-
-- Now: “The mission itself had bought a plantation, with the people on it, the year before”
-- Replace with: “The mission had also bought a small plantation at about this time”
-- Source: `cic/texts/spangenberg_life-of-zinzendorf_jackson1838.txt`, lines 13478-13490: “Before his departure, a house and a small plantation were purchased for the use of the mission”
-- Still uncertain: The purchase of people is documented in other works. The date and the sale should be checked in Oldendorp’s mission volume before any change.
-- Confidence: Contested
-
-### White Gutters on Black Cheeks
-`the-methodist-revival#0`
-
-**W4c-049, major** (text). The famous “white gutters” passage is not in the Journals as Whitefield printed them. The entries for February and March 1739 were read; they speak of silence, attention and tears, but not of this. It reached print later, in John Gillies’s memoir of him.
-
-- Now: “and wrote in his journal of the effect on men who had never been preached to”
-- Replace with: “and later described the effect on men who had never been preached to”
-- Source: `cic/texts/whitefield_two-first-parts-of-his-life-with-journals_1756.txt`, lines 5780-5800; 5970-6035; 6301-6345; 6440-6500: “I went upon a Mount and spake to as many as came to hear ; I believe there were upwards of two hundred.”
-- Still uncertain: That Gillies is the source rests on general knowledge; his memoir is not in the Library. The teaser’s “he writes that he could see” can stay.
-- Confidence: Documented
-
-**W4c-050, minor** (text). The Journal says “upon a Mount” at Kingswood. Hanham Mount is named only for a later sermon, in March, when he stood on a table.
-
-- Now: “stood on a mound at Hanham Mount and preached to about two hundred of them”
-- Replace with: “stood on a mount and preached to about two hundred of them”
-- Source: `cic/texts/whitefield_two-first-parts-of-his-life-with-journals_1756.txt`, lines 5785-5790; 6322-6326: “Then hasted to Hannam Mount, three Miles from the City, where the Colliers live altogether”
-- Confidence: Documented
-
 ### The Printer Marched to Valley Forge
 `radical-pietism-and-the-brethren-dunkers-ephrata#1`
 
@@ -736,17 +705,6 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Now: “His property had already been seized under the treason laws”
 - Replace with: “Two months later his property was seized under the treason laws”
 - Source: `cic/texts/brumbaugh_history-german-baptist-brethren_1899.txt`, lines 15053-15105: “there lived quietly until the 27th of July, when Colonel Smith and Colonel Thompson came to my house”
-- Confidence: Documented
-
-### Ephrata Nurses the Army
-`radical-pietism-and-the-brethren-dunkers-ephrata#2`
-
-**W4c-055, major** (caveat). The Chronicon gives only one line: a large prayer-house became a hospital in the war and was never restored. The fever, the deaths and the burials rest on the later historians.
-
-- Now: “The Chronicon Ephratense (1786) and the community's later historians supply the account”
-- Replace with: “The Chronicon Ephratense (1786) says only that a prayer-house was turned into a hospital and never restored. The rest comes from the community’s later historians”
-- Source: `cic/texts/lamech-agrippa_chronicon-ephratense_hark1889.txt`, lines 5650-5655: “being converted into a hospital during the war of the Americans, after which it was never restored again”
-- Also: The whole English text was searched for hospital, soldier, fever, sick and wounded.
 - Confidence: Documented
 
 ### Mother Ann in the Albany Jail
@@ -771,6 +729,43 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Still uncertain: Bonbonnoux’s age rests on general knowledge (born 1673); the source shows only that he had fought in the war.
 - Confidence: Documented
 
+### The Count on St Thomas, 1739
+`the-moravian-church-at-herrnhut#0`
+
+**W4c-047, minor** (text). Spangenberg says they were in prison because they refused to swear an oath in a case of theft. The marriage was a second complaint, raised while Zinzendorf was there. The Reformed minister objected to the baptisms.
+
+- Now: “were in jail on a charge concerning the legality of that marriage and of Martin's ordination”
+- Replace with: “had been in jail for three months. The Reformed minister had complained about their baptizing, and they had refused to swear an oath in a case of theft. The authorities also refused to accept Freundlich’s marriage, which Martin had performed”
+- Source: `cic/texts/spangenberg_life-of-zinzendorf_jackson1838.txt`, lines 13363-13385; 13440-13450: “The brethren were required, in consequence, to take an oath, but on their declining it … they were imprisoned from week to week”
+- Still uncertain: Spangenberg was read in a shortened English version of 1838. Oldendorp’s own chapters on the mission are not in the Library: the held volume covers the islands and their people.
+- Confidence: Widely Accepted
+
+**W4c-048, minor** (text). The English Spangenberg says a house and small plantation were bought during this visit, in February 1739. It does not mention people bought with it.
+
+- Now: “The mission itself had bought a plantation, with the people on it, the year before”
+- Replace with: “The mission had also bought a small plantation at about this time”
+- Source: `cic/texts/spangenberg_life-of-zinzendorf_jackson1838.txt`, lines 13478-13490: “Before his departure, a house and a small plantation were purchased for the use of the mission”
+- Still uncertain: The purchase of people is documented in other works. The date and the sale should be checked in Oldendorp’s mission volume before any change.
+- Confidence: Contested
+
+### White Gutters on Black Cheeks
+`the-methodist-revival#0`
+
+**W4c-049, minor** (text). The famous “white gutters” passage is not in the Journals as Whitefield printed them. The entries for February and March 1739 were read; they speak of silence, attention and tears, but not of this. It reached print later, in John Gillies’s memoir of him.
+
+- Now: “and wrote in his journal of the effect on men who had never been preached to”
+- Replace with: “and later described the effect on men who had never been preached to”
+- Source: `cic/texts/whitefield_two-first-parts-of-his-life-with-journals_1756.txt`, lines 5780-5800; 5970-6035; 6301-6345; 6440-6500: “I went upon a Mount and spake to as many as came to hear ; I believe there were upwards of two hundred.”
+- Still uncertain: That Gillies is the source rests on general knowledge; his memoir is not in the Library. The teaser’s “he writes that he could see” can stay.
+- Confidence: Documented
+
+**W4c-050, minor** (text). The Journal says “upon a Mount” at Kingswood. Hanham Mount is named only for a later sermon, in March, when he stood on a table.
+
+- Now: “stood on a mound at Hanham Mount and preached to about two hundred of them”
+- Replace with: “stood on a mount and preached to about two hundred of them”
+- Source: `cic/texts/whitefield_two-first-parts-of-his-life-with-journals_1756.txt`, lines 5785-5790; 6322-6326: “Then hasted to Hannam Mount, three Miles from the City, where the Colliers live altogether”
+- Confidence: Documented
+
 ### The Sabbath Morning Joseph Hawley Cut His Throat
 `the-evangelical-awakening-in-new-england#0`
 
@@ -792,6 +787,17 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Source: `cic/texts/mack-alexander_writings-bilingual_columbiana1860.txt`, lines 1922-1930: “But of the month of the year, or the day of the month or week, they have left no record.”
 - Also: The “when” line and the caveat need the same change.
 - Confidence: Dominant Modern Reconstruction
+
+### Ephrata Nurses the Army
+`radical-pietism-and-the-brethren-dunkers-ephrata#2`
+
+**W4c-055, minor** (caveat). The Chronicon gives only one line: a large prayer-house became a hospital in the war and was never restored. The fever, the deaths and the burials rest on the later historians.
+
+- Now: “The Chronicon Ephratense (1786) and the community's later historians supply the account”
+- Replace with: “The Chronicon Ephratense (1786) says only that a prayer-house was turned into a hospital and never restored. The rest comes from the community’s later historians”
+- Source: `cic/texts/lamech-agrippa_chronicon-ephratense_hark1889.txt`, lines 5650-5655: “being converted into a hospital during the war of the Americans, after which it was never restored again”
+- Also: The whole English text was searched for hospital, soldier, fever, sick and wounded.
+- Confidence: Documented
 
 ### The Manuscripts at the Skete of St Basil
 `the-hesychast-revival-paisius-and-the-philokalia#0`
@@ -894,24 +900,6 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Source: `cic/texts/finney_memoirs-of-rev-charles-g-finney_1876.txt`, lines 9728-9736: “as Dr. Beecher does”
 - Confidence: Documented
 
-### The Morning at Bagumbayan
-`philippine-catholicism-gomburza-to-aglipay#0`
-
-**W4c-092, blocking** (text). The named Spanish source prints the archbishop’s pastoral letter, dated two days after the execution. It calls the priests accomplices and hidden instigators who had betrayed God and their country. The story must tell the reader this, because it says the reverse of what the refusal suggests.
-
-- Now: “The archbishop, asked to degrade them from the priesthood, refused, saying he saw no proof of their guilt”
-- Replace with: “Two days after they died the archbishop issued a pastoral letter that condemned native priests as accomplices in the revolt; yet he is said to have refused, before that, to degrade them from the priesthood”
-- Source: `cic/texts/montero-y-vidal_historia-general-de-filipinas-t3-spa_1895.txt`, lines 24838-24905: “algunos extraviados sacerdotes del clero indígena, haciendo traición á Dios, á su conciencia y á su patria, aparecían como cómplices de esta jornada sangrienta é instigadores escondidos de tan execrable rebelión”
-- Still uncertain: The refusal is reported in Filipino accounts that are not held. It is not in Montero y Vidal.
-- Confidence: Contested
-
-**W4c-093, major** (text). The accounts do not agree. The named Spanish source says that Zamora was in great distress and wept bitterly, with Burgos, when the sentence was read. It says nothing of madness. The teaser repeats the claim.
-
-- Now: “The accounts agree on the three men. Gómez went to the garrotte calmly; Zamora, who had lost his mind in prison, sat down without seeming to know where he was”
-- Replace with: “The accounts differ. All say that Gómez was calm. The Filipino tradition says that Zamora had lost his mind in prison; the Spanish historian Montero y Vidal says that he wept bitterly”
-- Source: `cic/texts/montero-y-vidal_historia-general-de-filipinas-t3-spa_1895.txt`, lines 24805-24822: “El P. Burgos iba densamente pálido; el P. Zamora afligidísimo … Burgos y Zamora lloraban amargamente”
-- Confidence: Contested
-
 ### ‘Do You Love God?’
 `alaskan-mission-herman-veniaminov#0`
 
@@ -936,24 +924,6 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Source: `cic/texts/valaam_ocherk-iz-istorii-amerikanskoi-pravoslavnoi-missii-rus_1894.txt`, lines 2340-2352: “Ночевать он никогда не оставался”
 - Confidence: Documented
 
-### Roberts Leaves Nanjing
-`taiping-heavenly-kingdom#1`
-
-**W4c-101, blocking** (caveat). The caveat leaves out the main point. Roberts himself drew back within three months: he wrote that the boy had since been seen to show signs of life. A pamphlet of the time reported that he now said the boy was beaten, “as I thought, to death”. Another writer said the boy was seen alive.
-
-- Now: “the incident with the servant is his account alone, and Hong Rengan's confession of 1864 does not mention it”
-- Replace with: “the killing of the servant is his account alone, and he partly withdrew it: in April 1862 he wrote that he had been told the boy showed signs of life afterwards, and others said that the boy was alive”
-- Source: `cic/texts/lindley_ti-ping-tien-kwoh-v2_1866.txt`, lines 6920-7000: “But as to that boy, I have since been told that he evinced indications of life after he was dragged out, by one who saw him.”
-- Still uncertain: Lindley was a partisan of the Taiping, but he quotes Roberts’s letter from the British Blue Book.
-- Confidence: Documented
-
-**W4c-102, major** (text). This accuses a named man of murder on a report that the accuser later weakened. The text needs the doubt, not only the caveat.
-
-- Now: “Hong Rengan in a rage killed one of his servants before his eyes”
-- Replace with: “Hong Rengan in a rage struck down one of his servants before his eyes, and Roberts took him for dead; later he admitted that the boy might have lived”
-- Source: `cic/texts/lindley_ti-ping-tien-kwoh-v2_1866.txt`, lines 6920-7000: “I have since been told that he evinced indications of life”
-- Confidence: Documented
-
 ### The Exercises at Cane Ridge
 `the-second-great-awakening-and-camp-meeting-worl#0`
 
@@ -965,7 +935,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Still uncertain: The image of hair cracking like a whip is found in later recollections of the frontier; no source for it was opened.
 - Confidence: Documented
 
-**W4c-068, major** (caveat). Stone died in November 1844. The book was published in 1847 by John Rogers, who finished it.
+**W4c-068, minor** (caveat). Stone died in November 1844. The book was published in 1847 by John Rogers, who finished it.
 
 - Now: “Stone's account was written in 1847 from memory”
 - Replace with: “Stone’s account was written from memory near the end of his life, and published in 1847, three years after his death,”
@@ -1022,23 +992,6 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Still uncertain: A volume of this size was searched, not read through.
 - Confidence: Documented
 
-### Bernadette and the Commissioner
-`catholic-church-long-nineteenth-century#2`
-
-**W4c-085, major** (text). A second official, Estrade, sat in the room all through and is Lasserre’s witness for the scene. The teaser (“brings her to his house alone”) has the same fault.
-
-- Now: “the police commissioner Dominique Jacomet questioned her alone for over an hour”
-- Replace with: “the police commissioner Dominique Jacomet questioned her for an hour, with one other official, Estrade, looking on”
-- Source: `cic/texts/lasserre_our-lady-of-lourdes_1870.txt`, lines 3542-3560; 3655: “M. Estrade, who had been a silent and impartial witness of the scene”
-- Confidence: Documented
-
-**W4c-086, minor** (text). On Monday 22 February her parents sent her to school in the morning. She went to the grotto after the midday bell, against their order.
-
-- Now: “She went back to the grotto the next morning.”
-- Replace with: “Her father forbade her to go back, but the next day, on her way home from school at noon, she turned aside and went to the grotto.”
-- Source: `cic/texts/lasserre_our-lady-of-lourdes_1870.txt`, lines 3985-3990; 4062-4100: “The next morning … the crowd waiting for the youthful Seer … saw no signs of her coming … the mid-day Angelus had just sounded”
-- Confidence: Documented
-
 ### 'As a Christian, as a Theologian, as a Historian, as a Citizen'
 `old-catholic-churches-union-of-utrecht#0`
 
@@ -1058,6 +1011,25 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Replace with: “shouted and shoved. Each side then said the other had left: Hicks wrote that the Orthodox adjourned and that his friends kept the house”
 - Source: `cic/texts/hicks_journal-of-the-life-and-religious-labours_1832.txt`, lines 17886-17912: “the Orthodox adjourned their meeting to ten o’clock the next day, and left the house in the possession of Friends”
 - Still uncertain: Hicks was not in the room at that sitting; he says he was told.
+- Confidence: Contested
+
+### The Morning at Bagumbayan
+`philippine-catholicism-gomburza-to-aglipay#0`
+
+**W4c-092, major** (text). The named Spanish source prints the archbishop’s pastoral letter, dated two days after the execution. It calls the priests accomplices and hidden instigators who had betrayed God and their country. The story must tell the reader this, because it says the reverse of what the refusal suggests.
+
+- Now: “The archbishop, asked to degrade them from the priesthood, refused, saying he saw no proof of their guilt”
+- Replace with: “Two days after they died the archbishop issued a pastoral letter that condemned native priests as accomplices in the revolt; yet he is said to have refused, before that, to degrade them from the priesthood”
+- Source: `cic/texts/montero-y-vidal_historia-general-de-filipinas-t3-spa_1895.txt`, lines 24838-24905: “algunos extraviados sacerdotes del clero indígena, haciendo traición á Dios, á su conciencia y á su patria, aparecían como cómplices de esta jornada sangrienta é instigadores escondidos de tan execrable rebelión”
+- Still uncertain: The refusal is reported in Filipino accounts that are not held. It is not in Montero y Vidal.
+- Confidence: Contested
+
+**W4c-093, major** (text). The accounts do not agree. The named Spanish source says that Zamora was in great distress and wept bitterly, with Burgos, when the sentence was read. It says nothing of madness. The teaser repeats the claim.
+
+- Now: “The accounts agree on the three men. Gómez went to the garrotte calmly; Zamora, who had lost his mind in prison, sat down without seeming to know where he was”
+- Replace with: “The accounts differ. The Spanish historian Montero y Vidal says that Gómez heard the sentence without moving a muscle, and that Zamora and Burgos wept bitterly; the Filipino tradition says that Zamora had lost his mind in prison”
+- Source: `cic/texts/montero-y-vidal_historia-general-de-filipinas-t3-spa_1895.txt`, lines 24805-24822: “El P. Burgos iba densamente pálido; el P. Zamora afligidísimo … Burgos y Zamora lloraban amargamente”
+- Still uncertain: Only Montero was read. He also gives Gómez a look of anger and despair on the way. The Filipino accounts are not held.
 - Confidence: Contested
 
 ### ‘God Does Not Die’
@@ -1089,6 +1061,25 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Now: “In January 1892 a Protestant was killed by a Catholic over a stolen gun”
 - Replace with: “In January 1892 a Catholic whose gun had been stolen, and whose case a Protestant chief had put off, had another gun seized in return; a Protestant who chased the man into a Catholic’s enclosure was shot dead. The king ruled the killing lawful, the Protestants demanded the killer”
 - Source: `cic/texts/ashe_chronicles-of-uganda_1895.txt`, lines 7310-7345; 7440-7462: “a case was brought … by a French adherent, who accused one of the English party of having stolen his gun … The king … saying that the homicide was justifiable”
+- Still uncertain: This is the account of Ashe, a Protestant missionary, who adds that he was told the king’s ruling went against custom. Catholic accounts were not read, apart from the bishop’s letter that he prints.
+- Confidence: Documented
+
+### Roberts Leaves Nanjing
+`taiping-heavenly-kingdom#1`
+
+**W4c-101, major** (caveat). The caveat leaves out the main point. Roberts himself drew back within three months: he wrote that the boy had since been seen to show signs of life. A pamphlet of the time reported that he now said the boy was beaten, “as I thought, to death”. Another writer said the boy was seen alive.
+
+- Now: “the incident with the servant is his account alone, and Hong Rengan's confession of 1864 does not mention it”
+- Replace with: “the killing of the servant is his account alone, and he partly withdrew it. In April 1862 he wrote that he had been told the boy showed signs of life afterwards. Lindley, a partisan of the Taiping, quotes that letter from a British government report, and prints another writer’s letter saying that the boy was seen alive”
+- Source: `cic/texts/lindley_ti-ping-tien-kwoh-v2_1866.txt`, lines 6920-7000: “But as to that boy, I have since been told that he evinced indications of life after he was dragged out, by one who saw him.”
+- Still uncertain: The Blue Book itself was not opened.
+- Confidence: Documented
+
+**W4c-102, major** (text). This accuses a named man of murder on a report that the accuser later weakened. The text needs the doubt, not only the caveat.
+
+- Now: “Hong Rengan in a rage killed one of his servants before his eyes”
+- Replace with: “Hong Rengan in a rage struck down one of his servants before his eyes, and Roberts took him for dead; later he admitted that the boy might have lived”
+- Source: `cic/texts/lindley_ti-ping-tien-kwoh-v2_1866.txt`, lines 6920-7000: “I have since been told that he evinced indications of life”
 - Confidence: Documented
 
 ### The Mission House at Asheetha
@@ -1097,9 +1088,9 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-104, major** (text). Grant told Badger that he had asked Nurullah Beg for leave to build, and had received it. Badger thought the emir hoped to use the house as a castle himself. The false report of a fortress was drawn up for the governor of Mosul.
 
 - Now: “Nurullah Beg, the Kurdish emir of Hakkari, and Bedr Khan Beg of Bohtan, the most powerful Kurdish lord of the region, saw a fortress”
-- Replace with: “Nurullah Beg, the Kurdish emir of Hakkari, gave Grant leave to build, perhaps hoping to use the house himself. But reports soon called it a fortress, and the Kurdish lords came to see it as one”
+- Replace with: “Badger, a rival missionary, wrote that Nurullah Beg, the Kurdish emir of Hakkari, gave Grant leave to build, perhaps hoping to use the house himself. But reports soon called it a fortress, and the Kurdish lords came to see it as one”
 - Source: `cic/texts/badger_nestorians-and-their-rituals-v1_1852.txt`, lines 9908-9950; 9995-10005: “Noorallah Beg gave the necessary permission”
-- Still uncertain: Badger was a rival Anglican missionary and defends his own part. Grant’s letters and Layard were not read for this.
+- Still uncertain: Badger defends his own part. The story names Grant’s letters and Layard as its sources, and neither was opened.
 - Confidence: Documented
 
 ### Patriarch Audo at the Council
@@ -1108,9 +1099,9 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-105, major** (text). The acts record his speech on 25 January 1870 in the debate on the drafts about bishops and church discipline. The primacy was not debated until later in the year. The speech was written in Chaldean and read for him in Latin by the archbishop of Sens.
 
 - Now: “in the debate on the primacy in January 1870, Audo spoke against a definition that would make the pope the ordinary bishop of every diocese and reduce the patriarchates of the East to titles”
-- Replace with: “on 25 January 1870, in the debate on bishops and church discipline, a speech by Audo was read out in Latin, asking that the rights and customs of the Eastern churches be left alone”
+- Replace with: “on 25 January 1870, in the debate on bishops and church discipline, a speech that Audo had written in Chaldean was read out for him in Latin”
 - Source: `cic/texts/collectio-lacensis_t7-acta-et-decreta-concilii-vaticani-lat_1892.txt`, lines 63555-63598: “losephus Audu, Patr. Babylonensis Chaldaeorum, qui observationes suas chaldaice scriptas et in latinam linguam versas … legendas dedit Archiepiscopo Senonensi”
-- Still uncertain: The acts held do not print the speech, so its content is taken from later histories. The teaser (“He speaks against the definition”) needs the same change.
+- Still uncertain: The acts held do not print the speech, so what he argued needs a source. The teaser (“He speaks against the definition”) needs the same change.
 - Confidence: Documented
 
 ### The Nurses of 1793
@@ -1216,6 +1207,23 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Still uncertain: Some later histories print 162 or 167.
 - Confidence: Documented
 
+### Bernadette and the Commissioner
+`catholic-church-long-nineteenth-century#2`
+
+**W4c-085, minor** (text). A second official, Estrade, sat in the room all through and is Lasserre’s witness for the scene. The teaser (“brings her to his house alone”) has the same fault.
+
+- Now: “the police commissioner Dominique Jacomet questioned her alone for over an hour”
+- Replace with: “the police commissioner Dominique Jacomet questioned her for an hour, with one other official, Estrade, looking on”
+- Source: `cic/texts/lasserre_our-lady-of-lourdes_1870.txt`, lines 3542-3560; 3655: “M. Estrade, who had been a silent and impartial witness of the scene”
+- Confidence: Documented
+
+**W4c-086, minor** (text). On Monday 22 February her parents sent her to school in the morning. She went to the grotto after the midday bell, against their order.
+
+- Now: “She went back to the grotto the next morning.”
+- Replace with: “Her father forbade her to go back, but the next day, on her way home from school at noon, she turned aside and went to the grotto.”
+- Source: `cic/texts/lasserre_our-lady-of-lourdes_1870.txt`, lines 3985-3990; 4062-4100: “The next morning … the crowd waiting for the youthful Seer … saw no signs of her coming … the mid-day Angelus had just sounded”
+- Confidence: Documented
+
 ### William Ngidi’s Question
 `victorian-church-of-england#0`
 
@@ -1275,18 +1283,29 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Still uncertain: The source gives 27 and 29 October for the letter. September may be a slip for the ninth lunar month. The “when” line also needs the change.
 - Confidence: Documented
 
+### Yun Ji-chung Burns the Tablets
+`korean-catholic-origins#0`
+
+**W4c-147, minor** (text). Dallet says that Yun burned the family’s tablets as soon as the bishop’s letter came, before his mother died. The story puts it after her death, and the teaser says that he burned her tablet.
+
+- Now: “When his mother died in May 1791 he mourned her with every observance except the rites, and he and his cousin Kwon Sang-yeon burned the ancestral tablets.”
+- Replace with: “He burned his family’s ancestral tablets as soon as the bishop’s answer came. When his mother died in May 1791 he mourned her with every observance except the rites. His cousin Kwon Sang-yeon burned his own tablets too.”
+- Source: `cic/texts/dallet_histoire-de-l-eglise-de-coree-t1-fra_1874.txt`, lines 16338-16355; 16999-17017: “Il obéit sur-le-champ, et brûla les tablettes … Sur ces entrefaites, dans l’été de l’année sin-haï (1791), sa mère … vint à mourir.”
+- Still uncertain: Dallet does not say when Kwon burned his. Kwon first told the governor that he had buried them, then that he had burned them and buried them. The teaser (“burns her tablet”) needs the same change.
+- Confidence: Documented
+
 ## Era 10
 
 ### My Soul Belongs to God
 `the-georgian-orthodox-church-restored#1`
 
-**W4c-109, blocking** (text). These words were in print in August 1923, seven months before the trial. A Georgian account of Ambrosi’s life in The Christian East says he spoke them to the head of the Cheka, the secret police, under questioning. In October 1922 the same journal had given nearly the same words to Metropolitan Benjamin of Petrograd at his death sentence.
+**W4c-109, major** (text). These words were in print in August 1923, seven months before the trial. A Georgian account of Ambrosi’s life in The Christian East says he spoke them to the head of the Cheka, the secret police, under questioning. In October 1922 the same journal had given nearly the same words to Metropolitan Benjamin of Petrograd at his death sentence.
 
 - Now: “Asked to recant, he made a statement the church has preserved: that his soul belonged to God, his heart to his country, and that his body the judges might do with as they pleased.”
 - Replace with: “While he was still under arrest and being questioned by the secret police, a story spread through Georgia. Threatened by the head of the Cheka, he was said to have answered that his soul belonged to God, his heart to the Georgian people, and that with his body they could do what they liked.”
-- Source: `cic/texts/christian-east_v4-no3-august-1923.txt`, lines 1555-1570: “The President of the Cheka … began loudly to threaten him, the Catholicos very quietly answered him, “My soul belongs to God Almighty, my heart to the Georgian people, and as to my body, with that you can do what you like.””
+- Source: `cic/texts/christian-east_v4-no3-august-1923.txt`, lines 1595-1602: “The President of the Cheka … began loudly to threaten him, the Catholicos very quietly answered him, “My soul belongs to God Almighty, my heart to the Georgian people, and as to my body, with that you can do what you like.””
 - Against: The Christian East, October 1922 (christian-east_v3-no3-october-1922.txt, lines 2636-2645), gives “My soul belongs to God, my heart to the Russian people, and with my mortal body do what you will” to Metropolitan Benjamin.
-- Still uncertain: He may have repeated the words at the trial; the trial record was not seen. The title and the teaser (“tells the court”) depend on this scene.
+- Still uncertain: He may have repeated the words at the trial; the trial record was not seen. The title can stay. The teaser (“tells the court”) must change.
 - Confidence: Contested
 
 **W4c-110, minor** (text). The 1923 account says that the council made him locum tenens in 1921, after Leonid died, and that a church congress at Gelati elected him Catholicos-Patriarch in 1923. He already used the title in the Genoa appeal of 1922.
@@ -1350,6 +1369,17 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Now: “acquitted him in 1892”
 - Replace with: “acquitted him, in a judgment dated 9 January 1893”
 - Source: `cic/texts/briggs-trial_case-against-professor-briggs-pt3_1893.txt`, lines 245-250: “rendered by the Presbytery of New York on the ninth day of January, 1893”
+- Confidence: Documented
+
+### Your Joys Are Our Joys
+`the-russian-new-martyrs-and-the-catacomb-church#1`
+
+**W4c-148, minor** (text). The quotation drops two small words. The Declaration, citing Romans 13:5, says “not only for wrath, but also for conscience’s sake”.
+
+- Now: “'not from fear but from conscience'”
+- Replace with: “‘not only from fear, but also from conscience’”
+- Source: `cic/texts/emhardt_religion-in-soviet-russia-anarchy_1929.txt`, lines 7808-7815: “the citizens of the Union “not only for wrath, but also for conscience’s sake” as the Apostle has taught us (Rom. 13:5)”
+- Still uncertain: This rests on the English of 1929; the Russian text was not opened.
 - Confidence: Documented
 
 ## Withdrawn

@@ -17,6 +17,7 @@ for era in range(6,11):
         g=sorted([f for f in fs if f['item']==i],key=lambda f:rank[f['severity']])
         L+=[f"### {g[0]['title']}",f"`{i}`",'']
         for f in g:
+            if f.get('apply')=='no': L+=['> **Do not apply this one yet.** The reason is under “Still uncertain”.','']
             L+=[f"**{f['id']}, {f['severity']}** ({f['field']}). {f['problem']}",'',f"- Now: “{f['original_claim']}”",f"- Replace with: “{f['proposed_wording']}”"]
             if f['source_file']: L+=[f"- Source: `{f['source_file']}`, lines {f['source_lines']}"+(f": “{f['source_passage']}”" if f['source_passage'] else '')]
             else: L+=['- Source: none opened; general knowledge only.']
