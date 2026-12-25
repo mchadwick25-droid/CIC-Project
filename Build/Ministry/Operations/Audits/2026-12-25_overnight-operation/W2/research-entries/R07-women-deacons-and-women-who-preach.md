@@ -2,11 +2,11 @@
 
 Sub-questions: C6.S6, C8.S2. Status: proposed; passages source_verified by W2, not independently checked.
 
-Held in seven worlds in some form; mostly without a record.
+Held in many worlds in some form; mostly without a record.
 
 ## What the texts themselves link
 
-- The Didascalia (Syria, 3rd century) says why the office was needed: visiting women and anointing them at baptism. Severus of Antioch, about three centuries later, says ordaining them is common everywhere. Chrysostom reads Phoebe as holding the rank.
+- The Didascalia (Syria, 3rd century) says why the office was needed: visiting women and anointing them at baptism. Severus of Antioch, about three centuries later, says ordaining them is common everywhere. Chrysostom reads Phoebe as holding the rank. A council in Gaul stops the ordaining in 441.
 - Calvin allows that women had one public office in the first churches, care of the poor.
 
 ## Do not treat as the same
@@ -28,3 +28,7 @@ The Didascalia is mapped only to a world nobody has built (see acquisition-prior
 | meth | Jarena Lee, Religious Experience and Journal | `lee-jarena_religious-experience-and-journal_1836.txt` 489-495 | direct | W2-meth-003 |
 | wsyr | Severus of Antioch, Select Letters VI, I.49 | `severus-of-antioch_select-letters-book6-part1_brooks1903.txt` 5422-5425 | direct | W2-wsyr-002 |
 | syr | Anonymous, Didascalia Apostolorum 16 (from the Syriac) | `didascalia-apostolorum_didascalia-apostolorum-in-english_gibson1903.txt` 6569-6573 | contextual | W2-syr-005 |
+| desert | Socrates Scholasticus, Ecclesiastical History I.11 | `npnf202_socrates-sozomen-ecclesiastical-histories.xml` 3763-3767 | complementary | W2-desert-007 |
+| gallic | Council of Orange, Council of Orange (441), canon 26 | `hefele_history-of-the-councils-v3-431-451_clark1883.txt` 8858-8860 | direct | W2-gallic-005 |
+| hal | Jerome, Letter 69.2, to Oceanus | `npnf206_jerome-principal-works.xml` 15896-15901 | complementary | W2-hal-011 |
+| witt | Martin Luther, The Babylonian Captivity of the Church, on ordination | `luther_works-v2-selected_jacobs-spaeth1916.txt` 10056-10064 | direct | W2-witt-010 |

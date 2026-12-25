@@ -2,11 +2,12 @@
 
 Sub-questions: C13.S4. Status: proposed; passages source_verified by W2, not independently checked.
 
-A real chain across three worlds, shown in the texts.
+Four links across the worlds. Cassian names Hermas as his source; the other links are likeness only.
 
 ## What the texts themselves link
 
 - The Shepherd of Hermas (Rome, by about 150) gives each person two angels.
+- Origen (Alexandria, about 225) gives every one of the "little ones" in the church a good angel (On First Principles I.8.1). The passage does not name Hermas.
 - Cassian (Gaul, about 426) teaches the same and names the Shepherd as his source (Conferences VIII.17, npnf211 lines 34057-34071). He names it again at XIII.12 (38127-38130).
 - Calvin (1559) calls the idea of a good and a bad angel for each person a "vulgar imagination" and will not affirm even one (Institutes I.14.7). He does not name Hermas or Cassian.
 
@@ -26,3 +27,4 @@ October also points to Origen, Homilies on Luke 35, as a link in this chain. The
 | pahc | Hermas, Shepherd of Hermas, Mandate 6.2 | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 2196-2207 | direct | W2-pahc-001 |
 | gallic | John Cassian, Conferences VIII.17 | `npnf211_sulpitius-severus-vincent-lerins-cassian.xml` 34057-34062 | direct | W2-gallic-001 |
 | desert | John Cassian, Conferences VIII.17 | `npnf211_sulpitius-severus-vincent-lerins-cassian.xml` 34057-34062 | direct | W2-desert-001 |
+| alx | Origen, On First Principles I.8.1 | `anf04_tertullian4-minucius-felix-commodian-origen1-2.xml` 24660-24667 | direct | W2-alx-008 |

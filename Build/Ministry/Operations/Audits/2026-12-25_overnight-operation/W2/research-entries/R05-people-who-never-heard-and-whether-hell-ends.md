@@ -30,3 +30,4 @@ Zwingli and Xavier wrote 21 years apart. Setting them side by side is our choice
 | jes | Francis Xavier, Letter 86, to the Society in Europe | `francis-xavier_life-and-letters-v2_coleridge1872.txt` 19320-19328 | direct | W2-jes-001 |
 | rzg | Huldrych Zwingli, Exposition of the Faith | `zwingli_latin-works-correspondence-vol2_hinke1922.txt` 13387-13395 | direct | W2-rzg-025 |
 | cappadocian | Gregory of Nyssa, Great Catechism 26 | `npnf205_gregory-nyssa-dogmatic-treatises.txt` 44413-44419 | direct | W2-cappadocian-006 |
+| pahc | Church of Smyrna, Martyrdom of Polycarp 11 | `anf01_apostolic-fathers-justin-irenaeus.xml` 4035-4037 | direct | W2-pahc-012 |

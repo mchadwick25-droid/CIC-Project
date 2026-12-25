@@ -1,26 +1,27 @@
 {
  "workstream": "W2",
- "updated_utc": "2026-12-25T06:10:02Z",
+ "updated_utc": "2026-12-25T06:13:00Z",
  "done": [
   "October baseline and record/text diff",
-  "122 passages read and proposed, 21 worlds",
+  "144 passages read in context and proposed, 21 worlds",
   "coverage inventory (2,730 rows)",
   "ten research entries",
-  "acquisition priorities",
-  "findings and controls"
+  "acquisition priorities (26 sources)",
+  "14 findings and 36 confirmed October citations",
+  "second reading round"
  ],
- "in_progress": [
-  "second reading round: held rows with no passage yet in built worlds"
- ],
+ "in_progress": [],
  "remaining": [
-  "final counts"
+  "218 held rows in built worlds have no passage read",
+  "unbuilt worlds beyond a few passages each are script-screened only",
+  "texts not in English were not searched"
  ],
  "blockers": [],
  "counts": {
-  "source_verified_passages": 122,
-  "inventory_rows_source_verified": 163,
+  "source_verified_passages": 144,
+  "inventory_rows_source_verified": 195,
   "inventory_rows_screened": 976,
-  "inventory_rows_not_examined": 1591
+  "inventory_rows_not_examined": 1559
  },
  "paths": [
   "SUMMARY.md",
