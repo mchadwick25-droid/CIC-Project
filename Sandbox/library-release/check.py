@@ -29,29 +29,28 @@ import store
 import words
 
 BYTES = 450            # how far around a hit its neighbours are read
-PER_FILE = 3           # places kept from one book; a linked book may keep more
-PER_LINKED = 6
-CARDS, CARD = 34, 90  # places offered for one claim, and characters shown of each
+REACH = 6
+PER_FILE = {"same volume": 8, "other edition": 5}   # places kept from one book; three from any other
+PER_SEARCH = PER_CLAIM = 40
+SHARE = {"same volume": 8, "other edition": 6, "same author": 4, "same tradition": 4, "scholarship": 10}
+CARDS, CARD = 36, 90  # places offered for one claim, and characters shown of each
 OPEN, PLACE = 6, 380   # places a reader may open, and characters printed of each
-SIGNPOSTS = 6
+SIGNPOSTS = 8
 SEEK = """Write the searches that would find a rival view.
 
 You are given claims about old Christian texts. Each is one item from a finding aid. The Library holds about 3,400 texts: the works themselves, and many scholarly editions, introductions, notes, church histories and reference works, mostly printed 1700 to 1935, in English, Latin, German, French, Greek and some others.
 
 For each claim, ask: on what point could another scholar or source say something different? Think of the date, the author or genuineness, the place, a person's dates or office, who did what, a number, the order of events, what a passage means, how a phrase is translated, whether a document is authentic, whether a rule was applied so. Use everything you know about the scholarly debate to guess the rival view and its wording. Your guesses are only search leads.
 
-Under each claim stands what the Library already knows: books linked to this work or passage, and statements our records make about them. Use them. A book named there is the best place to look: name it in `part` and write its search in that book's own language.
-
-Write three to five searches for each claim: two or three over the whole Library from what you know of the debate, and one or two inside linked books. Split a claim with several checkable points into separate searches. Cover the point most likely to be disputed first. Each search has:
+Write two to four searches for each claim. Split a claim with several checkable points into separate searches. Cover the point most likely to be disputed first. Each search has:
 
 - `who`: 2 to 6 names for the person, work, council or place the point is about, in the spellings an English, Latin, German and French book would use. These decide where the search looks, so make them as narrow as the point allows: the work's own title or a minor person's name is better than a famous author's name. If only the famous name will do, use it.
 - `point`: 4 to 12 words or short phrases for the point at issue, in English, Latin, German and French (Greek too if useful). One of these, or a rival word, must stand within six lines of a `who` name.
-- `part`: a piece of one file name, to search that book closely. Use it for the linked books most likely to hold a rival view. Leave it "" to search the whole Library.
 - `rival`: 2 to 10 words or numbers a differing source would print: other dates, other names, other places, other counts, "spurious", "unecht", "supposititius".
 
 A term matches from the start of a word and runs on, so give stems: `athanas` finds Athanasius, Athanasii, Athanase. Case, accents, v/u and i/j do not matter. Phrases match across spaces and punctuation. Keep phrases to one to three words; scans are poor. Years as plain digits.
 
-Write one JSON object: {"<claim id>": [{"who": [], "point": [], "rival": [], "part": ""}, ...], ...} with every claim id present.
+Write one JSON object: {"<claim id>": [{"who": [], "point": [], "rival": []}, ...], ...} with every claim id present.
 """
 ASK = """Does a held text disagree with any of these claims? Each claim is followed by its own anchors and by places a
 search found. Most places are noise, and many claims have no conflict to find.
@@ -108,80 +107,66 @@ CUES = re.compile(r"\b(spurious|spuri|genuin|authentic|forge|falsel?y?\b|wrongly
                   r"|a tort|apocryph|contest|doute|errone|n est pas|falsament|critics|scholars|others (say|think|hold|place))")
 
 
-def stem(term: str) -> str:
-    """The last word loses its ending, so that Eranistes also finds Eranistem, and Papias Papia."""
-    head, _, last = term.rpartition(" ")
-    if last.isalpha() and len(last) > 5:
-        last = last[:-2] if len(last) > 7 else last[:-1]
-    return f"{head} {last}"
-
-
-def terms(search: dict, key: str) -> list[str]:
-    given = [words.fold(str(t).replace("*", "")) for t in search.get(key) or []]
-    return list(dict.fromkeys(stem(t) for t in given if len(t) > 2))
-
-
-def find(folded: Path, search: dict, linked: dict[str, float], top: int = 40) -> list[dict]:
-    """Places where the point stands near a name. In a book linked to the work the name may be left unsaid."""
-    who, point, rival = (terms(search, k) for k in ("who", "point", "rival"))
-    kinds = {**dict.fromkeys(point, 1.0), **dict.fromkeys(rival, 1.6)}
-    part = search.get("part") or ""
-    files = sorted(p.name for p in folded.iterdir() if part in p.name) if part else None
-    if part and not files or not kinds:
-        return []
-    near = files if files and len(files) <= 3 else [n for n in linked if (folded / n).exists() and part in n]
-    found = words.places(folded, who, files) if who else {}
-    for name, places in (words.places(folded, list(kinds), near) if near else {}).items():
-        found[name] = sorted({*found.get(name, []), *places})
-    rows, seen = [], Counter()
-    for name, places in found.items():
-        last = -BYTES
-        with (folded / name).open("rb") as handle:
-            for at, byte in places:
-                if byte - last < BYTES // 2:
-                    continue
-                start = max(0, byte - BYTES)
-                raw = os.pread(handle.fileno(), byte - start + BYTES, start).decode("utf-8", "ignore")
-                text = raw.replace("\n", "")
-                hit = [t for t in kinds if t in text]
-                named = any(w in text for w in who)
-                if not hit or not (named or name in near and len(hit) > 1):
-                    continue
-                last = byte
-                seen.update(hit)
-                rows.append((name, at, hit, named, raw, at - raw[:len(raw) // 2].count("\n")))
-    total = len(rows) + 1
-    weight = {t: kinds[t] * math.log(1 + total / n) for t, n in seen.items()}
-    scored = sorted(((sum(weight[t] for t in hit) + 0.5 * min(len(CUES.findall(raw)), 3) + 0.5 * named
-                      + 0.6 * math.log1p(linked.get(name, 0)), name, at, hit, raw, first)
-                     for name, at, hit, named, raw, first in rows), key=lambda r: (-r[0], r[1], r[2]))
-    used, out = Counter(), []
-    for score, name, at, hit, raw, first in scored:
-        if used[name] >= (PER_LINKED if name in near else PER_FILE):
+def find(job: tuple[Path, list[dict], dict[str, str]]) -> list[dict]:
+    """Places where the point stands near a name, ranked by the rarity of the words met, with seats kept for each kind of book."""
+    folded, searches, relation = job
+    home = [n for n, kind in relation.items() if kind in PER_FILE and (folded / n).exists()]
+    best: dict[tuple[str, int], dict] = {}
+    for number, s in enumerate(searches):
+        who, point, rival = ([f for t in s.get(k) or [] if len(f := words.fold(t.replace("*", ""))) > 2]
+                             for k in ("who", "point", "rival"))
+        if not who or not point + rival:
             continue
-        used[name] += 1
-        lines = raw.split("\n")
-        marks = [first + n for t in sorted(hit, key=lambda t: -weight[t])[:3] for n, line in enumerate(lines) if t in line][:3] + [at]
-        out.append({"file": name, "lines": [min(marks), max(marks)], "score": score, "terms": [t.strip() for t in hit]})
-        if len(out) >= top:
-            break
-    return out
-
-
-def merge(lists: list[list[dict]]) -> list[dict]:
-    """The searches take turns, best first, so that no search is crowded out. Neighbouring places become one."""
-    out: list[dict] = []
-    for rank in range(max(map(len, lists), default=0)):
-        for places in lists:
-            if rank < len(places):
-                p = places[rank]
-                near = next((q for q in out if q["file"] == p["file"] and q["lines"][0] - 6 <= p["lines"][1]
-                             and p["lines"][0] - 6 <= q["lines"][1]), None)
-                if near:
-                    near["lines"] = [min(near["lines"][0], p["lines"][0]), max(near["lines"][1], p["lines"][1])]
-                else:
-                    out.append(dict(p))
-    return out
+        part = s.get("part") or ""
+        files = [p.name for p in folded.iterdir() if part in p.name] if part else None
+        kinds = {**dict.fromkeys(point, 1.0), **dict.fromkeys(rival, 1.6)}
+        found = words.places(folded, who, files)
+        near_home = [n for n in home if part in n]
+        for name, places in (words.places(folded, list(kinds), near_home) if near_home else {}).items():
+            found[name] = sorted({*found.get(name, []), *places})
+        rows, seen = [], Counter()
+        for name, places in found.items():
+            last = -BYTES
+            with (folded / name).open("rb") as handle:
+                for at, byte in places:
+                    if byte - last < BYTES // 2:
+                        continue
+                    start = max(0, byte - BYTES)
+                    raw = os.pread(handle.fileno(), byte - start + BYTES, start).decode("utf-8", "ignore")
+                    text = raw.replace("\n", "")
+                    hit = [t for t in kinds if t in text]
+                    if not (any(w in text for w in who) or name in home and len(hit) > 1):
+                        continue
+                    last = byte
+                    if hit:
+                        seen.update(hit)
+                        rows.append((name, at, hit, raw, at - raw[:len(raw) // 2].count("\n")))
+        total = len(rows) + 1
+        weight = {t: kinds[t] * math.log(1 + total / n) for t, n in seen.items()}
+        rows = sorted(((sum(weight[t] for t in hit) + 0.5 * min(len(CUES.findall(raw)), 3), name, at, hit, raw, first)
+                       for name, at, hit, raw, first in rows), key=lambda r: (-r[0], r[1], r[2]))
+        used: Counter = Counter()
+        kept: Counter = Counter()
+        for score, name, at, hit, raw, first in rows:
+            kind = relation.get(name, "other")
+            if used[name] >= PER_FILE.get(kind, 3) or kept[kind] >= PER_SEARCH:
+                continue
+            used[name] += 1
+            kept[kind] += 1
+            lines = raw.split("\n")
+            marks = [first + n for t in sorted(hit, key=lambda t: -weight[t])[:3]
+                     for n, line in enumerate(lines) if t in line][:3] + [at]
+            near = next((k for k in best if k[0] == name and abs(k[1] - at) <= REACH), None)
+            if near:
+                best[near]["score"] += score / 2
+                best[near]["lines"] = [min(*marks, best[near]["lines"][0]), max(*marks, best[near]["lines"][1])]
+            else:
+                best[(name, at)] = {"file": name, "line": at, "lines": [min(marks), max(marks)], "relation": kind,
+                                    "score": round(score, 2), "search": number, "terms": [t.strip() for t in hit]}
+    ranked = sorted(best.values(), key=lambda w: -w["score"])
+    chosen = [w for kind, n in SHARE.items() for w in [x for x in ranked if x["relation"] == kind][:n]]
+    chosen += [w for w in ranked if w not in chosen][:max(0, PER_CLAIM - len(chosen))]
+    return sorted(chosen, key=lambda w: -w["score"])
 
 
 def window(name: str, first: int, last: int, limit: int = 500) -> str:
@@ -217,22 +202,14 @@ class Checker:
         books = self.links.books(claim["file"], anchors(claim), claim["row_ids"], hide)
         return books, self.links.signposts(f"{claim['title']} {wording(claim['claim'])}", books, hide, SIGNPOSTS)
 
-    def ask(self, claim: dict) -> str:
-        books, signs = self.known(claim)
-        top = sorted(books, key=lambda e: (-books[e][0], e))[:5]
-        parts = [f"{claim['id']} | WORK: {claim['title']} (text: {claim['file']})", wording(claim["claim"]),
-                 "  linked books: " + "; ".join(f"{self.links.file[e]} ({books[e][1]})" for e in top)]
-        parts += [f"  our records say: {s['says'][:170]} [{s['places'][0][0][:40]}]" for s in signs[:2]]
-        return "\n".join(parts)
-
     def cards(self, claims: list[dict], searches: dict[str, list[dict]]) -> dict[str, list[dict]]:
         """For each claim, the numbered places a reader may open: our records' own first, then what the searches found."""
         jobs, signs = [], {}
         for c in claims:
-            books, signs[c["id"]] = self.known(c)
-            jobs.append((self.folded, searches.get(c["id"], []), {self.links.file[e]: w for e, (w, _) in books.items() if w >= 1}))
+            _, signs[c["id"]] = self.known(c)
+            jobs.append((self.folded, searches.get(c["id"], []), self.links.relations(c["file"], c["title"], c["row_ids"])))
         with ProcessPoolExecutor(4) as pool:
-            found = dict(zip(signs, pool.map(_find_all, jobs)))
+            found = dict(zip(signs, pool.map(find, jobs)))
         out = {}
         for cid, places in found.items():
             told = [{"file": f, "lines": [a, min(b, a + 6)], "card": f"R {s['says'][:140]}",
@@ -242,11 +219,6 @@ class Checker:
                                                 for t in told)]
             out[cid] = (told + [{**p, "card": card(p)} for p in new])[:CARDS]
         return out
-
-
-def _find_all(job: tuple[Path, list[dict], dict[str, float]]) -> list[dict]:
-    folded, searches, linked = job
-    return merge([find(folded, s, linked) for s in searches])
 
 
 def card(place: dict) -> str:
@@ -339,7 +311,7 @@ def main(argv=None) -> int:
     line = "\n" + "=" * 60 + "\n"
     if args.command == "look":
         search = {k: getattr(args, k).split(",") for k in ("who", "point", "rival")} | {"part": args.part}
-        for p in find(args.work / "folded", search, {})[:10]:
+        for p in find((args.work / "folded", [search], {}))[:10]:
             print(f"--- {p['file']} ({', '.join(p['terms'])})\n{window(p['file'], p['lines'][0] - 1, p['lines'][1] + 1)}")
         return 0
     claims = load(args.claims)
@@ -348,8 +320,8 @@ def main(argv=None) -> int:
         print("\n".join(gone) or "every claim is answered")
         return 1 if gone else 0
     if args.command == "asks":
-        checker = Checker(args.release, args.work)
-        write(args.out, SEEK, [checker.ask(c) for c in claims], 25, "\n\n")
+        items = [f"{c['id']} | WORK: {c['title']} (text: {c['file']})\n{wording(c['claim'])}" for c in claims]
+        write(args.out, SEEK, items, 25, "\n\n")
     elif args.command == "cards":
         held = Checker(args.release, args.work).cards(claims, load(args.searches))
         Path(args.held).write_text(json.dumps(held, ensure_ascii=False), encoding="utf-8")

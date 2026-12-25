@@ -32,29 +32,19 @@ def test_fold_joins_spellings():
     assert words.fold("Sævus Jūlius,  vita") == " saeuus iulius uita"
 
 
-@pytest.mark.parametrize("asked, printed", [("Eranistes", "Eranistem"), ("Papias", "Papia"), ("Cyrillus", "Cyrillum")])
-def test_a_stem_finds_other_endings(asked, printed):
-    assert words.fold(printed).startswith(check.stem(words.fold(asked)))
-
-
 def test_a_view_in_another_language_is_found_across_a_line_break(library):
     folded = library(study_1924="a\n" * 30 + "daß die vierte\nRede nicht von Athanasius\nstammt\n" + "b\n" * 30)
-    found = check.find(folded, {"who": ["Athanasius"], "point": ["vierte Rede"], "rival": ["nicht von"]}, {})
-    assert found[0]["file"] == "study_1924.txt"
+    search = {"who": ["Athanas"], "point": ["vierte Rede"], "rival": ["nicht von"]}
+    found = check.find((folded, [search], {"study_1924.txt": "scholarship"}))
+    assert (found[0]["file"], found[0]["relation"]) == ("study_1924.txt", "scholarship")
     assert "31: daß die vierte" in check.window(found[0]["file"], found[0]["lines"][0] - 1, found[0]["lines"][1] + 1)
 
 
-def test_a_linked_book_need_not_repeat_the_name(library):
+def test_another_edition_need_not_repeat_the_name(library):
     folded = library(book_1930="x\n" * 20 + "signed by five princes and two cities\n" + "y\n" * 20)
     search = {"who": ["Augsburg Confession"], "point": ["signed", "princes"], "rival": []}
-    assert not check.find(folded, search, {})
-    assert check.find(folded, search, {"book_1930.txt": 3.0})
-
-
-def test_searches_take_turns():
-    a = [{"file": "a", "lines": [n * 100, n * 100]} for n in range(1, 4)]
-    b = [{"file": "b", "lines": [5, 5]}]
-    assert [p["file"] for p in check.merge([a, b])] == ["a", "b", "a", "a"]
+    assert not check.find((folded, [search], {}))
+    assert check.find((folded, [search], {"book_1930.txt": "other edition"}))
 
 
 def test_opening_a_record_card_prints_every_side_it_cites(library):

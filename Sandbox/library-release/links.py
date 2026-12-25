@@ -82,6 +82,40 @@ class Links:
                     found[edition][WORK] += n
         return {e: (sum(WEIGHT[r] * (1 + math.log(n)) for r, n in why.items()), max(why, key=WEIGHT.get)) for e, why in found.items()}
 
+    @functools.cached_property
+    def shelves(self) -> dict[str, list[tuple[str, str, str, str, str]]]:
+        """What the corpus map says of each text: row, author, work, role, tradition."""
+        out = defaultdict(list)
+        for file, row, author, work, role, tradition in self.all(
+                "SELECT e.file, t.thing_id, a.to_id, t.label, r.detail, r.to_id FROM thing t "
+                "JOIN relation i ON i.from_id = t.thing_id AND i.type = 'in edition' JOIN edition e ON e.edition_id = i.to_id "
+                "JOIN relation a ON a.from_id = t.thing_id AND a.type = 'written by' "
+                "JOIN relation r ON r.from_id = t.thing_id AND r.type = 'stands to tradition' WHERE t.kind = 'map_row'"):
+            out[file].append((row, author.removeprefix("author:"), work, role, tradition))
+        return out
+
+    def relations(self, file: str, title: str, rows: list[str]) -> dict[str, str]:
+        """How each held text stands to a work: same volume, other edition, same author, scholarship, same tradition."""
+        short = lambda text: {w[:6] for w in words.fold(text).split() if len(w) > 4}
+        own = [r for r in self.shelves[file] if r[0].removeprefix("MR:") in rows]
+        authors, traditions = {r[1] for r in own}, {r[4] for r in own}
+        about = short(title) | {w for r in own for w in short(r[2])}
+        about -= {w for a in authors for w in short(a.replace("-", " "))}
+        out = {}
+        for name in self.edition:
+            here = self.shelves.get(name, [])
+            theirs = [r for r in here if r[1] in authors]
+            if name == file:
+                out[name] = "same volume"
+            elif theirs or name.split("_")[0] in authors:
+                named = short(name.replace("_", " ").replace("-", " ")) | {w for r in theirs for w in short(r[2])}
+                out[name] = "other edition" if about & named else "same author"
+            elif here and all(r[3] == "context" for r in here):
+                out[name] = "scholarship"
+            elif traditions & {r[4] for r in here}:
+                out[name] = "same tradition"
+        return out
+
     def signposts(self, text: str, books: dict[str, tuple[float, str]], hide: str = "", top: int = 12) -> list[dict]:
         """Statements already made that share the claim's rarer words, those about its own books first."""
         mine = keys(text)
