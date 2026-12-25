@@ -1,46 +1,45 @@
 {
  "workstream": "W4c",
- "updated_utc": "2026-12-25T06:42Z",
+ "updated_utc": "2026-12-25T06:45Z",
  "done": [
-  "124 stories checked against a primary text",
+  "129 stories checked against a primary text",
   "primary-text match for all 340 stories, eras 6 to 10"
  ],
  "in_progress": [
   "the-huguenots#0",
-  "the-huguenots#1",
-  "the-union-of-brest-and-ruthenian-greek-catholic-#1"
+  "the-huguenots#1"
  ],
  "remaining": [
   "the-huguenots#0",
-  "the-huguenots#1",
-  "the-union-of-brest-and-ruthenian-greek-catholic-#1"
+  "the-huguenots#1"
  ],
  "blockers": [],
  "counts": {
-  "not_examined": 214,
-  "source_verified": 124,
+  "not_examined": 209,
+  "source_verified": 129,
   "verified by W4": 2
  },
  "findings": {
-  "blocking": 16,
-  "major": 60,
-  "minor": 68
+  "blocking": 15,
+  "major": 61,
+  "minor": 69
  },
  "by_era": {
   "6": {
    "stories": 29,
-   "not_held": 12,
+   "not_held": 8,
    "held": 17,
-   "checked": 17,
-   "faulty": 15,
-   "serious": 11,
+   "checked": 19,
+   "faulty": 17,
+   "uncertain": 4,
+   "serious": 12,
    "correct": 2
   },
   "7": {
    "stories": 55,
    "held": 32,
-   "checked": 30,
-   "faulty": 19,
+   "checked": 31,
+   "faulty": 20,
    "serious": 17,
    "correct": 11,
    "not_held": 19,
@@ -48,8 +47,8 @@
   },
   "8": {
    "stories": 68,
-   "not_held": 23,
-   "held": 24,
+   "not_held": 22,
+   "held": 25,
    "checked": 30,
    "faulty": 16,
    "serious": 7,
@@ -59,17 +58,18 @@
   "9": {
    "stories": 103,
    "held": 26,
-   "checked": 36,
+   "checked": 38,
    "faulty": 27,
    "serious": 16,
-   "not_held": 57,
-   "uncertain": 20,
-   "correct": 9
+   "not_held": 54,
+   "uncertain": 23,
+   "correct": 11
   },
   "10": {
    "stories": 85,
-   "not_held": 74,
-   "held": 11,
+   "not_held": 70,
+   "uncertain": 5,
+   "held": 10,
    "checked": 11,
    "faulty": 5,
    "serious": 2,

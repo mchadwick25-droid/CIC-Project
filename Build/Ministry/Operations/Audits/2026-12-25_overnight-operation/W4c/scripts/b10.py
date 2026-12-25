@@ -1,0 +1,4 @@
+from add import F,C
+T='cic/texts/'
+C('old-catholic-churches-union-of-utrecht#1','The propositions of 1875: six theses, the Spirit from the Father through the Son and not out of the Son, one beginning in the Godhead',T+'bell_documents-on-christian-unity-1920-24_1924.txt','4884; 5150-5210','The text is printed as an appendix. The six theses are quoted from John of Damascus and follow four general statements, which the story could say. Reusch’s reports are not held.','partial')
+C('ruthenian-greek-catholic-polotsk-to-galicia#0','Villagers defending their church in Pratulin, many of them beaten in the district, people shot dead',T+'guepin_apotre-de-l-union-des-eglises-fra_1897.txt','51712-51735','A Catholic history written within a generation. It counts nine dead at Pratulin, not thirteen. The caveat already says that the numbers differ; it could give this one. No official report or testimony is held.','partial')

@@ -9,7 +9,8 @@ fi={};
 for x in rows('findings.jsonl'): fi.setdefault(x['item'],[]).append(x['severity'])
 ok={x['item']:x for x in rows('examined-correct.jsonl')}
 # Stories checked against something other than the primary text they name (a later history, or another witness)
-LATER={'plymouth-brethren-and-dispensational-formation#1','the-sunday-school-and-bible-institute-movement#0','japanese-christianity-hidden-emergence-meiji#0','church-of-the-east-chaldean-consolidation#0','catholic-church-long-nineteenth-century#2','orthodoxy-under-the-ottomans-1650-1821#1','coptic-revival-under-cyril-iv#1','haitian-church-rupture-to-concordat#0','the-optina-elders-and-russian-ascetic-renewal#0','the-moravian-church-at-herrnhut#0','philippine-catholicism-era-8#0','philippine-catholicism-era-8#1','russian-church-nikon-to-holy-synod#0','early-american-unitarians-universalists#0','restoration-georgian-church-of-england#1','nineteenth-century-quakerism-separations#0','taiping-heavenly-kingdom#0'}
+W4F={'byzantine-church-palaiologan#1':'major','latin-papal-church-avignon-to-lateran-v#0':'minor'}   # confirmed here in the main, but W4 found one fault in each
+LATER={'the-union-of-brest-and-ruthenian-greek-catholic-#1','ruthenian-greek-catholic-polotsk-to-galicia#0','old-catholic-churches-union-of-utrecht#1','armenian-cilicia-after-the-kingdom#0','franciscan-order-era-6#0','the-russian-new-martyrs-and-the-catacomb-church#1','plymouth-brethren-and-dispensational-formation#1','the-sunday-school-and-bible-institute-movement#0','japanese-christianity-hidden-emergence-meiji#0','church-of-the-east-chaldean-consolidation#0','catholic-church-long-nineteenth-century#2','orthodoxy-under-the-ottomans-1650-1821#1','coptic-revival-under-cyril-iv#1','haitian-church-rupture-to-concordat#0','the-optina-elders-and-russian-ascetic-renewal#0','the-moravian-church-at-herrnhut#0','philippine-catholicism-era-8#0','philippine-catholicism-era-8#1','russian-church-nikon-to-holy-synod#0','early-american-unitarians-universalists#0','restoration-georgian-church-of-england#1','nineteenth-century-quakerism-separations#0','taiping-heavenly-kingdom#0'}
 AUTO='Checked. The named text, or a full printing of it, was opened.'
 used={}
 for x in rows('findings.jsonl')+rows('examined-correct.jsonl'):
@@ -38,8 +39,9 @@ for k,(era,s) in S.items():
     elif st=='held': done='not_examined'
     else: done='not_examined'
     for f in files: assert (R/'cic/texts'/f).exists(),(k,f)
-    sev=fi.get(k,[])
+    sev=fi.get(k,[])+([W4F[k]] if k in W4F else [])
     res='' if done=='not_examined' else 'faulty' if sev else 'correct'
+    if k.startswith('the-huguenots#'): done='not_examined'; note='Already checked by W4, which prepared a correction; not repeated here.'
     out.append(dict(key=k,era=era,title=s['title'],named_primary=pr,match=st,library_files=' ; '.join(files),note=note,check=done,scope=(ok.get(k) or {}).get('scope','') or ('findings' if sev else ''),result=res,blocking=sev.count('blocking'),major=sev.count('major'),minor=sev.count('minor'),w4_status=W4[k]['status']))
 with open(O/'primary-text-match.csv','w',newline='') as f:
     w=csv.DictWriter(f,out[0].keys());w.writeheader();w.writerows(out)

@@ -7,38 +7,20 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 ### What Gost Radin Left, and to Whom
 `the-bosnian-church#0`
 
-**W4c-137, blocking** (text). The will leaves 5,640 ducats in all, nearly all to his family, friends and servants: 2,000 to one niece by marriage and her sons, 1,000 to a nephew. The poor get 600. Half of that goes through a fellow gost to people of his own church and to “meat-eating people”. The other half goes through two Catholic nobles to the sick, lame, orphaned, widowed and old. The list of feasts names some thirteen days.
+**W4c-137, blocking** (text). The will leaves 5,640 ducats in all, nearly all to his family, friends and servants: 2,000 to one kinswoman, Pava, and her two sons, and 1,000 to a nephew and his. The poor get 600. Half of that goes through a fellow gost to members of his own church and to “meat-eating people”, whom the editor takes to be its lay believers. The other half goes through two Catholic nobles to the sick, lame, orphaned, widowed and old. The words “poor Christians of any faith” are not in the study, and the list of feasts names about thirteen days, not four.
 
-- Now: “It leaves five thousand ducats to be distributed, on the four great feasts, to ‘the poor, the blind, the lame, the hungry and the thirsty’”
-- Replace with: “It disposes of 5,640 ducats, most of it to his family, friends and servants. Six hundred are for the good of his soul: half to be given on a long list of feast days to the baptized of ‘the true apostolic faith’ and to other people, and half to the lame, the orphaned, the widowed and the old of Dubrovnik”
+- Now: “It leaves five thousand ducats to be distributed, on the four great feasts, to ‘the poor, the blind, the lame, the hungry and the thirsty’, and specifies that they are to be ‘of the true apostolic faith, true krstjani and true krstjanice’ — his own church’s baptized men and women — but also ‘poor Christians of any faith’ who keep the feasts”
+- Replace with: “It disposes of 5,640 ducats, most of it to his family, friends and servants. Six hundred are for the good of his soul. Half of this is to be given, on a long list of feast days, to people ‘of the true apostolic faith, true krstjani and true krstjanice’ — his own church’s baptized men and women — and to its ordinary believers, who ate meat; the other half goes to the lame, the orphaned, the widowed and the old of Dubrovnik”
 - Source: `cic/texts/truhelka_testamenat-gosta-radina-hrv_glasnik-zemaljskog-muzeja1911.txt`, lines 636-645; 706-716; 838-850; 885-895; 1068-1074: “Ukupna svota … iznosila je 5640 dukata … 600 dukata namijenio je na zadušnine … „ni štetnim, hromim, sirotam, udovicam, starim, ubogim i nevolnim“”
 - Confidence: Documented
 
 **W4c-138, major** (text). The editor describes candles to be lit for his soul “in the temples of God”, and argues that these must be Catholic churches, because two Dubrovnik nobles were to see to it. No bequest for masses is described.
 
 - Now: “and it provides for masses to be said for his soul in the Catholic churches of Dubrovnik, whose authorities had received him”
-- Replace with: “and it asks for candles to be lit for his soul ‘in the temples of God’, which its editor took to mean the Catholic churches of Dubrovnik, whose authorities had received him”
+- Replace with: “the will’s words are ‘in the temples of God’, and since two Catholic nobles were to see to it, its editor took these to be the Catholic churches of Dubrovnik, whose authorities had received him”
 - Source: `cic/texts/truhelka_testamenat-gosta-radina-hrv_glasnik-zemaljskog-muzeja1911.txt`, lines 1078-1092: “„i da se imaju svjeće žeći za dušu gosta Radina u hramovjeh božjeh“”
 - Still uncertain: The will’s own text, in old Cyrillic, is badly scanned and could not be read through. The teaser (“for masses in the Catholic cathedral”) and the “icons” and the “chapel” need checking there.
 - Confidence: Documented
-
-### Tovma Metsopetsi Brings the Catholicosate Home
-`armenian-cilicia-after-the-kingdom#0`
-
-**W4c-139, blocking** (text). Nève, who studied Tovma’s book, says the reverse. Kirakos was abbot of Virap and known for good sense and learning. Tovma gave him his help, and in his book defended him against the bishops who slandered and deposed him in 1443.
-
-- Now: “elected Kirakos of Virap, a monk from the monastery of Khor Virap, whom Tovma describes with visible disappointment as pious and unlettered”
-- Replace with: “elected Kirakos, abbot of Khor Virap. Tovma supported him, and when other bishops deposed him two years later, Tovma defended him in writing against their charges”
-- Source: `cic/texts/neve_etude-sur-thomas-de-medzoph-fra_journal-asiatique1855.txt`, lines 808-822; 2636-2645: “abbé du monastère de Virab, renommé pour sa prudence et son savoir … Thomas lui prêta son concours … il défend le catholicos Cyriaque … et il le venge des calomnies”
-- Still uncertain: Tovma’s own text is not held, only this study and its extracts. The teaser, the last sentence and the caveat (“his disappointment”) rest on the same claim and should wait until the text is read.
-- Confidence: Documented
-
-**W4c-140, minor** (text). Nève gives seven hundred.
-
-- Now: “some three hundred bishops, abbots and vardapets met at Vagharshapat”
-- Replace with: “a great gathering of bishops, abbots and teachers, three hundred by one count and seven hundred by another, met at Vagharshapat”
-- Source: `cic/texts/neve_etude-sur-thomas-de-medzoph-fra_journal-asiatique1855.txt`, lines 806-811: “une foule d’évêques, de prêtres et de religieux, au nombre de sept cents”
-- Confidence: Contested
 
 ### William Thorpe Argues with the Archbishop
 `lollardy#0`
@@ -64,7 +46,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-122, major** (text). The sister-book tells a better story. She entered Master Geert’s House young, was soon chosen to lead it, and led it for eighteen years against her will. She came to Diepenveen in 1408, by breaking her leave on purpose so that she would lose her place.
 
 - Now: “It records that she had come as a young woman from Master Geert’s House at Deventer, where she had been noticed for taking the dirtiest work”
-- Replace with: “It records that she had led Master Geert’s House at Deventer for eighteen years, longing to be an ordinary sister, and that she got free in 1408 by overstaying a leave until her place was forfeit”
+- Replace with: “It records that she had led Master Geert’s House at Deventer for eighteen years, longing to be an ordinary sister; that she got free in 1408 by overstaying a leave until her place was forfeit; that she loved the humblest work”
 - Source: `cic/texts/diepenveen_het-klooster-van-diepenveen-dum_opzoomer1886.txt`, lines 700-745; 821-866: “Ende sie bleef wal XVIII iaer meystersche, daer sij mennigen druck van hadde”
 - Confidence: Documented
 
@@ -124,8 +106,8 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 
 **W4c-131, major** (text). The held chronicle was searched for a council, for bishops and for the followers of Ewostatewos in this matter. It names the church of Debre Mitmaq, and it says that the king taught both Sabbaths from the canons of the apostles. It does not report a council there or say anything about bishops being persuaded.
 
-- Now: “The bishops were persuaded — the chronicle implies commanded — to accept the observance of both Sabbaths, and the Ewostathians were readmitted and their monks ordained”
-- Replace with: “The bishops accepted the observance of both Sabbaths, and the Ewostathians were readmitted and their monks ordained. The royal chronicle reports only the king’s teaching on the two Sabbaths; the council is known from his own writings”
+- Now: “The royal chronicle and the emperor’s own writings record the outcome. The bishops were persuaded — the chronicle implies commanded — to accept the observance of both Sabbaths, and the Ewostathians were readmitted and their monks ordained”
+- Replace with: “The emperor’s own writings record the outcome; the royal chronicle reports only that he taught both Sabbaths. The bishops accepted the observance of both days, and the Ewostathians were readmitted and their monks ordained”
 - Source: `cic/texts/zara-yaqob_chroniques-zara-yaeqob-baeda-maryam-gez-fra_perruchon1893.txt`, lines 1639; 1843-1880; 7037-7050; 7316-7365; 7740: “enseigna que l’on devait observer l’ancien sabbat aussi religieusement que le dimanche, ainsi que l’ont écrit les apôtres dans leurs constitutions”
 - Still uncertain: The French translation was searched, not read through. The Book of Light is not held.
 - Confidence: Documented
@@ -174,6 +156,24 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Now: “later accounts give the dead as a few hundred, including women and children”
 - Replace with: “Perrin, writing in 1619, says that four hundred infants were found smothered and that more than three thousand people died; historians think the number far too high”
 - Source: `cic/texts/perrin_histoire-des-vaudois-fra_1619.txt`, lines 10912-10925: “quatre cens petits enfans estouffés en leurs berceaux … il mourut alors plus de trois mille personnes de ladite vallee”
+- Confidence: Contested
+
+### Tovma Metsopetsi Brings the Catholicosate Home
+`armenian-cilicia-after-the-kingdom#0`
+
+**W4c-139, major** (text). Nève, who studied Tovma’s book in 1855, says the reverse. Kirakos was abbot of Virap and known for good sense and learning. Tovma gave him his help, and in his book defended him against the bishops who slandered and deposed him in 1443. Tovma also wrote a separate account of the council, which is not held; the story may rest on it.
+
+- Now: “elected Kirakos of Virap, a monk from the monastery of Khor Virap, whom Tovma describes with visible disappointment as pious and unlettered”
+- Replace with: “elected Kirakos, abbot of Khor Virap. Tovma supported him, and when other bishops deposed him two years later, Tovma defended him in writing against their charges”
+- Source: `cic/texts/neve_etude-sur-thomas-de-medzoph-fra_journal-asiatique1855.txt`, lines 808-822; 2636-2645: “abbé du monastère de Virab, renommé pour sa prudence et son savoir … Thomas lui prêta son concours … il défend le catholicos Cyriaque … et il le venge des calomnies”
+- Still uncertain: Do not change the text until Tovma’s own account of 1441 has been read. The teaser, the last sentence and the caveat (“his disappointment”) rest on the same claim.
+- Confidence: Contested
+
+**W4c-140, minor** (text). Nève gives seven hundred.
+
+- Now: “some three hundred bishops, abbots and vardapets met at Vagharshapat”
+- Replace with: “a great gathering of bishops, abbots and teachers, three hundred by one count and seven hundred by another, met at Vagharshapat”
+- Source: `cic/texts/neve_etude-sur-thomas-de-medzoph-fra_journal-asiatique1855.txt`, lines 806-811: “une foule d’évêques, de prêtres et de religieux, au nombre de sept cents”
 - Confidence: Contested
 
 ### Four Bishops Write Home from Malabar
@@ -270,14 +270,14 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 
 **W4c-002, major** (text). Mush reports the opposite of a man asking to be left alone. He wept until his nose bled and offered all he had to save her.
 
-- Now: “and to have asked to be left alone”
+- Now: “and to have asked to be left alone.”
 - Replace with: “Her husband wept when he heard the sentence. ‘Let them take all I have and save her,’ Mush reports him saying, ‘for she is the best wife in all England, and the best Catholic also.’”
 - Source: `cic/texts/morris-john_troubles-of-our-catholic-forefathers-ser3_1877.txt`, lines 19665-19673: “Alas ! will they kill my wife ? Let them take all I have and save her, for she is the best wife in all England, and the best Catholic also.”
 - Confidence: Documented
 
 **W4c-003, minor** (text). Mush does not place this in court. He says she gave this reason to a friend after she was condemned. In court she said only that the witnesses against her were children.
 
-- Now: “she said she would not put her children and her neighbors to the sin of swearing against her”
+- Now: “she said she would not put her children and her neighbors to the sin of swearing against her.”
 - Replace with: “After the sentence she told a friend why. Only her children and servants could have given evidence, and to see them brought out against her would have been worse than a thousand deaths.”
 - Source: `cic/texts/morris-john_troubles-of-our-catholic-forefathers-ser3_1877.txt`, lines 20445-20470: “if I should have put myself to the country, evidence must needs have come against me, which I know none could give but only my children and servants”
 - Confidence: Documented
@@ -326,7 +326,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 
 **W4c-016, blocking** (text). Giussano says otherwise at every point. There were three provosts, not four. Two of them, of noble birth, were beheaded. A fourth prisoner was sent to the galleys, not killed, and nobody is said to have died in prison.
 
-- Now: “he and the three surviving provosts were tried by a papal commission and hanged in 1570, the fourth having died in prison”
+- Now: “he and the three surviving provosts were tried by a papal commission and hanged in 1570, the fourth having died in prison.”
 - Replace with: “he and the provosts were handed over for judgement in July 1570. Two provosts, being nobles, were beheaded, and Farina went to the gallows. The last prisoner was sent to the galleys; Borromeo pleaded for him, and he was moved to a monastery instead.”
 - Source: `cic/texts/giussano_life-of-st-charles-borromeo-v1_1884.txt`, lines 12605-12642: “The provosts of Vercelli and Caravaggio were beheaded, as being of noble descent. … The fourth prisoner was sentenced to the galleys”
 - Still uncertain: Giussano wrote to support the canonization. The trial records are not in the Library.
@@ -397,7 +397,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 
 **W4c-036, major** (text). The Confession says they honour the Sabbath with the sacrament and by feeding the poor and the widow, as the apostles commanded. The Lord’s day comes first. It does not give the memory of creation as the reason.
 
-- Now: “but as the apostles commanded, in memory of the creation, as they keep the Lord's day in memory of the resurrection”
+- Now: “but as the apostles commanded, in memory of the creation, as they keep the Lord's day in memory of the resurrection.”
 - Replace with: “but by giving the sacrament and feeding the poor and the widow, as the apostles commanded. He says they do not keep it as they keep the Lord’s day, the day of the resurrection.”
 - Source: `cic/texts/ludolf_commentarius-ad-historiam-aethiopicam-lat_1691.txt`, lines 24345-24372: “ut administremus in eo … sicut praeceperunt nobis Patres”
 - Also: English in ludolf_new-history-of-ethiopia_jp1682.txt, lines 14545-14560. The teaser’s “kept in memory of creation” needs the same change.
@@ -408,7 +408,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 
 **W4c-004, major** (text). The Martyrs Mirror, which the story names as its source, says only that “when he fled” he was chased and crossed the ice. It has no prison, no rope of rags and no moat. The sentence is dated 16 May, after the chase, so he was not yet under it.
 
-- Now: “was under sentence when he escaped from the town’s prison by a rope of knotted rags and ran across the moat, which was frozen”
+- Now: “was under sentence when he escaped from the town’s prison by a rope of knotted rags and ran across the moat, which was frozen.”
 - Replace with: “was hunted by the authorities. When he fled, a thief-catcher chased him, and he ran out across the ice after a frost.”
 - Source: `cic/texts/van-braght_martyrs-mirror_sohm-elkhart1886.txt`, lines 103376-103396: “when he fled he was hotly pursued by a thief-catcher, and as there had been some frost, said Dirk Willems ran before over the ice”
 - Still uncertain: The rope of knotted cloths belongs to later local tradition. If it is kept, it needs its own source and the word “later”.
@@ -416,7 +416,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 
 **W4c-005, minor** (text). “Starved prisoner” is not in the source. Nor is the word “guard”: he is a thief-catcher.
 
-- Now: “followed onto the ice, which had borne the starved prisoner and did not bear the guard”
+- Now: “followed onto the ice, which had borne the starved prisoner and did not bear the guard; he broke through”
 - Replace with: “followed him onto the ice and broke through”
 - Source: `cic/texts/van-braght_martyrs-mirror_sohm-elkhart1886.txt`, lines 103379-103385: “The thief-catcher following him broke through”
 - Confidence: Documented
@@ -449,7 +449,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-014, minor** (text). The accounts name five men, their money, a sword and a bow, and a place read as “sent Danys down ys cappe”. They never say it was the rebel camp. That is the modern reading of the entry, and a strong one.
 
 - Now: “the accounts record the parish sending five young men to the rebel camp at Exeter with money for their expenses”
-- Replace with: “the accounts record money, a sword and a bow for five men going to a camp at St David’s Down, outside Exeter. The entry does not say which side they joined. Historians take it to be the rebels’ camp.”
+- Replace with: “the accounts record money, a sword and a bow for five men going to a camp at St David’s Down, outside Exeter. The entry does not say which side they joined; historians take it to be the rebels’ camp”
 - Source: `cic/texts/morebath-parish_churchwardens-accounts-1520-1573_binney1904.txt`, lines 12803-12840: “hys goyng forthe to sent Danys down ys cappe vjs & viijd”
 - Still uncertain: Binney prints “Danys”; “Davys” is the accepted reading.
 - Confidence: Dominant Modern Reconstruction
@@ -474,8 +474,8 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 
 **W4c-021, minor** (text). The held study of the case, by Rilliet, gives the stake, chains, book and flames, and says the further details of his last moments are apocryphal.
 
-- Now: “burned with green wood, so that he died slowly”
-- Replace with: “and burned. Accounts of his last moments differ, and some of the details were added later.”
+- Now: “burned with green wood, so that he died slowly, crying out”
+- Replace with: “burned. Accounts of his last moments differ, and some of the details were added later. He is said to have cried out”
 - Source: `cic/texts/rilliet_calvin-and-servetus_tweedie1846.txt`, lines 8800-8834: “We regard as apocryphal the details which are sometimes given regarding the last moments of Servetus”
 - Still uncertain: Farel’s own letter, the source for the last words, was not found in the Library.
 - Confidence: Contested
@@ -485,8 +485,8 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 
 **W4c-025, major** (text). The one source the story names that is held, Sebastiani, says they gathered in the church and swore on the Gospels before a crucifix set on the altar. The outdoor cross and the ropes are later community tradition. The story gives the tradition as fact and does not say that the early account differs.
 
-- Now: “On 3 January 1653 a crowd gathered at the stone cross outside the church at Mattancherry and swore, hands on ropes tied to the cross”
-- Replace with: “On 3 January 1653 a crowd gathered at the church at Mattancherry and swore an oath. Sebastiani, a Carmelite sent from Rome soon after, says they swore on the Gospels before a crucifix on the altar. The community’s own tradition remembers a stone cross outside, with ropes tied to it so that everyone could hold on.”
+- Now: “On 3 January 1653 a crowd gathered at the stone cross outside the church at Mattancherry and swore, hands on ropes tied to the cross, that they would”
+- Replace with: “On 3 January 1653 a crowd gathered at the church at Mattancherry and swore an oath. Sebastiani, a Carmelite sent from Rome soon after, says they swore on the Gospels before a crucifix on the altar. The community’s own tradition remembers a stone cross outside, with ropes tied to it so that everyone could hold on. They swore that they would”
 - Source: `cic/texts/sebastiani_prima-speditione-indie-orientali-ita_1666.txt`, lines 664-668: “radunati nella Chiesa di quel luogo giurarono ne SS. Euangelij dinanzi ad vn Crocifisso posto sopra l’Altare”
 - Also: The title and teaser use the bent or stone cross too. They can stay if the tradition is named as one.
 - Confidence: Contested
@@ -566,7 +566,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-038, major** (text). The New Chronicle, the source named, says only that they began to starve him and starved him to death. It has no oats and no water.
 
 - Now: “He was kept in a cell and given, the chronicle says, a sheaf of oats and a little water each week”
-- Replace with: “From then on, the chronicle says, they starved him”
+- Replace with: “From then on, the chronicle says, he was starved”
 - Source: `cic/texts/polnoe-sobranie-russkikh-letopisei_t14-1-povest-o-tsare-feodore-i-novyi-letopisets-rus_1910.txt`, lines 7575-7590: “И оттолѣ начаша его морити гладомъ и умориша его гладною смертью”
 - Still uncertain: The sheaf of oats comes from another tradition, which should be named if it is kept.
 - Confidence: Documented
@@ -639,6 +639,16 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Replace with: “In five hours on a Prague morning the Habsburg government puts to death the leaders of the Bohemian revolt”
 - Source: `cic/texts/unity-of-the-brethren_historie-tezkych-protivenstvi-cirkve-ceske-ces_1890.txt`, lines 7424-7434: “Trvala ta poprava od páté hodiny ranní až do hodiny desáté”
 - Also: In the text, “worked for four hours with four swords” should be “worked from five to ten in the morning; twenty-four were beheaded and three hanged”.
+- Confidence: Documented
+
+### The Lament, and the Man Who Wrote It
+`the-union-of-brest-and-ruthenian-greek-catholic-#1`
+
+**W4c-145, minor** (text). Susza speaks of one person. Readers ranked the book with the works of Chrysostom, he says, and one “heretic” thought it no disgrace to be buried with it.
+
+- Now: “and his later Uniate biographer says they had it laid in their coffins”
+- Replace with: “and his later Uniate biographer says that one reader was buried with it”
+- Source: `cic/texts/susza_saulus-et-paulus-ruthenae-unionis-lat_martynov1864.txt`, lines 576-580; 645-655: “Nec inglorium existimatum cuidam personae haereticae, cum eodem in aeviternum lamentabili modo sepeliri”
 - Confidence: Documented
 
 ## Era 8
@@ -834,9 +844,9 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-063, minor** (text). The nuns’ own printed Relations record the words more than once, and the proud one is Lucifer. The devils belong to a second phrase, about stubbornness. The title carries the same slip.
 
 - Now: “‘as pure as angels and as proud as devils’”
-- Replace with: “‘as pure as angels and as proud as Lucifer’ (and in the title: ‘Pure as Angels, Proud as Lucifer’)”
+- Replace with: “‘as pure as angels and as proud as Lucifer’”
 - Source: `cic/texts/port-royal_divers-actes-lettres-relations-fra_1724.txt`, lines 16700-16704; 16863-16867: “vous êtes pures comme des Anges & orgueilleuses comme Lucifer … superbes comme Lucifer & opiniâtres comme des démons”
-- Still uncertain: The shorter form with “devils” is common in later histories; the record printed from the community has “Lucifer”.
+- Still uncertain: The title needs the same change: ‘Pure as Angels, Proud as Lucifer’. The shorter form with “devils” is common in later histories; the record printed from the community has “Lucifer”.
 - Confidence: Documented
 
 ### Seventy-Seven Signatures at Great East Cheap
@@ -886,7 +896,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-092, blocking** (text). The named Spanish source prints the archbishop’s pastoral letter, dated two days after the execution. It calls the priests accomplices and hidden instigators who had betrayed God and their country. The story must tell the reader this, because it says the reverse of what the refusal suggests.
 
 - Now: “The archbishop, asked to degrade them from the priesthood, refused, saying he saw no proof of their guilt”
-- Replace with: “The archbishop is said to have refused to degrade them from the priesthood; yet two days after they died he issued a pastoral letter that condemned native priests as accomplices in the revolt”
+- Replace with: “Two days after they died the archbishop issued a pastoral letter that condemned native priests as accomplices in the revolt; yet he is said to have refused, before that, to degrade them from the priesthood”
 - Source: `cic/texts/montero-y-vidal_historia-general-de-filipinas-t3-spa_1895.txt`, lines 24838-24905: “algunos extraviados sacerdotes del clero indígena, haciendo traición á Dios, á su conciencia y á su patria, aparecían como cómplices de esta jornada sangrienta é instigadores escondidos de tan execrable rebelión”
 - Still uncertain: The refusal is reported in Filipino accounts that are not held. It is not in Montero y Vidal.
 - Confidence: Contested
@@ -918,7 +928,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-098, major** (text). It was Herman who came to Yanovsky’s house.
 
 - Now: “Yanovsky stayed for weeks of evening conversations”
-- Replace with: “After many such evenings Yanovsky”
+- Replace with: “Yanovsky talked with him through many such evenings”
 - Source: `cic/texts/valaam_ocherk-iz-istorii-amerikanskoi-pravoslavnoi-missii-rus_1894.txt`, lines 2340-2352: “Ночевать он никогда не оставался”
 - Confidence: Documented
 
@@ -1062,7 +1072,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-099, major** (text). In Stern’s account the beating came first. The emperor had drunk heavily and was angry with the French and British envoys. The two men were killed after a sharp exchange with one of them, and Stern was struck down when he put his hand to his mouth. The book was brought up against him later, in prison. One of the dead men was in Consul Cameron’s service.
 
 - Now: “a misunderstanding with an interpreter, and the emperor's knowledge that Stern's book described his mother as a seller of a purgative, ended with Stern's two servants beaten to death before him and Stern flogged and imprisoned”
-- Replace with: “ended with two men, one of them a servant of the British consul, beaten to death before him, and Stern himself beaten almost to death when he put his hand to his mouth, which the emperor took for defiance. Afterwards the passage in Stern’s book about the emperor’s mother was used against him”
+- Replace with: “the meeting ended with two men, one of them a servant of the British consul, beaten to death before him, and Stern himself beaten almost to death when he put his hand to his mouth, which the emperor took for defiance. Afterwards the passage in Stern’s book about the emperor’s mother was used against him”
 - Source: `cic/texts/stern_captive-missionary_1868.txt`, lines 2290-2362; 3905-3912; 5069-5075: “I might, unconsciously, have put my hand or finger to my lips. This the cruel tyrant construed into an act of defiance”
 - Still uncertain: The teaser should also say that the charge about the book came later.
 - Confidence: Documented
@@ -1073,7 +1083,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-100, major** (text). The held Protestant account is fairer to the Catholic side than the story. The quarrel began when a Catholic’s gun was stolen and a Protestant chief put off his case. The king judged the killing lawful, because the dead man had forced his way into another man’s enclosure. Lugard would not accept the ruling.
 
 - Now: “In January 1892 a Protestant was killed by a Catholic over a stolen gun”
-- Replace with: “In January 1892 a Catholic whose gun had been stolen, and whose case a Protestant chief had put off, had another gun seized in return; a Protestant who chased the man into a Catholic’s enclosure was shot dead. The king ruled the killing lawful. The Protestants and Lugard did not accept it”
+- Replace with: “In January 1892 a Catholic whose gun had been stolen, and whose case a Protestant chief had put off, had another gun seized in return; a Protestant who chased the man into a Catholic’s enclosure was shot dead. The king ruled the killing lawful, the Protestants demanded the killer”
 - Source: `cic/texts/ashe_chronicles-of-uganda_1895.txt`, lines 7310-7345; 7440-7462: “a case was brought … by a French adherent, who accused one of the English party of having stolen his gun … The king … saying that the homicide was justifiable”
 - Confidence: Documented
 
@@ -1083,7 +1093,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-104, major** (text). Grant told Badger that he had asked Nurullah Beg for leave to build, and had received it. Badger thought the emir hoped to use the house as a castle himself. The false report of a fortress was drawn up for the governor of Mosul.
 
 - Now: “Nurullah Beg, the Kurdish emir of Hakkari, and Bedr Khan Beg of Bohtan, the most powerful Kurdish lord of the region, saw a fortress”
-- Replace with: “Nurullah Beg, the Kurdish emir of Hakkari, gave Grant leave to build, perhaps hoping to use the house himself. Reports soon reached the governor of Mosul that a huge fortress was rising”
+- Replace with: “Nurullah Beg, the Kurdish emir of Hakkari, gave Grant leave to build, perhaps hoping to use the house himself. But reports soon called it a fortress, and the Kurdish lords came to see it as one”
 - Source: `cic/texts/badger_nestorians-and-their-rituals-v1_1852.txt`, lines 9908-9950; 9995-10005: “Noorallah Beg gave the necessary permission”
 - Still uncertain: Badger was a rival Anglican missionary and defends his own part. Grant’s letters and Layard were not read for this.
 - Confidence: Documented

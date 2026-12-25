@@ -1,0 +1,5 @@
+from add import C
+D='cic/texts/doukas_historia-byzantina-grc-lat_bekker1834.txt'
+C('byzantine-church-palaiologan#1','12 December 1452, Isidore, the pope and the absent patriarch named in the liturgy, people treating the church like a synagogue and its altars like pagan ones, nuns and monks cursing the union, the paper on Gennadios’s door, the grand duke’s sentence about the turban and the Latin hat',D,'14135; 14189-14240; 14286; 14378; 14577; 14731; 14762; 14786','Doukas supports nearly every line. He adds that people in despair wished the city had been given to the Latins, who at least named Christ. W4-036 (the closing sentence) still stands.')
+S='cic/texts/catherine-of-siena_selected-letters_scudder1905.txt'
+C('latin-papal-church-avignon-to-lateran-v#0','“Babbo”, the malodorous flowers in the garden of the church, the call to come to Rome and to act like a man, the mission to Avignon in 1376',S,'4726; 5027; 5167-5173; 6448','Scudder has “Up, father, like a man!” The text of the story lacks its closing quotation mark after “arise!”. Raymond’s Life was not checked. W4-035 (the date of Gregory’s death) still stands.','partial')

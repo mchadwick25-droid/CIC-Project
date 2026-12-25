@@ -50,3 +50,19 @@ dutch-neo-calvinism-secession-churches#0|uncertain|cock_twee-der-eerste-geschrif
 indonesian-christianity#0|uncertain|coolsma_de-zendingseeuw-voor-nederlandsch-oost-indie-nld_1901.txt|A later mission history; the war of 1878 was not found in it
 indonesian-christianity#1|uncertain|adriaanse_sadrachs-kring-nld_1899.txt|Written by a missionary against Sadrach; not read through
 northeast-india-revivals-and-the-mar-thoma-refor#0|not_held||The judgment of 1889 is not in the Library
+orthodoxy-after-1821-balkan-autocephalies#1|uncertain|scheffler_das-bulgarische-exarchat-und-der-mazedonische-kirchenstreit-deu_1909.txt|A later study; it confirms the election of Antim in February and the declaration of May 1872, not the Epiphany liturgy
+devotio-moderna-brethren-of-the-common-life#0|uncertain|kempis_founders-of-the-new-devotion_arthur1905.txt;groote_epistolae-xiv-lat_acquoy1857.txt|The deed and the rules are not held; the Life by Kempis confirms the preaching ban, death in 1384 and age (in his forty-fourth year)
+hesychasm-and-the-palamite-synthesis#0|not_held||Palamas's works in PG 150 and 151 are held, but the letters from captivity were not found in them
+lollardy#1|not_held||Foxe volume 3 names other people of the same trials; Hawisia Moone was not found in it
+observant-reform-and-popular-preaching#1|not_held||The trial papers and Eschenloer's chronicle are not held
+latin-papal-church-avignon-to-lateran-v#1|uncertain|erasmus_opus-epistolarum-t1-1484-1514-lat_allen1906.txt|Letters of Erasmus from Bologna are held but were not read; the diary of Paris de Grassis is not held
+the-1904-07-revival-family-wales-mukti-india-pyo#1|uncertain|stead_welsh-revival-narrative-of-facts_boston1905.txt|Stead wrote before the silence of 1906; confirms Roberts's age and trade only
+the-1904-07-revival-family-wales-mukti-india-pyo#0|uncertain|underwood_call-of-korea_1908.txt;korea-mission-field_v6-no4-april-1910.txt|Neither tells of the confession; Blair's book is not held
+fundamentalism-1910-1970s#1|not_held|machen_christianity-and-liberalism_1923.txt|Only Machen's book of 1923, from before these events
+the-social-gospel#0|uncertain|rauschenbusch_christianity-and-the-social-crisis_1911.txt|The books are held; the words about the children's funerals were not found in them
+the-social-gospel#1|uncertain|sheldon_in-his-steps_1897.txt|The novel is held; the newspaper issues are not
+catholic-lay-renewal-worlds-catholic-worker-foco#0|not_held|catholic-worker_v37-no2-june-1969.txt|Only an issue of 1969
+the-catholic-church-pius-x-to-the-council#0|not_held||Books by Tyrrell are held; Petre's Life is not
+the-catholic-church-pius-x-to-the-council#1|not_held||
+the-east-african-revival-balokole#0|not_held||
+the-old-believers#0|held|avvakum_life-of-archpriest-avvakum_harrison-mirrlees1924.txt|Verified by W4
