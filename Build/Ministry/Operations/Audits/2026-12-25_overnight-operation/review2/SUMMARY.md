@@ -1,6 +1,6 @@
 # Second review: W1c, W2 and W4c (eras 6 to 10)
 
-Proposed work for Mark. Nothing here is approved. Reviewed: W1c to `d538184f`, W2 to `c66c2464`, W4c to `668002b6`, with its corrections at `072ffce1`. Details: `verdicts.jsonl`, `controls.jsonl`, `licence-check.md`, `sample.md`.
+Proposed work for Mark. Nothing here is approved. Reviewed: W1c to `d538184f`, with its corrections at `6c720ed7`, W2 to `c66c2464`, W4c to `668002b6`, with its corrections at `072ffce1`. Details: `verdicts.jsonl`, `controls.jsonl`, `licence-check.md`, `sample.md`.
 
 | | Checked | Confirmed | With changes | Severity lowered | Not a defect | Cannot tell |
 |---|---|---|---|---|---|---|
@@ -80,7 +80,7 @@ Confirmed, with two changes. Augustine copies the letter under Petilian's name a
 Mostly yes. Exceptions: Barnabas ch. 4 is barred (063). Chrysostom's Homilies VII and X on Romans are not licensed (006, 012). Three works are not mapped to the world (013, 023, 036). Augustine's *Confessions* may be pointed to but not claimed as "one of us", so I lowered W1c-004 to major and changed my note on `ijc.dw.room-for-hesitation`.
 
 ## What the workers get wrong
-- **Half-finished corrections (W1c).** The text changes, but a `use_note` or position keeps the old claim: 003, 007, 010, 011, 017, 023, 026, 044, 045, 052, 056.
+- **Half-finished corrections (W1c).** At first the text changed and a `use_note` or position kept the old claim. The pass at `6c720ed7` mends this in every record I had named.
 - **Omission called falsehood (W1c).** This is why most of its blocking labels came down.
 - **One place read, not the whole source.** This caused both false alarms about real details.
 - **Put right by W4c at `072ffce1`:** the eight replacement sentences I had faulted (047, 093, 104, 105, 130, 131, 136, 137), the two extra findings I raised (now 147 and 148), 023, and 039, which is withdrawn. In 131, what the bishops decided still rests on a book nobody opened.
@@ -88,6 +88,13 @@ Mostly yes. Exceptions: Barnabas ch. 4 is barred (063). Chrysostom's Homilies VI
 - **W2** is the most reliable. Its faults are one letter number, one conditional order told as done, and a few labels.
 
 **Most reliable W1c findings:** 001, 016, 017, 018, 035, 042, and the fault in 040 (its candidate needs work). `rzg.witness.triple-refusal` has the same fault as 040, and W1c missed it. From the third batch: 071 (Constantine "stopped hunting" a church he never hunted) and 097 (Zurich and Geneva did meet over church discipline).
+
+## W1c after its correction pass (`6c720ed7`)
+I checked each change against what I had asked for, and opened the sources for the new facts. Nearly all of it is right. The guards for grief, marriage, hell and the Jews are much better. Four things are left:
+- **`ijc.limit.later-questions` (012) was not corrected.** It still uses Chrysostom's Homily VII, which this world is not licensed to use.
+- **`ijc.story.altar-of-victory` (007)** says that Eugenius "gave way to a second request". Ambrose's Letter 57 says that he refused twice, and later granted it to the men who had asked.
+- **`ijc.story.emperor-penance` (008)** puts Rufinus "about twelve years later" in the text and "within a decade" in its tier note. Twelve is right.
+- **`hal.story.attack-416` (023)** has lost its punctuation: "Christian-on-Christian violence not an outside faith's assault".
 
 ## For Mark to decide
 - W1c-058: may the voice quote Luther's letters on banishing the Jews, given the ruling on the 1543 treatise?
