@@ -88,12 +88,14 @@ About 560 million tokens in the record lanes that reported their use (one stoppe
 - The search word list and the Latin and Greek test questions were written by the same hand.
 - The header of the held Barhebraeus volume III says volumes I and II are not held; volume I is. Not changed.
 
-## Recommended next
+## Next, in the order Mark set on 2026-12-25
 
-1. Give the tougher audit to the records you will use first, before anyone writes from them.
-2. Change the checking step to search other held texts for disagreement. That is the fault most often left.
-3. Try the records on one story and one world's thin questions, and measure the difference.
-4. Review the search word list, then build the missing vectors.
+1. **Improve automated detection of conflicting historical evidence.** The ledger holds 59 serious and 273 minor logged cases of a dispute missed or given as settled, each with the line that proves it. They are the test set. Hold some back, and count false alarms as well as catches.
+2. **Show whether the Library improves one real story and one conversation world.** Compare work done with the records and without them, read blind. Audit the records used first.
+3. **Measure quality, production time and cost** in both tests.
+4. **Resume larger-scale production only if those results justify it.** Until then, no more records are produced in bulk.
+
+Kept for later: review the search word list, then build the missing vectors.
 
 ## Where it is
 
