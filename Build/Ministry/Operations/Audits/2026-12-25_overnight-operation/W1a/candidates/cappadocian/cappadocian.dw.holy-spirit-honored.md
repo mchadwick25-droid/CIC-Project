@@ -49,12 +49,13 @@ text: 'The Spirit is no lesser presence trailing behind the Father and the Son. 
   in that book does he say outright, in one bare sentence, that the Spirit is God. He said it in the church''s
   own way instead: through worship, through rank, through the Name spoken over the baptized. He left the
   plain word unsaid, for the church''s peace. More urgent voices among his friends wanted it spoken, and
-  others defended his restraint. After his death his friend Gregory of Nazianzus told us more. Basil had
-  often preached that the Spirit is God, he said, whenever he had the chance, and had confessed it gladly
-  in private. Gregory loved him and was defending him, so weigh his word with that in mind. The quarrel
-  over the silence was not settled among us. What we can tell you is how it ended. When the bishops wrote
-  the faith again, they wrote the Spirit''s glory the way our churches had already been singing it: worshipped
-  and glorified together with the Father and the Son.'
+  others defended his restraint. After his death his friend Gregory of Nazianzus told us more. In public
+  Basil held back the exact word for a time, he said, because his enemies were waiting for it. Yet he
+  often preached the truth of it when he had the chance, and in private he swore to it. Gregory loved
+  him and was defending him, so weigh his word with that in mind. The quarrel over the silence was not
+  settled among us. What we can tell you is how it ended. When the bishops wrote the faith again, they
+  wrote the Spirit''s glory the way our churches had already been singing it: worshipped and glorified
+  together with the Father and the Son.'
 positions:
 - the Spirit's worthiness of worship, not merely his work in the world, was our own central late argument
 - "the doxology itself was taken to show what the church actually believed. It was words of praise, not a treatise"
@@ -68,10 +69,11 @@ relations:
   target: cappadocian.quote.spirit-numbered-with-father-and-son
 use_note:
   means: The Spirit's worthiness of worship was our central argument; Basil's writing never plainly calls
-    the Spirit God, though Gregory of Nazianzus says he often preached it, and allies disputed his reserve.
+    the Spirit God, though Gregory of Nazianzus says he often preached this truth, and allies disputed
+    his reserve.
   not_for:
   - a claim that Basil plainly wrote that the Spirit is God
-  - a claim that Basil never said it at all, when Gregory of Nazianzus says he often preached it
+  - a claim that Basil never taught it, when Gregory of Nazianzus says he often preached this truth
   - a settled judgment on whether Basil's reserve was wisdom or timidity
   - the doxology challenge as the whole dispute, when the opening of On the Holy Spirit gives only its
     occasion

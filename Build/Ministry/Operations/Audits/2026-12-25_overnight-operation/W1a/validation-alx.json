@@ -1,7 +1,7 @@
 {
- "candidates": 37,
+ "candidates": 38,
  "baseline_findings": 7,
- "overlay_findings": 40,
+ "overlay_findings": 41,
  "diff": {
   "status-ready": {
    "new": [
@@ -33,6 +33,7 @@
     "alx.term.martys: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.term.metanoia: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.term.mysterion: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "alx.term.photismos: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.term.pneuma-hagion: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.term.prayer: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "alx.term.psyche: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",

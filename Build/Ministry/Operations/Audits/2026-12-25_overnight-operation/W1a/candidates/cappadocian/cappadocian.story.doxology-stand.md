@@ -21,7 +21,8 @@ sources:
   locus: 'canon XX (npnf214 lines 5498-5504: a council had decreed the standing)'
   license: public-domain
 - source_id: cappadocian.source.gregory-nazianzus-oration-43-funeral-encomium-basil
-  locus: '68-69 (npnf207 lines 42943-42990: Basil preached it aloud when he could)'
+  locus: '68-69 (npnf207 lines 42943-42990: Basil held back the exact term, and preached this truth when
+    he could)'
   license: public-domain
 retrieval:
   tier: 1

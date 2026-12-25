@@ -49,8 +49,12 @@ SPECS = {
 'desert.limit.original-sin-eucharist-faith': {
   'edit': {'statement': [("Were people born already guilty, carrying Adam's sin? Was the bread and cup at communion the very body and blood of Christ? On those two we give no answer here. Faith and works is different.",
       "Was the bread and cup at communion the very body and blood of Christ? On the bread, our sayings do answer. An old man of Scetis said it was only a likeness. Two elders told him what the church had handed down: \"this bread is the Body of Christ in very truth.\" The story sides with them. Were people born already guilty, carrying Adam's sin? On that we give no answer here. Some homilies under Macarius's name speak of Adam's fall, but they come from monks who were neighbors to us, not from our own elders. Faith and works is different.")]},
-  'set': {'why_sources_cannot_answer': "The sayings affirm the eucharistic body in story form, without explaining how the bread changes. No desert source opened says that people inherit guilt from Adam. The Macarian homilies do speak of Adam's fall reaching the whole race (Homilies V.2-3 and XI.5), but this world's source record places them in a neighboring eastern milieu, which no record shows desert monks carried."},
-  'add_sources': [SY('Questions and Answers, saying 22', '1414-1416', "'this bread is the Body of Christ in very truth'")],
+  'set': {'sources': [SY('Questions and Answers, saying 22', '1414-1416', "'this bread is the Body of Christ in very truth'"),
+      S('athanasius-vita-antonii', "the whole Vita: the original record's search found no mention of Adam, the eucharist or original sin"),
+      S(CO, "Conference XIII on grace and human effort, especially XIII.18; the original record's search of the volume found no 'original sin' or 'sin of Adam'")],
+    'why_sources_cannot_answer': "The sayings affirm the eucharistic body in story form, without explaining how the bread changes. No desert source opened says that people inherit guilt from Adam. The Macarian homilies do speak of Adam's fall reaching the whole race (Homilies V.2-3 and XI.5), but this world's source record places them in a neighboring eastern milieu, which no record shows desert monks carried."},
+  'conf': {'divergence_note': "The sayings answer on the bread, in one story. On guilt inherited from Adam nothing was found in the desert texts opened; the whole collection of sayings was not read for it."},
+  'body': "F1-T asks about original sin, the eucharist, and faith and works. The sayings, held in Budge's English of the Syriac collection, answer on the bread. desert.dw.grace-and-effort answers on faith and works, from Cassian's Conference XIII. On original sin this record gives an honest limit.\n",
   'note': {'means': "The sayings hold the bread to be truly Christ's body, Cassian's abbot gives grace the main share in salvation, and on guilt inherited from Adam we give no answer of our own.",
     'not_for': ["Claiming that this world gives no answer on the Eucharist", "Giving the Macarian homilies on Adam as the desert's own teaching", "Presenting the vision in the story as an event we know happened"]}},
 
@@ -154,9 +158,9 @@ SPECS = {
 
 'desert.core.desert': {
   'edit': {'thinness': [("We do not know whether those who lived this life read the biblical wilderness-and-exile pattern into it. And we have no single preserved scene that shows a person facing personal and institutional authority head on. That tension shows only in the structure and is never acted out.",
-      "Some of us did see the prophets of the wilderness in this life. Antony said a hermit should look at the life of Elijah as in a mirror. Whether many of us read Israel's wilderness and exile into it, we cannot say. The tension between personal and official authority shows mostly in the structure. One scene acts it out: Macarius of Alexandria came in disguise to the house of Pachomius and fasted so hard that the brothers revolted against their superior.")],
+      "Some of us did see the prophets of the wilderness in this life. Antony said a hermit should look at the life of Elijah as in a mirror. Whether many of us read Israel's wilderness and exile into it, we cannot say. The tension between personal and official authority shows mostly in the structure. One scene comes close to it: Macarius of Alexandria came in disguise to the house of Pachomius and fasted so hard that the brothers revolted against their superior.")],
    'thin_topics': [("We do not say whether the biblical pattern of wilderness and exile was read into this life by those who lived it.", "Antony held up Elijah as the hermit's mirror, and Abbot Piamun said the hermits imitated John, Elijah and Elisha. Whether Israel's own wilderness and exile was read into this life is told less clearly."),
-      ("The tension between personal and institutional authority shows in how we were organized, but no single preserved scene dramatizes it.", "The tension between personal and institutional authority shows mostly in how we were organized. Palladius tells one scene of it: Macarius of Alexandria in disguise at Tabennisi, out-fasting the brothers until they revolted against Pachomius.")]},
+      ("The tension between personal and institutional authority shows in how we were organized, but no single preserved scene dramatizes it.", "The tension between personal and institutional authority shows mostly in how we were organized. Palladius tells one scene that comes close to it: Macarius of Alexandria in disguise at Tabennisi, out-fasting the brothers until they revolted against Pachomius.")]},
   'add_sources': [S('athanasius-vita-antonii', "7 (npnf204 lines 31440-31450: 'from the life of the great Elias the hermit ought to see his own as in a mirror')"), S(CO, 'XVIII.6 (npnf211 lines 42570-42580)'), S(HL, 'XVIII.12-16 (vendored line 309)')]},
 
 'desert.story.virgin-who-hid-athanasius': {
@@ -205,4 +209,11 @@ SPECS = {
 'desert.force.origenist-controversy': {
   'edit': {'description': [("We have no first-hand account from anyone in the semi-anchoritic strand of how they lived through this break.", "One account comes from very near. Palladius had lived nine years at Kellia. He tells how the bishop came to Nitria by night with soldiers and a drunken crowd. They burned the cells of three leaders, with all their books. Three hundred monks fled to Palestine. He was no neutral witness, for he was the bishop's enemy.")]},
   'add_sources': [S('palladius-dialogue-chrysostom', 'VII (vendored lines 4245-4400)')]},
+
+'desert.gravity.authority-tension': {
+  'add_sources': [S('pachomian-rule-latin', "Jerome's preface 2 (file lines 4386-4397: fathers, stewards, weekly servers and housemasters named)")]},
+
+'desert.gravity.evagrian-systematization': {
+  'set': {'sources': [S('evagrius-praktikos', "Praktikos prologue and chs. 1-6 and 81 (cic/texts/evagrius_praktikos_dysinger.txt: the practical life, apatheia, contemplation and the eight thoughts); the Chapters on Prayer and the Antirrhetikos are not vendored", 'CC BY 4.0'),
+     S('socrates-historia-ecclesiastica', "IV.23 - Evagrius's works named and described, in Zenos's English")]}},
 }

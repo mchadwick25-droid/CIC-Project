@@ -94,7 +94,7 @@ SPECS = {
 
 'alx.core.alexandria': {
   'edit': {'thinness': [("Others are enslaved people in Christian households.", "Others are enslaved people in Christian households. Clement tells owners to treat them as people like themselves, but we have no word from the enslaved."),
-     ("It is also thin on the late teaching tradition in its own texts. We cannot speak for Didymus in his own words.", "It is thinner on the late teaching tradition in its own texts. Most of what Didymus wrote is lost to us. We do have his book On the Holy Spirit, in Jerome's Latin.")],
+     ("It is also thin on the late teaching tradition in its own texts. We cannot speak for Didymus in his own words.", "It is thinner on the late teaching tradition in its own texts. We do have one book of Didymus, On the Holy Spirit, in Jerome's Latin.")],
    'thin_topics': [("We cannot speak for Didymus in his own words; his books cannot be quoted here.", "We have one book of Didymus, On the Holy Spirit, and that only in Jerome's Latin; it can be described, not quoted as his exact words.")]},
   'add_sources': [S('didymus-on-the-holy-spirit', '1-2 (file lines 7484-7540)'), S('clement-paidagogos', "III.12 (anf02 lines 26725-26729: 'Domestics, too, are to be treated like ourselves; for they are human beings, as we are')")]},
 
@@ -161,7 +161,7 @@ SPECS = {
 
 'alx.term.prayer': {
   'edit': {'senses': [("There is no Origen attribution here - Comm. John I contains exactly one incidental mention of \"Pray,\" a chapter-heading (\"Prayer for Aid to Understand the Mystical Sense of the Work in Hand\"), not actual content about prayer; Origen's dedicated treatise On Prayer is not vendored anywhere in this corpus as English evidence. No genuinely supporting Origen locus for this specific claim was found in the vendored Contra Celsum either, so this claim rests on Clement alone.",
-     "Origen says the same in On Prayer XII.2: the whole life of a holy person is one great prayer, and what we usually call prayer is a part of it, to be offered at least three times a day. The Library holds that work in Greek only, so the English here is a rendering.")]},
+     "Origen, writing at Caesarea, says the same in On Prayer XII.2: the whole life of a holy person is one great prayer, and what we usually call prayer is a part of it, to be offered at least three times a day. The Library holds that work in Greek only, so the English here is a rendering.")]},
   'add_sources': [S('origen-de-oratione', 'XII.2 (file lines 2104 and 2133-2137, Greek)')],
   'note': {'not_for': ["describing it as speech aimed at a divine listener and nothing more", "describing it as emptying the mind into a blank openness", "quoting Origen's On Prayer as if our English were a published translation"], 'years': {'from': 180, 'to': 254}}},
 
@@ -229,4 +229,7 @@ SPECS = {
 
 'alx.story.gregory-formation': {
   'edit': {'telling': [("They read everything the philosophers and poets had said of God, with Scripture at the center.", "They read what the philosophers and poets had said of God, all but the writers who denied God altogether. Scripture stood at the center.")]}},
+
+'alx.term.photismos': {
+  'edit': {'senses': [("Baptism's oldest Alexandrian name: illumination", "One of Clement's names for baptism: illumination")]}},
 }

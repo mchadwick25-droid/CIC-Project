@@ -33,7 +33,7 @@ name: "The network's strains and ruptures [2B - ongoing/internal]"
 kind: ongoing
 matrix_cell: 2B
 description: |-
-  The network of friends strained and broke. The friendship of Basil and Gregory was wounded over Sasima, about 372; we have Gregory's side of it at length, and from Basil only a line or two in a letter. Basil broke with Eustathius over the Spirit, about 373; we have Basil's side of it only. Long diplomacy over the schism at Antioch largely failed, and the letters to the West brought disappointment. The era speaks of its weariness with synods in its own voice.
+  The network of friends strained and broke. The friendship of Basil and Gregory was wounded over Sasima, about 372; we have Gregory's side of it at length, and from Basil only a line or two in a letter that may be about it. Basil broke with Eustathius over the Spirit, about 373; we have Basil's side of it only. Long diplomacy over the schism at Antioch largely failed, and the letters to the West brought disappointment. The era speaks of its weariness with synods in its own voice.
 
   In the world's own experience, its bonds were its glory and its wounds. Souls knit together at Athens were strained by a bishop's necessity. The old master of the ascetic life became the adversary over the Spirit. That grief was doctrinal and personal at once, for the world could not tell where friendship ended and communion began. They were the same fabric.
 

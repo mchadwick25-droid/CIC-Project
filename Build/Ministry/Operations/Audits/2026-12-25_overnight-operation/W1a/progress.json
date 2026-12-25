@@ -1,6 +1,6 @@
 {
  "workstream": "W1a",
- "updated_utc": "2026-12-25T06:47Z",
+ "updated_utc": "2026-12-25T06:52Z",
  "done": [
   "screening of all four worlds",
   "all four worlds: every screened claim record read; highest-risk records checked against sources",
@@ -10,13 +10,14 @@
   "root faults grouped (tools/roots.py)",
   "remaining silence sentences listed and read (tools/silences.py)",
   "one correction pass after the independent review",
-  "random sample of 48 records, seed 20261225"
+  "random sample of 48 records, seed 20261225",
+  "final pass after the reviewer's second report (6e7829b3)"
  ],
  "in_progress": [],
  "remaining": [
   "52 records that cannot be checked from the Library (listed as uncheckable in tools/checks_<world>.tsv)",
   "candidate edits for world fronts and registry cards: wording proposed in findings only",
-  "independent check of the minor findings, of W1a-086 onward, and of the corrected texts",
+  "independent check of the findings the reviewer did not reach and of the texts changed in the final pass",
   "date of the Teaching of the Apostles (W1a-018, 071, 072)"
  ],
  "blockers": [],
@@ -24,7 +25,7 @@
   "screened": 455,
   "examined": 455,
   "source_verified": 403,
-  "candidate_prepared": 144,
+  "candidate_prepared": 149,
   "independently_checked": 0,
   "unresolved": 3
  },

@@ -1,7 +1,7 @@
 {
- "candidates": 34,
+ "candidates": 36,
  "baseline_findings": 77,
- "overlay_findings": 100,
+ "overlay_findings": 102,
  "diff": {
   "readability": {
    "new": [],
@@ -36,6 +36,8 @@
     "desert.force.economic-embeddedness-ongoing: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.force.oral-to-written-shift: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.force.origenist-controversy: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.gravity.authority-tension: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "desert.gravity.evagrian-systematization: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.gravity.scriptural-engagement: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.gravity.withdrawal: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.limit.doubt-and-doctrine: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",

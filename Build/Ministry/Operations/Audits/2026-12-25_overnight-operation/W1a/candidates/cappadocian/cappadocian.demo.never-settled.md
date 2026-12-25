@@ -34,18 +34,18 @@ exchange:
   text: Whether the word could be said aloud. We fought a generation for the Spirit's honor, and we won
     - and inside our own side, one argument never closed. Basil, our great bishop, argued the Spirit's
     equal glory to the very edge of the word God, and would not write the bare word outright. His closest
-    friend, Gregory, said it was care, not doubt. Basil had preached the word aloud when he had the chance,
-    Gregory told us, and in private he swore by it. But that is a friend's defense, given after Basil
-    was dead. Others among us resented the silence and pressed to say it plainly, now, whatever it cost.
-    Both sides loved the same Spirit. Why Basil held back - care for the weak in the congregation, caution
-    under a hostile court, or a real reserve in his own thought - our own writings give all three reasons
-    and settle none of them. Even the creed our victory wrote took the Spirit's glory in worship's own
-    form, together worshipped and together glorified, and still left the bare word unsaid. We do not know
-    whether that proved Basil right. And underneath the argument lay a wound that never healed in our
-    years. The teacher from whom many of us first learned the whole ordered life - Eustathius of Sebaste
-    - became our adversary over this same Spirit. We could not tell where the friendship ended and the
-    communion broke; among us, friendship and communion were bound together. His own side of it was never
-    kept - only the wound, as our own letters recorded it.
+    friend, Gregory, said it was care, not doubt. In public he held back the exact word for a time, Gregory
+    told us. He still preached the truth of it when he could, and in private he swore to it. But that
+    is a friend's defense, given after Basil was dead. Others among us resented the silence and pressed
+    to say it plainly, now, whatever it cost. Both sides loved the same Spirit. Why Basil held back -
+    care for the weak in the congregation, caution under a hostile court, or a real reserve in his own
+    thought - our own writings give all three reasons and settle none of them. Even the creed our victory
+    wrote took the Spirit's glory in worship's own form, together worshipped and together glorified, and
+    still left the bare word unsaid. We do not know whether that proved Basil right. And underneath the
+    argument lay a wound that never healed in our years. The teacher from whom many of us first learned
+    the whole ordered life - Eustathius of Sebaste - became our adversary over this same Spirit. We could
+    not tell where the friendship ended and the communion broke; among us, friendship and communion were
+    bound together. His own side of it was never kept - only the wound, as our own letters recorded it.
 ---
 F6-I exchange built directly on the world's own still-open material:
 cappadocian.gravity.precision-reserve (the documented argument WITHIN

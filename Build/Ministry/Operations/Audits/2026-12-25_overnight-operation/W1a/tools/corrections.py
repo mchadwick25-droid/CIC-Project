@@ -1,6 +1,7 @@
 """Changes made after the independent review (claude/overnight-review, verdicts.jsonl at 06fc307). Applied by build_findings.py over the original entries."""
 HOLD = "ON HOLD until the date of the Teaching of the Apostles is checked. "
 NEIGH = "desert.source.macarian-homilies places these homilies in 'a neighboring eastern monastic milieu, which no record shows desert monks carried', so they cannot be voiced as the desert's own."
+PROB = "The record leaves out what Gregory of Nazianzus tells in Oration 43. In section 68 Basil held back 'the exact term' in public for a time. In section 69 he often preached this truth when he could, and swore to it in private."
 CORR = {
  18: dict(review_response="Accepted. The pieces from the Teaching of the Apostles were removed from the candidate, which now rests on the Acts of Thomas (called core evidence for this world in the corpus map). Marked on hold as the coordinator asked.", hold='yes'),
  24: dict(review_response="Accepted. The line 'We did not think God's reach ended at our door' is restored."),
@@ -23,7 +24,15 @@ CORR = {
  71: dict(status='unresolved', hold='yes', remaining_uncertainty=HOLD + "It may fall near or after the end of this window. The world's registry card already uses it as 'Edessa's church laws'.", review_response="Accepted. The candidate is moved to on-hold/."),
  72: dict(status='unresolved', hold='yes', remaining_uncertainty=HOLD, review_response="Marked on hold with W1a-071; the candidate is moved to on-hold/."),
  76: dict(source_lines='46468-46500', source_passage="The thing is, I think, a dark saying, a shadow of what should come.", review_response="Accepted. Cites Gregory on plain narrative."),
- 137: dict(severity='major', review_response="Not yet reviewed. Lowered from blocking by this worker after the review's note on grading: 'in it' may limit the sentence to Basil's book."),
+ 137: dict(severity='major', source_lines='42943-42975', problem=PROB, review_response="Accepted. Major. The draft now gives both sections."),
+ 138: dict(severity='major', source_lines='42943-42975', problem=PROB, review_response="Accepted. Major. 'Preached the word aloud' went past the source and is replaced with the reviewer's sense: the exact term held back in public for a time, the truth of it preached, and sworn to in private."),
+ 139: dict(source_lines='42943-42975', problem=PROB, review_response="Accepted. The draft now gives both sections."),
+ 92: dict(severity='minor', review_response="Accepted: minor. The uncited line that most of his work is lost is cut."),
+ 94: dict(review_response="Accepted. The text says Origen wrote it at Caesarea."),
+ 110: dict(severity='minor', review_response="Accepted: minor, a stale note about access."),
+ 113: dict(review_response="Accepted. The text now says the scene 'comes close to' the tension; Palladius tells it to praise Macarius."),
+ 115: dict(severity='minor', review_response="Accepted: minor, since Sozomen may depend on Palladius."),
+ 123: dict(review_response="Accepted. The text says the letter 'may' speak of him."),
  142: dict(original_claim="no other account exists to adjudicate against", problem="Socrates and Theodoret, whom this world cites for the reigns, both tell of it. The claim stands in the record's note on modern readers. The voice's own 'we have no account' is left alone: both men wrote after this world's years, and its rule is that they never speak as its own voice.", review_response="Not yet reviewed. Narrowed by this worker after checking the source against the world's dates."),
 }
 FIT = {

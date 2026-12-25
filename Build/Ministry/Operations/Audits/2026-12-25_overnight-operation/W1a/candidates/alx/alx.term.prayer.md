@@ -43,10 +43,10 @@ senses:
     turning to attend to an address that never stopped.
   evidential: 'Clement describes the one advanced in formation as praying always - by a steady orientation
     of the soul, not constant speech (Strom. VII.12: "His whole life is prayer and converse with God";
-    VII.7: "not in a specified place... but during his whole life"). Origen says the same in On Prayer
-    XII.2: the whole life of a holy person is one great prayer, and what we usually call prayer is a part
-    of it, to be offered at least three times a day. The Library holds that work in Greek only, so the
-    English here is a rendering.'
+    VII.7: "not in a specified place... but during his whole life"). Origen, writing at Caesarea, says
+    the same in On Prayer XII.2: the whole life of a holy person is one great prayer, and what we usually
+    call prayer is a part of it, to be offered at least three times a day. The Library holds that work
+    in Greek only, so the English here is a rendering.'
   personal: Someone new to prayer and someone who had prayed for decades were doing the same thing, turning
     toward God. They differed in how deeply they received as formation deepened.
   translational: Isn't prayer just asking God for things? Clement called prayer converse with God, and

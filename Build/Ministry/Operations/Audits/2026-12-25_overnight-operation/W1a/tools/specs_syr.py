@@ -270,4 +270,7 @@ SPECS = {
 
 'syr.force.qyama-commitment': {
   'edit': {'manifestations': [("vowed celibacy entered for life, lived among kin, serving the congregation", "vowed celibacy entered for life, lived in the town, serving the congregation")]}},
+
+'syr.dw.decides': {
+  'edit': {'text': [("It warns its leaders against pride, envy and quarreling.", "It rebukes leaders for pride, envy and quarreling, and for greed and judging for bribes.")]}},
 }

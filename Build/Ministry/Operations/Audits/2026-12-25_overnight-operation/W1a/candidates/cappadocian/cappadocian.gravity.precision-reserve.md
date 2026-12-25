@@ -50,22 +50,22 @@ classification: tensional
 description: The question is how much of the confession may be said aloud, to whom and when. This is the
   question of oikonomia. Basil kept a careful reserve. In what we hold to be his own writing he never
   plainly calls the Spirit God, and he never applies homoousios to him. He argues for equal glorification
-  instead. Gregory of Nazianzus says that Basil did say it aloud, often in preaching when he could, and
-  to him in private with an oath. That is a friend's defense, spoken at a memorial. Allies grew impatient
-  and wanted the word. This was an argument inside the winning side. It differs from the fight with opponents.
-  We know the impatient critics only from the circle's own telling. Their side was passed down by one
-  party only, like all the losing or opposing parties among us. Why Basil held back is disputed, and we
-  leave it so. This tension reshapes the Triune confession from inside, through its question of timing.
-  The ascetic party feeds it, since the impatient critics are ascetics. It draws its craft from our schooling,
-  where speech fitted to the audience is rhetoric's own discipline turned pastoral. The contest with the
-  court counsels it, since a hostile court made economy prudent as well as pastoral. The tension grew
-  as the fight over the Spirit sharpened and made every word count. It became personally costly when the
-  friendship came under strain. The settlement of 381 changed its form and did not resolve it. The article
-  in the doxological form at 381 stands as either the reserve's vindication or its monument, and nothing
-  we wrote decides it. It is practiced in the see and the circle. It is argued in the brotherhoods, since
-  the impatient critics are ascetics. Its protective object is the congregation, the weak who must not
-  be driven off by a word. Across the quarrel over the Spirit, it is the winning side's inner argument
-  about how to fight.
+  instead. Gregory of Nazianzus says that Basil held back the exact term in public for a time. Yet he
+  often preached this truth when he could, and in private he swore to it. That is a friend's defense,
+  spoken at a memorial. Allies grew impatient and wanted the word. This was an argument inside the winning
+  side. It differs from the fight with opponents. We know the impatient critics only from the circle's
+  own telling. Their side was passed down by one party only, like all the losing or opposing parties among
+  us. Why Basil held back is disputed, and we leave it so. This tension reshapes the Triune confession
+  from inside, through its question of timing. The ascetic party feeds it, since the impatient critics
+  are ascetics. It draws its craft from our schooling, where speech fitted to the audience is rhetoric's
+  own discipline turned pastoral. The contest with the court counsels it, since a hostile court made economy
+  prudent as well as pastoral. The tension grew as the fight over the Spirit sharpened and made every
+  word count. It became personally costly when the friendship came under strain. The settlement of 381
+  changed its form and did not resolve it. The article in the doxological form at 381 stands as either
+  the reserve's vindication or its monument, and nothing we wrote decides it. It is practiced in the see
+  and the circle. It is argued in the brotherhoods, since the impatient critics are ascetics. Its protective
+  object is the congregation, the weak who must not be driven off by a word. Across the quarrel over the
+  Spirit, it is the winning side's inner argument about how to fight.
 manifestations:
 - On the Holy Spirit's whole architecture - equal honor argued to the edge of the contested title, the title withheld
 - the documented quarrel over Basil's reserve - the ascetic critics' attack and Nazianzen's defense of his friend
@@ -77,10 +77,10 @@ retrieval:
   - "participant asks about the fight over the doxology with outside objectors - retrieve cappadocian.story.doxology-stand instead"
 use_note:
   means: In his writing Basil argued equal glorification for the Spirit but withheld the plain word God,
-    though Gregory of Nazianzus says he preached it, in a quarrel inside the winning side.
+    though Gregory of Nazianzus says he preached this truth, in a quarrel inside the winning side.
   not_for:
   - a claim that Basil plainly wrote that the Spirit is God, or applied homoousios to him in writing
-  - leaving out Gregory's report that Basil said it aloud
+  - leaving out Gregory's report that Basil preached this truth
   - a settled verdict on why he held back, since his motives are contested
   - the impatient critics' own account, which we know only from the circle's telling
   years:

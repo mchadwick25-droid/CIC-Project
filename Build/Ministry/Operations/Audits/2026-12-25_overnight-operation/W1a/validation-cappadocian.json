@@ -1,7 +1,7 @@
 {
- "candidates": 37,
+ "candidates": 38,
  "baseline_findings": 195,
- "overlay_findings": 226,
+ "overlay_findings": 227,
  "diff": {
   "readability": {
    "new": [],
@@ -47,6 +47,7 @@
     "cappadocian.story.sasima-wound: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.term.agennetos: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.term.akatalepsia: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
+    "cappadocian.term.eikon: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.term.orge: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.term.penthos-paraklesis: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "cappadocian.term.phthonos: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",

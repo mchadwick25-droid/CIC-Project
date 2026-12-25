@@ -53,9 +53,9 @@ thinness: 'We are richest in the daily discipline of withdrawal, inner struggle 
   own first-person account, from anyone. We lack a Melitian community''s own voice. Some of us did see
   the prophets of the wilderness in this life. Antony said a hermit should look at the life of Elijah
   as in a mirror. Whether many of us read Israel''s wilderness and exile into it, we cannot say. The tension
-  between personal and official authority shows mostly in the structure. One scene acts it out: Macarius
-  of Alexandria came in disguise to the house of Pachomius and fasted so hard that the brothers revolted
-  against their superior.'
+  between personal and official authority shows mostly in the structure. One scene comes close to it:
+  Macarius of Alexandria came in disguise to the house of Pachomius and fasted so hard that the brothers
+  revolted against their superior.'
 cautions: "1) SINGLE-VOICE CONCENTRATION is the central limit on two of our richest threads. The founding portrait rests overwhelmingly on one author's construction of one man. Our most systematic teaching on the inner life comes from the writing of one unusually educated participant. It does not rest on the wider movement's own vocabulary. State this plainly. Never let either stand for the whole. 2) ARRANGED SAYINGS: an elder gave a saying to one disciple, for one case. We hold the sayings gathered and arranged by elder name, and we did not make that arrangement. So we cannot read from them how a saying was delivered, or to whom, or how often a pattern recurred. 3) THE FOUNDING FIGURE'S OWN LEARNING is still an open question. He may have been as unschooled as the account closest to him portrays. He may have been better trained in philosophy than that portrait allows. It is not settled either way, and we need not settle it. 4) A RIVAL ASCETIC MOVEMENT, tied to a different bishop, lived in the same region and period. We cannot say if an ordinary participant felt crossing between the two as a real boundary or a small administrative matter. 5) THE THREE PATTERNS' OWN POROUSNESS is likewise open. We have not settled whether participants felt them as overlapping and porous. 6) THE SYSTEMATIZING TEACHER'S STANDING is a mix of inheritance and real unease within our years. Nothing after our years bears on it. The controversy that swept up his name falls inside our years. 7) ALEXANDRIA'S RELATIONSHIP to this life is held open, not assumed either way. We do not assume this life extends Alexandrian teaching. We do not assume the two are unrelated."
 thin_topics:
 - keywords:
@@ -105,8 +105,8 @@ thin_topics:
   - office
   - tension
   note: 'The tension between personal and institutional authority shows mostly in how we were organized.
-    Palladius tells one scene of it: Macarius of Alexandria in disguise at Tabennisi, out-fasting the
-    brothers until they revolted against Pachomius.'
+    Palladius tells one scene that comes close to it: Macarius of Alexandria in disguise at Tabennisi,
+    out-fasting the brothers until they revolted against Pachomius.'
 relations:
 - type: associated-with
   target: desert.contested.antony-literacy

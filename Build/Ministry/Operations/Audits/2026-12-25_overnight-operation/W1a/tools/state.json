@@ -14,13 +14,14 @@
   "root faults grouped (tools/roots.py)",
   "remaining silence sentences listed and read (tools/silences.py)",
   "one correction pass after the independent review",
-  "random sample of 48 records, seed 20261225"
+  "random sample of 48 records, seed 20261225",
+  "final pass after the reviewer's second report (6e7829b3)"
  ],
  "in_progress": [],
  "remaining": [
   "52 records that cannot be checked from the Library (listed as uncheckable in tools/checks_<world>.tsv)",
   "candidate edits for world fronts and registry cards: wording proposed in findings only",
-  "independent check of the minor findings, of W1a-086 onward, and of the corrected texts",
+  "independent check of the findings the reviewer did not reach and of the texts changed in the final pass",
   "date of the Teaching of the Apostles (W1a-018, 071, 072)"
  ],
  "blockers": []

@@ -62,14 +62,14 @@ text: 'In 372, after Cappadocia was divided into two provinces, Basil moved to s
   own sake. He effectively refused the post. He probably never governed it, and his own aging father,
   then bishop of Nazianzus, begged him to stay and help. Most of what we have is Gregory''s own account:
   his bitter letters, his poems, and the long poem on his life, written years afterward. From Basil there
-  is one short passage in a letter, which most likely speaks of him. A friendship forged in their student
-  years at Athens, and never simply ended by this, carried the wound into everything that came after.'
+  is one short passage in a letter, which may speak of him. A friendship forged in their student years
+  at Athens, and never simply ended by this, carried the wound into everything that came after.'
 telling: |-
   Sasima was a small posting, a dusty village where the mail changed horses.
 
   In 372 Cappadocia was divided into two provinces. A rival bishop claimed authority over the new province's land. Basil moved to secure his authority as metropolitan, the chief bishop of the province. He created new sees and consecrated allies to hold them. Sasima was one, and Basil named his close friend, Gregory of Nazianzus, to it.
 
-  Gregory felt the appointment as a wound. Gregory's bitter letters and poems tell it, and so does the long poem about his life that he wrote years later. Basil speaks of it once, it seems, in a letter to a friend. He too had wished their brother Gregory a church that matched his gifts, he wrote, and that would be the whole church under the sun. As this could not be, let Gregory give honor to his see and not take honor from it. A great man, he said, makes small things great.
+  Gregory felt the appointment as a wound. Gregory's bitter letters and poems tell it, and so does the long poem about his life that he wrote years later. One letter of Basil's may speak of it. He too had wished their brother Gregory a church that matched his gifts, he wrote, and that would be the whole church under the sun. As this could not be, let Gregory give honor to his see and not take honor from it. A great man, he said, makes small things great.
 
   Gregory had been pressed into an office he had not sought, in a miserable little village. As Gregory understood it, he was sent there more for Basil's need in the fight than for Gregory's own good.
 
@@ -85,7 +85,8 @@ modern_contrast: >-
   balanced verdict on which of the two men was right.
 use_note:
   means: In 372 Basil made his friend Gregory of Nazianzus bishop of Sasima in a jurisdictional fight,
-    and Gregory felt wounded; Basil's one likely comment says a great man makes a small see great.
+    and Gregory felt wounded; one comment of Basil's, perhaps on this, says a great man makes a small
+    see great.
   not_for:
   - Basil's reasons for the choice, which he does not give
   - a balanced verdict on which man was right

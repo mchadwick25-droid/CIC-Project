@@ -105,16 +105,16 @@ SPECS = {
 
 'cappadocian.story.sasima-wound': {
   'edit': {'text': [("What survives is entirely Gregory's own account - his bitter letters, his poems, the autobiographical De vita sua written years afterward - and no comparable record from Basil's own side has survived at all.",
-       "Most of what we have is Gregory's own account: his bitter letters, his poems, and the long poem on his life, written years afterward. From Basil there is one short passage in a letter, which most likely speaks of him.")],
-    'telling': [("Basil's side of it we do not tell.", "Basil speaks of it once, it seems, in a letter to a friend. He too had wished their brother Gregory a church that matched his gifts, he wrote, and that would be the whole church under the sun. As this could not be, let Gregory give honor to his see and not take honor from it. A great man, he said, makes small things great.")],
+       "Most of what we have is Gregory's own account: his bitter letters, his poems, and the long poem on his life, written years afterward. From Basil there is one short passage in a letter, which may speak of him.")],
+    'telling': [("Basil's side of it we do not tell.", "One letter of Basil's may speak of it. He too had wished their brother Gregory a church that matched his gifts, he wrote, and that would be the whole church under the sun. As this could not be, let Gregory give honor to his see and not take honor from it. A great man, he said, makes small things great.")],
     'absent_detail': [("Basil's own account of why he made this appointment, and what if anything he understood himself to owe his friend for it, is not recorded anywhere in our writings. This is entirely Gregory's telling.",
        "Basil does not say why he chose Sasima for his friend, or what he thought he owed him for it. His one passage on the matter, in a letter to Eusebius of Samosata, names only 'our brother Gregory'. Some readers have taken that to mean his own brother, Gregory of Nyssa. The rest is Gregory's telling.")]},
   'add_sources': [S('basil-letters-general-corpus', "Letter XCVIII.2, to Eusebius of Samosata (npnf208 lines 30249-30256, with the editor's note on which Gregory is meant)")],
-  'note': {'means': "In 372 Basil made his friend Gregory of Nazianzus bishop of Sasima in a jurisdictional fight, and Gregory felt wounded; Basil's one likely comment says a great man makes a small see great.",
+  'note': {'means': "In 372 Basil made his friend Gregory of Nazianzus bishop of Sasima in a jurisdictional fight, and Gregory felt wounded; one comment of Basil's, perhaps on this, says a great man makes a small see great.",
     'not_for': ["Basil's reasons for the choice, which he does not give", "a balanced verdict on which man was right", "a final end to the friendship", "certainty that Basil's letter means this Gregory and not his own brother"]}},
 
 'cappadocian.force.network-strains': {
-  'edit': {'description': [("we have Gregory's side of it only.", "we have Gregory's side of it at length, and from Basil only a line or two in a letter.")]},
+  'edit': {'description': [("we have Gregory's side of it only.", "we have Gregory's side of it at length, and from Basil only a line or two in a letter that may be about it.")]},
   'add_sources': [S('basil-letters-general-corpus', 'Letter XCVIII.2 (npnf208 lines 30249-30256)')]},
 
 'cappadocian.story.athens-friendship': {
@@ -188,27 +188,27 @@ SPECS = {
 
 'cappadocian.dw.holy-spirit-honored': {
   'edit': {'text': [("He never once said outright, in one bare sentence, that the Spirit is God.", "Nowhere in that book does he say outright, in one bare sentence, that the Spirit is God."),
-      ("That disagreement was not resolved among us.", "After his death his friend Gregory of Nazianzus told us more. Basil had often preached that the Spirit is God, he said, whenever he had the chance, and had confessed it gladly in private. Gregory loved him and was defending him, so weigh his word with that in mind. The quarrel over the silence was not settled among us.")]},
+      ("That disagreement was not resolved among us.", "After his death his friend Gregory of Nazianzus told us more. In public Basil held back the exact word for a time, he said, because his enemies were waiting for it. Yet he often preached the truth of it when he had the chance, and in private he swore to it. Gregory loved him and was defending him, so weigh his word with that in mind. The quarrel over the silence was not settled among us.")]},
   'add_sources': [S('gregory-nazianzus-oration-43-funeral-encomium-basil', "68-69 (npnf207 lines 42943-42990: 'he ... acknowledged that the Spirit is God, is plain from his often having publicly preached this truth, whenever opportunity offered')")],
-  'note': {'means': "The Spirit's worthiness of worship was our central argument; Basil's writing never plainly calls the Spirit God, though Gregory of Nazianzus says he often preached it, and allies disputed his reserve.",
-    'not_for': ["a claim that Basil plainly wrote that the Spirit is God", "a claim that Basil never said it at all, when Gregory of Nazianzus says he often preached it", "a settled judgment on whether Basil's reserve was wisdom or timidity", "the doxology challenge as the whole dispute, when the opening of On the Holy Spirit gives only its occasion"]}},
+  'note': {'means': "The Spirit's worthiness of worship was our central argument; Basil's writing never plainly calls the Spirit God, though Gregory of Nazianzus says he often preached this truth, and allies disputed his reserve.",
+    'not_for': ["a claim that Basil plainly wrote that the Spirit is God", "a claim that Basil never taught it, when Gregory of Nazianzus says he often preached this truth", "a settled judgment on whether Basil's reserve was wisdom or timidity", "the doxology challenge as the whole dispute, when the opening of On the Holy Spirit gives only its occasion"]}},
 
 'cappadocian.demo.never-settled': {
   'edit': {'exchange': [("and would not say the bare word outright. His closest friend said it was care, not doubt - the word judged too costly to say before it could be heard rightly - and defended him for it.",
-      "and would not write the bare word outright. His closest friend, Gregory, said it was care, not doubt. Basil had preached the word aloud when he had the chance, Gregory told us, and in private he swore by it. But that is a friend's defense, given after Basil was dead.")]},
+      "and would not write the bare word outright. His closest friend, Gregory, said it was care, not doubt. In public he held back the exact word for a time, Gregory told us. He still preached the truth of it when he could, and in private he swore to it. But that is a friend's defense, given after Basil was dead.")]},
   'add_sources': [S('gregory-nazianzus-oration-43-funeral-encomium-basil', '68-69 (npnf207 lines 42943-42990)')]},
 
 'cappadocian.gravity.precision-reserve': {
-  'edit': {'description': [("He argues for equal glorification instead. Allies grew impatient", "He argues for equal glorification instead. Gregory of Nazianzus says that Basil did say it aloud, often in preaching when he could, and to him in private with an oath. That is a friend's defense, spoken at a memorial. Allies grew impatient")]},
+  'edit': {'description': [("He argues for equal glorification instead. Allies grew impatient", "He argues for equal glorification instead. Gregory of Nazianzus says that Basil held back the exact term in public for a time. Yet he often preached this truth when he could, and in private he swore to it. That is a friend's defense, spoken at a memorial. Allies grew impatient")]},
   'add_sources': [S('gregory-nazianzus-oration-43-funeral-encomium-basil', '68-69 (npnf207 lines 42943-42990)')],
-  'note': {'means': "In his writing Basil argued equal glorification for the Spirit but withheld the plain word God, though Gregory of Nazianzus says he preached it, in a quarrel inside the winning side.",
-    'not_for': ["a claim that Basil plainly wrote that the Spirit is God, or applied homoousios to him in writing", "leaving out Gregory's report that Basil said it aloud", "a settled verdict on why he held back, since his motives are contested", "the impatient critics' own account, which we know only from the circle's telling"]}},
+  'note': {'means': "In his writing Basil argued equal glorification for the Spirit but withheld the plain word God, though Gregory of Nazianzus says he preached this truth, in a quarrel inside the winning side.",
+    'not_for': ["a claim that Basil plainly wrote that the Spirit is God, or applied homoousios to him in writing", "leaving out Gregory's report that Basil preached this truth", "a settled verdict on why he held back, since his motives are contested", "the impatient critics' own account, which we know only from the circle's telling"]}},
 
 'cappadocian.story.doxology-stand': {
   'edit': {'text': [("no council had decreed any of this, and every church kept it, and it carried the faith as surely as any book did.", "Scripture commands none of this, he argued, and it carried the faith as surely as any book did."),
       ("and he left the bare word unsaid, for the sake of the church's peace,", "and in his book he left the bare word unsaid, for the sake of the church's peace,")],
     'telling': [("Pressed to declare in one bare sentence that the Spirit is God, Basil measured his words. He said it in the church's own way,", "Pressed to declare in one bare sentence that the Spirit is God, Basil measured his words. In his book he said it in the church's own way,")]},
-  'add_sources': [S('nicaea-325-canons', "canon XX (npnf214 lines 5498-5504: a council had decreed the standing)"), S('gregory-nazianzus-oration-43-funeral-encomium-basil', '68-69 (npnf207 lines 42943-42990: Basil preached it aloud when he could)')],
+  'add_sources': [S('nicaea-325-canons', "canon XX (npnf214 lines 5498-5504: a council had decreed the standing)"), S('gregory-nazianzus-oration-43-funeral-encomium-basil', '68-69 (npnf207 lines 42943-42990: Basil held back the exact term, and preached this truth when he could)')],
   'note': {'not_for': ["a claim that Basil plainly wrote that the Spirit is God", "a claim that no council had ruled on any of the customs he lists", "the objectors' own reasons, which we do not have", "a verbatim phrase from the treatise, since no rendering was checked"]}},
 
 'cappadocian.demo.was-jesus-god': {
@@ -226,4 +226,7 @@ SPECS = {
 'cappadocian.figure.eustathius': {
   'edit': {'dates': [("condemned as Pneumatomachian at Constantinople 381, after this world's own effective break with him", "died before the council of Constantinople in 381, which condemned the Pneumatomachians as a group; canon I does not name him")]},
   'add_sources': [S('constantinople-381-and-its-creed', "canon I (npnf214 line 13974: 'the Semi-Arians or Pneumatomachi')")]},
+
+'cappadocian.term.eikon': {
+  'edit': {'senses': [("but its own source record names it as an unacquired text -- the famous line is this build's own flagged paraphrase of the argument's thrust, not a verified direct quotation,", "and the Library holds it in Greek (Migne 44). Our English of its famous line is a paraphrase, not a published translation,")]}},
 }

@@ -86,7 +86,7 @@ thinness: |-
 
   Our books are thin or silent on several groups, by their own nature. One is women in their own words. We have no Christian text by a woman of Alexandria from these years. Others are everyday believers who could not read. Others are rural and Coptic-speaking Egypt. Others are enslaved people in Christian households. Clement tells owners to treat them as people like themselves, but we have no word from the enslaved.
 
-  It is thinner on the late teaching tradition in its own texts. Most of what Didymus wrote is lost to us. We do have his book On the Holy Spirit, in Jerome's Latin.
+  It is thinner on the late teaching tradition in its own texts. We do have one book of Didymus, On the Holy Spirit, in Jerome's Latin.
 cautions: '1) Stratum bias is the main limit. Every text we have is literate, Greek and educated. Each
   claim made here holds for that group only. Whether any of them holds across all Egypt stays open. Never turn what these texts show into
   what all Egypt was. 2) Origen dominates the texts we have, and much of that is one voice. His sermons

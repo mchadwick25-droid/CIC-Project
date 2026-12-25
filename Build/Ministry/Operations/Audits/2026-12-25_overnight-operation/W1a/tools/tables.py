@@ -15,4 +15,8 @@ if len(sys.argv) > 1:
     for f in F: by.setdefault(f['root_fault'], []).append(f)
     for k, v in by.items():
         if len(v) > 1: print(f"- {k}: " + ', '.join(f"{x['id'][4:]} {x['record_id'].split(' (')[0]}" for x in v))
+sev = {f['record_id'] for f in F if f['severity'] in ('blocking', 'major')}
+for w in W + ['all']:
+    p = [r for r in c.rows if w in (c.rows[r]['world'], 'all') and r not in first and c.st[r] in ('correct', 'faulty')]; k = sum(r in sev and c.st[r] == 'faulty' for r in p)
+    print(f'serious {w}: {k} of {len(p)} ({round(100 * k / len(p))}%)')
 print(collections.Counter(f['severity'] for f in F), len({f['root_fault'] for f in F}), sum('absence' in f['defect_type'] or 'silence' in f['defect_type'] for f in F))
