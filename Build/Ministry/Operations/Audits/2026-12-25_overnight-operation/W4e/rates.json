@@ -13,7 +13,7 @@
   1.7
  ],
  "sentences": 6418,
- "found_in_source": 608,
+ "found_in_source": 662,
  "status": {
   "examined": 215,
   "candidate_prepared": 7,
@@ -44,21 +44,21 @@
    "with_fault": 2,
    "serious": 0,
    "sentences": 1815,
-   "found_in_source": 222
+   "found_in_source": 252
   },
   "3": {
    "profiles": 72,
    "with_fault": 1,
    "serious": 0,
    "sentences": 1667,
-   "found_in_source": 171
+   "found_in_source": 183
   },
   "4": {
    "profiles": 55,
    "with_fault": 1,
    "serious": 0,
    "sentences": 1366,
-   "found_in_source": 170
+   "found_in_source": 175
   },
   "5": {
    "profiles": 5,
@@ -72,27 +72,27 @@
    "with_fault": 0,
    "serious": 0,
    "sentences": 182,
-   "found_in_source": 2
+   "found_in_source": 3
   },
   "7": {
    "profiles": 8,
    "with_fault": 2,
    "serious": 0,
    "sentences": 261,
-   "found_in_source": 11
+   "found_in_source": 15
   },
   "8": {
    "profiles": 1,
    "with_fault": 0,
    "serious": 0,
    "sentences": 37,
-   "found_in_source": 0
+   "found_in_source": 2
   }
  },
  "findings": {
   "story blocking": 1,
   "story major": 3,
-  "story minor": 5,
+  "story minor": 6,
   "profile minor": 8
  }
 }

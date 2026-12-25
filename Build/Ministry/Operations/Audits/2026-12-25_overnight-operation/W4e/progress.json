@@ -1,0 +1,34 @@
+{
+ "workstream": "W4e",
+ "updated_utc": "2026-12-25",
+ "done": [
+  "228 of 229 unsampled people profiles read with judgment",
+  "all quotations of the 259 profiles searched for in the files they name",
+  "profiles compared with tradition, story and map texts that name the same person"
+ ],
+ "in_progress": [],
+ "remaining": [
+  "most sentences not confirmed in a source tonight (tally.csv)",
+  "the profile of Polycrates, almost all on the held subject"
+ ],
+ "blockers": [],
+ "counts": {
+  "examined": 215,
+  "candidate_prepared": 7,
+  "not_examined": 1,
+  "source_verified": 6
+ },
+ "findings": {
+  "blocking": 1,
+  "major": 3,
+  "minor": 14
+ },
+ "paths": {
+  "corrections": "corrections/Corrections.md",
+  "findings": "findings.jsonl",
+  "correct": "examined-correct.jsonl",
+  "tally": "tally.csv",
+  "rates": "rates.json",
+  "quotes": "quote-check.jsonl"
+ }
+}

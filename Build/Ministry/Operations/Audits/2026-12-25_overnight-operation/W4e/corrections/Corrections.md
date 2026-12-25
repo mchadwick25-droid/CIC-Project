@@ -169,3 +169,13 @@ Proposed for Mark’s review. Nothing here is approved, and no live text was cha
 - **Status:** unresolved
 - **New recording:** yes
 - **Still uncertain:** Not settled until the Life of Olympias is opened.
+
+### W4e-018, minor: The Bodies Go Home to Spain (era 2)
+
+`priscillianist-asceticism#0`. Too absolute for Martin. Sulpicius says he took communion once with the party of Ithacius, under pressure, grieved over it, and afterwards kept away. The profile of Martin tells this.
+
+- **Now:** Martin of Tours and Ambrose of Milan broke communion with every bishop who had touched the case.
+- **Proposed:** Martin of Tours shared communion with the accusers only once, under pressure, and grieved over it; Ambrose of Milan broke communion with them.
+- **Source:** `cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml`, lines 5217. “that communion in which he had taken part for a moment through necessity, and not with a cordial spirit”
+- **New recording:** yes
+- **Still uncertain:** Ambrose’s own letter on this is not held, so his part was not checked.
