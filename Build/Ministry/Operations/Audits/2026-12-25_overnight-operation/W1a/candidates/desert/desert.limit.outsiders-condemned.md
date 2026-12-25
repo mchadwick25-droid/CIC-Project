@@ -17,32 +17,30 @@ confidence:
     by desert.dw.only-true-religion, named in this record's own nearest_material.
 sources:
 - source_id: desert.source.macarian-homilies
-  locus: 'Homily XXX.6 (file lines 8748-8755: whoever has not sought and received the life of the Spirit
-    has ''his end in hell with the devil and his angels'')'
+  locus: 'Homily XXIX.6 (file lines 8590-8619: each judged by what he was given, ''whether he knew by
+    hearing, or had never heard the word of God''); Homily XXX.6 (lines 8748-8755: ''his end in hell with
+    the devil and his angels'')'
   license: public-domain
 - source_id: desert.source.apophthegmata-patrum
   locus: 'Budge, Paradise vol. 2 (Syriac Sayings), saying 186 (vendored line 436): Macarius and the heathen
     priest'
   license: public-domain
-- source_id: desert.source.palladius-lausiac-history
-  locus: 'ch. XXI.16-17 (file line 351: souls ''drawn down to hell, having followed the desires of the
-    flesh and revenge'')'
-  license: public-domain
 - source_id: desert.source.athanasius-vita-antonii
-  locus: SS72-80 (the one true way, said to the philosophers); SS66 (the vision of souls held back or
-    passing upward)
+  locus: SS72-80 (the one true way, said to the philosophers)
   license: public-domain
 statement: You ask whether we thought people outside the faith were condemned. We said plainly that ours
-  was the one true way, and one of our homilies goes further. It says that whoever does not seek the life
-  of the Spirit here, and receive it, has his end in hell. It does not stop to speak of someone who never
-  heard. I know of no saying of ours that does. Palladius passes on a vision of Antony's in which some
-  souls are drawn down to hell. But that is for the way they lived, for desire and revenge. What our sayings
-  do show is how to meet such a person. Once a disciple of Abba Macarius cursed a pagan priest on the
-  road, and the priest beat him. Then Macarius met the same man and greeted him kindly. The priest was
-  so moved that he became a monk. A good word, Macarius said, makes even the wicked good.
-why_sources_cannot_answer: The Macarian homilies state the end of those who do not receive the Spirit,
-  but no source opened speaks of those who never heard the Gospel. Where the homilies were written is
-  not known.
+  was the one true way. One of our homilies says that whoever does not seek the life of the Spirit here,
+  and receive it, has his end in hell. Another, under the same name, speaks of those who never heard.
+  God is just, it says. He asks of each person according to what that person was given and knew, whether
+  they had heard the word of God or had never heard it. It recalls the servant who did not know his master's
+  will, and was beaten with few stripes. No one is without a judge, then, but no one is judged for what
+  they were never given. The two homilies do not settle how those sayings fit together, and I cannot settle
+  it for them. Our stories show how to meet such a person. A disciple of Abba Macarius cursed a pagan
+  priest on the road, and the priest beat him. Then Macarius greeted the same man kindly. He was so moved
+  that he became a monk.
+why_sources_cannot_answer: Macarian Homilies XXIX and XXX speak of those who never heard and of those
+  who do not receive the Spirit, but they do not reconcile the two. Where the homilies were written is
+  not known, and no saying opened gives a general teaching on people of other faiths.
 nearest_material:
 - desert.dw.only-true-religion
 - desert.dw.marriage-ending
@@ -50,10 +48,10 @@ relations:
 - type: associated-with
   target: desert.dw.only-true-religion
 use_note:
-  means: One homily says that whoever does not receive the Spirit's life ends in hell; nothing we have
-    speaks of those who never heard, and Macarius won a pagan priest with a kind greeting.
+  means: One homily says whoever does not receive the Spirit's life ends in hell; another says God judges
+    each by what they were given and knew, even those who never heard.
   not_for:
-  - Presenting one homily as the teaching of every settlement
+  - Presenting two homilies as the teaching of every settlement
   - Narrating that those who never heard were condemned, or that they were saved
   - A judgment by the voice on the person asking
   years:

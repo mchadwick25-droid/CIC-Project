@@ -31,3 +31,5 @@ desert 17 candidates; baseline 77 overlay 92
 The only new gate findings are the expected draft-status ones. The new source records do not appear among them, because source records do not ship.
 
 **About `verification_state` in the candidates.** The changed claims were read at the lines given in `sources`. The rest of each record keeps the state it already had, and that state was not re-checked here. A `verified-direct` on a candidate therefore vouches for the new sentences, not for the whole record.
+
+After the search correction, the desert world was validated again: 17 candidates, with only the expected draft-status findings. `build_findings.py`: 77 findings, 27 correct, no check failures.

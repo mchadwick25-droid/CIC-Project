@@ -64,7 +64,7 @@ f('syr.dw.was-jesus-god', "The sage calls it a sure thing: Jesus our Lord is God
   'context omitted', 'major', N13, '27122-27156', "For the venerated name of Godhead has been applied also to righteous men ... And we call Him God, even as He surnamed Moses by his own Name.", SEE, 'Documented',
   "Scholars differ on what the argument implies for Aphrahat's own belief; the candidate draws no conclusion.", supporting_evidence='Editor, lines 13686-13692.'),
 f('syr.demo.physician', "We would call him what we called him most often: the Physician.",
-  "A frequency claim with no support. In the vendored NPNF selection a text search finds 'physician' or 'healer' 22 times, 'shepherd' 46 and 'firstborn' 49.",
+  "A frequency claim with no support. In the vendored NPNF selection a text search finds 'physician' or 'healer' 22 times, 'shepherd' 46 and 'firstborn' 52.",
   'unsupported assertion', 'minor', 'aphrahat_demonstrations-2-7_hallock1932.txt', '39', "disciples of our wise Physician", SEE, 'Documented', 'The counts include notes and other uses of the words.'),
 f('syr.dw.physician', "we answered with our favorite name for him: the Physician.", "Same unsupported superlative.", 'unsupported assertion', 'minor', 'aphrahat_demonstrations-2-7_hallock1932.txt', '41', "disciples of our illustrious Physician", SEE, 'Documented', ''),
 f('syr.limit.ritual-sequence', "No text of ours tells how they fit together on an actual morning",
