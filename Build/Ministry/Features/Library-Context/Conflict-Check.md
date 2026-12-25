@@ -1,6 +1,6 @@
 # Finding held texts that disagree with a claim: test of 2026-12-25
 
-Step 1 of the project lead's order. Code: `Sandbox/library-context/conflicts.py`. Every test item and answer: `Audit/conflict_test.json`.
+Step 1 of the project lead's order. Code: `conflicts.py` as it stood at `41efe206`; its work now sits in `Sandbox/library-release/check.py`. Every test item and answer: `Audit/conflict_test.json`.
 
 ## Result
 

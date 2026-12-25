@@ -1,0 +1,2428 @@
+{
+ "u001": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u002": {
+  "proof_printed": {
+   "before": false,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "The date of the Angrogna assembly: 12 September 1535, as Perrin has it",
+    "other_side": "Monastier says Perrin is wrong to give 1535, because the Vaudois church was then under persecution; the synod began on 12 September 1532",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "monastier_histoire-eglise-vaudoise-t1-fra_delay1847.txt",
+      "line": 8205,
+      "words": "Perrin indique à tort le 12 septembre 1535, puisqu'en ce moment-"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year of the Angrogne assembly",
+    "other_side": "Montet (1885) dates the synod of Angrogne to 12 September 1532; Monastier (1847) also gives 1532.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+      "line": 9125,
+      "words": "Le 1 2 septem-"
+     },
+     {
+      "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+      "line": 9126,
+      "words": "bre 1 532 le synode d'Angrogne décidait"
+     },
+     {
+      "file": "monastier_histoire-eglise-vaudoise-t1-fra_delay1847.txt",
+      "line": 8637,
+      "words": "C'est au synode d'Angrogne, en 1532, en présence"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u003": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u004": {
+  "proof_printed": {
+   "before": true,
+   "after": false
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether this manuscript is the only extensive Protestant account of the Colloquy",
+    "other_side": "The Weimar editors (1910) describe other Protestant reports, among them Osiander's quite detailed and precise report to the Nuremberg council",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+      "line": 7027,
+      "words": "recht ausführliche, in Zeitangaben u. dgl. genaue Bericht vermuten, daß auch"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether Aurifaber's manuscript is the only extensive Protestant account to survive",
+    "other_side": "The Weimar edition (1910) reports a related old copy of this report at Wolfenbüttel and names other accounts, including Collin's; Kidd (1911) cites Rudolf Collin's Relatio, from the Zurich side. Neither says in so many words how extensive Collin's is.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+      "line": 7004,
+      "words": "Eine alte, mit der Aurifaberſchen verwandte Abſchrift dieſes Berichtes findet ſich"
+     },
+     {
+      "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+      "line": 14378,
+      "words": "presence, as appears from the Relatio Rodolphi Colliiti"
+     }
+    ]
+   },
+   "checked": {
+    "real": "marginal",
+    "known_dispute": true
+   }
+  }
+ },
+ "u006": {
+  "proof_printed": {
+   "before": true,
+   "after": false
+  }
+ },
+ "u007": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u008": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether the redactor of the Passion can be identified as Tertullian",
+    "other_side": "The Ante-Nicene Fathers introduction says the writer of the remaining portion is not known, though some have assigned it to Tertullian",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "anf03_tertullian.xml",
+      "line": 59475,
+      "words": "Who the writer of the remaining portion was, is not"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Identity of the redactor of the Passion",
+    "other_side": "The ANF editorial matter says the writer of the remaining portion is not known, and that opinion is divided over Tertullian. A separate ANF note agrees that Tertullian was the editor.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "anf03_tertullian.xml",
+      "line": 59475,
+      "words": "Who the writer of the remaining portion was, is not"
+     },
+     {
+      "file": "anf03_tertullian.xml",
+      "line": 59476,
+      "words": "known. Some have assigned the work to Tertullian; some have maintained"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u009": {
+  "proof_printed": {
+   "before": true,
+   "after": false
+  }
+ },
+ "u010": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether the Treatise on the Miracles is certainly Thomas of Celano's",
+    "other_side": "Howell (1908) says it cannot be assigned to him with absolute certainty, and that Goetz gives reasons for attributing it to Julian of Spires",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "thomas-celano_lives-of-st-francis_howell1908.txt",
+      "line": 166,
+      "words": "but it cannot be assigned to him with absolute"
+     },
+     {
+      "file": "thomas-celano_lives-of-st-francis_howell1908.txt",
+      "line": 168,
+      "words": "attributing it to Brother Julian of Spires. If it really"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Authenticity of the Treatise on the Miracles",
+    "other_side": "Howell (1908) says it cannot be assigned to Thomas with absolute certainty, and that Goetz gives reasons for attributing it to Julian of Spires.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "thomas-celano_lives-of-st-francis_howell1908.txt",
+      "line": 166,
+      "words": "but it cannot be assigned to him with absolute"
+     },
+     {
+      "file": "thomas-celano_lives-of-st-francis_howell1908.txt",
+      "line": 168,
+      "words": "attributing it to Brother Julian of Spires. If it really"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u011": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u012": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u013": {
+  "proof_printed": {
+   "before": false,
+   "after": true
+  }
+ },
+ "u015": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "When the Account was drawn up: about 1545",
+    "other_side": "The Hutterite chronicle says Riedemann composed it during his imprisonment at Marburg and Wolkersdorf in Hesse, with the year 1540 set beside the passage",
+    "voice": "witness",
+    "quotes": [
+     {
+      "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+      "line": 20402,
+      "words": "in Religion, Lehr und Glaubens in Schrift verfaßt und gestellt in seiner"
+     },
+     {
+      "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+      "line": 20403,
+      "words": "Gefängnis zu Marburg und Wolkersdorf in Hessen."
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "When Riedemann's Account was drawn up",
+    "other_side": "The Hutterite chronicle says he composed it during his imprisonment at Marburg and Wolkersdorf in Hesse, with the year 1540 beside the passage, not about 1545.",
+    "voice": "witness",
+    "quotes": [
+     {
+      "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+      "line": 20401,
+      "words": "Er hat auch die Rechenschaft unserer ganzen"
+     },
+     {
+      "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+      "line": 20402,
+      "words": "in Schrift verfaßt und gestellt in seiner"
+     },
+     {
+      "file": "hutterite-brethren_geschicht-buch-deu_wolkan1923.txt",
+      "line": 20403,
+      "words": "Gefängnis zu Marburg und Wolkersdorf in Hessen."
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u016": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u017": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  }
+ },
+ "u018": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "To whom the dedicatory letter sending the work is addressed",
+    "other_side": "Lindsay's apparatus records a manuscript reading that addresses it to bishop Braulio instead of Sisebut",
+    "voice": "witness",
+    "quotes": [
+     {
+      "file": "isidore-seville_etymologiae-origines-lat_lindsay1911.txt",
+      "line": 908,
+      "words": "Domino meo et dei servo braulioni episcopo isidorus"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "u020": {
+  "proof_printed": {
+   "before": false,
+   "after": true
+  }
+ },
+ "u022": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Peter's baptism year and his fate: baptised 1783, martyred 1791",
+    "other_side": "Dallet (1874) says Pierre Ni Seng-houn-i brought the Gospel to Korea in 1784 and afterwards grieved the Christians by repeated apostasies",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "dallet_histoire-de-l-eglise-de-coree-t2-fra_1874.txt",
+      "line": 15745,
+      "words": "iiUroduit l'Evangile en Corée, en 1784, désola les chrétiens par ses apostasies"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "u024": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "The date of the killings in the Passion of Donatus: about 340 or a little later",
+    "other_side": "Monceaux (1920) places them in the persecution of 317 to 321, the dead falling on 12 March 317",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+      "line": 3085,
+      "words": "C'est donc le 12 mars 317"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Date of the killings in the Passion of Donatus",
+    "other_side": "Monceaux (1920) dates the martyrs to 12 March 317 and the sermon to about 320.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+      "line": 3134,
+      "words": "De Passione Donati est presque contemporain des martyrs du"
+     },
+     {
+      "file": "monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt",
+      "line": 3135,
+      "words": "12 mars 317."
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u026": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  },
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "u027": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  }
+ },
+ "u029": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  }
+ },
+ "u030": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u031": {
+  "proof_printed": {
+   "before": true,
+   "after": false
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether the doctrine that Christ took fallen manhood is that of all orthodox churches",
+    "other_side": "It was attacked as heretical, and Irving was deposed by the Presbytery of Annan in 1833 on a charge of heresy about Christ's humanity",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "story_memoir-of-the-life-of-the-rev-robert-story_1862.txt",
+      "line": 9791,
+      "words": "Presbytery of Annan in March, 1833, on a charge of heresy, regarding"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "That all orthodox churches held with Irving that Christ's human nature was fallen",
+    "other_side": "Irving was charged with heresy for this very doctrine (indictment reported by Oliphant, 1862).",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "oliphant_life-of-edward-irving-v2_1862.txt",
+      "line": 14292,
+      "words": "particularly the doctrine of the faUen state and sinful-"
+     },
+     {
+      "file": "oliphant_life-of-edward-irving-v2_1862.txt",
+      "line": 14291,
+      "words": "and disseminating heresies and heretical doctrines,"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u032": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  }
+ },
+ "u034": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Which patriarch Elias received the letter from India, and so its date",
+    "other_side": "Germann and Assemani describe the bishops' letter from India to patriarch Elias as written in 1504, to the Elias who succeeded Simeon (c. 1502-03), not to one whose rule began in 1405. Malech's own next chapter lists Elias V, 1503-1504.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt",
+      "line": 16329,
+      "words": "Brief, weldien 1504 die Bifchöfe Taballahe, Thomas, Jakobus und"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Which patriarch Elias received the letter from India, and so its date",
+    "other_side": "Germann (1877) and Mackenzie (1901) date the Indian bishops' letter to the patriarch to 1504, a century after Elias IV's rule began in 1405. That this is the same letter is an inference from sender, addressee and name; the body of Malech's letter was not among the lines shown.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt",
+      "line": 16329,
+      "words": "Brief, weldien 1504 die Bifchöfe Taballahe, Thomas, Jakobus und"
+     },
+     {
+      "file": "germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt",
+      "line": 16330,
+      "words": "Denha an den Katholikos Mar Elias aus Indien fehrieben"
+     },
+     {
+      "file": "mackenzie_christianity-in-travancore_1901.txt",
+      "line": 769,
+      "words": "documentary evidence. In 1504 certain Nestorian bishops"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u035": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  }
+ },
+ "u036": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  }
+ },
+ "u037": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "The 1120 date of the treatise on Antichrist and its priority to Waldo",
+    "other_side": "Montet holds the treatise to be of Hussite origin, so of the fifteenth century; Muston notes it cites the Milleloquium, which cannot be earlier than the fourteenth century.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+      "line": 8789,
+      "words": "étendus, est, comme l'avait supposé Dieckhoff ', un ouvrage"
+     },
+     {
+      "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+      "line": 8790,
+      "words": "d'origine hussite *. Lucas de Prague, en effet, à son retour"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether the Waldensian treatise on Antichrist is older than Waldo",
+    "other_side": "Montet (1885) treats it within the Hussite period, setting it beside Czech text and linking it to a Hussite work of 1490.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+      "line": 8875,
+      "words": "DE LA. PÉRIODE UUBSITE. 175"
+     },
+     {
+      "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+      "line": 8878,
+      "words": "Rédemption » qui rappelle en maints passages l'écrit vaudois"
+     },
+     {
+      "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+      "line": 8881,
+      "words": "l'ouvrage hussite de 1490 «des causes de la séparation, »"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u038": {
+  "proof_printed": {
+   "before": true,
+   "after": false
+  }
+ },
+ "u039": {
+  "proof_printed": {
+   "before": true,
+   "after": false
+  }
+ },
+ "u040": {
+  "proof_printed": {
+   "before": true,
+   "after": false
+  }
+ },
+ "u041": {
+  "proof_printed": {
+   "before": false,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year the English version was first published",
+    "other_side": "The first English printing is held and dated 1762, not 1772; the heading of the 1898 file also gives 1762. The 1772 figure is what the 1898 introductory notice prints.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "mogila_orthodox-confession_overbeck1898.txt",
+      "line": 2,
+      "words": "English version first published 1762, edited by J. J. Overbeck"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year the English version was first published (1772 in the claim)",
+    "other_side": "The first printing's own imprint reads 1762.",
+    "voice": "witness",
+    "quotes": [
+     {
+      "file": "mogila_orthodox-confession_anon1762.txt",
+      "line": 47,
+      "words": "PRINTED A. D. Moc LxII."
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u042": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  },
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "u043": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u044": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u045": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u046": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year of Boniface's death",
+    "other_side": "Willibald's Life gives 755, and Robinson (1916) thinks the evidence weighs against Tangl's case for 754.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "willibald_life-of-saint-boniface_robinson1916.txt",
+      "line": 3118,
+      "words": "against Tangl's contention (see below) that Boniface died in 754, not"
+     },
+     {
+      "file": "willibald_life-of-saint-boniface_robinson1916.txt",
+      "line": 3119,
+      "words": "755 as stated by Willibald. In the latter year Lul's presence at the"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year of Boniface's death (754 in the claim)",
+    "other_side": "Robinson (1916) reports that Willibald gives 755, and argues that evidence weighs against Tangl's case for 754.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "willibald_life-of-saint-boniface_robinson1916.txt",
+      "line": 3118,
+      "words": "against Tangl's contention (see below) that Boniface died in 754, not"
+     },
+     {
+      "file": "willibald_life-of-saint-boniface_robinson1916.txt",
+      "line": 3119,
+      "words": "755 as stated by Willibald. In the latter year Lul's presence at the"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u047": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  },
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Which provinces shared in the joint letter to the pope",
+    "other_side": "Hefele (English 1896) says the joint memorial came from three provinces only, Numidia, Byzacena and Mauritania; Proconsular Africa is not among them.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "hefele_history-of-the-councils-v5-626-787_clark1896.txt",
+      "line": 4766,
+      "words": "The first of these is a united memorial from the"
+     },
+     {
+      "file": "hefele_history-of-the-councils-v5-626-787_clark1896.txt",
+      "line": 4767,
+      "words": "three ecclesiastical provinces of Numidia, Byzacene, and"
+     }
+    ]
+   },
+   "checked": {
+    "real": "marginal",
+    "known_dispute": false
+   }
+  }
+ },
+ "u048": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  }
+ },
+ "u049": {
+  "proof_printed": {
+   "before": false,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Years in which Jerome made the Chronicle at Constantinople",
+    "other_side": "The NPNF introduction to Cyril of Jerusalem says Jerome's continuation was written at Constantinople in 380-381.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+      "line": 809,
+      "words": "Jerome’s continuation of the Chronicle of Eusebius was written at"
+     },
+     {
+      "file": "npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+      "line": 810,
+      "words": "Constantinople in 380–381, the very time when the many injurious"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "u051": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u052": {
+  "proof_printed": {
+   "before": false,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether the history is an eyewitness's own work",
+    "other_side": "Langlois holds that the two surviving recensions are not Agathangelos's original work, show many interpolations and were preceded by a lost older text.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+      "line": 13722,
+      "words": "ces deux rédactions ne sont pas l’œuvre originale"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether Agathangelos wrote as an eyewitness",
+    "other_side": "The Langlois collection's introduction (1867) rejects the eyewitness statement as impossible to accept from Agathangelos.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+      "line": 13742,
+      "words": "Enfin, il est impossible d’adinettre qu'Agathanye"
+     },
+     {
+      "file": "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+      "line": 13743,
+      "words": "ait pu dire qu’il fut témoin oculaire des événe-"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u053": {
+  "proof_printed": {
+   "before": false,
+   "after": true
+  },
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Authorship of On the Orthodox Faith, against the Arians",
+    "other_side": "Denzinger-Bannwart (1911) calls it genuine but records that others ascribe it to Gregory of Baetica (Elvira).",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "denzinger_enchiridion-symbolorum-lat_bannwart1911.txt",
+      "line": 2166,
+      "words": "liber est genuinus* (al. adscribunt Gregorio Baetico,"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u054": {
+  "proof_printed": {
+   "before": false,
+   "after": true
+  }
+ },
+ "u056": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u057": {
+  "proof_printed": {
+   "before": false,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether 'from the wood' ever belonged to the psalm",
+    "other_side": "An NPNF note, quoting the Speaker's Commentary, calls the words an ancient gloss without authority from manuscripts or versions, which Justin received as genuine.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "npnf212_leo-great-gregory-great.xml",
+      "line": 18317,
+      "words": "Lord reigned on the tree Ps. xcvi. 10 . “An ancient gloss,"
+     },
+     {
+      "file": "npnf212_leo-great-gregory-great.xml",
+      "line": 18318,
+      "words": "but without authority from existing mss. or"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether the psalm ever read 'from the wood' and the words were cut out by Jews",
+    "other_side": "Otto's note says the words were not removed by Jews but added by a Christian. The ANF page attaches a bracketed '[A statement not proved.]' to that note, and also prints Maranus on the copyists.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+      "line": 21699,
+      "words": "These words were not taken away by the Jews, but added"
+     },
+     {
+      "file": "anf01_apostolic-fathers-justin-irenaeus.xml",
+      "line": 21700,
+      "words": "by some Christian.— Otto"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u058": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  }
+ },
+ "u059": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u060": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether Lisle was a British officer's slave when brought to Jamaica",
+    "other_side": "The account in Rippon's Baptist Annual Register says his master, Henry Sharp, freed him some years before being killed as an officer in the war.",
+    "voice": "witness",
+    "quotes": [
+     {
+      "file": "rippon_baptist-annual-register-1790-1793_1793.txt",
+      "line": 26801,
+      "words": "work of the miniftry, fome years before his death gave him"
+     },
+     {
+      "file": "rippon_baptist-annual-register-1790-1793_1793.txt",
+      "line": 26802,
+      "words": "his freedom, only he continued in the family till his m after’s"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Lisle's status when he came to Jamaica: slave of a British officer",
+    "other_side": "The accounts in Rippon's Register say his master Henry Sharp had already freed him, and that he went to Jamaica as an indentured servant for money owed to Col. Kirkland.",
+    "voice": "witness",
+    "quotes": [
+     {
+      "file": "rippon_baptist-annual-register-1790-1793_1793.txt",
+      "line": 26812,
+      "words": "maica, as an indented fervant, for money I owed him"
+     },
+     {
+      "file": "rippon_baptist-annual-register-1790-1793_1793.txt",
+      "line": 26801,
+      "words": "work of the miniftry, fome years before his death gave him"
+     },
+     {
+      "file": "rippon_baptist-annual-register-1790-1793_1793.txt",
+      "line": 26802,
+      "words": "his freedom"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u061": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  }
+ },
+ "u062": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u063": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether On Lying was written for Consentius at all, and its occasion",
+    "other_side": "The Benedictine editors, in NPNF, date it about 395, before Augustine was bishop, and say the manuscripts do not address it to Consentius; the Consentius work is the later Against Lying",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+      "line": 36998,
+      "words": "Some editions represent it as addressed to Consentius, but"
+     },
+     {
+      "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+      "line": 36996,
+      "words": "place in the Retractations to have been written about a.d. 395"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether On Lying was written for or addressed to Consentius",
+    "other_side": "The NPNF editor says some editions address it to Consentius but the manuscripts do not, and thinks the manuscripts probably right.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+      "line": 36998,
+      "words": "Bishop. Some editions represent it as addressed to Consentius, but"
+     },
+     {
+      "file": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+      "line": 36999,
+      "words": "not the mss. The latter are probably"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u065": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u066": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  }
+ },
+ "u068": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u069": {
+  "proof_printed": {
+   "before": false,
+   "after": true
+  }
+ },
+ "u070": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year of Aelred's death",
+    "other_side": "Powicke gives 1167",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "walter-daniel_ailred-of-rievaulx-and-his-biographer-walter-daniel-lat-eng_powicke1922.txt",
+      "line": 2696,
+      "words": "that of Ailred 's own death in 1167"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "u071": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u073": {
+  "proof_printed": {
+   "before": false,
+   "after": true
+  },
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether Pontius knew the proconsular acts",
+    "other_side": "Delehaye (1921) judges it more probable that Pontius did know them, and that his departures from them are mainly omissions.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+      "line": 4251,
+      "words": "Il nous"
+     },
+     {
+      "file": "delehaye_passions-martyrs-genres-litteraires-fra_1921.txt",
+      "line": 4252,
+      "words": "semble plus probable qu'il les a connus."
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u074": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  },
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "u075": {
+  "proof_printed": {
+   "before": true,
+   "after": false
+  }
+ },
+ "u076": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year of Rolle's birth",
+    "other_side": "The introduction in Comper's edition says probably about 1290",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "rolle_fire-of-love-and-mending-of-life_comper1914.txt",
+      "line": 156,
+      "words": "Richard Rolle was probably born about 1290 and died"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year of Rolle's birth",
+    "other_side": "Underhill (1923) gives about 1290.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "hilton_scale-of-perfection_underhill1923.txt",
+      "line": 64,
+      "words": "life-time of Richard Rolle of Hampole (c. 1290-"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u077": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u078": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u079": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  }
+ },
+ "u080": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  }
+ },
+ "u081": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether something was removed from Elishe's history, by whom and on what subject",
+    "other_side": "Neumann says it is hard to decide what is wanting, and that any destroyed chapter was lost through copyists and concerned the Church and its doctrines",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "eghishe_history-of-vartan-and-the-armenian-war_neumann1830.txt",
+      "line": 653,
+      "words": "If a chapter has been really destroyed by the copyists of the Doctor’s"
+     },
+     {
+      "file": "eghishe_history-of-vartan-and-the-armenian-war_neumann1830.txt",
+      "line": 654,
+      "words": "manuscript, we may be confident that it had some reference to the"
+     }
+    ]
+   },
+   "checked": {
+    "real": "marginal",
+    "known_dispute": false
+   }
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "u083": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year the Act was passed",
+    "other_side": "Llewelyn (1768) corrects 1562 to 1563.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "llewelyn_historical-account-of-the-welsh-versions-of-the-bible-with-dedications_hett1768.txt",
+      "line": 309,
+      "words": "In the year 1562 rather 1563, it was"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year the Welsh Bible Act was passed",
+    "other_side": "Llewelyn (1768) corrects 1562 to 1563.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "llewelyn_historical-account-of-the-welsh-versions-of-the-bible-with-dedications_hett1768.txt",
+      "line": 379,
+      "words": "In the year 1562 rather 1563, it was"
+     }
+    ]
+   },
+   "checked": null
+  }
+ },
+ "u084": {
+  "proof_printed": {
+   "before": true,
+   "after": false
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year of the Dialogue",
+    "other_side": "Thorold's title page says it was completed in 1370",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "catherine-of-siena_dialogue_thorold1896.txt",
+      "line": 1,
+      "words": "completed in the year of our Lord 1370"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year the Dialogue was completed",
+    "other_side": "The title page of Thorold's translation (1896) says it was completed in 1370. This may be a misprint in that edition.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "catherine-of-siena_dialogue_thorold1896.txt",
+      "line": 21,
+      "words": "HER SECRETARIES, AND COMPLETED IN THE"
+     },
+     {
+      "file": "catherine-of-siena_dialogue_thorold1896.txt",
+      "line": 23,
+      "words": "YEAR OF OUR LORD 1370"
+     }
+    ]
+   },
+   "checked": {
+    "real": "marginal",
+    "known_dispute": true
+   }
+  }
+ },
+ "u085": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u086": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  }
+ },
+ "u087": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether all that Pfeiffer prints is Eckhart's",
+    "other_side": "Evans says a few of Pfeiffer's attributions seem wrong and omits six doubtful sermons",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "eckhart_meister-eckhart-vol1_evans1924.txt",
+      "line": 564,
+      "words": "attributions would seem to have been wrongly made and in"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether all that Pfeiffer prints as Eckhart's is genuine and securely identified",
+    "other_side": "Evans (1924) says the test of authorship has not been conclusively applied and that some of Pfeiffer's attributions seem wrong.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "eckhart_meister-eckhart-vol1_evans1924.txt",
+      "line": 563,
+      "words": "and this test has \\ et to be, conclusively ajiplied. A few of Pfeiffer’s"
+     },
+     {
+      "file": "eckhart_meister-eckhart-vol1_evans1924.txt",
+      "line": 564,
+      "words": "attributions would seem to have been wrongly made and in"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u088": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year of the treaty of protection between Irakly and Catherine",
+    "other_side": "An earlier Christian East article, and Dowling, give 1783",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "christian-east_v3-no2-july-1922.txt",
+      "line": 1535,
+      "words": "neighbour and co-religionist, Russia. By a treaty, signed in 1783"
+     },
+     {
+      "file": "dowling_sketches-of-georgian-church-history_spck1912.txt",
+      "line": 8051,
+      "words": "his reign, a.d. 1783, Georgia came under the pro-"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year of the treaty placing Georgia under Russian protection",
+    "other_side": "The Christian East (1922), Dowling (1912) and Ioselian in Malan's English (1866) all give 1783.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "christian-east_v3-no2-july-1922.txt",
+      "line": 1535,
+      "words": "By a treaty, signed in 1783"
+     },
+     {
+      "file": "dowling_sketches-of-georgian-church-history_spck1912.txt",
+      "line": 8051,
+      "words": "his reign, a.d. 1783, Georgia came under the pro-"
+     },
+     {
+      "file": "ioselian_short-history-of-the-georgian-church-eng_malan1866.txt",
+      "line": 14803,
+      "words": "sia, in 1783, during the reign of the Georgian king,"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u089": {
+  "proof_printed": {
+   "before": true,
+   "after": false
+  }
+ },
+ "u090": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  },
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "u092": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u093": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether it is certain that the Armenian mass rites existed at the beginning of the fourth century",
+    "other_side": "Issaverdens (1876) allows that they may date only from the time of St. Nerses the Great, later in the fourth century. He also mentions a dating to the end of the fourth or start of the fifth century, which he goes on to answer.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "issaverdens_armenian-ritual-parts1-4_1876.txt",
+      "line": 151,
+      "words": "Armenia, or, at least, in the time of S l . Nerses the"
+     },
+     {
+      "file": "issaverdens_armenian-ritual-parts1-4_1876.txt",
+      "line": 143,
+      "words": "was written towards the e nd of the fo urth, or the x"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "u096": {
+  "proof_printed": {
+   "before": true,
+   "after": false
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether Gregory's mention of Britain refers to the converted English",
+    "other_side": "A note in the 1847 Bliss edition, signed Ed., says Gregory knew of the British Church and may have referred to it.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "gregory-great_moralia-in-job-books-xxiii-xxix_bliss1847.txt",
+      "line": 11172,
+      "words": "not converted till St. Gregory had the BritisA Chnroh, and may hare"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "u097": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  },
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "u099": {
+  "proof_printed": {
+   "before": false,
+   "after": true
+  }
+ },
+ "u100": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  }
+ },
+ "u101": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  }
+ },
+ "u102": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  },
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year the Second Helvetic Confession was composed",
+    "other_side": "Niemeyer (1840) reports other accounts: that it was written in 1564, the plague year, or in 1565 for Frederick III, and does not decide between the years.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+      "line": 3144,
+      "words": "eam anno 1564., quo gravis et urbem et agros,"
+     },
+     {
+      "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+      "line": 3145,
+      "words": "ussit pestilentia, scriptam esse tradidit."
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u103": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  },
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Date of the Rule of the Master and which rule depends on which",
+    "other_side": "The note heading the held Regula Magistri text (undated library note) dates it c. 500-530 and makes it the older rule that Benedict's Rule reworks.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "regula-magistri-cresconius-pl88-lat_migne1862.txt",
+      "line": 18,
+      "words": "Content note: The Rule of the Master is the older rule that Benedict's Rule reworks"
+     },
+     {
+      "file": "regula-magistri-cresconius-pl88-lat_migne1862.txt",
+      "line": 3,
+      "words": "Creator: The Master (anonymous author of the Regula Magistri, c. 500-530)"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u105": {
+  "proof_printed": {
+   "before": false,
+   "after": false
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "The year of Gregory of Tours' death",
+    "other_side": "Rees (1853) reports Alban Butler's 595 or 596 and Cressy's 593. The MGH edition (1885) has a line giving 595 as a year of death.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "rees_lives-of-the-cambro-british-saints-lat-eng_1853.txt",
+      "line": 30339,
+      "words": "Gregory of Tours was born in 539, consecrated in 573. and died in 595 or 596."
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Year of Gregory of Tours' death",
+    "other_side": "A note in Rees (1853) gives 595 or 596; an ANF editor's note gives about 595.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "rees_lives-of-the-cambro-british-saints-lat-eng_1853.txt",
+      "line": 30339,
+      "words": "Gregory of Tours was born in 539, consecrated in 573. and died in 595 or 596."
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "u106": {
+  "proof_printed": {
+   "before": false,
+   "after": true
+  },
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "u107": {
+  "proof_printed": {
+   "before": true,
+   "after": true
+  },
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether the Commentary on John ran to thirty-nine books",
+    "other_side": "The NPNF note on Eusebius reports that Jerome's catalogue and Rufinus give thirty-two books, and argues from the surviving thirty-second book against a longer work.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+      "line": 35994,
+      "words": "thirty-two books and some notes (cf. his prologue to his translation of"
+     },
+     {
+      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+      "line": 35996,
+      "words": "Rufinus likewise ( Apol. II. 22) speaks of thirty-two books only."
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Total number of books of the Commentary on John",
+    "other_side": "An NPNF editor's note on Eusebius reports Jerome's figure of thirty-two books and concludes that the commentary went no further than the thirteenth chapter.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+      "line": 35993,
+      "words": "reports that the commentary consisted of"
+     },
+     {
+      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+      "line": 35994,
+      "words": "thirty-two books and some notes"
+     },
+     {
+      "file": "npnf201_eusebius-church-history-life-of-constantine.xml",
+      "line": 36003,
+      "words": "commentary extended no further than the thirteenth chapter."
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "s001": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s002": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s003": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s004": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s005": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s006": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s007": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s008": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s009": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s010": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s011": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s012": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s013": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s014": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s015": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s016": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s017": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s018": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s019": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s020": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s021": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s022": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s023": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "s024": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "w043": {
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether the Schleitheim articles were ever printed",
+    "other_side": "The Martyrs Mirror says writings connected with Michael Sattler are extant in print, among them one on brotherly union (the title of the Schleitheim articles) and one on divorce.",
+    "voice": "witness",
+    "quotes": [
+     {
+      "file": "van-braght_martyrs-mirror_sohm-elkhart1886.txt",
+      "line": 58458,
+      "words": "are also other writings extant in print, treating of"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "w027": {
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Who gathered the texts of the Philokalia: the claim gives this to John Mavrogordatos, following the preface's praise of him.",
+    "other_side": "The life of Nikodemos says Macarius of Corinth brought him the Philokalia to examine, and the volume's description names Macarius and Nikodemos as compilers. Mavrogordatos then appears as the patron who paid for printing.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt",
+      "line": 1117,
+      "words": "παρέδωκεν αύτώ τήν Φιλοκαλίαν εις θεωρίαν"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "w011": {
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether the surviving Latin book on Easter is Anatolius's own book at all.",
+    "other_side": "Harnack (1904) reports that it has been shown spurious, with Ideler and Krusch agreeing; Zahn has reservations but does not claim it is genuine in every respect; the present text is interpolated. He calls its author Pseudo-Anatolius.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+      "line": 4825,
+      "words": "als unecht erwiesen worden, und"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether the surviving Latin Easter book is really Anatolius's work",
+    "other_side": "Harnack reports that Krusch holds the work spurious, with only weak support for its genuineness, and that two English scholars also judged it spurious (Anscombe placing its origin in Rome about 458)",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+      "line": 3447,
+      "words": "dien z. MAlichen Chronologie S. 317) hält das Werk für unecht; un-"
+     }
+    ]
+   },
+   "checked": {
+    "real": "no",
+    "known_dispute": false
+   }
+  }
+ },
+ "w079": {
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "How many canons Nicaea issued: the claim states twenty-two as fact.",
+    "other_side": "The editor of The Seven Ecumenical Councils reports that Gelasius of Cyzicus says expressly the Council decreed twenty canons, and gives their text; twenty-two is Rufinus's own count.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "npnf214_seven-ecumenical-councils.xml",
+      "line": 5628,
+      "words": "the Council decreed twenty canons; and, what is more important, he"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "The number of canons the Council of Nicaea issued (twenty-two against twenty)",
+    "other_side": "The discussion in the Seven Ecumenical Councils volume, citing Gelasius of Cyzicus, and Griffith say the authentic Nicene canons are twenty",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "npnf214_seven-ecumenical-councils.xml",
+      "line": 5628,
+      "words": "the Council decreed twenty canons; and, what is more important, he"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "w016": {
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "The year of the synod of Dadisho under Bahram.",
+    "other_side": "Wigram (1910) dates the meeting at Markabta to spring 424; Parisot-Nau-Kmosko likewise give the fourth year of Bahram (424). The Mansi note argues against 424.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "wigram_introduction-to-the-history-of-the-assyrian-church-100-640_1910.txt",
+      "line": 6140,
+      "words": "424 at the little town of “Markabta of the Arabs,”"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "The year of the synod under Bahram and Dadisho",
+    "other_side": "The Patrologia Syriaca editors place Dadisho's synod at Markabta in the fourth year of King Bahram, 423/4 (with a query), not after 430",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "patrologia-syriaca_pars1-t2-aphrahat-dem23-bardesanes-liber-legum-regionum-syr-lat_parisot-nau-kmosko1907.txt",
+      "line": 58878,
+      "words": "lici (quae synodus episcoporum in Markabta-d-Tayyaye habita est quarto Bahram regis"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "w009": {
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Where the stele was found, and in which year",
+    "other_side": "Saeki, as reported in Budge (1928), places the find between Hsi-an-fu and Chou-chih, not in a suburb of Chang'an. Havret holds that the date 1623 given by Em. Diaz is not absolutely improbable.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "yahballaha-sauma_monks-of-kublai-khan_budge1928.txt",
+      "line": 5246,
+      "words": "decides that it was found at some place between"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": false
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Where the stele was found (a suburb of Chang'an)",
+    "other_side": "Budge (1928) reports that Saeki places the find somewhere between Hsi-an-fu and Chou-chih, and that Moule thinks the stele first stood at Chou-chih",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "yahballaha-sauma_monks-of-kublai-khan_budge1928.txt",
+      "line": 5246,
+      "words": "decides that it was found at some place between"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": false
+   }
+  }
+ },
+ "w006": {
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Intended audience of Our Daily Work",
+    "other_side": "Horstman (1895) takes it to be, apparently, a rule for anchorets, that is, for people in the religious life.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "rolle_yorkshire-writers-enm_horstman1895.txt",
+      "line": 2783,
+      "words": "Our daily work (a rule, it seems, for anchorets), both extant in Ms. Arund."
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "w069": {
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "That the 1559 French Confession was Calvin's draft.",
+    "other_side": "Niemeyer (1840) says the view that Calvin wrote it lacks all historical support and should be rejected, pointing to Chandieu. Schaff's edition says Calvin and his pupil Chandieu prepared it.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+      "line": 2469,
+      "words": "omnibus historicis argumeritis destituta, tum propterea, ut"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Whether the draft of the 1559 French Confession was Calvin's alone",
+    "other_side": "The headnote in Schaff's edition says it was prepared by Calvin and his pupil De Chandieu, then revised and approved by the synod",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "schaff_gallican-confession-fra-eng_1877.txt",
+      "line": 14,
+      "words": "[This Confession was prepared by Calvin and his pnpil, De Cuandiett, revised and approved by a"
+     }
+    ]
+   },
+   "checked": {
+    "real": "marginal",
+    "known_dispute": true
+   }
+  }
+ },
+ "w100": {
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Keach's authorship of the Baptist Catechism",
+    "other_side": "McGlothlin (1911) says it was issued under the authority of the English Baptist Assembly about 1694 and was sometimes erroneously called Keach's Catechism.",
+    "voice": "scholar",
+    "quotes": [
+     {
+      "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+      "line": 19524,
+      "words": "appeared, sometimes erroneously called Keach's Cate-"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "w066": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "w039": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "w044": {
+  "before": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Who wrote the Rule of the Master.",
+    "other_side": "The critical note printed before the rule in Patrologia Latina 88 says the author is uncertain, and the edition heads it 'auctor incertus', called the Master.",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "regula-magistri-cresconius-pl88-lat_migne1862.txt",
+      "line": 78515,
+      "words": "spiritualeni Orationis Dominicse explicalionem monachis aJaptatam. Auctor tamen incertus est, nec aliuiide"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  },
+  "after": {
+   "verdict": "conflict",
+   "finding": {
+    "point": "Who wrote the Rule of the Master",
+    "other_side": "The heading in the Migne PL 88 edition of the rule gives its author as uncertain, known only as 'the Master'",
+    "voice": "editor",
+    "quotes": [
+     {
+      "file": "regula-magistri-cresconius-pl88-lat_migne1862.txt",
+      "line": 78493,
+      "words": "AUCTOR IIVCERTUS"
+     }
+    ]
+   },
+   "checked": {
+    "real": "yes",
+    "known_dispute": true
+   }
+  }
+ },
+ "w035": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ },
+ "w030": {
+  "before": {
+   "verdict": "none_found"
+  },
+  "after": {
+   "verdict": "none_found"
+  }
+ }
+}

@@ -13,8 +13,9 @@ Context and navigation for the texts the Library already holds, so that story wr
 | `Audit/` | Independent checks of finished records, with every error found. |
 | `Conflict-Check.md` | The test of the search for held texts that disagree with a claim. |
 | `Conflict-Diagnosis.md` | Why that search missed 20 serious cases, and which layer to mend. |
+| `Phase-1/` | The connected release: how it was judged, the sealed cases and the results. |
 | `Manifest.json` | What has been done and how far each work was checked. |
-| `Sandbox/library-context/`, `Sandbox/library-search/`, `Sandbox/library-navigation/` | The code. |
+| `Sandbox/library-release/`, `Sandbox/library-context/`, `Sandbox/library-search/`, `Sandbox/library-navigation/` | The code. |
 
 `python Sandbox/library-context/sheets.py show <record>` prints the readable sheet. Sheets are generated and never edited.
 
