@@ -1,0 +1,23 @@
+{
+ "shared v A": {
+  "pairs": 374,
+  "relevant_same": 358,
+  "relevant_kappa": 0.868,
+  "direct_same": 365,
+  "direct_kappa": 0.823
+ },
+ "shared v B": {
+  "pairs": 374,
+  "relevant_same": 346,
+  "relevant_kappa": 0.754,
+  "direct_same": 369,
+  "direct_kappa": 0.887
+ },
+ "A v B": {
+  "pairs": 374,
+  "relevant_same": 352,
+  "relevant_kappa": 0.811,
+  "direct_same": 364,
+  "direct_kappa": 0.794
+ }
+}

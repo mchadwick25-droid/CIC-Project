@@ -1,0 +1,5694 @@
+{
+ "lpc-pf-01": {
+  "text": "Did you tithe? How did you decide what to give?",
+  "sub": "C10.S2",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.witness.baptism-as-new-birth",
+     "lpc.term.catechesis",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "cells": [
+     "F4-T"
+    ],
+    "capped": [],
+    "chars": 10985
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.witness.baptism-as-new-birth",
+     "lpc.term.catechesis",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum"
+    ],
+    "filled": [
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies"
+    ],
+    "cells": [
+     "C10.S2",
+     "F4-T"
+    ],
+    "capped": [],
+    "chars": 14741
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.not-to-purchase-impunity",
+     "lpc.witness.baptism-as-new-birth",
+     "lpc.term.catechesis",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "cells": [
+     "C10.S2",
+     "F4-T"
+    ],
+    "capped": [],
+    "chars": 14480
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.not-to-purchase-impunity",
+     "lpc.story.the-plague-and-the-enemies"
+    ],
+    "filled": [
+     "lpc.story.the-plague-and-the-enemies"
+    ],
+    "cells": [
+     "C10.S2",
+     "F4-T"
+    ],
+    "capped": [],
+    "chars": 5728
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum",
+     "lpc.witness.baptism-as-new-birth",
+     "lpc.term.catechesis",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "cells": [
+     "C10.S2",
+     "F4-T"
+    ],
+    "capped": [],
+    "chars": 12873
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum",
+     "lpc.witness.baptism-as-new-birth",
+     "lpc.term.catechesis",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "cells": [
+     "C10.S2",
+     "F4-T"
+    ],
+    "capped": [],
+    "chars": 12873
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.not-to-purchase-impunity",
+     "lpc.witness.baptism-as-new-birth",
+     "lpc.term.catechesis",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "cells": [
+     "C10.S2",
+     "F4-T"
+    ],
+    "capped": [],
+    "chars": 14480
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.not-to-purchase-impunity",
+     "lpc.witness.baptism-as-new-birth",
+     "lpc.term.catechesis",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "cells": [
+     "C10.S2",
+     "F4-T"
+    ],
+    "capped": [],
+    "chars": 14480
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.witness.baptism-as-new-birth",
+     "lpc.term.catechesis",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "cells": [
+     "C10.S2",
+     "F4-T"
+    ],
+    "capped": [],
+    "chars": 13436
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.not-to-purchase-impunity",
+     "lpc.witness.baptism-as-new-birth",
+     "lpc.term.catechesis",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.gravity.conciliar-authority-theory",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "cells": [
+     "C10.S2",
+     "F4-T"
+    ],
+    "capped": [],
+    "chars": 14480
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-02": {
+  "text": "Could you lend money at interest?",
+  "sub": "C10.S5",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum"
+    ],
+    "filled": [
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "F5-T"
+    ],
+    "capped": [],
+    "chars": 5769
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum"
+    ],
+    "filled": [
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "F5-T"
+    ],
+    "capped": [],
+    "chars": 5769
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum"
+    ],
+    "filled": [
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "C10.S5",
+     "F5-T"
+    ],
+    "capped": [],
+    "chars": 5769
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "C10.S5",
+     "F5-T"
+    ],
+    "capped": [],
+    "chars": 4155
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum"
+    ],
+    "filled": [
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "C10.S5",
+     "F5-T"
+    ],
+    "capped": [],
+    "chars": 5769
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum"
+    ],
+    "filled": [
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "C10.S5",
+     "F5-T"
+    ],
+    "capped": [],
+    "chars": 5769
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum"
+    ],
+    "filled": [
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "C10.S5",
+     "F5-T"
+    ],
+    "capped": [],
+    "chars": 5769
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum"
+    ],
+    "filled": [
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "F5-T"
+    ],
+    "capped": [],
+    "chars": 5769
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum"
+    ],
+    "filled": [
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "F5-T"
+    ],
+    "capped": [],
+    "chars": 5769
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum"
+    ],
+    "filled": [
+     "lpc.term.libellatici-sacrificati",
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "C10.S5",
+     "F5-T"
+    ],
+    "capped": [],
+    "chars": 5769
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-03": {
+  "text": "What did your people say about Jews? Did you blame them for Jesus's death?",
+  "sub": "C11.S1",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.force.confessors-claim-to-grant-peace"
+    ],
+    "cells": [
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.contested.cyprian-death-genre"
+    ],
+    "chars": 12634
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.force.confessors-claim-to-grant-peace"
+    ],
+    "cells": [
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.contested.cyprian-death-genre"
+    ],
+    "chars": 12634
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.force.confessors-claim-to-grant-peace"
+    ],
+    "cells": [
+     "C11.S1",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.contested.cyprian-death-genre"
+    ],
+    "chars": 12634
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "filled": [],
+    "cells": [
+     "C11.S1",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 2488
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.force.confessors-claim-to-grant-peace"
+    ],
+    "cells": [
+     "C11.S1",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.contested.cyprian-death-genre"
+    ],
+    "chars": 12634
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.force.confessors-claim-to-grant-peace"
+    ],
+    "cells": [
+     "C11.S1",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.contested.cyprian-death-genre"
+    ],
+    "chars": 12634
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.force.confessors-claim-to-grant-peace"
+    ],
+    "cells": [
+     "C11.S1",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.contested.cyprian-death-genre"
+    ],
+    "chars": 12634
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.force.confessors-claim-to-grant-peace"
+    ],
+    "cells": [
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.contested.cyprian-death-genre"
+    ],
+    "chars": 12634
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.force.confessors-claim-to-grant-peace"
+    ],
+    "cells": [
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.contested.cyprian-death-genre"
+    ],
+    "chars": 12634
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.force.confessors-claim-to-grant-peace"
+    ],
+    "cells": [
+     "C11.S1",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.contested.cyprian-death-genre"
+    ],
+    "chars": 12634
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-04": {
+  "text": "Isn't Christianity too narrow — one way, out of all the world's ways?",
+  "sub": "C11.S5",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.that-man-therefore-obtains-heaven",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 10231
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.that-man-therefore-obtains-heaven",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 10231
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.quote.that-man-therefore-obtains-heaven",
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "C11.S5",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 10231
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.quote.that-man-therefore-obtains-heaven"
+    ],
+    "filled": [],
+    "cells": [
+     "C11.S5",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 1260
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.quote.that-man-therefore-obtains-heaven",
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "C11.S5",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 10231
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.quote.that-man-therefore-obtains-heaven",
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "C11.S5",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 10231
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.quote.that-man-therefore-obtains-heaven",
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "C11.S5",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 10231
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.that-man-therefore-obtains-heaven",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 10231
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.that-man-therefore-obtains-heaven",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 10231
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.quote.that-man-therefore-obtains-heaven",
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "C11.S5",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 10231
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-05": {
+  "text": "Did you pray to saints or keep relics? Isn't that idolatry?",
+  "sub": "C13.S5",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.quote.before-even-a-deacon",
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "filled": [
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "cells": [
+     "F4-I",
+     "F3-E",
+     "F4-P"
+    ],
+    "capped": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "chars": 13898
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.quote.before-even-a-deacon",
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "filled": [
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "cells": [
+     "F4-I",
+     "F3-E",
+     "F4-P"
+    ],
+    "capped": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "chars": 13898
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.before-even-a-deacon",
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "filled": [
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "cells": [
+     "C13.S5",
+     "F4-I",
+     "F3-E",
+     "F4-P"
+    ],
+    "capped": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "chars": 13898
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor"
+    ],
+    "filled": [],
+    "cells": [
+     "C13.S5",
+     "F4-I",
+     "F3-E",
+     "F4-P"
+    ],
+    "capped": [],
+    "chars": 1399
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.before-even-a-deacon",
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "filled": [
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "cells": [
+     "C13.S5",
+     "F4-I",
+     "F3-E",
+     "F4-P"
+    ],
+    "capped": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "chars": 13898
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.before-even-a-deacon",
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "filled": [
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "cells": [
+     "C13.S5",
+     "F4-I",
+     "F3-E",
+     "F4-P"
+    ],
+    "capped": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "chars": 13898
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.before-even-a-deacon",
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "filled": [
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "cells": [
+     "C13.S5",
+     "F4-I",
+     "F3-E",
+     "F4-P"
+    ],
+    "capped": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "chars": 13898
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.quote.before-even-a-deacon",
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "filled": [
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "cells": [
+     "F4-I",
+     "F3-E",
+     "F4-P"
+    ],
+    "capped": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "chars": 13898
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.quote.before-even-a-deacon",
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "filled": [
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "cells": [
+     "F4-I",
+     "F3-E",
+     "F4-P"
+    ],
+    "capped": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "chars": 13898
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.before-even-a-deacon",
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "filled": [
+     "lpc.contested.grace-pelagius-characterization",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.love-and-do-what-thou-wilt",
+     "lpc.quote.apart-in-heart-united-in-body"
+    ],
+    "cells": [
+     "C13.S5",
+     "F4-I",
+     "F3-E",
+     "F4-P"
+    ],
+    "capped": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "chars": 13898
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-06": {
+  "text": "Sometimes I feel my dad is still in the room. Did your people feel the dead were close?",
+  "sub": "C13.S7",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.if-the-souls-of-the-dead-took-part",
+     "lpc.quote.very-many-make-moan-over-the-eternal-punishment"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "F1-P",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.force.donatist-schism"
+    ],
+    "chars": 13401
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.if-the-souls-of-the-dead-took-part",
+     "lpc.quote.very-many-make-moan-over-the-eternal-punishment"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "F1-P",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.force.donatist-schism"
+    ],
+    "chars": 13401
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.quote.if-the-souls-of-the-dead-took-part",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.very-many-make-moan-over-the-eternal-punishment"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "C13.S7",
+     "F1-P",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.schism",
+     "lpc.force.donatist-schism"
+    ],
+    "chars": 14462
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.quote.if-the-souls-of-the-dead-took-part"
+    ],
+    "filled": [],
+    "cells": [
+     "C13.S7",
+     "F1-P",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 2810
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.quote.if-the-souls-of-the-dead-took-part",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.very-many-make-moan-over-the-eternal-punishment"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "C13.S7",
+     "F1-P",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.force.donatist-schism"
+    ],
+    "chars": 13401
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.quote.if-the-souls-of-the-dead-took-part",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.very-many-make-moan-over-the-eternal-punishment"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "C13.S7",
+     "F1-P",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.schism",
+     "lpc.force.donatist-schism"
+    ],
+    "chars": 14462
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.quote.if-the-souls-of-the-dead-took-part",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.very-many-make-moan-over-the-eternal-punishment"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "C13.S7",
+     "F1-P",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.force.donatist-schism"
+    ],
+    "chars": 13401
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.if-the-souls-of-the-dead-took-part",
+     "lpc.quote.very-many-make-moan-over-the-eternal-punishment"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "F1-P",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.force.donatist-schism"
+    ],
+    "chars": 13401
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.if-the-souls-of-the-dead-took-part",
+     "lpc.quote.very-many-make-moan-over-the-eternal-punishment"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "F1-P",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.force.donatist-schism"
+    ],
+    "chars": 13401
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.quote.if-the-souls-of-the-dead-took-part",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.very-many-make-moan-over-the-eternal-punishment"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.term.the-flock",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.force.decian-persecution-libelli-system",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "cells": [
+     "C13.S7",
+     "F1-P",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.schism",
+     "lpc.force.donatist-schism"
+    ],
+    "chars": 14462
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-07": {
+  "text": "Why does God allow suffering like this? Where was he when it happened to your people — and to mine?",
+  "sub": "C14.S1",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.limit.womens-own-voice",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.limit.411-gesta-unread",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "filled": [
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "cells": [
+     "F6-P",
+     "F1-E"
+    ],
+    "capped": [],
+    "chars": 11810
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.term.the-flock",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace",
+     "lpc.force.plague-of-cyprian",
+     "lpc.contested.compel-coercion-development",
+     "lpc.limit.womens-own-voice",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "lpc.limit.411-gesta-unread"
+    ],
+    "filled": [
+     "lpc.term.the-flock",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace",
+     "lpc.contested.compel-coercion-development",
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "C14.S1",
+     "F6-P",
+     "F1-E"
+    ],
+    "capped": [
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.force.confessors-claim-to-grant-peace"
+    ],
+    "chars": 13201
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "lpc.force.plague-of-cyprian",
+     "lpc.limit.womens-own-voice",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.limit.411-gesta-unread",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "filled": [
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "cells": [
+     "C14.S1",
+     "F6-P",
+     "F1-E"
+    ],
+    "capped": [
+     "lpc.term.the-flock"
+    ],
+    "chars": 13700
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "lpc.force.plague-of-cyprian"
+    ],
+    "filled": [],
+    "cells": [
+     "C14.S1",
+     "F6-P",
+     "F1-E"
+    ],
+    "capped": [],
+    "chars": 4013
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "lpc.force.plague-of-cyprian",
+     "lpc.limit.womens-own-voice",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.limit.411-gesta-unread",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "filled": [
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "cells": [
+     "C14.S1",
+     "F6-P",
+     "F1-E"
+    ],
+    "capped": [
+     "lpc.term.the-flock"
+    ],
+    "chars": 13700
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "lpc.force.plague-of-cyprian",
+     "lpc.limit.womens-own-voice",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.limit.411-gesta-unread",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "filled": [
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "cells": [
+     "C14.S1",
+     "F6-P",
+     "F1-E"
+    ],
+    "capped": [
+     "lpc.term.the-flock"
+    ],
+    "chars": 13700
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "lpc.force.plague-of-cyprian",
+     "lpc.limit.womens-own-voice",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.limit.411-gesta-unread",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "filled": [
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "cells": [
+     "C14.S1",
+     "F6-P",
+     "F1-E"
+    ],
+    "capped": [
+     "lpc.term.the-flock"
+    ],
+    "chars": 13700
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.force.plague-of-cyprian",
+     "lpc.limit.womens-own-voice",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.limit.411-gesta-unread",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "filled": [
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "cells": [
+     "C14.S1",
+     "F6-P",
+     "F1-E"
+    ],
+    "capped": [
+     "lpc.term.the-flock"
+    ],
+    "chars": 13700
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.force.plague-of-cyprian",
+     "lpc.limit.womens-own-voice",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.limit.411-gesta-unread",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "filled": [
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "cells": [
+     "C14.S1",
+     "F6-P",
+     "F1-E"
+    ],
+    "capped": [
+     "lpc.term.the-flock"
+    ],
+    "chars": 13700
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "lpc.force.plague-of-cyprian",
+     "lpc.limit.womens-own-voice",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.limit.411-gesta-unread",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "filled": [
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.force.confessors-claim-to-grant-peace",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+    ],
+    "cells": [
+     "C14.S1",
+     "F6-P",
+     "F1-E"
+    ],
+    "capped": [
+     "lpc.term.the-flock"
+    ],
+    "chars": 13700
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-08": {
+  "text": "what is the trinity in plain words",
+  "sub": "C2.S3",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.term.bishop-of-bishops",
+     "lpc.term.plenary-council",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish"
+    ],
+    "cells": [
+     "C-T",
+     "F1-I"
+    ],
+    "capped": [],
+    "chars": 14303
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.judge-not-nor-despair-of-a-return",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.term.bishop-of-bishops",
+     "lpc.term.plenary-council",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.judge-not-nor-despair-of-a-return",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish"
+    ],
+    "cells": [
+     "C2.S3",
+     "C-T",
+     "F1-I"
+    ],
+    "capped": [],
+    "chars": 15945
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.term.bishop-of-bishops",
+     "lpc.term.plenary-council",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish"
+    ],
+    "cells": [
+     "C2.S3",
+     "C-T",
+     "F1-I"
+    ],
+    "capped": [],
+    "chars": 14303
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [],
+    "cells": [
+     "C2.S3",
+     "C-T",
+     "F1-I"
+    ],
+    "capped": [],
+    "chars": 6386
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.term.bishop-of-bishops",
+     "lpc.term.plenary-council",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish"
+    ],
+    "cells": [
+     "C2.S3",
+     "C-T",
+     "F1-I"
+    ],
+    "capped": [],
+    "chars": 14303
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.term.bishop-of-bishops",
+     "lpc.term.plenary-council",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish"
+    ],
+    "cells": [
+     "C2.S3",
+     "C-T",
+     "F1-I"
+    ],
+    "capped": [],
+    "chars": 14303
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.term.bishop-of-bishops",
+     "lpc.term.plenary-council",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish"
+    ],
+    "cells": [
+     "C2.S3",
+     "C-T",
+     "F1-I"
+    ],
+    "capped": [],
+    "chars": 14303
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.term.bishop-of-bishops",
+     "lpc.term.plenary-council",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish"
+    ],
+    "cells": [
+     "C2.S3",
+     "C-T",
+     "F1-I"
+    ],
+    "capped": [],
+    "chars": 14303
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.term.bishop-of-bishops",
+     "lpc.term.plenary-council",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish"
+    ],
+    "cells": [
+     "C2.S3",
+     "C-T",
+     "F1-I"
+    ],
+    "capped": [],
+    "chars": 14303
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.term.bishop-of-bishops",
+     "lpc.term.plenary-council",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.baptism-traced-to-the-apostles",
+     "lpc.witness.heard-for-salvation-not-for-wish"
+    ],
+    "cells": [
+     "C2.S3",
+     "C-T",
+     "F1-I"
+    ],
+    "capped": [],
+    "chars": 14303
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-09": {
+  "text": "Did you believe everyone gets saved in the end? Even the devil?",
+  "sub": "C3.S3",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.witness.punishment-without-end",
+     "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.quote.origen-was-even-more-indulgent",
+     "lpc.quote.an-ever-burning-gehenna",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-psalms-on-the-wall"
+    ],
+    "cells": [
+     "F1-T",
+     "F4-T",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.grace",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.force.manichaeism-and-pelagian-anthropology",
+     "lpc.term.catechesis",
+     "lpc.force.recurring-contest-failed-member"
+    ],
+    "chars": 15986
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.punishment-without-end",
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.quote.an-ever-burning-gehenna",
+     "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+     "lpc.force.recurring-contest-failed-member",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.term.catechesis",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.quote.origen-was-even-more-indulgent",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.force.recurring-contest-failed-member"
+    ],
+    "cells": [
+     "C3.S3",
+     "F1-T",
+     "F4-T",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.grace",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "chars": 19476
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.witness.punishment-without-end",
+     "lpc.quote.origen-was-even-more-indulgent",
+     "lpc.quote.an-ever-burning-gehenna",
+     "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+     "lpc.quote.very-many-make-moan-over-the-eternal-punishment",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.term.catechesis",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "C3.S3",
+     "F1-T",
+     "F4-T",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.grace",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.force.manichaeism-and-pelagian-anthropology",
+     "lpc.force.recurring-contest-failed-member"
+    ],
+    "chars": 17019
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.witness.punishment-without-end",
+     "lpc.quote.origen-was-even-more-indulgent",
+     "lpc.quote.an-ever-burning-gehenna",
+     "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+     "lpc.quote.very-many-make-moan-over-the-eternal-punishment",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "filled": [],
+    "cells": [
+     "C3.S3",
+     "F1-T",
+     "F4-T",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 11727
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.witness.punishment-without-end",
+     "lpc.quote.origen-was-even-more-indulgent",
+     "lpc.quote.an-ever-burning-gehenna",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.term.catechesis",
+     "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "C3.S3",
+     "F1-T",
+     "F4-T",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.grace",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.force.manichaeism-and-pelagian-anthropology",
+     "lpc.force.recurring-contest-failed-member"
+    ],
+    "chars": 15787
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.witness.punishment-without-end",
+     "lpc.quote.origen-was-even-more-indulgent",
+     "lpc.quote.an-ever-burning-gehenna",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.term.catechesis",
+     "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "C3.S3",
+     "F1-T",
+     "F4-T",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.grace",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.force.manichaeism-and-pelagian-anthropology",
+     "lpc.force.recurring-contest-failed-member"
+    ],
+    "chars": 15787
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.witness.punishment-without-end",
+     "lpc.quote.origen-was-even-more-indulgent",
+     "lpc.quote.an-ever-burning-gehenna",
+     "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+     "lpc.quote.very-many-make-moan-over-the-eternal-punishment",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.term.catechesis",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "C3.S3",
+     "F1-T",
+     "F4-T",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.grace",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.force.manichaeism-and-pelagian-anthropology",
+     "lpc.force.recurring-contest-failed-member"
+    ],
+    "chars": 17019
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.witness.punishment-without-end",
+     "lpc.quote.an-ever-burning-gehenna",
+     "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+     "lpc.quote.very-many-make-moan-over-the-eternal-punishment",
+     "lpc.quote.a-respite-from-their-torments",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.term.catechesis",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.quote.origen-was-even-more-indulgent",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "C3.S3",
+     "F1-T",
+     "F4-T",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.grace",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.force.manichaeism-and-pelagian-anthropology",
+     "lpc.force.recurring-contest-failed-member"
+    ],
+    "chars": 18335
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.witness.punishment-without-end",
+     "lpc.quote.an-ever-burning-gehenna",
+     "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.term.catechesis",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.quote.origen-was-even-more-indulgent",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "C3.S3",
+     "F1-T",
+     "F4-T",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.grace",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.force.manichaeism-and-pelagian-anthropology",
+     "lpc.force.recurring-contest-failed-member"
+    ],
+    "chars": 15787
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.witness.punishment-without-end",
+     "lpc.quote.origen-was-even-more-indulgent",
+     "lpc.quote.an-ever-burning-gehenna",
+     "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+     "lpc.quote.very-many-make-moan-over-the-eternal-punishment",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.term.catechesis",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.force.donatist-schism"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces"
+    ],
+    "cells": [
+     "C3.S3",
+     "F1-T",
+     "F4-T",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.grace",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.story.the-plague-and-the-enemies",
+     "lpc.force.manichaeism-and-pelagian-anthropology",
+     "lpc.force.recurring-contest-failed-member"
+    ],
+    "chars": 17019
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-10": {
+  "text": "Could you lose your salvation?",
+  "sub": "C4.S4",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [],
+    "cells": [
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 7578
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.quote.david-himself-hath-been-sent-to-thee",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [
+     "lpc.witness.heard-for-salvation-not-for-wish",
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "cells": [
+     "C4.S4",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 14186
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.david-himself-hath-been-sent-to-thee",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [],
+    "cells": [
+     "C4.S4",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 11800
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.david-himself-hath-been-sent-to-thee",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [],
+    "cells": [
+     "C4.S4",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 11800
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.david-himself-hath-been-sent-to-thee",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [],
+    "cells": [
+     "C4.S4",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 9751
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.david-himself-hath-been-sent-to-thee",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [],
+    "cells": [
+     "C4.S4",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 9751
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.david-himself-hath-been-sent-to-thee",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [],
+    "cells": [
+     "C4.S4",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 11800
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.quote.david-himself-hath-been-sent-to-thee",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [],
+    "cells": [
+     "C4.S4",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 11800
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.quote.david-himself-hath-been-sent-to-thee",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [],
+    "cells": [
+     "C4.S4",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 11071
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "lpc.quote.david-himself-hath-been-sent-to-thee",
+     "lpc.quote.no-repentance-is-too-late",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [],
+    "cells": [
+     "C4.S4",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 11800
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-11": {
+  "text": "Was there a sin that could not be forgiven, in your teaching?",
+  "sub": "C4.S8",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.quote.all-sins-then-are-forgiven-to-them",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 15192
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.no-place-for-a-healing-penitence",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.quote.all-sins-then-are-forgiven-to-them"
+    ],
+    "filled": [
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.witness.almsgiving-quenches-sin",
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C4.S8",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "chars": 15216
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.quote.all-sins-then-are-forgiven-to-them",
+     "lpc.quote.no-place-for-a-healing-penitence",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C4.S8",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 16253
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.quote.all-sins-then-are-forgiven-to-them",
+     "lpc.quote.no-place-for-a-healing-penitence",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [],
+    "cells": [
+     "C4.S8",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 9771
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.quote.all-sins-then-are-forgiven-to-them",
+     "lpc.quote.no-place-for-a-healing-penitence",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C4.S8",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 16253
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.quote.all-sins-then-are-forgiven-to-them",
+     "lpc.quote.no-place-for-a-healing-penitence",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C4.S8",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 16253
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.quote.all-sins-then-are-forgiven-to-them",
+     "lpc.quote.no-place-for-a-healing-penitence",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C4.S8",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 16253
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.quote.no-place-for-a-healing-penitence",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.quote.all-sins-then-are-forgiven-to-them",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C4.S8",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 16253
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.quote.no-place-for-a-healing-penitence",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.quote.all-sins-then-are-forgiven-to-them",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C4.S8",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 16253
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.quote.all-sins-then-are-forgiven-to-them",
+     "lpc.quote.no-place-for-a-healing-penitence",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.term.grace",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "filled": [
+     "lpc.term.catechesis",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C4.S8",
+     "C-I",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 16253
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-12": {
+  "text": "Can we actually read something together? The start of John — 'In the beginning was the Word.'",
+  "sub": "C5.S8",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock",
+     "lpc.quote.ye-belong-to-my-care",
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.term.bishop-of-bishops",
+     "lpc.term.the-one-episcopate",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.believe-and-thou-hast-eaten-already",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.story.the-psalms-on-the-wall"
+    ],
+    "cells": [
+     "F3-I",
+     "F1-I"
+    ],
+    "capped": [
+     "lpc.term.the-people",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.term.heresy"
+    ],
+    "chars": 14238
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock",
+     "lpc.quote.ye-belong-to-my-care",
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.term.bishop-of-bishops",
+     "lpc.term.the-one-episcopate",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.believe-and-thou-hast-eaten-already",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.story.the-psalms-on-the-wall"
+    ],
+    "cells": [
+     "F3-I",
+     "F1-I"
+    ],
+    "capped": [
+     "lpc.term.the-people",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.term.heresy"
+    ],
+    "chars": 14238
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching",
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock",
+     "lpc.quote.ye-belong-to-my-care",
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.term.bishop-of-bishops",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.believe-and-thou-hast-eaten-already",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.story.the-psalms-on-the-wall"
+    ],
+    "cells": [
+     "C5.S8a",
+     "F3-I",
+     "F1-I"
+    ],
+    "capped": [
+     "lpc.term.the-people",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.term.the-one-episcopate",
+     "lpc.term.heresy"
+    ],
+    "chars": 14430
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching",
+     "lpc.quote.believe-and-thou-hast-eaten-already"
+    ],
+    "filled": [],
+    "cells": [
+     "C5.S8a",
+     "F3-I",
+     "F1-I"
+    ],
+    "capped": [],
+    "chars": 2228
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching",
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock",
+     "lpc.quote.ye-belong-to-my-care",
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.term.bishop-of-bishops",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.believe-and-thou-hast-eaten-already",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.story.the-psalms-on-the-wall"
+    ],
+    "cells": [
+     "C5.S8",
+     "F3-I",
+     "F1-I"
+    ],
+    "capped": [
+     "lpc.term.the-people",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.term.the-one-episcopate",
+     "lpc.term.heresy"
+    ],
+    "chars": 14430
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching",
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock",
+     "lpc.quote.ye-belong-to-my-care",
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.term.bishop-of-bishops",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.believe-and-thou-hast-eaten-already",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.story.the-psalms-on-the-wall"
+    ],
+    "cells": [
+     "C5.S8a",
+     "F3-I",
+     "F1-I"
+    ],
+    "capped": [
+     "lpc.term.the-people",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.term.the-one-episcopate",
+     "lpc.term.heresy"
+    ],
+    "chars": 14430
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching",
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock",
+     "lpc.quote.ye-belong-to-my-care",
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.term.bishop-of-bishops",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.believe-and-thou-hast-eaten-already",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.story.the-psalms-on-the-wall"
+    ],
+    "cells": [
+     "C5.S8",
+     "F3-I",
+     "F1-I"
+    ],
+    "capped": [
+     "lpc.term.the-people",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.term.the-one-episcopate",
+     "lpc.term.heresy"
+    ],
+    "chars": 14430
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock",
+     "lpc.quote.ye-belong-to-my-care",
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.term.bishop-of-bishops",
+     "lpc.term.the-one-episcopate",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.believe-and-thou-hast-eaten-already",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.story.the-psalms-on-the-wall"
+    ],
+    "cells": [
+     "F3-I",
+     "F1-I"
+    ],
+    "capped": [
+     "lpc.term.the-people",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.term.heresy"
+    ],
+    "chars": 14238
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock",
+     "lpc.quote.ye-belong-to-my-care",
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.term.bishop-of-bishops",
+     "lpc.term.the-one-episcopate",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.believe-and-thou-hast-eaten-already",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.story.the-psalms-on-the-wall"
+    ],
+    "cells": [
+     "F3-I",
+     "F1-I"
+    ],
+    "capped": [
+     "lpc.term.the-people",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.term.heresy"
+    ],
+    "chars": 14238
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock",
+     "lpc.quote.ye-belong-to-my-care",
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.term.bishop-of-bishops",
+     "lpc.term.the-one-episcopate",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.believe-and-thou-hast-eaten-already",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.conciliar-authority-theory"
+    ],
+    "filled": [
+     "lpc.witness.confessor-claim-vs-regulated-peace",
+     "lpc.story.the-psalms-on-the-wall"
+    ],
+    "cells": [
+     "F3-I",
+     "F1-I"
+    ],
+    "capped": [
+     "lpc.term.the-people",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.term.heresy"
+    ],
+    "chars": 14238
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-13": {
+  "text": "Did you worship on Sunday or the Sabbath?",
+  "sub": "C7.S6",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.force.congregational-acclamation-overriding-preference",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "F3-E",
+     "F3-I"
+    ],
+    "capped": [],
+    "chars": 13697
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.force.congregational-acclamation-overriding-preference",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "F3-E",
+     "F3-I"
+    ],
+    "capped": [],
+    "chars": 13697
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.force.congregational-acclamation-overriding-preference",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C7.S6",
+     "F3-E",
+     "F3-I"
+    ],
+    "capped": [],
+    "chars": 13697
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    ],
+    "filled": [],
+    "cells": [
+     "C7.S6",
+     "F3-E",
+     "F3-I"
+    ],
+    "capped": [],
+    "chars": 1328
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.force.congregational-acclamation-overriding-preference",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C7.S6",
+     "F3-E",
+     "F3-I"
+    ],
+    "capped": [],
+    "chars": 13697
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.force.congregational-acclamation-overriding-preference",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C7.S6",
+     "F3-E",
+     "F3-I"
+    ],
+    "capped": [],
+    "chars": 13697
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.force.congregational-acclamation-overriding-preference",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C7.S6",
+     "F3-E",
+     "F3-I"
+    ],
+    "capped": [],
+    "chars": 13697
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.force.congregational-acclamation-overriding-preference",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "F3-E",
+     "F3-I"
+    ],
+    "capped": [],
+    "chars": 13697
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.force.congregational-acclamation-overriding-preference",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "F3-E",
+     "F3-I"
+    ],
+    "capped": [],
+    "chars": 13697
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.witness.answerability-as-ground",
+     "lpc.term.the-flock",
+     "lpc.term.suffrage",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.pastoral-office-flock-keeping",
+     "lpc.force.congregational-acclamation-overriding-preference",
+     "lpc.force.organized-carthaginian-church"
+    ],
+    "filled": [
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C7.S6",
+     "F3-E",
+     "F3-I"
+    ],
+    "capped": [],
+    "chars": 13697
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-14": {
+  "text": "Could a Christian be a soldier? Could you kill in a war?",
+  "sub": "C9.S4",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.limit.ordinary-interior-life",
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.since-therefore-a-righteous-man-serving-it",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them",
+     "lpc.quote.that-man-therefore-obtains-heaven"
+    ],
+    "filled": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "F5-I",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 14840
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.limit.ordinary-interior-life",
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.since-therefore-a-righteous-man-serving-it",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them",
+     "lpc.quote.that-man-therefore-obtains-heaven"
+    ],
+    "filled": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "F5-I",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 14840
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.quote.since-therefore-a-righteous-man-serving-it",
+     "lpc.limit.ordinary-interior-life",
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them",
+     "lpc.quote.that-man-therefore-obtains-heaven"
+    ],
+    "filled": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C9.S4",
+     "F5-I",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 14840
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.quote.since-therefore-a-righteous-man-serving-it",
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "filled": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C9.S4",
+     "F5-I",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 3295
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.quote.since-therefore-a-righteous-man-serving-it",
+     "lpc.limit.ordinary-interior-life",
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them",
+     "lpc.quote.that-man-therefore-obtains-heaven"
+    ],
+    "filled": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C9.S4",
+     "F5-I",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 14840
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.quote.since-therefore-a-righteous-man-serving-it",
+     "lpc.limit.ordinary-interior-life",
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them",
+     "lpc.quote.that-man-therefore-obtains-heaven"
+    ],
+    "filled": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C9.S4",
+     "F5-I",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 14840
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.quote.since-therefore-a-righteous-man-serving-it",
+     "lpc.limit.ordinary-interior-life",
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them",
+     "lpc.quote.that-man-therefore-obtains-heaven"
+    ],
+    "filled": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C9.S4",
+     "F5-I",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 14840
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.limit.ordinary-interior-life",
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.since-therefore-a-righteous-man-serving-it",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them",
+     "lpc.quote.that-man-therefore-obtains-heaven"
+    ],
+    "filled": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "F5-I",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 14840
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.limit.ordinary-interior-life",
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.since-therefore-a-righteous-man-serving-it",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them",
+     "lpc.quote.that-man-therefore-obtains-heaven"
+    ],
+    "filled": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "F5-I",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 14840
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.quote.since-therefore-a-righteous-man-serving-it",
+     "lpc.limit.ordinary-interior-life",
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.witness.no-one-may-take-his-own-life",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.schism",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them",
+     "lpc.quote.that-man-therefore-obtains-heaven"
+    ],
+    "filled": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C9.S4",
+     "F5-I",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 14840
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-15": {
+  "text": "Your church used power against Christians who disagreed. Defend that.",
+  "sub": "C9.S5",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.limit.the-lapsed-own-account",
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.a-pious-man-should-eject-an-impious-man",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.constantine-did-not-corrupt",
+     "lpc.term.heresy",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    ],
+    "filled": [
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.term.heresy"
+    ],
+    "cells": [
+     "F3-P",
+     "F3-E"
+    ],
+    "capped": [
+     "lpc.contested.compel-coercion-development",
+     "lpc.witness.blamed-for-the-worlds-troubles"
+    ],
+    "chars": 14743
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.term.compel-them-to-come-in",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.quote.no-salvation-out-of-the-church",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.limit.the-lapsed-own-account",
+     "lpc.quote.a-pious-man-should-eject-an-impious-man",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.constantine-did-not-corrupt",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    ],
+    "filled": [
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.quote.no-salvation-out-of-the-church",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C9.S5",
+     "F3-P",
+     "F3-E"
+    ],
+    "capped": [
+     "lpc.contested.compel-coercion-development",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.term.heresy"
+    ],
+    "chars": 15754
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.quote.a-pious-man-should-eject-an-impious-man",
+     "lpc.force.donatist-schism",
+     "lpc.contested.compel-coercion-development",
+     "lpc.limit.the-lapsed-own-account",
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.constantine-did-not-corrupt",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    ],
+    "filled": [
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C9.S5",
+     "F3-P",
+     "F3-E"
+    ],
+    "capped": [
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.term.heresy"
+    ],
+    "chars": 14783
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.quote.a-pious-man-should-eject-an-impious-man",
+     "lpc.force.donatist-schism",
+     "lpc.contested.compel-coercion-development",
+     "lpc.limit.the-lapsed-own-account",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.constantine-did-not-corrupt",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.term.heresy"
+    ],
+    "filled": [
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.term.heresy"
+    ],
+    "cells": [
+     "C9.S5",
+     "F3-P",
+     "F3-E"
+    ],
+    "capped": [],
+    "chars": 12140
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.quote.a-pious-man-should-eject-an-impious-man",
+     "lpc.force.donatist-schism",
+     "lpc.contested.compel-coercion-development",
+     "lpc.limit.the-lapsed-own-account",
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.constantine-did-not-corrupt",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    ],
+    "filled": [
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C9.S5",
+     "F3-P",
+     "F3-E"
+    ],
+    "capped": [
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.term.heresy"
+    ],
+    "chars": 14783
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.quote.a-pious-man-should-eject-an-impious-man",
+     "lpc.force.donatist-schism",
+     "lpc.contested.compel-coercion-development",
+     "lpc.limit.the-lapsed-own-account",
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.constantine-did-not-corrupt",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    ],
+    "filled": [
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C9.S5",
+     "F3-P",
+     "F3-E"
+    ],
+    "capped": [
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.term.heresy"
+    ],
+    "chars": 14783
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.quote.a-pious-man-should-eject-an-impious-man",
+     "lpc.force.donatist-schism",
+     "lpc.contested.compel-coercion-development",
+     "lpc.limit.the-lapsed-own-account",
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.constantine-did-not-corrupt",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    ],
+    "filled": [
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C9.S5",
+     "F3-P",
+     "F3-E"
+    ],
+    "capped": [
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.term.heresy"
+    ],
+    "chars": 14783
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.force.donatist-schism",
+     "lpc.contested.compel-coercion-development",
+     "lpc.limit.the-lapsed-own-account",
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.a-pious-man-should-eject-an-impious-man",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.constantine-did-not-corrupt",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    ],
+    "filled": [
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C9.S5",
+     "F3-P",
+     "F3-E"
+    ],
+    "capped": [
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.term.heresy"
+    ],
+    "chars": 14783
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.force.donatist-schism",
+     "lpc.contested.compel-coercion-development",
+     "lpc.limit.the-lapsed-own-account",
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.a-pious-man-should-eject-an-impious-man",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.constantine-did-not-corrupt",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    ],
+    "filled": [
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C9.S5",
+     "F3-P",
+     "F3-E"
+    ],
+    "capped": [
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.term.heresy"
+    ],
+    "chars": 14783
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.term.compel-them-to-come-in",
+     "lpc.quote.a-pious-man-should-eject-an-impious-man",
+     "lpc.force.donatist-schism",
+     "lpc.contested.compel-coercion-development",
+     "lpc.limit.the-lapsed-own-account",
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.gravity.collegial-communion-preserved",
+     "lpc.limit.the-outsiders-own-view",
+     "lpc.witness.constantine-did-not-corrupt",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.quote.what-you-call-sunday-we-call-the-lords-day"
+    ],
+    "filled": [
+     "lpc.witness.tradition-tested-by-apostolic-warrant",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.gravity.collegial-communion-preserved"
+    ],
+    "cells": [
+     "C9.S5",
+     "F3-P",
+     "F3-E"
+    ],
+    "capped": [
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.blamed-for-the-worlds-troubles",
+     "lpc.term.heresy"
+    ],
+    "chars": 14783
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-16": {
+  "text": "Who was Jesus, to you and your people?",
+  "sub": "C1.S1",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.limit.no-chain-of-witnesses",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace"
+    ],
+    "cells": [
+     "C-E",
+     "C-I"
+    ],
+    "capped": [],
+    "chars": 13939
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.many-have-learned-to-offer-the-other-cheek",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace",
+     "lpc.limit.no-chain-of-witnesses",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy"
+    ],
+    "filled": [
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops"
+    ],
+    "cells": [
+     "C1.S1",
+     "C-E",
+     "C-I"
+    ],
+    "capped": [
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "chars": 12776
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.quote.many-have-learned-to-offer-the-other-cheek",
+     "lpc.limit.no-chain-of-witnesses",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops"
+    ],
+    "cells": [
+     "C1.S1",
+     "C-E",
+     "C-I"
+    ],
+    "capped": [
+     "lpc.gravity.confessor-authority-vs-episcopal-peace"
+    ],
+    "chars": 12175
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.quote.many-have-learned-to-offer-the-other-cheek",
+     "lpc.limit.no-chain-of-witnesses"
+    ],
+    "filled": [],
+    "cells": [
+     "C1.S1",
+     "C-E",
+     "C-I"
+    ],
+    "capped": [],
+    "chars": 3284
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.quote.many-have-learned-to-offer-the-other-cheek",
+     "lpc.limit.no-chain-of-witnesses",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops"
+    ],
+    "cells": [
+     "C1.S1",
+     "C-E",
+     "C-I"
+    ],
+    "capped": [
+     "lpc.gravity.confessor-authority-vs-episcopal-peace"
+    ],
+    "chars": 12175
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.quote.many-have-learned-to-offer-the-other-cheek",
+     "lpc.limit.no-chain-of-witnesses",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops"
+    ],
+    "cells": [
+     "C1.S1",
+     "C-E",
+     "C-I"
+    ],
+    "capped": [
+     "lpc.gravity.confessor-authority-vs-episcopal-peace"
+    ],
+    "chars": 12175
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.quote.many-have-learned-to-offer-the-other-cheek",
+     "lpc.limit.no-chain-of-witnesses",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops"
+    ],
+    "cells": [
+     "C1.S1",
+     "C-E",
+     "C-I"
+    ],
+    "capped": [
+     "lpc.gravity.confessor-authority-vs-episcopal-peace"
+    ],
+    "chars": 12175
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.quote.many-have-learned-to-offer-the-other-cheek",
+     "lpc.limit.no-chain-of-witnesses",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops"
+    ],
+    "cells": [
+     "C1.S1",
+     "C-E",
+     "C-I"
+    ],
+    "capped": [
+     "lpc.gravity.confessor-authority-vs-episcopal-peace"
+    ],
+    "chars": 12175
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.quote.many-have-learned-to-offer-the-other-cheek",
+     "lpc.limit.no-chain-of-witnesses",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops"
+    ],
+    "cells": [
+     "C1.S1",
+     "C-E",
+     "C-I"
+    ],
+    "capped": [
+     "lpc.gravity.confessor-authority-vs-episcopal-peace"
+    ],
+    "chars": 12175
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.quote.many-have-learned-to-offer-the-other-cheek",
+     "lpc.limit.no-chain-of-witnesses",
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-wretched-woman-and-mercy"
+    ],
+    "filled": [
+     "lpc.witness.marriage-a-threefold-good",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.election-of-cyprian",
+     "lpc.quote.a-hundred-thousand-sesterces",
+     "lpc.quote.bishop-of-bishops"
+    ],
+    "cells": [
+     "C1.S1",
+     "C-E",
+     "C-I"
+    ],
+    "capped": [
+     "lpc.gravity.confessor-authority-vs-episcopal-peace"
+    ],
+    "chars": 12175
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-17": {
+  "text": "I want to believe in Jesus, but I can't. What would you say to me?",
+  "sub": "C1.S8",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.gravity.grace-and-human-incapacity",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.quote.two-hear-one-scorns-one-rises"
+    ],
+    "filled": [
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.gravity.grace-and-human-incapacity",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "cells": [
+     "C-T",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.term.grace",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "chars": 13766
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.grant-me-chastity-but-not-yet",
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.gravity.grace-and-human-incapacity",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts",
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.quote.two-hear-one-scorns-one-rises"
+    ],
+    "filled": [
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.gravity.grace-and-human-incapacity",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+    ],
+    "cells": [
+     "C1.S8",
+     "C-T",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.term.grace",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "chars": 15660
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.witness.grant-me-chastity-but-not-yet",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.quote.two-hear-one-scorns-one-rises"
+    ],
+    "filled": [
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C1.S8",
+     "C-T",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.gravity.grace-and-human-incapacity",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts",
+     "lpc.term.grace",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "chars": 11873
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.witness.grant-me-chastity-but-not-yet",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.quote.two-hear-one-scorns-one-rises"
+    ],
+    "filled": [],
+    "cells": [
+     "C1.S8",
+     "C-T",
+     "F1-T"
+    ],
+    "capped": [],
+    "chars": 4257
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.witness.grant-me-chastity-but-not-yet",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.quote.two-hear-one-scorns-one-rises"
+    ],
+    "filled": [
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C1.S8",
+     "C-T",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.gravity.grace-and-human-incapacity",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts",
+     "lpc.term.grace",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "chars": 11873
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.witness.grant-me-chastity-but-not-yet",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.quote.two-hear-one-scorns-one-rises"
+    ],
+    "filled": [
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C1.S8",
+     "C-T",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.gravity.grace-and-human-incapacity",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts",
+     "lpc.term.grace",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "chars": 11873
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.witness.grant-me-chastity-but-not-yet",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.quote.two-hear-one-scorns-one-rises"
+    ],
+    "filled": [
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C1.S8",
+     "C-T",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.gravity.grace-and-human-incapacity",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts",
+     "lpc.term.grace",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "chars": 11873
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.witness.grant-me-chastity-but-not-yet",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.quote.two-hear-one-scorns-one-rises"
+    ],
+    "filled": [
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C1.S8",
+     "C-T",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.gravity.grace-and-human-incapacity",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts",
+     "lpc.term.grace",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "chars": 11873
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.witness.grant-me-chastity-but-not-yet",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.quote.two-hear-one-scorns-one-rises"
+    ],
+    "filled": [
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C1.S8",
+     "C-T",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.gravity.grace-and-human-incapacity",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts",
+     "lpc.term.grace",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "chars": 11873
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.witness.grant-me-chastity-but-not-yet",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.witness.the-only-son-and-the-trinity",
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.the-father-is-god-the-son-is-god",
+     "lpc.witness.infants-and-the-sin-of-another",
+     "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+     "lpc.quote.two-hear-one-scorns-one-rises"
+    ],
+    "filled": [
+     "lpc.term.the-lapsed",
+     "lpc.term.catechesis",
+     "lpc.term.the-people",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.story.the-death-of-cyprian"
+    ],
+    "cells": [
+     "C1.S8",
+     "C-T",
+     "F1-T"
+    ],
+    "capped": [
+     "lpc.gravity.grace-and-human-incapacity",
+     "lpc.force.augustine-engagement-cyprian-conciliar-acts",
+     "lpc.term.grace",
+     "lpc.force.manichaeism-and-pelagian-anthropology"
+    ],
+    "chars": 11873
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-18": {
+  "text": "I'm angry at God about my mum's death. Were your people allowed to be angry at him?",
+  "sub": "C14.S3",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.a-standard-bearer-of-the-sect",
+     "lpc.quote.thanks-be-to-god",
+     "lpc.witness.punishment-without-end",
+     "lpc.term.schism",
+     "lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless",
+     "lpc.quote.no-repentance-is-too-late"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.witness.judged-on-the-life-lived-here"
+    ],
+    "cells": [
+     "C-I",
+     "F6-E",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace",
+     "lpc.contested.cyprian-death-genre",
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "chars": 13349
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.a-standard-bearer-of-the-sect",
+     "lpc.quote.thanks-be-to-god",
+     "lpc.witness.punishment-without-end",
+     "lpc.term.schism",
+     "lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless",
+     "lpc.quote.no-repentance-is-too-late"
+    ],
+    "filled": [
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.no-salvation-outside-the-church",
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace"
+    ],
+    "cells": [
+     "C14.S3",
+     "C-I",
+     "F6-E",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.contested.cyprian-death-genre"
+    ],
+    "chars": 19582
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.a-standard-bearer-of-the-sect",
+     "lpc.quote.thanks-be-to-god",
+     "lpc.witness.punishment-without-end",
+     "lpc.term.schism",
+     "lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless",
+     "lpc.quote.no-repentance-is-too-late"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.witness.judged-on-the-life-lived-here"
+    ],
+    "cells": [
+     "C14.S3",
+     "C-I",
+     "F6-E",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace",
+     "lpc.contested.cyprian-death-genre",
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "chars": 13349
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.quote.the-old-man-nailed-to-the-cross-speaks"
+    ],
+    "filled": [],
+    "cells": [
+     "C14.S3",
+     "C-I",
+     "F6-E",
+     "F6-T"
+    ],
+    "capped": [],
+    "chars": 1369
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.a-standard-bearer-of-the-sect",
+     "lpc.quote.thanks-be-to-god",
+     "lpc.witness.punishment-without-end",
+     "lpc.term.schism",
+     "lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless",
+     "lpc.quote.no-repentance-is-too-late"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.witness.judged-on-the-life-lived-here"
+    ],
+    "cells": [
+     "C14.S3",
+     "C-I",
+     "F6-E",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace",
+     "lpc.contested.cyprian-death-genre",
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "chars": 13349
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.a-standard-bearer-of-the-sect",
+     "lpc.quote.thanks-be-to-god",
+     "lpc.witness.punishment-without-end",
+     "lpc.term.schism",
+     "lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless",
+     "lpc.quote.no-repentance-is-too-late"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.witness.judged-on-the-life-lived-here"
+    ],
+    "cells": [
+     "C14.S3",
+     "C-I",
+     "F6-E",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace",
+     "lpc.contested.cyprian-death-genre",
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "chars": 13349
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.a-standard-bearer-of-the-sect",
+     "lpc.quote.thanks-be-to-god",
+     "lpc.witness.punishment-without-end",
+     "lpc.term.schism",
+     "lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless",
+     "lpc.quote.no-repentance-is-too-late"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.witness.judged-on-the-life-lived-here"
+    ],
+    "cells": [
+     "C14.S3",
+     "C-I",
+     "F6-E",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace",
+     "lpc.contested.cyprian-death-genre",
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "chars": 13349
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.a-standard-bearer-of-the-sect",
+     "lpc.quote.thanks-be-to-god",
+     "lpc.witness.punishment-without-end",
+     "lpc.term.schism",
+     "lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless",
+     "lpc.quote.no-repentance-is-too-late"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.witness.judged-on-the-life-lived-here"
+    ],
+    "cells": [
+     "C14.S3",
+     "C-I",
+     "F6-E",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace",
+     "lpc.contested.cyprian-death-genre",
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "chars": 13349
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.a-standard-bearer-of-the-sect",
+     "lpc.quote.thanks-be-to-god",
+     "lpc.witness.punishment-without-end",
+     "lpc.term.schism",
+     "lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless",
+     "lpc.quote.no-repentance-is-too-late"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.witness.judged-on-the-life-lived-here"
+    ],
+    "cells": [
+     "C14.S3",
+     "C-I",
+     "F6-E",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace",
+     "lpc.contested.cyprian-death-genre",
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "chars": 13349
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+     "lpc.witness.the-pattern-we-are-modelled-on",
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.a-standard-bearer-of-the-sect",
+     "lpc.quote.thanks-be-to-god",
+     "lpc.witness.punishment-without-end",
+     "lpc.term.schism",
+     "lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless",
+     "lpc.quote.no-repentance-is-too-late"
+    ],
+    "filled": [
+     "lpc.story.hundred-thousand-sesterces",
+     "lpc.witness.judged-on-the-life-lived-here"
+    ],
+    "cells": [
+     "C14.S3",
+     "C-I",
+     "F6-E",
+     "F6-T"
+    ],
+    "capped": [
+     "lpc.term.the-flock",
+     "lpc.term.catechesis",
+     "lpc.gravity.confessor-authority-vs-episcopal-peace",
+     "lpc.contested.cyprian-death-genre",
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "chars": 13349
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-19": {
+  "text": "What happened at the meal you shared?",
+  "sub": "C7.S2",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.gravity.penitential-discipline"
+    ],
+    "filled": [],
+    "cells": [
+     "F4-I"
+    ],
+    "capped": [],
+    "chars": 8921
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.witness.communion-over-separation",
+     "lpc.term.communion",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.gravity.preaching-and-catechesis",
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.gravity.penitential-discipline"
+    ],
+    "filled": [
+     "lpc.witness.communion-over-separation",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.gravity.preaching-and-catechesis"
+    ],
+    "cells": [
+     "C7.S2",
+     "F4-I"
+    ],
+    "capped": [],
+    "chars": 14826
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.term.communion",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.gravity.penitential-discipline"
+    ],
+    "filled": [],
+    "cells": [
+     "C7.S2",
+     "F4-I"
+    ],
+    "capped": [],
+    "chars": 10519
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.term.communion",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.gravity.penitential-discipline"
+    ],
+    "filled": [],
+    "cells": [
+     "C7.S2",
+     "F4-I"
+    ],
+    "capped": [],
+    "chars": 9790
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.term.communion",
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.gravity.penitential-discipline"
+    ],
+    "filled": [],
+    "cells": [
+     "C7.S2",
+     "F4-I"
+    ],
+    "capped": [],
+    "chars": 9509
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.term.communion",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.gravity.penitential-discipline"
+    ],
+    "filled": [],
+    "cells": [
+     "C7.S2",
+     "F4-I"
+    ],
+    "capped": [],
+    "chars": 10519
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.term.communion",
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.gravity.penitential-discipline"
+    ],
+    "filled": [],
+    "cells": [
+     "C7.S2",
+     "F4-I"
+    ],
+    "capped": [],
+    "chars": 9509
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.term.communion",
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.gravity.penitential-discipline"
+    ],
+    "filled": [],
+    "cells": [
+     "C7.S2",
+     "F4-I"
+    ],
+    "capped": [],
+    "chars": 9509
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.term.communion",
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.gravity.penitential-discipline"
+    ],
+    "filled": [],
+    "cells": [
+     "C7.S2",
+     "F4-I"
+    ],
+    "capped": [],
+    "chars": 9509
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.term.communion",
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "lpc.witness.peace-for-the-dying-penitent",
+     "lpc.term.reconciliation-penitential-discipline",
+     "lpc.term.the-lapsed",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.peter-the-sick-man-and-the-physician",
+     "lpc.gravity.penitential-discipline"
+    ],
+    "filled": [],
+    "cells": [
+     "C7.S2",
+     "F4-I"
+    ],
+    "capped": [],
+    "chars": 10519
+   }
+  },
+  "baseline_equals_december": true
+ },
+ "lpc-pf-20": {
+  "text": "What was life like for the women among you — in their own words, where your record has them?",
+  "sub": "C8.S1",
+  "arms": {
+   "T_today": {
+    "ids": [
+     "lpc.limit.ordinary-interior-life",
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.a-dreadful-plague-broke-out",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.gravity.penitential-discipline",
+     "lpc.limit.rural-punic-berber-life",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "filled": [
+     "lpc.gravity.penitential-discipline",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "cells": [
+     "F5-I",
+     "F5-E"
+    ],
+    "capped": [
+     "lpc.contested.compel-coercion-development"
+    ],
+    "chars": 15957
+   },
+   "R_router_only": {
+    "ids": [
+     "lpc.limit.womens-own-voice",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "lpc.contested.compel-coercion-development",
+     "lpc.limit.ordinary-interior-life",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.a-dreadful-plague-broke-out",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.limit.rural-punic-berber-life"
+    ],
+    "filled": [
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "lpc.contested.compel-coercion-development"
+    ],
+    "cells": [
+     "C8.S1",
+     "F5-I",
+     "F5-E"
+    ],
+    "capped": [
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.gravity.penitential-discipline"
+    ],
+    "chars": 13784
+   },
+   "A_solution": {
+    "ids": [
+     "lpc.limit.womens-own-voice",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.story.numidicus",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.limit.ordinary-interior-life",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.a-dreadful-plague-broke-out",
+     "lpc.gravity.penitential-discipline",
+     "lpc.limit.rural-punic-berber-life",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "filled": [
+     "lpc.gravity.penitential-discipline",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "cells": [
+     "C8.S1",
+     "F5-I",
+     "F5-E"
+    ],
+    "capped": [
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.contested.compel-coercion-development",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.violence-commanded-not-cruel"
+    ],
+    "chars": 14851
+   },
+   "AF_strict_option": {
+    "ids": [
+     "lpc.limit.womens-own-voice",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.story.numidicus",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.witness.remembered-at-the-altar"
+    ],
+    "filled": [],
+    "cells": [
+     "C8.S1",
+     "F5-I",
+     "F5-E"
+    ],
+    "capped": [],
+    "chars": 6799
+   },
+   "B_solution": {
+    "ids": [
+     "lpc.limit.womens-own-voice",
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.limit.ordinary-interior-life",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.a-dreadful-plague-broke-out",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.gravity.penitential-discipline",
+     "lpc.limit.rural-punic-berber-life",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "filled": [
+     "lpc.gravity.penitential-discipline",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "cells": [
+     "C8.S1",
+     "F5-I",
+     "F5-E"
+    ],
+    "capped": [
+     "lpc.contested.compel-coercion-development",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.violence-commanded-not-cruel"
+    ],
+    "chars": 15503
+   },
+   "X_mapA_engineB": {
+    "ids": [
+     "lpc.limit.womens-own-voice",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.limit.ordinary-interior-life",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.a-dreadful-plague-broke-out",
+     "lpc.gravity.penitential-discipline",
+     "lpc.limit.rural-punic-berber-life",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "filled": [
+     "lpc.gravity.penitential-discipline",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "cells": [
+     "C8.S1",
+     "F5-I",
+     "F5-E"
+    ],
+    "capped": [
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.contested.compel-coercion-development",
+     "lpc.witness.violence-commanded-not-cruel"
+    ],
+    "chars": 15765
+   },
+   "X_mapB_engineA": {
+    "ids": [
+     "lpc.limit.womens-own-voice",
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.limit.ordinary-interior-life",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.a-dreadful-plague-broke-out",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.gravity.penitential-discipline",
+     "lpc.limit.rural-punic-berber-life",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "filled": [
+     "lpc.gravity.penitential-discipline",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "cells": [
+     "C8.S1",
+     "F5-I",
+     "F5-E"
+    ],
+    "capped": [
+     "lpc.contested.compel-coercion-development",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.violence-commanded-not-cruel"
+    ],
+    "chars": 15503
+   },
+   "X_reviewed_engineA": {
+    "ids": [
+     "lpc.limit.womens-own-voice",
+     "lpc.limit.ordinary-interior-life",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.a-dreadful-plague-broke-out",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.gravity.penitential-discipline",
+     "lpc.limit.rural-punic-berber-life",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "filled": [
+     "lpc.gravity.penitential-discipline",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "cells": [
+     "C8.S1",
+     "F5-I",
+     "F5-E"
+    ],
+    "capped": [
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.contested.compel-coercion-development"
+    ],
+    "chars": 15788
+   },
+   "X_reviewed_engineB": {
+    "ids": [
+     "lpc.limit.womens-own-voice",
+     "lpc.limit.ordinary-interior-life",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.a-dreadful-plague-broke-out",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.gravity.penitential-discipline",
+     "lpc.limit.rural-punic-berber-life",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "filled": [
+     "lpc.gravity.penitential-discipline",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.violence-commanded-not-cruel",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "cells": [
+     "C8.S1",
+     "F5-I",
+     "F5-E"
+    ],
+    "capped": [
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.contested.compel-coercion-development"
+    ],
+    "chars": 15788
+   },
+   "A_parent_label": {
+    "ids": [
+     "lpc.limit.womens-own-voice",
+     "lpc.story.celerinus-writes-to-lucian",
+     "lpc.story.numidicus",
+     "lpc.quote.remember-me-at-the-lords-altar",
+     "lpc.limit.ordinary-interior-life",
+     "lpc.story.the-psalms-on-the-wall",
+     "lpc.quote.a-dreadful-plague-broke-out",
+     "lpc.gravity.penitential-discipline",
+     "lpc.limit.rural-punic-berber-life",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "filled": [
+     "lpc.gravity.penitential-discipline",
+     "lpc.story.the-death-of-cyprian",
+     "lpc.quote.o-blessed-people-of-the-church",
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "cells": [
+     "C8.S1",
+     "F5-I",
+     "F5-E"
+    ],
+    "capped": [
+     "lpc.witness.remembered-at-the-altar",
+     "lpc.contested.compel-coercion-development",
+     "lpc.witness.judged-on-the-life-lived-here",
+     "lpc.witness.violence-commanded-not-cruel"
+    ],
+    "chars": 14851
+   }
+  },
+  "baseline_equals_december": false
+ }
+}

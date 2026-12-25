@@ -1,0 +1,34 @@
+# Proposed additions to Build/worlds/lpc/build/lpc_Answers_Sidecar.yaml. Not reviewed, not applied. Appended after the reviewed records.
+# from_finding: copied without judgement from Passage-Finding/runs/lpc/final.json, which passed each quote for that sub-question.
+from_finding:
+  C2.S3: [lpc.quote.the-father-is-god-the-son-is-god]
+  C2.S7: [lpc.quote.if-from-an-angel-what-was-the-angel]
+  C3.S2: [lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless]
+  C3.S3: [lpc.quote.origen-was-even-more-indulgent]
+  C4.S2: [lpc.quote.it-was-not-i-who-devised-the-original-sin]
+  C4.S4: [lpc.quote.but-since-no-one-has-perseverance-to-the-end]
+  C4.S8: [lpc.quote.all-sins-then-are-forgiven-to-them]
+  C5.S1: [lpc.quote.the-authority-of-the-old-testament]
+  C5.S8a: [lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching]
+  C7.S6: [lpc.quote.what-you-call-sunday-we-call-the-lords-day]
+  C9.S4: [lpc.quote.since-therefore-a-righteous-man-serving-it]
+  C9.S5: [lpc.quote.a-pious-man-should-eject-an-impious-man]
+  C10.S2: [lpc.quote.cut-off-then-and-prune-off-some-fixed-sum]
+  C10.S5: [lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man]
+  C11.S1: [lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins]
+  C11.S5: [lpc.quote.that-man-therefore-obtains-heaven]
+  C13.S5: [lpc.quote.it-is-true-that-christians-pay-religious-honor]
+  C13.S7: [lpc.quote.if-the-souls-of-the-dead-took-part]
+  C14.S1: [lpc.quote.one-principal-reason-why-the-good-are-chastised]
+# New split. C5.S8 is "one passage at a time": every verse in one bucket. Mapping John 1 there would offer it for Jeremiah 29 too.
+splits:
+  C5.S8a: {parent: C5.S8, label: "The opening of John: In the beginning was the Word"}
+# judged: one reader's additions, checked against each record's not_for and guards. Each needs review.
+judged:
+  C4.S8: {lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins: "Forgiveness reached even those who killed Christ; stands beside the one sin that is not forgiven."}
+  C7.S2: {lpc.quote.it-is-true-that-christians-pay-religious-honor: "Says the offering at the altar was made to God. The nearest record to the rite; it does not describe the meal."}
+  C8.S1:
+    lpc.story.celerinus-writes-to-lucian: "Three named or half-named women under persecution; its guard says no words of theirs survive."
+    lpc.quote.remember-me-at-the-lords-altar: "A woman's request as her son reports it; its guard bars calling these her exact words."
+    lpc.story.numidicus: "A wife who died and a daughter who searched; its guard bars giving either words."
+  C13.S7: {lpc.witness.remembered-at-the-altar: "What was done for the dead at the altar and what it did and did not do for them."}

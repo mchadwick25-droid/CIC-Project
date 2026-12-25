@@ -1,0 +1,59 @@
+diff --git a/engine/m4/evidence.py b/engine/m4/evidence.py
+index 99c905fc..7fd05884 100644
+--- a/engine/m4/evidence.py
++++ b/engine/m4/evidence.py
+@@ -196,6 +196,10 @@ def floors_for_kind(kind: str | None, *, quote_floor: int | None = None) -> dict
+     return floors
+ 
+ 
++# A sub-question's own list is reviewed evidence for this very question, so up to this many of its
++# records are all offered, whatever the question kind; a longer list is ranked within the kind's floors.
++SUB_QUESTION_WHOLE_LIST_MAX = 8
++
+ _COVERAGE_KEY_BY_TYPE = {
+     "doctrinal_witness": "doctrinal_witness",
+     "term": "terms",
+@@ -867,7 +871,7 @@ def _retrieval_fill_scores(*, record_type: str, query_words: set[str], repositor
+     return scored
+ 
+ 
+-def select_cell_candidates(*, cell: str, coverage_entry: dict, repository_records: dict[str, dict], message: str, asks: list[dict] | None, budget_chars: int = 9000, already_told_ids: set[str] | list[str] | None = None, kind: str | None = None, rhythm: RhythmTally | None = None, words_asked: bool = False) -> list[dict]:
++def select_cell_candidates(*, cell: str, coverage_entry: dict, repository_records: dict[str, dict], message: str, asks: list[dict] | None, budget_chars: int = 9000, already_told_ids: set[str] | list[str] | None = None, kind: str | None = None, rhythm: RhythmTally | None = None, words_asked: bool = False, from_sub_question: bool = False) -> list[dict]:
+     """Stage B (design §3.2): cell -> candidates -> rank. coverage_entry is
+     compiled/coverage.json's own entry for this cell - the seed pool every
+     candidate here is drawn from (see module docstring's named
+@@ -890,7 +894,10 @@ def select_cell_candidates(*, cell: str, coverage_entry: dict, repository_record
+     ranking would have chosen it, it still stands in the block, tagged by the
+     caller, for the voice to refer back to. Until three rounds have passed
+     since the last voiced quote, and unless words_asked, the quote floor is
+-    one."""
++    one.
++
++    from_sub_question marks a sub-question's reviewed list: a short one is offered
++    whole, and a type it lacks is never filled from the rest of the world."""
+     query_words = _query_words(message, asks)
+     selected: list[dict] = []
+     used_chars = 0
+@@ -930,10 +937,13 @@ def select_cell_candidates(*, cell: str, coverage_entry: dict, repository_record
+         selected.append(entry)
+         used_chars += _entry_chars(entry)
+ 
++    whole_list = from_sub_question and sum(len(coverage_entry.get(k) or []) for k in _COVERAGE_KEY_BY_TYPE.values()) <= SUB_QUESTION_WHOLE_LIST_MAX
+     for record_type, floor in floors_for_kind(kind, quote_floor=quote_floor).items():
+         cov_key = _COVERAGE_KEY_BY_TYPE[record_type]
+         cov_ids = coverage_entry.get(cov_key) or []
+-        retrieval_fill = not cov_ids
++        if whole_list and not (record_type == "quote" and quote_floor is not None):
++            floor = len(cov_ids)
++        retrieval_fill = not cov_ids and not from_sub_question
+         if retrieval_fill:
+             scored = _retrieval_fill_scores(record_type=record_type, query_words=query_words, repository_records=repository_records)
+         else:
+@@ -1379,6 +1389,7 @@ def assemble_evidence(
+         for candidate in select_cell_candidates(
+             cell=match["cell"], coverage_entry=coverage_entry, repository_records=repository_records, message=message, asks=asks,
+             already_told_ids=already_told_ids, kind=kind, rhythm=rhythm, words_asked=words_asked,
++            from_sub_question=bool(match.get("from_sub_question")),
+         ):
+             if candidate["id"] in seen_ids:
+                 continue

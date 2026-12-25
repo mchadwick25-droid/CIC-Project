@@ -1,0 +1,233 @@
+{
+ "A_solution|right": {
+  "direct": 22.0,
+  "complementary": 32.0,
+  "limit": 5.0,
+  "irrelevant": 161.0,
+  "not_judged": 0.0,
+  "direct_first": 13.0,
+  "records": 220.0,
+  "characters": 265066.0,
+  "trials": 20
+ },
+ "A_solution|missing": {
+  "direct": 20.0,
+  "complementary": 13.0,
+  "limit": 2.0,
+  "irrelevant": 170.0,
+  "not_judged": 0.0,
+  "direct_first": 1.0,
+  "records": 205.0,
+  "characters": 255237.0,
+  "trials": 20
+ },
+ "A_solution|incomplete": {
+  "direct": 22.0,
+  "complementary": 16.0,
+  "limit": 5.0,
+  "irrelevant": 145.0,
+  "not_judged": 50.0,
+  "direct_first": 3.0,
+  "records": 238.0,
+  "characters": 283402.0,
+  "trials": 20
+ },
+ "A_solution|related": {
+  "direct": 20.0,
+  "complementary": 12.6,
+  "limit": 2.8,
+  "irrelevant": 153.4,
+  "not_judged": 40.0,
+  "direct_first": 1.2,
+  "records": 228.8,
+  "characters": 275971.4,
+  "trials": 98
+ },
+ "A_solution|unrelated": {
+  "direct": 19.8,
+  "complementary": 11.2,
+  "limit": 2.2,
+  "irrelevant": 144.5,
+  "not_judged": 53.4,
+  "direct_first": 0.1,
+  "records": 231.1,
+  "characters": 280483.8,
+  "trials": 200
+ },
+ "AF_strict_option|right": {
+  "direct": 22.0,
+  "complementary": 30.0,
+  "limit": 4.0,
+  "irrelevant": 27.0,
+  "not_judged": 0.0,
+  "direct_first": 13.0,
+  "records": 83.0,
+  "characters": 106027.0,
+  "trials": 20
+ },
+ "AF_strict_option|missing": {
+  "direct": 20.0,
+  "complementary": 13.0,
+  "limit": 2.0,
+  "irrelevant": 170.0,
+  "not_judged": 0.0,
+  "direct_first": 1.0,
+  "records": 205.0,
+  "characters": 255237.0,
+  "trials": 20
+ },
+ "AF_strict_option|incomplete": {
+  "direct": 16.0,
+  "complementary": 15.0,
+  "limit": 5.0,
+  "irrelevant": 41.0,
+  "not_judged": 51.0,
+  "direct_first": 3.0,
+  "records": 128.0,
+  "characters": 164572.0,
+  "trials": 20
+ },
+ "AF_strict_option|related": {
+  "direct": 20.4,
+  "complementary": 8.8,
+  "limit": 2.4,
+  "irrelevant": 34.7,
+  "not_judged": 40.2,
+  "direct_first": 1.2,
+  "records": 106.5,
+  "characters": 133251.6,
+  "trials": 98
+ },
+ "AF_strict_option|unrelated": {
+  "direct": 1.0,
+  "complementary": 2.7,
+  "limit": 1.0,
+  "irrelevant": 29.2,
+  "not_judged": 54.6,
+  "direct_first": 0.1,
+  "records": 88.5,
+  "characters": 112463.8,
+  "trials": 200
+ },
+ "B_solution|right": {
+  "direct": 22.0,
+  "complementary": 26.0,
+  "limit": 4.0,
+  "irrelevant": 162.0,
+  "not_judged": 0.0,
+  "direct_first": 14.0,
+  "records": 214.0,
+  "characters": 258759.0,
+  "trials": 20
+ },
+ "B_solution|missing": {
+  "direct": 20.0,
+  "complementary": 13.0,
+  "limit": 2.0,
+  "irrelevant": 170.0,
+  "not_judged": 0.0,
+  "direct_first": 1.0,
+  "records": 205.0,
+  "characters": 255237.0,
+  "trials": 20
+ },
+ "B_solution|incomplete": {
+  "direct": 21.0,
+  "complementary": 15.0,
+  "limit": 4.0,
+  "irrelevant": 153.0,
+  "not_judged": 33.0,
+  "direct_first": 3.0,
+  "records": 226.0,
+  "characters": 273130.0,
+  "trials": 20
+ },
+ "B_solution|related": {
+  "direct": 19.8,
+  "complementary": 12.4,
+  "limit": 2.2,
+  "irrelevant": 156.9,
+  "not_judged": 30.9,
+  "direct_first": 1.2,
+  "records": 222.2,
+  "characters": 271441.3,
+  "trials": 98
+ },
+ "B_solution|unrelated": {
+  "direct": 19.8,
+  "complementary": 11.4,
+  "limit": 2.2,
+  "irrelevant": 150.6,
+  "not_judged": 41.1,
+  "direct_first": 0.1,
+  "records": 225.1,
+  "characters": 276405.3,
+  "trials": 200
+ },
+ "R_router_only|right": {
+  "direct": 21.0,
+  "complementary": 26.0,
+  "limit": 4.0,
+  "irrelevant": 184.0,
+  "not_judged": 0.0,
+  "direct_first": 4.0,
+  "records": 235.0,
+  "characters": 283855.0,
+  "trials": 20
+ },
+ "R_router_only|missing": {
+  "direct": 20.0,
+  "complementary": 13.0,
+  "limit": 2.0,
+  "irrelevant": 170.0,
+  "not_judged": 0.0,
+  "direct_first": 1.0,
+  "records": 205.0,
+  "characters": 255237.0,
+  "trials": 20
+ },
+ "R_router_only|incomplete": {
+  "direct": 21.0,
+  "complementary": 14.0,
+  "limit": 3.0,
+  "irrelevant": 178.0,
+  "not_judged": 39.0,
+  "direct_first": 3.0,
+  "records": 255.0,
+  "characters": 306501.0,
+  "trials": 20
+ },
+ "R_router_only|related": {
+  "direct": 17.2,
+  "complementary": 12.5,
+  "limit": 2.5,
+  "irrelevant": 154.9,
+  "not_judged": 37.2,
+  "direct_first": 1.2,
+  "records": 224.3,
+  "characters": 271252.9,
+  "trials": 91
+ },
+ "R_router_only|unrelated": {
+  "direct": 19.1,
+  "complementary": 12.8,
+  "limit": 2.6,
+  "irrelevant": 171.4,
+  "not_judged": 48.9,
+  "direct_first": 0.0,
+  "records": 254.8,
+  "characters": 307317.8,
+  "trials": 200
+ },
+ "T_today|any": {
+  "direct": 20.0,
+  "complementary": 13.0,
+  "limit": 2.0,
+  "irrelevant": 170.0,
+  "not_judged": 0.0,
+  "direct_first": 1.0,
+  "records": 205.0,
+  "characters": 255237.0,
+  "trials": 20
+ }
+}

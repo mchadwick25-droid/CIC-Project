@@ -1,0 +1,42 @@
+diff --git a/engine/m4/evidence.py b/engine/m4/evidence.py
+index 7fd05884..6a2a4e41 100644
+--- a/engine/m4/evidence.py
++++ b/engine/m4/evidence.py
+@@ -1200,6 +1200,19 @@ def resolve_kind(
+     return kind
+ 
+ 
++def _sub_question_neighbours(held: str, coverage: dict[str, dict], repository_records: dict[str, dict]) -> set[str]:
++    """The records that may stand beside a sub-question's own: those the map lists anywhere in the same
++    cluster, and those a listed record names in its relations."""
++    def ids(entry: dict) -> set[str]:
++        return {rid for listed in entry.values() for rid in listed}
++
++    cluster = held.split(".")[0]
++    own = ids(coverage[held])
++    near = {rid for key, entry in coverage.items() if entry and subquestion_routing.SUB_QUESTION_ID.fullmatch(key) and key.split(".")[0] == cluster for rid in ids(entry)}
++    related = {rel.get("target") for rid in own for rel in (repository_records.get(rid) or {}).get("relations") or []}
++    return own | near | related
++
++
+ def _split_extra_cells(cells: list[dict]) -> tuple[list[dict], list[dict]]:
+     """The cells matched to a message, and the extra cells added beside them
+     (a named figure's, a distinctive word's)."""
+@@ -1382,6 +1395,8 @@ def assemble_evidence(
+     if held:
+         cell_matches = [{"cell": held, "score": 1.0, "from_sub_question": True}] + [m for m in cell_matches if m["cell"] != held]
+ 
++    neighbours = _sub_question_neighbours(held, coverage, repository_records) if held else None
++
+     selected: list[dict] = []
+     seen_ids: set[str] = set()
+     for match in cell_matches:
+@@ -1393,6 +1408,8 @@ def assemble_evidence(
+         ):
+             if candidate["id"] in seen_ids:
+                 continue
++            if neighbours is not None and candidate["id"] not in neighbours and not match.get("from_entity"):
++                continue
+             seen_ids.add(candidate["id"])
+             selected.append({**candidate, "cell": match["cell"]})
+ 
