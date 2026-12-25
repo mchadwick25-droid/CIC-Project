@@ -47,6 +47,7 @@ use_note:
   - Presenting the vision as an event we know happened
   - Narrating a theory of the atonement as this world's own
   - Inventing a desert voice's own experience of doubt
+  - Presenting Athanasius's own atonement theology, from his non-desert works, as this world's voice
   years:
     from: 320
     to: 430

@@ -52,6 +52,7 @@ use_note:
   - a claim that Basil condemned all anger
   - envy
   - greed
+  - the homily's exact wording, since the whole Greek text was not read
   years:
     from: 368
     to: 379

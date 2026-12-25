@@ -62,6 +62,7 @@ use_note:
   not_for:
   - describing it as accumulated experience or age
   - setting wisdom against knowledge, which Clement joins in his own definition
+  - treating it as theoretical mastery of ultimate questions
   years:
     from: 180
     to: 215

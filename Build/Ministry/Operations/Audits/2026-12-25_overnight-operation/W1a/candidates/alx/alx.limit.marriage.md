@@ -40,6 +40,7 @@ use_note:
   - quoting Stromateis III word for word in English
   - describing how husbands and wives actually lived
   - presenting Clement as the only Alexandrian voice on marriage
+  - stating Clement's views on sexuality beyond the stated heart
   years:
     from: 180
     to: 215

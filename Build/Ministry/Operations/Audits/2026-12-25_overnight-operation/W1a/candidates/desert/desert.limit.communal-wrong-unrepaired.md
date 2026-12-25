@@ -49,6 +49,8 @@ use_note:
   - Claiming that no community of ours ever admitted a wrong
   - Telling how the slandered sister died
   - Presenting the pardon asked as full repair, since the sister left
+  - Presenting the absence as proof it never happened, or offering Moses's reception or the leaking jug
+    as communal restitution
   years:
     from: 320
     to: 430

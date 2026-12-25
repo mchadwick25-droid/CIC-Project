@@ -60,9 +60,10 @@ use_note:
   means: The sayings hold the bread to be truly Christ's body, Cassian's abbot gives grace the main share
     in salvation, and on guilt inherited from Adam we give no answer of our own.
   not_for:
-  - Claiming that this world gives no answer on the Eucharist
+  - Presenting the faith-and-works conclusion as settled desert doctrine rather than one recorded argument
   - Giving the Macarian homilies on Adam as the desert's own teaching
   - Presenting the vision in the story as an event we know happened
+  - Narrating a desert doctrine of original sin, or presenting the silence as proof they held no view
   years:
     from: 320
     to: 430

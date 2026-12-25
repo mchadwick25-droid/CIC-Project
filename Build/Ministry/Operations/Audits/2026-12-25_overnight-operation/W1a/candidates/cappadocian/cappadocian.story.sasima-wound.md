@@ -90,7 +90,7 @@ use_note:
   not_for:
   - Basil's reasons for the choice, which he does not give
   - a balanced verdict on which man was right
-  - a final end to the friendship
+  - a final end to the friendship, or the Athens portrait of it
   - certainty that Basil's letter means this Gregory and not his own brother
   years:
     from: 372

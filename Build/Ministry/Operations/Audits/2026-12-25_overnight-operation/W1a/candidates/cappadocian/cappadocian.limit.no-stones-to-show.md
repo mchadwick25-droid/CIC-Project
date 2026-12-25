@@ -73,6 +73,7 @@ use_note:
   - a claim that either the shrine or the poorhouse has been excavated or physically identified
   - a description of how the Annisa shrine looked, which the texts do not give
   - a claim that the church Gregory planned was finished as he drew it
+  - the poorhouse's staffing and purpose, or the shrine festival's crowd and calendar
   years:
     from: 325
     to: 394

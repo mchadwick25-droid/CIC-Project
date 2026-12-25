@@ -2,7 +2,7 @@
 everything else is copied from records/. Status becomes draft and the use note provisional.
 Run from the repo root: python3 <this file>"""
 import importlib.util, glob, os, re, sys, yaml
-HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(os.path.dirname(HERE), 'candidates')
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); from guards import GUARDS; OUT = os.path.join(os.path.dirname(HERE), 'candidates')
 
 HOLD = {'syr.demo.someone-like-me', 'syr.dw.failures'}  # wait for the date of the Teaching of the Apostles
 class D(yaml.SafeDumper): pass
@@ -44,7 +44,11 @@ def build(world, rid, spec):
             fm = setkey(fm, 'sources', (yaml.safe_load(fm).get('sources') or []) + spec['add_sources'])
         if 'conf' in spec: fm = setkey(fm, 'confidence', {**rec['confidence'], **spec['conf']})
         if rec.get('use_note'):
-            fm = setkey(fm, 'use_note', {**rec['use_note'], **spec.get('note', {}), 'status': 'provisional'})
+            note = {**rec['use_note'], **spec.get('note', {}), 'status': 'provisional'}; nf = list(note.get('not_for') or [])
+            for g in GUARDS.get(rid, []):
+                if isinstance(g, tuple): assert nf.count(g[0]) == 1, (rid, g[0]); nf[nf.index(g[0])] = g[1]
+                else: nf.append(g)
+            assert len(nf) <= 4, (rid, len(nf)); note['not_for'] = nf; fm = setkey(fm, 'use_note', note)
         fm = setkey(fm, 'status', 'draft')
         if 'body' in spec: body = spec['body']
     yaml.safe_load(fm)

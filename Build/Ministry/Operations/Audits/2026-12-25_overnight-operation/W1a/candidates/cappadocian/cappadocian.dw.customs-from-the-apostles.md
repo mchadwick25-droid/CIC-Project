@@ -60,6 +60,8 @@ use_note:
   not_for:
   - a claim that standing on the Lord's day was nowhere written, when canon XX of Nicaea orders it
   - a claim that anyone could show a written chain back to the apostles
+  - the challenge to show written warrant for the creed
+  - these customs as uniform in every detail across all churches
   years:
     from: 375
     to: 375

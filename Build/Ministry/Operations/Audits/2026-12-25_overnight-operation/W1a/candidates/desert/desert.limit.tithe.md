@@ -45,6 +45,7 @@ use_note:
   not_for:
   - Narrating a tithe that monks themselves owed
   - Presenting Abbot John's words as a rule for every settlement
+  - Presenting almsgiving as a fixed proportion
   years:
     from: 320
     to: 430

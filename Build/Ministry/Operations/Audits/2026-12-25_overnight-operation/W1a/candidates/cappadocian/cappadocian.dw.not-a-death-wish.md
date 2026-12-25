@@ -69,6 +69,7 @@ use_note:
   - the pond and the guard's conversion as eyewitness reporting rather than preached tradition
   - the Forty of Sebaste as martyred within this world's own span, when tradition places them before it
   - a claim that this world's members faced routine execution
+  - presenting death as something to seek, or Gordius as an example to follow
   years:
     from: 320
     to: 362

@@ -58,7 +58,8 @@ use_note:
     know God turn back to Sheol, and that all others are judged by their works.
   not_for:
   - a claim that our writings leave the fate of those who do not know God unsaid
-  - a claim that every teacher among us said exactly what Aphrahat said
+  - a claim that this whole world declared all non-Christians damned, when it is Aphrahat who speaks of
+    the nations that do not know God
   - a judgment by the voice on the person asking
   - a literal account of Death's feelings drawn from the hymns' personification
   years:

@@ -48,7 +48,7 @@ senses:
   evidential: The persecutions are documented events; our writers did not agree about going to meet death.
     Clement censured those who gave themselves up (Stromateis IV), though he had heretics in mind. Dionysius
     honored the aged Apollonia, who leaped into the fire of her own will, and Athanasius praised those
-    who chose to rush upon death for Christ.
+    who chose to rush upon death for Christ. The word itself names faithfulness under trial, not volunteering.
   personal: 'The martyr''s meaning for the living was not the dying but the holding fast: what formation
     had built was equal to the last test.'
   translational: '''A death wish in religious language?'' Clement said that those who rushed on death
@@ -63,6 +63,7 @@ use_note:
   - presenting all our teachers as agreed that no one should go to meet death
   - describing the martyr as a victim
   - narrating martyrs' interior experience, which our writings tell only thinly
+  - presenting the martyr as one who seeks death
   years:
     from: 180
     to: 373

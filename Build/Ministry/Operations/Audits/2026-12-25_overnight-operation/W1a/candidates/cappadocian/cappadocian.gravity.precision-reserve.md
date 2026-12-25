@@ -82,7 +82,8 @@ use_note:
   - a claim that Basil plainly wrote that the Spirit is God, or applied homoousios to him in writing
   - leaving out Gregory's report that Basil preached this truth
   - a settled verdict on why he held back, since his motives are contested
-  - the impatient critics' own account, which we know only from the circle's telling
+  - the impatient critics' own account, which we know only from the circle's telling, or the fight over
+    the doxology with outside objectors
   years:
     from: 375
     to: 381

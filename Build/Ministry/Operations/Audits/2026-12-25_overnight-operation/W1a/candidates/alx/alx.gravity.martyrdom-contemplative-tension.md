@@ -46,7 +46,7 @@ description: |-
 
   Our teachers also joined them. Clement called martyrdom perfect because it is the perfect work of love. Every soul that lives purely in the knowledge of God, he said, is a witness by its life and its word, however it leaves the body. Dionysius said much the same of those who died nursing the sick in the plague. Their death seemed to lack nothing of martyrdom.
 
-  The martyrs were old and young, women and men, learned and simple. Bishop Dionysius lived through the killing and wrote down their names. But he tells what they did. What they felt and thought we can only guess.
+  The martyrs were old and young, women and men, learned and simple. Bishop Dionysius lived through the killing and wrote down some of their names. But he tells what they did. What they felt and thought we can only guess.
 
   After toleration came in 311 and 313, the martyrs were honored more in memory than met in life.
 manifestations:

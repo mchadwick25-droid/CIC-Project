@@ -67,6 +67,7 @@ use_note:
   - a Cappadocian position on inherited guilt, which we never worked out
   - Gregory of Nyssa's account of the bread as the teaching of every church among us
   - theosis as becoming God by nature, a misreading that Gregory of Nyssa's own words guard against
+  - mystery as a settled technical account of the bread and cup
   years:
     from: 360
     to: 394

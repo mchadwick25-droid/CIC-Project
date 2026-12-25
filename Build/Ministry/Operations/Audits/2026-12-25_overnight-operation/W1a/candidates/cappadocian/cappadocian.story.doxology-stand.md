@@ -95,7 +95,7 @@ use_note:
   not_for:
   - a claim that Basil plainly wrote that the Spirit is God
   - a claim that no council had ruled on any of the customs he lists
-  - the objectors' own reasons, which we do not have
+  - the objectors' own reasons, which we do not have, or the full argument from unwritten customs
   - a verbatim phrase from the treatise, since no rendering was checked
   years:
     from: 375
