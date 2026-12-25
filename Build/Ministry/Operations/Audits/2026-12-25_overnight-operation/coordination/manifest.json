@@ -9,34 +9,35 @@
   "W1a": {
    "branch": "claude/overnight-w1a",
    "session": "session_01JMNsSDuE8Lb8SG3zcjmmXw",
-   "state": "extending",
-   "commit": "2ec1261",
+   "state": "finished",
+   "commit": "033605a3",
    "scope": "alx cappadocian desert syr",
-   "next": "random sample"
+   "next": ""
   },
   "W1b": {
    "branch": "claude/overnight-w1b",
    "session": "session_01JMNsSEFmtcJzxdSpcCugAT",
-   "state": "extending",
-   "commit": "9a7e582",
+   "state": "stopped at a permission prompt for Mark; last corrections unsaved",
+   "commit": "9a7e582d",
    "scope": "lpc don gallic",
-   "next": "random sample"
+   "next": ""
   },
   "W1c": {
    "branch": "claude/overnight-w1c",
    "session": "session_01JMNsSBJhumiv7RC3AeXJxk",
-   "state": "resumed after a permission stall (06:32-06:47 UTC)",
-   "commit": "1714166c",
+   "state": "finished by a second session",
+   "commit": "b407c2c3",
    "scope": "ijc hal pahc rzg witt",
-   "next": "correction pass, random sample"
+   "next": "",
+   "second_session": "session_01JMNsSA5n1oxvVmJAw2z4pV"
   },
   "W2": {
    "branch": "claude/overnight-w2",
    "session": "session_01JMNsSBwXicD76qd41NMjfe",
    "state": "finished",
-   "commit": "f05a327",
+   "commit": "0ed15fbd",
    "scope": "library coverage",
-   "next": "under review"
+   "next": ""
   },
   "W3": {
    "branch": "claude/overnight-w3",
@@ -44,59 +45,79 @@
    "state": "finished",
    "commit": "1ac3cceb",
    "scope": "retrieval",
-   "next": "main code finding confirmed by coordinator"
+   "next": ""
   },
   "W4": {
    "branch": "claude/overnight-w4",
    "session": "session_01JMNsSASNzyvhdumE6JKU5C",
-   "state": "extending",
-   "commit": "607f76f1",
+   "state": "finished",
+   "commit": "134d76e7",
    "scope": "Church Family Tree",
-   "next": "random sample of people, traditions, councils"
+   "next": ""
   },
   "W4b": {
    "branch": "claude/overnight-w4b",
    "session": "session_01JMNsSAhqvuUUD2XsbnUNH1",
    "state": "finished",
-   "commit": "df954cac",
+   "commit": "e302a1be",
    "scope": "stories eras 1-5",
-   "next": "under review"
+   "next": ""
   },
   "W4c": {
    "branch": "claude/overnight-w4c",
    "session": "session_01JMNsSD5SzXsNXLQ7YvbZDo",
    "state": "finished",
-   "commit": "5b246d50",
+   "commit": "072ffce1",
    "scope": "stories eras 6-10",
-   "next": "under review"
+   "next": ""
   }
  },
  "review": {
   "R1": {
    "branch": "claude/overnight-review",
    "session": "session_01JMNsSAk8r5yu6ESJb7shME",
-   "state": "running",
-   "commit": "06fc3070",
+   "state": "finished",
+   "commit": "f05d88db",
    "scope": "W1a W1b W4",
    "next": ""
   },
   "R2": {
    "branch": "claude/overnight-review2",
    "session": "session_01JMNsSDFh97jEnZvyeN5ZTn",
-   "state": "running",
-   "commit": "cfe9c41",
+   "state": "finished",
+   "commit": "a1767216",
    "scope": "W1c W4c W2",
    "next": ""
   },
   "R3": {
    "branch": "claude/overnight-review3",
    "session": "session_01JMNsSBvdtu6CzX3pgCVats",
-   "state": "running",
-   "commit": "1015e65",
+   "state": "finished",
+   "commit": "a66275fe",
    "scope": "W4b",
    "next": ""
   }
  },
- "updated_utc": "2026-12-25T06:47:00Z",
- "scope_check": "06:46 UTC: every branch changes only the overnight folder"
+ "updated_utc": "2026-12-25T07:58:00Z",
+ "scope_check": "07:53 UTC: every branch changes only the overnight folder",
+ "second_wave": {
+  "W1d": {
+   "branch": "claude/overnight-w1d",
+   "session": "session_01JMNsSDXXA8RLiWeNbT2bBX",
+   "scope": "unopened records: ijc hal pahc",
+   "state": "running"
+  },
+  "W1e": {
+   "branch": "claude/overnight-w1e",
+   "session": "session_01JMNsSDBXdA2GPpNkoF25gT",
+   "scope": "unopened records: rzg witt",
+   "state": "running"
+  },
+  "W4d": {
+   "branch": "claude/overnight-w4d",
+   "session": "session_01JMNsSAnPmu3aYz2PoU6W1p",
+   "scope": "Church Family Tree tradition texts",
+   "state": "running"
+  }
+ }
 }
