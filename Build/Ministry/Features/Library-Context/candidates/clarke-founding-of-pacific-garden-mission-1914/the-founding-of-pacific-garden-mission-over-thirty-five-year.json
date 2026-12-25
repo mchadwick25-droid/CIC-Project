@@ -1,0 +1,432 @@
+{
+ "schema_version": 1,
+ "work_key": "clarke-founding-of-pacific-garden-mission-1914/the-founding-of-pacific-garden-mission-over-thirty-five-year",
+ "file": "clarke_founding-of-pacific-garden-mission_1914.txt",
+ "title": "Sarah Clarke's account of the founding of Pacific Garden Mission",
+ "row_ids": [
+  "clarke_founding-of-pacific-garden-mission_1914--the-founding-of-pacific-garden-mission-over-thirty-five"
+ ],
+ "work_lines": [
+  46,
+  1806
+ ],
+ "in_brief": "Sarah Clarke, co-founder of a Chicago rescue mission, tells how it began and how it was kept going. She adds verses, anecdotes and converts' own stories. It is a founder's grateful memoir, written to encourage others in Christian service.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is by Sarah D. Clarke. A leaf before the title names Col. George R. Clarke and Sarah D. Clarke as founders.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55,
+     "words": "By SARAH D. CLARKE"
+    },
+    {
+     "line": 29,
+     "words": "Col George R Clarke"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Her foreword says she gave the sketch in 1910 and was kept from printing it until 1914, when an accident gave her the opportunity. The copyright notice reads 1914.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 103,
+     "words": "I N the year 1910"
+    },
+    {
+     "line": 113,
+     "words": "ting it in print, 'til the year 1914"
+    },
+    {
+     "line": 63,
+     "words": "Copyright 1914"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "A friend persuaded her to write of her life and the mission's founding. She hoped it might encourage someone longing to be more used in Christian service.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "of a friend, was persuaded to"
+    },
+    {
+     "line": 109,
+     "words": "ing to be more used in the Master's"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The foreword has in view an \"anxious heart\" who wants to do more in God's service, so the book is written to encourage fellow believers.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "SOME — anxious heart"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a short mixed memoir: her life story, verses by husband and wife, recollections, conversion anecdotes, and converts' accounts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 506,
+     "words": "My Sixty-third Birthday"
+    },
+    {
+     "line": 813,
+     "words": "Reminiscences"
+    },
+    {
+     "line": 1175,
+     "words": "Autobiographies"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "Not all is her voice. An ode by Col. George Clarke is dated 1890, and a section headed \"Autobiographies\" prints converts' stories, several in the first person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 712,
+     "words": "Chicago, Feb. 22, 1890"
+    },
+    {
+     "line": 1175,
+     "words": "Autobiographies"
+    },
+    {
+     "line": 1368,
+     "words": "I was without home and friends"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The converts' accounts are not all from one time. William Sunday's is dated Chicago, September 1902.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1335,
+     "words": "Chicago, 111., September, 1902"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "She writes as a founder looking back on her own work and her late husband's, and interprets its turns as God's approval and care.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 314,
+     "words": "might find refuge, and in 1877"
+    },
+    {
+     "line": 361,
+     "words": "This was an indication of God's"
+    },
+    {
+     "line": 722,
+     "words": "God's Providential care in all the"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "She says she cannot record all the conversions, and that no eulogies are given to converts because exaggeration is common, though notices after two accounts praise men who had died.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 918,
+     "words": "I am not equal to the task"
+    },
+    {
+     "line": 1778,
+     "words": "there has been no eulogies given to any"
+    },
+    {
+     "line": 1547,
+     "words": "perhaps none has ever stood more"
+    },
+    {
+     "line": 1660,
+     "words": "the most wonderful trophy"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "She says the rescue mission opened in 1877 at 386 South Clark Street, after a Mission Sunday School begun with others in 1869. She calls it the first in the Northwest.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 314,
+     "words": "might find refuge, and in 1877"
+    },
+    {
+     "line": 208,
+     "words": "MISSION SUNDAY SCHOOL in"
+    },
+    {
+     "line": 316,
+     "words": "RESCUE MISSION — in the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Col. Clarke died on June 22, 1892. She says Harry Monroe, himself a convert at the mission, has led its meetings since then.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 483,
+     "words": "June 22, 1892, the Recording Angel"
+    },
+    {
+     "line": 383,
+     "words": "Harry Monroe, with his God"
+    },
+    {
+     "line": 827,
+     "words": "Harry Monroe, being one of the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "She says Dwight L. Moody named the mission \"Pacific Garden\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 870,
+     "words": "Moody, who named the Mission"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The book is written in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46,
+     "words": "The Founding of"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The text held is an uncorrected scan of the 1914 Chicago printing by the Bronson Canode Printing Company, with page numbers, stray marks and garbled closing lines.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Extracted unaltered"
+    },
+    {
+     "line": 65,
+     "words": "The Bronson Canode Printing Company"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The book has layers. Her tribute to her husband is dated Chicago, 1910, and she counts eighteen years since his death, but other notices record deaths in June 1912 and March 1913.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 808,
+     "words": "Chicago, 1910"
+    },
+    {
+     "line": 718,
+     "words": "Eighteen long years have passed"
+    },
+    {
+     "line": 1165,
+     "words": "On June 12, 1912"
+    },
+    {
+     "line": 1544,
+     "words": "On March 20, 1913"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title leaves, foreword and narrative, lines 1-460, for where the book was written; only the printer's city was found"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A question that turned her to souls",
+   "ref": "Her early life",
+   "lines": [
+    122,
+    182
+   ],
+   "anchor": {
+    "line": 156,
+    "words": "\"WHAT ARE YOU DOING TO"
+   },
+   "speaker": "Sarah D. Clarke",
+   "questions": [],
+   "establishes": "How she dates the start of her Christian life to 1855, and says what seemed an audible voice, asking about her heavenly home, gave her a passion for winning souls.",
+   "limit": "Her own recollection decades later; the voice is her report of her experience."
+  },
+  {
+   "id": "p2",
+   "label": "From fashionable calls to visiting the poor",
+   "ref": "Moving to Chicago",
+   "lines": [
+    185,
+    213
+   ],
+   "anchor": {
+    "line": 192,
+    "words": "— only an empty void — so changing"
+   },
+   "speaker": "Sarah D. Clarke",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "How she left social calls to visit poor families and joined others in starting a Mission Sunday School in 1869.",
+   "limit": "One woman's account of her own sense of calling."
+  },
+  {
+   "id": "p3",
+   "label": "Opening the rescue mission, and the work that grew from it",
+   "ref": "The first mission, 1877",
+   "lines": [
+    303,
+    401
+   ],
+   "anchor": {
+    "line": 328,
+    "words": "A little room with seating capac"
+   },
+   "speaker": "Sarah D. Clarke",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Her picture of the mission's start in a district emptied by the 1871 fire: a small room, drunken crowds, first conversions. She then claims long prison and hospital visiting and Chicago's first free kindergarten.",
+   "limit": "A founder's memory, written over thirty years later. That the mission and kindergarten were 'first' is her claim, and the visiting is stated without detail."
+  },
+  {
+   "id": "p4",
+   "label": "Paying for the mission",
+   "ref": "Now As to Finances",
+   "lines": [
+    410,
+    472
+   ],
+   "anchor": {
+    "line": 444,
+    "words": "so we placed ALL upon the altar"
+   },
+   "speaker": "Sarah D. Clarke",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "She says the couple gave their jewellery, that a mining investment then ran the mission nearly ten years, and that public aid later rescued it.",
+   "limit": "Her own summary without accounts or figures; one mission's case."
+  },
+  {
+   "id": "p5",
+   "label": "A drunkard hears that Jesus loves him",
+   "ref": "Melvin E. Trotter's account",
+   "lines": [
+    1341,
+    1450
+   ],
+   "anchor": {
+    "line": 1400,
+    "words": "that Jesus loved the drunkard"
+   },
+   "speaker": "Melvin E. Trotter",
+   "questions": [
+    "C1.S8"
+   ],
+   "establishes": "Trotter's account of failed pledges, despair, and turning to Christ at the mission after hearing that Jesus loved the drunkard.",
+   "limit": "One convert's testimony, printed by the founder of the mission where it happened."
+  },
+  {
+   "id": "p6",
+   "label": "An old unbeliever raises both hands",
+   "ref": "'Sunshine Harris'",
+   "lines": [
+    1568,
+    1655
+   ],
+   "anchor": {
+    "line": 1618,
+    "words": "I looked at one hand and it was so black"
+   },
+   "speaker": "Harris, as printed by Sarah D. Clarke; the closing paragraph is not his",
+   "questions": [
+    "C1.S8"
+   ],
+   "establishes": "Harris's account of long unbelief and drink, of buying a Testament on 4 August 1899 without knowing why, and of being helped to the altar one night after reading it.",
+   "limit": "A single testimony printed by the founder, followed by praise of him."
+  },
+  {
+   "id": "p7",
+   "label": "A prison visit",
+   "ref": "John Callahan's account",
+   "lines": [
+    1694,
+    1755
+   ],
+   "anchor": {
+    "line": 1716,
+    "words": "Mrs. Clarke, in her"
+   },
+   "speaker": "John Callahan",
+   "questions": [],
+   "establishes": "Callahan says Mrs. Clarke's visit to his jail cell, where he prayed on his knees, sowed a seed that later led to his commitment in a Minneapolis mission.",
+   "limit": "A convert's own retrospect; it also shows the mission's jail visiting from the receiving side."
+  }
+ ]
+}

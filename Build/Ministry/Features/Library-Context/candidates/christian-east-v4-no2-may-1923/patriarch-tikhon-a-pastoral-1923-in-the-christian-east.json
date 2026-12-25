@@ -1,0 +1,356 @@
+{
+ "schema_version": 1,
+ "work_key": "christian-east-v4-no2-may-1923/patriarch-tikhon-a-pastoral-1923-in-the-christian-east",
+ "file": "christian-east_v4-no2-may-1923.txt",
+ "title": "Patriarch Tikhon's pastoral calling Russia to repentance (in English, 1923)",
+ "row_ids": [
+  "christian-east_v4-no2-may-1923--patriarch-tikhon-a-pastoral-1923-in-the-christian-east"
+ ],
+ "work_lines": [
+  4125,
+  4192
+ ],
+ "in_brief": "A pastoral letter of the Russian Patriarch Tikhon, in English from a Belgrade newspaper of 6 April 1923. It names sin as the root of the nation's ruin and calls believers to weep and ask God's mercy. That date is the newspaper's, not the letter's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The journal prints this as a pastoral letter of Patriarch Tikhon, issued to the Russian nation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4125,
+     "words": "A PASTORAL OF THE PATRIARCH TIKHON"
+    },
+    {
+     "line": 4128,
+     "words": "issued by the Patriarch to the Russian Nation"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The journal's English was made from the Belgrade newspaper Novoye Vremya of 6 April 1923, so it is a translation of a newspaper's text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4129,
+     "words": "Ouy translation is made from the Belgrad Novoye Vremya"
+    },
+    {
+     "line": 4130,
+     "words": "of 6th April, 1923"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The date in the journal's note, 6 April 1923, belongs to the Belgrade newspaper. The letter itself may have been issued earlier.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4129,
+     "words": "Ouy translation is made from the Belgrad Novoye Vremya"
+    },
+    {
+     "line": 4130,
+     "words": "of 6th April, 1923"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Its closing appeal addresses those who remain faithful to their Church and native land, calling them his children.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4186,
+     "words": "Then weep, dear brethren, my children who abide faithful"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a call to national repentance: it names sin as the root of the country's misfortunes and asks all to weep and seek God's mercy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4133,
+     "words": "ies hidden root of our malady, of our distress"
+    },
+    {
+     "line": 4186,
+     "words": "Then weep, dear brethren"
+    },
+    {
+     "line": 4190,
+     "words": "clothe yourselves in sackcloth as did the men of Nineveh"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writer reads Russia's sufferings as following from its own sin, including an attempt to build heaven on earth without God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4135,
+     "words": "found there—in the sin which presses heavily down"
+    },
+    {
+     "line": 4160,
+     "words": "We desired to establish heaven on earth—but without God"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The letter speaks of hunger, fighting between brothers, desecrated churches and persecution stirred up against the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4161,
+     "words": "God is not mocked. And so we go famished and parched"
+    },
+    {
+     "line": 4151,
+     "words": "brother has armed himself against brother"
+    },
+    {
+     "line": 4170,
+     "words": "the desecration of its temples and holy things"
+    },
+    {
+     "line": 4165,
+     "words": "and stirring up persecution against the Church"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "It leans on Scripture, quoting Isaiah and Job and recalling Christ's refusal of temptation and the repentance of Nineveh.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4140,
+     "words": "Isaiah iii, 1-3"
+    },
+    {
+     "line": 4152,
+     "words": "Job xii, 25"
+    },
+    {
+     "line": 4159,
+     "words": "We have not renounced that temptation, as Christ"
+    },
+    {
+     "line": 4190,
+     "words": "the men of Nineveh"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The journal's editor says Tikhon kept out of political action and met Soviet demands when he could, but refused to become the Soviet government's tool.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 348,
+     "words": "Patriarch Tikhon. It will be enough to say here that, while he abstained"
+    },
+    {
+     "line": 349,
+     "words": "from political action, he refused altogether"
+    },
+    {
+     "line": 350,
+     "words": "Whenever he could comply with their demands, he did so"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editor says it is for such a letter and such a famine-time prayer that the Soviet government hopes the world will accept its decision to put the Patriarch to death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4194,
+     "words": "It is for such a pastoral and for such a prayer"
+    },
+    {
+     "line": 4195,
+     "words": "the famine, that the Soviet hopes to obtain the acquiescence"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The prayer printed after the letter, beginning \"To Thee, O Lord\", is a separate text that the editor says was issued during the famine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4194,
+     "words": "It is for such a pastoral and for such a prayer"
+    },
+    {
+     "line": 4198,
+     "words": "does our distressed land address its lamentation"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The same number's editorial is openly hostile to Soviet rule and calls most of its leaders \"Renegade Jews\". Those are the journal's words, not the Patriarch's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 596,
+     "words": "Renegade Jews that they are for the most part"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The journal gives the letter in English, as its own translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4129,
+     "words": "Ouy translation is made from the Belgrad Novoye Vremya"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "It is printed in The Christian East, May 1923. The scan damages the opening words and runs a page heading into the text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12,
+     "words": "May, 1923] (VoL. IV. No. 2"
+    },
+    {
+     "line": 4133,
+     "words": "ies hidden root of our malady"
+    },
+    {
+     "line": 4148,
+     "words": "THE GEORGIAN CATHOLICOS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The same number says the Patriarch was arrested in May 1922 and by degrees put under strict isolation. The newspaper it translates from is dated almost a year after that arrest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 382,
+     "words": "When, in May, 1922"
+    },
+    {
+     "line": 387,
+     "words": "developed into isolated and rigorous incarceration"
+    },
+    {
+     "line": 4130,
+     "words": "of 6th April, 1923"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "An account of his life in the same number says he openly condemned Bolshevik decrees and terror, and recalls an earlier epistle of his ending with an anathema on the Bolsheviks.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1809,
+     "words": "direct condemnation of the persecution of the Church"
+    },
+    {
+     "line": 1813,
+     "words": "The convicting epistle of the Patriarch, ending with an Anathema"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "for the day or year the pastoral was issued: the pastoral and its note, lines 4125-4198; editorial, lines 340-420"
+  },
+  {
+   "field": "place",
+   "looked_in": "the pastoral and its note, lines 4125-4198, for where it was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Sin as the root of Russia's misery",
+   "ref": "The first part of the pastoral",
+   "lines": [
+    4125,
+    4165
+   ],
+   "anchor": {
+    "line": 4160,
+    "words": "We desired to establish heaven on earth"
+   },
+   "speaker": "Patriarch Tikhon, in the journal's English; the first lines are the journal's note",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "How the Patriarch explains national ruin as the fruit of sin: weakness, violence between brothers, godless hopes of heaven on earth, hunger, and persecution of the Church.",
+   "limit": "One church leader speaking to his own nation in crisis, held only in translation by way of a newspaper; not a general doctrine of why people suffer."
+  },
+  {
+   "id": "p2",
+   "label": "A call for the whole nation to weep",
+   "ref": "The close of the pastoral",
+   "lines": [
+    4167,
+    4192
+   ],
+   "anchor": {
+    "line": 4186,
+    "words": "Then weep, dear brethren, my children who abide faithful"
+   },
+   "speaker": "Patriarch Tikhon, in the journal's English",
+   "questions": [],
+   "establishes": "A lament over Russia's destruction and a call to rich and poor, old and young, to repent in sackcloth like Nineveh and ask mercy.",
+   "limit": "A pastoral appeal in translation; it shows what he urged, not how people answered."
+  }
+ ]
+}

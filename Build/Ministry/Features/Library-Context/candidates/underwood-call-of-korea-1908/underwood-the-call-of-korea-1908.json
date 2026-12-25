@@ -26,6 +26,10 @@
     {
      "line": 43,
      "words": "YEARS  A  MISSIONARY  IN  KOREA"
+    },
+    {
+     "line": 2,
+     "words": "Presbyterian missionary in Korea"
     }
    ]
   },
@@ -75,8 +79,8 @@
      "words": "the  people  of  America  to  realize"
     },
     {
-     "line": 5573,
-     "words": "Korea's  crisis"
+     "line": 5579,
+     "words": "Korea's  crisis  hour"
     }
    ]
   },
@@ -211,6 +215,46 @@
      "words": "nothing was stripped, normalized or corrected"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Underwood says Peter, the first baptised Korean, was martyred in 1791. Dallet's Catholic history of 1874 says he was beheaded in 1801 without taking back his denial of the faith, and was no martyr.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4620,
+     "words": "Peter,  who  was  baptized  in  1783"
+    },
+    {
+     "line": 20309,
+     "words": "Pierre Ni Seng-houn-i",
+     "file": "dallet_histoire-de-l-eglise-de-coree-t1-fra_1874.txt"
+    },
+    {
+     "line": 20362,
+     "words": "marcha à la mort avec",
+     "file": "dallet_histoire-de-l-eglise-de-coree-t1-fra_1874.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Underwood calls his table of church growth partial, and reaches his totals for all the Protestant missions by what he calls a conservative computation from known facts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5494,
+     "words": "This  table,  partial  though  it  be"
+    },
+    {
+     "line": 5502,
+     "words": "Making  a  conservative  computation"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -221,7 +265,7 @@
    "ref": "Chapter III, the end of Shamanism",
    "lines": [
     3264,
-    3308
+    3306
    ],
    "anchor": {
     "line": 3305,
@@ -231,15 +275,15 @@
    "questions": [
     "C13.S2"
    ],
-   "establishes": "He says belief in demon possession is common, and tells how village Christians kept praying for a girl until, he says, she rose healed.",
-   "limit": "Underwood's telling of one case. He says native exorcists are claimed to succeed in very few cases."
+   "establishes": "He says belief in demon possession is common, and tells how village Christians prayed and fasted for a girl until, he says, she rose healed.",
+   "limit": "Underwood's telling of one case. He himself speaks of people said to be possessed who were, to say the least, not of sound mind."
   },
   {
    "id": "p2",
    "label": "No attack on the old religions",
    "ref": "Chapter III, end",
    "lines": [
-    3309,
+    3308,
     3345
    ],
    "anchor": {
@@ -250,7 +294,7 @@
    "questions": [
     "C11.S6"
    ],
-   "establishes": "He calls Shamanism the hardest opponent, says missionaries usually attack no religion but hold up Christ, and says many Koreans had already lost faith in the old ones.",
+   "establishes": "He calls Shamanism the most stubborn opponent, says missionaries usually attack no religion but hold up Christ, before whom no other faith can live, and says Koreans were already losing faith in old ones.",
    "limit": "A missionary's own account of his approach and of Korean opinion."
   },
   {
@@ -269,7 +313,7 @@
    "questions": [
     "C6.S9"
    ],
-   "establishes": "English classes drew Koreans; Mr. No came to learn about Christianity, took two Gospels in Chinese, and was baptised on 11 July 1886.",
+   "establishes": "English classes drew Koreans; Mr. No came secretly to learn about Christianity, slipped away with two Gospels in Chinese, and was baptised on 11 July 1886.",
    "limit": "Underwood's memory of the mission's first convert of its own work; other Koreans had already been converted through Ross in China."
   },
   {
@@ -278,7 +322,7 @@
    "ref": "Chapter IV",
    "lines": [
     3971,
-    4062
+    4054
    ],
    "anchor": {
     "line": 3975,
@@ -308,7 +352,7 @@
    "questions": [
     "C8.S7"
    ],
-   "establishes": "Women evangelists, hospitals and girls' schools; he says few women could read, and the first pupils were very poor children.",
+   "establishes": "Missionary women teach and evangelise; there are women's hospitals and girls' schools. He says few women could read, and the first pupils were very poor children.",
    "limit": "The mission's own description of its work and aims, not Korean women's words."
   },
   {
@@ -328,14 +372,15 @@
     "C9.S1"
    ],
    "establishes": "He says Catholicism reached Korea through Chinese books, persecution followed its refusal of ancestor rites, and hundreds or perhaps thousands died rather than deny Christ.",
-   "limit": "A Protestant's brief summary of another church's history; its dates and numbers should be checked against fuller sources."
+   "limit": "A Protestant's brief summary of another church's history. Dallet's Catholic history contradicts it on the death of Peter, the first baptised.",
+   "read_with": "Dallet, History of the Church of Korea, volume 1"
   },
   {
    "id": "p7",
    "label": "Ross, McIntyre and Soh Sang Ryun",
    "ref": "Chapter V",
    "lines": [
-    4730,
+    4735,
     4778
    ],
    "anchor": {

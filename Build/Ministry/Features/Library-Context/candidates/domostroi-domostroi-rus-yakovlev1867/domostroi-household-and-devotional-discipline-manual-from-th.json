@@ -259,12 +259,29 @@
      "words": "Благословляю азъ многогрешный (им. рекъ)"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "In the letter Sylvester says he raised orphans in Novgorod and \"here in Moscow\", so the letter presents itself as written in Moscow. This does not settle where the whole book was made.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7157,
+     "words": "ротъ и работныхъ и убогихъ, мужеска полу и женска, и въ"
+    },
+    {
+     "line": 7158,
+     "words": "Нов* град* и зд*ся"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
-   "looked_in": "editor's introduction (lines 215-300), opening preface and the letter to Anfim; no place of composition found there"
+   "looked_in": "for the book as a whole: editor's introduction (lines 224-297) and the opening preface (lines 309-370); for the letter see c16"
   },
   {
    "field": "occasion",
@@ -410,7 +427,7 @@
     "C8.S8"
    ],
    "establishes": "A disobedient wife, son or daughter may be whipped, in private, painfully, by the measure of the fault. Anger is forbidden, as are blows to ear, face or heart, and staff, iron or wood.",
-   "limit": "It sanctions physical punishment and is this manual's rule, not proof of practice or the church's whole teaching. Take care with anyone affected by violence."
+   "limit": "One manual's rule, not proof of practice. Its first chapter (lines 566-567) tells a son to correct his household without force, wounds or heavy labour. Take care with anyone affected by violence."
   },
   {
    "id": "p8",

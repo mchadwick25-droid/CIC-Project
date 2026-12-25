@@ -15,17 +15,13 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The library's file header names Caspar Schwenckfeld von Ossig as author. No name was read on the scanned title page, so the attribution here rests on the library's record.",
+   "statement": "The library's file header names Caspar Schwenckfeld von Ossig as author. The attribution here rests on that header, not on a name read in the work itself.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 2,
      "words": "Creator: Caspar Schwenckfeld von Ossig (1489-1561)"
-    },
-    {
-     "line": 68,
-     "words": "M. D. XXXIIIL"
     }
    ]
   },
@@ -62,17 +58,29 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "The preface says he had put off revising this confession and now issues it himself, so that everyone may see more clearly what he holds about the Lord's Supper.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The scan scrambles the preface's opening. It seems to say this confession had come to light through God's providence, so he looked it over and now issues it himself, to make his belief clearer.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 125,
+     "words": "lag kommen / hab ich mirs ain vꝛsach sein la"
+    },
     {
      "line": 131,
      "words": "diss mein bekandtnuß des glaubens"
     },
     {
      "line": 135,
-     "words": "auffgeschuben / nun durch Gottes schickung fan ="
+     "words": "nun durch Gottes schickung"
+    },
+    {
+     "line": 137,
+     "words": "felbig zuͤüberschen"
+    },
+    {
+     "line": 142,
+     "words": "selbs außgehn lassen"
     },
     {
      "line": 143,
@@ -94,6 +102,10 @@
     {
      "line": 150,
      "words": "nyeverletignet/ auch / wills Gott / nymmer verleüg⸗"
+    },
+    {
+     "line": 151,
+     "words": "das ich gern diss gehaimnuß"
     }
    ]
   },
@@ -151,7 +163,7 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "It sends readers who want fuller explanation to his two earlier apologies.",
+   "statement": "It sends readers who want fuller explanation to two earlier Apologies.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -229,7 +241,7 @@
    "label": "Why he writes: presence affirmed, understood spiritually",
    "ref": "Preface",
    "lines": [
-    128,
+    124,
     188
    ],
    "anchor": {
@@ -241,7 +253,7 @@
     "C7.S2"
    ],
    "establishes": "He says he has never denied Christ's presence and feeding in the Supper, and asks that all honour and working power be given to Christ and his living word, not to outward things.",
-   "limit": "His own account of his past teaching, given in his defence. The preface breaks off raggedly in the scan."
+   "limit": "His own account of his past teaching, given in his defence. The scan has moved two lines of the opening sentence above the heading, and the preface ends raggedly."
   },
   {
    "id": "p2",
@@ -249,7 +261,7 @@
    "ref": "First answers",
    "lines": [
     189,
-    500
+    504
    ],
    "anchor": {
     "line": 338,
@@ -307,7 +319,7 @@
    "ref": "Objection from Paul's words",
    "lines": [
     2414,
-    2530
+    2532
    ],
    "anchor": {
     "line": 2492,
@@ -329,10 +341,10 @@
     2776
    ],
    "anchor": {
-    "line": 2666,
-    "words": "leiplichen Bꝛot vnnd weine in deß Herꝛen Nachtmal über⸗"
+    "line": 2645,
+    "words": "das sichtbarlich Sacrament / vnd das bꝛot des Herꝛen / nit"
    },
-   "speaker": "Schwenckfeld, in his own voice",
+   "speaker": "An objecting question and Schwenckfeld's answer",
    "questions": [
     "C7.S2"
    ],

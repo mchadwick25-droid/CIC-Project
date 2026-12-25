@@ -1,0 +1,432 @@
+{
+ "schema_version": 1,
+ "work_key": "john-of-the-cross-dark-night-canticle-living-flame/the-dark-night-of-the-soul-with-the-spiritual-canticle-and-t",
+ "file": "john-of-the-cross_dark-night-canticle-living-flame_lewis1891.txt",
+ "title": "The Dark Night of the Soul, the Spiritual Canticle and the Living Flame of Love (John of the Cross, Lewis translation)",
+ "row_ids": [
+  "john-of-the-cross_dark-night-canticle-living-flame_lewis1891--dark-night"
+ ],
+ "work_lines": [
+  455,
+  20505
+ ],
+ "in_brief": "Three works by John of the Cross, each a poem with his own explanation, in David Lewis's English. They trace how the soul is purified and drawn toward union with God. The Dark Night explanation stops at the third stanza. A note says the Canticle poem was made in prison at Toledo.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Three works of the same kind: stanzas of poetry followed by the author's explanation, stanza by stanza and line by line. They are the Dark Night, Spiritual Canticle and Living Flame of Love.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 464,
+     "words": "ARGUMENT. The stanzas to be explained"
+    },
+    {
+     "line": 6492,
+     "words": "SPIRITUAL CANTICLE OF THE SOUL"
+    },
+    {
+     "line": 16619,
+     "words": "PROLOGUE. It is not without some"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The title page gives the works as Saint John of the Cross's, of the Order of Our Lady of Carmel, translated by David Lewis.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 81,
+     "words": "SAINT lOHN OF THE CROSS,"
+    },
+    {
+     "line": 84,
+     "words": "TRANSLATED BY"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is David Lewis's English translation in its second, revised edition, London, Thomas Baker, 1891, in scanned text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "TRANSLATED BY"
+    },
+    {
+     "line": 89,
+     "words": "SECOND EDITION, REVISED."
+    },
+    {
+     "line": 91,
+     "words": "THOMAS BAKER, SOHO SQUARE"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A note says the Canticle's poem was made in prison at Toledo, and the commentary was written later at Anne of Jesus's request and addressed to her.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 6513,
+     "words": "This canticle was made by the Saint when he was in the prison"
+    },
+    {
+     "line": 6515,
+     "words": "at whose request he wrote"
+    },
+    {
+     "line": 7845,
+     "words": "the spiritual canticle Adonde Te escondiste",
+     "file": "john-of-the-cross_life_lewis1873.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "A note places the Living Flame stanzas after John's escape from the friars' prison in Toledo, with the commentary written for doña Ana de Peñalosa, a penitent.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16712,
+     "words": "These stanzas were written after the saint's escape"
+    },
+    {
+     "line": 16714,
+     "words": "request of dona Ana de Penalosa"
+    },
+    {
+     "line": 7850,
+     "words": "request of his penitent, Dona Ana de Penalosa",
+     "file": "john-of-the-cross_life_lewis1873.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "John says he explains the Living Flame stanzas at the request of others, having put it off because the matter is so inward.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16621,
+     "words": "It is not without some unwillingness that, at the requests"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "In the Canticle he says he writes for those whom God has led beyond the state of beginners, and treats beginners' matters only briefly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6584,
+     "words": "second is, that I am addressing those who have received"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The Dark Night treats souls whom God is drawing from beginners, who meditate, into contemplation. He calls the night of spirit the portion of very few.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 642,
+     "words": "drawing them out of the state of beginners"
+    },
+    {
+     "line": 1489,
+     "words": "spiritual night is the portion of very few"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "In the Canticle and Living Flame prologues he submits what he says to the Church and says he relies on Holy Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6605,
+     "words": "submit myself to higher judgments"
+    },
+    {
+     "line": 16630,
+     "words": "submit the whole to the better judgment"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "John warns that the Canticle's stanzas cannot be fully explained, that his explanation is general, and that readers are not bound by it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6554,
+     "words": "Indeed I do not purpose any such thing"
+    },
+    {
+     "line": 6563,
+     "words": "though I do put forth a particular explanation, still others"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The Dark Night's Argument speaks of eight stanzas, but the printed explanation ends after treating the third briefly. The 1906 editor of the Ascent calls the work unfinished.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 470,
+     "words": "explain the two spiritual purgations"
+    },
+    {
+     "line": 6437,
+     "words": "In which the third stanza is briefly explained"
+    },
+    {
+     "line": 6487,
+     "words": "END OF THE DARK NIGHT."
+    },
+    {
+     "line": 1391,
+     "words": "is left unfinished",
+     "file": "john-of-the-cross_ascent-of-mount-carmel_lewis1906.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "In the Canticle he calls Teresa of Jesus 'our mother', praises what she wrote on ecstasies, and hopes to see her writings published soon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10000,
+     "words": "Teresa of Jesus, has written admirably on this matter"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "The hope to see Teresa's writings published suggests that this part of the Canticle commentary was written before her works had appeared in print.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10001,
+     "words": "whose writings I hope in God to see published soon"
+    },
+    {
+     "line": 1282,
+     "words": "expresses the hope that they would soon be published",
+     "file": "john-of-the-cross_ascent-of-mount-carmel_lewis1906.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Zimmerman, writing in 1906, dates the Dark Night to 1578 and the explanations of the Spiritual Canticle and Living Flame to 1584.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1211,
+     "words": "in 1578; an explanation of the",
+     "file": "john-of-the-cross_ascent-of-mount-carmel_lewis1906.txt"
+    },
+    {
+     "line": 1213,
+     "words": "in 1584. Besides these",
+     "file": "john-of-the-cross_ascent-of-mount-carmel_lewis1906.txt"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The 1914 Spanish editor says the Canticle poem was begun in the Toledo prison, continued at Baeza and finished at Granada, and dates the Living Flame poem at Granada between 1581 and 1584.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7404,
+     "words": "en la cárcel de Toledo; le continuó",
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt"
+    },
+    {
+     "line": 7411,
+     "words": "La segunda fué compuesta en Granada",
+     "file": "john-of-the-cross_cautelas-avisos-cartas-poesias-spa_gerardo1914.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "language",
+   "statement": "The held text is English. Zimmerman says John's works were first published in Spanish in 1619, and that Lewis's English translation first appeared in 1864.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1590,
+     "words": "The works of S. John of the Cross were first",
+     "file": "john-of-the-cross_ascent-of-mount-carmel_lewis1906.txt"
+    },
+    {
+     "line": 1601,
+     "words": "only English translation of S.",
+     "file": "john-of-the-cross_ascent-of-mount-carmel_lewis1906.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The night of sense and the signs that mark it",
+   "ref": "Dark Night, Book I, chs. 8-9",
+   "lines": [
+    1473,
+    1808
+   ],
+   "anchor": {
+    "line": 1586,
+    "words": "walking in the way of this night"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C14.S2",
+    "C7.S3"
+   ],
+   "establishes": "He describes dryness in prayer as God weaning beginners, and gives tests to tell it from sin, lukewarmness or bodily and melancholy causes.",
+   "limit": "A spiritual director's account of one kind of dryness in contemplative life. It should not be applied to every low mood or unanswered prayer."
+  },
+  {
+   "id": "p2",
+   "label": "The soul that thinks God has cast it off",
+   "ref": "Dark Night, Book II, chs. 6-7",
+   "lines": [
+    3213,
+    3600
+   ],
+   "anchor": {
+    "line": 3243,
+    "words": "thought that God has abandoned it"
+   },
+   "speaker": "John of the Cross, quoting the Psalms, Jonah, Job and Lamentations",
+   "questions": [
+    "C14.S2",
+    "C14.S3"
+   ],
+   "establishes": "In the night of spirit the soul feels abandoned by God and by creatures and fears it will last for ever. He voices this through the Psalms, Jonah, Job and Lamentations.",
+   "limit": "He speaks of a purifying stage in advanced contemplation, which he calls rare. It is not general teaching about grief or despair."
+  },
+  {
+   "id": "p3",
+   "label": "The night compared with purgatory",
+   "ref": "Dark Night, Book II, ch. 12",
+   "lines": [
+    4348,
+    4481
+   ],
+   "anchor": {
+    "line": 4362,
+    "words": "world they are purified by fire"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "He compares the soul's purifying by love in this life with the purifying by fire of the predestinate in the next.",
+   "limit": "A comparison made to explain contemplation, not a full teaching on purgatory.",
+   "read_with": "Lines 3365-3379, where he says a soul perfectly purified in this life enters purgatory for only a moment or not at all."
+  },
+  {
+   "id": "p4",
+   "label": "God hidden within the soul",
+   "ref": "Spiritual Canticle, Stanza I",
+   "lines": [
+    7169,
+    7345
+   ],
+   "anchor": {
+    "line": 7296,
+    "words": "hidden in essence and in presence"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C2.S6",
+    "C14.S2"
+   ],
+   "establishes": "Neither strong spiritual feelings nor dryness prove God's presence or absence; God is hidden within the soul and is to be sought there in love.",
+   "limit": "His reading of a poetic line through the Song of Songs and other Scripture, for people seeking contemplative union."
+  },
+  {
+   "id": "p5",
+   "label": "The spiritual marriage and the road to it",
+   "ref": "Spiritual Canticle, Stanza XXII",
+   "lines": [
+    12235,
+    12462
+   ],
+   "anchor": {
+    "line": 12270,
+    "words": "reaches the state of spiritual marriage"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "He sets out stages: trials and meditation, contemplation, spiritual betrothal, then spiritual marriage, which he calls the very highest state.",
+   "limit": "His own map of the soul's progress, given in bridal imagery and following the order of his poem. It describes contemplative union, not a timetable for every believer."
+  },
+  {
+   "id": "p6",
+   "label": "Three blind guides, beginning with the director",
+   "ref": "Living Flame, Stanza III",
+   "lines": [
+    18848,
+    19260
+   ],
+   "anchor": {
+    "line": 18856,
+    "words": "if the soul intrusts itself to a blind guide"
+   },
+   "speaker": "John of the Cross",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He warns of three blind guides, the director, the devil and the soul itself, and faults directors who keep souls in beginners' methods of prayer.",
+   "limit": "Advice on directing people in contemplative prayer. It is not a general judgement on priests or church leaders.",
+   "read_with": "Lines 19613-19780, where he turns to the devil and then the soul itself as blind guides."
+  }
+ ]
+}

@@ -10,7 +10,7 @@
   1363,
   13292
  ],
- "in_brief": "Slavonic writings on the abbot Sergius of Radonezh, printed for September 25: a Life by Pachomius, a longer Life under Epiphanius's name, and a Praise. They are devotees' accounts, full of miracles. They show monastic common life, poverty, leadership and veneration of a saint.",
+ "in_brief": "Slavonic writings on the abbot Sergius of Radonezh, printed for September 25: a Life by Pachomius, a longer Life under Epiphanius's name, and a Praise. They are devotees' accounts, full of visions and healings. The second Life's manuscript also carried Pachomius's material, and the two Lives give different death years.",
  "claims": [
   {
    "id": "c1",
@@ -69,6 +69,10 @@
     {
      "line": 5247,
      "words": "находится только въ Успенскомъ спискЪ"
+    },
+    {
+     "line": 5183,
+     "words": "въ концЪ. Въ Царскомть"
     },
     {
      "line": 5248,
@@ -286,7 +290,7 @@
    "ref": "Second Life, prologue",
    "lines": [
     5170,
-    5450
+    5571
    ],
    "anchor": {
     "line": 5221,

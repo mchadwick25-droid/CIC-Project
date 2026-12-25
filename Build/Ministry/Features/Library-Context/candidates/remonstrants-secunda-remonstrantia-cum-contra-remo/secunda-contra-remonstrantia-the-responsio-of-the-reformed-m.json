@@ -1,0 +1,373 @@
+{
+ "schema_version": 1,
+ "work_key": "remonstrants-secunda-remonstrantia-cum-contra-remo/secunda-contra-remonstrantia-the-responsio-of-the-reformed-m",
+ "file": "remonstrants_secunda-remonstrantia-cum-contra-remonstrantia-lat_orlers1617.txt",
+ "title": "The Contra-Remonstrants' answer to the Second Remonstrance (Latin, 1617)",
+ "row_ids": [
+  "remonstrants_secunda-remonstrantia-cum-contra-remonstrantia-lat_orlers1617--secunda-contra-remonstrantia-the-responsio-of-the-reformed"
+ ],
+ "work_lines": [
+  943,
+  7514
+ ],
+ "in_brief": "The answer of Reformed ministers of Holland and West Friesland to the Remonstrants' second petition, given to the provincial States in August 1617, here in Latin. It argues that the Remonstrants bring in new teaching, answers charges of novelty, and asks for a national synod. The scan is poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "It is issued as the reply of the Reformed ministers of Holland and West Friesland, who call themselves Reformed pastors and are commonly called Contra-Remonstrants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 955,
+     "words": "CLESIARVM Hollandicarum Miniftrorum"
+    },
+    {
+     "line": 1009,
+     "words": "opponunt , C o n t r a-R emonstrantes vocantur"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The held file's header says the host library's catalogue connects this answer with Jacobus Trigland's Dutch counter-remonstrance and with Jacobus Taurinus. The individual writers are not named on its title.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "the Responsio; the host catalogue names Jacobus Trigland's"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Its title says it was presented to the States of Holland and West Friesland in August 1617.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 963,
+     "words": "Exhibita m confejfu lUuftr. Ordinum Hottandiz"
+    },
+    {
+     "line": 965,
+     "words": "Weft-Frijid in Augujio bujus anni i6ij."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "It addresses the States of Holland and West Friesland. The Latin printing says it was translated so that foreign Reformed churches could learn of the Dutch quarrel.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1016,
+     "words": "ad Illuftr. DD. Ordinum, ac fimuletiam Eccleiiarumnoftrarum"
+    },
+    {
+     "line": 75,
+     "words": "Ex Belgicis in LatiwtmUnguamfideliter tranjlau}ut ex iis Refefmm"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "It answers the Remonstrants' second petition, which denied that they introduce novelties and said the ministers who opposed them were the innovators.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 999,
+     "words": "Remonstrantes nunc vocantur, haud ita pridem irerum"
+    },
+    {
+     "line": 1004,
+     "words": "tnnm eft, ipfos injufteaccufanquod"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It speaks for one party: it holds that the Remonstrants wrongly excuse their new teaching and unjustly accuse other Reformed pastors.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1019,
+     "words": "Remonftrantes de introdudione Novitatum m hafce Ecclefias"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A formal reply to a petition, defending the writers and ending with requests to the States. It takes the opponents' points one by one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1014,
+     "words": "formati Paftores neceffanum atque opera?pretmm judicaviu)us>"
+    },
+    {
+     "line": 7440,
+     "words": "Quamobrem poftremo nos"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The Latin is a translation from Dutch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "Ex Belgicis in LatiwtmUnguamfideliter tranjlau}ut"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The held copy is the Leiden printing by Johannes Orlers, 1617, where the answer follows the Remonstrants' Second Remonstrance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "Lvgdvni-BatavorVm,"
+    },
+    {
+     "line": 81,
+     "words": "Apud Iohaknem OrlekSj 1617."
+    },
+    {
+     "line": 65,
+     "words": "feu Refponfio ad eam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan, with long s read as f and many garbled words. Check any wording against page images before quoting it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the 1617 typography's long s as f throughout"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Charges about the opponents' motives, such as that they are preparing the way for Socinian errors, are one side's accusations in a live quarrel.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2967,
+     "words": "monftrantium mtentionem, quinque hiice de Pradeftinatione"
+    },
+    {
+     "line": 2969,
+     "words": "quorumerrorum&portentorum Socinianorura"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "It argues from Scripture, the Belgic churches' Confession and Catechism, earlier synods and church fathers, above all Augustine against the Pelagians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5778,
+     "words": "manis fcriptis etiam habemus Confcllionem & Catechefin"
+    },
+    {
+     "line": 1254,
+     "words": "prascipuiextiterunt Augufiinm ,Profper , & Fulgentius"
+    },
+    {
+     "line": 5442,
+     "words": "hajij. Item in Sjnodo Nationali Hagienfi"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Do the Church Fathers support either side?",
+   "ref": "Answer on antiquity",
+   "lines": [
+    1194,
+    1292
+   ],
+   "anchor": {
+    "line": 1256,
+    "words": "tenti fumus, libenterque admittimus"
+   },
+   "speaker": "The Reformed ministers, answering the Remonstrants' appeal to antiquity",
+   "questions": [
+    "C4.S3",
+    "C6.S4"
+   ],
+   "establishes": "Earlier Fathers did not treat these points squarely; they accept judgment by later ones, above all Augustine, Prosper and Fulgentius, who they say reject the Remonstrant view, though Scripture should decide.",
+   "limit": "One party's reading of church history in 1617, not a neutral survey of the Fathers."
+  },
+  {
+   "id": "p2",
+   "label": "Does God create some people to be damned?",
+   "ref": "First alleged novelty",
+   "lines": [
+    4509,
+    4611
+   ],
+   "anchor": {
+    "line": 4581,
+    "words": "Deum neminem ab aeterno deftinaffead interitum"
+   },
+   "speaker": "The Reformed ministers, answering the Remonstrants' first charge of novelty",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "They deny that God made anyone simply to perish without regard to sin; God appoints none to destruction except justly for their own sin. The phrase is harsh and rare.",
+   "limit": "A defence by one party, naming its own teachers. It still affirms eternal predestination and reprobation."
+  },
+  {
+   "id": "p3",
+   "label": "Whose sins did Christ bear?",
+   "ref": "Fourth alleged novelty",
+   "lines": [
+    4956,
+    5010
+   ],
+   "anchor": {
+    "line": 5000,
+    "words": "cclliguntur non finguli homines, fed magna llla multitudo"
+   },
+   "speaker": "The Reformed ministers, explaining question 37 of the Catechism",
+   "questions": [
+    "C1.S3",
+    "C4.S3"
+   ],
+   "establishes": "Christ bore wrath for the sins of the whole human race, meaning all believers of every time and kind, not every single person; God's wrath remains on unbelievers.",
+   "limit": "The disputed reading of one catechism answer; the Remonstrants, as reported here, read \"whole race\" as each person."
+  },
+  {
+   "id": "p4",
+   "label": "Grace that cannot be resisted",
+   "ref": "Sixth alleged novelty",
+   "lines": [
+    5201,
+    5259
+   ],
+   "anchor": {
+    "line": 5219,
+    "words": "converfione hominir ejuimodieireinternam atque ita efhcace"
+   },
+   "speaker": "The Reformed ministers, answering the Remonstrants",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "They dislike the word irresistible but teach that the Spirit's inward work in conversion actually produces faith and effectually removes all resistance from the corrupt will.",
+   "limit": "A party statement in technical terms. These lines are badly scanned in places."
+  },
+  {
+   "id": "p5",
+   "label": "Are believers' children who die in infancy saved?",
+   "ref": "Seventh alleged novelty",
+   "lines": [
+    5261,
+    5302
+   ],
+   "anchor": {
+    "line": 5269,
+    "words": "I reipft contrarmm non ofiendunt : ac proinde fideles parentes"
+   },
+   "speaker": "The Reformed ministers, quoting their earlier declaration",
+   "questions": [
+    "C4.S2",
+    "C3.S7"
+   ],
+   "establishes": "They say covenant children are to be held among God's elect, so believing parents have no cause to doubt the salvation of infants who die in infancy.",
+   "limit": "Concerns children of believers. A side note on another minister says Scripture distinguishes them from children outside the covenant."
+  },
+  {
+   "id": "p6",
+   "label": "Who may be kept from communion or from teaching",
+   "ref": "Ninth alleged novelty",
+   "lines": [
+    5366,
+    5563
+   ],
+   "anchor": {
+    "line": 5482,
+    "words": "Hoc enim fierietiam potTet , in Ecclefiis"
+   },
+   "speaker": "The Reformed ministers, answering the charge that they condemn Remonstrants",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "A quiet private member may be borne with but not made a teacher; quiet Remonstrant ministers were not declared unfit for communion; for outspoken ones, a national synod should judge.",
+   "limit": "The writers' own account of their practice, given to the civil rulers. The opponents' experience may differ."
+  },
+  {
+   "id": "p7",
+   "label": "Scripture, and the standing of the Confession and Catechism",
+   "ref": "Tenth alleged novelty",
+   "lines": [
+    5742,
+    5846
+   ],
+   "anchor": {
+    "line": 5762,
+    "words": "ruateai: ac proindcharc fcripta nullo errori obnoxiaefTe poffc."
+   },
+   "speaker": "The Reformed ministers, on subscription",
+   "questions": [
+    "C5.S1",
+    "C6.S4"
+   ],
+   "establishes": "Only the Old and New Testaments are inspired and free from error; Confession and Catechism are human writings open to correction, yet ministers should subscribe them to keep agreement.",
+   "limit": "One church party's rule for its ministers. It does not show how widely ministers or members accepted it."
+  },
+  {
+   "id": "p8",
+   "label": "The plea for a national synod",
+   "ref": "Closing petition",
+   "lines": [
+    7440,
+    7514
+   ],
+   "anchor": {
+    "line": 7482,
+    "words": "placcat> una cum aliis Federatis Provinciis,atTentiri"
+   },
+   "speaker": "The Reformed ministers, petitioning the States",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "They ask the States to stop novelties, agree to the long-promised national synod under the supreme magistrate, and meanwhile let their churches worship without penalties.",
+   "limit": "Written before the synod it asks for; complaints of fines, exile and prison are the writers' own."
+  }
+ ]
+}

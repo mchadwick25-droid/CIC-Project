@@ -1,0 +1,370 @@
+{
+ "schema_version": 1,
+ "work_key": "birgitta-vita-auctoribus-petro-et-petro-in-scripto/life-of-birgitta-by-her-confessors-prior-peter-and-master-pe",
+ "file": "birgitta_vita-auctoribus-petro-et-petro-in-scriptores-rerum-suecicarum-3-lat_annerstedt1876.txt",
+ "title": "Life of Birgitta of Sweden by her confessors, Master Peter and Prior Peter",
+ "row_ids": [
+  "birgitta_vita-auctoribus-petro-et-petro-in-scriptores-rerum-suecicarum-3-lat_annerstedt1876--life-of-birgitta-by-her-confessors-prior-peter-and-master-peter-scriptores-rerum-suecicarum-iii"
+ ],
+ "work_lines": [
+  47124,
+  49032
+ ],
+ "in_brief": "A Latin life of Birgitta headed as the work of her two confessors, given to a church inquiry in 1373 according to its editor. It tells her childhood, marriage, revelations, penances and death to show her sanctity. Its editor judges it the oldest life.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Life is headed as the work of Master Peter, first confessor at Vadstena, and Peter, prior of Alvastra, both confessors of Birgitta.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47130,
+     "words": "AUCTORIBUS MAGISTRO PETRO, PRIMO CONFESSORE VADSTENENSI ET PETRO, PRIORE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Annerstedt prints it from a paper manuscript written about 1400, now in the Royal Library at Stockholm, among the papers of her canonization.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47134,
+     "words": "Reperitur hzc vita in codice papyraceo circa an. 1400 scripto"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Annerstedt reports that the two Peters handed a paper quire with her life and some miracles to a bishop's inquiry at Montefiascone on 17 December 1373.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47136,
+     "words": "Inserta est relationi episcopi Spoletani de inquisitione"
+    },
+    {
+     "line": 47138,
+     "words": "ubi die 17 Decembris an. 1373 duo supradicti Petri"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Annerstedt judges this the oldest Life of Birgitta and the source from which the other Lives came, directly or indirectly.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 47158,
+     "words": "Ceteris autem non solum vetustior est nostra vita, sed etiam ipsa origo"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The authors write as her confessors and witnesses to her sanctity, saying they often saw what she had foretold come true.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48371,
+     "words": "oculares, quas nos vidimus sepissime"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The Life is in Latin. It says Birgitta wrote or spoke her revelations in her mother tongue and her confessors had them put faithfully into Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48275,
+     "words": "vel illa verba diuinitus ei data scribebat in lingua sua"
+    },
+    {
+     "line": 48277,
+     "words": "fidelissime a nobis confessoribus suis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "It is a saint's life told in short headed episodes, from her ancestry and childhood through marriage, widowhood, revelations, virtues and wonders to her death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47691,
+     "words": "Quomodo vidit Cristum crucifixum"
+    },
+    {
+     "line": 49002,
+     "words": "Contigit deinde Rome quinque diebus ante diem obitus sui"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Its first readers were probably those judging her cause, since its editor finds it within the record of an inquiry toward her canonization.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 47136,
+     "words": "Inserta est relationi episcopi Spoletani de inquisitione"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The text is in volume III of Scriptores rerum Suecicarum, edited by Claudius Annerstedt; he keeps the manuscript's spelling and marks later corrections.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47369,
+     "words": "Ortographiam codicis fideliter servare studuimus"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The year of her first revelations is unsettled. The Life gives 1345; Annerstedt notes that Prior Peter's own testimony gives 1346, and that other Lives give 1344.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 48072,
+     "words": "Igitur anno domini millesimo IIIe XLVto"
+    },
+    {
+     "line": 48117,
+     "words": "De anno prim: revelacionis dissentiunt vit"
+    },
+    {
+     "line": 48120,
+     "words": "Alvastrensis sibi non constat, nam in attestatione supra"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "Annerstedt dates the writing to 1373, the year she died, before the two confessors set out for Sweden with her relics.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 47156,
+     "words": "duobus Petris anno 1373 conscripta"
+    },
+    {
+     "line": 47138,
+     "words": "jam iter in Sueciam arrepturi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The text calls Birgitta's mother Sigrid. Annerstedt corrects this: charters and a tombstone show her mother was Ingeborg, and Sigrid was her grandmother.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 47478,
+     "words": "cuius nomen domina Sigridis"
+    },
+    {
+     "line": 47495,
+     "words": "Nomen avis, Sigridis, hic irrepsit pro matris, Ingeburgis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Annerstedt remarks that the other Lives never name the two Peters as authors, and that their authorship was forgotten in the Middle Ages. Canonization testimony, he adds, says they wrote it under oath.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47160,
+     "words": "in illis nusquam mentionem fieri duorum Petrorum ut auctorum"
+    },
+    {
+     "line": 47176,
+     "words": "quam duo Petri confessores ipsius sub juramento"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The Life says Mary told Birgitta to have a hermit, Alfonso, write out and copy the books of her revelations, which had been kept secret until then.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48893,
+     "words": "presbytero heremite *Alfonso* sibi noto et amico"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Childhood visions of Christ crucified and the devil",
+   "ref": "Life, childhood",
+   "lines": [
+    47691,
+    47772
+   ],
+   "anchor": {
+    "line": 47693,
+    "words": "Cirea decimum annum cum quadam vice audiuisset predicari"
+   },
+   "speaker": "The confessors narrating",
+   "questions": [
+    "C8.S7",
+    "C13.S1"
+   ],
+   "establishes": "After hearing a sermon on the passion at about ten, Birgitta dreams of Christ crucified; her aunt finds her praying at night; she sees a devil.",
+   "limit": "A saint's life shaped to show early holiness; it tells what her confessors reported decades later."
+  },
+  {
+   "id": "p2",
+   "label": "Her marriage, prayer, reading and care for the poor",
+   "ref": "Life, married years",
+   "lines": [
+    47771,
+    47859
+   ],
+   "anchor": {
+    "line": 47850,
+    "words": "relegebat vitas sanetorum et bibleam"
+   },
+   "speaker": "The confessors narrating",
+   "questions": [
+    "C5.S6b",
+    "C8.S4",
+    "C10.S4"
+   ],
+   "establishes": "Married to a young knight, Ulf, she lived with him a year in virginity. She prayed much, confessed often, had a Bible written in her own language and served the poor in a house.",
+   "limit": "One noble woman's household, praised by her confessors; her Bible is not evidence of what ordinary people owned."
+  },
+  {
+   "id": "p3",
+   "label": "The first revelations and her fear of being deceived",
+   "ref": "Life, after her husband's death",
+   "lines": [
+    47980,
+    48090
+   ],
+   "anchor": {
+    "line": 47992,
+    "words": "nubem lucidam et in ea similitudinem hominis"
+   },
+   "speaker": "The confessors narrating; Christ's speech as reported",
+   "questions": [
+    "C2.S4",
+    "C13.S3"
+   ],
+   "establishes": "Fearing illusion, she twice flees a voice from a cloud; told to consult Master Matthias, she then receives revelations awake, rapt from her senses.",
+   "limit": "Her confessors' account of how the gift began; the dating of the first revelation is disputed."
+  },
+  {
+   "id": "p4",
+   "label": "How her revelations were written and checked",
+   "ref": "Life, on her gifts",
+   "lines": [
+    48255,
+    48290
+   ],
+   "anchor": {
+    "line": 48275,
+    "words": "vel illa verba diuinitus ei data scribebat in lingua sua"
+   },
+   "speaker": "The confessors, speaking as her translators",
+   "questions": [
+    "C2.S4",
+    "C8.S1"
+   ],
+   "establishes": "When well she wrote in her own language, when ill she dictated; her confessors turned it into Latin and she checked the result.",
+   "limit": "A claim by the translators themselves about their own care; it is not an independent check."
+  },
+  {
+   "id": "p5",
+   "label": "Prayers for the dead in purgatory",
+   "ref": "Life, on her gifts",
+   "lines": [
+    48296,
+    48362
+   ],
+   "anchor": {
+    "line": 48300,
+    "words": "videretur, quod essent in purgatorio"
+   },
+   "speaker": "The confessors narrating",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "People asked her to pray for their dead; she reported whether each soul was in purgatory, hell or heaven, and what alms or prayers would free it.",
+   "limit": "A report of what her circle believed she could tell, offered as proof of her gift."
+  },
+  {
+   "id": "p6",
+   "label": "Her fasting, penances and daily confession",
+   "ref": "Life, on her virtues",
+   "lines": [
+    48909,
+    49000
+   ],
+   "anchor": {
+    "line": 48922,
+    "words": "Consueuit eciam in die Veneris de ardenti cereo"
+   },
+   "speaker": "The confessors narrating",
+   "questions": [
+    "C7.S5",
+    "C8.S5"
+   ],
+   "establishes": "After her husband's death she slept on bedding on the floor, dropped hot wax on her flesh on Fridays, wore a knotted cord and confessed several times a day.",
+   "limit": "Praise of one widow's severe practice; it is not a rule laid on others."
+  },
+  {
+   "id": "p7",
+   "label": "Her last days and death in Rome",
+   "ref": "Life, end",
+   "lines": [
+    49002,
+    49032
+   ],
+   "anchor": {
+    "line": 49002,
+    "words": "apparuit ei dominus noster Jhesus Christus"
+   },
+   "speaker": "The confessors narrating; Christ's speech as reported",
+   "questions": [],
+   "establishes": "Five days before her death, she says, Christ told her she would be made a nun, and counted a nun and mother in Vadstena; after Mass and the sacraments she died.",
+   "limit": "The confessors' telling of a holy death, with a vision report at its centre."
+  }
+ ]
+}

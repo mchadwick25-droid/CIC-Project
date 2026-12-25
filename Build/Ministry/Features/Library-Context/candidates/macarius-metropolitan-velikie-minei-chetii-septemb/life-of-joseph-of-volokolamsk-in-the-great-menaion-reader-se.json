@@ -1,0 +1,506 @@
+{
+ "schema_version": 1,
+ "work_key": "macarius-metropolitan-velikie-minei-chetii-septemb/life-of-joseph-of-volokolamsk-in-the-great-menaion-reader-se",
+ "file": "macarius-metropolitan_velikie-minei-chetii-september-1-13-chu_arkheograficheskaia-kommissiia1868.txt",
+ "title": "The Life of Joseph of Volokolamsk (Great Menaion, September 9)",
+ "row_ids": [
+  "macarius-metropolitan_velikie-minei-chetii-september-1-13-chu_arkheograficheskaia-kommissiia1868--life-of-joseph-of-volokolamsk-in-the-great-menaion-reader-september-9"
+ ],
+ "work_lines": [
+  31092,
+  33923
+ ],
+ "in_brief": "A Slavonic saint's Life of the abbot Joseph of Volokolamsk, by an unnamed monk who says he served him. It admires its subject and takes his side. It tells of common life, famine relief, disputes with a prince and an archbishop, and harsh action against heretics.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names no writer. The preface says he became a monk in Joseph's monastery with Joseph's blessing, served him until death and laid his body in the grave.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31092,
+     "words": "ЖИТЕ И ПРЕБЫВАНТЕ ВЪКРАТЦЗ"
+    },
+    {
+     "line": 31097,
+     "words": "ПРЕДИСЛОВИЕ,"
+    },
+    {
+     "line": 31155,
+     "words": "святый иночьскый образъ облещися въ его"
+    },
+    {
+     "line": 31160,
+     "words": "своима рукама преподобное его тфло и въ"
+    },
+    {
+     "line": 31161,
+     "words": "гробъ положити, и святымъ его ногамъ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The writer says he told Metropolitan Macarius of his wish to record what he had heard and seen, and Macarius ordered and blessed the work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31145,
+     "words": "семъ трытВти ми не могущу, извфетихъ аа"
+    },
+    {
+     "line": 31148,
+     "words": "велф ми и благослови. Аз же грфш’ный,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The writer complains that thirty years after Joseph's death nobody had yet set down an account of him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31116,
+     "words": "немъ, и 30 лёть по преставлеши его. Азъ"
+    },
+    {
+     "line": 31117,
+     "words": "же о семъ скръбяхъ зЪло и дивихся, како"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Life puts Joseph's death on 9 September in the year 7024, counted from creation, at seventy-five years of age.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33498,
+     "words": "п сБдфти ему не могущу. И м%сяца Сентября"
+    },
+    {
+     "line": 33510,
+     "words": "ногтей, в ЛЬто 7024; а поживе отъ"
+    },
+    {
+     "line": 33537,
+     "words": "и всБхь лЬть живота, его 75. И положишя"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "The writer draws on what he heard from truthful people and saw himself, and at one point quotes an elder who had lived there from the beginning.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31132,
+     "words": "вЪсть, еже слышахъ у нелож’ныхь о его"
+    },
+    {
+     "line": 31144,
+     "words": "сльшахъ и видЪхъ’на среду изыавити. И о"
+    },
+    {
+     "line": 31985,
+     "words": "сиФа. И повфда ми нфкто отъ честныхъ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "This is a saint's life. Alongside events such as the monks' common life and a famine, it tells of visions and healings, as when a sick man stands after praying at Joseph's tomb.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 32901,
+     "words": "сотъ, опричь малыхъ дфтей. Он же повелЪ"
+    },
+    {
+     "line": 33606,
+     "words": "и самъ отъ житя сего прейдеши. И"
+    },
+    {
+     "line": 33906,
+     "words": "щимся скорченйю его: несоша || бо его мко"
+    },
+    {
+     "line": 33915,
+     "words": "жымъ. И не во мнозфхъ днехъ здравъ бысть,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The preface addresses its readers or hearers as a holy people and royal priesthood, and asks for their prayers so that the writer may begin and finish without stumbling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31106,
+     "words": "И зыкъ святъ царское священ!е! самфхъвасъ"
+    },
+    {
+     "line": 31107,
+     "words": "въ умилене творя, вашихъ молитвъ требую,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The writer honours Joseph as champion of the Orthodox faith against heretics, whom the Life calls, in hostile terms, pupils of the Jew Skharia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31121,
+     "words": "говъ, жидовина Схаруа учениковъ,"
+    },
+    {
+     "line": 31122,
+     "words": "родскыхъ еретиковъ потребителя и истин’"
+    },
+    {
+     "line": 32307,
+     "words": "ученикы его возмутишя весь градъ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "In Joseph's quarrels the Life takes his side. It says the archbishop who excommunicated him acted from power and in contempt, without weighing the matter or learning from the divine rules.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32821,
+     "words": "ныхъ правилъ, но съ власти въ презор’етвЪ"
+    },
+    {
+     "line": 32822,
+     "words": "безъ рас’суждеша тако учини; и посла къ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The Life says Joseph wrote for his brothers on church and monastery order, a work called the Spiritual testament, which they still read often and try to keep.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32877,
+     "words": "бралю множащуся, и написа имъ о"
+    },
+    {
+     "line": 32880,
+     "words": "всвхъ службахъ, мже суть въ обители, мже"
+    },
+    {
+     "line": 32884,
+     "words": "наа бралля чясто прочитающе, и коже въ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Near its end the Life also quotes a short testament addressed to the Grand Prince. It is a different text from the long rule printed after the Life.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 33346,
+     "words": "не къ Господу, и написа с1ю духовную:"
+    },
+    {
+     "line": 33364,
+     "words": "ради симъ моимъ писашемъ предаю"
+    },
+    {
+     "line": 33366,
+     "words": "споду Богу Вседер’ жителю и пречистой его"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "An editors' footnote says the copy marked 'С.' (Sofia) has neither this Life nor the testament after it. Their foreword calls that copy earlier than the other two, with some articles not yet included.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31180,
+     "words": "*#) Въ С. этого «житйя» и слфдующей за нимъ «духовной грамоты» нЪтъ."
+    },
+    {
+     "line": 244,
+     "words": "Этотъ списокъ составленъ ранфе"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The Archaeographic Commission printed the volume in 1868, edited by P. Savvaitov, taking the Tsarsky manuscript as base and comparing two others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 231,
+     "words": "(ем. стр. 0. По полнот$ и исправности этоть списокъ въ нашемъ изданши принятъ за"
+    },
+    {
+     "line": 232,
+     "words": "оеновной. Лруме спиеки употреблены для с личешя: изъ нихъ взяты слова,"
+    },
+    {
+     "line": 253,
+     "words": "} П. Саввайтовъ."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The text is Church Slavonic; the edition keeps the manuscript's spelling in part, replaces some letters and numerals, and adds punctuation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "ОЛАВЯНО-РУССКОЙ ПИСЬМЕННОСТИ"
+    },
+    {
+     "line": 209,
+     "words": "Для сохранешя въ печатномъ текет$ Великихь Миней Четихъ главнфишихЪь"
+    },
+    {
+     "line": 218,
+     "words": "| 0, кс и пс; 2) чиелительныя славянекя у квы замВнены арабекими цыфрами; 3) слова,"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Life says Grand Prince Vasily ordered some heretics' tongues cut out and others burned. This is one admirer's account; check other sources before repeating it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32397,
+     "words": "левъ возгласи, и повелВ еретикомъ овфмъ"
+    },
+    {
+     "line": 32398,
+     "words": "языкы рфзати, инфхъ огню предати, а инфхъ"
+    },
+    {
+     "line": 32399,
+     "words": "повел казнити в’ Новфград$. И аа видЪшя"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan misreads many letters, including Joseph's name, and mixes column numbers and headings into the lines. Check wording against page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 31092,
+     "words": "ЖИТЕ И ПРЕБЫВАНТЕ ВЪКРАТЦЗ"
+    },
+    {
+     "line": 31180,
+     "words": "*#) Въ С. этого «житйя» и слфдующей за нимъ «духовной грамоты» нЪтъ."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the Life itself was written: the preface, lines 31092-31165, and the ending, lines 33817-33923"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the writer set down Joseph's life",
+   "ref": "Preface",
+   "lines": [
+    31099,
+    31165
+   ],
+   "anchor": {
+    "line": 31116,
+    "words": "немъ, и 30 лёть по преставлеши его. Азъ"
+   },
+   "speaker": "The writer of the Life, in his own person",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "He complains nothing had been written, says he relies on truthful reports and his own eyes, names Macarius's order, and describes his years under Joseph.",
+   "limit": "The author's own claim about his sources, in a preface that praises its subject. It does not let the reports be tested."
+  },
+  {
+   "id": "p2",
+   "label": "Hard common life in the new monastery",
+   "ref": "Life of Joseph, the first brothers",
+   "lines": [
+    31855,
+    32027
+   ],
+   "anchor": {
+    "line": 32022,
+    "words": "изъ монастыря, глаголюще: жестоко есть"
+   },
+   "speaker": "The narrator, with monks who left quoted",
+   "questions": [
+    "C10.S3",
+    "C12.S1",
+    "C14.S7"
+   ],
+   "establishes": "Brothers and nobles join; they labour, pray, share food and poor clothes and own nothing privately. Some leave, calling the life too hard, and Joseph prays for them.",
+   "limit": "An admiring picture of one monastery's ideal. It is a monks' life, and those who left are quoted briefly and judged by the narrator as proud and disobedient."
+  },
+  {
+   "id": "p3",
+   "label": "Joseph will not see his mother",
+   "ref": "Life of Joseph, his mother",
+   "lines": [
+    32099,
+    32133
+   ],
+   "anchor": {
+    "line": 32105,
+    "words": "ей возвратитися в’келию свою: мене, рече,"
+   },
+   "speaker": "The narrator, with Joseph and his mother speaking",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "His mother, now a nun, comes near the monastery. Joseph sends her back and asks her to pray they meet hereafter; the Life then tells of her death.",
+   "limit": "Told as an example of holiness. It shows one monk's severity toward family and is not a rule about lay families. Earlier the Life tells how he nursed his sick father in his own cell."
+  },
+  {
+   "id": "p4",
+   "label": "Joseph against the Novgorod heretics",
+   "ref": "Life of Joseph, the heretics",
+   "lines": [
+    32298,
+    32477
+   ],
+   "anchor": {
+    "line": 32397,
+    "words": "левъ возгласи, и повелВ еретикомъ овфмъ"
+   },
+   "speaker": "The narrator, with the Grand Prince and Joseph reported",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "A council condemns the heretics. The Life praises their mutilation and burning, and says Joseph urged the prince to distrust their repentance and keep them in prison for good, while bishops and elders objected.",
+   "limit": "A partisan account with hostile language about Jews. It gives the heretics no voice of their own and approves the punishments it reports."
+  },
+  {
+   "id": "p5",
+   "label": "A prince's demands, and donors' families",
+   "ref": "Life of Joseph, Prince Fyodor",
+   "lines": [
+    32478,
+    32696
+   ],
+   "anchor": {
+    "line": 32543,
+    "words": "ца нашего, и давахомъ вклады, и по"
+   },
+   "speaker": "The narrator, with Prince Fyodor, Joseph and the brothers speaking",
+   "questions": [
+    "C10.S6",
+    "C3.S5"
+   ],
+   "establishes": "Prince Fyodor demands feasts and gifts and takes some donations by force. Monks who gave villages fear their parents will go uncommemorated. Joseph places the monastery under the Grand Prince.",
+   "limit": "One side of a quarrel over control and property. The prince's case appears only as the narrator reports it."
+  },
+  {
+   "id": "p6",
+   "label": "Excommunicated by an archbishop, cleared by a council",
+   "ref": "Life of Joseph, Archbishop Serapion",
+   "lines": [
+    32746,
+    32877
+   ],
+   "anchor": {
+    "line": 32843,
+    "words": "игумена Тосиха? что бысть его преступлене"
+   },
+   "speaker": "The narrator, with the Grand Prince and Archbishop Serapion quoted",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Serapion excommunicates Joseph. The Grand Prince calls a council without Joseph. Serapion claims the right to bind and loose his own monks. The council frees Joseph and condemns Serapion; the two later exchange forgiveness.",
+   "limit": "Told from Joseph's side. It shows how this writer thought a dispute between abbot and bishop could be judged.",
+   "read_with": "Passage p5, which gives the cause: Joseph had moved his monastery under the Grand Prince without the archbishop's blessing."
+  },
+  {
+   "id": "p7",
+   "label": "Feeding the hungry in a famine",
+   "ref": "Life of Joseph, the famine",
+   "lines": [
+    32889,
+    33024
+   ],
+   "anchor": {
+    "line": 32901,
+    "words": "сотъ, опричь малыхъ дфтей. Он же повелЪ"
+   },
+   "speaker": "The narrator, with the brothers and Joseph speaking",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Some seven hundred hungry people, besides fifty or more small children, are fed. Money is borrowed; monks grumble and Joseph answers from scripture; the Grand Prince and others send help.",
+   "limit": "A saint's-life story that ends in plenty and thanksgiving. The numbers are the narrator's."
+  },
+  {
+   "id": "p8",
+   "label": "Choosing the next abbot, and Joseph's death",
+   "ref": "Life of Joseph, his last days",
+   "lines": [
+    33394,
+    33540
+   ],
+   "anchor": {
+    "line": 33443,
+    "words": "собф сами изберите отъ сихъ кого хощете."
+   },
+   "speaker": "The narrator, with Joseph and the elders speaking",
+   "questions": [
+    "C6.S1",
+    "C12.S5"
+   ],
+   "establishes": "Joseph asks the brothers to choose; they pick Daniil, whom he blesses and the metropolitan installs; Joseph takes the great habit, receives communion, dies and is buried.",
+   "limit": "One monastery's succession as a disciple tells it, with the prince's and metropolitan's approval. It is not a general rule for all churches."
+  }
+ ]
+}

@@ -10,7 +10,7 @@
   25287,
   41598
  ],
- "in_brief": "A Latin history of the Taborite priests' quarrel with the Prague masters, with their articles, rulings and answers copied in, finished in 1442. It speaks for the Taborite side and is printed in Höfler's second volume.",
+ "in_brief": "A Latin history of the Taborite priests' quarrel with the Prague masters, with their written statements, charges and answers copied in. Its main part closes with the date 1442, and a third part carries on to 1444. It speaks for the Taborite side and is printed in Höfler's second volume.",
  "claims": [
   {
    "id": "c1",
@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The work's closing note says it runs to Emperor Sigismund's death and was finished on 28 February 1442. A third part then continues with later events.",
+   "statement": "The closing note of the second part says the chronicle runs to Emperor Sigismund's death and was finished on 28 February 1442. A third part continues with later events, including a Prague synod of 1444.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -64,13 +64,17 @@
     {
      "line": 37388,
      "words": "Pars  tertia."
+    },
+    {
+     "line": 38449,
+     "words": "Pragae  anno  Domini  MCCCCXLIV  celebrata"
     }
    ]
   },
   {
    "id": "c4",
    "field": "date",
-   "statement": "A treatise inside it, marked as the first, closes as finished on a Thursday before Christmas 1435.",
+   "statement": "A treatise inside it, marked as the first, closes as finished on the Thursday before Christmas 1435.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -153,6 +157,23 @@
    ]
   },
   {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The writer says he recorded these dealings between the Prague masters and the Taborite priests so that later people would not forget them and truth might show through the disputes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37366,
+     "words": "memoriae  commendavi"
+    },
+    {
+     "line": 37370,
+     "words": "ut  veritas  ex  controver"
+    }
+   ]
+  },
+  {
    "id": "c9",
    "field": "language",
    "statement": "The text is in Latin. The writer calls his prose plain and unpolished.",
@@ -189,7 +210,7 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "The appendix describes a parchment manuscript of the chronicle at Zittau, and a footnote cites a Rotterdam printing of 1616.",
+   "statement": "The appendix lists the contents of a manuscript of the chronicle at Zittau, of 318 leaves. A footnote marks where the Taborite confession ends in a Rotterdam printing of 1616.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -204,12 +225,29 @@
    ]
   },
   {
-   "id": "c12",
-   "field": "caution",
-   "statement": "The scan is uncorrected and footnotes run into the text, including a hostile tract against the four articles. Check speaker and wording against page images.",
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Under his heading the editor prints a manuscript shelfmark, which the damaged scan gives as \"Cod. Musti 4/C,3Z.\"",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 25293,
+     "words": "Cod.  Musti  4/C,3Z."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is uncorrected and the editor's footnotes run into the text, including extracts from a hostile tract that calls the second article, as it reads it, heretical. Check speaker and wording against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the OCR text follows unchanged apart from this header"
+    },
     {
      "line": 25546,
      "words": "Vehemeutcr  prafiumitor  quod  lub  talo  articulo"
@@ -217,6 +255,10 @@
     {
      "line": 25544,
      "words": "Ad  tecaodum :"
+    },
+    {
+     "line": 25556,
+     "words": "Qui articulus ad istum senium est haereticus"
     }
    ]
   }
@@ -233,8 +275,8 @@
    "label": "The mountain gathering of 1419 and five articles",
    "ref": "Part I, ch. 1",
    "lines": [
-    25420,
-    25500
+    25391,
+    25498
    ],
    "anchor": {
     "line": 25445,
@@ -246,7 +288,7 @@
     "C10.S2",
     "C7.S2"
    ],
-   "establishes": "Crowds gather on a mountain for preaching and communion, children included. Priests preach that clergy hold no lands, receive support rather than owed tithes, and that the gospel law suffices; no war was then intended.",
+   "establishes": "Crowds gather for mountain preaching and communion, children included. Priests preach that clergy hold no lands or rents by civil title, receive support, not owed tithes, and gospel law suffices; war was not then intended.",
    "limit": "A Taborite account written up later. It reports what was preached, not what every hearer held."
   },
   {
@@ -255,7 +297,7 @@
    "ref": "Part I, ch. 1",
    "lines": [
     25500,
-    25638
+    25619
    ],
    "anchor": {
     "line": 25523,
@@ -283,10 +325,9 @@
    "speaker": "Taborite priests meeting in synods, as reported",
    "questions": [
     "C9.S4",
-    "C5.S2a",
-    "C10.S6"
+    "C5.S2a"
    ],
-   "establishes": "Priests rule that scripture be expounded carefully, that no priest kill or fight, that war needs lawful authority and just cause, and they address executions, rent exactions and plundering.",
+   "establishes": "Priests rule that scripture be expounded carefully and no priest kill or fight. War needs just cause and lawful authority or, failing that, people moved by God's Spirit. They also restrict executions, rents and plunder.",
    "limit": "Rulings aimed at abuses in Taborite communities; their own preface shows the abuses were happening."
   },
   {
@@ -306,15 +347,15 @@
     "C7.S2"
    ],
    "establishes": "They distinguish common, sacramental and heavenly bread, warn against worshipping the sacramental bread as Christ's body materially, and urge frequent, reverent reception.",
-   "limit": "One party's teaching in a contested matter; the Prague masters held otherwise."
+   "limit": "One party's teaching, as its own chronicle reports it. The same lines warn against giving people cause to belittle or blaspheme the sacrament."
   },
   {
    "id": "p5",
    "label": "Seven charges against the Taborite priests",
    "ref": "Part I, ch. 21, 1431",
    "lines": [
-    31093,
-    31150
+    31071,
+    31147
    ],
    "anchor": {
     "line": 31108,
@@ -330,7 +371,7 @@
    "label": "Why mass is said without customary vestments",
    "ref": "Priests' answers, on the mass rite",
    "lines": [
-    31905,
+    31862,
     32007
    ],
    "anchor": {
@@ -342,7 +383,7 @@
     "C7.S4"
    ],
    "establishes": "They say they laid aside vestments and the Roman rite as later additions, keeping what belongs to the substance, with moderate singing, vernacular, scripture reading and preaching.",
-   "limit": "Their defence of their practice; the history of the rite they give is their argument."
+   "limit": "Their defence of their practice. The history of the mass they give, from a bare apostolic rite to later papal additions, is part of their argument."
   },
   {
    "id": "p7",
@@ -350,7 +391,7 @@
    "ref": "Priests' answers, on purgatory",
    "lines": [
     32009,
-    32556
+    32614
    ],
    "anchor": {
     "line": 32009,
@@ -361,7 +402,7 @@
     "C3.S5"
    ],
    "establishes": "They hold the saved are cleansed, list scriptural ways of cleansing in this life, and will not teach a purgatory as an article of faith or urge offerings for souls there.",
-   "limit": "Their argument against the masters. They allow later cleansing as God ordains, without affirming a purgatory."
+   "limit": "Their argument against the masters. They allow later cleansing, by the fire of the last judgement or as God ordains, and say they would gladly hear proof of purgatory from scripture."
   }
  ]
 }

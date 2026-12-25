@@ -1,0 +1,460 @@
+{
+ "schema_version": 1,
+ "work_key": "maxim-the-greek-sochineniia-v-russkom-perevode-ch1/maxim-the-greek-moral-writings-nravouchitel-nye-sochineniia",
+ "file": "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910.txt",
+ "title": "Maxim the Greek's moral writings, in Russian translation (1910, part 1)",
+ "row_ids": [
+  "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910--maxim-the-greek-moral-writings-nravouchitel-nye-sochineniia",
+  "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910--maxim-the-greek-moral-writings-nravouchitel-nye-sochineniia-2"
+ ],
+ "work_lines": [
+  291,
+  12625
+ ],
+ "in_brief": "A 1910 modern Russian translation of moral writings by Maxim the Greek, a monk of Athos sent to Moscow. Dialogues, discourses, letters and prayers treat monastic property, usury, care for the poor, fate by the stars and his own condemnation. It is not Maxim's own wording.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book presents these as writings of Maxim the Greek. In the dedication to Grand Prince Vasily the writer names himself Maxim, the least of monks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 116,
+     "words": "МАКСИМА ГРЕКА"
+    },
+    {
+     "line": 8382,
+     "words": "вмъото его былъ посланъ пишущий ее Максимъ,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "This is modern Russian, translated from the Slavonic text printed by the Kazan Theological Academy in 1859-1860.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "Творен1я преподобнаго Максима Грека были изданы въ."
+    },
+    {
+     "line": 156,
+     "words": "1859—1860 г.г. Казанскою Духовною Академ1ей на"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Printed by the Trinity-Sergius Lavra in 1910 as part one. The translator put the moral writings first, though they are the second part of the Kazan edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "Москва. Августа 14 дня 1910 года."
+    },
+    {
+     "line": 283,
+     "words": "Троицкя СерМевы Лавры (какъ издательницы настоящаго"
+    },
+    {
+     "line": 160,
+     "words": "н1я; 2-я часть—„нравоучительныя“ сочинешя"
+    },
+    {
+     "line": 230,
+     "words": "сначала къ переводу и напечатано именно этой части"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The translator warns that it is not easy reading, because of Maxim's long, crowded sentences, and invites corrections of any mistakes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 239,
+     "words": "Нельзя при этомъ не сознаться, что настоящий"
+    },
+    {
+     "line": 242,
+     "words": "стороны, греко-латино-славянек!й складъ рЪчи"
+    },
+    {
+     "line": 278,
+     "words": "неправильности, или ошибки, просимъ оныя исправить,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "It is a translation, not Maxim's wording, and the held scan misreads some letters. For his own words, check the Slavonic held beside it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The translation is a twentieth-century rendering, not Maxim's own wording"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The volume holds numbered pieces of several kinds, including dialogues, discourses, letters, prayers and praises of saints and martyrs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1662,
+     "words": "Бесъда души съ умомъ, въ вопросахь и отвфтахь"
+    },
+    {
+     "line": 2683,
+     "words": "Прене о твердомъ иночаскомъ жительствЪ"
+    },
+    {
+     "line": 11862,
+     "words": "Послане къ нЪкоторой инокинё"
+    },
+    {
+     "line": 12044,
+     "words": "Молитва ко Пресвятой Богородиць"
+    },
+    {
+     "line": 12549,
+     "words": "Похвальное 0 нЪФкоторомъ удивительномь древнемъ мученикь"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The pieces come from different times. Headings tie one to the Tver fire of July 1537 and one to a victory over the Crimean khan in 1541.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7332,
+     "words": "мовъ и людей, казнимыхь гнфвомъ Божммъ, что было 22 юля"
+    },
+    {
+     "line": 7764,
+     "words": "преславной побъды надъ Крымскимъ ханомъ"
+    },
+    {
+     "line": 7766,
+     "words": "1оаннъ Васильевичь, въ 1541 году."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Maxim writes that Vasily's invitation asked for Savva of Vatopedi; Savva declined through old age, and Maxim was sent instead to translate a commentary on the Psalms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8373,
+     "words": "шая изъ честной обители Ватопедской н%коего Савву,"
+    },
+    {
+     "line": 8380,
+     "words": "А какъ онъ по причинЪ старости отказался слЪдовать въ"
+    },
+    {
+     "line": 8385,
+     "words": "сою книгу, по благословен святзйшаго Варлаама"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Addressees differ from piece to piece, among them his own soul, Orthodox rulers, Tsar Ivan, Metropolitan Macarius, a former metropolitan and a nun.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 294,
+     "words": "Весьма душеполезное для внимающихь ему."
+    },
+    {
+     "line": 9473,
+     "words": "Послане нъ православнымъ правителямъ"
+    },
+    {
+     "line": 9992,
+     "words": "Послаше къ преосвященныйшему Макар"
+    },
+    {
+     "line": 10520,
+     "words": "Послане къ царю {оанну Васильевичу"
+    },
+    {
+     "line": 10276,
+     "words": "Послане о примирени къ бывшему митрополиту Данилу"
+    },
+    {
+     "line": 11862,
+     "words": "Послане къ нЪкоторой инокинё"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "Occasions differ. One piece asks Vasily to let him return to Athos; another is headed as written to console himself while shut in prison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8917,
+     "words": "луки. Возврати насъ опять сохранно честной Ватопедской"
+    },
+    {
+     "line": 12594,
+     "words": "Написанное составителемъ этой книги на утьшене себЪ"
+    },
+    {
+     "line": 12595,
+     "words": "въ терпьни, когда быль заключень въ темницу"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "He writes as a monk of Vatopedi and a foreigner in Russia, and says he has fought for Orthodoxy above all against the Latins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10082,
+     "words": "изъ другихъ странъ иноземцамъ, къ числу которыхъ"
+    },
+    {
+     "line": 10204,
+     "words": "той обители Ватопедекой по волЪ преподобныхь отцевъ"
+    },
+    {
+     "line": 10370,
+     "words": "и не былъ посрамленъ. Особенно подвизался я противъ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The writings use insulting language about other faiths. Greed among Orthodox judges and rulers is called a Jewish love of silver, and Muhammad is abused.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5724,
+     "words": "страсть 1удейскаго сребролюб1я и лихоимства судьями"
+    },
+    {
+     "line": 5744,
+     "words": "и жидовское сребролюб1е?"
+    },
+    {
+     "line": 10377,
+     "words": "шаго Магомета, ерес1арха измаильскаго."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "He argues from Scripture and also from other authorities, such as the Emperor Justinian on priesthood and rule, and John of Damascus on the stars.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8301,
+     "words": "какъ утверждаеть Велиюй царь Густианъ"
+    },
+    {
+     "line": 1975,
+     "words": "жественный Тоаннъ Дамаскинъ, который говоритъ: Еллины"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "title pages and translator's preface (lines 75-290), and the closing piece and contents (lines 12590-12879), for an account of the manuscripts"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "May monks own property? The dispute opens",
+   "ref": "Dispute of the lover of possessions and the non-possessor",
+   "lines": [
+    2688,
+    2853
+   ],
+   "anchor": {
+    "line": 2705,
+    "words": "чтобы многостяжане было полезно для посвятившихъ себя"
+   },
+   "speaker": "Maxim's two characters: Philoktimon, who favours possessions, and Aktimon, who owns nothing",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "The owner asks if property is not better than begging, and cites Abraham; the non-possessor answers that monks have vowed otherwise, unlike the patriarchs, who lived with families and property.",
+   "limit": "A dialogue Maxim built, so the owner's case is put to be answered. It concerns monks' possessions, not wealth for every Christian."
+  },
+  {
+   "id": "p2",
+   "label": "Monasteries accused of ruining villagers by interest",
+   "ref": "Same dispute, on lending",
+   "lines": [
+    2799,
+    3037
+   ],
+   "anchor": {
+    "line": 2855,
+    "words": "нихь послЪднее нищенское ничтожное имущество, какъ"
+   },
+   "speaker": "Mostly the non-possessing monk, with short replies from the lover of possessions",
+   "questions": [
+    "C10.S5",
+    "C10.S4",
+    "C10.S6"
+   ],
+   "establishes": "The monk says \"we\" lend to poor villagers at heavy interest, seize their goods and drive families off; he says loans should be free and Christ will judge by mercy.",
+   "limit": "One side of a polemical dialogue: a charge from within monastic life, not a survey of monasteries."
+  },
+  {
+   "id": "p3",
+   "label": "God answers Tver after the fire",
+   "ref": "Discourse on the Tver fire of 1537",
+   "lines": [
+    7328,
+    7560
+   ],
+   "anchor": {
+    "line": 7371,
+    "words": "гнЪвляете благость Мою, предоставляя Мн% свои"
+   },
+   "speaker": "God, in words Maxim writes, answering the bishop of Tver",
+   "questions": [
+    "C7.S4",
+    "C10.S4",
+    "C10.S6"
+   ],
+   "establishes": "Bells, singing and rich icons please God if honestly earned, but anger him when bought by extortion while the poor starve; the poor's share goes on feasts and vestments.",
+   "limit": "A preacher's composed speech, reading a fire as God's anger. It is not a revelation report or proof of what particular people did."
+  },
+  {
+   "id": "p4",
+   "label": "Against blaming the stars for sin",
+   "ref": "Dialogue of soul and mind",
+   "lines": [
+    1855,
+    2040
+   ],
+   "anchor": {
+    "line": 1887,
+    "words": "лемъ вмяюя звЪздъ. Отъ. многихъ случалось слышать,"
+   },
+   "speaker": "The speaker answering the soul in Maxim's dialogue",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Fate by the stars would make God unjust and judgment empty; God made people free, so they become good by obeying God or evil by following the demon.",
+   "limit": "A teaching argument. Later the same piece (near line 2380) allows astronomy for seasons and calendar; it does not measure how common astrology was."
+  },
+  {
+   "id": "p5",
+   "label": "Prayers do not help while one keeps sinning",
+   "ref": "To those who live in sin yet recite canons",
+   "lines": [
+    6085,
+    6123
+   ],
+   "anchor": {
+    "line": 6109,
+    "words": "хотя бы и воЪ молитвы преподобныхъ, и тропари,"
+   },
+   "speaker": "Maxim, addressing fellow believers",
+   "questions": [
+    "C4.S1",
+    "C7.S3"
+   ],
+   "establishes": "Reading every prayer and canon daily achieves nothing while a person keeps breaking Christ's commands; the pleasing prayer is to leave sin and do right with sincere love.",
+   "limit": "One short exhortation. It does not reject set prayers, which it says the holy fathers composed to confess sins and ask pardon."
+  },
+  {
+   "id": "p6",
+   "label": "Comfort to a nun who mourns her dead",
+   "ref": "Letter to a nun on not grieving for the departed",
+   "lines": [
+    11862,
+    12032
+   ],
+   "anchor": {
+    "line": 11915,
+    "words": "изъ мертвыхъ и жизни вЪчной. Если же мы сильно"
+   },
+   "speaker": "Maxim, writing to a nun",
+   "questions": [
+    "C12.S5",
+    "C14.S2"
+   ],
+   "establishes": "He says he is in sorrow himself, and that unmeasured weeping belies the hope of resurrection; he points her to heavenly goods and to noblewomen who gave up wealth.",
+   "limit": "One letter of consolation to a woman in religious life. It does not show how others mourned or what she replied."
+  },
+  {
+   "id": "p7",
+   "label": "Seventeen years without communion: an appeal to Macarius",
+   "ref": "Letter to Metropolitan Macarius",
+   "lines": [
+    10159,
+    10270
+   ],
+   "anchor": {
+    "line": 10172,
+    "words": "причин, вотъ уже въ течен!е семнадцати лЪть"
+   },
+   "speaker": "Maxim, writing to Macarius; some later lines address several \"lords\"",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Maxim says he has been refused communion for seventeen years, denies heresy, describes chains, hunger, cold and smoke, and begs to see the Holy Mountain again.",
+   "limit": "His own plea and account of his treatment. The other side is not heard here."
+  },
+  {
+   "id": "p8",
+   "label": "Answering the metropolitan who condemned him",
+   "ref": "Letter to the former metropolitan Daniil",
+   "lines": [
+    10276,
+    10517
+   ],
+   "anchor": {
+    "line": 10333,
+    "words": "и вредителя священныхъ писавйй осудили меня за однЪ"
+   },
+   "speaker": "Maxim, writing to the deposed metropolitan Daniil",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "He says a council condemned him as a blasphemer over slips in a translation, that he bowed for pardon but was chained again, and why he refused to translate Theodoret.",
+   "limit": "His defence, addressed to one of his judges. Daniil's words appear only as Maxim reports them."
+  }
+ ]
+}

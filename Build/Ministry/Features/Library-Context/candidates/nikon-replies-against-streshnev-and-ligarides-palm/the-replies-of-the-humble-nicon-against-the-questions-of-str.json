@@ -10,7 +10,7 @@
   1841,
   31590
  ],
- "in_brief": "Patriarch Nikon of Moscow answers, point by point, a boyar's questions about his conduct and a Greek metropolitan's answers to them. He defends his withdrawal and argues that the priesthood stands above the tsar. William Palmer, an open partisan of Nikon, translated it from a Russian manuscript.",
+ "in_brief": "Patriarch Nikon of Moscow answers, point by point, a boyar's questions about his conduct and the replies given to them by Paisius Ligarides, metropolitan of Gaza. He defends his withdrawal and argues that the priesthood stands above the tsar. William Palmer, an open partisan of Nikon, translated it from a Russian manuscript.",
  "claims": [
   {
    "id": "c1",
@@ -32,8 +32,8 @@
   {
    "id": "c2",
    "field": "genre",
-   "statement": "The work takes the questions in order, quoting from each and from Ligarides' answer as it replies. Palmer notes that some, such as the nineteenth, get no separate reply.",
-   "basis": "editor",
+   "statement": "The work takes the questions in order, quoting from each and from Ligarides' answer. The nineteenth has no reply under its own heading, but Nikon quotes and answers Ligarides' words on it under the eighteenth.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
@@ -43,6 +43,14 @@
     {
      "line": 7756,
      "words": "So the Nineteenth Question and Answer are passed over without"
+    },
+    {
+     "line": 7059,
+     "words": "The rod of Moses was of hazel"
+    },
+    {
+     "line": 1206,
+     "words": "a bishop must superintend, a labourer must work, The rod of Moses"
     }
    ]
   },
@@ -176,7 +184,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Palmer reports a gap in the manuscript that he could not fill. He also says errors in the printed Kormchaya, the manuscript and his own translation weaken Nikon's quotation on reproving an emperor.",
+   "statement": "Palmer reports a gap in the manuscript that he could not fill. He also says errors in the printed Kormchaya, the manuscript and his own translation spoil Nikon's quotation about speaking evil of an emperor.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -279,6 +287,27 @@
      "words": "History of the Condemnation of the Patriarch Nicon, written by Paisius Ligarides"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Palmer writes from the Roman Catholic side and treats the Eastern churches as in schism. He says, though, that reports of Nikon turning to Rome had no foundation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 770,
+     "words": "the unity of the Church, mn ignorance of the authority"
+    },
+    {
+     "line": 773,
+     "words": "tional Christianity, and only madertally in schism"
+    },
+    {
+     "line": 871,
+     "words": "Under all these stories and reports there was no founda"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -350,7 +379,7 @@
    "ref": "Reply to Question XXIII",
    "lines": [
     10297,
-    10419
+    10404
    ],
    "anchor": {
     "line": 10391,
@@ -396,11 +425,9 @@
     "words": "but he who with just cause reproyes a king or a prince does not"
    },
    "speaker": "Nikon, quoting Streshnev, Ligarides and a gloss on the canon",
-   "questions": [
-    "C9.S3"
-   ],
+   "questions": [],
    "establishes": "Ligarides had written that reviling the emperor could merit death. Nikon answers from the canon's gloss: reviling a ruler is forbidden to all, but just reproof deserves no punishment, and bishops may give it.",
-   "limit": "Nikon's reading of one canon, defending his own words about the tsar. Palmer says his quotation from the imperial law here is faulty."
+   "limit": "Nikon's reading of one canon, defending his own words about the tsar. The imperial law he quotes threatens death for speaking evil of the emperor; Palmer says the quotation is faulty and reverses the law."
   }
  ]
 }

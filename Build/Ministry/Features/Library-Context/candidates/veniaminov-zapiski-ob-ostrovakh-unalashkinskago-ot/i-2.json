@@ -279,7 +279,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "He gathered the Aleuts' rules and beliefs almost a hundred years after they met Russians, and asks whether these are truly their own, since most resemble Christian rules.",
+   "statement": "He gathered the Aleuts' rules and opinions almost a hundred years after they met Russians, and asks whether these are truly their own, since most resemble Christian rules.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -420,8 +420,8 @@
   },
   {
    "id": "p6",
-   "label": "Why the Aleuts died: war, Russian violence, later causes",
-   "ref": "Section Two, causes of decline",
+   "label": "Why the Aleuts died: the years of Russian violence",
+   "ref": "Section Two, causes of decline, second period",
    "lines": [
     8326,
     8812
@@ -432,7 +432,7 @@
    },
    "speaker": "Veniaminov, naming traders and citing Berkh, Davydov and Sarychev",
    "questions": [],
-   "establishes": "He records massacres by Solovyev and others. He accepts Davydov's count of Solovyev's victims and finds Sarychev's five thousand Aleuts killed probable, even too moderate, while calling the first Russians' acts partly excusable.",
+   "establishes": "He records massacres by Solovyev and others, accepts Davydov's count of Solovyev's victims, and finds Sarychev's five thousand killed probable, even too moderate. He partly excuses the first Russians, but hardly those who followed.",
    "limit": "His totals rest on earlier writers and on what he was told; Berkh gave far lower figures. The scanned numbers need checking. He partly excuses the earliest violence, a judgement to weigh."
   },
   {

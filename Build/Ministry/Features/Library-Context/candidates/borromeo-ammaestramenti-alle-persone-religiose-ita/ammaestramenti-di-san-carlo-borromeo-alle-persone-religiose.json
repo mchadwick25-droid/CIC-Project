@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The sermons are Carlo Borromeo's preaching as written down by Angelica Agata Sfondrati, a nun of the house, who says she gathered them over time.",
+   "statement": "The sermons are Carlo Borromeo's preaching as written down by Angelica Agata Sfondrati, a nun of the house, who says she gathered in writing what he preached from time to time.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -24,8 +24,8 @@
      "words": "sacra milizia, di raccogliere in iscritto"
     },
     {
-     "line": 711,
-     "words": "3 di Agosto 1585"
+     "line": 576,
+     "words": "faceva di tempo in tempo"
     }
    ]
   },
@@ -70,7 +70,7 @@
   {
    "id": "c4",
    "field": "caution",
-   "statement": "The three discourses in the appendix are the editors' Italian translation of Latin texts by Giovanni B. Possevino, so their wording is not Borromeo's.",
+   "statement": "Giovanni B. Possevino wrote down the three appendix discourses in Latin, and the 1902 editors translated them into Italian, so they do not give Borromeo's wording directly.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -232,8 +232,25 @@
      "words": "accepi a Domino quod et tradidi"
     },
     {
-     "line": 971,
-     "words": "Questa peste non é ella una"
+     "line": 995,
+     "words": "Li ho percossi"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The 1902 preface says Sfondrati had an excellent memory and set out to write down each sermon as soon as she had heard it, so the text rests on her recall.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 323,
+     "words": "si pose in animo di metterli in"
+    },
+    {
+     "line": 309,
+     "words": "era poi dotata di felicissima me"
     }
    ]
   }
@@ -298,8 +315,7 @@
    },
    "speaker": "Borromeo speaking of himself",
    "questions": [
-    "C13.S1",
-    "C7.S3"
+    "C13.S1"
    ],
    "establishes": "He says the devil tempted him, under a show of good, to stay home and study for the sermon instead of going to matins with the clergy, and that he resisted.",
    "limit": "His own account to nuns, used as a lesson in discernment."
@@ -330,7 +346,7 @@
    "ref": "Discorso V, on the Eucharist",
    "lines": [
     2264,
-    2298
+    2344
    ],
    "anchor": {
     "line": 2287,
@@ -340,8 +356,8 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "He tells the nuns to meditate often on the Sacrament and says they are blessed to go to church when they wish to see and adore the Saviour's body there.",
-   "limit": "Devotional teaching to an enclosed community, not a treatise on how Christ is present."
+   "establishes": "He tells the nuns to meditate often on the Sacrament, says the Lord's 'true and sacred Body' stays always in church tabernacles, and calls them blessed to go and adore it at will.",
+   "limit": "Devotional teaching to an enclosed community. It affirms Christ's presence but does not argue how it comes about."
   },
   {
    "id": "p6",
@@ -380,15 +396,15 @@
     "C9.S2"
    ],
    "establishes": "He calls this life a vigil of trials and the next a feast, holds up Lawrence's torments, and says the way to heaven passes through suffering, as Christ's did.",
-   "limit": "Preaching that commends austerity to nuns. It draws on traditions about the martyr and does not treat suffering outside religious life."
+   "limit": "Preaching that commends austerity and willing suffering, chiefly to nuns. It draws on traditions about the martyr and offers an ideal, not comfort for a particular loss."
   },
   {
    "id": "p8",
-   "label": "The night of Borromeo's death in the convent",
+   "label": "Mourning Borromeo in the convent",
    "ref": "Letter of Sfondrati after the sermons, dated 8 December (year misread in the scan)",
    "lines": [
     11832,
-    12118
+    12172
    ],
    "anchor": {
     "line": 12051,
@@ -399,7 +415,7 @@
     "C12.S5",
     "C8.S1"
    ],
-   "establishes": "She tells of the community learning of his illness and death, praying and doing penance through the night, and mourning at his portrait next morning.",
+   "establishes": "She tells of the community learning of his illness and death, praying and doing penance through the night, weeping at his portrait, singing the office for the dead and fasting at his funeral.",
    "limit": "One nun's grieving account, some of it from others. It is printed here as an appendix to the sermons."
   }
  ]

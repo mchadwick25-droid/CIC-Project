@@ -10,7 +10,7 @@
   36,
   17046
  ],
- "in_brief": "Gedeon's 1888 collection of patriarchal rulings runs back to Gregory the Theologian. Its acts after 1821 found here deal mostly with dowries and marriage, and its index notes quote letters of 1865 on fasting, 1869 on burial and 1887 on betrothal. The held scan is uncorrected Greek with many garbled letters.",
+ "in_brief": "Gedeon's 1888 collection of patriarchal rulings runs back to Gregory the Theologian. Its acts after 1821 deal mostly with dowries and marriage, and its index notes quote later letters on fasting, betrothal, marriage and burial. The held scan is uncorrected Greek with many garbled letters.",
  "claims": [
   {
    "id": "c1",
@@ -112,7 +112,7 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "The index notes also quote a patriarchal fasting letter tied to the cholera of 1865, a burial letter of October 1869, and a betrothal and marriage letter of November 1887.",
+   "statement": "The index notes also quote patriarchal letters: on fasting in the cholera of 1865, on betrothals and on marriages after seduction (both 1868), on burial (1869), and on betrothal and marriage (1887).",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -127,6 +127,14 @@
     {
      "line": 16289,
      "words": "Εν μηνι νοεμβρ"
+    },
+    {
+     "line": 16160,
+     "words": "αύτής. ^ αωςη '. Ιουλίου ιβ'.»"
+    },
+    {
+     "line": 16328,
+     "words": "πορνείας συνοικέσια"
     }
    ]
   },
@@ -266,6 +274,19 @@
      "words": "και έκτοτε άχρι τούδε οί πλείους"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The printed text is not always complete. In the 1827 dowry act Gedeon leaves out further curses on offenders and says so in a bracketed note.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12667,
+     "words": "πλέον αί συνήθεις"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -304,7 +325,7 @@
    "speaker": "Patriarch Agathangelos",
    "questions": [],
    "establishes": "Confirms thirteen articles on dowries, curses those who break them and blesses those who keep them, and says an imperial firman will add civil punishment.",
-   "limit": "The threat and the promised firman are stated here; these lines do not show whether a firman was issued. A later patriarch reports that the rules were not kept.",
+   "limit": "The threat and the promised firman are stated here; these lines do not show whether a firman was issued. Gedeon omits further curses. A later patriarch reports that the rules were not kept.",
    "read_with": "Document 112, Germanos IV, lines 13059-13202"
   },
   {
@@ -322,7 +343,7 @@
    "speaker": "Patriarch Germanos IV, with former patriarchs, the patriarch of Jerusalem and bishops",
    "questions": [],
    "establishes": "Germanos says dogmas, sacraments, traditions and canons cannot be altered, but that he may ease penalties. The dowry rules having proved unworkable, he frees the living and the dead from their curses.",
-   "limit": "A pastoral easing of penalties on one matter, dowries. He still praises the advice in the rules. The date line is damaged in this scan."
+   "limit": "A pastoral easing of penalties on one matter, dowries. He still praises the advice in the rules. The date line is damaged in this scan; an earlier note of Gedeon's gives 1841 (line 8553)."
   },
   {
    "id": "p4",
@@ -336,7 +357,7 @@
     "line": 14344,
     "words": "έναπαιτοΰνται τρία τινά"
    },
-   "speaker": "Patriarch Gregory (of Serres)",
+   "speaker": "Patriarch Gregory (formerly of Serres)",
    "questions": [
     "C8.S4"
    ],
@@ -359,7 +380,7 @@
    "questions": [
     "C8.S4"
    ],
-   "establishes": "Restates the kinship limits for marriage, by blood, marriage and baptism, and says no leniency will be given. Gedeon links it to an Ionian draft law.",
+   "establishes": "Restates the kinship limits for marriage, by blood, by marriage and by baptism, and says no leniency will be given. In a footnote Gedeon links it to an Ionian draft law.",
    "limit": "An official tome. Take the exact degrees from the page images; the Ionian connection is in the editor's footnote."
   },
   {

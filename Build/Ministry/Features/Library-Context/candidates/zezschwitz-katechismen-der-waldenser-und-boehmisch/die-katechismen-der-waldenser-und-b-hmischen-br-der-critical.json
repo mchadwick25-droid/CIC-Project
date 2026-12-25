@@ -286,7 +286,7 @@
   {
    "id": "c14",
    "field": "authorship",
-   "statement": "Tradition and the historian Gindely name Luke of Prague as author of the Brethren's catechism. Zezschwitz holds final judgement open, and thinks Luke probably reworked older material.",
+   "statement": "Tradition and the historian Gindely name Luke of Prague as author of the Brethren's catechism. Zezschwitz holds final judgement open. He thinks Luke probably wrote the second part, but reworked older material in the first.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -305,6 +305,10 @@
     {
      "line": 10758,
      "words": "denfalls auf älterer Tradition, und indem Lukas so Vorge"
+    },
+    {
+     "line": 10732,
+     "words": "War der zweite Theil von Lukas selbst"
     }
    ]
   },
@@ -332,7 +336,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Though the Brethren's catechism is a book for children, Zezschwitz judges from its long, blurred sentences that it cannot have grown out of practical teaching of children.",
+   "statement": "Though the Brethren's catechism is a book for children, Zezschwitz judges from the long, blurred sentences of its second part that it cannot have grown out of practical teaching of children.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [

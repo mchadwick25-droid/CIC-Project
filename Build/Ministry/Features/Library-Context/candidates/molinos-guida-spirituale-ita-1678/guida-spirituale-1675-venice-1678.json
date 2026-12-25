@@ -10,7 +10,7 @@
   42,
   13457
  ],
- "in_brief": "Molinos's Italian guide to inward prayer, printed at Venice in 1678 with censors' approbations and a short treatise on daily communion. It teaches the move from meditation to contemplation under a director. Bossuet, a hostile witness, reports the author's later condemnation at Rome.",
+ "in_brief": "Molinos's Italian guide to inward prayer, printed at Venice in 1678 with approbations and a short treatise on daily communion. It teaches the move from meditation to contemplation under a director. Bossuet, a hostile witness, reports the author's later condemnation at Rome.",
  "claims": [
   {
    "id": "c1",
@@ -83,7 +83,7 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "The author writes from experience rather than book learning: mystical knowledge, he says, is received, not read, and he aims to teach plain truth.",
+   "statement": "The author says he relied more on what God inspired in him than on reading. Mystical knowledge, he says, is received, not read, and he aims to teach plain truth.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -94,13 +94,17 @@
     {
      "line": 1062,
      "words": "Hò procurato, cheto flile"
+    },
+    {
+     "line": 1141,
+     "words": "quanto la fpeculatiua Unione"
     }
    ]
   },
   {
    "id": "c6",
    "field": "relationship",
-   "statement": "An opening note by the first publisher says he asked the author for the text without success and obtained it through the author's spiritual director.",
+   "statement": "An opening note by Giovanni di Santa Maria, who first brought the book out, says he asked the author for the text without success and obtained it through the author's spiritual director.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -264,6 +268,23 @@
      "file": "bossuet_instruction-sur-les-etats-d-oraison-fra_1697.txt",
      "line": 21993,
      "words": "défend & condanne tous"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The Venice printer's dedication says the work came from Spain to Italy, and then from the presses of Rome to new publication in Venice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "dalle Spagne in Italia"
+    },
+    {
+     "line": 149,
+     "words": "da' torchi di Roma"
     }
    ]
   }

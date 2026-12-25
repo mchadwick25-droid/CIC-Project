@@ -10,7 +10,7 @@
   4841,
   11145
  ],
- "in_brief": "Letters and records from the first forty years of Spanish rule in the Philippines, in English translation. Officials and churchmen report conquest, tribute, slavery and quarrels with each other. Filipino voices come only through them.",
+ "in_brief": "Letters and records from the first forty years of Spanish rule in the Philippines, in English translation. Officials and churchmen report conquest, tribute, slavery and quarrels with each other. Even a Filipino's protest reaches us through them.",
  "claims": [
   {
    "id": "c1",
@@ -154,7 +154,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "These are the voices of Spanish officials and churchmen. Even a Filipino's cry against pillage, in the memoranda, reaches us through them.",
+   "statement": "These are mostly the voices of Spanish officials and churchmen. Even a Filipino's cry against pillage, in the memoranda, reaches us through them.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -403,7 +403,6 @@
    },
    "speaker": "Royal officials Cauchela and Aldave",
    "questions": [
-    "C7.S5",
     "C9.S6"
    ],
    "establishes": "Officials report daily disputes, friars refusing to confess them in Lent, and a claim that the king lacks good title to the land.",
@@ -430,7 +429,7 @@
     "C13.S5"
    ],
    "establishes": "Reports crowds seeking baptism, describes local worship, and says converts believe in miracles through holy water and relics. The friars let converts keep their current wives after divorce, and ask the pope to rule.",
-   "limit": "An optimistic report to the pope, using a Christian's harsh labels for local religion. Numbers are not checked."
+   "limit": "An optimistic report to the pope, using a Christian's harsh labels for local religion. It says the people showed no trace of religion, then describes their worship. Numbers are not checked."
   },
   {
    "id": "p6",

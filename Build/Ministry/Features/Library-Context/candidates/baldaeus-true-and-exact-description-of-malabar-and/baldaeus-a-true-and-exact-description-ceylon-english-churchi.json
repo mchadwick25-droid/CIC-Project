@@ -170,7 +170,7 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "Baldaeus writes as an actor in the mission: he says the Reformed religion was first introduced and taught by him in the churches of Jaffnapatnam and Manaar in August 1658.",
+   "statement": "Baldaeus writes as an actor in the mission: he says he first introduced and taught the Reformed religion at Telipole in August 1658, as in the other churches of Jaffnapatnam and Manaar.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -207,6 +207,10 @@
     {
      "line": 45151,
      "words": "Regifters (call’d here Patolas)"
+    },
+    {
+     "line": 45137,
+     "words": "in my Vifitation 1665"
     }
    ]
   },
@@ -294,7 +298,7 @@
    "questions": [
     "C2.S3"
    ],
-   "establishes": "At Telipole he counts his communicants, schoolboys and hearers. Michael Fonseca asks how Christ could be baptised in his own name; Baldaeus answers that the Son is one in essence with Father and Spirit.",
+   "establishes": "At Telipole he counts communicants, pupils and hearers. Asked how Christ could be baptised in his own name, he answers that Christ was baptised as divine and human, one in essence with Father and Spirit.",
    "limit": "One minister's answer to one question, with his own figures for attendance. He alone reports that the questioner was satisfied."
   },
   {
@@ -303,7 +307,7 @@
    "ref": "Ceylon, ch. XLV",
    "lines": [
     43646,
-    43833
+    43834
    ],
    "anchor": {
     "line": 43818,
@@ -319,7 +323,7 @@
    "label": "Calico printers, pagan rites and mixed unions",
    "ref": "Ceylon, ch. XLV",
    "lines": [
-    44403,
+    44406,
     44491
    ],
    "anchor": {
@@ -340,7 +344,7 @@
    "ref": "Ceylon, ch. XLVI",
    "lines": [
     45197,
-    45523
+    45532
    ],
    "anchor": {
     "line": 45207,
@@ -353,7 +357,7 @@
     "C5.S6b"
    ],
    "establishes": "Commandments, Lord's Prayer and creed hung written in the Malabar language; a schoolmaster read sermons when no minister came; he lists Matthew, catechisms, prayers and psalms translated.",
-   "limit": "His own report of intended order, with few ministers for many churches. It does not show how much hearers understood."
+   "limit": "His own report of the practice, with two or three ministers for all these churches. It does not show how much hearers understood."
   },
   {
    "id": "p5",

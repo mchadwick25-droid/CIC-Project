@@ -10,7 +10,7 @@
   105,
   12637
  ],
- "in_brief": "A Middle English tract in which an unnamed writer answers points put to him on the pope, indulgences, preaching, the sacrament, images, charms and begging. Todd printed it in 1842 from one Dublin manuscript. He attributed it to Wyclif only doubtfully.",
+ "in_brief": "A Middle English tract in which an unnamed writer answers points put to him on the pope, indulgences, preaching, the sacrament, images, charms and begging. Todd printed it in 1842 from one Dublin manuscript. He left open whether Wyclif wrote it.",
  "claims": [
   {
    "id": "c1",
@@ -70,7 +70,7 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "The text calls itself questions and answers. The author takes points put to him one by one and defends or explains what he had said.",
+   "statement": "The text calls itself questions and answers. The author takes points put to him one by one and grants, explains or defends them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -138,7 +138,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "The tract is in Middle English. The held scan reads the old letter thorn mostly as 'f', so quotations need checking against page images.",
+   "statement": "The tract is in Middle English. The held scan garbles the old letter thorn, as 'f', 'p' or stray marks, so quotations need checking against page images.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -149,27 +149,31 @@
     {
      "line": 9,
      "words": "The Middle English text reads with thorn rendered as 'f'"
+    },
+    {
+     "line": 2087,
+     "words": ")?at ]?e pope is not ]?e vicar"
     }
    ]
   },
   {
    "id": "c9",
    "field": "dependency",
-   "statement": "The author argues from Scripture, church fathers such as Jerome and Augustine, and collections of church law, even though one point he defends attacks canon law.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The author argues from Scripture, from church fathers such as Jerome and Augustine, and from church law, though one point he defends says church law is contrary to God's law.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 2103,
      "words": "seint Jerom ; Noght"
     },
     {
-     "line": 2127,
-     "words": "Austeyn seip"
+     "line": 3945,
+     "words": "f e decre, and of er doctors mani, a corde"
     },
     {
-     "line": 1363,
-     "words": "Canon Law is contrary to God's law"
+     "line": 5108,
+     "words": "law canoun is contrary to Goddis"
     }
    ]
   },
@@ -202,6 +206,40 @@
      "words": "errors of the Lollards"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Todd calls the work an elaborate defence of the Lollards' main tenets. If the speaker was not Wyclif himself, Todd says, he must have been one of his early followers and a well-read theologian.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 742,
+     "words": "the work is an elaborate"
+    },
+    {
+     "line": 746,
+     "words": "must have been one of his early followers"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Some argued against Wyclif as author because the Scripture quotations do not follow his version. Todd answers that works accepted as Wyclif's differ from it too.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 603,
+     "words": "It has been suggested, indeed, as a circumstance in"
+    },
+    {
+     "line": 655,
+     "words": "we can draw no inference, as to"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -229,7 +267,7 @@
     "C6.S8"
    ],
    "establishes": "The author holds that a pope who fails to do Peter's office, and acts against it, is not in deed Christ's vicar; when he does it rightly, he is to be obeyed.",
-   "limit": "One author's defence under questioning, in his own name. He ties the claim to conduct; he also grants a rightly ordained pope is Christ's vicar."
+   "limit": "One author's defence of a point put to him. He ties the claim to conduct; he also grants that a lawfully ordained pope who does the office is Christ's vicar."
   },
   {
    "id": "p2",
@@ -237,26 +275,26 @@
    "ref": "Point II",
    "lines": [
     2284,
-    2522
+    2514
    ],
    "anchor": {
     "line": 2284,
     "words": "Ofer two poyntis fat are put and askid"
    },
-   "speaker": "The unnamed author of the tract",
+   "speaker": "The unnamed author, who first repeats the words of a church teacher he does not name",
    "questions": [
     "C4.S7",
     "C10.S6"
    ],
-   "establishes": "The author answers that no apostle is read to have granted indulgences, and condemns clergy who sell pardons or sacraments for money.",
-   "limit": "A polemic by one side. Its picture of what pardoners and clergy did is an accuser's, and it allows a kind of spiritual 'selling' done rightly."
+   "establishes": "He repeats a teacher who says no apostle is read to have granted such indulgences. In his own words he then condemns clergy who sell pardons or sacraments for money.",
+   "limit": "One side's polemic; its stories about the court of Rome are hearsay. The author allows that indulgences may be 'sold' in a good sense, when granted justly and freely."
   },
   {
    "id": "p3",
    "label": "Every priest bound to preach; priest and bishop",
    "ref": "Points V and VI",
    "lines": [
-    3100,
+    3113,
     3515
    ],
    "anchor": {
@@ -286,8 +324,8 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "He says bread remains after consecration and also that the host is truly Christ's body, supporting this with Paul, Augustine and church decrees.",
-   "limit": "One defendant's careful statement. It should not be read as a bare-symbol view, or as the view of every Lollard."
+   "establishes": "He grants that bread's substance remains, first because Christ's body is itself the bread given for the world, and says the host is truly that body. He cites Paul, Ambrose, Augustine and church decrees.",
+   "limit": "One writer's guarded answer. It should not be read as a bare-symbol view, or as the view of every Lollard."
   },
   {
    "id": "p5",
@@ -327,16 +365,16 @@
     "C2.S8",
     "C13.S5"
    ],
-   "establishes": "He lets an image serve as a book but forbids worshipping it, says many give images what belongs to God, and points to the living person as God's image.",
+   "establishes": "He lets an image serve as a book but forbids worshipping it, says many trust an image as if it were God, and quotes Clement that the living person is God's true image.",
    "limit": "A critic's account of others' devotion. What worshippers of images believed is reported by their opponent."
   },
   {
    "id": "p7",
    "label": "Charms and words hung at the neck",
-   "ref": "Points on charms",
+   "ref": "Point XXVI",
    "lines": [
     6036,
-    6320
+    6339
    ],
    "anchor": {
     "line": 6036,
@@ -352,7 +390,7 @@
   {
    "id": "p8",
    "label": "Should religious beg?",
-   "ref": "Point on begging",
+   "ref": "Point XXX",
    "lines": [
     6691,
     6968
@@ -366,7 +404,7 @@
     "C10.S7"
    ],
    "establishes": "He allows begging in real need but says able-bodied people, including clergy and religious, may not choose a life of begging.",
-   "limit": "A controversial argument aimed at begging religious. Their own reasons appear only as he answers them."
+   "limit": "A controversial argument aimed at begging religious, by an opponent. It does not measure how many begged or why."
   }
  ]
 }

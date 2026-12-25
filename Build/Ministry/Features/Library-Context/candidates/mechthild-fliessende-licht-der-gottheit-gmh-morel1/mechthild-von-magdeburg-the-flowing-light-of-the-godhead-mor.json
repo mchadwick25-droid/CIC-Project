@@ -1,0 +1,487 @@
+{
+ "schema_version": 1,
+ "work_key": "mechthild-fliessende-licht-der-gottheit-gmh-morel1/mechthild-von-magdeburg-the-flowing-light-of-the-godhead-mor",
+ "file": "mechthild_fliessende-licht-der-gottheit-gmh_morel1869.txt",
+ "title": "Mechthild of Magdeburg, The Flowing Light of the Godhead (Morel's 1869 edition)",
+ "row_ids": [
+  "mechthild_fliessende-licht-der-gottheit-gmh_morel1869--mechthild-von-magdeburg-the-flowing-light-of-the-godhead",
+  "mechthild_fliessende-licht-der-gottheit-gmh_morel1869--mechthild-von-magdeburg-the-flowing-light-of-the-godhead-2"
+ ],
+ "work_lines": [
+  114,
+  18659
+ ],
+ "in_brief": "A thirteenth-century woman's book of visions, dialogues with God and counsel, in German, from one Einsiedeln manuscript. It tells how she was moved to write, pictures hell and purgatory, and rebukes corrupt clergy. The Latin preface calls her a beguine; her editor thought her Dominican.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "A note near the end of Book VI says the writing flowed from God into Sister Mehtild's heart and is set down as her hands wrote it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13788,
+     "words": "Dise Schrift die in disem buche stat"
+    },
+    {
+     "line": 13789,
+     "words": "von der lebenden gotheit in Swester Mehtilden herze"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The Latin preface calls the recipient a beguine who served God over forty years. Morel says she sometimes uses the word of herself, but reads it broadly, as a soul seeking God.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1844,
+     "words": "cuidam begine, quse fuit virgo sancta Corpore et spiritu per"
+    },
+    {
+     "line": 1847,
+     "words": "plus quam XL anos domino devotissime"
+    },
+    {
+     "line": 404,
+     "words": "sie daneben eine Begine genannt wird"
+    },
+    {
+     "line": 406,
+     "words": "damals der Begriff Begine noch von"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The German preface says a Preacher brother gathered and wrote the book. Morel, following Greith, reconciles this with her own writing: the brother gathered her loose leaves and copied them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1903,
+     "words": "samente und schreib ein brüder des selben ordens"
+    },
+    {
+     "line": 371,
+     "words": "Offenbarungen\" aber sammelte und schrieb ein Bruder desselben"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The prefaces say the revelations came in the year 1250 and through the fifteen years after.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1895,
+     "words": "In dem jare von Gottes geburte drizehendhalphundert jar"
+    },
+    {
+     "line": 1896,
+     "words": "wart dis bAch geoffent in tusche"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Morel thinks she was probably a Dominican, against Mone, who made her the abbess of a Cistercian house at Magdeburg; Morel admits the puzzle is not solved.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 476,
+     "words": "keine Dominikanerin gewesen, sie war aber doch wahrscheinlich"
+    },
+    {
+     "line": 470,
+     "words": "Die in den Gedichten der Mechthild"
+    },
+    {
+     "line": 520,
+     "words": "so ist doch damit das"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "Morel quotes Greith's view that some passages seem to point to Thuringia or Saxony as her home. For the present he calls her Mechthild of Magdeburg, to tell her from namesakes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 433,
+     "words": "Stellen nach Thüringen oder Sachsen hinzuweisen"
+    },
+    {
+     "line": 523,
+     "words": "Einstweilen mag deren Verfasserin"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The preface says the revelations were given in German. Morel describes the manuscript's language as the Upper German of the upper Rhine around 1300.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1895,
+     "words": "In dem jare von Gottes geburte"
+    },
+    {
+     "line": 292,
+     "words": "Die Sprache der Handschrift ist die oberdeutsche"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Morel prints the single Einsiedeln manuscript 277, keeping its spelling closely. He mostly corrected punctuation, restored rhymes in rare cases, and himself chose which passages to set as verse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 263,
+     "words": "Die Handschrift, Nro. 277"
+    },
+    {
+     "line": 331,
+     "words": "betreffen in dem vorliegenden Buche"
+    },
+    {
+     "line": 335,
+     "words": "erlaubte ich mir, doch nur in seltenen"
+    },
+    {
+     "line": 340,
+     "words": "Handschrift Alles als Prosa"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "In the opening, God says he sends the book to all 'geistlichen' (spiritual or religious) people, good and bad. Those who want to understand it should read it nine times.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1914,
+     "words": "Dis buch sol man gerne enpfan, wan got sprichet"
+    },
+    {
+     "line": 1918,
+     "words": "Dis buch das sende ich nun ze hotten allen geistlichen lüten"
+    },
+    {
+     "line": 1922,
+     "words": "ze nun malen lesen"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "She says she told her confessor, who bade her write this book from God's heart and mouth. She often weeps for shame at the order, seeing her own unworthiness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7365,
+     "words": "Do gieng ich arm"
+    },
+    {
+     "line": 7369,
+     "words": "hies vs gottes herzen und munt dis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "It gathers visions, dialogues between the soul and God or Love, prayers, teaching and counsel, mixing prose and rhyme.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1932,
+     "words": "Wie die mine und die kiinegine"
+    },
+    {
+     "line": 567,
+     "words": "liebe wählt sie zuweilen die Form des Zweigespräches"
+    },
+    {
+     "line": 340,
+     "words": "Handschrift Alles als Prosa"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Morel warns that many images and sayings are bold, and that a strictly dogmatic reader could easily find heresy in them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 591,
+     "words": "Die Ansichten mid Ausdrücke"
+    },
+    {
+     "line": 593,
+     "words": "anlegen wollte, könnte leicht Häretisches herausfinden"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The volume also holds a note on the seven hours in the same hand and a fragment on mystical life by an unknown writer, which Morel says is not hers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17948,
+     "words": "Zusatz über die sieben tagzeiten"
+    },
+    {
+     "line": 552,
+     "words": "falls nicht von Mechtild herrührt"
+    },
+    {
+     "line": 18020,
+     "words": "Bruchstttk über mystisches leben"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The held texts differ on her death. A 1910 English editor, listing her among German mystical writers, gives 1277; the library catalogue of this scan gives about 1210 to about 1282.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "cell-of-self-knowledge_seven-early-english-mystical-treatises_gardner1910.txt",
+     "line": 242,
+     "words": "find Mechthild of Magdeburg"
+    },
+    {
+     "line": 2,
+     "words": "host catalogue: c. 1210-c. 1282"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The digital text is an uncorrected scan of old German print with misread letters; check wording against page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 263,
+     "words": "Die Handschrift, Nro. 277"
+    },
+    {
+     "line": 1844,
+     "words": "cuidam begine, quse fuit"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The book describes hell and purgatory in visions and sharply rebukes corrupt clergy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6547,
+     "words": "Von der helle, wie si"
+    },
+    {
+     "line": 12008,
+     "words": "die seien van dem vegefür"
+    },
+    {
+     "line": 12903,
+     "words": "sihet an die verbSsete pfafheit"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "Morel's preface, lines 244-836, and the closing pages, lines 17700-18100, for the year of her birth"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The book's own account of itself",
+   "ref": "Prefaces and opening",
+   "lines": [
+    1841,
+    1930
+   ],
+   "anchor": {
+    "line": 1926,
+    "words": "Eia, herre got, wer hat dis buch gemachet"
+   },
+   "speaker": "The compiler's prefaces, then God and the writer",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Gives the 1250 date, the woman's life in brief, the friar's compiling, and God's answer that he made the book, unable to hold back his gifts.",
+   "limit": "Prefaces written about her; the dialogue is her own claim of divine origin."
+  },
+  {
+   "id": "p2",
+   "label": "A warning that the book may be burnt",
+   "ref": "Book II, ch. 26",
+   "lines": [
+    4929,
+    5049
+   ],
+   "anchor": {
+    "line": 4931,
+    "words": "Ich wart von disem buche gewamet"
+   },
+   "speaker": "Mechthild, and God answering",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "People warn her the book could be burnt. God answers that no one can burn the truth and that he seeks the lowliest, teaching the learned through the unlearned. She prays for the book's scribe.",
+   "limit": "Her report of a warning from people and of God's reply to her."
+  },
+  {
+   "id": "p3",
+   "label": "How she came to write",
+   "ref": "Book IV, ch. 2",
+   "lines": [
+    7120,
+    7374
+   ],
+   "anchor": {
+    "line": 7138,
+    "words": "in minem zwölften jare"
+   },
+   "speaker": "Mechthild",
+   "questions": [
+    "C8.S1",
+    "C8.S5",
+    "C13.S1"
+   ],
+   "establishes": "She says the Holy Spirit greeted her at twelve. She moved to a town where she had one friend, faced two tempting devils, long disciplined her body, and wrote at her confessor's bidding.",
+   "limit": "Her own account looking back; the severe self-discipline is what she reports of herself."
+  },
+  {
+   "id": "p4",
+   "label": "The city of hell",
+   "ref": "Book III, ch. 21",
+   "lines": [
+    6547,
+    6846
+   ],
+   "anchor": {
+    "line": 6547,
+    "words": "Von der helle, wie si"
+   },
+   "speaker": "Mechthild",
+   "questions": [
+    "C3.S1",
+    "C3.S7"
+   ],
+   "establishes": "She describes hell as a city built of sins in three parts: Christians lowest and in most pain, Jews above them, pagans highest. She also sees bishops and lords in the worst purgatory.",
+   "limit": "A visionary description of one woman; it includes harsh judgments on Jews and pagans."
+  },
+  {
+   "id": "p5",
+   "label": "Prayer, masses and release from purgatory",
+   "ref": "Book VI, ch. 10",
+   "lines": [
+    12008,
+    12071
+   ],
+   "anchor": {
+    "line": 12008,
+    "words": "g&ter liUe lebe*i, vasten tmde"
+   },
+   "speaker": "Mechthild, the soul and God in dialogue",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The heading says prayer, masses and fasting, among other things, free souls from purgatory. For one murdered sinner God names a heavy price, then shows him in joy, not yet in heaven.",
+   "limit": "A visionary dialogue about one soul, not a doctrinal statement of the Church."
+  },
+  {
+   "id": "p6",
+   "label": "Against corrupt clergy",
+   "ref": "Book VI, ch. 21",
+   "lines": [
+    12879,
+    12925
+   ],
+   "anchor": {
+    "line": 12903,
+    "words": "sihet an die verbSsete pfafheit"
+   },
+   "speaker": "Mechthild, with God speaking",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "She laments priests sunk in lust and gluttony, their humility lost. She reports God's threat to bring them low and his promise of new preaching brothers, told to the pope.",
+   "limit": "A visionary's rebuke; its charges are general and not a record of particular people."
+  },
+  {
+   "id": "p7",
+   "label": "The last Preachers and Antichrist",
+   "ref": "Book IV, ch. 27",
+   "lines": [
+    8756,
+    9011
+   ],
+   "anchor": {
+    "line": 8756,
+    "words": "Von dem ende predierorden"
+   },
+   "speaker": "Mechthild, with God speaking",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "She hears the Preachers will last to the world's end, sees further poor brothers, Antichrist's persecution and martyrdoms, and Enoch and Elijah sent to help.",
+   "limit": "A prophecy by one woman; it shows expectation, not events."
+  },
+  {
+   "id": "p8",
+   "label": "A beggar woman thanks God for others' eyes and hands",
+   "ref": "Book VII, ch. 64",
+   "lines": [
+    17783,
+    17830
+   ],
+   "anchor": {
+    "line": 17791,
+    "words": "benomen hast die mäht"
+   },
+   "speaker": "Mechthild, praying in the voice of 'a beggar woman'",
+   "questions": [],
+   "establishes": "She thanks God that, having taken her worldly riches and the power of her eyes, hands and heart, he now serves her through other people's, and she asks him to reward them.",
+   "limit": "A prayer of thanks, not a medical account; it does not say how or when she lost her strength."
+  }
+ ]
+}

@@ -1,0 +1,449 @@
+{
+ "schema_version": 1,
+ "work_key": "leger-histoire-generale-eglises-vaudoises-livre1-f/histoire-g-n-rale-livre-premier-the-ancient-documents-of-the",
+ "file": "leger_histoire-generale-eglises-vaudoises-livre1-fra_1669.txt",
+ "title": "Old Waldensian writings printed by Léger (General History, Book One, 1669)",
+ "row_ids": [
+  "leger_histoire-generale-eglises-vaudoises-livre1-fra_1669--histoire-generale-des-eglises-evangeliques-livre-premier-2"
+ ],
+ "work_lines": [
+  4037,
+  15346
+ ],
+ "in_brief": "Léger prints Waldensian poems, sermons, catechism, treatises and confessions, in their own language with French. He dates several to 1100 or 1120. Montet, in 1885, argued that some are much later or were altered. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The printed pieces include a verse Noble Lesson, a sermon, a catechism, treatises on Antichrist, purgatory and saints, and confessions of faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4452,
+     "words": "tirfe de leur Noble Leipon"
+    },
+    {
+     "line": 5145,
+     "words": "Sermon de la Crainte de Dieu"
+    },
+    {
+     "line": 8209,
+     "words": "Echantillon 8. delà"
+    },
+    {
+     "line": 11468,
+     "words": "Echantillon n.de la"
+    },
+    {
+     "line": 12523,
+     "words": "Conjtjjiom  de  leur  Foj"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Léger gathers these pieces to show what the Waldensians taught in their own words, as evidence for the antiquity of their doctrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4461,
+     "words": "nous les oyons parler elles mêmes"
+    },
+    {
+     "line": 4463,
+     "words": "je recueille en ce Livre plufieurs belles pièces"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Léger says he draws the pieces faithfully from originals deposited at Cambridge and Geneva.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4464,
+     "words": "tirée des Originaux nus en dépolt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "He says his own collection was carried off in 1655, and that he recovered these remains with great difficulty from neighbouring valleys.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4471,
+     "words": "les Antiquités Vaudoifes"
+    },
+    {
+     "line": 4481,
+     "words": "recouvrer les fus-dites Reliques"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Léger says he prints the most important pieces in the Waldensian language without changing a syllable, beside his French version. Some others appear only in French translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4483,
+     "words": "Je couche les plus-importantes en leur propre langue"
+    },
+    {
+     "line": 4484,
+     "words": "fans y altérer la moindre"
+    },
+    {
+     "line": 9233,
+     "words": "fidèlement  traduit  de"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "authorship",
+   "statement": "Léger presents the pieces as the old Waldensians' own, and credits their pastors, the Barbes, with putting the Noble Lesson into verse.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5126,
+     "words": "Et ces Sages Barbes"
+    },
+    {
+     "line": 5127,
+     "words": "ont voulu mettre en main de leurs peuples"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Léger says the Noble Lesson was made in verse so that the people would read it gladly and the young memorise it.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5128,
+     "words": "pour en rendre b leéhire plus-agreablc"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Léger dates the Noble Lesson and the catechism to 1100, and the confession of faith he prints first to 1120.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4452,
+     "words": "datte'e de [an 1 100"
+    },
+    {
+     "line": 8211,
+     "words": "datte me Fan 1 1 oo"
+    },
+    {
+     "line": 14662,
+     "words": "celle de l.an 1 1 20"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Montet reports that the two oldest Cambridge copies of the Noble Lesson say 1400, one with the figure 4 scratched, and dates the poem to the fifteenth century.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 6870,
+     "words": "plein quinzième siècle"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 6882,
+     "words": "le chiffre 4 a été gratté"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Montet notes that a Geneva and a Dublin copy of the Noble Lesson do read 1100, as Léger's text does, but he holds both to be later than the Cambridge copies.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 6886,
+     "words": "Le manuscrit 207 de Genève, de la fin du"
+    },
+    {
+     "line": 4515,
+     "words": "mil St cent an compli"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Montet argues that the confession later dated 1120 was taken from much newer documents, including the confession of Morel.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9343,
+     "words": "une confession de foi des Vaudois"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9345,
+     "words": "foi de Morel que nous avons traduite"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Montet charges Perrin and Léger with altering or misdating Waldensian texts. It is a severe later judgement, to be weighed against his evidence.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9300,
+     "words": "falsifier les"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9442,
+     "words": "la fraude pieuse dont ils se sont rendus coupables"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "Part of Léger's catalogue quotes the historian Perrin's list of books that the valleys' synod had sent him for his history.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4321,
+     "words": "par le Synode des V allées à Mr. Perrin"
+    },
+    {
+     "line": 4327,
+     "words": "dit en ce lieu le Mr. Perrin"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Léger, repeating words of Perrin's, says the old books agree with Reformed teaching, and that the doctrine upheld in his own day is no novelty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4418,
+     "words": "Dc-là nous concluons que la Doctrine"
+    },
+    {
+     "file": "perrin_histoire-des-vaudois-fra_1619.txt",
+     "line": 6186,
+     "words": "De là nous concluons que la doctrine"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The work is Léger's Leiden printing of 1669, with the French text facing many of the originals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1669"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This digital text is a rough, uncorrected scan, with the two columns sometimes run together. Check any wording against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the OCR text follows unchanged"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Léger's list of manuscripts and the chapter openings, lines 4037-5145, for where the pieces were written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Noble Lesson: absolution bought and sold",
+   "ref": "Ch. IV, Noble Lesson",
+   "lines": [
+    4448,
+    5138
+   ],
+   "anchor": {
+    "line": 5044,
+    "words": "C'clk Dieu leul qui pardonne"
+   },
+   "speaker": "The poem's voice, with Léger's French and his summary",
+   "questions": [
+    "C4.S7",
+    "C7.S5",
+    "C3.S8"
+   ],
+   "establishes": "The poem warns that the world nears its end, attacks priests who absolve for money and sell masses, and says God alone pardons mortal sin.",
+   "limit": "A sample, not the whole poem. Its date is disputed; Léger's 1100 should not be assumed. Montet says Léger mistranslated the lines on confession, which urge confessing while alive and well."
+  },
+  {
+   "id": "p2",
+   "label": "A sermon on the fear of God, wealth and alms",
+   "ref": "Ch. V, sermon",
+   "lines": [
+    5139,
+    5671
+   ],
+   "anchor": {
+    "line": 5156,
+    "words": "Car per la temèr del Segnbr las armas"
+   },
+   "speaker": "An unnamed Waldensian preacher, as printed by Léger",
+   "questions": [
+    "C10.S2",
+    "C10.S1"
+   ],
+   "establishes": "The preacher says fear of God frees from hell, warns against coveting, and says alms from robbery or usury do not please God.",
+   "limit": "One sermon of unknown date and author. French beside it is Léger's version."
+  },
+  {
+   "id": "p3",
+   "label": "A catechism of pastor and child",
+   "ref": "Ch. XI, catechism",
+   "lines": [
+    8206,
+    9229
+   ],
+   "anchor": {
+    "line": 8213,
+    "words": "J’ay jugé cette tres-ancicnnc pi ece"
+   },
+   "speaker": "Questions of the Barbe and answers of the child",
+   "questions": [
+    "C4.S1",
+    "C6.S4",
+    "C13.S5",
+    "C2.S3"
+   ],
+   "establishes": "The child answers that salvation rests on faith, hope and charity; faith without works is dead; God is three persons, one in essence; there are two sacraments; the Virgin's grace is not passed to others.",
+   "limit": "Léger dates it 1100. Montet links it to the Hussites and says Perrin falsified the text. It shows teaching set down, not how widely it was learned."
+  },
+  {
+   "id": "p4",
+   "label": "The Antichrist as a whole false system",
+   "ref": "Ch. XIV, treatise on Antichrist",
+   "lines": [
+    9824,
+    10174
+   ],
+   "anchor": {
+    "line": 9900,
+    "words": "aucune Ipecialc pcrlonnc ordonnée"
+   },
+   "speaker": "The treatise writer",
+   "questions": [
+    "C3.S8",
+    "C6.S4"
+   ],
+   "establishes": "Antichrist is defined not as one particular person but as falsehood opposing truth under cover of church names, offices, scriptures and sacraments. It began in the apostles' time, has already come, and is now weakening.",
+   "limit": "A polemic with a disputed date. Montet says its author cites Lorenzo Valla, so Léger's early date should not be assumed."
+  },
+  {
+   "id": "p5",
+   "label": "Against purgatory",
+   "ref": "Ch. XV, treatise on purgatory",
+   "lines": [
+    11467,
+    12006
+   ],
+   "anchor": {
+    "line": 11631,
+    "words": "rifiés par Foy"
+   },
+   "speaker": "The treatise writer",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The writer rejects purgatory as taught with masses and alms for the dead. Scripture, he says, shows only two places after death; the saved are purged in this life, as by faith and repentance.",
+   "limit": "Polemic of disputed date. It reports its opponents' teaching in its own terms."
+  },
+  {
+   "id": "p6",
+   "label": "Against calling on the saints",
+   "ref": "Ch. XVI, treatise on invocation",
+   "lines": [
+    12007,
+    12514
+   ],
+   "anchor": {
+    "line": 12506,
+    "words": "cier.e Intercejfor Jefu Cbrifl"
+   },
+   "speaker": "The treatise writer",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "The writer says calling on saints leads people to trust them above God, and that the saints themselves confess they are saved only through Christ.",
+   "limit": "Polemic of disputed date; one side of the quarrel."
+  },
+  {
+   "id": "p7",
+   "label": "The confession of faith Léger dates to 1120",
+   "ref": "Ch. XVII, first confession",
+   "lines": [
+    12520,
+    13065
+   ],
+   "anchor": {
+    "line": 13005,
+    "words": "riy a que deux lieux"
+   },
+   "speaker": "The confession, spoken as 'we'",
+   "questions": [
+    "C3.S5",
+    "C5.S1a"
+   ],
+   "establishes": "It lists the biblical books, reading the Apocrypha only for instruction; names two places after death; rejects purgatory and calls masses an abomination; allows two sacraments; and owes honour to secular power.",
+   "limit": "Léger's 1120 is disputed: Montet finds it drawn from much later papers. Do not use it as twelfth-century evidence."
+  }
+ ]
+}

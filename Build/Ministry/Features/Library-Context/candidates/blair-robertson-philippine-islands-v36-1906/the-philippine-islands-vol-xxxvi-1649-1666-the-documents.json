@@ -289,13 +289,17 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "The editors' preface calls the trouble of 1662 a Chinese revolt. The account printed here says the Chinese of the Parian were resolved to flee, not to revolt.",
+   "statement": "The editors' preface calls the trouble of 1662 a Chinese revolt, though its own summary describes frightened flight. The account printed here says the Chinese meant to flee, not to revolt.",
    "basis": "text",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 155,
      "words": "secular affairs, the most important is the Chinese revolt, of 1662;"
+    },
+    {
+     "line": 327,
+     "words": "undertake to flee from the"
     },
     {
      "line": 5566,
@@ -360,9 +364,7 @@
     "words": "the great frequency with which people of all nations go to their"
    },
    "speaker": "Members of the Manila city council",
-   "questions": [
-    "C7.S5"
-   ],
+   "questions": [],
    "establishes": "The council says many people come to the Jesuit college for confession and communion, especially in Lent, and that nearly half of Mindanao's \"civilized\" villages lack a minister.",
    "limit": "A petition asking the king for more Jesuits, so it presses their case. It shows that people came to confess, not how confession was done."
   },
@@ -382,7 +384,7 @@
    "questions": [
     "C8.S3"
    ],
-   "establishes": "The account says most of those who surrendered were enslaved despite a promised pardon, an official ruled them free, and a Recollect secured their release and return home against owners' anger.",
+   "establishes": "The account says that, despite a proclaimed pardon, many who came in were hanged and most enslaved. An official ruled them free, and a Recollect secured their release and return against owners' anger.",
    "limit": "A Recollect history printed in 1743, praising its own order's part."
   },
   {
@@ -455,8 +457,9 @@
    },
    "speaker": "Unsigned relation",
    "questions": [],
-   "establishes": "Amid war fears, Chinese men rushed a city gate; guards fired. Many Chinese fled, drowned or took their lives. A Jesuit minister offered to seek pardon for them. Two Spaniards were killed.",
-   "limit": "An unsigned account that praises the governor; the Chinese do not speak in their own writing here."
+   "establishes": "Amid war fears, some thirty Chinese ran at a city gate; guards fired. Many Chinese fled, drowned or took their own lives. A Jesuit minister offered to seek their pardon. Two Spaniards were killed.",
+   "limit": "An unsigned account that praises the governor; the Chinese do not speak in their own writing here.",
+   "read_with": "Lines 5720-5960: a Dominican found killed, the return of many fugitives under pardon, and the troops then sent out with orders to behead those still in the camp."
   }
  ]
 }

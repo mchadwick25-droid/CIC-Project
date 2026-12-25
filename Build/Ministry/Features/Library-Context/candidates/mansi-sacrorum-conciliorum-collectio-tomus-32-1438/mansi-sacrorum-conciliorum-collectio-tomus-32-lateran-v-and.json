@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-32-1438/mansi-sacrorum-conciliorum-collectio-tomus-32-lateran-v-and",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-32-1438-1549-lat_welter-facsimile1901.txt",
+ "title": "The Fifth Lateran Council and the rival council of Pisa, in Mansi's collection, volume 32",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-32-1438-1549-lat_welter-facsimile1901--mansi-sacrorum-conciliorum-collectio-tomus-32-lateran-v-and"
+ ],
+ "work_lines": [
+  54102,
+  99407
+ ],
+ "in_brief": "Latin records of two rival church assemblies: the 1511 summons to Pisa by cardinals opposed to Pope Julius II, with his replies, and the acts of the Fifth Lateran Council in Rome. The Lateran acts hold speeches, decrees and votes. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "For Pisa the volume gives two forms of summons and papal bulls against them; the Lateran matter gives session records, speeches, bulls, royal mandates and recorded votes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54329,
+     "words": "Convocatio Conciliabuli Pifani per"
+    },
+    {
+     "line": 54850,
+     "words": "Bulla Monitorii Apoftolici contra tres"
+    },
+    {
+     "line": 62257,
+     "words": "in unum collegi , & ex originalibus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The acts are by many hands. A prefatory letter by Cardinal Antonio de Monte says he gathered the Lateran decrees, sermons and letters from originals for printing, except a few lost items.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62132,
+     "words": "Antonius de Monte cardinalis fantie Praxedisy"
+    },
+    {
+     "line": 62257,
+     "words": "in unum collegi , & ex originalibus"
+    },
+    {
+     "line": 62260,
+     "words": "imprimenda tradidi , paucis exceptis, que"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Leo X's letter of 1521 says the Lateran acts were printed in Rome by Jacopo Mazocchi after Cardinal Antonio's checking, and gives the print the force of the originals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62058,
+     "words": "Jacobum Mazochium in Romana curia"
+    },
+    {
+     "line": 62126,
+     "words": "itis evitare. Datum Rome apud fandum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The Pisan summoners argue that Julius II had let pass the ten-year interval for general councils set at Constance, despite having sworn to hold one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54640,
+     "words": "qua ingipit Frequens , fingulis decenniis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "An editorial note lists the Lateran aims: ending the Pisan schism, peace among Christian rulers, reform of the curia and church, ending the French Pragmatic Sanction, and war on the Turks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97959,
+     "words": "Contra Pifanum . ) Quibus de caulis hac"
+    },
+    {
+     "line": 97879,
+     "words": "Schifmatis illius , quod"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The Lateran acts record a first session in May 1512 and a twelfth and last session on 16 March 1517.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62394,
+     "words": "decima Maii. Mifla celebratur per"
+    },
+    {
+     "line": 97971,
+     "words": "Prima feffione , qux. habita eft decima Maii , anno"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The Pisan summons in the name of the Emperor Maximilian and King Louis XII is dated Friday 16 May 1511, and was drawn up at Milan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54584,
+     "words": "quod annoa Nativitate Domini millefimo"
+    },
+    {
+     "line": 54810,
+     "words": "A@a fuerunt hee Mediolani in domibus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Pisa's summons calls on the pope, cardinals, bishops, rulers and universities to attend; Leo's publishing letter addresses prelates, university scholars and all the Christian faithful.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54436,
+     "words": "egatos honorare , & covfirmare , fimiliter &"
+    },
+    {
+     "line": 62019,
+     "words": "Leo papa decimus » univerfis © fingulis patriar~"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Each side calls the other wrong: the Pisans blame the pope's neglect; Julius's side calls the dissident cardinals' gathering schismatic. The volume prints both.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54640,
+     "words": "qua ingipit Frequens , fingulis decenniis"
+    },
+    {
+     "line": 55397,
+     "words": "Bulla ultima convocationis @ invitationis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The documents are printed in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Language: lat (the Latin acts"
+    },
+    {
+     "line": 82238,
+     "words": "Apoftolici regiminis folicitudo nos affidue"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Mansi's collection, volume 32, in the facsimile issued for H. Welter. The held text is an uncorrected two-column scan, often reading long s as f.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "TOMUS TRIGESIMUS SECUNDUS."
+    },
+    {
+     "line": 9,
+     "words": "OCR text follows unchanged apart from this header"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The contents list sends readers to volume 35 for the Pisan council itself, moved later to Lyon, and for additions to the Lateran acts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 589,
+     "words": "Pifanum conciliabulum, dein Lugdunum"
+    },
+    {
+     "line": 599,
+     "words": "Ad concilium Lateranenfe V. cecumenicum"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The volume's heading calls Pisa a rejected council. That wording gives the verdict of Rome's side, not a neutral description of the gathering.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 54104,
+     "words": "Occumenicum reprobatum , contra Julium papam"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "An editorial note counts the Lateran council as ecumenical and the seventeenth, approved, with 114 bishops. This is an older editor's judgement, not the acts' own words.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 97853,
+     "words": "CONCILIUM ° LATERANENSE V."
+    },
+    {
+     "line": 97857,
+     "words": "centum & quatuordecim"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Between the Pisan papers and the Lateran acts stands a Seville provincial synod, which belongs to neither council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56026,
+     "words": "CONCILIUM HISPALENSE."
+    },
+    {
+     "line": 61900,
+     "words": "ConciLruM LATERANENSE V. MAXIMILIANUS I."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a statement of where each part of the Pisan bulls was issued: lines 54850-56025 (read in part)"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "Antonio de Monte's letter and the Pisan summonses, lines 54329-54850 and 62132-62345, for sources used beyond the originals and Constance decrees"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Cardinals summon a general council to Pisa",
+   "ref": "Cardinals' summons",
+   "lines": [
+    54329,
+    54576
+   ],
+   "anchor": {
+    "line": 54417,
+    "words": "indicimus & convogamus"
+   },
+   "speaker": "Cardinals acting for themselves and others, with agents of Maximilian and Louis XII",
+   "questions": [
+    "C6.S3",
+    "C6.S2"
+   ],
+   "establishes": "Citing Constance's ten-year rule and the pope's neglect, they claim the right to call a council at Pisa, to make peace, reform morals in head and members, and fight heresy.",
+   "limit": "One side's legal case in a live quarrel; Julius's replies follow. It shows the claim made, not who was right."
+  },
+  {
+   "id": "p2",
+   "label": "Giles of Viterbo opens the Lateran council",
+   "ref": "First session, opening speech",
+   "lines": [
+    64116,
+    64815
+   ],
+   "anchor": {
+    "line": 64172,
+    "words": "nes ufurpaturum : tum quod homines per"
+   },
+   "speaker": "Giles of Viterbo, general of the Augustinians",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He argues that the church decays without councils, lists present disorders and war, and says people must be changed by sacred things, not sacred things by people.",
+   "limit": "One preacher's address at the pope's council, in a high style; its picture of disaster serves his plea for reform."
+  },
+  {
+   "id": "p3",
+   "label": "The soul is immortal, against some philosophers",
+   "ref": "Session 8, bull Apostolici regiminis",
+   "lines": [
+    82236,
+    82420
+   ],
+   "anchor": {
+    "line": 82257,
+    "words": "cro approbante concilio damnamus &"
+   },
+   "speaker": "Leo X, with the council's approval",
+   "questions": [
+    "C11.S3"
+   ],
+   "establishes": "It condemns saying the thinking soul is mortal or one in all people, and tells university philosophers to answer such arguments; two voters objected to parts.",
+   "limit": "An official ruling and its recorded votes; it shows what was forbidden, not how universities then behaved."
+  },
+  {
+   "id": "p4",
+   "label": "Charity loan banks are declared not usury",
+   "ref": "Session 10, on montes pietatis",
+   "lines": [
+    88565,
+    88735
+   ],
+   "anchor": {
+    "line": 88584,
+    "words": "te faciendis , qui montes pietatis vulgo"
+   },
+   "speaker": "Leo X, with the council's approval",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "It sets out both sides of the quarrel, then allows lending banks for the poor to take a moderate charge for running costs, preferring loans with none; one archbishop dissented.",
+   "limit": "A ruling about one kind of institution, mostly in Italy; its reasoning on costs is not a general permission to charge interest."
+  },
+  {
+   "id": "p5",
+   "label": "Books must be approved before printing",
+   "ref": "Session 10, on printing",
+   "lines": [
+    89218,
+    89362
+   ],
+   "anchor": {
+    "line": 89301,
+    "words": "riat , luper librorum impreflione curam noftram"
+   },
+   "speaker": "Leo X, with the council's approval",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Praising printing but fearing errors and libels, it requires examination and approval before any book is printed, with excommunication, fines and burning for breaking the rule.",
+   "limit": "A rule as decreed; it does not show how widely it was enforced. The scan is rough."
+  },
+  {
+   "id": "p6",
+   "label": "Rules for preachers, against false prophecies",
+   "ref": "Session 11, on preaching",
+   "lines": [
+    92431,
+    92716
+   ],
+   "anchor": {
+    "line": 92562,
+    "words": "tichrifti adventum , aut certum diem judicii"
+   },
+   "speaker": "Leo X, with the council's approval",
+   "questions": [
+    "C3.S8",
+    "C7.S4",
+    "C13.S3"
+   ],
+   "establishes": "Preachers must be examined, expound scripture as approved teachers do, avoid invented miracles and sharp attacks on prelates, and not predict the time of Antichrist or judgement.",
+   "limit": "Complaints and remedies in the council's own words; the abuses described are reported, not independently shown."
+  },
+  {
+   "id": "p7",
+   "label": "The pope's authority over councils; French law annulled",
+   "ref": "Session 11, bull Pastor aeternus",
+   "lines": [
+    94439,
+    94908
+   ],
+   "anchor": {
+    "line": 94622,
+    "words": "etiam folum Romanum pontificem pro tempore"
+   },
+   "speaker": "Leo X, with the council's approval",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "It abrogates the French Pragmatic Sanction of Bourges, says the pope alone has authority over all councils to call, move and dissolve them, and renews Boniface VIII's Unam sanctam.",
+   "limit": "The pope's side of a disputed question, against Basel and Bourges. One bishop objected to revoking measures from those bodies."
+  },
+  {
+   "id": "p8",
+   "label": "Closing decree: crusade tax and dissenting votes",
+   "ref": "Session 12",
+   "lines": [
+    96900,
+    97245
+   ],
+   "anchor": {
+    "line": 97078,
+    "words": "noftris , decimas fru@tuum ex ecclefiis &"
+   },
+   "speaker": "Leo X, with the council's approval, then the voting bishops",
+   "questions": [
+    "C6.S3",
+    "C9.S4"
+   ],
+   "establishes": "It approves the earlier sessions, imposes a three-year church tithe for war on the Turks and closes the council; several voters object to closing or to the tithe's timing.",
+   "limit": "A record of decree and votes at the close; it shows open dissent within the assembly but not what came of the tax."
+  }
+ ]
+}

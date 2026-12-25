@@ -1,0 +1,373 @@
+{
+ "schema_version": 1,
+ "work_key": "admonition-to-parliament-puritan-manifestoes-frere/certaine-articles-collected-and-taken-as-it-is-thought-by-th",
+ "file": "admonition-to-parliament_puritan-manifestoes_frere-douglas1907.txt",
+ "title": "Certaine Articles, with an answer to them (1572)",
+ "row_ids": [
+  "admonition-to-parliament_puritan-manifestoes_frere-douglas1907--certaine-articles-1572"
+ ],
+ "work_lines": [
+  8252,
+  8935
+ ],
+ "in_brief": "A short English tract of 1572 that defends An Admonition to the Parliament. It reprints charges drawn from that book, which it thinks the bishops collected, and answers them one by one. It often says the charges misquote the book. Several answers are sharply sarcastic.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A point-by-point reply: it sets out charges drawn from An Admonition to the Parliament and answers them in short notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8260,
+     "words": "AN ADMONITION TO THE"
+    },
+    {
+     "line": 8268,
+     "words": "Containing a confirmation of the sayde"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "It answers a small paper, A Viewe of the Churche, which listed positions said to be held by the Admonition's authors. The tract thinks the bishops made it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8333,
+     "words": "VIEWE OF THE Churche, that the Authors of the"
+    },
+    {
+     "line": 8338,
+     "words": "A Reproufe of this VIEWE, made as it is thought, by"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The 1907 editors say no copy of the Viewe is known to survive, and that its contents are known because this reply reprinted it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 614,
+     "words": "No copy of this publication is now known to be extant"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The tract names no author. The 1907 editors float one writer for it and the Admonition's second-edition changes, but hold back, since it shows no awareness of the two editions' differences.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1301,
+     "words": "one might be tempted"
+    },
+    {
+     "line": 1304,
+     "words": "were it not for the unconsciousness"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The 1907 editors say it can hardly be earlier than September 1572, because it refers to the St Bartholomew massacre of 24 August.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 623,
+     "words": "a reference to the Massacre"
+    },
+    {
+     "line": 8894,
+     "words": "flowing of the bloude of our brethren in Fraunce"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It writes for the Admonition's side. It accuses the compilers of quoting things the book does not contain and of treating true statements as absurd.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8354,
+     "words": "shewed themselves to be no lesse untrue dealers"
+    },
+    {
+     "line": 8355,
+     "words": "naught: bothe for vouching things out of the Booke"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It opens with a printer's note to the reader and a verse addressed to the prelates. The answers also appeal to all good Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8277,
+     "words": "The Printer to the Reader."
+    },
+    {
+     "line": 8295,
+     "words": "To THE PRELACIE."
+    },
+    {
+     "line": 8454,
+     "words": "And this I say to al good Christians"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Each numbered charge is the compiler's wording of the Admonition, reprinted to be answered. Do not quote a charge as the Puritan authors' own words without checking the answer.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8377,
+     "words": "This Article is utterly falsified."
+    },
+    {
+     "line": 8616,
+     "words": "mariage, they A mislike"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Several answers are ironic and mean the opposite of what they say, as when the writer pretends to recant because Christ erred.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8574,
+     "words": "They will have all ministers equall."
+    },
+    {
+     "line": 8575,
+     "words": "Christe in deede erred in this, therefore we recant"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "It quotes the Admonition and the View of Popish Abuses printed with it. The 1907 editors say it quotes the Admonition's second edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 622,
+     "words": "It quotes from the second edition"
+    },
+    {
+     "line": 8593,
+     "words": "Out of the seconde treatise called"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The 1907 editors say it was later issued, perhaps not for the first time, together with the Second Admonition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 627,
+     "words": "It was subsequently issued"
+    },
+    {
+     "line": 628,
+     "words": "together with the Second Admonition"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The closing note blames printing faults, and some matter left unpublished, on a hunt for the press by Day the printer, Toy the bookbinder and officers acting for the bishops.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8927,
+     "words": "importunate search of Day the Printer, and Toy"
+    },
+    {
+     "line": 8928,
+     "words": "assisted with a pursivaunt, and some other officers"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "It is written in sixteenth-century English, mixed with Latin phrases and many scripture references.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8507,
+     "words": "A hainous error. Ite predicate."
+    },
+    {
+     "line": 8587,
+     "words": "Falsified. Sed audin ?"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the reprint in Frere and Douglas, Puritan Manifestoes (1907). They changed some letter forms, paragraphing and italics, and took the opening poem from a Sion College copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1616,
+     "words": "the poem prefixed to the Certaine"
+    },
+    {
+     "line": 1620,
+     "words": "paragraphs has been suited to convenience"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Charges of misquoting, and who should choose ministers",
+   "ref": "First part, charges 1-4",
+   "lines": [
+    8342,
+    8407
+   ],
+   "anchor": {
+    "line": 8384,
+    "words": "election was made by the Elders with the common consent of"
+   },
+   "speaker": "The anonymous replier, quoting the compiler's charges",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "The writer says the Admonition placed election with the elders with the whole church's consent, and that a bishop may ordain only as one member of the eldership, not alone.",
+   "limit": "One side's reply in a 1572 quarrel. It states what these reformers wanted, not how ministers were then appointed."
+  },
+  {
+   "id": "p2",
+   "label": "Set forms of prayer are not rejected, only this book",
+   "ref": "First part, charge 9",
+   "lines": [
+    8474,
+    8486
+   ],
+   "anchor": {
+    "line": 8482,
+    "words": "A fourme of prayers they deny not."
+   },
+   "speaker": "The anonymous replier, answering the compiler's charge",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He denies that they reject all set prayer: their congregations use a form shared with reformed churches, but the Book of Common Prayer should not be allowed.",
+   "limit": "The first paragraph is the charge, not the writer's view. His answer gives no detail of the form they used."
+  },
+  {
+   "id": "p3",
+   "label": "Communion: creed, posture, words, and who receives",
+   "ref": "First part, charges 12-18",
+   "lines": [
+    8519,
+    8569
+   ],
+   "anchor": {
+    "line": 8537,
+    "words": "Christ used it sitting. Antichrist kneling"
+   },
+   "speaker": "The anonymous replier, quoting the compiler's charges",
+   "questions": [
+    "C7.S2",
+    "C7.S4"
+   ],
+   "establishes": "He defends sitting to receive, objects to added words and hymns, denies rejecting the creed as such, and warns that people should examine themselves rather than be pushed to receive.",
+   "limit": "Brief, sharp notes from one party. The numbered charges are the opponents' summaries."
+  },
+  {
+   "id": "p4",
+   "label": "Why they refuse the burial service",
+   "ref": "Second part, charge 4 (burial)",
+   "lines": [
+    8642,
+    8709
+   ],
+   "anchor": {
+    "line": 8687,
+    "words": "Therefore we say, and that by the"
+   },
+   "speaker": "The anonymous replier, quoting the compiler's charges",
+   "questions": [
+    "C12.S5",
+    "C7.S7",
+    "C3.S5"
+   ],
+   "establishes": "He rejects a set burial service as unscriptural and tied to prayer for the dead, and calls burial an act of charity for anyone, not a minister's office.",
+   "limit": "A polemic against the 1572 English rite. It does not describe how these reformers actually buried or mourned."
+  },
+  {
+   "id": "p5",
+   "label": "Why the church's government is called Antichristian",
+   "ref": "Second part, charge 10",
+   "lines": [
+    8754,
+    8814
+   ],
+   "anchor": {
+    "line": 8809,
+    "words": "have said and we say, that \"jure divino,\""
+   },
+   "speaker": "The anonymous replier, answering the compiler's charge",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "He argues that princes adopting canon law does not stop it being the pope's, and that bishops over dioceses hold by human and papal right, not God's.",
+   "limit": "A partisan argument in a live quarrel. It is not a neutral account of English church law."
+  },
+  {
+   "id": "p6",
+   "label": "A closing plea, with French bloodshed in view",
+   "ref": "Final section",
+   "lines": [
+    8847,
+    8919
+   ],
+   "anchor": {
+    "line": 8894,
+    "words": "flowing of the bloude of our brethren in Fraunce"
+   },
+   "speaker": "The anonymous replier, ending in prayer",
+   "questions": [],
+   "establishes": "He argues that neither God's order for Israel nor Christ borrowed from outsiders, grieves that once-persecuted brethren defend Roman forms while French blood is fresh, and prays their eyes open.",
+   "limit": "One writer's plea to the other side. It shows how he read the French killings, not what the bishops thought of them."
+  }
+ ]
+}

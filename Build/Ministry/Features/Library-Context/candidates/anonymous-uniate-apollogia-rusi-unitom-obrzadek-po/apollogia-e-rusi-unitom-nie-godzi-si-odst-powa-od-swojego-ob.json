@@ -281,7 +281,7 @@
    },
    "speaker": "The pleader, citing Benedict XIV",
    "questions": [],
-   "establishes": "Argues Rome wants those returning from schism to keep their own rite and be Catholics, not Latins, and that missionaries must not draw them over.",
+   "establishes": "Argues Rome wants those returning from schism to keep their rite, and bars missionaries from drawing them over. He holds this covers even willing converts, though not in express words.",
    "limit": "A reading of the papal texts made to win a case; the Latin is badly scanned."
   },
   {
@@ -316,7 +316,7 @@
    "speaker": "The pleader, answering Mejer",
    "questions": [],
    "establishes": "Mejer argued that the rite rule lapsed when the parish lacked a Greek priest; the pleader denies that church law ceases whenever salvation is claimed to be at risk.",
-   "limit": "Technical canon-law and moral argument in a lawsuit; Mejer's position is known only as summarised here."
+   "limit": "Technical canon-law and moral argument in a lawsuit. Mejer's words are those his opponent chose to quote, in order to refute them."
   },
   {
    "id": "p5",
@@ -324,16 +324,14 @@
    "ref": "sections L-LIII",
    "lines": [
     3625,
-    4008
+    4003
    ],
    "anchor": {
     "words": "dla niedoflatku Parocha",
     "line": 3631
    },
    "speaker": "The pleader, citing Benedict XIV and a Jesuit ruling",
-   "questions": [
-    "C7.S2"
-   ],
+   "questions": [],
    "establishes": "Says Greeks without their own priest may take sacraments from Latin priests, keep their rite, and return fully; communion in unleavened bread is allowed at the point of death.",
    "limit": "Rule for necessity as this side reads it; Easter communion in the Latin form was disputed among the theologians it quotes."
   },

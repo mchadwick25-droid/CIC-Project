@@ -224,7 +224,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Allen holds that subjects may resist or desert a prince who leaves the faith, once the Church has judged, and denies that this opinion is treason.",
+   "statement": "Allen holds that a prince who leaves the faith may be resisted and deposed, once the Church has judged, and denies that this opinion is treason.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -343,7 +343,7 @@
     "line": 932,
     "words": "For which cause, and for that they had an"
    },
-   "speaker": "Allen, quoting John Body and officials at the two executions",
+   "speaker": "Allen, quoting John Body and words spoken to Body and Slade at their deaths",
    "questions": [
     "C6.S7"
    ],
@@ -356,7 +356,7 @@
    "ref": "Chapter I",
    "lines": [
     1097,
-    1351
+    1370
    ],
    "anchor": {
     "line": 1098,

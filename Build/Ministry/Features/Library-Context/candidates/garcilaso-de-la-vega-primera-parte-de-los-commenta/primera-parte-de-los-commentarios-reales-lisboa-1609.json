@@ -8,9 +8,9 @@
  ],
  "work_lines": [
   325,
-  67671
+  67677
  ],
- "in_brief": "An Inca from Cuzco, writing in Spain as a Catholic, describes in Spanish the Incas' origins, religion, laws and rule. He draws on relatives, memory, schoolfellows' reports and Spanish historians, and often corrects the Spaniards' grasp of his language.",
+ "in_brief": "An Inca from Cuzco, writing in Spain as a Catholic, describes in Spanish the Incas' origins, religion, laws and rule. He draws on relatives, memory, schoolfellows' reports and earlier writers, and often corrects the Spaniards' grasp of his language.",
  "claims": [
   {
    "id": "c1",
@@ -79,7 +79,7 @@
   {
    "id": "c5",
    "field": "dependency",
-   "statement": "His sources were an Inca uncle and other relatives, what he saw, accounts he asked former schoolfellows to send, and Spanish historians, whom he quotes.",
+   "statement": "His sources were his mother's Inca uncle and other relatives, what he saw, accounts from former schoolfellows, Spanish historians, and the damaged Latin papers of the Jesuit Blas Valera.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -94,6 +94,14 @@
     {
      "line": 6597,
      "words": "que  mame  en  la  Jechc"
+    },
+    {
+     "line": 3469,
+     "words": "reliquias  que  de  fus"
+    },
+    {
+     "line": 3504,
+     "words": "el  Padre  Blas"
     }
    ]
   },
@@ -241,7 +249,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "He writes to show the Incas as preparing their people for the Gospel. He calls the earlier peoples brutish and the Incas' own religion vain.",
+   "statement": "He presents the Incas as preparing their people for the Gospel. He calls the earlier peoples brutish and the Incas' own religion vain.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -252,6 +260,23 @@
     {
      "line": 342,
      "words": "Vana  religión"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "He stood between two sides. His mother's kin were of the Inca royal line, and he has an elder speak of the empire \"your father and his companions took from us\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6091,
+     "words": "que  tu  padre"
+    },
+    {
+     "line": 5447,
+     "words": "los  pocos  pa"
     }
    ]
   }
@@ -302,7 +327,7 @@
    "ref": "Book I, ch. 19",
    "lines": [
     6426,
-    6755
+    6683
    ],
    "anchor": {
     "line": 6597,
@@ -314,7 +339,7 @@
     "C16.S4"
    ],
    "establishes": "He sets out his sources, what he saw before he was twelve or thirteen, accounts schoolfellows sent, and why Spaniards who knew the language poorly went wrong.",
-   "limit": "His own account of his authority, written partly against other writers."
+   "limit": "His own account of his authority, written partly against other writers. He grants that some of what he tells may seem fabulous."
   },
   {
    "id": "p4",
@@ -333,7 +358,7 @@
     "C11.S2",
     "C2.S6"
    ],
-   "establishes": "He argues the Incas traced by natural reason a supreme creator they called Pachacamac, built it no temple, and that it is the proper Peruvian name for God.",
+   "establishes": "He argues the Incas traced by natural reason a supreme creator, Pachacamac, whose name is Peru's proper word for God. He says they built him no temple, yet mentions a famous one.",
    "limit": "A contested reading by a Christian Inca; he reports that Spanish writers took the name to mean the Devil."
   },
   {
@@ -342,7 +367,7 @@
    "ref": "Book II, chs. 4-5",
    "lines": [
     9160,
-    9735
+    9742
    ],
    "anchor": {
     "line": 9716,
@@ -372,7 +397,7 @@
    "questions": [
     "C11.S2"
    ],
-   "establishes": "He reports Inca belief in an immortal soul, reward and punishment, and bodies rising again, and why they saved cut hair and nails.",
+   "establishes": "He reports Inca belief in an immortal soul, reward and punishment, and bodies rising again to this same earthly life, and why they saved cut hair and nails.",
    "limit": "He says he does not know how they came by this belief. It concerns Inca religion, not Christian teaching."
   },
   {
@@ -388,11 +413,9 @@
     "words": "Al  darles  la  leche"
    },
    "speaker": "Garcilaso",
-   "questions": [
-    "C8.S7"
-   ],
+   "questions": [],
    "establishes": "He describes cold washing, swaddled arms, no holding in the lap, feeding three times a day, mothers nursing their own children, and births without midwives.",
-   "limit": "A general description of Peruvian custom by a man, with one remembered case; he presents it as deliberate hardening."
+   "limit": "A general description of Peruvian custom, not of Christian upbringing, with one remembered case; he presents it as deliberate hardening."
   },
   {
    "id": "p8",
@@ -403,13 +426,13 @@
     67671
    ],
    "anchor": {
-    "line": 67332,
-    "words": "dcfpues  de  auer"
+    "line": 67363,
+    "words": "de  otras  vexacíones"
    },
    "speaker": "Garcilaso, with an Inca elder's angry words about Atahualpa",
    "questions": [],
    "establishes": "An elder rejects kinship with Atahualpa's son, and Inca descendants in 1603 ask through Garcilaso and two others to be freed from tribute and other burdens.",
-   "limit": "Told from the side of the Cuzco royal kin, hostile to Atahualpa. He had not seen any result when he wrote."
+   "limit": "Told from the side of the Cuzco royal kin, hostile to Atahualpa. He reports a grant approved for one Inca, Melchior Carlos, but knows of nothing yet carried out."
   }
  ]
 }

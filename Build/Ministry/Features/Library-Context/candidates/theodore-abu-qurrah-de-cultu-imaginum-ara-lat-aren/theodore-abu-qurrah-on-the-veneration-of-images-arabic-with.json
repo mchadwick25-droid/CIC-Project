@@ -248,13 +248,18 @@
   {
    "id": "c14",
    "field": "relationship",
-   "statement": "Arendzen holds that Theodore was a pupil of John of Damascus, partly because this treatise tells the same short stories as John's orations on images.",
+   "statement": "Arendzen holds that Theodore was a pupil of John of Damascus, partly because this treatise tells the same short stories as John's orations on images. Graf, in 1910, finds only general dependence.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 765,
      "words": "pulura fuisse nemo negare possit"
+    },
+    {
+     "file": "theodore-abu-qurrah_arabischen-schriften-deu_graf1910.txt",
+     "line": 719,
+     "words": "ganz  allgemeine  Abhängigkeit"
     }
    ]
   },

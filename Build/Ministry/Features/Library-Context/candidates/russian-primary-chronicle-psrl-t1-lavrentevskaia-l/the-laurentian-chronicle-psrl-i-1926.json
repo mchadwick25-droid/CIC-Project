@@ -37,7 +37,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "A closing note says the monk Lavrentii wrote this book, called the Chronicler, for Grand Prince Dmitrii Konstantinovich, with Bishop Dionisii's blessing.",
+   "statement": "A closing note says the monk Lavrentii wrote out this book, called the Chronicler, for Grand Prince Dmitrii Konstantinovich, with Bishop Dionisii's blessing. He was its copyist.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -52,6 +52,11 @@
     {
      "line": 21086,
      "words": "Дмитрию КостАнтиновичю ^ А по"
+    },
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 4370,
+     "words": "colophon of the manuscript declares that it was copied"
     }
    ]
   },
@@ -113,7 +118,7 @@
   {
    "id": "c6",
    "field": "transmission",
-   "statement": "After Sylvester's note a Suzdal chronicle follows. The Laurentian copy later ends, and the editors print a continuation from the Academic copy.",
+   "statement": "After Sylvester's note a Suzdal chronicle follows. Where the Laurentian copy ends, the editors print a continuation from the Academic copy, which runs to 1419.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -128,6 +133,10 @@
     {
      "line": 21121,
      "words": "Продолженіе по Академическому списку"
+    },
+    {
+     "line": 23539,
+     "words": "[6927 (1419)] ПрестависА кнагини НастасъА"
     }
    ]
   },
@@ -189,10 +198,14 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Vladimir Monomakh's Instruction, set into the chronicle, is incomplete here: the editors note a gap where its beginning is missing.",
+   "statement": "Vladimir Monomakh's Instruction, set into the chronicle, is incomplete here: the editors note that its beginning is missing. They also note that two of the compared copies lack it altogether.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 10555,
+     "words": "Этого Поученія нѣтъ въ РА."
+    },
     {
      "line": 10556,
      "words": "пробѣлъ въ 4 11 12 строки; начала поученія"
@@ -247,16 +260,75 @@
      "words": "it is upon this edition that the present"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "Who first compiled the Tale is disputed. Some copies' heading credits a monk of Theodosius's Crypt Monastery; Cross in 1930 rejects Sylvester as original compiler and calls the compiler unknown.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "черноризца феодосьева монастыря печерьскаго"
+    },
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 5405,
+     "words": "to reproduce the compilation of an otherwise unknown inmate of the"
+    },
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 5410,
+     "words": "clear. It is manifestly impossible, however, to identify him with the"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Cross thought Monomakh's Instruction a late insertion, placed here by Lavrentii or an earlier copyist. He reports that Shakhmatov dated its insertion to the 1110s.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 5705,
+     "words": "While Shakhmatov supposed that the Testament was"
+    },
+    {
+     "file": "russian-primary-chronicle_cross1930.txt",
+     "line": 5753,
+     "words": "where it was found by the scribe Lawrence or one of his"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The account of the Tatar taking of Vladimir shares wording with an earlier entry: the editors point readers to the matching passage under 6711 (1203), on the taking of Kiev.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19883,
+     "words": "ср. выше подъ 6711 годомъ"
+    },
+    {
+     "line": 18012,
+     "words": "[6711 (1203)]"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "occasion",
-   "looked_in": "Lavrentii's closing note (lines 21079-21115) and Sylvester's note (lines 12485-12488), which name patrons and writers but not why the work was wanted"
+   "looked_in": "Sylvester's note, lines 12485-12488, and Lavrentii's closing note, lines 21079-21115"
   },
   {
    "field": "place",
-   "looked_in": "Lavrentii's closing note, lines 21079-21115, for where he wrote"
+   "looked_in": "Lavrentii's closing note, lines 21079-21115"
   }
  ],
  "passages": [
@@ -300,15 +372,15 @@
     "C13.S1"
    ],
    "establishes": "Theodosius urges night and day prayer, restraint in food and drink, the psalter, and love among monks, calls the forty days a tithe of the year, and then withdraws to a cave.",
-   "limit": "Counsel to monks of the Crypt Monastery, remembered by an admiring writer. It is not a rule for lay people."
+   "limit": "Counsel given to the monks of the Crypt Monastery, remembered by an admiring writer."
   },
   {
    "id": "p3",
    "label": "Monomakh to his children: sin, alms and daily duties",
    "ref": "Instruction of Vladimir Monomakh, in the entry after year 6604 (1096)",
    "lines": [
-    10680,
-    10862
+    10685,
+    10844
    ],
    "anchor": {
     "line": 10695,
@@ -322,9 +394,9 @@
     "C9.S4",
     "C8.S2"
    ],
-   "establishes": "Sins are overcome by repentance, tears and alms, not only by monk's life; pray at night, feed the poor, kill neither innocent nor guilty, honour clergy and guests.",
+   "establishes": "Repentance, tears and alms overcome sin, without a hermit's or monk's life. Pray nightly, feed the poor, kill neither innocent nor guilty, honour clergy and guests, love your wife but give her no power.",
    "limit": "One prince's counsel to his heirs. It shows the ideal he set out, not how he or other princes behaved.",
-   "read_with": "Lines 10546-10680 for how the Instruction opens."
+   "read_with": "Lines 10546-10685 for how the Instruction opens."
   },
   {
    "id": "p4",
@@ -340,11 +412,10 @@
    },
    "speaker": "The chronicler, with a prayer given to Bishop Mitrofan",
    "questions": [
-    "C14.S1",
-    "C9.S1"
+    "C14.S1"
    ],
    "establishes": "The bishop, the princely women and many people are burned in the church; clergy, monks and townspeople are killed or led away. The writer reads it as punishment for sin.",
-   "limit": "A lament with biblical language, by a writer of the same side. The details and the bishop's prayer should not be taken as eyewitness record."
+   "limit": "A lament in biblical language by a Christian of Rus. Part of its wording matches the entry for 6711 (1203), so do not take its details as eyewitness record."
   },
   {
    "id": "p5",
@@ -363,7 +434,7 @@
     "C16.S4"
    ],
    "establishes": "Who copied the book, for whom, when, and his plea to readers to correct his mistakes because the source books were old.",
-   "limit": "It concerns the making of this copy. It does not say who first wrote the earlier entries."
+   "limit": "It concerns the making of this copy in 1377, not the first writing of the earlier entries."
   }
  ]
 }

@@ -296,6 +296,25 @@
      "words": "Histoire du Canada et Voyages"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "The preface's opening, unread in this scan but printed in the reprint, says many ladies, nuns and laywomen, pressed him to publish his journey, and he wrote with his superiors' licence.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "sagard-theodat_grand-voyage-du-pays-des-hurons-fra-wdt_tross1865.txt",
+     "line": 294,
+     "words": "à tant dames religieuses"
+    },
+    {
+     "file": "sagard-theodat_grand-voyage-du-pays-des-hurons-fra-wdt_tross1865.txt",
+     "line": 302,
+     "words": "auec la licence de me* Supérieurs"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -315,7 +334,7 @@
    "ref": "To the reader",
    "lines": [
     354,
-    592
+    546
    ],
    "anchor": {
     "line": 470,
@@ -324,7 +343,7 @@
    "speaker": "Sagard",
    "questions": [],
    "establishes": "Sagard explains his plain style and purpose, admits Christianity had advanced little, and argues that colonies of good French settlers are needed to establish it.",
-   "limit": "His own preface; the colonial view is his, which he says others share."
+   "limit": "His own preface; the colonial view is his, which he says others share. The preface's opening lines are missing from this scan; read them in the held reprint."
   },
   {
    "id": "p2",
@@ -342,7 +361,7 @@
    "questions": [
     "C12.S1"
    ],
-   "establishes": "He describes his prayers, food and language study, says Huron lacked words for Christian mysteries, and says the first need was patient, charitable people rather than scholars.",
+   "establishes": "He describes his prayers, food and language study, says Huron lacked words for Christian mysteries, and says the first need was God-fearing, patient, charitable people rather than scholars.",
    "limit": "One friar's experience and his judgement of a language he was still learning."
   },
   {
@@ -379,7 +398,8 @@
    "speaker": "Sagard, with a Huron captain's words",
    "questions": [
     "C14.S2",
-    "C7.S1"
+    "C7.S1",
+    "C13.S3"
    ],
    "establishes": "Hurons ask the friars to pray away rain. Sagard says God may refuse like a father, sets conditions for baptism, reports the rain stopping, and warns against expecting miracles.",
    "limit": "Sagard's telling, offered as a marvel; the captain speaks only through him."
@@ -419,7 +439,7 @@
    "questions": [
     "C12.S5"
    ],
-   "establishes": "About every ten years bones are gathered into one pit with gifts. He says it renews friendship, and shames Christians for neglecting their dead.",
+   "establishes": "About every ten years bones are gathered into one pit with gifts. He says it makes new friendship and union, and shames Christians for neglecting their dead.",
    "limit": "A general description by an outsider, used to rebuke Christians' neglect of their dead relatives."
   },
   {

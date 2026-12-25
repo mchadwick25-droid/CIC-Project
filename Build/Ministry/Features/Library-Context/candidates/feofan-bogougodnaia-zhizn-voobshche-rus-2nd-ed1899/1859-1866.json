@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "feofan-bogougodnaia-zhizn-voobshche-rus-2nd-ed1899/1859-1866",
+ "file": "feofan_bogougodnaia-zhizn-voobshche-rus_2nd-ed1899.txt",
+ "title": "The God-Pleasing Life in General: words of Bishop Feofan to the Tambov and Vladimir flocks, 1859-1866",
+ "row_ids": [
+  "feofan_bogougodnaia-zhizn-voobshche-rus_2nd-ed1899--18591866"
+ ],
+ "work_lines": [
+  92,
+  4320
+ ],
+ "in_brief": "Russian sermons by Bishop Feofan, drawn from his words to the Tambov and Vladimir flocks of 1859 to 1866. They include teaching on the rule of faith and on public service.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives these as the words of Bishop Feofan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "СЛОВА ЕПИСКОПА ФЕОФАНА."
+    },
+    {
+     "line": 24,
+     "words": "(Изь словъ къ Тамбовской и Владим рекой паствамъ 1859—1866"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "The title page says they come from his words to the Tambov and Vladimir flocks of 1859 to 1866. In the sermons he addresses hearers as brothers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24,
+     "words": "(Изь словъ къ Тамбовской и Владим рекой паствамъ 1859—1866"
+    },
+    {
+     "line": 103,
+     "words": "самомъ дфлф, бр., котла въ дни царе мы собираемся"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is the second edition, printed in Moscow in 1899 for the Russian monastery of Saint Panteleimon on Athos.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40,
+     "words": "ИЗДАНИЕ ВТОРОЕ. т. во"
+    },
+    {
+     "line": 44,
+     "words": "Авонопаго Русекаго Пантелеяхонова монастыря,"
+    },
+    {
+     "line": 50,
+     "words": "собственный домъ. 1899."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The Moscow spiritual censorship committee permitted printing on 26 October 1898.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "Оть Московскаго Духовно - Цензурнаго Комитета печатать дозволяется."
+    },
+    {
+     "line": 74,
+     "words": "Москва. 26 октября; 1898 года."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The volume is a set of sermons, each with its own title, listed in a table of contents at the end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4330,
+     "words": ". И гражданская жизнь есть поприще богоугожден!я для тЪхъ,"
+    },
+    {
+     "line": 4374,
+     "words": ". Убъждене къ соблюдению поста въ Рождотоеневий, поетъ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Several sermons close with a date, among them 13 September 1859, 10 November 1863, dates in 1864 and 26 September 1865.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2129,
+     "words": "13 сентября, 1859 г."
+    },
+    {
+     "line": 2610,
+     "words": "10 ноября 1863 г."
+    },
+    {
+     "line": 2392,
+     "words": "26 сентября, 1865 г."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Notes after sermons name their occasions, such as church feasts, numbered Sundays after Pentecost and royal days; one records the cathedral of Kovrov.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1406,
+     "words": "Въ соборв г. Коврова."
+    },
+    {
+     "line": 1907,
+     "words": "Въ день Святителя"
+    },
+    {
+     "line": 754,
+     "words": "Вь день тезопменатотва Его"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The preacher quotes a summary of the faith from Saint Tikhon in the sermon on the rule of faith, and early teachers in the sermon on the fast.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1621,
+     "words": "Шяхъ, то ‘онъ долженъ бы быль, словами св. Тихона"
+    },
+    {
+     "line": 4181,
+     "words": "меонь Солунсыйр—въ отвфтахъ на вопровы): «поетъ"
+    },
+    {
+     "line": 4189,
+     "words": "гой учить (Лев. вел. бес. ХОП): «хранеше"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "He teaches that the rule of faith has three steps: knowing its content, receiving it with the heart, and ordering life by it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1603,
+     "words": "Правило вЪры слатается ‘изъ слфдующихь. трех:"
+    },
+    {
+     "line": 1604,
+     "words": "изъ вфлфея содержаня взры, — изъ воспрлятИй сего:"
+    },
+    {
+     "line": 1605,
+     "words": "держаня сердцемъь—и ‘изъ введеня жизни своей въ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He rejects what he calls indifferentism, the view that one may believe as one likes if one only loves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2154,
+     "words": "вуемудр!я, называемый индифферентизмомъ, по"
+    },
+    {
+     "line": 2155,
+     "words": "рому думаютъ и товорять: какв хочешь вфруй. — вое"
+    },
+    {
+     "line": 2169,
+     "words": "рятъ, и намъ надобно: люби,—и только; а вЪруй себъ,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "He preaches that public service can be a way of pleasing God, and that every authority, high or low, is from God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "И гражданская жизнь есть поприще. богоугожденя для тЬхъ,"
+    },
+    {
+     "line": 223,
+     "words": "слушайте, что говоритъ далфе Апостолъ: честь власть,"
+    },
+    {
+     "line": 225,
+     "words": "суть (Рим. 13,1): Веякая власть отъ Бота. Олфд., и та,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The first sermon speaks within the Russian monarchy and ends with prayer for the Grand Duke Konstantin Nikolaevich and the fatherland.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 373,
+     "words": "0 благосостоянии ‘отечества нашего, при молитв о"
+    },
+    {
+     "line": 374,
+     "words": "здравти блатовзрнаго Государя, великаго’ Князя"
+    },
+    {
+     "line": 375,
+     "words": "отантина Николаевича, помолимся и о томъ, да"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The sermons are in Russian, in old spelling, with scripture quoted in Church Slavonic forms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 139,
+     "words": "Апоетолъ Павелъ въ послани въ Римлянамъ пишетъ:"
+    },
+    {
+     "line": 140,
+     "words": "велка душа властемз предержащиме да повинуется (13,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is an uncorrected scan of fair quality, with library stamps and page numbers in the text. Check the page before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1638,
+     "words": "‚ РОССИЙСКАЯ"
+    },
+    {
+     "line": 1640,
+     "words": "__ БИБЛИОТЕКА"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "relationship",
+   "looked_in": "title page and censor lines 17-80 and contents lines 4327-4382; the volume has no preface there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Public service as a place to please God",
+   "ref": "Sermon on civic life (the first)",
+   "lines": [
+    92,
+    382
+   ],
+   "anchor": {
+    "line": 92,
+    "words": "И гражданская жизнь есть поприще. богоугожденя для тЬхъ,"
+   },
+   "speaker": "Bishop Feofan, preaching",
+   "questions": [
+    "C9.S4",
+    "C9.S3"
+   ],
+   "establishes": "Serving society and serving God belong together. Obedience to lawful authority trains self-will. One should serve for conscience' sake, not from fear, reward or ambition.",
+   "limit": "One bishop's sermon under the Russian monarchy, built on Romans 13. It reads obedience mainly as moral training."
+  },
+  {
+   "id": "p2",
+   "label": "Carrying one's own cross",
+   "ref": "Sermon on the good life as bearing the cross",
+   "lines": [
+    764,
+    1018
+   ],
+   "anchor": {
+    "line": 808,
+    "words": "Кресть напгь слагается изъ всего, что безпокоитъ и"
+   },
+   "speaker": "Bishop Feofan, preaching",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "The cross is our weaknesses, worldly troubles and duties. God lays it on each to save, and each should carry his own, neither envying another's nor grumbling.",
+   "limit": "Pastoral counsel on patience in hardship. It explains suffering through the fall and God's correction, not every case of it."
+  },
+  {
+   "id": "p3",
+   "label": "Faith known, felt and lived",
+   "ref": "Sermon on the rule of faith",
+   "lines": [
+    1585,
+    1903
+   ],
+   "anchor": {
+    "line": 1603,
+    "words": "Правило вЪры слатается ‘изъ слфдующихь. трех:"
+   },
+   "speaker": "Bishop Feofan, preaching",
+   "questions": [
+    "C4.S1",
+    "C14.S4"
+   ],
+   "establishes": "Knowing the teaching is not yet faith; the heart must receive it and life must follow. Faith so tested by experience is not shaken by clever objections.",
+   "limit": "His account, leaning on Saint Tikhon. It answers objectors from the inside of a believer's experience, not by argument."
+  },
+  {
+   "id": "p4",
+   "label": "Not 'believe as you like, only love'",
+   "ref": "Sermon on Saint John and love",
+   "lines": [
+    2133,
+    2391
+   ],
+   "anchor": {
+    "line": 2152,
+    "words": "Но поемотрите, какое употребление изъ сего"
+   },
+   "speaker": "Bishop Feofan, preaching",
+   "questions": [
+    "C11.S5",
+    "C4.S6"
+   ],
+   "establishes": "John joins love of neighbour to faith in Christ, so love cannot replace right belief. One must believe and be joined to Christ in baptism before one can act rightly.",
+   "limit": "A polemic against a view he says he has heard. It speaks of people who set faith aside, not of those who never heard."
+  },
+  {
+   "id": "p5",
+   "label": "Answering excuses for not giving",
+   "ref": "Sermon on excuses against almsgiving",
+   "lines": [
+    3656,
+    3929
+   ],
+   "anchor": {
+    "line": 3660,
+    "words": "`Веякому просящену 3) тебе, дай (Тук. 6, 30),"
+   },
+   "speaker": "Bishop Feofan, preaching",
+   "questions": [
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "He answers common excuses: the beggar may be false, I have little, let him work. Refusing all because some lie is sin, and the hidden poor should be sought out.",
+   "limit": "Moral teaching to his own hearers. It is one preacher's counsel, not a church rule on giving."
+  },
+  {
+   "id": "p6",
+   "label": "Forgive, and be forgiven",
+   "ref": "Sermon on forgiving debts to a neighbour",
+   "lines": [
+    3937,
+    4130
+   ],
+   "anchor": {
+    "line": 3940,
+    "words": "Нынфшиее Нвантел!е (Мат, 18, 23—35) поучаеть наеъ"
+   },
+   "speaker": "Bishop Feofan, preaching",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Forgiving others is the nearest way to salvation; the wrongs done to us are tiny beside our own sins. Begin by keeping silent when insulted.",
+   "limit": "A call to forgive everyone, always. It concerns everyday offences and should not be read as counsel to someone being harmed."
+  },
+  {
+   "id": "p7",
+   "label": "Keep the Nativity fast",
+   "ref": "Sermon urging the Nativity fast (the last)",
+   "lines": [
+    4139,
+    4317
+   ],
+   "anchor": {
+    "line": 4142,
+    "words": "05 нынёшняго дня начинается святый постъ,"
+   },
+   "speaker": "Bishop Feofan, preaching",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "The fast is appointed by the church to prepare for Christ's birth and is to be kept with confession and communion. He gives its food rules and rejects health and modern excuses.",
+   "limit": "One bishop's exhortation in the Russian church of the 1860s. The food rules are as he states them."
+  }
+ ]
+}

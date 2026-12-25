@@ -87,7 +87,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The book was printed at Naples in 1669. A government permit in it is dated May 1669, and the dedication 20 October 1669.",
+   "statement": "The book was printed at Naples in 1669. A government order in it, sending the book for review, is dated 27 May 1669, and the dedication 20 October 1669.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -176,7 +176,7 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "The narrating voice calls the people Njinga ruled bestial, scarcely more than unreasoning beasts, and casts local religious practice as the Devil's work.",
+   "statement": "The narrating voice calls the Black people of Njinga's country bestial, scarcely more than unreasoning beasts, and casts local religious practice as the Devil's work.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -193,17 +193,17 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "For the earlier kings of Angola, the narrator says he could learn only what many old men and a Black priest of the country told him.",
+   "statement": "For the old kings of Angola, the narrator says he could learn no more than what many old men and a Black priest of the country told him.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 9312,
-     "words": "da molti vecchi"
+     "line": 9319,
+     "words": "che mi fà data da molti vecchi"
     },
     {
-     "line": 9313,
-     "words": "vn Prete Nero"
+     "line": 9320,
+     "words": "Prete Nero del Paefe"
     }
    ]
   },
@@ -227,7 +227,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "Gaeta died before Njinga. The closing remark on her death rests on what another Capuchin told the writer had been reported from there.",
+   "statement": "Gaeta died in July 1662, before Njinga. The closing remark on her death rests on what another Capuchin told the writer had been reported from there.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -238,6 +238,10 @@
     {
      "line": 25902,
      "words": "però faputo per quanto"
+    },
+    {
+     "line": 26680,
+     "words": "Luglio dell’anno"
     }
    ]
   },
@@ -274,6 +278,25 @@
      "words": "long s read as f"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Cavazzi's history of the same mission, printed in 1687, also tells of Gaeta's reception by Njinga and the crucifix. It is not fully independent: Cavazzi says Gaeta told him things himself.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38605,
+     "words": "volle con elio lui",
+     "file": "cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt"
+    },
+    {
+     "line": 38663,
+     "words": "Raccontauami",
+     "file": "cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -296,7 +319,7 @@
     "C16.S1"
    ],
    "establishes": "Gioia explains that he writes Gaeta's part in the first person and adds learned authorities and reflections of his own.",
-   "limit": "The author's account of his method. It does not mark, inside the history, which sentences are Gaeta's and which are Gioia's."
+   "limit": "The author's account of his method. A reader of the history must still judge which sentences are Gaeta's and which are Gioia's."
   },
   {
    "id": "p2",
@@ -314,7 +337,7 @@
    "questions": [
     "C4.S4"
    ],
-   "establishes": "Njinga shows the missionary a crucifix; in this telling she weeps, admits she has lived as a pagan though baptised, blames the Portuguese in part, and says she will return.",
+   "establishes": "Njinga shows the missionary a crucifix. In this telling she weeps, admits she has lived as a pagan though baptised, blames the Portuguese more than herself, and says she will return.",
    "limit": "A missionary account shaped by a second writer. The speech is not a record of her exact words."
   },
   {
@@ -323,7 +346,7 @@
    "ref": "Chapter XI",
    "lines": [
     7807,
-    8000
+    8050
    ],
    "anchor": {
     "line": 7886,
@@ -333,7 +356,7 @@
    "questions": [
     "C13.S3"
    ],
-   "establishes": "A general leaves a captured crucifix in a wood, dreams that it orders him to bring it to the queen, and fetches it.",
+   "establishes": "A general leaves a captured crucifix in a wood, dreams that it orders him to bring it to the queen, and has it fetched. Njinga takes it as God seeking her.",
    "limit": "The narrator says he questioned the general twice. It remains one reported dream, told to show God's providence."
   },
   {
@@ -353,7 +376,7 @@
     "C9.S5",
     "C13.S6"
    ],
-   "establishes": "The missionary reads out rules banning sacrifices, infant killing, eating human flesh, shrines and oaths, and expelling ritual specialists; Njinga has them proclaimed.",
+   "establishes": "The missionary reads out rules banning sacrifices, infant killing, eating human flesh, shrines and oaths, expelling ritual specialists, and sending newborns for baptism; Njinga has them proclaimed.",
    "limit": "Some carry death or flogging. The account of the practices is the missionary's hostile one, and the passage shows what was ordered, not how far it was obeyed."
   },
   {
@@ -362,7 +385,7 @@
    "ref": "Chapter XVIII",
    "lines": [
     14478,
-    14640
+    14652
    ],
    "anchor": {
     "line": 14578,
@@ -373,7 +396,7 @@
     "C4.S4",
     "C9.S5"
    ],
-   "establishes": "Asked to return to the faith as part of a peace, she answers that she does so of her own will, having strayed for lack of a guide and from despair; she refuses tribute.",
+   "establishes": "Offered peace if she returns to the faith, she says she does so freely, having strayed for lack of a guide and from despair. She refuses tribute but offers an exchange of gifts.",
    "limit": "A speech set down in polished Italian and praised by the narrator, who goes on to compare it with Zenobia's. Not a transcript."
   },
   {
@@ -390,8 +413,7 @@
    },
    "speaker": "Njinga's public speech as the narrator gives it",
    "questions": [
-    "C8.S4",
-    "C7.S1"
+    "C8.S4"
    ],
    "establishes": "Before her officers and people she renounces her former life, says she will keep one husband in Church marriage, and urges them to be baptised and marry one wife.",
    "limit": "The narrator's version of the speech. The next lines report a Portuguese listener's amazement; how many followed her is not shown here."
@@ -413,27 +435,28 @@
     "C7.S5",
     "C4.S4"
    ],
-   "establishes": "Local people scourge themselves in procession; the queen's secretary scourges himself; a court noble, baptised as a child and captive over thirty years, confesses; the court attends Holy Week rites.",
+   "establishes": "Local people scourge themselves in procession, the queen's secretary among them; a court noble, baptised as a child and over thirty years among Njinga's people after capture, confesses; the court attends Holy Week rites.",
    "limit": "The missionary's report of his own preaching's effect."
   },
   {
    "id": "p8",
-   "label": "How the notebook reached Italy",
-   "ref": "Chapter XXXII",
+   "label": "Njinga's letter to the missionary",
+   "ref": "Chapter IX, end",
    "lines": [
-    26628,
-    26672
+    6719,
+    6770
    ],
    "anchor": {
-    "line": 26641,
-    "words": "in vn naufragio"
+    "line": 6743,
+    "words": "prontifsima mi ritrouerete"
    },
-   "speaker": "Francesco Maria Gioia",
+   "speaker": "Njinga, in a letter signed as Queen Donna Anna, as the narrator gives it",
    "questions": [
-    "C16.S4"
+    "C16.S5",
+    "C4.S4"
    ],
-   "establishes": "Gaeta's day-by-day notebook was saved from a shipwreck by Grisostomo da Genova and brought to Italy.",
-   "limit": "Gioia's report of Grisostomo's testimony. He calls the survival providential. It does not say the notebook still exists."
+   "establishes": "She welcomes the missionary, says she wants to live no longer restless and far from God, has ordered materials for a church, and hopes to see her sister with him.",
+   "limit": "Her letter as printed in Gioia's Italian book, not the original. It was written while she was bargaining for her sister's release."
   }
  ]
 }

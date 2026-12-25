@@ -1,0 +1,476 @@
+{
+ "schema_version": 1,
+ "work_key": "kempis-earliest-english-translation-de-imitatione/the-earliest-english-translation-of-the-imitation-of-christ",
+ "file": "kempis_earliest-english-translation-de-imitatione-christi-enm_ingram1893.txt",
+ "title": "The earliest English translations of The Imitation of Christ (edited by John K. Ingram)",
+ "row_ids": [
+  "kempis_earliest-english-translation-de-imitatione-christi-enm_ingram1893--the-earliest-english-translation-of-the-imitation-of-christ-ed-john-k-ingram-eets-es-63",
+  "kempis_earliest-english-translation-de-imitatione-christi-enm_ingram1893--the-earliest-english-translation-of-the-imitation-of-christ-ed-john-k-ingram-eets-es-63-3",
+  "kempis_earliest-english-translation-de-imitatione-christi-enm_ingram1893--the-earliest-english-translation-of-the-imitation-of-christ-ed-john-k-ingram-eets-es-63-2"
+ ],
+ "work_lines": [
+  38,
+  18950
+ ],
+ "in_brief": "Ingram's 1893 volume prints three early English versions of The Imitation of Christ: an unknown translator's Books I to III, Atkynson's freer version of the same books, and Lady Margaret's Book IV from French. They differ much in closeness to the Latin. The held scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A devotional treatise in three English versions: an anonymous old translation of Books I to III, William Atkynson's of the same books, and Lady Margaret's of Book IV.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "The  present  volume  contains  three  translations"
+    },
+    {
+     "line": 172,
+     "words": "Both  these  translations  contain  only  the  first  three  Books"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor, Ingram, was convinced Thomas a Kempis wrote the Latin work. Atkynson's version instead names John Gerson, chancellor of Paris, as its author.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1184,
+     "words": "I  am  convinced  that,  in  the  words  of  Hirsche"
+    },
+    {
+     "line": 1176,
+     "words": "Atkynson  not  merely,"
+    },
+    {
+     "line": 10104,
+     "words": "boke  of  John  Gerson"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Ingram says the old version's three parts match Books I, II and IV of the 1441 autograph, where the book on the Sacrament stands third. Book numbers can therefore differ between editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "Books I. II. and IV. of the autograph of 1441"
+    },
+    {
+     "line": 175,
+     "words": "wliich is third in order in the autograph of 1441"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Francis Lee, writing earlier, suggested Walter Hilton wrote the Imitation itself, in English. Ingram rejects that; Hilton as translator he thinks worth considering only if Hilton flourished about 1433, not if he died in 1395.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 400,
+     "words": "I must not be supposed"
+    },
+    {
+     "line": 405,
+     "words": "Hilton might have been the author"
+    },
+    {
+     "line": 406,
+     "words": "common statement that Hilton flourished"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Atkynson translated Books I to III at Lady Margaret's request. She translated Book IV herself from a French version, not from the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "Atkynson  ^ ;  it  was  executed  at  the  desire  of  Margaret"
+    },
+    {
+     "line": 175,
+     "words": "it  was  made  by"
+    },
+    {
+     "line": 1132,
+     "words": "The  Version"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Ingram believed the Dublin manuscript of the old version was written not later than 1460, and the Cambridge one probably at nearly the same time, perhaps slightly later.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 751,
+     "words": "D  was  written,  I  believe,  not  later  than  1460"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Atkynson's title says he made his translation at the special request and command of Margaret, mother of King Henry VII.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10094,
+     "words": "at  y*  speciall  request"
+    },
+    {
+     "line": 10095,
+     "words": "Margarete,  moder  to  our  souerayne"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Wynkyn de Worde printed Atkynson's and Lady Margaret's versions together in 1504, Ingram says. The title dating Atkynson's own translation is damaged in this scan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "Atkynson's  version  of  the  three  preceding  Book?,  by  Wynkyn  de"
+    },
+    {
+     "line": 10092,
+     "words": "the  yere  of  our  lorde  .M.3.ii"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The old version survives in manuscripts at Dublin and Cambridge. Ingram judged both copied from a lost common copy; each has losses, and a later reviser altered the Dublin text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 751,
+     "words": "D  was  written"
+    },
+    {
+     "line": 743,
+     "words": "I  am  of  opinion  that  neither  was  copied  from  the  other"
+    },
+    {
+     "line": 681,
+     "words": "changes  which  have  been  made  by  some  later"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "Ingram lists places where both manuscripts of the old version leave out Latin words or sentences, or mistake their meaning. Check it against the Latin before relying on wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 514,
+     "words": "omissions  of  matter  which"
+    },
+    {
+     "line": 563,
+     "words": "The  two  MSS.  also  agree  in  mistakes"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Atkynson often expands: Ingram calls his work in many places a paraphrase, with images and edifying matter of his own, though he also omits parts of the original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1069,
+     "words": "ratlu-r  a  paraphrase"
+    },
+    {
+     "line": 1104,
+     "words": "Though  he  is  more  given  to  insertions"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Atkynson reshaped the chapter on monastic life to suit general readers. Ingram adds that Atkynson still reproduced the praise of religious orders fully elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1121,
+     "words": "chapter  is  modified  throughout"
+    },
+    {
+     "line": 1124,
+     "words": "monastic  institutions  is  clear"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The versions are in late Middle and early Tudor English. The old version often turns Latin words straight into English; Atkynson and Lady Margaret read nearer to modern English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 915,
+     "words": "If  we  observe  that  each  of  these  words"
+    },
+    {
+     "line": 1143,
+     "words": "The  language  of  Atkynson  and  the  Lady  Margaret"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Ingram's 1893 Early English Text Society edition printed the old version for the first time. He modernised its punctuation and added page headings and side-notes, which are his, not the translator's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 168,
+     "words": "by an unknown author, has never"
+    },
+    {
+     "line": 983,
+     "words": "modernized  it  throughout"
+    },
+    {
+     "line": 985,
+     "words": "have  been  supplied  by  me,  as  well  as"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is an uncorrected scan of a later reprint. Old letters are often misread and margin notes break into sentences.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "readable early English with the thorn read as j or f"
+    },
+    {
+     "line": 53,
+     "words": "KRAUS  REPRINT  CO."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Ingram lists many errors in Atkynson's text, whether his or the printer's, and several in Lady Margaret's, such as 'innocent' where 'incontinent' (at once) was meant.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1081,
+     "words": "there are many errors in his text"
+    },
+    {
+     "line": 1135,
+     "words": "Some errors occur in the text"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the old version was made: Ingram's preface, lines 160-930"
+  },
+  {
+   "field": "audience",
+   "looked_in": "whom the old version was first made for: Ingram's preface, lines 160-930, and the opening of the old version, lines 1325-1520"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "why the old version was made: Ingram's preface, lines 160-930"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Living the life rather than only knowing",
+   "ref": "Old version, Book I, ch. 1",
+   "lines": [
+    1435,
+    1509
+   ],
+   "anchor": {
+    "line": 1441,
+    "words": "Wlioever  will"
+   },
+   "speaker": "The treatise, in the anonymous old translation",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "To understand Christ's words fully one must shape one's life to his; learning without humility, charity and grace is vanity; turn the heart from visible things.",
+   "limit": "A devotional book's counsel, in one translation. Side-notes printed among the lines are the editor's."
+  },
+  {
+   "id": "p2",
+   "label": "Make ready for death now",
+   "ref": "Old version, Book I, ch. 23",
+   "lines": [
+    3020,
+    3151
+   ],
+   "anchor": {
+    "line": 3022,
+    "words": "This  day  a  man  is"
+   },
+   "speaker": "The treatise, addressing its reader",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "The reader is told to live as about to die, not to rely on others to help the soul afterwards, and to make friends of the saints now.",
+   "limit": "Urgent exhortation in one devotional book. It touches the saints only briefly, and is not a teaching on the state after death."
+  },
+  {
+   "id": "p3",
+   "label": "Judgement, the pains, and purgatory in this life",
+   "ref": "Old version, Book I, ch. 24",
+   "lines": [
+    3153,
+    3296
+   ],
+   "anchor": {
+    "line": 3156,
+    "words": "In   aH   Jjinges   beholde"
+   },
+   "speaker": "The treatise, addressing its reader",
+   "questions": [
+    "C3.S1",
+    "C3.S5"
+   ],
+   "establishes": "Each vice is to have its own torment; wrongs borne patiently now are a wholesome purgatory, and sins are better purged here than later.",
+   "limit": "A warning meant to move the reader, in vivid images. It is one devotional book's picture, not a church definition."
+  },
+  {
+   "id": "p4",
+   "label": "A man troubled whether he would persevere",
+   "ref": "Old version, Book I, ch. 25",
+   "lines": [
+    3342,
+    3357
+   ],
+   "anchor": {
+    "line": 3342,
+    "words": "There    was    a    man    in    gret    hevynesse"
+   },
+   "speaker": "The treatise, telling an example",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "A man asking to know whether he would persevere is told inwardly to do now what he would do if he knew; he stops searching the future.",
+   "limit": "A short moral example, not a doctrine of assurance or predestination."
+  },
+  {
+   "id": "p5",
+   "label": "The king's highway of the cross",
+   "ref": "Old version, Book II, ch. 12",
+   "lines": [
+    4422,
+    4673
+   ],
+   "anchor": {
+    "line": 4425,
+    "words": "rilliis    wonle"
+   },
+   "speaker": "The treatise, addressing its reader",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Suffering cannot be escaped; God means the reader to learn to bear trouble without comfort and grow humbler; borne gladly, the cross carries the bearer.",
+   "limit": "Spiritual counsel on bearing one's own troubles, not an argument about where evil comes from."
+  },
+  {
+   "id": "p6",
+   "label": "Bearing others' faults and living at peace",
+   "ref": "Atkynson's version, Book I, chs. 16-17",
+   "lines": [
+    10731,
+    10797
+   ],
+   "anchor": {
+    "line": 10778,
+    "words": "IF  thou  wylt  haue  peas"
+   },
+   "speaker": "Atkynson's English, partly recast for general readers",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Bear others' defects as they bear yours; correct once or twice and leave the rest to God; restrain your will to live in a company without quarrels.",
+   "limit": "Atkynson adapts and expands. Compare the old version or the Latin before citing it as Thomas's wording.",
+   "read_with": "c11: the monastic chapter is reshaped"
+  },
+  {
+   "id": "p7",
+   "label": "Do not pry into the sacrament",
+   "ref": "Lady Margaret's version, Book IV, ch. 18",
+   "lines": [
+    17456,
+    17528
+   ],
+   "anchor": {
+    "line": 17458,
+    "words": "that  holy  sacrament,  but  a  meke  follower"
+   },
+   "speaker": "The treatise, translated from French",
+   "questions": [
+    "C14.S4"
+   ],
+   "establishes": "The reader should submit reason to faith rather than probe the sacrament; doubts are treated as the devil's assault, to be met by trust.",
+   "limit": "A translation of a translation. It urges a stance toward doubt about the sacrament, in one devotional book's voice."
+  },
+  {
+   "id": "p8",
+   "label": "Christ received whole under bread and wine",
+   "ref": "Lady Margaret's version, Book IV, ch. 2",
+   "lines": [
+    16342,
+    16440
+   ],
+   "anchor": {
+    "line": 16405,
+    "words": "A marueylous thynge to be beleued"
+   },
+   "speaker": "A communicant praying to Christ, translated from French",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Christ, very God and man, is said to be wholly contained under a small likeness of bread and wine and received without being consumed; the speaker prays to receive often.",
+   "limit": "A prayer of devotion, not an argued doctrine, and a translation of a translation. The scan misreads some words."
+  }
+ ]
+}

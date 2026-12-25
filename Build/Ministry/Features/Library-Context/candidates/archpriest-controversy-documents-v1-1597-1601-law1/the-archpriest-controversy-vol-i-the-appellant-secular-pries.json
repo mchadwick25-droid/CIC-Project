@@ -1,0 +1,491 @@
+{
+ "schema_version": 1,
+ "work_key": "archpriest-controversy-documents-v1-1597-1601-law1/the-archpriest-controversy-vol-i-the-appellant-secular-pries",
+ "file": "archpriest-controversy_documents-v1-1597-1601_law1896.txt",
+ "title": "The Archpriest Controversy, volume 1: the letters and papers of the appealing secular priests",
+ "row_ids": [
+  "archpriest-controversy_documents-v1-1597-1601_law1896--the-archpriest-controversy-vol-i-the-appellant-secular-priests-own-let"
+ ],
+ "work_lines": [
+  1186,
+  11721
+ ],
+ "in_brief": "Letters, narratives and petitions by English Catholic secular priests who resisted the archpriest set over them in 1598 and the Jesuits they saw behind him. The same volume also prints their opponents' papers, so check each piece's writer. Thomas Graves Law edited it in 1896.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The priests' side includes letters by John Mush and Robert Charnock, a draft reply by Thomas Bluet, William Watson's thirty reasons and a report from William Bishop in Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3615,
+     "words": "1.  Letter  from  Mush"
+    },
+    {
+     "line": 3737,
+     "words": "Three  letters  from  Robert  Charnock"
+    },
+    {
+     "line": 4237,
+     "words": "6.  Draft  of  Letter  from  Bluet"
+    },
+    {
+     "line": 4839,
+     "words": "13.    Watson's  Thirty  Reasons"
+    },
+    {
+     "line": 6239,
+     "words": "5.  From  William  Bishop"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Law says Cardinal Cajetan's appointment of George Blackwell as archpriest, which Parsons suggested and obtained, came without warning to clergy who had not been consulted.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 527,
+     "words": "obtained  the  appointment  by  Cardinal  Cajetan"
+    },
+    {
+     "line": 537,
+     "words": "The  appointment  came  as  a  thunderclap  upon  the  unconsulted"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Law says the volume begins just before the archpriest was instituted and runs to the eve of the four appellants' departure for Rome at the end of 1601.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 283,
+     "words": "takes  up  the  controversy  at  a  point  immediately"
+    },
+    {
+     "line": 286,
+     "words": "the  Appeal  at  the  end  of  1601"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "These are papers of a live quarrel: private letters, a list of thirty objections, conditions for yielding, a draft letter to the pope and narratives of events.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3615,
+     "words": "1.  Letter  from  Mush"
+    },
+    {
+     "line": 5167,
+     "words": "The  Condicions  of  Yeldinge"
+    },
+    {
+     "line": 7386,
+     "words": "portion  of  a  letter  to  the  Pope"
+    },
+    {
+     "line": 8049,
+     "words": "with  Narrative  of  proceedings"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The readers differ: many letters pass between priests, Mush also writes to a layman, Mr Wiseman, and Watson writes to the Attorney General.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3246,
+     "words": "A  Copie  of  a  Letter  to  Mr.  Wis"
+    },
+    {
+     "line": 3352,
+     "words": "you  laymen  vpon  yor  owne  priuate  affections"
+    },
+    {
+     "line": 9984,
+     "words": "William  Watson  to  the  Attorney  General"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The writers oppose Jesuit direction of the secular clergy. Watson's charges are severe, treating the archpriest as a Jesuit device to bring all priests under them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4897,
+     "words": "That  it  was  directly  by  &  for  the  Jes"
+    },
+    {
+     "line": 7392,
+     "words": "qui  soli  aut  praecipui  laborarunt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The priests did not speak with one voice. In February 1599 William Bishop, confined and under examination in Rome, told his brethren to accept the present government.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6239,
+     "words": "5.  From  William  Bishop"
+    },
+    {
+     "line": 6263,
+     "words": "now  bin  almost  eight  weekes  shutt  up"
+    },
+    {
+     "line": 6339,
+     "words": "conforms  our   selfes  to  the  present"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The pieces are in English, with the writers' own spelling and abbreviations, and in Latin, sometimes mixed within one letter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3626,
+     "words": "I  am  out  of  vse  in  writinge  latine"
+    },
+    {
+     "line": 6866,
+     "words": "De  turbis  et  tumultibus"
+    },
+    {
+     "line": 7391,
+     "words": "Pro  instituendo  in  Ecclesia  Anglicana"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Thomas Graves Law edited the volume for the Camden Society in 1896 from papers in the Inner Temple's Petyt manuscripts, adding an introduction and footnotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15,
+     "words": "Edited  from  the  Petyt  MS8.  of  the  Inner  Temple"
+    },
+    {
+     "line": 19,
+     "words": "THOMAS   GRAVES  LAW"
+    },
+    {
+     "line": 27,
+     "words": "PRINTED  FOR  THE  CAMDEN  SOCIETY"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Law says many originals are hasty copies full of errors, some left as they stand. One long narrative is injured and partly impossible to read.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 982,
+     "words": "The  original  papers,  often  hastily  written  copies"
+    },
+    {
+     "line": 8076,
+     "words": "This  document  is  much  injured"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "A page's writer is not always the side its place suggests. One paper following Bishop's letter is, Law notes, in the appellants' opponents' language.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6389,
+     "words": "Puncta  Principalia"
+    },
+    {
+     "line": 6418,
+     "words": "however,  not  that  of  the  appellants"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Some appellants dealt with the government. Law says Bluet was brought before the Privy Council in 1601 and persuaded it to release four prisoners to go to Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 713,
+     "words": "At  the  end  of  June  Bluet  was  introduced"
+    },
+    {
+     "line": 720,
+     "words": "persuaded  the  Council  to  consent"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Law reports that in April 1602 the cardinals made known the pope's decision that the appellants had not been guilty of schism or disobedience.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 783,
+     "words": "on  April  4  made  known  the  decision"
+    },
+    {
+     "line": 785,
+     "words": "appellants  had  not  been  guilty  of  schism"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Law says the appellants later rejected responsibility for books written after they left England, and in particular disowned Watson.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 792,
+     "words": "declined  to  be  responsible"
+    },
+    {
+     "line": 794,
+     "words": "they  repudiated  Watson"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Law thinks most of these papers were probably first collected or copied for Richard Bancroft, bishop of London, who followed the quarrel closely. How they reached Petyt's collection is not known.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 937,
+     "words": "not  improbable  that  the  bulk  of  these  Roman  Catholic"
+    },
+    {
+     "line": 938,
+     "words": "papers  were  collected  or  copied  in  the  first  instance  for  the  use"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Law reports two papal briefs. That of August 1601 reproved both sides and refused the appeal; that of October 1602 silenced both, but forbade Blackwell to consult the Jesuits.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 751,
+     "words": "The  Brief  reproved  both  Blackwell  and  the  appellants,  refused  to"
+    },
+    {
+     "line": 822,
+     "words": "publications  containing  injurious  statements  against  either  party"
+    },
+    {
+     "line": 853,
+     "words": "forbidden  to  consult  the"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mush asks a layman not to rank Jesuits above other priests",
+   "ref": "I, no. 11",
+   "lines": [
+    3246,
+    3606
+   ],
+   "anchor": {
+    "line": 3277,
+    "words": "words.  Onely  those  I  would  wish  you"
+   },
+   "speaker": "John Mush, a secular priest, quoting a passage he understands to be from Wiseman's book",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Mush answers a book's warning against guides not directed by Jesuits: secular priests came first, have died as martyrs and lead most households, and comparing the two breeds division.",
+   "limit": "One priest's plea for his own order; his counts and comparisons are not tested evidence. The warning he quotes is the book's, not his."
+  },
+  {
+   "id": "p2",
+   "label": "Charnock on preparing to appeal to Rome",
+   "ref": "II, no. 3",
+   "lines": [
+    3737,
+    4056
+   ],
+   "anchor": {
+    "line": 3985,
+    "words": "the  ordynary  gouernent  of  the  church  by  bishops"
+   },
+   "speaker": "Robert Charnock, with a postscript apparently by William Bishop",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "The priests want to tell the pope the new authority was made without their knowledge, that they would rather have bishops or an agreed course, and that Blackwell denies any appeal.",
+   "limit": "Private letters in a slovenly hand, some words illegible; Blackwell's words are reported by those opposing him.",
+   "read_with": "Law's note on these letters, around line 3800."
+  },
+  {
+   "id": "p3",
+   "label": "Watson's thirty reasons against the archpriest",
+   "ref": "II, no. 13",
+   "lines": [
+    4839,
+    5159
+   ],
+   "anchor": {
+    "line": 4846,
+    "words": "1°.  His  eleccion  was  withoute  or  consent"
+   },
+   "speaker": "William Watson",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Watson argues the appointment lacked the clergy's consent, broke the custom that a body chooses its own head, and served Jesuit aims of rule and invasion.",
+   "limit": "Polemic with heavy charges against named men; Law says the appellants later repudiated Watson. It is not evidence that the charges are true.",
+   "read_with": "Conditions of yielding, which follow."
+  },
+  {
+   "id": "p4",
+   "label": "Conditions on which priests would accept the archpriest",
+   "ref": "II, no. 14 (April or May 1599)",
+   "lines": [
+    5167,
+    5256
+   ],
+   "anchor": {
+    "line": 5171,
+    "words": "Allwayes  we  haue  beene  readie"
+   },
+   "speaker": "priests about London, 'as Mr Collington and the rest', according to a note at the foot",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "They offer to obey if a papal instrument is shown, or on conditions: a copy of the powers, free access to the pope, restored good name, and future election by the clergy.",
+   "limit": "A set of offers, not an agreement; a note says Blackwell took them with scorn."
+  },
+  {
+   "id": "p5",
+   "label": "William Bishop's report from custody in Rome",
+   "ref": "III, no. 5 (20 February 1599)",
+   "lines": [
+    6239,
+    6388
+   ],
+   "anchor": {
+    "line": 6290,
+    "words": "point  of  free  election  it  hath  place"
+   },
+   "speaker": "William Bishop",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Bishop says the two envoys were shut up in the English College, bishops were judged unsuitable for now, and opposing the well-supported archpriest would be folly.",
+   "limit": "Written by a man under examination and confinement; Law's footnote quotes Colleton that Charnock was pressed about what to write.",
+   "read_with": "Charnock's answer to the libel, III, no. 8, from line 6856."
+  },
+  {
+   "id": "p6",
+   "label": "A draft complaint to the pope about the archpriest",
+   "ref": "III, no. 10",
+   "lines": [
+    7386,
+    7466
+   ],
+   "anchor": {
+    "line": 7391,
+    "words": "Pro  instituendo  in  Ecclesia  Anglicana"
+   },
+   "speaker": "a letter in Bagshaw's hand",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "The draft says Jesuits mainly pressed for the office, Blackwell lacks experience and proper election, Jesuits control the alms, and his ties to them draw government hatred.",
+   "limit": "A draft or part of a letter; the endorsement only supposes it was Bagshaw's. It is accusation, in Latin, not a finding."
+  },
+  {
+   "id": "p7",
+   "label": "Mush on making amends after the quarrel",
+   "ref": "IV, no. 4 (2 March 1600)",
+   "lines": [
+    7747,
+    7826
+   ],
+   "anchor": {
+    "line": 7806,
+    "words": "this  commandment  of  theirs  can  no  way  loose"
+   },
+   "speaker": "John Mush to George Blackwell",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Mush says a superior's order that neither side seek satisfaction cannot free a wrongdoer's conscience; only the injured can forgive freely, and he proposes a conference to remit the past.",
+   "limit": "One party writing to the other about its own grievance."
+  },
+  {
+   "id": "p8",
+   "label": "A priest's narrative of the quarrel to May 1600",
+   "ref": "IV, no. 8 (20 December 1600)",
+   "lines": [
+    8049,
+    8376
+   ],
+   "anchor": {
+    "line": 8252,
+    "words": "no  one  priest  witting  thereof"
+   },
+   "speaker": "'Mr. Clarke' in the editor's heading, an appellant priest; the signature is torn off",
+   "questions": [
+    "C6.S1",
+    "C6.S3",
+    "C6.S8"
+   ],
+   "establishes": "His account: a planned priests' association, the Jesuits' move to get a superior appointed, the envoys' arrest, the schism charge and the appeal to the Paris theologians.",
+   "limit": "A partisan retelling addressed to one reader; the manuscript is damaged, with gaps marked."
+  }
+ ]
+}

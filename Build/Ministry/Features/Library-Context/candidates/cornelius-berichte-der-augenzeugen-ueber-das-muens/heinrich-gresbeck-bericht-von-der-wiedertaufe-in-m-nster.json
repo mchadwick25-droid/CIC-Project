@@ -1,0 +1,428 @@
+{
+ "schema_version": 1,
+ "work_key": "cornelius-berichte-der-augenzeugen-ueber-das-muens/heinrich-gresbeck-bericht-von-der-wiedertaufe-in-m-nster",
+ "file": "cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853.txt",
+ "title": "Heinrich Gresbeck's report on the Anabaptist rule in Münster",
+ "row_ids": [
+  "cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853--heinrich-gresbeck-bericht-von-der-wiedertaufe-in-munster"
+ ],
+ "work_lines": [
+  5107,
+  15298
+ ],
+ "in_brief": "A Münster joiner who lived through Anabaptist rule, fled, and helped the besiegers take the city tells what he saw. He writes in Low German, about himself in the third person, with open hostility to the leaders.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Cornelius identifies the author as Heinrich Gresbeck, a Münster joiner. The two copies he used give no name; a Cologne manuscript's subscription and the narrative itself point to him.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3164,
+     "words": "Heinrich Gresbeck 3) war ein Münsterscher Bürger"
+    },
+    {
+     "line": 3230,
+     "words": "ryck Gresbeckke borger in der staet Monster schrynner"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Cornelius finds no statement of when or why it was written. He judges it was composed some years after the city's capture, and not later than 1545.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3573,
+     "words": "Ueber Zeit, Ort und Veranlassung zur Abfassung"
+    },
+    {
+     "line": 3639,
+     "words": "Abfassung empfiehlt sich das Jahr 1545"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a long narrative of events in the city from the rise of rebaptism to the capture. The author never says he is its 'citizen', the townsman who escapes and helps the capture.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5121,
+     "words": "SUMMARISCHE ERTZELUNGK UND"
+    },
+    {
+     "line": 15250,
+     "words": "Und is der burger der principal gewesen"
+    },
+    {
+     "line": 3194,
+     "words": "selbst wie von einer dritten Person"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Cornelius places Gresbeck among those who submitted from fear; he spares such people and the hesitant, but attacks the leaders and the Dutch and Frisian newcomers with constant anger.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4042,
+     "words": "Zorn. Seine Münstersche Herkunft zeigt sich"
+    },
+    {
+     "line": 3993,
+     "words": "Gresbeck selbst unterscheidet vier Glassen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "Cornelius trusts it where Gresbeck saw and heard for himself, but says rumours, guesses and judgments need care, since he had no access to the leaders' counsels.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3988,
+     "words": "Vermuthung: des gemeinen Volks entnimmt"
+    },
+    {
+     "line": 3877,
+     "words": "sieht er nur das Aeussere"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The closing pages say the citizen planned the successful assault, acted to save his life and not for money, and lost all he had. This is self-defence by the author.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15250,
+     "words": "Und is der burger der principal gewesen"
+    },
+    {
+     "line": 15263,
+     "words": "dat heft er gedain, sein leif tho beholden"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The report is written in Low German. Cornelius says the Meiningen copy is only a High German translation of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3187,
+     "words": "der Meininger ergänzten Abdruck"
+    },
+    {
+     "line": 3170,
+     "words": "oberdeutsche, mit unzureichender"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Cornelius prints a mid-sixteenth-century Darmstadt copy, not the author's own, supplemented from the Meiningen copy; he changed punctuation, simplified spelling and inserted the headings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3149,
+     "words": "grossherz. Hofbibliothek zu Darmstadt"
+    },
+    {
+     "line": 3189,
+     "words": "des Verständnisses die Interpunction derselben"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Edited by C. A. Cornelius as volume 2 of the Münster bishopric's historical sources, printed in 1853; his preface is dated Breslau, July 1853.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "edited by C. A. Cornelius"
+    },
+    {
+     "line": 253,
+     "words": "Breslau im Juli 1853"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The edition also prints Gresbeck's own letter, written from besieged Münster to his former lords, asking them to intercede with the bishop for mercy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3256,
+     "words": "Schreiner, von euch zog mit euerm Urlaub"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The OCR text is only fair, and words and dates can be damaged; check any quotation against the page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Anabaptists after it. OCR fair"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "Cornelius judges that Gresbeck was plainly Catholic and wrote for Catholic people around him, and that he expected his readers to have no knowledge of Münster's streets and places.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3643,
+     "words": "ist offenbar katholisch und schreibt für"
+    },
+    {
+     "line": 3676,
+     "words": "Er setzt bei seinen Lesern keine"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Cornelius finds the early events told out of order, and calls it unjust that Gresbeck sees fraud everywhere and traces all the Anabaptists' acts to greed and lust for power.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 3855,
+     "words": "gegen alle Zeitordnung"
+    },
+    {
+     "line": 4098,
+     "words": "Betrug voraussetzt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The citizen escapes before the city falls. Cornelius warns that some events told here happened after Gresbeck's flight, so he knew them less directly than the rest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3202,
+     "words": "bis zu dem Zeitpunkt, wo der Bürger"
+    },
+    {
+     "line": 3973,
+     "words": "Dinge erzählt, die erst nach seiner Flucht geschehen sind"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "A third manuscript, at Cologne, reached Cornelius's notice when most of this text was already printed. He thought it seemingly important but could not compare it, so this edition does not use its readings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3180,
+     "words": "erst gefunden, als mein Abdruck grösstentheils vollendet war"
+    },
+    {
+     "line": 3182,
+     "words": "dieser anscheinend wichtigen Handschrift nicht möglich"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Cornelius, lines 3573-3660, who says no one gives the occasion; the report's opening and ending"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Unbaptised driven out, others forced into baptism",
+   "ref": "Expulsion of 27 February 1534 (pp. 19-21)",
+   "lines": [
+    5923,
+    6046
+   ],
+   "anchor": {
+    "line": 5930,
+    "words": "heruth gy gotlosen, Got wil"
+   },
+   "speaker": "Gresbeck, narrating",
+   "questions": [
+    "C9.S5",
+    "C7.S1"
+   ],
+   "establishes": "Armed men drove the unbaptised out in foul weather, leaving homes and families; those who stayed were compelled to be baptised.",
+   "limit": "One hostile eyewitness, a townsman who, by Cornelius's account, stayed and chose baptism over flight."
+  },
+  {
+   "id": "p2",
+   "label": "Goods made common, with punishment for holding back",
+   "ref": "Community of goods (pp. 32-35)",
+   "lines": [
+    6536,
+    6665
+   ],
+   "anchor": {
+    "line": 6541,
+    "words": "So hebben sie in dat irste laten gebieden"
+   },
+   "speaker": "Gresbeck, narrating and quoting the preachers",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "Preachers required money and goods to be handed in, threatened and executed some who held back, and set deacons and common meal houses.",
+   "limit": "The preachers' words are Gresbeck's report of them; his judgment that it was unequal is his own."
+  },
+  {
+   "id": "p3",
+   "label": "A communion meal before each gate",
+   "ref": "The Lord's Supper in the city (pp. 42-44)",
+   "lines": [
+    7024,
+    7150
+   ],
+   "anchor": {
+    "line": 7059,
+    "words": "So heft ein alde frowe gesetten"
+   },
+   "speaker": "Gresbeck, an eyewitness to one of the meals",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "A shared meal with cakes and wine, after calls to put away sin; an old woman who spoke well of Mary and the saints and kept images was sent from the table.",
+   "limit": "Describes the meal as observed at the gates; it is not a statement of the group's doctrine."
+  },
+  {
+   "id": "p4",
+   "label": "Plural marriage introduced and resisted",
+   "ref": "Introduction of polygamy (pp. 59-65)",
+   "lines": [
+    7869,
+    8279
+   ],
+   "anchor": {
+    "line": 7873,
+    "words": "den predicanten und den XI eldesten den ehestant"
+   },
+   "speaker": "Gresbeck, narrating and quoting preachers",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Leaders justified many wives from Genesis and the patriarchs; some men and women objected, and some first wives in quarrelling households were beheaded. Later the preachers admitted error and let forced marriages be dissolved.",
+   "limit": "A hostile witness to a practice of one city under siege; he also repeats rumour about particular cases."
+  },
+  {
+   "id": "p5",
+   "label": "Women and young girls forced to marry",
+   "ref": "Forced marriages (pp. 71-73)",
+   "lines": [
+    8422,
+    8532
+   ],
+   "anchor": {
+    "line": 8492,
+    "words": "so sint up dat leste gewest kleine"
+   },
+   "speaker": "Gresbeck, narrating",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Earlier marriages were declared void and women had to take husbands; he says girls of about eleven to thirteen were forced, injured, some dying.",
+   "limit": "Gravely distressing matter; it is Gresbeck's report, with the figures and ages as he gives them."
+  },
+  {
+   "id": "p6",
+   "label": "John of Leiden proclaimed king",
+   "ref": "The new king (pp. 82-83)",
+   "lines": [
+    8966,
+    9006
+   ],
+   "anchor": {
+    "line": 8992,
+    "words": "Der gemein man in"
+   },
+   "speaker": "Gresbeck, quoting John of Leiden's speech",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "John announced a revelation making him king over all the world; Gresbeck says the leaders, not the common people, made him king.",
+   "limit": "The speech is as Gresbeck reports it. Cornelius warns against readily believing his claim that the leaders arranged the kingship among themselves beforehand (lines 4171-4176)."
+  },
+  {
+   "id": "p7",
+   "label": "Promised deliverance at Easter does not come",
+   "ref": "Waiting for deliverance (pp. 121-124)",
+   "lines": [
+    10800,
+    10933
+   ],
+   "anchor": {
+    "line": 10902,
+    "words": "uth gebleven. Do heft dat gemein volck gesacht"
+   },
+   "speaker": "Gresbeck, quoting the king's sermon",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "The king promised deliverance by Easter and offered his head; when it failed he blamed the people's sins and said God sets no time.",
+   "limit": "One failed date in one besieged community, told by a hostile witness."
+  },
+  {
+   "id": "p8",
+   "label": "The bishop enters; what happened to the captives",
+   "ref": "Capture and aftermath (pp. 213-214)",
+   "lines": [
+    15187,
+    15298
+   ],
+   "anchor": {
+    "line": 15196,
+    "words": "Bistu ein koningk?"
+   },
+   "speaker": "Gresbeck, ending his report",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "After the capture some leading Anabaptist women were executed, refusing to give up rebaptism, and others driven out; the king and Knipperdolling were held until execution.",
+   "limit": "A brief ending by someone who aided the capture. He reports some of it as hearsay and says he cannot write how the bishop's meeting with the king went on."
+  }
+ ]
+}

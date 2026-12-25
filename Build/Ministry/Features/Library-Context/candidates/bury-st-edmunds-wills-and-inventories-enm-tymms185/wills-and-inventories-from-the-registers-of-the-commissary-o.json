@@ -1,0 +1,348 @@
+{
+ "schema_version": 1,
+ "work_key": "bury-st-edmunds-wills-and-inventories-enm-tymms185/wills-and-inventories-from-the-registers-of-the-commissary-o",
+ "file": "bury-st-edmunds_wills-and-inventories-enm_tymms1850.txt",
+ "title": "Wills and inventories from Bury St Edmunds and the archdeaconry of Sudbury (edited by Tymms, 1850)",
+ "row_ids": [
+  "bury-st-edmunds_wills-and-inventories-enm_tymms1850--wills-and-inventories-from-the-registers-of-the-commissary-of-bury-st-edmund-s-and-the-archdeacon-of-sudbury-e"
+ ],
+ "work_lines": [
+  129,
+  19268
+ ],
+ "in_brief": "A selection of wills and inventories from registers kept at Bury St Edmunds, from 1370 to the mid-1600s, in Latin and English. They show what testators ordered for burial, prayers, alms and goods. The editor chose them to illustrate customs and language more than local places or families.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The wills were made by many named testators, among them widows, tradesmen, gentry and a bishop. Samuel Tymms edited the selection for the Camden Society.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1306,
+     "words": "Robert, Bishop of Emly"
+    },
+    {
+     "line": 3724,
+     "words": "Margarete Odeham, of Bury"
+    },
+    {
+     "line": 5082,
+     "words": "John Perfay, draper, of Bury"
+    },
+    {
+     "line": 30,
+     "words": "SAMUEL TYMMS,"
+    },
+    {
+     "line": 9649,
+     "words": "Robert Bacon, of Redgrave, Esq."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The documents run from an inventory of 1370 to wills of the mid-seventeenth century, so only part of the book is late medieval.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 906,
+     "words": "Ada de Stanton Capellanus"
+    },
+    {
+     "line": 9649,
+     "words": "Robert Bacon, of Redgrave, Esq."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "They come from registers kept at Bury St Edmunds, covering the town and the archdeaconry of Sudbury.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 149,
+     "words": "Bury Wills,\" proved before the Sacrist"
+    },
+    {
+     "line": 147,
+     "words": "in one and the same court at Bury"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "A will speaks to the executors it names, who are to carry it out; some also direct that parts be read or known publicly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1549,
+     "words": "by the discrecion of my executours"
+    },
+    {
+     "line": 3905,
+     "words": "Also I wyll that thys my wyll"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Testators set out what should happen to their souls, bodies and goods after death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3728,
+     "words": "make my testament and last wyll"
+    },
+    {
+     "line": 5087,
+     "words": "Fyrst I byqwethe and commend my"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The book holds wills and inventories in date order, followed by the editor's notes and an index.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 906,
+     "words": "Ada de Stanton Capellanus"
+    },
+    {
+     "line": 9846,
+     "words": "j. portiforium, A book containing the antiphonal service"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Testators speak as people with goods to leave. The poor, servants and prisoners mostly appear as those who receive gifts and are asked to pray.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1571,
+     "words": "solempne dirige shalbe kept eche pore man"
+    },
+    {
+     "line": 3762,
+     "words": "lou;s. Itm I wole that the p'soners"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The earlier wills quoted here include Latin ones; many later ones are in the English of their time, with heavy abbreviation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 955,
+     "words": "Ego Agnes Stubbard de Bury"
+    },
+    {
+     "line": 3726,
+     "words": "In the name of God Amen. I, Margarete"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Camden Society volume XLIX, printed by Nichols in London; the editor's preface is dated 30 July 1850.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1,
+     "words": "(Camden Society, No. XLIX)"
+    },
+    {
+     "line": 894,
+     "words": "Bury St. Edmunds, July 30, 1850"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Tymms says he chose wills to illustrate the customs and language of the period more than local places or families.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 880,
+     "words": "more with a view to illustrate the peculiar customs"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The texts are copies from court register books, which entries cite by name and folio. Tymms thanks the registrars for access to make transcripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4025,
+     "words": "[Lib. Pye, f. 8.]"
+    },
+    {
+     "line": 885,
+     "words": "Camden Society is especially indebted"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The text is a scan in which abbreviations and letters are often misread. Check any quoted wording against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "readable, with occasional misread letters"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Tymms says the registers have no entries between 1652 and 1660. He quotes an index that blames Cromwell's rule, under which wills had to be proved in London.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 356,
+     "words": "No entries are made between the years 1652 and 1660"
+    },
+    {
+     "line": 365,
+     "words": "tribunalia Londinensia"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Agnes Stubbard leaves gifts to clergy, friars, nuns and poor",
+   "ref": "Will of 1418",
+   "lines": [
+    953,
+    1094
+   ],
+   "anchor": {
+    "line": 970,
+    "words": "frib3 minorib3 de Babeweft"
+   },
+   "speaker": "Agnes Stubbard of Bury, in Latin",
+   "questions": [
+    "C3.S5",
+    "C10.S4"
+   ],
+   "establishes": "She commends her soul to God, Mary and the saints, pays for forgotten tithes, asks for masses, and leaves money, clothes and malt to clergy, friars, nuns, lepers and many named people.",
+   "limit": "One woman's will, in heavily abbreviated Latin; it shows what she ordered, not why."
+  },
+  {
+   "id": "p2",
+   "label": "John Baret plans his funeral, alms and remembrance",
+   "ref": "Will of 1463",
+   "lines": [
+    1490,
+    1668
+   ],
+   "anchor": {
+    "line": 1569,
+    "words": "It I will no com own dole haue"
+   },
+   "speaker": "John Baret of Bury",
+   "questions": [
+    "C7.S7",
+    "C3.S5",
+    "C10.S4",
+    "C4.S7"
+   ],
+   "establishes": "He orders dirige, requiem and sermon, pence for poor and bedridden people to pray for him, gifts to lepers and prisoners, dinners, and his purchased pardon recorded by his grave.",
+   "limit": "Only the opening part of a long will by a man with tenants and much to give. These are instructions, not a report of what was done."
+  },
+  {
+   "id": "p3",
+   "label": "Margaret Odeham endows a priest, a lamp and alms",
+   "ref": "Will of 1492 and annexed writing",
+   "lines": [
+    3724,
+    4025
+   ],
+   "anchor": {
+    "line": 3855,
+    "words": "in the maner of a chauntry preest"
+   },
+   "speaker": "Margaret Odeham, widow, of Bury",
+   "questions": [
+    "C3.S5",
+    "C10.S4",
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "Her will and annexed writing provide prayers, gowns and alms, a perpetual priest who also says mass for gaol prisoners, and a lamp; a priest proved unworthy may be removed after warning.",
+   "limit": "One widow's foundation, on paper. The annexed writing is dated in the seventeenth year of a King Edward; the king's number is garbled in the scan."
+  },
+  {
+   "id": "p4",
+   "label": "A draper pays for pilgrimage, almshouse and road",
+   "ref": "Will of John Perfay, 1509",
+   "lines": [
+    5082,
+    5281
+   ],
+   "anchor": {
+    "line": 5124,
+    "words": "And I bequeth to a honest"
+   },
+   "speaker": "John Perfay, draper, of Bury",
+   "questions": [
+    "C10.S4",
+    "C3.S5"
+   ],
+   "establishes": "He pays for a priest to go on pilgrimage for him, leaves money to churches and religious houses, provides for poor almshouse dwellers, and orders a highway repaired.",
+   "limit": "One man's bequests; the scan spells names and sums unevenly."
+  },
+  {
+   "id": "p5",
+   "label": "A testator trusts in Christ's passion and leaves a Bible",
+   "ref": "Will of Gilys Levyt, 1552",
+   "lines": [
+    6495,
+    6595
+   ],
+   "anchor": {
+    "line": 6559,
+    "words": "Bybyll and the New Testament"
+   },
+   "speaker": "Gilys Levyt of Bury, who says he wrote it himself",
+   "questions": [
+    "C4.S1",
+    "C5.S6b"
+   ],
+   "establishes": "He trusts in Christ's passion for rest in heaven, asks for psalms at his burial and a short Scripture address, and leaves his daughter a Bible and New Testament, to come after her mother's death.",
+   "limit": "A will of Edward VI's reign, later than the late medieval wills; it is one man's wording, not a town's belief."
+  }
+ ]
+}

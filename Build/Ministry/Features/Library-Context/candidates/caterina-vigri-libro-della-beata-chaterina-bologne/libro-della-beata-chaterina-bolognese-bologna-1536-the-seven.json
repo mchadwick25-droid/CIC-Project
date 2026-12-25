@@ -1,0 +1,410 @@
+{
+ "schema_version": 1,
+ "work_key": "caterina-vigri-libro-della-beata-chaterina-bologne/libro-della-beata-chaterina-bolognese-bologna-1536-the-seven",
+ "file": "caterina-vigri_libro-della-beata-chaterina-bolognese-ita_1536.txt",
+ "title": "Caterina Vigri's book of the Seven Spiritual Weapons (Bologna print, 1536)",
+ "row_ids": [
+  "caterina-vigri_libro-della-beata-chaterina-bolognese-ita_1536--libro-della-beata-chaterina-bolognese-bologna-1536-the"
+ ],
+ "work_lines": [
+  45,
+  4665
+ ],
+ "in_brief": "Caterina Vigri, a Poor Clare at Ferrara, wrote this Italian book for her sisters. It teaches seven weapons for spiritual battle, then tells of temptations, apparitions and visions, often speaking of herself in the third person. Her closing letter asks the confessor to copy and correct it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The prologue's writer calls herself a little dog and says she writes this book with her own hand, at the Corpus Christi monastery in Ferrara.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80,
+     "words": "mi minima Cagnola latrate"
+    },
+    {
+     "line": 94,
+     "words": "Cagnola de mia propria mano feriuo"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A closing note names the writer as poor Caterina of Bologna, born and raised there and espoused to Christ in Ferrara.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4559,
+     "words": "nata Cagnola per diuina infpiratione"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The closing note says she wrote in her cell under abbess Thaddea about a year in the 1430s. The scan's numeral, XXXVIIV, is irregular, so the exact year is unsure.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4564,
+     "words": "Abbadeffa Sor Thadia forella de Mefier"
+    },
+    {
+     "line": 4594,
+     "words": "M.CCCC.XXXVIIV"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "She writes for the Poor Clare sisters of Ferrara, especially novices, those present and those who would come later.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 832,
+     "words": "admaeftraméto de tutte quelle No"
+    },
+    {
+     "line": 81,
+     "words": "Serue,e Spofe dello"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "She says fear of God's reproof forbids silence about what may help others, and that the devil's deception of an early sister moved her to write.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "timore’ della Diuina reprenfione"
+    },
+    {
+     "line": 830,
+     "words": "me ha mofiaa fcriuere lo prefente"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The book teaches seven weapons for spiritual battle: diligence, self-distrust, trust in God, and memory of the Passion, of death and of heaven, then Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 253,
+     "words": "La Prima fie,Diligentia"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The seventh weapon leads into accounts of one sister's temptations, apparitions and visions, and the book ends with a farewell letter and verses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 961,
+     "words": "quello che interuene alla fopradettra Religiofa"
+    },
+    {
+     "line": 4503,
+     "words": "Battifta da Mo"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "She tells much of her own experience in the third person, as 'the said religious' who calls herself the little dog.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 961,
+     "words": "alla fopradettra Religiofa nomunata da fe fteffa cagnola"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The book is in Italian, with Latin quotations from Scripture and others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 395,
+     "words": "Sine me nihil potez ftis facere"
+    },
+    {
+     "line": 473,
+     "words": "Pater ut quid me dereliquifti"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The closing note says she never showed the book to anyone during her life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4595,
+     "words": "E in uita mianolho mai manifeftato"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The letter's heading says she wrote it in Bologna and confessor Battista of Modena found it in her book. It gives 1463; the Bologna sisters keep it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4500,
+     "words": "Littera {criffe la Noftra"
+    },
+    {
+     "line": 4505,
+     "words": "Frate Battifta da Mo"
+    },
+    {
+     "line": 4507,
+     "words": "M.CCCC.LXIII"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Her letter asks the confessor to have the book copied and anything disordered or unfitting corrected, so the printed wording may not be wholly hers.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4514,
+     "words": "corregere qua _doncha cofalifofte incompofta"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Verses after her letter hail her as Blessed Caterina, and the volume then adds a life of her. Neither should be read as her own voice.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4611,
+     "words": "Venitia uedere quefta amante fina"
+    },
+    {
+     "line": 5085,
+     "words": "Vigtida Ferrara homo littetato"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "She names Sister Lucia Mascheroni as the first mother who received her there and taught her to serve God with pure charity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4011,
+     "words": "Sore Lucia di Mafcaroni"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "edition",
+   "statement": "This is the print made at Bologna by the heirs of Hieronymo de Benedetti. The colophon closing the volume reads 1536; the scan reads the long s as f.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4658,
+     "words": "Stampatain Bologna per Ji Heredi de"
+    },
+    {
+     "line": 8760,
+     "words": "Lanno della Salute. M.D.XXX VI."
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why she writes, and the seven weapons listed",
+   "ref": "Prologue and opening",
+   "lines": [
+    64,
+    300
+   ],
+   "anchor": {
+    "line": 94,
+    "words": "Cagnola de mia propria mano feriuo"
+   },
+   "speaker": "Caterina Vigri, to her sisters",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "A nun writes with her own hand for her sisters, invites them into the battle of obedience, and lists seven weapons.",
+   "limit": "Her own framing of her book. The opening is damaged in places by the scan."
+  },
+  {
+   "id": "p2",
+   "label": "Diligence with discretion, and distrusting oneself",
+   "ref": "First and second weapons",
+   "lines": [
+    301,
+    449
+   ],
+   "anchor": {
+    "line": 355,
+    "words": "che Larma della uera & diligente Diicretione"
+   },
+   "speaker": "Caterina, teaching the sisters",
+   "questions": [
+    "C8.S5"
+   ],
+   "establishes": "Zeal needs discretion, since the enemy also harms by pushing to excess. Nobody can do good alone, so a sister should act on her superior's counsel.",
+   "limit": "Counsel for enclosed religious under obedience, not for Christians in general."
+  },
+  {
+   "id": "p3",
+   "label": "Trusting God when she feels abandoned",
+   "ref": "Third weapon",
+   "lines": [
+    450,
+    530
+   ],
+   "anchor": {
+    "line": 453,
+    "words": "ie Terza Arma fie cofidarfe in Dio"
+   },
+   "speaker": "Caterina, teaching the sisters",
+   "questions": [
+    "C14.S2"
+   ],
+   "establishes": "God may let his servant feel heavy storms and cry out, as Christ did on the cross; she should then trust the more and not fear abandonment.",
+   "limit": "Spiritual counsel, not a report of particular events."
+  },
+  {
+   "id": "p4",
+   "label": "Scripture as a weapon, and testing apparitions",
+   "ref": "Seventh weapon",
+   "lines": [
+    825,
+    940
+   ],
+   "anchor": {
+    "line": 869,
+    "words": "& facrata Vergine Sata Cecilia"
+   },
+   "speaker": "Caterina, teaching the sisters",
+   "questions": [
+    "C5.S2a",
+    "C13.S1"
+   ],
+   "establishes": "Sisters should ponder readings heard in choir, at table and at Mass as fresh letters from their spouse, and test any apparition, since the devil can appear holy.",
+   "limit": "One Poor Clare's advice; it assumes a life of daily choir readings and Mass."
+  },
+  {
+   "id": "p5",
+   "label": "Two false apparitions and a struggle over obedience",
+   "ref": "After the seventh weapon",
+   "lines": [
+    955,
+    1440
+   ],
+   "anchor": {
+    "line": 982,
+    "words": "liapparue in figuradella"
+   },
+   "speaker": "Caterina, narrating her own experience in the third person",
+   "questions": [
+    "C13.S1",
+    "C8.S1"
+   ],
+   "establishes": "The devil appears to her as Mary and as the crucified Christ, pressing obedience until she despairs. She later learns the apparitions were diabolical; the trial lasted about five years.",
+   "limit": "Her own later reading of the events. Long, and the scan is rough."
+  },
+  {
+   "id": "p6",
+   "label": "Doubting the sacrament, then being shown",
+   "ref": "A temptation about the host",
+   "lines": [
+    3157,
+    3320
+   ],
+   "anchor": {
+    "line": 3167,
+    "words": "cioe che dubitaua dellhoftia cofacrata"
+   },
+   "speaker": "Caterina, narrating in the third person",
+   "questions": [
+    "C7.S2",
+    "C14.S4"
+   ],
+   "establishes": "Long doubt about the consecrated host ends when God shows her that whole God and man is there, and that communion without felt devotion still gives grace.",
+   "limit": "One visionary's experience, on her own account. It is not a doctrinal definition."
+  },
+  {
+   "id": "p7",
+   "label": "A vision of the last judgment",
+   "ref": "Vision of 1431",
+   "lines": [
+    4004,
+    4135
+   ],
+   "anchor": {
+    "line": 4045,
+    "words": "Mille quattrocento trentauno"
+   },
+   "speaker": "Caterina, narrating, then speaking in her own voice",
+   "questions": [
+    "C3.S1",
+    "C3.S8"
+   ],
+   "establishes": "She sees God in judgment with Mary and the apostles, is told it will soon happen, and points to reigning sins, strife and broken families as its signs.",
+   "limit": "Her vision and her conviction that the end was near, not a general teaching of her order."
+  },
+  {
+   "id": "p8",
+   "label": "Ambition, and how an abbess should treat her sisters",
+   "ref": "Parting counsel",
+   "lines": [
+    3760,
+    3800
+   ],
+   "anchor": {
+    "line": 3767,
+    "words": "mortale ambitione non habbi"
+   },
+   "speaker": "Caterina, to the sisters and later abbesses",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "She calls ambition and lost charity the ruin of old religious orders, and tells abbesses not to load a subject beyond her strength.",
+   "limit": "Advice to one house. Her account of older orders is a warning, not a history."
+  }
+ ]
+}

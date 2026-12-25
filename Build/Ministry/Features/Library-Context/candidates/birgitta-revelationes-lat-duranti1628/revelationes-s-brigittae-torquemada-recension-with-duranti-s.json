@@ -1,0 +1,399 @@
+{
+ "schema_version": 1,
+ "work_key": "birgitta-revelationes-lat-duranti1628/revelationes-s-brigittae-torquemada-recension-with-duranti-s",
+ "file": "birgitta_revelationes-lat_duranti1628.txt",
+ "title": "The Revelations of Saint Birgitta, Books I to V, with Duranti's notes (Latin, Rome 1628, volume 1)",
+ "row_ids": [
+  "birgitta_revelationes-lat_duranti1628--revelationes-s-brigittae-torquemada-recension-with-duranti-s"
+ ],
+ "work_lines": [
+  200,
+  108690
+ ],
+ "in_brief": "Volume one of a 1628 Rome edition in Latin: the first five books of Saint Birgitta's visions, with a long treatise and notes by Bishop Duranti. They report visions and speeches given to Birgitta, some concerning popes and Rome. The scan garbles many words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page presents the heavenly revelations of Saint Birgitta of Sweden, examined and approved by Cardinal Torquemada, with new notes by Consalvo Duranti, bishop of Feretrum.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 220,
+     "words": "Card.Turrecrenuta  recognita"
+    },
+    {
+     "line": 33956,
+     "words": "CONSALVI  DVRANTI"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is volume one of a two-volume edition printed at Rome in 1628. It holds Duranti's treatise on visions and Books I to V, ending with Book V.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 226,
+     "words": "tS  in  duosTomos  difbributf"
+    },
+    {
+     "line": 228,
+     "words": "Primuf  complecdturTraclatum"
+    },
+    {
+     "line": 108685,
+     "words": "Explicit  Quintus  Liber"
+    },
+    {
+     "line": 354,
+     "words": "Dat  Roma  Kalen."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "relationship",
+   "statement": "Books VI to VIII are in the second volume of the same edition, held as a separate file.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "birgitta_revelationes-libri-vi-viii-tomus-2-lat_duranti1628.txt",
+     "line": 1,
+     "words": "libri tres posteriores, a Consalvo Duranto"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Duranti's treatise says Peter Olaui, a Cistercian and one of her confessors, translated eight books of the revelations into Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11121,
+     "words": "Olauus  fuit  Ordinis  Ciflercienfis"
+    },
+    {
+     "line": 11122,
+     "words": "in  linguam  Latinam  o&o  libros"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Cardinal Torquemada's prologue reports that in 1377, after her death, the revelations, written in several volumes, were given to Pope Gregory XI for examination, and later to Urban VI.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1564,
+     "words": "prxlentatx  fuerunt  Sandiifimo"
+    },
+    {
+     "line": 1619,
+     "words": "Sub  Anno  Domini  1379"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Torquemada wrote to answer charges against certain articles of the revelations, and submits his answer to the Council of Basel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1240,
+     "words": "Dodoribus  examinabatur"
+    },
+    {
+     "line": 1290,
+     "words": "vniuerfalis  Synodi  Bafilienfis."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The books report visions and speeches given to Birgitta, called Christ's bride. Book V is cast as a learned religious questioning Christ the Judge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33733,
+     "words": "AD  SVA’M  ELEGIAM  SPONSAM"
+    },
+    {
+     "line": 99437,
+     "words": "ccm  Religioliis  quidam  litteratus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Some revelations in Book IV are addressed to or concern popes, on bringing the papal see and court back to Rome and reforming the Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98232,
+     "words": "centium  O&auum"
+    },
+    {
+     "line": 98234,
+     "words": "tradant  de  reducendo  Sedem"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "One revelation in Book IV is headed as given at Rome about Pope Urban, before he returned to Avignon, in 1370.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98417,
+     "words": "rediret  Auenionem.  Anno  Domini"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The front matter commends the revelations. It prints Torquemada's defence of them and Boniface IX's canonization bull. It is not a neutral presentation.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1303,
+     "words": "defenforium eiufHem fiipcr Reuelationes"
+    },
+    {
+     "line": 2231,
+     "words": "INCIPIT  BVLLA  CANQN1Z ATIONIS"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The text is Latin. The notes compare manuscript readings, including a Farnese codex.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33960,
+     "words": "notae;  et  variae  lectiones"
+    },
+    {
+     "line": 33970,
+     "words": "titulus  Libri , qui  in  Farnefiano"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "authorship",
+   "statement": "A prologue to the revelations is by Master Matthias of Sweden, presenting them before the books begin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3949,
+     "words": "Magiftrum  MatthiamideSuetia"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Duranti's long notes follow the chapters. They are a seventeenth-century commentary, not Birgitta's words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33956,
+     "words": "CONSALVI  DVRANTI"
+    },
+    {
+     "line": 33960,
+     "words": "notae;  et  variae  lectiones"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This scan reads the long s as f, mixes in running heads and margin notes, and garbles many words. Check any quotation against the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 72096,
+     "words": "REVELATIONVM  5.  BRIGITTAE"
+    },
+    {
+     "line": 72102,
+     "words": "fttic  fornax  ardens  intiis"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "The prologue to Book V says Birgitta received that whole book in one trance while riding to Vadstena, wrote it at once in her own language, and her confessor put it into Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 99332,
+     "words": "equitaret  in  equo"
+    },
+    {
+     "line": 99389,
+     "words": "fcripfit  eum  in  lingua"
+    },
+    {
+     "line": 99390,
+     "words": "tranflatauit  Confcllbr  eius  in  lingua"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a date for when each of Books I to V was received: the title page, the prologues (lines 1190-1660, 3930-4400) and the openings of Books I and V"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ speaks to his chosen bride",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    33725,
+    33955
+   ],
+   "anchor": {
+    "line": 33733,
+    "words": "AD  SVA’M  ELEGIAM  SPONSAM"
+   },
+   "speaker": "Christ, as reported in the revelation",
+   "questions": [
+    "C1.S3",
+    "C1.S2"
+   ],
+   "establishes": "Christ says he took flesh from a virgin without ceasing to be God and was crucified for all sins, complains that people follow the devil, and calls Birgitta to love him above all.",
+   "limit": "A visionary speech reported as Christ's. It shows what the book presents, not a verified event."
+  },
+  {
+   "id": "p2",
+   "label": "Judgment of a soul and help for the dead",
+   "ref": "Book IV, ch. 7",
+   "lines": [
+    71867,
+    72303
+   ],
+   "anchor": {
+    "line": 72155,
+    "words": "Ego  (inquit)  volotibi"
+   },
+   "speaker": "Christ, the Virgin, devils and an angel, as Birgitta reports them",
+   "questions": [
+    "C3.S5",
+    "C3.S1",
+    "C7.S7"
+   ],
+   "establishes": "A dying man's soul is judged and, through the Virgin's and friends' prayers, spared hell for purgatory. An angel explains hell, limbo and places of purgation, and says prayers and good works shorten purgation.",
+   "limit": "One vision's picture of the afterlife. Duranti's notes, which follow, are a later commentary."
+  },
+  {
+   "id": "p3",
+   "label": "A warning to Urban V not to leave Rome",
+   "ref": "Book IV, ch. 138",
+   "lines": [
+    98415,
+    98568
+   ],
+   "anchor": {
+    "line": 98554,
+    "words": "redire  ad  terras"
+   },
+   "speaker": "The Virgin, as reported by Birgitta",
+   "questions": [
+    "C6.S2",
+    "C6.S8"
+   ],
+   "establishes": "The Virgin says her prayer brought Urban to Rome, rebukes his plan to go back, and foretells a blow and loss of the Spirit's fire if he does.",
+   "limit": "A prophetic message within one dispute over where the pope should live, as this later printed collection gives it."
+  },
+  {
+   "id": "p4",
+   "label": "The religious asks the Judge",
+   "ref": "Book V, interrogations 1 and 2",
+   "lines": [
+    99417,
+    99579
+   ],
+   "anchor": {
+    "line": 99437,
+    "words": "ccm  Religioliis  quidam  litteratus"
+   },
+   "speaker": "A learned religious questions; Christ answers",
+   "questions": [
+    "C2.S7"
+   ],
+   "establishes": "Asked why he may not use his senses and pride as he pleases, the Judge answers that they are given for reason and God's honour, and that pride comes from the devil.",
+   "limit": "A visionary exchange in question form. The text paints the questioner as full of malice, so he is not an honest doubter."
+  },
+  {
+   "id": "p5",
+   "label": "Why some suffer more than others",
+   "ref": "Book V, interrogation 13",
+   "lines": [
+    105083,
+    105473
+   ],
+   "anchor": {
+    "line": 105124,
+    "words": "R E S P O N S"
+   },
+   "speaker": "Christ the Judge, answering the religious",
+   "questions": [
+    "C14.S1",
+    "C4.S3"
+   ],
+   "establishes": "Unequal grace and trouble are explained by God's foreknowledge, human ingratitude, warning and future consolation. No trouble comes without God's permission and a reasonable cause; hardening is the human will's fault, not God's.",
+   "limit": "One visionary book's answer to suffering and grace, reported as Christ's own words. Duranti's notes, which follow, add his own teaching on predestination."
+  },
+  {
+   "id": "p6",
+   "label": "How Birgitta received and wrote down Book V",
+   "ref": "Prologue to Book V",
+   "lines": [
+    99310,
+    99392
+   ],
+   "anchor": {
+    "line": 99389,
+    "words": "fcripfit  eum  in  lingua"
+   },
+   "speaker": "The writer of the prologue, citing Birgitta and her confessors",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Birgitta is said to have been caught up in spirit while riding, kept the whole book in memory, and written it herself in her own language before a confessor made it Latin.",
+   "limit": "An admiring prologue's account, resting on what she and her confessors often said. What follows it is the Latin, not her own wording."
+  }
+ ]
+}

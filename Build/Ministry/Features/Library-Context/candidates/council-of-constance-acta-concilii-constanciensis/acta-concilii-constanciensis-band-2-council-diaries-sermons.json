@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "work_key": "council-of-constance-acta-concilii-constanciensis/acta-concilii-constanciensis-band-2-council-diaries-sermons",
+ "file": "council-of-constance_acta-concilii-constanciensis-bd2-lat_finke1923.txt",
+ "title": "Acts of the Council of Constance, volume 2: council diaries, sermons and reform papers (Finke)",
+ "row_ids": [
+  "council-of-constance_acta-concilii-constanciensis-bd2-lat_finke1923--acta-concilii-constanciensis-band-2-council-diaries-sermons",
+  "council-of-constance_acta-concilii-constanciensis-bd2-lat_finke1923--acta-concilii-constanciensis-band-2-council-diaries-sermons-2"
+ ],
+ "work_lines": [
+  38,
+  40320
+ ],
+ "in_brief": "Latin diaries, sermons and reform papers from the Council of Constance, edited by Finke in 1923 with German introductions. The diarists took part in or served the council and write from inside it. Finke abridged and selected, especially the sermons.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers three kinds of material from the Council of Constance: council diaries, sermons, and reform and constitutional papers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "Der  vorliegende  bringt  die  allgemeinen  Abschnitte:"
+    },
+    {
+     "line": 142,
+     "words": "I.  Abschnitt.  Konzilstagebüeher."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Finke names Cardinal Fillastre as author of the first diary, citing a manuscript note and a writer at Basel who named him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 259,
+     "words": "Daß  Fillastre  der  Verfasser  ist"
+    },
+    {
+     "line": 268,
+     "words": "Incipiunt  tituli  super  contentis  in  libro  de  gestis"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The second diary is by Jacobus Cerretanus, a curial official. Finke counts it a private collection, since nobody commissioned him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 639,
+     "words": "die  als  Arbeit  eines  nicht  beauftragten  Kurialen"
+    },
+    {
+     "line": 693,
+     "words": "Jacobus  Cerretanus  macht  die  kuriale  Laufbahn  durch"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "G. de la Tour, an archdeacon, had the third diary made for himself at Constance. Finke says much of it draws on Fillastre's January and February reports.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 748,
+     "words": "das  sich  der  damalige  Archidiakon"
+    },
+    {
+     "line": 756,
+     "words": "Auch  dies  Tagebuch  ist  zum  guten  Teile"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Finke argues Fillastre wrote during the council, though not day by day, and later reworked the early part.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 470,
+     "words": "Daß  die  Gesta  während  der  Konzilszeit  geschrieben  sind"
+    },
+    {
+     "line": 507,
+     "words": "wohl  eine  erste  Redaktion  vor,  die  Fillastre  später  umgearbeitet"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Fillastre was a party to events. Finke says he worked hard for John XXIII's removal and later opposed King Sigismund's reform policy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 335,
+     "words": "tete er  am  energischten  auf  die  Beseitigung  Johanns  XXIII"
+    },
+    {
+     "line": 341,
+     "words": "einer  der  entschiedensten  Gegner  der  Reformpolitik  Sigismunds"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Finke allows that Fillastre is not everywhere objective, especially when he condemns Sigismund.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 576,
+     "words": "Daß  Fillastre  nicht  überall"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Finke describes the sermons as chiefly learned preaching in Latin to a learned international audience of the time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18748,
+     "words": "bei  den  Konstanzer  Predigten  in  erster  Linie  um"
+    },
+    {
+     "line": 18612,
+     "words": "nalen Publikum  nur  lateinisch  gesprochen  worden"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Fillastre states the council's business as peace and full union of the church first, and its reformation second.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 946,
+     "words": "In  hoc  igitur  generali  concilio  Constanciensi,  in  quo  agendum"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Finke says the sermons' main theme is church reform. He judges their grim picture of clergy broadly true, though sometimes unfairly generalised.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18856,
+     "words": "Das  Hauptihema  der  Predigten  ist  die  Reform  der  Kirche"
+    },
+    {
+     "line": 18866,
+     "words": "Gewiß  läuft  hie  und"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The sermons are a selection. Finke printed what he judged significant and new, and often passed over aggressive pieces.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18562,
+     "words": "Es  handelte  sich  nur  darum,  das  sachlich  Bedeutsame"
+    },
+    {
+     "line": 18567,
+     "words": "So  durften  auch  die  aggressiven  Stücke"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Finke did not reprint documents and letters already in print within Fillastre's diary; the text shows gaps marked by dots.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 457,
+     "words": "sind  die  Urkunden  und  BiHefe,  die  sonst  schon  gedruckt  vorliegen"
+    },
+    {
+     "line": 1540,
+     "words": "In  nomine  sancte"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Finke edited Fillastre chiefly from a Vatican manuscript written in 1421, choosing it for its date; he says all the manuscripts are faulty.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 447,
+     "words": "Der  Edition  wurde  B  zu  Grunde  gelegt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is the second volume of Heinrich Finke's edition, with Johannes Hollnsteiner, published at Münster in 1923.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "Zweiter   Band:"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1923"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "language",
+   "statement": "The diaries, sermons and reform papers are printed in Latin; Finke's introductions and notes are in German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 776,
+     "words": "Origo  generalis  concilii  Constanciensis  ex  Pisano  concilio"
+    },
+    {
+     "line": 104,
+     "words": "Der  umfangreiche  Stoff  machte  eine  Teilung"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The anonymous reform tract printed first among the reform papers survives in very poor condition, Finke warns.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28494,
+     "words": "findet  sich  im  vierten  Teile  (f.  1—7),  leider  in  sehr"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Claiming the council's power over the pope, spring 1415",
+   "ref": "Fillastre's Gesta, sessions of Holy Saturday and 6 April 1415",
+   "lines": [
+    1524,
+    1575
+   ],
+   "anchor": {
+    "line": 1542,
+    "words": "Item  quia  propter  diversas  opiniones  de  potestate  concilii"
+   },
+   "speaker": "Cardinal Fillastre, as Finke identifies the diarist",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "An article on the council's power over the pope was left out after the Florentine cardinal called it untrue in law. Cardinals hesitated to attend; the definitions were read again on 6 April.",
+   "limit": "One cardinal's account. The wording of the decrees is cut here; read it elsewhere."
+  },
+  {
+   "id": "p2",
+   "label": "Voting by nations instead of by heads",
+   "ref": "Cerretanus, 7 February 1415",
+   "lines": [
+    10629,
+    10636
+   ],
+   "anchor": {
+    "line": 10632,
+    "words": "obtentum  est  in  ea,  quod  per  naciones  et  non  per  voces"
+   },
+   "speaker": "Cerretanus",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The French nation agreed the council should proceed by nations, not by individual votes, as the English and German nations had asked.",
+   "limit": "A curialist's brief note of one decision. It does not show how votes then worked in practice."
+  },
+  {
+   "id": "p3",
+   "label": "Hus is detained at Constance",
+   "ref": "Cerretanus, late November 1414",
+   "lines": [
+    9542,
+    9558
+   ],
+   "anchor": {
+    "line": 9553,
+    "words": "ac  dicente,  quod  d.  noster  papa  eidem"
+   },
+   "speaker": "Cerretanus, reporting a knight's protest and the pope's denial",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Hus was taken before the pope and cardinals and held in custody. A knight said the pope had given him safe conduct; the pope denied it.",
+   "limit": "Cerretanus reports both sides and does not settle the safe-conduct question."
+  },
+  {
+   "id": "p4",
+   "label": "Hus condemned and burned",
+   "ref": "Fillastre's Gesta, 6 July 1415",
+   "lines": [
+    2570,
+    2585
+   ],
+   "anchor": {
+    "line": 2578,
+    "words": "tulit  sentenciam  contra  magistrum  Johannem  Hus"
+   },
+   "speaker": "Fillastre",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The council condemned Hus as a heretic, degraded him and handed him to the secular court; he refused to recant and was burned that day.",
+   "limit": "A council member's account, which calls his views errors. Hus's own reasons are given only briefly."
+  },
+  {
+   "id": "p5",
+   "label": "Jerome of Prague withdraws his recantation and is burned",
+   "ref": "Fillastre's Gesta, May 1416",
+   "lines": [
+    3218,
+    3297
+   ],
+   "anchor": {
+    "line": 3228,
+    "words": "Et  finaliter  revocavit  et  in  eternum"
+   },
+   "speaker": "Fillastre, reporting Jerome's speeches and a cardinal's reply",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Jerome took back his earlier abjuration, saying fear had made him give it; he was sentenced as relapsed and burned.",
+   "limit": "Reported by a participant on the condemning side; Jerome's words come through him."
+  },
+  {
+   "id": "p6",
+   "label": "A sermon on simony and its seven daughters",
+   "ref": "Anonymous sermon, 10 May 1416",
+   "lines": [
+    22163,
+    22255
+   ],
+   "anchor": {
+    "line": 22178,
+    "words": "prima  filia  est  curatorum  beneficiorum  plurificatio"
+   },
+   "speaker": "An anonymous preacher at the council",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "One preacher blamed the split in the church on abuses born of simony and ambition, and urged the council to reform the clergy.",
+   "limit": "One unnamed preacher's charges, printed in excerpts with omissions; not a measure of how widespread the abuses were."
+  },
+  {
+   "id": "p7",
+   "label": "Proposals for reform from an anonymous writer",
+   "ref": "Anonymous reform tract, first period of the council",
+   "lines": [
+    30037,
+    30127
+   ],
+   "anchor": {
+    "line": 30104,
+    "words": "Utrum  imperator  cum  ipsis  prelatis"
+   },
+   "speaker": "An anonymous writer, putting his proposals as questions",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "The writer asks whether the emperor, with prelates, should choose the pope, thinks that better for now, and attacks the cardinals' record as electors.",
+   "limit": "Questions for debate, not decisions of the council. The text survives very poorly."
+  }
+ ]
+}

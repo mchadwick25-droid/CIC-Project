@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "synod-of-dort-articles-with-history-of-events-scot/the-articles-of-the-synod-of-dort-and-its-rejection-of-error",
+ "file": "synod-of-dort_articles-with-history-of-events_scott1831.txt",
+ "title": "The Canons of the Synod of Dort, with its rejection of errors, in Thomas Scott's English",
+ "row_ids": [
+  "synod-of-dort_articles-with-history-of-events_scott1831--the-articles-of-the-synod-of-dort-and-its-rejection-of-2",
+  "synod-of-dort_articles-with-history-of-events_scott1831--the-articles-of-the-synod-of-dort-and-its-rejection-of-3",
+  "synod-of-dort_articles-with-history-of-events_scott1831--the-articles-of-the-synod-of-dort-and-its-rejection-of"
+ ],
+ "work_lines": [
+  4966,
+  7915
+ ],
+ "in_brief": "The doctrinal rulings of the Dutch national synod at Dordrecht on five disputed points, with the errors it rejected, its sentence on the Remonstrants and the States General's approval. Scott's notes and a hostile short summary are mixed in and must be kept apart.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Doctrinal articles under five heads, the third and fourth joined, with rejected errors, a conclusion, a decision on the Remonstrants and the States General's approval.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5026,
+     "words": "OF THE DOCTRINE OF DIVINE PREDESTINATION"
+    },
+    {
+     "line": 5934,
+     "words": "CHAPTERS III."
+    },
+    {
+     "line": 7057,
+     "words": "THE DECISION OF THE SYNOD CONCERNING"
+    },
+    {
+     "line": 7582,
+     "words": "THE APPROBATION OF THE MOST ILLUSTRIOUS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The national Synod of Dort issued them. Its conclusion says all members confirmed the doctrine unanimously, and the States General mention many foreign Reformed theologians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7001,
+     "words": "Wherefore, this Synod of Dordrecht"
+    },
+    {
+     "line": 7010,
+     "words": "confirmed by the unanimous consent"
+    },
+    {
+     "line": 7593,
+     "words": "to convene at Dor"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The States General's approval is dated 2 July 1619 and says the synod's decrees were published on 6 May.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7611,
+     "words": "published, on the sixth of May"
+    },
+    {
+     "line": 7663,
+     "words": "Hague, the second of July"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "The States General say they called the national synod to meet at Dordrecht.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7593,
+     "words": "to convene at Dor"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The approval says the synod was called to remove controversies over five heads of doctrine that had disturbed the peace of the churches and harmed the republic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7587,
+     "words": "in order to take away those lamentable"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The conclusion appeals to all who call on Christ; the decision on the Remonstrants addresses pastors, heads of schools and magistrates of the Dutch provinces.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7003,
+     "words": "that they would judge concerning the"
+    },
+    {
+     "line": 7066,
+     "words": "pastors of the churches in confederated"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is the ruling side's text. Remonstrant positions appear as the synod states them, mostly after the words 'Who teach that', in order to be rejected.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5393,
+     "words": "REJECTION OF ERRORS BY WHICH"
+    },
+    {
+     "line": 7070,
+     "words": "five known articles of the Remonstrants"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Scott translates from the Latin, using the text in the Sylloge Confessionum (Oxford, 1804), and calls his version literal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5022,
+     "words": "as contained in the Sylloge"
+    },
+    {
+     "line": 5021,
+     "words": "let the attentive reader judge from the following literal"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Scott says his parentheses sometimes give the Latin word and sometimes add a word that is not in the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 950,
+     "words": "I have given in a parenthesis, the Latin"
+    },
+    {
+     "line": 952,
+     "words": "often contains a word not found in the Latin"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The held text is the 1831 Utica printing of Scott's work, whose preface is dated 15 March 1818. It is scan text with page heads and footnotes mixed in.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Utica"
+    },
+    {
+     "line": 700,
+     "words": "MARCH 15, 1818."
+    },
+    {
+     "line": 8,
+     "words": "Scott's footnotes and the table of contents"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "After the chapters Scott prints short summaries made by Daniel Tilenus and reported by Heylin. Scott calls them a gross misrepresentation; they are not the synod's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5358,
+     "words": "These eighteen articles concerning predestination"
+    },
+    {
+     "line": 590,
+     "words": "a gross misrepresentation of the Synod"
+    },
+    {
+     "line": 5750,
+     "words": "These nine articles"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Scott judges the articles very scriptural, yet thinks them far too detailed to be required of teachers, and calls the enforcement by civil punishment unjustifiable.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7866,
+     "words": "of the Synod of Dort as very scri"
+    },
+    {
+     "line": 7869,
+     "words": "exclusion, I must regard them as peculiarly improper"
+    },
+    {
+     "line": 7736,
+     "words": "altogether unjustifiable"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Scott's footnotes set many articles beside the Belgic Confession and the Church of England's articles; these notes are his, not the synod's.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5334,
+     "words": "Art. xvii. Church of England"
+    },
+    {
+     "line": 8,
+     "words": "Scott's footnotes and the table of contents"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "how the synod's Latin reached the printed collection Scott used: his introduction to the articles, lines 4966-5025"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "sources the synod itself says it drew on for the articles: conclusion and decision, lines 6936-7218"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Election and reprobation",
+   "ref": "Chapter I, articles 1-18",
+   "lines": [
+    5026,
+    5357
+   ],
+   "anchor": {
+    "line": 5319,
+    "words": "pious parents ought not to doubt"
+   },
+   "speaker": "The Synod of Dort, with Scott's footnotes",
+   "questions": [
+    "C4.S3",
+    "C4.S4",
+    "C3.S7"
+   ],
+   "establishes": "Election rests on God's good pleasure, not foreseen faith; others are passed by and judged for their sins; the elect may be assured; believing parents need not doubt for children who die in infancy.",
+   "limit": "The synod's doctrine in Scott's English. The footnotes are Scott's. The article on infants speaks only of the children of believers."
+  },
+  {
+   "id": "p2",
+   "label": "Christ's death and whom it redeems",
+   "ref": "Chapter II, articles 1-9",
+   "lines": [
+    5641,
+    5749
+   ],
+   "anchor": {
+    "line": 5678,
+    "words": "promiscuously and indiscriminately"
+   },
+   "speaker": "The Synod of Dort",
+   "questions": [
+    "C1.S3",
+    "C4.S3"
+   ],
+   "establishes": "Christ's death is a satisfaction of infinite worth, to be preached to all, while God willed that it effectually redeem the elect, and them alone.",
+   "limit": "The ruling side's statement. The short summary that follows the chapter is a hostile one and not part of it."
+  },
+  {
+   "id": "p3",
+   "label": "Corruption and conversion",
+   "ref": "Chapters III and IV, articles 1-17",
+   "lines": [
+    5934,
+    6246
+   ],
+   "anchor": {
+    "line": 5982,
+    "words": "some light of nature"
+   },
+   "speaker": "The Synod of Dort, with Scott's footnotes",
+   "questions": [
+    "C4.S2",
+    "C4.S1",
+    "C4.S3",
+    "C4.S6"
+   ],
+   "establishes": "All are born corrupt; the light of nature and the law cannot save; God regenerates and gives faith, without treating people as stocks and trees.",
+   "limit": "Doctrinal definitions, not an account of anyone's experience. Keep Scott's notes apart from the articles."
+  },
+  {
+   "id": "p4",
+   "label": "Whether believers can fall away",
+   "ref": "Chapter V, articles 1-15",
+   "lines": [
+    6501,
+    6730
+   ],
+   "anchor": {
+    "line": 6612,
+    "words": "nor finally continue in their falls"
+   },
+   "speaker": "The Synod of Dort",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Believers still sin, sometimes gravely, but God does not let them fall totally or finally; assurance can waver and should lead to care, not carelessness.",
+   "limit": "The synod's answer in a controversy. It speaks of the truly faithful, not of everyone who professes faith."
+  },
+  {
+   "id": "p5",
+   "label": "The charges the synod denies",
+   "ref": "Conclusion",
+   "lines": [
+    6936,
+    7056
+   ],
+   "anchor": {
+    "line": 7001,
+    "words": "Wherefore, this Synod of Dordrecht"
+   },
+   "speaker": "The Synod of Dort, reciting accusations before rejecting them",
+   "questions": [
+    "C4.S3",
+    "C2.S7"
+   ],
+   "establishes": "Lists charges such as that the doctrine makes God the author of sin, rejects them, and tells ministers to teach it with restraint.",
+   "limit": "The harsh opening lines are accusations the synod reports and denies, not its teaching."
+  },
+  {
+   "id": "p6",
+   "label": "The sentence on the Remonstrant pastors",
+   "ref": "Decision concerning the Remonstrants",
+   "lines": [
+    7057,
+    7218
+   ],
+   "anchor": {
+    "line": 7140,
+    "words": "interdicts the before cited"
+   },
+   "speaker": "The Synod of Dort",
+   "questions": [
+    "C6.S5",
+    "C6.S3"
+   ],
+   "establishes": "The synod removes the cited pastors from church office until they repent, directs local bodies on the rest, and asks the States General to back its doctrine.",
+   "limit": "The judgement of the winning side on its opponents. It does not give their answer."
+  },
+  {
+   "id": "p7",
+   "label": "The States General approve and command",
+   "ref": "Approbation of the States General",
+   "lines": [
+    7582,
+    7674
+   ],
+   "anchor": {
+    "line": 7635,
+    "words": "willing and enacting"
+   },
+   "speaker": "The States General of the United Provinces",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "The civil rulers ratify the decrees, forbid other teaching on the five heads in their churches and order officials to uphold the judgement.",
+   "limit": "A state decree. The remarks that follow it in the volume are Scott's own."
+  }
+ ]
+}

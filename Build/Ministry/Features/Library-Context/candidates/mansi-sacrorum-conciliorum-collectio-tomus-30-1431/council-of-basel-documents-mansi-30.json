@@ -1,0 +1,361 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-30-1431/council-of-basel-documents-mansi-30",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-30-1431-1439-lat_welter-facsimile1904.txt",
+ "title": "Documents of the Council of Basel gathered by Mansi (volume 30)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-30-1431-1439-lat_welter-facsimile1904--council-of-basel-documents-mansi-30"
+ ],
+ "work_lines": [
+  5974,
+  128825
+ ],
+ "in_brief": "A large Latin collection of records from the Council of Basel, arranged by year and drawn together by Mansi. It holds council letters and rules, papal and appeal documents, Bohemian arguments and planning for reunion with the Greeks. The scan mixes columns and needs care.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "After Mansi's own history of the council comes a long series of documents on Basel, arranged by year: instruments, letters, bulls, speeches and written positions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5974,
+     "words": "DOCUMENTA AD CONCILIUM BASILEENSE SPECTANTIA"
+    },
+    {
+     "line": 1331,
+     "words": "Amplifima additio colle&ía Auctore"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Mansi is named as author and collector of this large addition on Basel. The documents themselves are by many hands, such as a notary at Basel and Bohemian envoys.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1331,
+     "words": "Amplifima additio colle&ía Auctore & Colleifore Jo: Dominico Manfi"
+    },
+    {
+     "line": 6161,
+     "words": "Et me Loenhardo Valken de Offembrug"
+    },
+    {
+     "line": 29642,
+     "words": "3 .POSITIO MAGISTRI JOHANNIS"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Mansi says Labbe had printed part of the material, and that he adds more from Martène, Lünig, Pez and manuscripts at Lucca, Florence and elsewhere.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1363,
+     "words": "pauca Labbeus dedit"
+    },
+    {
+     "line": 1365,
+     "words": "Id vero ex volumine VIII"
+    },
+    {
+     "line": 1368,
+     "words": "Lucenfibus Felini, Florentinis, Laurentianis"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The volume's title page gives its range as 1431 to 1439, and the documents run under year headings that start with 1431.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 147,
+     "words": "Ab anno MCCCCXXXI. ufque ad annum MCCCCXXXIX."
+    },
+    {
+     "line": 5977,
+     "words": "Documenta anni 1431."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The text is a facsimile issued by Welter in Paris, dated 1904, of the Venice printing of 1792.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 150,
+     "words": "VENETIIS MDCCXCII."
+    },
+    {
+     "line": 157,
+     "words": "Editio iterata ad Editionis principis exemplum ab Huberto Welter"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "An early instrument records an abbot appearing at Basel in March 1431, saying the council was due to begin there under the Constance decree Frequens.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5991,
+     "words": "quarta menfis martii"
+    },
+    {
+     "line": 6110,
+     "words": "tienfis, concilium  Bafileenfe incipere"
+    },
+    {
+     "line": 6116,
+     "words": "pit Frequens, continetur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The pieces were written to different readers. Examples are a council letter to the bishop of Noyon and a Bohemian mandate addressed to the council's president and members.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10374,
+     "words": "EPISTOLA CONCILII BASILEENSIS"
+    },
+    {
+     "line": 10375,
+     "words": "Ad epifcopum Noviomenfem"
+    },
+    {
+     "line": 28160,
+     "words": "Everendiffimis in Chrifto patribus ac"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The documents do not speak with one voice. Alongside council texts stand a papal dissolution of the council, an appeal against it and Bohemian arguments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9984,
+     "words": "COPIA APPELLATIONIS"
+    },
+    {
+     "line": 9432,
+     "words": "Quarumdam pretenfarum litterarum apoflolicarum"
+    },
+    {
+     "line": 29642,
+     "words": "3 .POSITIO MAGISTRI JOHANNIS"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Mansi's history says the fathers who remained were forced to move from Basel to Lausanne, and that this ended when Felix V, whom he calls antipope, resigned.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5926,
+     "words": "Supereft. animadvertam, patres qui"
+    },
+    {
+     "line": 5928,
+     "words": "&os tranftuliffe fe Laufannam"
+    },
+    {
+     "line": 5922,
+     "words": "Haec fatis de concilio Baüleeníi"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The documents read here are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5983,
+     "words": "N nomine Domini Amen. Tenore prafentis"
+    },
+    {
+     "line": 27831,
+     "words": "Dmonet hec fancta fynodus omnes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan reads long s as f and mixes the two printed columns, margins and running heads. A document can be interrupted by lines from its neighbour, so check the page before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 66361,
+     "words": "Miffa oratoribus Germanice Nacionis"
+    },
+    {
+     "line": 66416,
+     "words": "Item, ut Dominus nofter in fuis Bullis de"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the council was opened at Basel",
+   "ref": "Documents of 1431, Inchoatio",
+   "lines": [
+    5980,
+    6176
+   ],
+   "anchor": {
+    "line": 6132,
+    "words": "cialiter de modo reducendi Huffitas ad"
+   },
+   "speaker": "A notary, recording Alexander, abbot of Vézelay",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "On 4 March 1431 the abbot declared himself ready for the council under the Constance decree, naming the friendly recovery of the Hussites, church reform and peace among kingdoms.",
+   "limit": "A notarial record of one man's declaration before the Basel chapter. It does not show how many had come or what the council later did."
+  },
+  {
+   "id": "p2",
+   "label": "An appeal against the pope's dissolution",
+   "ref": "Copia appellationis (margin 1431), among the documents of 1432",
+   "lines": [
+    9984,
+    10290
+   ],
+   "anchor": {
+    "line": 10016,
+    "words": "Adhortamur ergo veftras paternitrates"
+   },
+   "speaker": "Some members of the council, in a form of appeal",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "Its authors argue from the Constance and Siena decrees that the council was lawfully gathered and that moving it to Bologna was not justified.",
+   "limit": "One side's legal argument, printed with the gaps and confusions of the scan. The pope's case is in other documents."
+  },
+  {
+   "id": "p3",
+   "label": "Rules of conduct for council members",
+   "ref": "Modus vivendi in concilio",
+   "lines": [
+    27828,
+    27960
+   ],
+   "anchor": {
+    "line": 27935,
+    "words": "9. Caveant fuppofita concilii ad tollendas"
+   },
+   "speaker": "The council, addressing its members",
+   "questions": [],
+   "establishes": "The council asks members to live as examples: confess or celebrate often, fast or give alms weekly, keep sober tables, avoid suspect dealings with women and stay from shows and dances.",
+   "limit": "It states what was demanded, not how members behaved. The passage breaks off within the rules."
+  },
+  {
+   "id": "p4",
+   "label": "The Prague university's four articles",
+   "ref": "Mandate presented 16 January 1433",
+   "lines": [
+    28174,
+    28373
+   ],
+   "anchor": {
+    "line": 28283,
+    "words": "ponimus in ordine primam, ut facramentum"
+   },
+   "speaker": "The University of Prague, sending its envoy to Basel",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The university sets out four truths: communion in bread and wine for all the faithful, free preaching, no secular lordship of church goods by clergy, and the suppression of mortal sins, especially public ones.",
+   "limit": "The Bohemians' own statement of their case. The columns are mixed with the kingdom's mandate nearby."
+  },
+  {
+   "id": "p5",
+   "label": "Rokycana opens the case for both kinds",
+   "ref": "Positio of John of Rokycana, January 1433",
+   "lines": [
+    29642,
+    29800
+   ],
+   "anchor": {
+    "line": 29715,
+    "words": "ta de communione duplicis: fpeciei ad laicos"
+   },
+   "speaker": "John of Rokycana, for the Bohemians",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He professes faith in the whole law of Christ and the church, offers correction if wrong, and sets out to prove that lay communion in both kinds is commanded and necessary.",
+   "limit": "One party's opening argument, not the council's answer. The passage gives the plan of proof, not the whole proof."
+  },
+  {
+   "id": "p6",
+   "label": "Proposed terms of peace between pope and council",
+   "ref": "Capitula advisata pro concordia",
+   "lines": [
+    66320,
+    66443
+   ],
+   "anchor": {
+    "line": 66338,
+    "words": "Item, quod concilium recipiat prefidentem"
+   },
+   "speaker": "Unnamed drafters, partly in the voice of the pope's side",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "The chapters ask the council to stop certain proceedings and receive the pope's president, and have the pope treat his dissolution as not made and ratify the council.",
+   "limit": "A draft of terms, not an agreement. These lines do not name who drew it up or whether it was accepted."
+  },
+  {
+   "id": "p7",
+   "label": "Planning the Greeks' journey to a union council",
+   "ref": "Avisamenta pro facto Graecorum, under 1436",
+   "lines": [
+    108322,
+    108690
+   ],
+   "anchor": {
+    "line": 108326,
+    "words": "Rimo, ea quz funt promiffa Grecis per"
+   },
+   "speaker": "Advice drawn up for the council of Basel",
+   "questions": [],
+   "establishes": "The paper lists what had been promised to the Greeks, the ships, archers and money needed, safe conducts, and the choice of a meeting place.",
+   "limit": "A planning paper with estimates. It does not show what was paid or carried out."
+  }
+ ]
+}

@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "froude-remains-pt2-v2-1839/froude-remains-part-the-second-vol-ii-1839",
+ "file": "froude_remains-pt2-v2_1839.txt",
+ "title": "Froude, Remains, part the second, volume II: the contest between Thomas Becket and Henry II",
+ "row_ids": [
+  "froude_remains-pt2-v2_1839--froude-remains-pt2-v2"
+ ],
+ "work_lines": [
+  49,
+  26447
+ ],
+ "in_brief": "A history of Archbishop Becket's quarrel with King Henry II, built mainly from translated letters and printed in 1839. It argues strongly for Becket and the church's independence. The editors say the large type from page 113 to 534 and bracketed notes are not Froude's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book is not offered as a complete history. Its main object is to set out letters written during the contest, joined by a running commentary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 68,
+     "words": "does not aim at the character"
+    },
+    {
+     "line": 71,
+     "words": "to lay before the reader a series of"
+    },
+    {
+     "line": 75,
+     "words": "A running com"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The work is Froude's, but the editors say his explanation broke off early and they supplied most of the commentary. The large type from pages 113 to 534 and bracketed notes are not his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16,
+     "words": "RICHARD HURRELL FROUDE"
+    },
+    {
+     "line": 79,
+     "words": "Author's explanation unfortunately"
+    },
+    {
+     "line": 81,
+     "words": "The large type from page 113 to page 534"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "This volume was published in 1839, at Derby and London.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1839"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "The editors say the first few letters appeared earlier in the British Magazine, which also supplied most of the second chapter and some earlier notes, with changes needed for book form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "The first few letters have appeared already in"
+    },
+    {
+     "line": 86,
+     "words": "supply the principal part of the second Chapter"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The book is in English. The translated letters are not verbally exact and sometimes omit parts, though the editors say their spirit and substance are unaffected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "has not professed to translate with verbal"
+    },
+    {
+     "line": 99,
+     "words": "omitted in translating"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Its letters are translated chiefly from the printed edition of the Vatican collection. The preface says that edition appeared at Brussels in 1682.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "CHIEFLY CONSISTING OF TRANSLATIONS"
+    },
+    {
+     "line": 359,
+     "words": "was edited at"
+    },
+    {
+     "line": 360,
+     "words": "Brussels by Christianus Lupus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The preface names three main sources for Becket: the Quadrilogus, William Fitz-Stephen's Life, and the collection of letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 210,
+     "words": "sources of information which have been preserved"
+    },
+    {
+     "line": 309,
+     "words": "We next come to Fitz"
+    },
+    {
+     "line": 373,
+     "words": "three principal sources"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Froude judges the witnesses unequally. He trusts Herbert de Boscham and John of Salisbury as honest and well informed, and thinks much of Alan's account apocryphal or hearsay.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 233,
+     "words": "Of these the relation of Alan"
+    },
+    {
+     "line": 240,
+     "words": "much that he tells us is in its nature"
+    },
+    {
+     "line": 247,
+     "words": "deserve to be trusted as honest historians"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The author argues that Becket did not suddenly change on becoming archbishop. He calls the common view, shared by admirers and attackers, altogether mistaken.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 410,
+     "words": "translator of the following letters has been"
+    },
+    {
+     "line": 433,
+     "words": "has found himself forced to admit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The book presents the contest as Becket's defence of the church's ancient independence against the King's reforms, while admitting that his early zeal had faults.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1187,
+     "words": "Archbishop was resolved not to accede"
+    },
+    {
+     "line": 1208,
+     "words": "original independence granted"
+    },
+    {
+     "line": 1229,
+     "words": "not indeed to be pretended"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Froude argues against the picture drawn by some Protestant historians, and says Lord Lyttleton selected his quotations in a way that left out contrary evidence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 999,
+     "words": "Protestant historians seem to have written"
+    },
+    {
+     "line": 22582,
+     "words": "Such are the contemporary sources"
+    },
+    {
+     "line": 22659,
+     "words": "completely aside than he felt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "The editors say the aim is to give readers the means of forming their own judgment on the people and parties in the contest.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "means of forming his own judgment"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "The book speaks to a general reader of history, including one who knows the accounts of Lyttleton and Turner.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "means of forming his own judgment"
+    },
+    {
+     "line": 217,
+     "words": "the reader may have observed the frequent"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is volume II of part the second of Froude's Remains, printed by Mozley of Derby for Rivington. The held text is uncorrected scan text, described as clean with minor slips.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "printed by Henry Mozley and Sons"
+    },
+    {
+     "line": 8,
+     "words": "OCR quality: clean, with minor slips"
+    },
+    {
+     "line": 33,
+     "words": "IN TWO VOLUMES"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The history concerns twelfth-century events but argues as a book of 1839. Its claims about the early church and church courts are the author's own reading.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 805,
+     "words": "primitive ages of Christian"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1839"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages, advertisement and preface, lines 1-393"
+  },
+  {
+   "field": "date",
+   "looked_in": "when Froude wrote the text, as distinct from publication: advertisement and preface, lines 60-393"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "names of the editors who completed the work: header, title page and advertisement, lines 1-100"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Where the knowledge of Becket comes from",
+   "ref": "Preface",
+   "lines": [
+    206,
+    393
+   ],
+   "anchor": {
+    "line": 210,
+    "words": "sources of information which have been preserved"
+   },
+   "speaker": "Froude, in a preface taken from the British Magazine",
+   "questions": [
+    "C16.S4",
+    "C16.S2"
+   ],
+   "establishes": "Names the Quadrilogus, Fitz-Stephen and the letter collection, weighs their witnesses, and argues the letters are genuine because they keep matter unflattering to Rome.",
+   "limit": "One author's assessment of twelfth-century sources in the 1830s. His argument for genuineness is an inference, not a test of the manuscripts."
+  },
+  {
+   "id": "p2",
+   "label": "Becket the Chancellor: not the sudden convert",
+   "ref": "Chapter I",
+   "lines": [
+    410,
+    720
+   ],
+   "anchor": {
+    "line": 433,
+    "words": "has found himself forced to admit"
+   },
+   "speaker": "Froude, quoting letters and biographers",
+   "questions": [],
+   "establishes": "Using John of Salisbury's advice, a bishop's rebuke and an opponent's charges, argues that Becket stayed much the same man after becoming archbishop.",
+   "limit": "A revisionist argument by a sympathetic author. Some anecdotes come from admiring biographers."
+  },
+  {
+   "id": "p3",
+   "label": "Church courts and obedience to rulers",
+   "ref": "Chapter I",
+   "lines": [
+    803,
+    1000
+   ],
+   "anchor": {
+    "line": 823,
+    "words": "An universal rule had been laid down"
+   },
+   "speaker": "Froude",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "Argues from Christ and the apostles that the church judged Christians' disputes yet submitted to civil power, and that after persecution church rulers compromised this to win the great.",
+   "limit": "The author's interpretation of early Christianity, argued to explain a medieval quarrel; its stated proofs are New Testament sayings."
+  },
+  {
+   "id": "p4",
+   "label": "The King's reforms and Becket's refusal",
+   "ref": "Chapter I",
+   "lines": [
+    1130,
+    1260
+   ],
+   "anchor": {
+    "line": 1142,
+    "words": "came forward with a large and well digest"
+   },
+   "speaker": "Froude, with a contemporary churchman's words quoted",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Lists the King's demands on clerical courts, excommunication and the election of church officers, and explains why Becket chose to resist.",
+   "limit": "A partisan summary favouring Becket. The claim that the whole congregation first chose officers is Froude's statement. A Greek line in this passage is garbled in the scan."
+  },
+  {
+   "id": "p5",
+   "label": "Testing Protestant historians against the sources",
+   "ref": "Appendix I",
+   "lines": [
+    22575,
+    22720
+   ],
+   "anchor": {
+    "line": 22582,
+    "words": "Such are the contemporary sources"
+   },
+   "speaker": "Froude, from the British Magazine",
+   "questions": [
+    "C16.S2"
+   ],
+   "establishes": "Shows how quotations chosen from the same biographies can build opposite pictures, and sets out rules for weighing admiring witnesses.",
+   "limit": "A case made against Lord Lyttleton by an author who says he has no case to make; the reader can judge that claim."
+  },
+  {
+   "id": "p6",
+   "label": "The trial at Northampton and the flight",
+   "ref": "Chapter IV",
+   "lines": [
+    3470,
+    3847
+   ],
+   "anchor": {
+    "line": 3482,
+    "words": "chosen as the ostensible ground of a prosecu"
+   },
+   "speaker": "Froude, with a long footnote quoted from Mr. Turner",
+   "questions": [],
+   "establishes": "Narrates the money charges brought against Becket in 1164, the clash in council, and his secret escape abroad.",
+   "limit": "Froude notes that the biographers' style leaves the decisive day obscure. The account takes Becket's side."
+  },
+  {
+   "id": "p7",
+   "label": "What opponents said against Becket",
+   "ref": "Chapter VI, letter of Nicolas of Rouen",
+   "lines": [
+    5364,
+    5575
+   ],
+   "anchor": {
+    "line": 5404,
+    "words": "asserting that you had done all from pride"
+   },
+   "speaker": "Nicolas of Rouen, writing to Becket",
+   "questions": [],
+   "establishes": "Reports John of Oxford's charges to the Empress (pride, bishops fining for gain, poor appointments) and her reaction to the Constitutions of Clarendon.",
+   "limit": "A supporter reporting an opponent's charges; Nicolas calls them fabrications. The large-type setting around it is not Froude's."
+  },
+  {
+   "id": "p8",
+   "label": "The killing in the cathedral",
+   "ref": "Chapter XXII",
+   "lines": [
+    22227,
+    22565
+   ],
+   "anchor": {
+    "line": 22333,
+    "words": "Barons and soldiers had now made their"
+   },
+   "speaker": "Fitz-Stephen's narrative as quoted and translated, with its speakers",
+   "questions": [],
+   "establishes": "Gives the confrontation with the four barons, Becket's refusal to flee, his words and the blows that killed him.",
+   "limit": "An admiring account by one of Becket's circle, quoted at length; speeches are as the narrator reports them. Several quoted extracts follow one lead-in naming Fitz-Stephen."
+  }
+ ]
+}

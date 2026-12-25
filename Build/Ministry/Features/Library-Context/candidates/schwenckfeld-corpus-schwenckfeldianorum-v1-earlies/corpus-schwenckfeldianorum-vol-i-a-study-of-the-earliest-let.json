@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "schwenckfeld-corpus-schwenckfeldianorum-v1-earlies/corpus-schwenckfeldianorum-vol-i-a-study-of-the-earliest-let",
+ "file": "schwenckfeld_corpus-schwenckfeldianorum-v1-earliest-letters-deu-eng_hartranft1907.txt",
+ "title": "Caspar Schwenckfeld's earliest letters, 1521-1524 (Corpus Schwenckfeldianorum, volume I)",
+ "row_ids": [
+  "schwenckfeld_corpus-schwenckfeldianorum-v1-earliest-letters-deu-eng_hartranft1907--earliest-letters-1520-1524"
+ ],
+ "work_lines": [
+  59,
+  45399
+ ],
+ "in_brief": "Schwenckfeld's early letters, 1521 to 1524, with German or Latin texts, English renderings and long editorial commentary. A Silesian layman urges a friend to preach, comforts a doubter, advises nuns and, with a colleague, presses a bishop for reform. Two of the seven documents are not surviving texts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters are Schwenckfeld's; the 1524 exhortation to the Bishop of Breslau was written jointly with Hans Magnus von Langenwaldau.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19505,
+     "words": "By  the  noble  and  honorable  Hans  Magnus"
+    },
+    {
+     "line": 19508,
+     "words": "Unto  the  right  reverend  Father  in  God"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The letters printed with dates run from 14 October 1521 to New Year's Day 1524; the editor places the nuns' letter in early September 1523, with a question mark.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3674,
+     "words": "October  14,  1521"
+    },
+    {
+     "line": 9022,
+     "words": "Early  September  1523?"
+    },
+    {
+     "line": 20540,
+     "words": "Dated  Ossig,  on  New  Year's  Day"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The recipients include Johann Hess, an unnamed friend whose faith was failing, the sisters of the convent at Naumburg am Queis, and Jacob, Bishop of Breslau.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3672,
+     "words": "Letter  to  Johann  Hess"
+    },
+    {
+     "line": 6263,
+     "words": "A  copy  of  a  Christian  letter  of  Consolation"
+    },
+    {
+     "line": 9798,
+     "words": "virtuous  Sisters,   gathered  in  the  Cloister"
+    },
+    {
+     "line": 19509,
+     "words": "Jacob,  Lord  Bishop  of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "To the sisters, Schwenckfeld says he had addressed them in person, could not return as asked, and so wrote to remind them of that exhortation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9902,
+     "words": "Such,  my  dear  sisters,  was  the  substance"
+    },
+    {
+     "line": 9929,
+     "words": "At  my  departure  several  of  your  own"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The volume holds personal and public letters. Each comes with bibliography, original text, English translation or analysis, and editorial essays on language, history and theology.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "each divided A Bibliography, B Text (German), C Translation or Analysis (English)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Schwenckfeld writes as a reforming layman. With Langenwaldau he holds God's Word the sole judge, attacks Rome, and speaks well of the fruits of what some call Lutheran teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5120,
+     "words": "I  for  my  part  shall  seek  the  glory"
+    },
+    {
+     "line": 20132,
+     "words": "Word  of  God  should  remain  our"
+    },
+    {
+     "line": 20240,
+     "words": "the  Lutheran  teaching,  as  some"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The editor treats the letter to Hess as Latin writing, and the letter to the doubting friend as the common German of the period.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4070,
+     "words": "Latinity  is  assuredly  equal"
+    },
+    {
+     "line": 6406,
+     "words": "the  Gemeindentsch  of  the"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Volume I of the Corpus Schwenckfeldianorum, edited by Chester David Hartranft with assistant editors, was published in 1907 for the Schwenckfelder Church and at Leipzig.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Chester David Hartranft (editor)"
+    },
+    {
+     "line": 3,
+     "words": "Leipzig: Breitkopf"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor knew only one copy of the consolation letter: a manuscript at Halle in the handwriting of Daniel Sudermann of Strassburg.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5578,
+     "words": "only  copy  of  this  letter  as  yet  known"
+    },
+    {
+     "line": 5600,
+     "words": "Daniel  Sudermann,  an  ardent"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The editor says the correspondence with Hess was private, never meant for publication, and shows Schwenckfeld trying to draw a hesitant friend into the evangelical cause.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4225,
+     "words": "correspondence  was  not  written"
+    },
+    {
+     "line": 4209,
+     "words": "to  persuade  Hess  to  forsake  his  halting"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editorial matter is committed advocacy: the introduction frames the edition as part of a history of the Schwenckfelder Middle Way meant to overturn confessional portrayals.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2974,
+     "words": "the  incipient  generators  of  the  modern  world"
+    },
+    {
+     "line": 2990,
+     "words": "the  History  of  the  Middle  Way  shall  be"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The German texts are garbled in this scan; quote the English only as the editors' rendering, and check any German wording against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "OCR sampled at five points"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Two of the seven documents are not surviving texts. The first is a lost letter whose content the editor infers; the fifth, the address to the nuns, is known from the sixth's summary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3575,
+     "words": "A  lost  letter  to  Johann  Hess"
+    },
+    {
+     "line": 8902,
+     "words": "length  than  the  abbreviation  he  presents  in  this  missive"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editor judges that the wording of the consolation letter was altered in copying. For the letter to the nuns he knew no manuscript, only one printed edition.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 6410,
+     "words": "That  there  has  been  meddling  with  the  original  seems  plain"
+    },
+    {
+     "line": 9027,
+     "words": "THERE  is  no  Ms.  of  this  work  extant"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "translations of the letters and editorial history notes, lines 3575-20600; only some letters have a stated or conjectured place"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Urging a preacher to speak out without waiting",
+   "ref": "Letter to Johann Hess, 1522 (translation pp. 39-41)",
+   "lines": [
+    5094,
+    5195
+   ],
+   "anchor": {
+    "line": 5120,
+    "words": "I  for  my  part  shall  seek  the  glory"
+   },
+   "speaker": "Schwenckfeld, to Johann Hess (English rendering of Latin)",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Argues that Hess, having God's Word, is already called, and that those whom the Spirit inwardly prompts with a pure motive are called to preach; he himself will serve as a layman.",
+   "limit": "A private appeal by one layman to a priest friend; it is not a church order."
+  },
+  {
+   "id": "p2",
+   "label": "Comforting a friend who is losing faith",
+   "ref": "Letter of consolation, 31 March 1523 (translation pp. 64-66)",
+   "lines": [
+    6263,
+    6383
+   ],
+   "anchor": {
+    "line": 6263,
+    "words": "A  copy  of  a  Christian  letter  of  Consolation"
+   },
+   "speaker": "Schwenckfeld (signed C. S.), after a copyist's heading",
+   "questions": [
+    "C14.S4",
+    "C4.S4",
+    "C4.S1"
+   ],
+   "establishes": "Points a doubter, shaken by quarrels over the faith, to Christ alone, frequent New Testament reading, daily prayer and works of love.",
+   "limit": "One pastoral letter to one friend; the heading about his state is the copy's, and we hear nothing from the friend."
+  },
+  {
+   "id": "p3",
+   "label": "What true Christian life is, and whether to leave the cloister",
+   "ref": "Letter to the Naumburg sisters, 1523 (translation pp. 124-126)",
+   "lines": [
+    9798,
+    9912
+   ],
+   "anchor": {
+    "line": 9902,
+    "words": "Such,  my  dear  sisters,  was  the  substance"
+   },
+   "speaker": "Schwenckfeld, summarising his earlier address to the sisters",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "True life rests on trust in God, not place, dress, food or own works; vows that cannot be kept without sin do not bind.",
+   "limit": "A man's counsel to nuns; he neither urges them out nor insists they stay, and their voices are not heard."
+  },
+  {
+   "id": "p4",
+   "label": "Advice to nuns: Scripture, understandable worship, German psalms",
+   "ref": "Letter to the Naumburg sisters, 1523 (translation pp. 127-129)",
+   "lines": [
+    9940,
+    10056
+   ],
+   "anchor": {
+    "line": 9940,
+    "words": "Now  then  see  to  it,  my  dear  sisters"
+   },
+   "speaker": "Schwenckfeld, to the sisters",
+   "questions": [
+    "C5.S6",
+    "C7.S4"
+   ],
+   "establishes": "Urges a learned teacher reading Paul and the Prophets daily, Scripture in understandable language, German psalms and shorter, intelligible sung services.",
+   "limit": "Advice from outside the house, with sharp polemic against Rome; it does not show what the convent did."
+  },
+  {
+   "id": "p5",
+   "label": "What a bishop's office requires",
+   "ref": "Exhortation to the Bishop of Breslau, 1524 (translation pp. 284-286)",
+   "lines": [
+    19505,
+    19645
+   ],
+   "anchor": {
+    "line": 19505,
+    "words": "By  the  noble  and  honorable  Hans  Magnus"
+   },
+   "speaker": "Langenwaldau and Schwenckfeld jointly",
+   "questions": [
+    "C6.S8",
+    "C6.S1"
+   ],
+   "establishes": "Calls on the bishop to have the pure Word preached without human additions and cites the prophets against negligent shepherds.",
+   "limit": "Two noblemen's exhortation to their own bishop; respectful in form, but a partisan plea for evangelical reform."
+  },
+  {
+   "id": "p6",
+   "label": "Councils, the two forms of the sacrament, rejected gospels",
+   "ref": "Exhortation to the Bishop of Breslau (translation pp. 294-297)",
+   "lines": [
+    20070,
+    20153
+   ],
+   "anchor": {
+    "line": 20090,
+    "words": "Let  us  take  an  example"
+   },
+   "speaker": "Langenwaldau and Schwenckfeld, answering opponents' arguments",
+   "questions": [
+    "C6.S3",
+    "C5.S1d",
+    "C5.S1c",
+    "C7.S2"
+   ],
+   "establishes": "Councils and fathers may err; God's Word is sole judge, so the cup cannot be denied; books were rejected because they contradicted Scripture.",
+   "limit": "Opponents' arguments are stated to be refuted; the account of why gospels were rejected is the authors' own claim."
+  },
+  {
+   "id": "p7",
+   "label": "Proposed reforms: clergy, Bible reading, images, marriage",
+   "ref": "Exhortation to the Bishop of Breslau (translation pp. 299-301)",
+   "lines": [
+    20288,
+    20405
+   ],
+   "anchor": {
+    "line": 20304,
+    "words": "In  the  next  place,  let  your  Grace  appoint"
+   },
+   "speaker": "Langenwaldau and Schwenckfeld",
+   "questions": [
+    "C6.S6",
+    "C5.S6",
+    "C2.S8"
+   ],
+   "establishes": "Asks for educated preachers, public Bible reading, removal of superstitious images, optional clergy marriage, church discipline and sacraments in the people's language.",
+   "limit": "A petition listing what the authors want; it shows aims and complaints, not reforms carried out."
+  },
+  {
+   "id": "p8",
+   "label": "Answering 'the new teaching has made nobody better'",
+   "ref": "Exhortation to the Bishop of Breslau (translation pp. 297-299)",
+   "lines": [
+    20174,
+    20258
+   ],
+   "anchor": {
+    "line": 20174,
+    "words": "There  is  a  final  argument  current"
+   },
+   "speaker": "Langenwaldau and Schwenckfeld, answering a common objection",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Admits that some who boast of the gospel live badly, calls for discipline, and says this is no reason to silence God's Word.",
+   "limit": "The authors' own defence; the good results they report among their peasants are their claim."
+  }
+ ]
+}

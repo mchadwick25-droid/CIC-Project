@@ -1,0 +1,389 @@
+{
+ "schema_version": 1,
+ "work_key": "kempis-sermons-to-the-novices-regular-scully1907/kempis-sermons-to-the-novices-regular-scully-s-translation",
+ "file": "kempis_sermons-to-the-novices-regular_scully1907.txt",
+ "title": "Sermons to the Novices Regular, by Thomas a Kempis (Scully's English)",
+ "row_ids": [
+  "kempis_sermons-to-the-novices-regular_scully1907--kempis-sermons-to-the-novices-regular-scully-s-translation"
+ ],
+ "work_lines": [
+  242,
+  14167
+ ],
+ "in_brief": "Thirty sermons ascribed to Thomas a Kempis, first given to novices of a religious order and later gathered for other brethren. They teach obedience, night watches, perseverance, fear of judgement and devotion to Mary, and several end with short example stories. Scully's 1907 English follows Pohl's Latin.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Scully holds these to be Thomas a Kempis's sermons, saying he handled the autograph volume containing them, bound with the Life of Lydwine, in the University Library, Louvain.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 947,
+     "words": "autograph volume of a Kempis, containing these"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Kettlewell, as Scully quotes him, questioned whether Kempis wrote the third series or would have let it be published. Scully rejects this, blaming prejudice and pointing to the autograph.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 909,
+     "words": "there is some question, however, as to whether"
+    },
+    {
+     "line": 945,
+     "words": "could never have penned these words"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Scully reasons that Thomas became sub-prior, the officer who usually trained novices, in 1425, and notes he was chosen again in 1448. This frames his work with novices; Scully offers it as a presumption.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 259,
+     "words": "it is reasonable to presume that our author was"
+    },
+    {
+     "line": 287,
+     "words": "Venerable Thomas chosen Sub-Prior"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Scully sets the sermons in Thomas's charge of the young religious at Mount St Agnes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 245,
+     "words": "had charge of the young Religious at Mount St. Agnes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The prologue says the sermons were given to \"our Novices\" at different times, then gathered and sent to Innocent, Simplician and other brothers to read.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1011,
+     "words": "The Sermons, which although given to our Novices"
+    },
+    {
+     "line": 1003,
+     "words": "Innocent, Simplician and the other"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The author says he offers the collection to the pious and devout, wishing to please simple minds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1016,
+     "words": "wishing to please simple minds"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The book holds thirty sermons in three parts. The prologue says several end with short examples, after the custom of Gregory, to press the point home.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1207,
+     "words": "This Book contains thirty sermons"
+    },
+    {
+     "line": 1037,
+     "words": "taught by the custom of blessed Gregory"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The sermons speak from inside a vowed community: they praise common life under one rule and one superior, and urge obedience as worth a great reward.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1329,
+     "words": "bound together by the profession of one rule"
+    },
+    {
+     "line": 3237,
+     "words": "most pleasing to God: and worthy of a very great reward"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Scully says his pages exactly render Michael Joseph Pohl's Latin text, which he calls a very painstaking edition of the autograph original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 134,
+     "words": "TRANSLATION FROM THE TEXT OF THE"
+    },
+    {
+     "line": 952,
+     "words": "are an exact rendering, is a very painstaking"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Dom Vincent Scully's English was published in London in 1907 with his introduction, signed at St Ives, Cornwall.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 134,
+     "words": "AUTHORISED TRANSLATION FROM THE TEXT OF THE"
+    },
+    {
+     "line": 957,
+     "words": "St. Ives, Cornwall."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Scully reads the sermons beside the Windesheim statutes on training novices and finds their counsels closely match.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 645,
+     "words": "It would be difficult to find a more exact"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is uncorrected machine reading, with page heads, margin references and scanning errors inside sentences. Check any quotation against the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "the OCR text follows unchanged apart from this header"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Scully reports that the autograph volume containing these sermons is preserved in the University Library, Louvain, and that Pohl's text edits it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 949,
+     "words": "now preserved in the University Library, Louvain"
+    },
+    {
+     "line": 953,
+     "words": "edition of this precious original"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "Sermon XXI ends with a story of an old layman, Egbert, whose death it dates to 1420, so that sermon in its written form is later than that.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9749,
+     "words": "and evangelist. Anno Domini, 1420"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "authorship",
+   "statement": "The prologue's writer does not give his name; he calls himself \"a Brother Pilgrim dwelling in the vale of tears\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1006,
+     "words": "a Brother Pilgrim dwelling in the"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "The list of sermons covers concord, night watches, obedience, perseverance, temptation and strict judgement; the third part has several sermons on Mary and two on Agnes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1065,
+     "words": "Of the night watches against the as"
+    },
+    {
+     "line": 1110,
+     "words": "Of constancy and perseverance in"
+    },
+    {
+     "line": 1118,
+     "words": "Of the strict judgement of God"
+    },
+    {
+     "line": 1140,
+     "words": "Of the veneration and commemor"
+    },
+    {
+     "line": 1158,
+     "words": "Of the three lovely garments of"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Brothers in concord and the singing of the Office",
+   "ref": "Sermon I",
+   "lines": [
+    1236,
+    1511
+   ],
+   "anchor": {
+    "line": 1276,
+    "words": "there is no greater happiness in a mon"
+   },
+   "speaker": "The preacher, to the brethren",
+   "questions": [
+    "C7.S3",
+    "C7.S4"
+   ],
+   "establishes": "Unity under rule and superiors, shared psalm-singing, vigils and work are presented as the community's joy and its defence against the devil.",
+   "limit": "An ideal preached to a religious house; its complaints about sloth show the preacher did not think all lived up to it."
+  },
+  {
+   "id": "p2",
+   "label": "Staying awake at the night office, with examples",
+   "ref": "Sermon VI",
+   "lines": [
+    2847,
+    3172
+   ],
+   "anchor": {
+    "line": 2878,
+    "words": "when the sacristan"
+   },
+   "speaker": "The preacher, with the translator's footnotes",
+   "questions": [
+    "C7.S3",
+    "C13.S1"
+   ],
+   "establishes": "Brothers rise at midnight to sing; drowsiness is called the devil's opportunity and countered with the thought of hell and purgatory, and even self-inflicted pain.",
+   "limit": "A preacher's warnings and edifying stories for novices; not advice to lay Christians, and the example of self-harm is one brother's."
+  },
+  {
+   "id": "p3",
+   "label": "Guarding speech, working, and obeying the superior",
+   "ref": "Sermon VII",
+   "lines": [
+    3173,
+    3364
+   ],
+   "anchor": {
+    "line": 3227,
+    "words": "is any singular practice"
+   },
+   "speaker": "The preacher, to the brethren",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Work done in simple obedience for God's sake is held most pleasing to God and merits reward; obedience comes before private devotions.",
+   "limit": "Teaching on merit and obedience for vowed religious; obedience is limited here to things lawful and righteous."
+  },
+  {
+   "id": "p4",
+   "label": "Persevere where you are: against changing house or Order",
+   "ref": "Sermon XIV",
+   "lines": [
+    5121,
+    5680
+   ],
+   "anchor": {
+    "line": 5330,
+    "words": "easy changing of"
+   },
+   "speaker": "The preacher, ending with a story about a restless brother",
+   "questions": [],
+   "establishes": "Novices are urged to stay in their chosen house through temptation; a brother who moved to another Order soon repented and was received back.",
+   "limit": "Concerns moving between religious houses, not leaving the faith. The story is told as a warning."
+  },
+  {
+   "id": "p5",
+   "label": "The strict judgement, where all creatures accuse",
+   "ref": "Sermon XVI",
+   "lines": [
+    6083,
+    6659
+   ],
+   "anchor": {
+    "line": 6105,
+    "words": "We know not, brethren, how God"
+   },
+   "speaker": "The preacher, voicing angels, saints and creatures as accusers",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Judgement is pictured as a court where every creature accuses the sinner, with no appeal, so hearers should repent before death.",
+   "limit": "Rhetorical preaching to religious; the speeches of accusers are imagined. It ends with prayer for mercy."
+  },
+  {
+   "id": "p6",
+   "label": "Mary at the cross and her help at death",
+   "ref": "Sermon XXI",
+   "lines": [
+    9273,
+    9750
+   ],
+   "anchor": {
+    "line": 9377,
+    "words": "will willingly speak for her"
+   },
+   "speaker": "The preacher; Mary's words to her Son are imagined",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "Devotion to Mary's sorrow is urged, with the hope that she will plead with her Son for her faithful servant at death.",
+   "limit": "Monastic Marian devotion with example stories; Mary's speech is the preacher's composition."
+  }
+ ]
+}

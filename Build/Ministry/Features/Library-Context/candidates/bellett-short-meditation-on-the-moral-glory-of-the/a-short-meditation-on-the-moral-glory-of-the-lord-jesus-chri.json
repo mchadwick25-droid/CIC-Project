@@ -307,8 +307,8 @@
     585
    ],
    "anchor": {
-    "line": 473,
-    "words": "come to call the righteous, but sinners to repentance.\""
+    "line": 465,
+    "words": "house of the publican as a Saviour"
    },
    "speaker": "J. G. B.",
    "questions": [
@@ -330,9 +330,7 @@
     "words": "All this renunciation, however, must be made in"
    },
    "speaker": "J. G. B.",
-   "questions": [
-    "C12.S6"
-   ],
+   "questions": [],
    "establishes": "He says giving up station and worldly openings for a rejected Lord is worship, but done to earn righteousness it is worse than waste.",
    "limit": "One writer's counsel to believers; it shows no particular community's practice."
   },
@@ -389,6 +387,25 @@
    "questions": [],
    "establishes": "He says heart attachment to Jesus matters more than knowledge about him, and quotes another that the faith rests on a living person, not rules.",
    "limit": "Much of it is quotation from a writer he does not name."
+  },
+  {
+   "id": "p8",
+   "label": "Asleep in the boat, and stilling the storm",
+   "ref": "On faith at home with Jesus",
+   "lines": [
+    3082,
+    3120
+   ],
+   "anchor": {
+    "line": 3119,
+    "words": "Jesus slept in the boat: he was man."
+   },
+   "speaker": "J. G. B.",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "He says two natures, human and divine, are joined unconfused in Jesus: asleep in the boat he was man, and calming the wind and waves he was God.",
+   "limit": "A believer's short statement of doctrine, illustrated from one Gospel scene; it is not argued against doubters."
   }
  ]
 }

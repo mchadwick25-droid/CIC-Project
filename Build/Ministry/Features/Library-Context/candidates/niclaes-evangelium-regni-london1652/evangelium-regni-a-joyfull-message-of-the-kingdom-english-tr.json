@@ -10,7 +10,7 @@
   25,
   12348
  ],
- "in_brief": "A book set out by \"H.N.\" in an English translation, reprinted in 1652. H.N. says God raised him up to publish the last message of the Kingdom, retells the Bible's history as figures now fulfilled, and calls readers into the service of love.",
+ "in_brief": "A book set out by \"H.N.\" in an English translation, reprinted in 1652. H.N. says God raised him up in the last time to publish the message of the Kingdom. He reads Bible events and services as figures pointing to the service of love, and calls readers into it.",
  "claims": [
   {
    "id": "c1",
@@ -212,6 +212,43 @@
      "words": "the Baptism of John 1s notin such"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "John Knewstub's hostile confutation, printed in 1579, quotes chapter 35 of this book in English, in words very close to the 1652 text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9247,
+     "words": "Euangelie Chapter. 35. 8.",
+     "file": "knewstub-john_confutation-of-monstrous-heresies-familie-of-loue_dawson1579.txt"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1579",
+     "file": "knewstub-john_confutation-of-monstrous-heresies-familie-of-loue_dawson1579.txt"
+    },
+    {
+     "line": 10181,
+     "words": "In this present day, is this"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Rogers in 1579 says the Evangelium Regni itself was in Latin.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 894,
+     "words": "his Euangelium Regt is in",
+     "file": "rogers-john_displaying-of-an-horrible-secte_bishop1579.txt"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -242,7 +279,7 @@
     "C11.S8"
    ],
    "establishes": "H.N. says God raised him up to publish glad tidings, and addresses people of every nation and religion, calling all who love truth into the service of love.",
-   "limit": "H.N.'s own claim and address. The openness to many religions stands within a summons to join his service of love."
+   "limit": "H.N.'s own claim and address. The openness to many religions stands within a summons to his service of love, with a warning of damnation for those who refuse."
   },
   {
    "id": "p2",
@@ -250,7 +287,7 @@
    "ref": "Chapter XIX",
    "lines": [
     5515,
-    5651
+    5649
    ],
    "anchor": {
     "line": 5576,
@@ -258,11 +295,10 @@
    },
    "speaker": "H.N.",
    "questions": [
-    "C4.S5",
-    "C7.S1"
+    "C4.S5"
    ],
    "establishes": "Water alone does not make a Christian; the washing of John is read as repentance flowing inwardly, and no one is said to have understood John's or Christ's baptism before this day of love.",
-   "limit": "H.N.'s reading of the gospel story. It does not say here what his followers did about water baptism."
+   "limit": "H.N.'s reading of the gospel story. How his followers handled water baptism is a separate question that these lines do not settle."
   },
   {
    "id": "p3",
@@ -280,12 +316,12 @@
    "questions": [
     "C5.S2"
    ],
-   "establishes": "Those most learned in scripture rejected Jesus; holy understanding comes by obedience to the requiring of the word, not by scripture learning; Scripture and the ceremonies of the service of love point towards that obedience.",
+   "establishes": "Chiefly those learned in scripture took offence at Jesus. Holy understanding comes to those who obey the word, not by scripture learning; the service of love, with Scripture and ceremonies, points to that obedience.",
    "limit": "A polemic against learned interpreters, built on the gospel story and aimed at H.N.'s own day."
   },
   {
    "id": "p4",
-   "label": "Ceremonies, purgatory and sacraments after the apostles",
+   "label": "Ceremonies and purgatory after the apostles",
    "ref": "Chapter XXX",
    "lines": [
     8306,
@@ -297,18 +333,19 @@
    },
    "speaker": "H.N.",
    "questions": [
-    "C3.S5"
+    "C3.S5",
+    "C7.S8"
    ],
-   "establishes": "After the apostles, ceremonies taught outward good order; purgatory is explained as believers' purging through affliction; set above what they signify, the ceremonies lack force.",
+   "establishes": "After the apostles died, he says, well-meaning people drew up ceremonies from Scripture to teach outward good order. He explains purgatory as believers' purging through affliction. Set above what they signify, ceremonies lack force.",
    "limit": "H.N.'s own scheme of church history, not a report of what churches taught about purgatory."
   },
   {
    "id": "p5",
-   "label": "Quarrels, false hearts and persecution",
-   "ref": "Chapter XXXIII",
+   "label": "Killing for conscience, and false hearts among the divided",
+   "ref": "Chapters XXXII (end) and XXXIII",
    "lines": [
-    9521,
-    9680
+    9500,
+    9772
    ],
    "anchor": {
     "line": 9572,
@@ -318,7 +355,7 @@
    "questions": [
     "C9.S5"
    ],
-   "establishes": "H.N. blames false hearts and rival religions accusing one another for moving magistrates to persecute and put many to death, and warns readers off contention.",
+   "establishes": "H.N. laments the killing of people for conscience who do no one harm. He blames false hearts and rival parties accusing one another for moving magistrates to persecute, and warns readers off contention.",
    "limit": "A broad judgement on divided Christians, without named cases."
   },
   {
@@ -358,6 +395,25 @@
    ],
    "establishes": "Readers are asked to write or come to the chief of the family of love or its ministers and say whether they agree; elders offer instruction.",
    "limit": "An invitation in print. It does not describe what happened to those who answered."
+  },
+  {
+   "id": "p8",
+   "label": "The resurrection of the dead said to be happening now",
+   "ref": "Chapter XXXV",
+   "lines": [
+    10063,
+    10354
+   ],
+   "anchor": {
+    "line": 10181,
+    "words": "In this present day, is this"
+   },
+   "speaker": "H.N., with scripture quoted",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "H.N. says the raising of the Lord's dead comes to pass in this present day, through Christ's coming in majesty; the risen will live with Christ and reign upon the earth.",
+   "limit": "H.N.'s own claim, resting on scripture as he reads it. Knewstub, an opponent, took it to mean the resurrection was wholly spiritual."
   }
  ]
 }

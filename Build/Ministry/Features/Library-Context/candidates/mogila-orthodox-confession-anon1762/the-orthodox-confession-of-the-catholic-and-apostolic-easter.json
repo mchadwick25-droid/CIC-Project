@@ -34,7 +34,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Who drafted it is disputed. The 1898 editor says Mogila prepared, or rather revised, a catechism said to be by the abbot Isaias Koslovsky; the 1672 Synod of Jerusalem says Mogila compiled it.",
+   "statement": "Held sources differ on who drafted it. The 1898 editor says Mogila prepared, or rather revised, a catechism said to be by the abbot Isaias Koslovsky; the 1672 Synod of Jerusalem says Mogila compiled it.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -341,7 +341,8 @@
    "speaker": "The Confession, answering its own questions",
    "questions": [
     "C4.S1",
-    "C6.S4"
+    "C6.S4",
+    "C5.S1d"
    ],
    "establishes": "Eternal life requires right faith and good works, not faith only. The articles of faith rest partly on Scripture, partly on church tradition, councils and fathers.",
    "limit": "A seventeenth-century Orthodox statement as approved by its hierarchy, read in a 1762 English. It does not show what ordinary believers thought."
@@ -351,7 +352,7 @@
    "label": "Original sin and free will",
    "ref": "Part I, on the first article",
    "lines": [
-    1936,
+    1950,
     2139
    ],
    "anchor": {
@@ -383,7 +384,7 @@
     "C3.S5",
     "C3.S2"
    ],
-   "establishes": "Torments after the last judgment are without end. Yet many sinners are freed from Hades by the Church's prayers, the Liturgy and alms, not by their own works after death. Purgatorial punishment is rejected.",
+   "establishes": "Those who die under God's wrath face endless torment after the last judgment. Yet the Church's prayers, Liturgy and alms free many sinners from Hades; their own works after death cannot. Purgatorial punishment is rejected.",
    "limit": "Orthodox teaching of this period, argued against purgatory. The scan has a damaged stretch before page 66; check the page images."
   },
   {
@@ -480,7 +481,8 @@
    "questions": [
     "C13.S5",
     "C13.S6",
-    "C7.S7"
+    "C7.S7",
+    "C7.S4"
    ],
    "establishes": "Saints are asked to intercede, not called on as gods. Charms and amulets are condemned. Images receive honour passed to the saint, unlike worship due to God.",
    "limit": "Defends Orthodox practice against the charge of idolatry. The distinction it draws is the church's teaching, not a report of popular behaviour."

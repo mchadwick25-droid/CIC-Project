@@ -10,7 +10,7 @@
   26261,
   26811
  ],
- "in_brief": "Pope Pius XI's Latin encyclical of 18 November 1926 to the world's bishops. It describes Mexico's anticlerical constitution and the law of 1926, tells how the bishops stopped public worship, and praises clergy and lay people who held firm. It is his side of the conflict.",
+ "in_brief": "Pope Pius XI's Latin encyclical of 18 November 1926, addressed to bishops in communion with Rome. It attacks Mexico's constitution and the law of 1926, tells how the Mexican bishops stopped public worship, and praises clergy and lay people who held firm. It is his side of the conflict.",
  "claims": [
   {
    "id": "c1",
@@ -118,6 +118,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 26315,
+     "words": "nefaria iussa acrius duriusque urgere"
+    },
+    {
      "line": 26476,
      "words": "alii per ephemerides et diaria catholicae veritati"
     },
@@ -151,7 +155,7 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "The held text is the first printing in Acta Apostolicae Sedis, volume 18, number 12, dated 1 December 1926.",
+   "statement": "The held text is the printing in the Holy See's official journal, Acta Apostolicae Sedis, volume 18, number 12, dated 1 December 1926.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -181,6 +185,86 @@
      "words": "anno Mpccccxvrii"
     }
    ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The pope attacks two laws: the Political Constitution, which he says left the Church no legal rights, and a law the president promulgated on 2 July 1926, which he calls worse.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26367,
+     "words": "latam, Foederatarum"
+    },
+    {
+     "line": 26369,
+     "words": "Ecclesia sancito, nulla huic iura"
+    },
+    {
+     "line": 26445,
+     "words": "enim a reipublicae Praeside postridie calendas Iulias"
+    },
+    {
+     "line": 26460,
+     "words": "deteriorem facit ac multo intolerabiliorem"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "He reports that the Mexican bishops ordered all public worship needing a priest to stop in their churches from the last day of July, when the new law would take effect.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26565,
+     "words": "divinum igitur cultum, qui sine ulla"
+    },
+    {
+     "line": 26567,
+     "words": "ab die mensis Iulii postremo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He praises the bishops' firmness, the priests, and lay societies such as the Knights of Columbus and the league for religious liberty.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26622,
+     "words": "Praeclaram, ceteroqui, Antistitum constantiam sacerdotes"
+    },
+    {
+     "line": 26670,
+     "words": "Praeconium vero omnino singulare sodalitatibus catholicis"
+    },
+    {
+     "line": 26693,
+     "words": "dicimus Foedus religiosae libertati"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "His view of Mexico's past is one-sided: he credits the Church with everything good and cultured there, and calls the native people of the mission age still wild.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26779,
+     "words": "quid in patria ipsa sua est civilis cultus"
+    },
+    {
+     "line": 26785,
+     "words": "nimia auri cupiditate abrepti, illinc feri adhuc indigenae"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -207,7 +291,7 @@
    "label": "The 1926 law and what it made punishable",
    "ref": "after the protests",
    "lines": [
-    26437,
+    26436,
     26486
    ],
    "anchor": {
@@ -238,7 +322,7 @@
     "C9.S1"
    ],
    "establishes": "The pope reports foreign clergy expelled, colleges and seminaries shut, priest numbers limited, officials and teachers made to join a parade backing the president, and defenders of the Church arrested or beaten.",
-   "limit": "Reports as they had reached Rome, told as indictment; the passage itself offers no separate proof."
+   "limit": "The pope's own indictment of the government, not a neutral report. Some measures he describes held only in particular states."
   },
   {
    "id": "p4",
@@ -256,7 +340,7 @@
    "questions": [
     "C9.S6"
    ],
-   "establishes": "The bishops chose to stop public worship needing a priest from the last day of July, sought talks without success, and petitioned Congress, which rejected the petition with one dissenting vote.",
+   "establishes": "The bishops chose to stop public worship needing a priest from the last day of July. Talks arranged by private mediators failed, and Congress rejected the bishops' petition with one dissenting vote.",
    "limit": "The pope's narrative of the bishops' acts; their letters appear only as he reports and quotes them."
   },
   {
@@ -276,7 +360,7 @@
     "C9.S2",
     "C9.S1"
    ],
-   "establishes": "The pope praises priests ministering in poverty and private, and lay societies, and says some young men died holding rosaries and calling on Christ the King.",
+   "establishes": "The pope praises priests who serve in poverty and in private, and lay societies whose members seek danger rather than flee it. Some young men, he says, died holding rosaries, calling on Christ the King.",
    "limit": "Praise meant to honour and encourage; names and numbers of the dead are not given in these lines."
   },
   {
@@ -292,11 +376,28 @@
     "words": "Christus, qui omnia unus potest"
    },
    "speaker": "Pius XI, quoting Hilary of Poitiers",
-   "questions": [
-    "C14.S1"
-   ],
-   "establishes": "The pope says none can foresee when God will end these troubles, is sure the Church will outlast them, and says Christ makes persecution serve her good.",
+   "questions": [],
+   "establishes": "The pope says no one can foresee when God will end these troubles, is sure the Mexican Church will one day have rest from them, and says Christ makes persecution serve the Church's good.",
    "limit": "One pope's consolation for a persecuted church, not a general treatment of suffering."
+  },
+  {
+   "id": "p7",
+   "label": "Prayer to Our Lady of Guadalupe for Mexico",
+   "ref": "closing prayer",
+   "lines": [
+    26792,
+    26799
+   ],
+   "anchor": {
+    "line": 26792,
+    "words": "Restat, Venerabiles Fratres, ut Dominam Nostram Mariam"
+   },
+   "speaker": "Pius XI",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "The pope asks that Mary of Guadalupe, whom he calls heavenly patron of the Mexican nation, be begged to win back peace for her people, or else to strengthen them to defend their religious freedom.",
+   "limit": "A short closing prayer request by one pope; it does not explain or defend the practice."
   }
  ]
 }

@@ -10,15 +10,19 @@
   196,
   30828
  ],
- "in_brief": "The second half of William of Tyre's Latin history, books XVI to XXIII, with an Old French version. He says much of it rests on his own sight or participants. He was royal chancellor and archbishop. The text breaks off early in book XXIII.",
+ "in_brief": "The second half of William of Tyre's Latin history, books XVI to XXIII, with an Old French version. He says it rests partly on his own sight, partly on people who were there. He was royal chancellor and archbishop. The text breaks off early in book XXIII.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "William says that in the church of Tyre, vacant seven months, clergy and people agreed on him, the king assented, and he was consecrated.",
+   "statement": "The writer names himself as William, archbishop of Tyre. He says clergy and people agreed on him after the see stood vacant seven months, the king assented, and he was consecrated.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 24903,
+     "words": "ego Willermus 7 Tyrensis archiepiscopus"
+    },
     {
      "line": 22890,
      "words": "septem vacasset mensibus continuis"
@@ -32,10 +36,18 @@
   {
    "id": "c2",
    "field": "relationship",
-   "statement": "William says that on the advice of the princes the king made him chancellor, with charge of the royal letters.",
+   "statement": "William says King Amalric gave him his son Baldwin, about nine, to teach. Later, when Baldwin was king, he made William chancellor on his princes' advice.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 21781,
+     "words": "nobis erudiendum tradidit et liberalibus"
+    },
+    {
+     "line": 21957,
+     "words": "Hujus domini Balduini anno primo"
+    },
     {
      "line": 22317,
      "words": "regni cancellarius , ex hac luce"
@@ -48,14 +60,15 @@
   },
   {
    "id": "c3",
-   "field": "relationship",
-   "statement": "William says King Amalric gave him the boy Baldwin, then about nine, to teach, while William was archdeacon of Tyre.",
-   "basis": "text",
+   "field": "caution",
+   "statement": "The 1844 editors, in the first volume, say William sometimes repeats himself needlessly, touches some things too lightly, and does not keep faithfully to the order of dates.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 21781,
-     "words": "nobis erudiendum tradidit et liberalibus"
+     "line": 1031,
+     "words": "temporumque  rationi  non  fideliter",
+     "file": "william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v1-lat-fra_rhc1844.txt"
     }
    ]
   },
@@ -83,7 +96,7 @@
   {
    "id": "c5",
    "field": "dependency",
-   "statement": "William says the earlier books came only from others' reports; from book XVI on he writes partly from his own sight, partly from participants.",
+   "statement": "William says the earlier books came only from others' reports; from book XVI on he writes partly from his own sight, partly from the reports of people who were present.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -100,7 +113,7 @@
   {
    "id": "c6",
    "field": "occasion",
-   "statement": "In book XXIII he says he had meant to stop, sick at the kingdom's misfortunes, but friends urged him on, citing Livy and Josephus.",
+   "statement": "In book XXIII he says he had meant to stop, sick at the kingdom's misfortunes, but people who wanted the whole story told urged him on, citing Livy and Josephus.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -161,8 +174,8 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Book XXIII breaks off after its first chapter, where the volume prints \"here the book fails\".",
-   "basis": "text",
+   "statement": "Book XXIII breaks off after its first chapter. Book XIX chapter 12 has only its heading; the editors note its text missing in manuscripts A, B and C and Bongars's edition.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -172,16 +185,7 @@
     {
      "line": 30828,
      "words": "HIC DEFICIT LIBER"
-    }
-   ]
-  },
-  {
-   "id": "c11",
-   "field": "transmission",
-   "statement": "Book XIX chapter 12, on the author's return home, has only its heading here; the editors note the text is missing in manuscripts A, B, C and E.",
-   "basis": "editor",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 14391,
      "words": "Describitur compositoris hujus historiae in patriam reditus"
@@ -189,6 +193,25 @@
     {
      "line": 14393,
      "words": "Desideratar hajus capitaU contextes in A. B. C. E."
+    },
+    {
+     "line": 1120,
+     "words": "Bongarsii  editionem  signavimus",
+     "file": "william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v1-lat-fra_rhc1844.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The prologue in the first volume greets the venerable brothers in Christ whom the work may reach.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3896,
+     "words": "VENERABILIBUS   IN    CHRISTO    FRÀTRIBUS,    AD  QUOS",
+     "file": "william-tyre_historia-rerum-in-partibus-transmarinis-gestarum-v1-lat-fra_rhc1844.txt"
     }
    ]
   },
@@ -275,10 +298,6 @@
  ],
  "gaps": [
   {
-   "field": "audience",
-   "looked_in": "book XVI opening lines 297-330, book XXIII preface lines 30683-30753"
-  },
-  {
    "field": "place",
    "looked_in": "book XXI lines 22300-22960, book XXIII preface lines 30683-30753"
   }
@@ -330,7 +349,7 @@
    "ref": "Book XXI, ch. 1",
    "lines": [
     21760,
-    21897
+    21873
    ],
    "anchor": {
     "line": 21781,
@@ -340,7 +359,7 @@
    "questions": [
     "C12.S4"
    ],
-   "establishes": "While teaching Baldwin, William learns the boy feels nothing when playmates scratch his arm; treatments fail, and the illness later shows itself as leprosy.",
+   "establishes": "While teaching Baldwin, William learns the boy feels nothing when playmates scratch his arm. Treatments fail, and the illness later shows itself as what he calls elephantine disease; the French heading calls him a leper.",
    "limit": "Eyewitness account of one royal child. It does not show how lepers in general were treated."
   },
   {
@@ -360,7 +379,7 @@
     "C6.S1"
    ],
    "establishes": "The see having stood empty seven months, William is called by the agreed wish of clergy and people, with the king's customary assent, and consecrated by the patriarch.",
-   "limit": "One election, told briefly by the man chosen. It does not describe any vote or rival candidate."
+   "limit": "One election, told briefly by the man chosen. It is too short to show how the agreement was reached."
   },
   {
    "id": "p5",
@@ -378,7 +397,7 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "William says Maronites of Lebanon, reportedly over forty thousand, after nearly five hundred years apart, gave up what he calls heresy and accepted the Roman church's teaching with their patriarch.",
+   "establishes": "William says Maronites of Lebanon, reportedly over forty thousand, after nearly five hundred years apart, gave up what he calls the error of one will in Christ and accepted Rome's teaching with their patriarch.",
    "limit": "A Latin bishop's view of another community, using his words for their belief. It gives no Maronite account."
   },
   {
@@ -387,7 +406,7 @@
    "ref": "Book XXII, ch. 10-13",
    "lines": [
     27109,
-    27649
+    27628
    ],
    "anchor": {
     "line": 27526,

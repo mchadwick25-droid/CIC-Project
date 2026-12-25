@@ -282,7 +282,7 @@
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "The same volume also prints Anastasius the Librarian's Latin church history, drawn from Theophanes and Syncellus, which can be set beside the Greek chronicle.",
+   "statement": "The same volume also prints Anastasius the Librarian's Latin church history, drawn from Nicephorus, Syncellus and Theophanes, which can be set beside the Greek chronicle.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -291,8 +291,8 @@
      "words": "Historia ecclesiastica ex Theophane"
     },
     {
-     "line": 106302,
-     "words": "HISTORIA ECCLESIASTICA EX SYNCELLO"
+     "line": 105583,
+     "words": "EX NICEPHORO PATRIARCHA, GEORGIO SYNCELLO ET THEOPHANE"
     }
    ]
   }

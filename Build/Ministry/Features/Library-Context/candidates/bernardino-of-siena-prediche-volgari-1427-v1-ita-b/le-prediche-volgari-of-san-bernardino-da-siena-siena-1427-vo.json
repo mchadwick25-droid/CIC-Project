@@ -134,7 +134,7 @@
   {
    "id": "c8",
    "field": "genre",
-   "statement": "These are popular sermons kept as spoken, with stories, direct questions to hearers and imagined replies.",
+   "statement": "These are sermons to a crowd, which the prologue says were written down word for word. They have stories, direct questions to hearers and imagined replies.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -179,6 +179,10 @@
     {
      "line": 562,
      "words": "ma come si continuava a parlare"
+    },
+    {
+     "line": 1298,
+     "words": "in requiem tuam"
     }
    ]
   },
@@ -378,7 +382,7 @@
    "ref": "Sermon X",
    "lines": [
     12308,
-    12374
+    12402
    ],
    "anchor": {
     "line": 12359,
@@ -386,8 +390,8 @@
    },
    "speaker": "Bernardino",
    "questions": [],
-   "establishes": "He lists killings of women and children and other atrocities that he blames on the factions, to move his hearers against them.",
-   "limit": "Said in a sermon to horrify, and partly from hearsay (\"I have heard\"). The lines alone do not show where or whether each act happened."
+   "establishes": "He lists killings of women and children and other atrocities that he blames on the factions, then names Piacenza, Como and Bergamo as ruined by them, to move his hearers.",
+   "limit": "Said in a sermon to horrify, and partly from hearsay (\"I have heard\"). He says he saw Bergamo's ruin himself; the lines alone do not show where or whether each act happened."
   },
   {
    "id": "p8",
@@ -395,7 +399,7 @@
    "ref": "Sermon II",
    "lines": [
     2577,
-    2740
+    2786
    ],
    "anchor": {
     "line": 2615,
@@ -405,7 +409,7 @@
    "questions": [
     "C4.S3"
    ],
-   "establishes": "He calls it heresy to say a birth star forces a person to sin, and says the heavens govern bodies but have no power over souls.",
+   "establishes": "He calls it heresy to say a birth star forces a person to sin. The heavens govern bodies, he says, not souls; people have free will, so God can justly punish and reward.",
    "limit": "Bernardino's argument, which still grants the heavens a real effect on bodies, tides, timber and the timing of medicine."
   }
  ]

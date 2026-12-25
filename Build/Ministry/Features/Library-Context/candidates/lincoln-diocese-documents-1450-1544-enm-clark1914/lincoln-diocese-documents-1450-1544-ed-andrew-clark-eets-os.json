@@ -1,0 +1,400 @@
+{
+ "schema_version": 1,
+ "work_key": "lincoln-diocese-documents-1450-1544-enm-clark1914/lincoln-diocese-documents-1450-1544-ed-andrew-clark-eets-os",
+ "file": "lincoln-diocese_documents-1450-1544-enm_clark1914.txt",
+ "title": "Lincoln Diocese Documents, 1450-1544: wills and other records from the bishops' registers",
+ "row_ids": [
+  "lincoln-diocese_documents-1450-1544-enm_clark1914--lincoln-diocese-documents-1450-1544-ed-andrew-clark-eets-os-149",
+  "lincoln-diocese_documents-1450-1544-enm_clark1914--lincoln-diocese-documents-1450-1544-ed-andrew-clark-eets-os-149-2"
+ ],
+ "work_lines": [
+  75,
+  31315
+ ],
+ "in_brief": "Seventy-six documents from the Lincoln bishops' registers, mostly wills, with leases, widows' vows, court cases and Henry VIII's church orders. The English is often the parties' own wording. The Lollard beliefs come from the court that tried them. Clark's notes are editorial. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume prints seventy-six pre-Reformation documents kept in Lincoln bishops' registers, the greater part of them wills with records of probate.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 75,
+     "words": "The seventy six pre-Reforination documents"
+    },
+    {
+     "line": 227,
+     "words": "Wills. The greater part of this volume"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The documents run from 1450 to 1544, in two groups: 1450 to 1464 and 1509 to 1544, and thirteen additional documents run from 1452 to 1535.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20441,
+     "words": "The documents, in date, fall into two"
+    },
+    {
+     "line": 20442,
+     "words": "There is an earlier group"
+    },
+    {
+     "line": 133,
+     "words": "Thirteen Additional Documents"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "They come from the diocese of Lincoln, which then stretched from the Trent to the Thames.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20389,
+     "words": "from Trent to Thames"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Clark takes the wills and leases to be drafted by people such as parsons and attorneys, then copied into the register by a legal clerk.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 20408,
+     "words": "drafted a will, or the attorney"
+    },
+    {
+     "line": 20425,
+     "words": "of the bisbop'l Legal adviser"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Court proceedings are recorded in Latin; most wills are in English because they had to be carried out by people who spoke English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 201,
+     "words": "Latin narrative, of an official character"
+    },
+    {
+     "line": 238,
+     "words": "people who spoke English"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Wills are here because the bishop's court claimed jurisdiction over executors, admitted them to their task and audited their accounts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 229,
+     "words": "Ecclesiastical Court claimed jurisdiction over all Executors"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The wills were meant to be carried out by executors and others, many of whom would need them in English.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 237,
+     "words": "ment to be carried into effect by"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The Lollard beliefs survive here as court proceedings against William and Richard Sparke, with articles and a recantation in the bishop's register.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6797,
+     "words": "Proceedings, 1457, against the brothers William"
+    },
+    {
+     "line": 7137,
+     "words": "Text of the Recantation"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Clark's 1914 edition works from a copyist's transcripts; he never saw the registers, though Canon Foster checked many doubtful places against them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "never been able to go to"
+    },
+    {
+     "line": 183,
+     "words": "collated with the MS. sources"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Probate records are in several instances shortened by the transcriber, and some wills are given in abbreviated form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 234,
+     "words": "has been abbreviated by the transcriber"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Several documents apply Henry VIII's church legislation, including a 1535 order to teach the royal supremacy and remove the word pope from church books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14105,
+     "words": "Repudiation of the Pope"
+    },
+    {
+     "line": 14215,
+     "words": "erased from all"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Clark's forewords and notes are his own explanations, and many examples come from later or other places. Keep them apart from the documents.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 7730,
+     "words": "as to Penances imposed by the Ecclesiastical Courts"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is uncorrected, with misread letters and noisy numerals in Latin and English; marginal notes break into the text. Check page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "noisy numerals"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Beside the Lollard case the volume prints another church-court record of 1457: Thomas Hull of Hertford confesses to aiding a man who practised necromancy, and forswears it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7861,
+     "words": "Proceedings,  taken  1457,  against  Thomas  Hull"
+    },
+    {
+     "line": 8020,
+     "words": "to  thentent  that  he  exercised"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Clark's outline of funeral and remembrance services",
+   "ref": "Forewords",
+   "lines": [
+    516,
+    615
+   ],
+   "anchor": {
+    "line": 592,
+    "words": "To ensure sufficient attendance"
+   },
+   "speaker": "Andrew Clark, the editor",
+   "questions": [
+    "C12.S5",
+    "C3.S5"
+   ],
+   "establishes": "He explains the Vespers, Matins and Mass for the Dead, the thirtieth-day repeat, naming the dead in prayers, and bequests of food and money to those attending.",
+   "limit": "A modern editor's summary drawing on these wills and other documents, not a medieval voice."
+  },
+  {
+   "id": "p2",
+   "label": "A knight's will: burial, mortuary, debts and wrongs",
+   "ref": "No. II, will of Sir Thomas Cumberworth, 1451",
+   "lines": [
+    2890,
+    3000
+   ],
+   "anchor": {
+    "line": 2910,
+    "words": "Also, I gif my blissid lord gode for my mortuary"
+   },
+   "speaker": "Sir Thomas Cumberworth, knight",
+   "questions": [
+    "C12.S5",
+    "C10.S6"
+   ],
+   "establishes": "He asks to lie uncovered for a day, to be buried plainly without keeping the coffin, gives his best horse as mortuary, and wants debts paid and wrongs amended.",
+   "limit": "One wealthy knight's wishes. It does not show ordinary people's burials."
+  },
+  {
+   "id": "p3",
+   "label": "Feeding the mourners and paying for prayers",
+   "ref": "No. II, funeral and thirtieth day",
+   "lines": [
+    3610,
+    3683
+   ],
+   "anchor": {
+    "line": 3628,
+    "words": "all men that come to my bereall"
+   },
+   "speaker": "Sir Thomas Cumberworth, knight",
+   "questions": [
+    "C12.S5",
+    "C3.S5",
+    "C10.S4"
+   ],
+   "establishes": "He leaves fixed sums to clergy, religious, clerks and poor people attending, meat and drink for all comers, torches held by poor men, and a thirtieth-day repeat.",
+   "limit": "One great household's arrangements; amounts are read from a rough scan."
+  },
+  {
+   "id": "p4",
+   "label": "A villager's obits, dole and prayers for souls",
+   "ref": "No. XXXII, will and codicil of Ralph Wooton, 1533",
+   "lines": [
+    11547,
+    11790
+   ],
+   "anchor": {
+    "line": 11765,
+    "words": "pat per be kept one obit in Stoke euery moneth"
+   },
+   "speaker": "Ralph Wooton of Stoke Goldington, testator",
+   "questions": [
+    "C3.S5",
+    "C10.S2",
+    "C10.S4"
+   ],
+   "establishes": "He provides yearly and monthly remembrances, masses, bread and herrings for poor folk in Lent, money for road repair and a priest to sing for souls.",
+   "limit": "One man's will, some gifts conditional on the law allowing them or on heirs failing."
+  },
+  {
+   "id": "p5",
+   "label": "The articles charged against two Lollards",
+   "ref": "No. XI, articles, 1457",
+   "lines": [
+    6797,
+    6993
+   ],
+   "anchor": {
+    "line": 6912,
+    "words": "Crosses and Images set up in Churches"
+   },
+   "speaker": "Court's list of the Sparke brothers' tenets, with Clark's English",
+   "questions": [
+    "C7.S2",
+    "C7.S5",
+    "C13.S5",
+    "C6.S5"
+   ],
+   "establishes": "The list rejects image veneration, pilgrimage, consecrated burial and transubstantiation, prefers confession to a fellow believer over a priest, and calls the pope Antichrist.",
+   "limit": "A prosecutor's record of admitted tenets of two men. Clark's English is a modern rendering of the Latin."
+  },
+  {
+   "id": "p6",
+   "label": "Recantation and public penance",
+   "ref": "No. XI, abjuration and penance, 1457",
+   "lines": [
+    7137,
+    7612
+   ],
+   "anchor": {
+    "line": 7442,
+    "words": "vno fasciculo (anglice, a fagot)"
+   },
+   "speaker": "Recantation put in Richard Sparke's name; the bishop's mandate",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Richard Sparke, not lettered, abjures and promises to report heretical books and people. Both brothers must do penance in market and church procession with faggot and candle, beaten with a rod.",
+   "limit": "Formal court documents: the wording is the court's, and shows what was ordered."
+  },
+  {
+   "id": "p7",
+   "label": "Reading out the King's supremacy in church",
+   "ref": "No. XLVI, 1535",
+   "lines": [
+    14105,
+    14303
+   ],
+   "anchor": {
+    "line": 14131,
+    "words": "Ye shall vnderstande that the vnlaufull"
+   },
+   "speaker": "Bishop's mandate, with an English declaration to be read in churches",
+   "questions": [
+    "C6.S2",
+    "C6.S7"
+   ],
+   "establishes": "Clergy must read out that the pope's authority in England has ended and the king is supreme head; subjects should teach this to children and servants. The word pope must be struck from church books.",
+   "limit": "An official order; it does not show how parishes received or obeyed it."
+  },
+  {
+   "id": "p8",
+   "label": "A widow's solemn vow of chastity",
+   "ref": "No. LIII, Agnes Wigston, 1536",
+   "lines": [
+    15662,
+    15694
+   ],
+   "anchor": {
+    "line": 15686,
+    "words": "to eny man, butt single woman"
+   },
+   "speaker": "Agnes Wigston, widow, in a set form of words",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Before the bishop at Mass she vows to God, Our Lady and all saints to remain a chaste widow from that day.",
+   "limit": "One vow in a set formula; it does not tell why she took it."
+  }
+ ]
+}

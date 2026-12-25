@@ -1,0 +1,447 @@
+{
+ "schema_version": 1,
+ "work_key": "acta-sanctorum-aprilis-tomus-3-lat-palme1866/raymond-of-capua-life-of-catherine-of-siena-legenda-maior-ac",
+ "file": "acta-sanctorum_aprilis-tomus-3-lat_palme1866.txt",
+ "title": "Raymond of Capua's Life of Catherine of Siena (the Legenda maior)",
+ "row_ids": [
+  "acta-sanctorum_aprilis-tomus-3-lat_palme1866--raymond-of-capua-life-of-catherine-of-siena-legenda-maior"
+ ],
+ "work_lines": [
+  192850,
+  214509
+ ],
+ "in_brief": "Catherine of Siena's confessor, Raymond of Capua, tells her life in Latin from what he saw, what she told him and what witnesses reported. He writes to show her holiness and ends by urging her canonization. He was away when she died.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Raymond of Capua names himself as author, calls himself a humble master and servant of the Dominican order, and says he writes from what he saw and heard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193905,
+     "words": "21  Hinc  igitiir  et  ego  frater  Raymundus  de"
+    },
+    {
+     "line": 193907,
+     "words": "Prardicatoruin  hurailis  magisteret  servus,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "relationship",
+   "statement": "Raymond was Catherine's confessor. He tells how Pope Urban VI, knowing this, had him write to call her to Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209885,
+     "words": "raihi,  quem  noverat  ejus  esse"
+    },
+    {
+     "line": 209886,
+     "words": "Confessorem,  niandavit  quod  ei  scriberera,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Acta Sanctorum editors say Raymond wrote it as Master General of his order, in the tenth year after her death, which they place in April 1380.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 192579,
+     "words": "huic  operi  mcrerentnr  iufeni."
+    },
+    {
+     "line": 192581,
+     "words": "tim  pot,t  Firginis  moitem  crcatus,"
+    },
+    {
+     "line": 192543,
+     "words": "Aprili  ainii  mccclxxx,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a saint's life in three parts: her childhood to her mystical betrothal, her public life, and her death with the miracles after it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193933,
+     "words": "divisi  pro  indagatione  agiliori."
+    },
+    {
+     "line": 193936,
+     "words": "secunda  pars  continebit  tempus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Raymond says he wrote so that later ages too would praise God for what was done in her, and be moved to love and serve him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193912,
+     "words": "scriptura;  comniendare  decrevi ;  ut  .secula"
+    },
+    {
+     "line": 193919,
+     "words": "simulqueaccendanturad  eum  totis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "He used his own knowledge, her confessions, eyewitnesses, letters and writings by her earlier confessor. He promises to say in each chapter where his account comes from.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193929,
+     "words": "Capitulo   ponara,    unde    ac   qualiter"
+    },
+    {
+     "line": 201678,
+     "words": "est,  et  in  scriptis  reperi  Confessoris  me"
+    },
+    {
+     "line": 210111,
+     "words": "sum  :  sed  illa  qua;  scribam,  habui  vel  per  epistolas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "This is an admirer's account meant to show her holiness. Raymond protests that nothing in it is invented and answers those who attacked her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193923,
+     "words": "libet  qui  leget  hiinc  libruin,"
+    },
+    {
+     "line": 193924,
+     "words": "qua;  iiec  fallit  nec  fallitur,  nihil  fictum,  nihil"
+    },
+    {
+     "line": 207401,
+     "words": "confra  et  a  .*:iiis  cnlumniatorihus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "Raymond was away in Genoa when she died. For her last months he relies on her letters, her companions and her followers' notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 210102,
+     "words": "Januas  flxi  pedem,"
+    },
+    {
+     "line": 210106,
+     "words": "Hac  igitur  occasione  dilatus  est"
+    },
+    {
+     "line": 210109,
+     "words": "Quamubrein  de  his  quffi  post  h£ec"
+    },
+    {
+     "line": 210113,
+     "words": "narrando  qua;  sibi  contigerant  :"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The Life is in Latin. Catherine spoke in her Tuscan vernacular; Raymond says he interpreted between her and Pope Gregory XI at Avignon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 214064,
+     "words": "nein,nubi  me  reperit  :  fuique  interpres"
+    },
+    {
+     "line": 214066,
+     "words": "ba  loquente,  ista  vero  in  Ungua  Tusciae"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The Acta Sanctorum editors reprint the Cologne edition, after comparing it with a parchment manuscript of the Liège Charterhouse, and add their own notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192591,
+     "words": "3  Ipsam  Viiam,  ex  i.sla  Caloniensi  tmpressionc."
+    },
+    {
+     "line": 192593,
+     "words": "prins  fdc.ta  cum  membraneo  Curlhusix  Leodiensis  MS."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editors say the Cologne text rests on a parchment copy at Maurbach in Austria; one note calls it Raymond's own autograph.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192587,
+     "words": "Maurbucensi  sui  Ordtnis  ctvunbio  rcpcril,"
+    },
+    {
+     "line": 193965,
+     "words": "quiv  desumpta  est  ex  ipso  Fr.  Rai/mnmli  autographo,"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan runs the two printed columns, side notes and editors' annotations together, so sentences can be broken or out of order. Check the printed page before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 199311,
+     "words": "vivibcabitur  anima  cujuslibet  vi.atoris?"
+    },
+    {
+     "line": 209676,
+     "words": "ANNOTATA.  dicentem.  Et  ego"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "Raymond closes by arguing that Catherine died a kind of martyr's death and should be entered by the Church in the list of saints. The Life pleads for her canonization.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 214494,
+     "words": "quod  in  ejus  canonizatione"
+    },
+    {
+     "line": 214503,
+     "words": "virgiiiera  et  inartyrem"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editors know shortened and altered versions: a Utrecht manuscript cut by more than half, Surius's simplified text, and Thomas Antonii's abridgement. Check which Life a quotation comes from.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192613,
+     "words": "dimidium  immtnnla"
+    },
+    {
+     "line": 192618,
+     "words": "Ast  Laurenlnis"
+    },
+    {
+     "line": 192643,
+     "words": "a  se  nbhrevintam"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the two prologues (lines 192850-193950); Raymond speaks of present and future readers but names no particular recipient in what was read"
+  },
+  {
+   "field": "place",
+   "looked_in": "prologues (lines 192850-193950), Part III ch. 1 (lines 209708-210233) and the editors' note (lines 192570-192600)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Raymond writes and where his facts come from",
+   "ref": "Second prologue",
+   "lines": [
+    193905,
+    193945
+   ],
+   "anchor": {
+    "line": 193923,
+    "words": "libet  qui  leget  hiinc  libruin,"
+   },
+   "speaker": "Raymond",
+   "questions": [
+    "C16.S1",
+    "C16.S4"
+   ],
+   "establishes": "Raymond names himself, says he saw and heard what he records, calls God to witness that nothing is invented, and promises sources chapter by chapter in a three-part book.",
+   "limit": "The author's own guarantee. It shows his method as he describes it, not that each story is accurate."
+  },
+  {
+   "id": "p2",
+   "label": "'You are she who is not'",
+   "ref": "Part I, on the first teaching she received",
+   "lines": [
+    197820,
+    197850
+   ],
+   "anchor": {
+    "line": 197833,
+    "words": "Tu  enim  es  illa,  qjaenon  es"
+   },
+   "speaker": "Raymond, reporting what Catherine told her confessors Christ said",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Catherine told her confessors that Christ appeared and taught her to know two things: that she is the one who is not, and he the one who is.",
+   "limit": "A vision reported at second hand by a confessor. The surrounding columns in the scan are partly disordered."
+  },
+  {
+   "id": "p3",
+   "label": "A woman sent out among people",
+   "ref": "Part II, ch. 1",
+   "lines": [
+    199185,
+    199343
+   ],
+   "anchor": {
+    "line": 199266,
+    "words": "Sexus  enim  contradicit,  ut  nosti"
+   },
+   "speaker": "Raymond narrating; Catherine and Christ speak in a vision",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Told to go among people, she objects that her sex is despised. Christ answers that with him there is neither male nor female, and that he will send women to shame the proud learned.",
+   "limit": "Raymond's telling of a vision. It defends her public role while calling women by nature ignorant and frail. The scan interleaves columns here."
+  },
+  {
+   "id": "p4",
+   "label": "Nursing a woman with leprosy",
+   "ref": "Part II, ch. 3",
+   "lines": [
+    200504,
+    200692
+   ],
+   "anchor": {
+    "line": 200535,
+    "words": "inrrevit  in  tantum,  qnod  leprosa  in  toto"
+   },
+   "speaker": "Raymond, on the word of named friars and women of Siena",
+   "questions": [
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "Catherine visited a poor woman with leprosy morning and evening, fed her despite insults, caught the disease on her hands, and washed and buried her; the infection then vanished.",
+   "limit": "A story told to show her virtues, ending in a miracle. It reflects how such illness was treated in Siena as Raymond describes it."
+  },
+  {
+   "id": "p5",
+   "label": "Defending frequent communion",
+   "ref": "Part II, ch. 12",
+   "lines": [
+    208745,
+    208862
+   ],
+   "anchor": {
+    "line": 208819,
+    "words": "virgo  fecit  seinel  cuidam  Episcopo,  nie  praesenle,"
+   },
+   "speaker": "Raymond, arguing from Augustine and Aquinas and quoting Catherine",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Raymond argues that no one should bar a devout person free of mortal sin from frequent communion. He reports Catherine answering a bishop who cited Augustine: if Augustine does not blame it, why do you?",
+   "limit": "A confessor's argument in a live quarrel about her. It shows that some objected to daily communion, not the general practice of the time. The scan mixes two columns here."
+  },
+  {
+   "id": "p6",
+   "label": "Fasting, and a confessor who ordered her to eat",
+   "ref": "Part II, ch. 5",
+   "lines": [
+    201677,
+    201798
+   ],
+   "anchor": {
+    "line": 201712,
+    "words": "tiini,  ait  :  P:iter,  si  ego  ex  jejunio  excessivo"
+   },
+   "speaker": "Raymond, from her private account and an earlier confessor's writings",
+   "questions": [
+    "C7.S5",
+    "C8.S5"
+   ],
+   "establishes": "Raymond says she could not eat without pain, that her confessor feared deception and ordered her to eat daily, and that she weakened nearly to death before he relented. Others went on murmuring.",
+   "limit": "An account written to defend her way of life, with a miraculous explanation. It is not a medical record and should not be offered as a model."
+  },
+  {
+   "id": "p7",
+   "label": "Her last teaching to her followers",
+   "ref": "Part III, ch. 3",
+   "lines": [
+    211289,
+    211419
+   ],
+   "anchor": {
+    "line": 211315,
+    "words": "nobis.  Et  prima  quidem  et  fundamentahs"
+   },
+   "speaker": "Raymond, summarising her words from witnesses' written notes",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Near death she taught them to give God the whole heart, pray aloud at set hours and inwardly always, judge no one, trust providence, love one another and pray for the Church.",
+   "limit": "Raymond was not present. He gives the chief points that followers wrote down, not a transcript."
+  },
+  {
+   "id": "p8",
+   "label": "The named witnesses",
+   "ref": "Part III, ch. 1",
+   "lines": [
+    210156,
+    210233
+   ],
+   "anchor": {
+    "line": 210160,
+    "words": "sfe  eam  perfectius  in  sacris  actibus"
+   },
+   "speaker": "Raymond",
+   "questions": [
+    "C16.S4",
+    "C8.S1"
+   ],
+   "establishes": "Raymond names women close to Catherine, Alexia of Siena, Francesca and Lysa, so that readers may trust these witnesses rather than him.",
+   "limit": "It shows who his informants were for the end of her life, as far as these lines go. They were her close disciples.",
+   "read_with": "p1"
+  }
+ ]
+}

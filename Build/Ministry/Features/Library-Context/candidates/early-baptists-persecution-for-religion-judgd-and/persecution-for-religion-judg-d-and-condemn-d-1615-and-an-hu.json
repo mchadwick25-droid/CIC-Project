@@ -10,7 +10,7 @@
   15,
   3968
  ],
- "in_brief": "Two early English Baptist pleas for freedom of conscience, reprinted in 1662. A dialogue argues that no one should be forced to worship, and that only baptized believers form the church. A petition to King James complains of long imprisonment. It is signed only collectively.",
+ "in_brief": "Two early English Baptist pleas for freedom of conscience, reprinted in 1662. A dialogue argues that no one should be forced to worship, and that only baptized believers form the church. A petition to King James complains of long imprisonment. Both are signed only collectively.",
  "claims": [
   {
    "id": "c1",
@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The opening epistle is signed collectively, by Christ's unworthy witnesses and the king's faithful subjects, 'commonly (but most falsely) called' Anabaptists.",
+   "statement": "The opening epistle and the supplication are signed collectively, not by name: by faithful subjects of the king who say they are falsely or unjustly called Anabaptists.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -47,48 +47,71 @@
     {
      "line": 292,
      "words": "Commonly ( but niofl ally) called"
+    },
+    {
+     "line": 3964,
+     "words": "your Majeſties loyal Sub"
+    },
+    {
+     "line": 3965,
+     "words": "-Unjullly called"
     }
    ]
   },
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "W. T. Whitley in 1909 gives the 1615 dialogue to John Murton, a London General Baptist leader.",
+   "statement": "Whitley (1909), Burrage (1912) and a 1922 history connect the dialogue with John Murton or his followers. The 1922 history adds that authorship is questioned; the scan's host credits Thomas Helwys.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
      "file": "general-baptist-assembly_minutes-v1-1654-1728_whitley1909.txt",
-     "line": 607,
-     "words": "Murton, a young furrier from Gainsborough"
-    },
-    {
-     "file": "general-baptist-assembly_minutes-v1-1654-1728_whitley1909.txt",
      "line": 610,
      "words": "Murton in 161 5"
+    },
+    {
+     "file": "burrage_early-english-dissenters-v1_1912.txt",
+     "line": 13008,
+     "words": "In  1615  Murton  and  his  followers  published  a  book  entitled"
+    },
+    {
+     "file": "hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt",
+     "line": 9007,
+     "words": "Yet  the  authorship  of  all  these  tracts  is  questioned"
+    },
+    {
+     "line": 2,
+     "words": "the host attributes it to Thomas Helwys"
     }
    ]
   },
   {
    "id": "c4",
-   "field": "authorship",
-   "statement": "A 1922 history also names Murton, but says authorship of these tracts is questioned, though the work is from his congregation. The scan's source record reports an attribution to Thomas Helwys.",
+   "field": "transmission",
+   "statement": "Roger Williams says he was told that a prisoner in Newgate wrote the arguments against persecution in milk, on paper used as bottle-stoppers. His 1848 editor identifies their source as the 1620 supplication.",
    "basis": "other_source",
-   "confidence": "Contested",
+   "confidence": "Documented",
    "anchors": [
     {
-     "file": "hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt",
-     "line": 8993,
-     "words": "JOHN  MURTON,  who  replaced  Thomas  Helwys"
+     "file": "williams-roger_bloudy-tenent-of-persecution_underhill1848.txt",
+     "line": 4870,
+     "words": "I  have  been  informed"
     },
     {
-     "file": "hoop-scheffer_history-of-the-free-churchmen-brownists-pilgrim-fathers-and-baptists_griffis1922.txt",
-     "line": 9007,
-     "words": "Yet the authorship of all these tracts is questioned"
+     "file": "williams-roger_bloudy-tenent-of-persecution_underhill1848.txt",
+     "line": 4878,
+     "words": "wrote  these  arguments  in  milk,  in  sheets  of  paper  brought"
     },
     {
-     "line": 2,
-     "words": "the host attributes it to Thomas Helwys"
+     "file": "williams-roger_bloudy-tenent-of-persecution_underhill1848.txt",
+     "line": 1687,
+     "words": "will  be  found  a  piece,  entitled"
+    },
+    {
+     "file": "williams-roger_bloudy-tenent-of-persecution_underhill1848.txt",
+     "line": 1704,
+     "words": "From  this  treatise  was  taken  those  arguments  against"
     }
    ]
   },
@@ -197,7 +220,7 @@
      "words": "Hy come you not to Church"
     },
     {
-     "line": 262,
+     "line": 267,
      "words": "Becanſe all the Objeftions that we"
     }
    ]
@@ -222,7 +245,7 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "The dialogue points readers to the group's own printed Confession, published a few years before.",
+   "statement": "The dialogue points readers to the group's own printed Confession for its other beliefs, such as those on magistrates and on Christ's flesh. The scan is damaged where it dates that Confession.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -252,8 +275,8 @@
   {
    "id": "c14",
    "field": "edition",
-   "statement": "The 1662 reprint was made, its title page says, to establish some and convince others.",
-   "basis": "text",
+   "statement": "This is the 1662 reprint. Burrage says its dialogue first appeared in 1615 as 'Objections Answered', and that the 1662 title is considerably altered.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -261,8 +284,35 @@
      "words": "And now Reprinted"
     },
     {
-     "line": 56,
-     "words": "for the Eſtabliſhing ſome, and Convincing others, 1662"
+     "file": "burrage_early-english-dissenters-v1_1912.txt",
+     "line": 13016,
+     "words": "under  the  considerably  altered  title"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The Christian says no one ought or can be compelled to worship God acceptably by any worldly means.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 434,
+     "words": "that none ought, 'nor can be compelled"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The Christian holds that no true church since Christ came in the flesh has been made up of unbaptized persons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2135,
+     "words": "there was never true Church, ſince Chriſt was manifeſted"
     }
    ]
   }
@@ -280,7 +330,7 @@
    "ref": "Dialogue, opening",
    "lines": [
     362,
-    720
+    734
    ],
    "anchor": {
     "line": 431,
@@ -299,8 +349,8 @@
    "label": "Freedom for all religions, and the case of Catholics and Jews",
    "ref": "Dialogue, on permitting all religions",
    "lines": [
-    723,
-    975
+    736,
+    974
    ],
    "anchor": {
     "line": 935,
@@ -331,7 +381,7 @@
     "C9.S2",
     "C4.S4"
    ],
-   "establishes": "Going back to state worship from fear is called sin, but with unfeigned repentance there is mercy, even many times over.",
+   "establishes": "Going back to state worship from fear is called a fearful sin. With unfeigned repentance there is mercy, even many times over, but habit hardens, and whoever denies the sin remains in it.",
    "limit": "One group's counsel to a waverer; the dialogue is staged."
   },
   {
@@ -350,7 +400,7 @@
    "questions": [
     "C7.S1"
    ],
-   "establishes": "The writers require baptism on faith, reject Roman and English infant baptism, and hold that a disciple who preaches and converts may also baptize.",
+   "establishes": "The writers require baptism after repentance and faith, reject Roman and English infant baptism, and hold that any disciple who preaches and converts may baptize, even if unbaptized himself.",
    "limit": "A contested position argued against named rivals; their opponents' views appear only as these writers state them."
   },
   {
@@ -368,7 +418,7 @@
    "speaker": "The Christian, answering the Indifferent man",
    "questions": [],
    "establishes": "The writers blame those who left for other countries for weakening the faithful at home, and argue that God's people should stay and witness.",
-   "limit": "A dispute among Separatists seen from one side; 'flyers' is the writers' own word."
+   "limit": "One side of a dispute among people who had left the state church; the case for leaving is given only as these writers report it."
   },
   {
    "id": "p6",
@@ -388,7 +438,7 @@
     "C9.S3"
    ],
    "establishes": "They report years of imprisonment and loss, affirm loyalty and daily prayer for the rulers, and ask repeal of laws that persecute for conscience.",
-   "limit": "The petitioners' own account of their suffering; no reply is printed here."
+   "limit": "The petitioners' own account of their suffering, addressed to the king."
   },
   {
    "id": "p7",
@@ -415,7 +465,7 @@
    "ref": "Supplication, chapter 6",
    "lines": [
     3422,
-    3478
+    3480
    ],
    "anchor": {
     "line": 3423,

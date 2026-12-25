@@ -91,7 +91,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a controversial treatise. Graves states three aims: to show Baptist churches are Christ's churches, to set out the old landmarks, and to argue against recognizing other denominations' ministers.",
+   "statement": "It is a controversial treatise. Graves states three aims: to show Baptist churches are Christ's churches, to set out the old landmarks, and to argue against accepting other denominations' ministers, preaching or immersions.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -102,6 +102,10 @@
     {
      "line": 973,
      "words": "3. To demonstrate, by invincible argument, that"
+    },
+    {
+     "line": 974,
+     "words": "treating the ministers of other denominations as the"
     }
    ]
   },
@@ -142,7 +146,7 @@
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "Graves traces the movement to a June 24, 1851 meeting at Cotton Grove. His queries, on recognizing bodies not organized on the Jerusalem church's pattern and their ministers, were unanimously answered no.",
+   "statement": "Graves says his agitation from 1846 led to a meeting at Cotton Grove on June 24, 1851. His queries, on recognizing bodies not organized like the Jerusalem church and their ministers, were unanimously answered no.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -184,7 +188,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "Graves argues that Christ's kingdom has stood unbroken, with Novatians, Donatists and Waldensians as Baptist ancestors. He calls the historical argument irrefragable in his opinion, but says he lacks space for it.",
+   "statement": "Graves argues Christ's kingdom has stood unbroken, with Novatians, Donatists and Waldensians as Baptist ancestors. He rests this on Christ's promise, calls the historical argument irrefragable in his opinion, and declines to prove every link.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -193,8 +197,8 @@
      "words": "kingdom has never yet been"
     },
     {
-     "line": 5031,
-     "words": "I have no space to devote to the historical"
+     "line": 4929,
+     "words": "We do not admit that it devolves upon us more"
     },
     {
      "line": 5038,
@@ -279,7 +283,7 @@
    "ref": "Preface",
    "lines": [
     303,
-    505
+    599
    ],
    "anchor": {
     "line": 437,
@@ -289,7 +293,7 @@
    "questions": [
     "C6.S9"
    ],
-   "establishes": "Graves's account: questions about baptisms by unbaptized ministers, the 1851 Cotton Grove queries, the origin of the name and four misreadings he rejects.",
+   "establishes": "Graves's account: questions about baptisms by unbaptized ministers, the 1851 Cotton Grove queries, the origin of the name, four misreadings he rejects, and his claim that Southern opinion had moved his way by 1880.",
    "limit": "One leader's recollection, written decades later to defend himself; not an independent history of the dispute."
   },
   {
@@ -356,7 +360,7 @@
    "ref": "Chapter XIV",
    "lines": [
     6687,
-    6895
+    6942
    ],
    "anchor": {
     "line": 6879,

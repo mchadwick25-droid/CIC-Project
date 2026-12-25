@@ -307,6 +307,27 @@
      "words": "merely correcting from the former, one"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Pfeiffer rejects Tauler as the author, though he agrees with Luther's remark that the matter is in Tauler's manner. He also dismisses an older story that gave the author a name.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 518,
+     "words": "Tauler iſt nicht zu denken"
+    },
+    {
+     "line": 530,
+     "words": "rede gewiß richtig bemerkt hat, die matery"
+    },
+    {
+     "line": 516,
+     "words": "und Andern wiederholte Fabel"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -336,7 +357,7 @@
    "questions": [
     "C2.S6"
    ],
-   "establishes": "The perfect Being cannot be grasped or named by a creature as creature; it is known and tasted in the soul as creatureliness and self are given up.",
+   "establishes": "The perfect Being cannot be grasped or named by a creature as creature; as far as is possible, it is known and tasted in the soul when creatureliness and self are given up.",
    "limit": "One anonymous German treatise's opening teaching. The short preface speaks of the author as a man of former times, so it reads as another writer's."
   },
   {
@@ -375,8 +396,8 @@
    "questions": [
     "C14.S8"
    ],
-   "establishes": "Someone who truly sees their sin feels rightly damned and beyond comfort, and accepts it. God then takes them into peace. Hell and heaven alternate in this life, unbidden, and both are safe ways.",
-   "limit": "Devotional language for inner states in this life. The saying that hell has no release is applied to that state; it is not argued as a teaching on hell after death."
+   "establishes": "Whoever truly sees their sin feels rightly damned and accepts it; God then takes them into peace. This hell and heaven alternate; both are safe ways. Whoever enters this hell now comes to heaven afterwards.",
+   "limit": "Devotional language for inner states in this life. The saying that hell has no release is applied here to that state; do not quote it as the author's teaching on hell after death."
   },
   {
    "id": "p4",

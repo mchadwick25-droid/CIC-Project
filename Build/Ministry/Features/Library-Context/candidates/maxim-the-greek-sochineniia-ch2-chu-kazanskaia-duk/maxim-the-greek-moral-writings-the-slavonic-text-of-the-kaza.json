@@ -10,7 +10,7 @@
   51,
   23818
  ],
- "in_brief": "Moral writings by Maxim the Greek, a monk from Athos working in Muscovy: dialogues, discourses, letters and prayers. They take up monastic property, lending at interest, unjust rulers, astrology and his own condemnation. The scan is damaged in places.",
+ "in_brief": "Moral writings by Maxim the Greek, a monk of Athos sent to Moscow: dialogues, discourses, letters, prayers and praises. They argue over monastic property, lending at interest, greedy judges and astrology. Some of the scan is garbled.",
  "claims": [
   {
    "id": "c1",
@@ -58,7 +58,7 @@
   {
    "id": "c3",
    "field": "genre",
-   "statement": "The part holds moral writings of several kinds: dialogues, teaching discourses, letters, prayers and praises.",
+   "statement": "The part holds moral writings of several kinds: dialogues, teaching discourses, letters, prayers and praises. The dialogues argue over monastic property and over astrology.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -77,6 +77,14 @@
     {
      "line": 23437,
      "words": "ИНОКА МАКСИМА ГРЕКА ПОХВАЛЬНАЯ СЛОВЕСА"
+    },
+    {
+     "line": 4222,
+     "words": "Отметно ли есть убо"
+    },
+    {
+     "line": 4881,
+     "words": "ЛЮБОСТЯЖАТЕЛЬНЫ"
     }
    ]
   },
@@ -122,6 +130,10 @@
     {
      "line": 20117,
      "words": "твой государевъ, князь вели Васний"
+    },
+    {
+     "line": 20061,
+     "words": "господину, Гоанну Васильевичу"
     }
    ]
   },
@@ -179,7 +191,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Maxim writes from inside monastic life: in the dispute on property he says \"we monks\" when charging monasteries with lending at interest to poor villagers.",
+   "statement": "The property dispute speaks from inside monastic life. Its non-possessing monk, a character of Maxim's, says \"we monks\" when charging monasteries with lending at heavy interest to poor villagers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -196,7 +208,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "He writes as an Orthodox opponent of the Latins. Yet the 1910 translation shows him holding up the just courts of Poles and Germans against Russian judges.",
+   "statement": "He says he contended above all against the Latins. Yet he holds up the just courts of Poles and Germans, whom he counts as Latin heretics, against Orthodox judges.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -213,6 +225,11 @@
     {
      "line": 10248,
      "words": "ощеся, опрестъ себе живущихъ, ляховъ"
+    },
+    {
+     "line": 10371,
+     "words": "латынянъ, сильныхъ въ священномъ",
+     "file": "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910.txt"
     }
    ]
   },
@@ -259,7 +276,7 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "This is part 2, the moral writings, of the Kazan Theological Academy edition. The 1910 translator says the edition appeared in three parts in 1859 and 1860.",
+   "statement": "This is part 2, the moral writings, of the Kazan Theological Academy edition. The 1910 translator says the edition's three parts appeared in 1859 and 1860; the repository's file header dates part 3 to 1862.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -275,6 +292,10 @@
      "line": 156,
      "words": "1859—1860 г.г. Казанскою Духовною Академ1ей на",
      "file": "maxim-the-greek_sochineniia-v-russkom-perevode-ch1-nravouchitelnye-rus_troitse-sergieva-lavra1910.txt"
+    },
+    {
+     "line": 9,
+     "words": "3 (various, 1862) of this edition"
     }
    ]
   },
@@ -337,7 +358,7 @@
     "C10.S1"
    ],
    "establishes": "The owner asks whether settled property is not better than roaming for alms, and cites Christ's promise of a hundredfold; the other answers from the Gospel and monastic vows.",
-   "limit": "A written dialogue built by Maxim; the property-owner's lines are not his view. It concerns monks' possessions, not wealth for every Christian. Scan is rough.",
+   "limit": "A written dialogue built by Maxim, in which the property-owner's lines are put to be answered. It concerns monks' possessions, not wealth for every Christian. The scan is rough.",
    "read_with": "Piece III in the 1910 Russian translation"
   },
   {
@@ -376,8 +397,7 @@
    },
    "speaker": "Maxim, addressing rulers and judges",
    "questions": [
-    "C9.S6",
-    "C11.S1"
+    "C9.S6"
    ],
    "establishes": "He says officials let servants invent charges, even dumping a corpse, to extort silver; suits are settled by armed fighting, though even unbelievers rely on witnesses or oaths.",
    "limit": "A preacher's denunciation, not court records. It uses a slur about Jews for greed, which is Maxim's insult and tells nothing about Jews.",
@@ -420,7 +440,7 @@
    "questions": [
     "C4.S3"
    ],
-   "establishes": "Mind rejects fortune-telling by stars as destroying fear of God, allows study of sun, moon and seasons, and says each must blame himself, not a planet, for wrongdoing.",
+   "establishes": "Mind rejects foretelling and fate by the stars as blasphemous and contrary to Paul and Isaiah, allows study of sun, moon and seasons, and says each must blame himself, not a planet, for wrongdoing.",
    "limit": "A teaching dialogue. It shows Maxim's argument against star-fate, not how common astrology was.",
    "read_with": "Piece II in the 1910 Russian translation"
   },
@@ -439,7 +459,7 @@
    "speaker": "A woman personifying royal rule, met by the writer on a road",
    "questions": [],
    "establishes": "In a vision-like scene a mourning widow among wild beasts names herself Basileia, rule, and complains that rulers unworthy of the name become tormentors of their subjects.",
-   "limit": "Allegory, naming no ruler in these lines. The scan breaks down soon after; read the rest in the 1910 translation.",
+   "limit": "An allegory about rulers in general. The scan is broken through much of these pages; read the scene in the 1910 translation.",
    "read_with": "Piece XXVI in the 1910 Russian translation"
   },
   {
@@ -458,17 +478,17 @@
    "questions": [
     "C6.S5"
    ],
-   "establishes": "He says he was condemned for small slips in a translation, denies heresy, reports renewed chains and confinement, and protests being barred from communion.",
-   "limit": "His own defence, addressed to one of his judges; the other side's case is not given here.",
+   "establishes": "He says he was condemned for small slips in a translation, denies heresy, reports renewed chains and confinement, asks pardon for past disobedience, and protests being barred from communion.",
+   "limit": "His own defence, addressed to one of his judges. Daniil's side, including anger that Maxim refused to translate Theodoret, reaches us only as Maxim reports it. The middle pages are badly scanned.",
    "read_with": "Piece XXX in the 1910 Russian translation"
   },
   {
    "id": "p8",
-   "label": "How Maxim came to Moscow and translated the Psalm commentary",
+   "label": "How Maxim came to Moscow, and how the Psalm commentators read",
    "ref": "Piece XXV, dedication to Grand Prince Vasily Ivanovich",
    "lines": [
     15323,
-    15560
+    15670
    ],
    "anchor": {
     "line": 15495,
@@ -476,9 +496,9 @@
    },
    "speaker": "Maxim, addressing Vasily Ivanovich",
    "questions": [
-    "C5.S6"
+    "C5.S2b"
    ],
-   "establishes": "After praising the prince, he tells of the request to Athos, his coming instead of Savva, and finishing the translation from Greek in a year and five months.",
+   "establishes": "He came to Moscow instead of Savva and finished the translation from Greek in a year and five months. Some commentators, he says, explain the Psalms figuratively, some by a higher sense, some literally.",
    "limit": "A dedication to a ruler, with the praise such pieces carry. Parts of the scan are badly damaged.",
    "read_with": "Piece XXV in the 1910 Russian translation"
   }

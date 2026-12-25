@@ -1,0 +1,431 @@
+{
+ "schema_version": 1,
+ "work_key": "chemnitz-martin-examen-concilii-tridentini-lat-pre/chemnitz-examen-concilii-tridentini-1565-1573",
+ "file": "chemnitz-martin_examen-concilii-tridentini-lat_preuss1861.txt",
+ "title": "Examination of the Council of Trent, by Martin Chemnitz (Latin, Preuss's edition of 1861)",
+ "row_ids": [
+  "chemnitz-martin_examen-concilii-tridentini-lat_preuss1861--chemnitz-examen-concilii-tridentini-1565-1573"
+ ],
+ "work_lines": [
+  1241,
+  156102
+ ],
+ "in_brief": "A Lutheran's point-by-point Latin answer to the Council of Trent, in four parts. Chemnitz tests Trent's decrees, and Andrada's defence of them, by Scripture and the history of church teaching. The 1861 editor added cross-references and a life of the author.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is Martin Chemnitz's. A dedication is signed by him as a minister of the church of Brunswick.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1260,
+     "words": "MARTINO CHEMNICIO, D."
+    },
+    {
+     "line": 514,
+     "words": "MARTINUS CHHMNICIUS,"
+    },
+    {
+     "line": 517,
+     "words": "Minister Ecclesiae Brunsuicensis."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The dedications of the first, second and fourth parts are dated April 1565, December 1566 and August 1573. The third is dated 20 January; its year is broken in the scan but looks like 1572.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 502,
+     "words": "Brunsuigae, Anno Domini M. D. LXV. die Aprilis 29."
+    },
+    {
+     "line": 36687,
+     "words": "Brunswigae 18, Decemb. Anno Domini MDLXVI."
+    },
+    {
+     "line": 82386,
+     "words": "Datae Brunswgae XX. Januari,"
+    },
+    {
+     "line": 124095,
+     "words": "Brunsvigae 10. August’, Anno Domini MDLXXIII."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Chemnitz says he had published the chief points of Jesuit theology, and that Andrada of Portugal came forward from the Council of Trent to answer. His reply takes up Andrada's arguments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1365,
+     "words": "dem ex Synodo Tridentina ofator"
+    },
+    {
+     "line": 1575,
+     "words": "agere, sed cum Andradii argumento mihi res erit."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is controversial theology built around Trent's own texts: a decree or canon is quoted, then an examination tests it. Andrada's explanations are compared with the decrees and Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1689,
+     "words": "Andradii explicationes ad decreta Concilii"
+    },
+    {
+     "line": 1939,
+     "words": "Recitentur igitur decreta quartae Sessionis"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The title pages of the third and fourth parts say that each topic there also gets a history of the disputes from the apostles' times onward.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82160,
+     "words": "ADIECTA EST IN SINGULIS LOCIS HISTORIA CERTAMINUM INDE USQUE AB"
+    },
+    {
+     "line": 123768,
+     "words": "ADDITA EST HISTORICA OBSERVATIO CONTROVERSIARUM"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Chemnitz writes as a Lutheran opponent of Rome, speaking for \"our churches\". His preface applies Paul's \"man of sin\" to what was said at the council about the pope.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1343,
+     "words": "nostris Keclesiis non de nomine"
+    },
+    {
+     "line": 1931,
+     "words": "natus est 2 Thessal. 2, hominem peccati"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Preuss reports that the four parts were dedicated to German princes, the first to the young son of the duke of Prussia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 156580,
+     "words": "Primam partem Chemnicius Alberto Friderico"
+    },
+    {
+     "line": 156582,
+     "words": "tertiam Johanni Georgio, marchioni Brandenburgensi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work is in Latin. In this scan, columns and margin notes often run together, so check a reading against the page before quoting it.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1242,
+     "words": "EXAMINIS DECRETORUM CONCILH TRIDENTINI"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Eduard Preuss's Berlin edition of 1861 follows the Frankfurt printing of 1578. Preuss says every edition he saw was full of errors and that 1578 had fewer.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 134,
+     "words": "Omnes, quas vidi, examinis editiones mendis repletae sunt."
+    },
+    {
+     "line": 154,
+     "words": "Editio contra anni MDLXXVIIL"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "References to the Book of Concord, such as bracketed page notes under decrees, were added by Preuss. Do not quote them as Chemnitz's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "Libri concordiae locos juxta editionem Berolinensem laudatos"
+    },
+    {
+     "line": 98482,
+     "words": "[vide librum Concordiae p. 307, 308.]"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Much of the text set out is not Chemnitz speaking: Trent's decrees and canons are reprinted before he answers them. Check where the examination begins before attributing a sentence.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 98485,
+     "words": "[ISECTIO LJ]"
+    },
+    {
+     "line": 98489,
+     "words": "1. Tridentini Patres in hoe decreto gloriose"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "A German abridgement of 1884 by Bendixen is also held. It gives some sentences literally and summarises others, so this Latin text is the one for exact wording.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884.txt",
+     "line": 160,
+     "words": "Ueberſetzung im Auszug zu veranſtalten"
+    },
+    {
+     "file": "chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884.txt",
+     "line": 176,
+     "words": "ſetzten Stellen aus Chemnitz aber im Unterſchied von den auszüglich"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "place",
+   "statement": "All four dedications are dated from Brunswick, where Chemnitz signs the first as a minister of the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 502,
+     "words": "Brunsuigae, Anno Domini M. D. LXV."
+    },
+    {
+     "line": 36687,
+     "words": "Brunswigae 18, Decemb."
+    },
+    {
+     "line": 82386,
+     "words": "Datae Brunswgae XX. Januari,"
+    },
+    {
+     "line": 124095,
+     "words": "Brunsvigae 10. August"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Preuss is a partisan editor. His preface announces an added fifth part with a life of Chemnitz, a history of the book's printing, and a defence of him against Roman Catholic critics, chiefly Bellarmine.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 159,
+     "words": "Quatuor examinis partes sigillatim proponimus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "The third part's dedication (lines 82160-82392), for a clear reading of its year; the scan breaks the numeral, and the printed page was not seen."
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Are a council's decrees beyond testing?",
+   "ref": "Part I, preface to the examination",
+   "lines": [
+    1730,
+    1905
+   ],
+   "anchor": {
+    "line": 1738,
+    "words": "Sed nudus Concilii titulus"
+   },
+   "speaker": "Chemnitz",
+   "questions": [
+    "C6.S3",
+    "C5.S1d"
+   ],
+   "establishes": "Chemnitz honours councils that judge by Scripture and prove their rulings from it, denies that the bare name of a council ends inquiry, and says Trent issued decrees without reasons.",
+   "limit": "A Lutheran's case for examining Trent. The accusation that Trent threatens questioners with sword and fire is his polemic."
+  },
+  {
+   "id": "p2",
+   "label": "The disputed books of the Bible",
+   "ref": "Part I, on the canonical scriptures",
+   "lines": [
+    11224,
+    11440
+   ],
+   "anchor": {
+    "line": 11260,
+    "words": "Dicunt Anathema omnibus, qui libros"
+   },
+   "speaker": "Chemnitz",
+   "questions": [
+    "C5.S1a",
+    "C5.S1b"
+   ],
+   "establishes": "Against Trent's anathema he appeals to Eusebius, Jerome, Origen and Melito. Disputed books such as Judith and Tobit may be read to build people up, but no doctrine may rest on them alone.",
+   "limit": "His reading of the early writers, argued against Trent. The decree he quotes is Trent's."
+  },
+  {
+   "id": "p3",
+   "label": "What does 'justify' mean?",
+   "ref": "Part I, on the word justification",
+   "lines": [
+    25659,
+    26220
+   ],
+   "anchor": {
+    "line": 25938,
+    "words": "care, in hoe articulo ostendit, quae scilicet"
+   },
+   "speaker": "Chemnitz, answering Andrada",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Chemnitz argues that where Scripture teaches justification the word is a law-court one: acquittal and being declared righteous for Christ's sake. He also teaches that the Spirit begins renewal in believers.",
+   "limit": "One side of the dispute on a key word; Trent's and Andrada's positions appear here as he reports them."
+  },
+  {
+   "id": "p4",
+   "label": "Can believers be certain they are forgiven?",
+   "ref": "Part I, on justifying faith and doubt: answers to objections",
+   "lines": [
+    33348,
+    33765
+   ],
+   "anchor": {
+    "line": 33703,
+    "words": "Postremo addenda est haee commonefactio"
+   },
+   "speaker": "Chemnitz",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "He answers reasons given for doubt, including unworthiness, predestination and perseverance. People can fall from grace, he says, yet believers may be certain; weak faith that grasps its object is true faith.",
+   "limit": "A Lutheran answer to Trent. The objections are stated in order to be refuted."
+  },
+  {
+   "id": "p5",
+   "label": "Christ's presence in the Supper",
+   "ref": "Part II, on the Eucharist, first section",
+   "lines": [
+    48718,
+    49082
+   ],
+   "anchor": {
+    "line": 48758,
+    "words": "simpliciter vero et aperte profiteor, me amplecti et"
+   },
+   "speaker": "Chemnitz",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Chemnitz affirms a true, substantial presence of Christ's body and blood, against figurative readings. He leaves its manner undefined, rejects transubstantiation as an article of faith, and holds that Christ's words of institution consecrate.",
+   "limit": "A Lutheran position, set against both figurative readings and parts of Roman teaching. The decree and canon printed first are Trent's."
+  },
+  {
+   "id": "p6",
+   "label": "Is purgatory needed to pay off penalties?",
+   "ref": "Part III, on purgatory, last argument",
+   "lines": [
+    107895,
+    107953
+   ],
+   "anchor": {
+    "line": 107895,
+    "words": "Postremo, ex doctrina sua de satisfactionibus"
+   },
+   "speaker": "Chemnitz",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "He argues that Christ has satisfied for both guilt and penalty; sufferings in this life discipline believers, and Scripture promises rest, not harsher punishment, to those who die in Christ.",
+   "limit": "One argument among several, against the Roman case as he states it. It refers back to Part II."
+  },
+  {
+   "id": "p7",
+   "label": "Honouring saints, and whether to invoke them",
+   "ref": "Part III, on the invocation of saints, first section",
+   "lines": [
+    108200,
+    109022
+   ],
+   "anchor": {
+    "line": 109006,
+    "words": "repellendae fuerunt. Quando igitur de invocatione"
+   },
+   "speaker": "Chemnitz",
+   "questions": [
+    "C13.S5",
+    "C7.S7"
+   ],
+   "establishes": "Saints are rightly honoured by praising God for them and imitating them. He grants they may pray for the church in general but not as binding doctrine; the dispute is about invoking them.",
+   "limit": "Lutheran teaching as Chemnitz sets it out with its confessions. That his churches honour saints this way is his own claim, made against Roman critics."
+  },
+  {
+   "id": "p8",
+   "label": "What an indulgence was claimed to be",
+   "ref": "Part IV, on indulgences, first chapter",
+   "lines": [
+    133064,
+    133362
+   ],
+   "anchor": {
+    "line": 133076,
+    "words": "Toti terrarum orbi, atque ipsis adeo Pontificiis"
+   },
+   "speaker": "Chemnitz",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "He recalls the indulgence trade as the start of the reform, sets out the teaching on penalties and the church's treasury of merit, and says he will show it is a recent invention.",
+   "limit": "An opponent's account of Roman teaching. The refutation he announces comes after these lines."
+  }
+ ]
+}

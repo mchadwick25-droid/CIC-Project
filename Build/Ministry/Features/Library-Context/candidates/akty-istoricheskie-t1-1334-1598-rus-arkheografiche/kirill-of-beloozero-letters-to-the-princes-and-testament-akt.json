@@ -10,7 +10,7 @@
   2720,
   7399
  ],
- "in_brief": "Kirill, a monastery head, writes to three princes about peace with kin, ruling justly, and a wife's illness. In his testament he names a successor and asks a prince to protect the house. The pieces are in old Russian, in an 1841 printing whose scan has many errors.",
+ "in_brief": "Kirill, head of a monastery, writes to three princes. The letters touch on a quarrel with the Suzdal princes, upright judges, and a wife's illness. In his testament he names a successor and asks Prince Andrei to protect the house. The pieces are in old Russian, in an 1841 printing whose scan has many errors.",
  "claims": [
   {
    "id": "c1",
@@ -61,7 +61,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The 1841 editors date the letter to Grand Prince Vasilii 1399-1402 and the letter to Prince Georgii 1422.",
+   "statement": "The 1841 editors date the letter to Vasilii 1399-1402. Georgii's letter is headed 1422, with a damaged word before the year.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -78,7 +78,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The editors give the letter to Prince Andrei as 1408 or a later year; the scan prints the second year unclearly, as 1415 or 1443.",
+   "statement": "The editors give the letter to Prince Andrei as 1408 or a later year; the scan prints the second year as 1415 in one place and 1443 in another.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -141,7 +141,7 @@
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "The letters answer particular matters: a quarrel with the Suzdal princes, Andrei's report of a miracle of the Virgin, and the illness of Georgii's wife.",
+   "statement": "Each letter takes up a particular matter: a quarrel with the Suzdal princes that Kirill has heard of, Andrei's report of a miracle of the Virgin, and the illness of Georgii's wife.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -196,7 +196,7 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The editors took the letters to Vasilii and Georgii from a sixteenth-century collection, and the letter to Andrei from a fifteenth-century one, formerly in the Kirillov monastery archive. They note many modernisations.",
+   "statement": "All three letters come from one manuscript collection, once in the Kirillov monastery archive. The scan gives its century as sixteenth twice and fifteenth once.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -213,8 +213,25 @@
      "words": "почерковь, ХУТ вька, л. 292 об."
     },
     {
+     "line": 2907,
+     "words": "пится вв Новгородской Соййской"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The editors compared the three letters with an earlier printing in the History of the Russian Hierarchy, which they say has many modernisations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
      "line": 3344,
      "words": "однако встрается множество подиовлений"
+    },
+    {
+     "line": 6673,
+     "words": "подновленй, особливо в% бревней орвографии"
     }
    ]
   },
@@ -268,6 +285,40 @@
      "words": "Азъ грышный Вирило игумень"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "In the testament Kirill blesses the priest-monk Innokentii to take his place, and asks Prince Andrei to keep his love for the house and for Innokentii.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7307,
+     "words": "свое мБето, священнопнока Инокения"
+    },
+    {
+     "line": 7323,
+     "words": "мосму Инокентю п къ моей братици"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The letter to Andrei tells him God has set him over his people, and asks for upright judges who take no bribes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3229,
+     "words": "и ты, господине, смотри того : властелинъ еси въ"
+    },
+    {
+     "line": 3231,
+     "words": "Судьбы\", госпо"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -291,8 +342,7 @@
    },
    "speaker": "Kirill, with his brethren",
    "questions": [
-    "C9.S4",
-    "C9.S6"
+    "C9.S4"
    ],
    "establishes": "A ruler's sin harms all under him. Hearing of bloody strife with the Suzdal princes, Kirill urges Vasilii to yield where they are right, stand where he is, and love them.",
    "limit": "One abbot's advice to one prince in one quarrel. He says he has only heard of the dispute. It shows what he urged, not what the prince did."
@@ -323,7 +373,7 @@
    "label": "How to stand in church",
    "ref": "No. 16, end of the letter to Prince Andrei",
    "lines": [
-    3296,
+    3304,
     3345
    ],
    "anchor": {
@@ -373,7 +423,7 @@
    },
    "speaker": "Kirill, answering Georgii's wish to see him",
    "questions": [],
-   "establishes": "Georgii had longed to see Kirill. Kirill begs him not to come, threatens to leave the monastery, refuses to be thought holy, and warns that people would talk.",
+   "establishes": "Georgii had longed to see Kirill. Kirill begs him not to come, says he would leave the monastery, refuses to be thought holy, and warns that people would talk.",
    "limit": "Kirill's reply in one case. The reasons are his own as stated here, including that the monastery lies in Prince Andrei's land, not Georgii's.",
    "read_with": "p4"
   },
@@ -391,8 +441,7 @@
    },
    "speaker": "Kirill",
    "questions": [
-    "C6.S1",
-    "C6.S8"
+    "C6.S1"
    ],
    "establishes": "Old and ill, Kirill hands the monastery to God, the Virgin and Prince Andrei, blesses Innokentii to take his place, and asks the prince to expel brothers who reject his rule and the hegumen.",
    "limit": "A founder's last wishes for one house. It shows his chosen successor and the prince's role he asked for, not what happened after his death."

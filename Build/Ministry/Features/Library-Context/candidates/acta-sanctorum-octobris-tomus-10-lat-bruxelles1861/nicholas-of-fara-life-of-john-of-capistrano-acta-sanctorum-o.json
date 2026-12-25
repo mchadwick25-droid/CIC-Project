@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "He calls Pius II the present pope and writes of events five years after John's death, so he probably wrote between about 1461 and 1464.",
+   "statement": "He calls Pius II the present pope and writes of events five years after John's death. With the editors' dates (death 1456, Pius's reign 1458-1464), he probably wrote between about 1461 and 1464.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -64,6 +64,10 @@
     {
      "line": 92540,
      "words": "mortuo Calizto III successit xx Augusti 1458"
+    },
+    {
+     "line": 93743,
+     "words": "annum Sancti emortualem 4456 statuunt"
     }
    ]
   },
@@ -113,7 +117,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "It is a saint's Life: a prologue, then conversion, virtues, preaching, journeys, war against the Turks, death and many miracles.",
+   "statement": "It is a saint's Life: conversion, virtues, preaching, action against those he calls heretics, journeys, the defence of Belgrade against the Turks, death and many miracles.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -124,6 +128,14 @@
     {
      "line": 95747,
      "words": "Explicit vita Beati Joannis de Capistrano"
+    },
+    {
+     "line": 88685,
+     "words": "hzreticorum triginta sex loca combussit"
+    },
+    {
+     "line": 93523,
+     "words": "de Turcis, auctore divo Joanne"
     }
    ]
   },
@@ -219,7 +231,7 @@
   {
    "id": "c13",
    "field": "relationship",
-   "statement": "The editors name three companion biographers, Nicholas, Christopher of Varese and Jerome of Udine; one editor judges Christopher's Life better ordered.",
+   "statement": "The editors name Nicholas, Christopher of Varese, Jerome of Udine and Peter of Sopron as companions who wrote about John. They call Christopher's Life better ordered, but keep Nicholas's for what Christopher lacks.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -230,6 +242,14 @@
     {
      "line": 55146,
      "words": "nostri biographus , ordinatiorem meo judicio"
+    },
+    {
+     "line": 55243,
+     "words": "etiam quartus S. Capistrani socius"
+    },
+    {
+     "line": 55216,
+     "words": "quum hie varia habeat"
     }
    ]
   },
@@ -238,7 +258,7 @@
    "field": "uncertainty",
    "statement": "The printed text dates John's death to 23 October 1457; the editors call that a mistake, since other biographers give 1456.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 93938,
@@ -253,20 +273,24 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The editors think Nicholas overstated the size of John's audiences.",
+   "statement": "The editors say Nicholas sometimes exaggerated the size of John's audiences.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 92741,
      "words": "quem. exaggerasse putamus"
+    },
+    {
+     "line": 90160,
+     "words": "De exaggerato nonnumquam auditorum"
     }
    ]
   },
   {
    "id": "c16",
    "field": "caution",
-   "statement": "He tells as fact a host-abuse charge against Breslau's Jews, affirmed by some under torture, and reports burnings, exile and forced baptism of children on John's advice.",
+   "statement": "He tells as fact a host-abuse charge against Breslau's Jews, affirmed by some under torture. On John's advice, he says, the king ordered burnings, exile and baptism of children under seven.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -281,6 +305,10 @@
     {
      "line": 92412,
      "words": "exilium destinarentur. Combusti itaque"
+    },
+    {
+     "line": 92407,
+     "words": "ut omnes filii judzeorum"
     }
    ]
   }
@@ -293,7 +321,7 @@
    "ref": "Life, chapter 1",
    "lines": [
     87107,
-    87300
+    87309
    ],
    "anchor": {
     "line": 87133,
@@ -301,7 +329,7 @@
    },
    "speaker": "Nicholas narrating, with words of the apparition and of John",
    "questions": [],
-   "establishes": "A lawyer and official, captured near Perugia and imprisoned after a failed escape, sees a Franciscan in a vision, resists, then vows the friar's rule.",
+   "establishes": "John, a trained lawyer and official, is captured near Perugia, escapes and is recaptured. In prison he sees a man in Franciscan dress, resists, then vows the friars' rule.",
    "limit": "A conversion story told by a devoted companion long after the events, in the manner of a saint's Life."
   },
   {
@@ -309,8 +337,8 @@
    "label": "Inquisitor against heretics and preacher to outsiders",
    "ref": "Life, chapter 3",
    "lines": [
-    88680,
-    88745
+    88679,
+    88781
    ],
    "anchor": {
     "line": 88685,
@@ -321,7 +349,7 @@
     "C6.S5",
     "C9.S5"
    ],
-   "establishes": "He praises John for burning thirty-six places of the Fraticelli, having relapsed members burned, and bringing Jews and others into the Roman church.",
+   "establishes": "He praises John for burning thirty-six places of the Fraticelli, having relapsed members burned, and bringing Hussites, Jews and others into the Roman church.",
    "limit": "Praise from John's own side, in his words about opponents. The numbers are unchecked."
   },
   {
@@ -330,7 +358,7 @@
    "ref": "Life, chapter 4",
    "lines": [
     89827,
-    89960
+    89923
    ],
    "anchor": {
     "line": 89889,
@@ -341,15 +369,15 @@
     "C7.S4"
    ],
    "establishes": "Crowds press to touch him, cut pieces from his clothes and fill fields; Nicholas puts one Brescia sermon at 126,000 hearers.",
-   "limit": "The editors doubt his crowd figures. It shows popular devotion as his follower saw it."
+   "limit": "The editors say his crowd figures are sometimes exaggerated. It shows popular devotion as his follower saw it."
   },
   {
    "id": "p4",
    "label": "Preaching tour in Germany and burning of games",
    "ref": "Life, chapter 7",
    "lines": [
-    92116,
-    92240
+    92114,
+    92228
    ],
    "anchor": {
     "line": 92220,
@@ -359,7 +387,7 @@
    "questions": [
     "C7.S4"
    ],
-   "establishes": "John preaches in Latin with an interpreter, visits the sick, and has gaming boards, dice and painted sledges burned, as Nicholas saw at Nuremberg.",
+   "establishes": "John preaches in Latin with an interpreter, visits the sick, and has gaming boards, dice and painted winter vehicles burned, as Nicholas saw at Nuremberg.",
    "limit": "A companion's celebration of the tour. Crowd numbers and healings are his claims."
   },
   {
@@ -368,7 +396,7 @@
    "ref": "Life, chapter 7",
    "lines": [
     92333,
-    92425
+    92420
    ],
    "anchor": {
     "line": 92344,
@@ -379,7 +407,7 @@
     "C11.S1",
     "C9.S5"
    ],
-   "establishes": "Nicholas tells a host-abuse charge, torture of accused Jews, a child-murder story, then forty-one burned, others exiled, and children taken for baptism.",
+   "establishes": "Nicholas tells a host-abuse charge, torture of accused Jews and a child-murder story. Then, by the king's order on John's advice, forty-one are burned, others exiled, and children under seven baptised.",
    "limit": "The accusations are presented as true by John's admirer and are not evidence of what Jews did. The punishments are what he reports."
   },
   {
@@ -387,7 +415,7 @@
    "label": "Crusaders defend Belgrade against the Turks",
    "ref": "Life, chapter 8",
    "lines": [
-    93164,
+    93145,
     93540
    ],
    "anchor": {
@@ -399,15 +427,15 @@
     "C9.S4"
    ],
    "establishes": "John urges confession and communion before battle, has fighters cry the name of Jesus, leads them across the river, and the Turks flee.",
-   "limit": "Nicholas gives the victory to John alone. Speeches and casualty figures are his telling."
+   "limit": "Nicholas credits the victory to God and to John, and to no other man. Speeches and casualty figures are his telling."
   },
   {
    "id": "p7",
    "label": "John's death and the keeping of his body",
    "ref": "Life, chapter 9",
    "lines": [
-    93839,
-    94065
+    93838,
+    94061
    ],
    "anchor": {
     "line": 93924,
@@ -427,7 +455,7 @@
    "ref": "Life, chapter 11",
    "lines": [
     95317,
-    95362
+    95355
    ],
    "anchor": {
     "line": 95342,

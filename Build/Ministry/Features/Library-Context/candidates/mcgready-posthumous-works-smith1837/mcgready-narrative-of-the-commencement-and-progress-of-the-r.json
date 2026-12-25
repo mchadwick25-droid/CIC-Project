@@ -1,0 +1,293 @@
+{
+ "schema_version": 1,
+ "work_key": "mcgready-posthumous-works-smith1837/mcgready-narrative-of-the-commencement-and-progress-of-the-r",
+ "file": "mcgready_posthumous-works_smith1837.txt",
+ "title": "McGready's narrative of the Revival of 1800",
+ "row_ids": [
+  "mcgready_posthumous-works_smith1837--mcgready-narrative-of-the-revival-1801"
+ ],
+ "work_lines": [
+  234,
+  500
+ ],
+ "in_brief": "A letter of October 1801 in which James McGready tells a friend how revival grew in his Kentucky congregations from 1797, mostly through sacrament meetings. It is a preacher's eyewitness and favourable account, printed after his death with part left out.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The printed heading ascribes the narrative to the late Reverend James McGready, and it closes with the note that the original is signed by him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 244,
+     "words": "BT THE I:.ATE: MEVERENO JAMES M'OREADT,"
+    },
+    {
+     "line": 498,
+     "words": "The original is signed"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The heading says it is from a letter dated Logan County, Kentucky, 23 October 1801.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "In a Letter to a Friend, dated"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It was written to a friend, whose name the heading does not give.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "In a Letter to a Friend, dated"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The writer says he is giving the short statement of the revival that he had promised his friend.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 248,
+     "words": "But I promised to give you a short statement"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a letter narrating revival in the writer's Kentucky congregations from 1797 to 1801, largely as a run of sacramental meetings with estimated numbers of converts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 253,
+     "words": "In the month of May, 1 797"
+    },
+    {
+     "line": 362,
+     "words": "In June, the sacrament was administered at Red River"
+    },
+    {
+     "line": 463,
+     "words": "a list of our sacraments, and the number, we believe"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writer is one of the revival's own preachers, calls it blessed, and reports scenes he says he saw and heard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 323,
+     "words": "I preached a plain gospel sermon on Heb. 11"
+    },
+    {
+     "line": 414,
+     "words": "have been an eye and ear witness to"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "His account of opposition is one-sided: a Rev. J. B. is said to have brought confusion and dispute, ridiculed the revival and formed a party.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 297,
+     "words": "About this time the Rev. J. B. came"
+    },
+    {
+     "line": 299,
+     "words": "opposed the doctrines preached here; ridiculed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "It is printed in McGready's Posthumous Works (1837), issued from J. Smith's press, after the editor's preface and a character sketch by John Andrews.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "AT J. SMITH's STEAM PBESS"
+    },
+    {
+     "line": 161,
+     "words": "BY THE REV. JOHN AWDRETTS"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The printed text is not complete. A bracketed note by someone calling the writer 'my correspondent' summarises the omitted 1801 list, giving 144 persons in all.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 466,
+     "words": "correspondent here mentions several ditferent sacraments"
+    },
+    {
+     "line": 468,
+     "words": "at these several solemnities, amounts in all to l44"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The conversion figures are the writer's own estimates, hedged with 'we believe' or 'about', and are not church-roll counts.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 437,
+     "words": "to the best computation, we believe"
+    },
+    {
+     "line": 442,
+     "words": "sacrament was in August. We believe about fifty"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "Near the end the signed letter says that 'Mr. M'G. and myself' administered the sacrament at the Red Banks. The initials are not expanded, so who is meant is unclear here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 483,
+     "words": "M'G. and myself administered the"
+    },
+    {
+     "line": 500,
+     "words": "JAMES M'GREADY."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "It is in English. The scan has stray errors, for example '1 ordained' where the sense asks for 'I ordained'.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 493,
+     "words": "1 ordained ten elders among"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The 1837 editor calls McGready an eminent revivalist and says the great revival of 1800 began and was largely carried on through him. This is an admirer's judgment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "ed the great revival of 1 800, which began"
+    },
+    {
+     "line": 105,
+     "words": "eminent revivalist, and particularly identified"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "transmission",
+   "looked_in": "editor's preface, character sketch and the narrative, lines 70-502, for who wrote the bracketed note and how the letter reached the editor"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the narrative heading and text, lines 234-500, for the friend's name"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Beginnings, setbacks and renewal, 1797 to 1799",
+   "ref": "Narrative, opening",
+   "lines": [
+    253,
+    357
+   ],
+   "anchor": {
+    "line": 259,
+    "words": "Is Religion a sensible thing?"
+   },
+   "speaker": "James McGready, writing to a friend",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Hearers asked whether conversion could be felt and known; awakenings came and faded; a sacrament meeting of 1798 stirred many, and by August 1799 people cried out and fell.",
+   "limit": "One minister's account of his own congregations, written after the revival and shaped to show its growth."
+  },
+  {
+   "id": "p2",
+   "label": "The sacrament meetings of 1800",
+   "ref": "Narrative, the year 1800",
+   "lines": [
+    362,
+    459
+   ],
+   "anchor": {
+    "line": 379,
+    "words": "loaded with people, and their provisions"
+   },
+   "speaker": "James McGready, writing to a friend",
+   "questions": [
+    "C2.S6",
+    "C8.S7"
+   ],
+   "establishes": "Crowds came long distances in wagons to camp; many, including children, cried for mercy or lay powerless, and the writer reports conversions meeting by meeting.",
+   "limit": "An eyewitness promoter's report; the descriptions and totals are his, not those of critics or of the converts later."
+  },
+  {
+   "id": "p3",
+   "label": "The fruit claimed, and spread to vacant congregations",
+   "ref": "Narrative, close",
+   "lines": [
+    461,
+    500
+   ],
+   "anchor": {
+    "line": 471,
+    "words": "I would just remark that, among the great numbers"
+   },
+   "speaker": "James McGready, writing to a friend",
+   "questions": [],
+   "establishes": "In 1801 he reports fewer conversions than in 1800, says he scarcely knows any admitted convert who has disgraced their profession, and describes revival at the Red Banks.",
+   "limit": "Written about a year after the peak, too soon to show how lasting the changes were. Part of the 1801 list is omitted."
+  }
+ ]
+}

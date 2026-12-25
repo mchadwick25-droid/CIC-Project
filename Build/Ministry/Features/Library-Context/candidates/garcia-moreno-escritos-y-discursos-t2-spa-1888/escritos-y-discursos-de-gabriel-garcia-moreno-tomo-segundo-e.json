@@ -10,7 +10,7 @@
   13,
   18975
  ],
- "in_brief": "Official speeches, notes and messages of Gabriel García Moreno, Catholic head of state of Ecuador, published in Quito in 1888 by admirers. He seeks to match the country's political institutions to its Catholic religion. The Senate speeches survive mainly as secretaries' summaries.",
+ "in_brief": "Official speeches, notes and messages of Gabriel García Moreno, Catholic head of state of Ecuador, published in Quito in 1888 by admirers. He seeks to match the country's political institutions to its Catholic religion. His 1857 Senate speeches survive mainly as secretaries' summaries.",
  "claims": [
   {
    "id": "c1",
@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The volume is printed in 1888. Its messages to the legislature run from 1863 to 1875, and it also gives Senate debates of 1857.",
+   "statement": "The volume is printed in 1888. Its messages to the legislature run from 1863 to 1875, and it also gives Senate debates of 1857 and 1858.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -55,6 +55,10 @@
     {
      "line": 1477,
      "words": "EN EL SENADO DE 1857."
+    },
+    {
+     "line": 3257,
+     "words": "EN EL SENADO DE 1858"
     }
    ]
   },
@@ -66,12 +70,16 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 19003,
-     "words": "DISCURSOS DISCUSION PARLAMENTARIA EN EL SENADO DE 1875."
+     "line": 10156,
+     "words": "AL CONGRESO CONSTITUCIONAL"
     },
     {
-     "line": 19161,
-     "words": "MENSAJES Al Congreso Constitucional de 1863."
+     "line": 19156,
+     "words": "Protesta contra la inicua usurpación de los Estados"
+    },
+    {
+     "line": 19168,
+     "words": "A la Convención Nacional de 1869"
     },
     {
      "line": 19218,
@@ -82,12 +90,12 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "The messages address senators and representatives of Ecuador's legislature. The 1871 circular and protest over Rome address foreign ministries.",
+   "statement": "The messages address senators and representatives of Ecuador's legislature. The 1871 protest over Rome addresses King Victor Emmanuel's foreign minister, and its circular the foreign ministers of American republics.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 10159,
+     "line": 10160,
      "words": "HONORABLES SENADORES Y REPRESENTANTES"
     },
     {
@@ -95,15 +103,19 @@
      "words": "dirigirse á S. E. el Señor Ministro de Relaciones"
     },
     {
-     "line": 10113,
-     "words": "El infrascrito, Ministro de Relaciones Exteriores"
+     "line": 10117,
+     "words": "de la República del Ecuador, tiene la honra de diri"
+    },
+    {
+     "line": 10126,
+     "words": "mirada con indiferencia por los Gobiernos republica"
     }
    ]
   },
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "García Moreno says the constitution draft he sent the 1869 Convention aimed to match political institutions to the country's religion and to strengthen public authority against anarchy.",
+   "statement": "García Moreno says the constitution draft put before the 1869 Convention aimed to match political institutions to the country's religious belief and to strengthen public authority against anarchy.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -154,7 +166,7 @@
   {
    "id": "c8",
    "field": "transmission",
-   "statement": "The editors say the 1857 Senate speeches come from session minutes, which were mere summaries drafted by secretaries. Only his speech on a science faculty at Latacunga, which he wrote out himself, appears complete.",
+   "statement": "The editors say the 1857 Senate speeches come from session minutes, mere summaries drafted by secretaries, except one he wrote out himself. The 1858 speeches they take to be his own summaries, judging by style.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -169,6 +181,10 @@
     {
      "line": 14536,
      "words": "Todos los demás fueron sin duda compendia"
+    },
+    {
+     "line": 14663,
+     "words": "los hemos reproducido, son de scguro resúmenes hechos por"
     }
    ]
   },
@@ -302,7 +318,7 @@
     "C15.S5"
    ],
    "establishes": "A head of government asks for a constitution that defends Catholic belief and for a stronger executive against disorder.",
-   "limit": "His own case for his draft, put to the body that would decide on it."
+   "limit": "His own case for his draft, put to the body that would decide on it. He adds that he will not himself hold the stronger office he asks for."
   },
   {
    "id": "p2",
@@ -322,7 +338,7 @@
     "C9.S5"
    ],
    "establishes": "García Moreno argues for Catholic institutes and against lodges, saying a Catholic state cannot permit what the Church condemns.",
-   "limit": "One senator's side, abridged from minutes, with other voices. The bill passed both chambers, but the Government objected and in 1858 the Senate accepted the objections."
+   "limit": "One senator's side, abridged from minutes. The Senate refused a general opening to religious institutes; the bill as passed admitted the Sisters of Charity and banned lodges. In 1858 the Senate accepted the Government's objections."
   },
   {
    "id": "p3",
@@ -362,7 +378,7 @@
     "C10.S6",
     "C15.S5"
    ],
-   "establishes": "He asks help for bishops, poorly paid priests and missions, recalls the state's duty to repair churches, and proposes a tenth of the state's tithe share for the Pope.",
+   "establishes": "He asks help for bishops, poorly paid priests and missions, recalls the state's duty to repair churches, proposes a tenth of the state's tithe share for the Pope, and urges openly Catholic politics.",
    "limit": "A government proposal in a political message. The 1875 message says Congress had granted the Pope a sum, sent monthly since 1873.",
    "read_with": "p5"
   },
@@ -420,6 +436,26 @@
    ],
    "establishes": "How the editors say the 1875 message was drafted, carried at the assassination and later kept in the Vatican, and where the official printing differs from the draft.",
    "limit": "A devotional account by admirers thirteen years later; treat its judgments as theirs."
+  },
+  {
+   "id": "p8",
+   "label": "Whether only Catholics should be citizens",
+   "ref": "Convention debate of 1869, on article 10",
+   "lines": [
+    9062,
+    9187
+   ],
+   "anchor": {
+    "line": 9070,
+    "words": "para ser ciudadano se requiere ser católico"
+   },
+   "speaker": "García Moreno in debate, within an editors' session report",
+   "questions": [
+    "C9.S5",
+    "C15.S5"
+   ],
+   "establishes": "García Moreno, then finance minister, defends a clause limiting citizenship to Catholics. He says it withholds the right to elect and be elected from others, and does not touch their standing as Ecuadorians.",
+   "limit": "His side of a debate in which several deputies spoke against the clause. The editors say the minutes did not keep all his arguments, and they plainly favour him."
   }
  ]
 }

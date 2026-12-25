@@ -74,6 +74,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 153,
+     "words": "MCCCXV — MCCCCII"
+    },
+    {
      "line": 751,
      "words": "III. (6823—1315) julio ind. XIII."
     },
@@ -174,7 +178,7 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "This is the first volume of Miklosich and Müller's collection, printed at Vienna by Carl Gerold in 1860 with help from the Imperial Academy of Sciences.",
+   "statement": "This is the first volume of Miklosich and Müller's collection, published at Vienna by Carl Gerold in 1860 with help from the Imperial Academy of Sciences.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -220,9 +224,9 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "This is the Patriarchate's own record. A condemned or disciplined party usually appears through the decision made about that party.",
+   "statement": "This is the Patriarchate's own record. A condemned or disciplined party often appears only through the decision made about that party.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 9668,
@@ -241,7 +245,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The Latin headings are the editors' summaries and their dates their own reckoning. Cite the Greek document itself, not the heading, for what was said.",
+   "statement": "The Latin headings are the editors' summaries, and a heading and the contents list can disagree on a year. Cite the Greek document itself for what was said.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -250,8 +254,8 @@
      "words": "XCVI. (6849— 1341) iulio ind. IX."
     },
     {
-     "line": 27997,
-     "words": "INDEX CHRONOLOGICUS."
+     "line": 28303,
+     "words": "1340, iulio. Synodus condemnat dogmata"
     }
    ]
   },
@@ -296,7 +300,7 @@
   {
    "id": "p1",
    "label": "A patriarch warns Constantinople against magic",
-   "ref": "Joannes XIV to the clergy of Constantinople, on incantations (printed pp. 184-188)",
+   "ref": "Joannes XIV to the clergy of Constantinople, on incantations (printed pp. 184-187)",
    "lines": [
     8841,
     8968
@@ -332,7 +336,7 @@
     "C7.S5"
    ],
    "establishes": "The patriarch tells the people that Amarantina had practised magic, confessed before the synod, and took the monastic habit, and that others came to confess. He urges all to leave such people and repent.",
-   "limit": "The Patriarchate's account of her case and confession, told to teach. Amarantina's own words are not given in the lines read as a separate document."
+   "limit": "The Patriarchate's account of her case and confession, told to teach. The patriarch speaks about her; the exhortation is his, not hers."
   },
   {
    "id": "p3",
@@ -351,8 +355,8 @@
     "C8.S4",
     "C8.S7"
    ],
-   "establishes": "The patriarch says the canons forbid marriages of the under-age, that such unions have brought early harm and death, and that a priest arranging one is deposed and a lay person excommunicated.",
-   "limit": "A prohibition shows the practice was troubling him. It does not say how common it was or what ages he had in mind in these lines."
+   "establishes": "The patriarch says the canons forbid marriages of children below puberty, that such unions bring untimely ruin and death, and that a priest arranging one is deposed and a lay person excommunicated.",
+   "limit": "A prohibition shows the practice was troubling him. It is no measure of how common it was."
   },
   {
    "id": "p4",
@@ -414,7 +418,7 @@
     "C6.S3"
    ],
    "establishes": "After the Count of Savoy brought the Pope's words on union, patriarchs and synod resolved on an ecumenical council. The patriarch summons the archbishop, insisting no syllable of doctrine will be given up.",
-   "limit": "An invitation stating one side's terms and hopes before any council. It does not show that a council met."
+   "limit": "An invitation stating one side's terms and hopes before any council. It is not evidence that the council met."
   },
   {
    "id": "p7",

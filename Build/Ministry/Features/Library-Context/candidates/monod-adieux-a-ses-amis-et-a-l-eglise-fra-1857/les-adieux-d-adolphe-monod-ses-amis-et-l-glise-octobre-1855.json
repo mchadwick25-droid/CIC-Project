@@ -1,0 +1,437 @@
+{
+ "schema_version": 1,
+ "work_key": "monod-adieux-a-ses-amis-et-a-l-eglise-fra-1857/les-adieux-d-adolphe-monod-ses-amis-et-l-glise-octobre-1855",
+ "file": "monod_adieux-a-ses-amis-et-a-l-eglise-fra_1857.txt",
+ "title": "Adolphe Monod's farewell addresses to his friends and the Church (1855-1856, in French)",
+ "row_ids": [
+  "monod_adieux-a-ses-amis-et-a-l-eglise-fra_1857--les-adieux-d-adolphe-monod-a-ses-amis-et-a-l-eglise-octobre"
+ ],
+ "work_lines": [
+  78,
+  6258
+ ],
+ "in_brief": "A dying French Protestant pastor speaks to family and friends on Sundays after communion, partly in two series: a dying man's regrets and the results of his faith. Others wrote the addresses down from memory and notes; he revised only one. The text is in French.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "date",
+   "statement": "The unsigned preface says Monod gave these addresses in autumn 1855 and winter 1856, on Sundays from 14 October 1855 to 30 March 1856.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "Les discours qu'on va lire ont été"
+    },
+    {
+     "line": 125,
+     "words": "la première eut lieu le 14 octobre 1855,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The preface says that after learning in late September 1855 how grave his illness was, Monod resolved to take weekly communion with friends and to exhort them then.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "C'est vers la fin de septembre (1855)"
+    },
+    {
+     "line": 110,
+     "words": "quand un ami, son collègue"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The first hearers were Monod's family and a few friends, thirty to forty people in all, gathered in his sickroom.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "d'amis, en tout de trente à quarante personnes"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "These are short sickbed addresses given after the Lord's Supper, within a service of invocation, hymn, prayer, Bible reading and distribution.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 158,
+     "words": "Une invocation, un"
+    },
+    {
+     "line": 161,
+     "words": "M. Monod prenait"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "relationship",
+   "statement": "The preface says pastors of the Reformed, Lutheran, Independent and Wesleyan churches in turn led the communion at his bedside.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 136,
+     "words": "tour à tour des pasteurs des Églises Réformée"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Monod wrote none of them out as a finished text beforehand. His children and others rebuilt them from memory and full notes, at first without his knowing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 348,
+     "words": "par l'auteur. Dès l'origine, les enfants de M. Monod"
+    },
+    {
+     "line": 353,
+     "words": "travail se fit d'abord à l'insu même de M. Monod"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The preface says only the twentieth address, on Scripture, was revised by Monod, who had it read to him twice and corrected it considerably.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 355,
+     "words": "seul de ces discours revu par lui est le vingtième"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The preface says the first address was written from memory and not every word is preserved. It vouches that the words given are Monod's, though a few passages were very slightly changed for clarity.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 375,
+     "words": "avec une assez grande exactitude; le premier seul a été"
+    },
+    {
+     "line": 381,
+     "words": "ses paroles. Et si, dans ces exhortations familières"
+    },
+    {
+     "line": 386,
+     "words": "Quelques passages ont paru exiger"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Monod speaks as a dying pastor. Two series, one on a dying man's regrets and one on the main results of his faith, draw on that position.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 226,
+     "words": "il donna, sous le nom de Regrets d'un mourant, des"
+    },
+    {
+     "line": 228,
+     "words": "naître les principaux Résultats"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "In the address on Scripture he declares an unshakeable conviction that when Scripture speaks, God speaks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4849,
+     "words": "inébranlable que quand l'Écriture parle, c'est Dieu"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "In the third address he quotes at length the Reformed churches' confession of faith on the Lord's Supper and appeals to Calvin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 874,
+     "words": "Calvin dit quelque part que la"
+    },
+    {
+     "line": 906,
+     "words": "Il y a dans notre confession de foi"
+    },
+    {
+     "line": 955,
+     "words": "étaient prises de la confession de foi des"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The addresses and the preface are in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 513,
+     "words": "TOUT DANS L'ÉCRITURE EST IDÉAL"
+    },
+    {
+     "line": 89,
+     "words": "Les discours qu'on va lire"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The text held is an uncorrected scan of the Paris edition published by Ch. Meyrueis in 1857, with many misread letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Paris: Librairie de Ch. Meyrueis"
+    },
+    {
+     "line": 8,
+     "words": "Nothing else was stripped"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "authorship",
+   "statement": "The addresses are Adolphe Monod's. The preface is unsigned and speaks of him in the third person, with open admiration.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 82,
+     "words": "M. Adolphe Monod a été enlevé à l'Église le 6"
+    },
+    {
+     "line": 380,
+     "words": "M. Monod, au moins de n'avoir donné que"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "The sickroom was probably in Paris. He names Paris as the third place of his ministry, and tells the friends in his room that together they could stir all Paris.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4846,
+     "words": "dix ans chacune : Lyon, Montauban, Paris"
+    },
+    {
+     "line": 1023,
+     "words": "monde comme les douze apôtres? Nous remuerions"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "An English translation of all twenty-five addresses, made from the fifth Paris edition and printed at New York in 1873, is also held. It can help where this scan is garbled.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "TRANSLATED  FROM  THE  FIFTH  PARIS  EDITION",
+     "file": "monod_parting-words-to-his-friends-and-the-church_1873.txt"
+    },
+    {
+     "file": "monod_parting-words-to-his-friends-and-the-church_1873.txt",
+     "line": 76,
+     "words": "to  Act  of  Congress,  in  tlie  year  1873"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why take communion often",
+   "ref": "Address III, 28 October 1855",
+   "lines": [
+    853,
+    1038
+   ],
+   "anchor": {
+    "line": 864,
+    "words": "C'est un grand mal que la"
+   },
+   "speaker": "Adolphe Monod",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He calls his church's rare communion a great evil, cites Calvin and early Christian practice for frequent celebration, and quotes the Reformed confession on spiritual feeding on Christ.",
+   "limit": "A dying Reformed pastor's view; the account of early practice is his reading of Calvin and Acts."
+  },
+  {
+   "id": "p2",
+   "label": "Glorifying God while suffering",
+   "ref": "Address VI, 18 November 1855",
+   "lines": [
+    1308,
+    1455
+   ],
+   "anchor": {
+    "line": 1391,
+    "words": "Souffrir beaucoup est un privilège"
+   },
+   "speaker": "Adolphe Monod",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "He holds that sufferers are specially called to glorify God, that patient suffering gives God a glory they could not otherwise give, and that much suffering is a special privilege, though the flesh drags.",
+   "limit": "Said of the Christian's own suffering by a man in pain. It speaks of what suffering can serve, more than of why God sends it."
+  },
+  {
+   "id": "p3",
+   "label": "Lay up faith before you need it",
+   "ref": "Address VIII, 3 December 1855",
+   "lines": [
+    1607,
+    1795
+   ],
+   "anchor": {
+    "line": 1744,
+    "words": "Il faut amasser jour après jour"
+   },
+   "speaker": "Adolphe Monod",
+   "questions": [],
+   "establishes": "He says faith is won by long prayer and practice, and that the struggle at the end is harder than he had expected, though God holds him up.",
+   "limit": "His own testimony and counsel to the friends around his bed."
+  },
+  {
+   "id": "p4",
+   "label": "Sin and resting on Christ alone",
+   "ref": "Address X, December 1855",
+   "lines": [
+    2021,
+    2241
+   ],
+   "anchor": {
+    "line": 2213,
+    "words": "nul mélange de mes œuvres"
+   },
+   "speaker": "Adolphe Monod",
+   "questions": [
+    "C4.S1",
+    "C14.S1"
+   ],
+   "establishes": "He says no one grasps the depth of sin, and that God never sends a person more suffering than their own sins deserve. He renounces his own works and relies solely on Christ's sacrifice.",
+   "limit": "A dying Reformed preacher's conviction, reached through one friend's losses. His hard saying on suffering is his own reading of Scripture, set beside his view that such pain also teaches the Church.",
+   "read_with": "Address VI (p2), where he calls suffering a privilege"
+  },
+  {
+   "id": "p5",
+   "label": "What a dying man wishes he had done with time",
+   "ref": "Address XVI, 27 January 1856",
+   "lines": [
+    3653,
+    3909
+   ],
+   "anchor": {
+    "line": 3743,
+    "words": "but de la vie ailleurs; que nous vivons, non pas pour"
+   },
+   "speaker": "Adolphe Monod",
+   "questions": [
+    "C12.S7"
+   ],
+   "establishes": "He says time belongs to God and that we live not to be happy on earth but to glorify God, and counsels seizing occasions, using method and caring for the body.",
+   "limit": "Pastoral counsel from one sickbed; the scan of these pages is badly garbled in places."
+  },
+  {
+   "id": "p6",
+   "label": "Regrets about prayer",
+   "ref": "Address XVII",
+   "lines": [
+    3913,
+    4211
+   ],
+   "anchor": {
+    "line": 3917,
+    "words": "LES REGRETS D'UN MOUHANT"
+   },
+   "speaker": "Adolphe Monod",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He regrets how little he prayed, sets Christians' brief habits against Scripture's promises, points to earlier saints, and asks hearers to say, Lord, teach me to pray.",
+   "limit": "His self-examination and advice; the examples from church history, and the footnote on Luther, are used to exhort."
+  },
+  {
+   "id": "p7",
+   "label": "God's word in human words",
+   "ref": "Address XX, 24 February 1856",
+   "lines": [
+    4803,
+    5194
+   ],
+   "anchor": {
+    "line": 4987,
+    "words": "mot à mot, sans influence du caractère personnel ou"
+   },
+   "speaker": "Adolphe Monod",
+   "questions": [
+    "C5.S3a"
+   ],
+   "establishes": "He calls Scripture God's infallible word, yet grants its human marks, even Paul's unsure memory. He holds it was not dictated word for word, and compares it with the two natures of Christ.",
+   "limit": "The one address he revised himself; a confession of faith in Scripture's full authority, not a historical study."
+  },
+  {
+   "id": "p8",
+   "label": "His last address: God is love",
+   "ref": "Address XXV, 30 March 1856",
+   "lines": [
+    6113,
+    6258
+   ],
+   "anchor": {
+    "line": 6140,
+    "words": "que pour m'occuper de Tamour de Dieu"
+   },
+   "speaker": "Adolphe Monod",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "In a closing prayer he rests only on Christ's blood, not on his works or preaching, and says he knows he will enter with Christ. He thanks God and commends his friends.",
+   "limit": "One man's assurance near death; it is a prayer, not an argument about assurance."
+  }
+ ]
+}

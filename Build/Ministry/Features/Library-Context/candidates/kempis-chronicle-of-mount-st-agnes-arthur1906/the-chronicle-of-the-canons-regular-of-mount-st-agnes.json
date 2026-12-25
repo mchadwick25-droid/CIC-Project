@@ -1,0 +1,382 @@
+{
+ "schema_version": 1,
+ "work_key": "kempis-chronicle-of-mount-st-agnes-arthur1906/the-chronicle-of-the-canons-regular-of-mount-st-agnes",
+ "file": "kempis_chronicle-of-mount-st-agnes_arthur1906.txt",
+ "title": "The Chronicle of the Canons Regular of Mount St. Agnes",
+ "row_ids": [
+  "kempis_chronicle-of-mount-st-agnes_arthur1906--the-chronicle-of-the-canons-regular-of-mount-st-agnes"
+ ],
+ "work_lines": [
+  290,
+  5434
+ ],
+ "in_brief": "Thomas of Kempen's short history of his own house near Zwolle: its founding, building, elections, hardships and deaths. Another hand carries it to 1477. The 1906 English volume also gives his notes on wider events and, added by the translator, a letter about Windesheim.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The translator says there is no doubt the chronicle is authentically Thomas à Kempis's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 236,
+     "words": "there is no doubt as to the authenticity"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A printed note marks where Thomas's chronicle of the house ends and says the rest was done by another, unnamed here.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3409,
+     "words": "SO FAR THE CHRONICLE WAS WRITTEN BY THOMAS OF KEMPEN"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Thomas's part runs into 1471, the year he died. The translator says an anonymous writer added the last nine Latin pages, which reach 1477.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 239,
+     "words": "The last nine pages of the Latin text"
+    },
+    {
+     "line": 3392,
+     "words": "In the year of the Lord 1471"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Thomas says some of the brothers wished him to write of the house's beginning, as a comfort to the living and a memorial for those to come.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 293,
+     "words": "The pious desire of certain of our Brothers"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "He names three kinds of source: what he saw himself, what elders of the house told him, and the writings of others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 298,
+     "words": "I have gathered together a few things"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Thomas writes as a member of the house. He says he came from Deventer in 1399, as a scholar, and asked to stay.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1103,
+     "words": "In this same year, I, Thomas of Kempen"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "It is written first for the brothers of the house, those then alive and those who would come after them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 294,
+     "words": "short chronicle concerning the beginning of our House"
+    },
+    {
+     "line": 296,
+     "words": "a memorial for"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "A house chronicle arranged mostly by year: foundation, priors, buildings and, very often, the deaths of members with short accounts of their lives.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1047,
+     "words": "In the year 1399, after Easter"
+    },
+    {
+     "line": 1504,
+     "words": "In the year 1421 there was a notable pestilence"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "In 1906 the translator says the only text is the one Peter and John Beller published at Antwerp in 1621, and that ordinary collected works leave the chronicle out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 233,
+     "words": "the only text"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is J. P. Arthur's English from the Latin. Spellings of names follow the Latin text, except for evident printing errors and names the writer had translated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 264,
+     "words": "It will be seen that the spelling"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The original is Latin; the translator says no English translation of the chronicle had appeared before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 231,
+     "words": "of which no English translation has yet appeared"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The volume's later parts are not all about this house or by Thomas: they include notes on outside events and a letter whose closing note names William Voern (Vorniken) as writer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3713,
+     "words": "CONCERNING MATTERS NOT"
+    },
+    {
+     "line": 253,
+     "words": "William Voern, or Vorniken"
+    },
+    {
+     "line": 5435,
+     "words": "which letter was written by the venerable Father William"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The chapter on indulgences at Rome is a letter from Brother Everard Swane to priors and fathers, not the chronicler's own voice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4704,
+     "words": "from Brother Everard Swane of the House"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The translation prints 1479 for Florentius becoming bishop, yet says he died in 1393 after twelve years' rule; check such dates before using them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3723,
+     "words": "In the year of the Lord 1479"
+    },
+    {
+     "line": 4014,
+     "words": "In the year of the lord 1393"
+    },
+    {
+     "line": 4018,
+     "words": "twelve years and five months"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The translator points readers to Thomas's lives of the New Devotion's founders for more about some brothers named here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 272,
+     "words": "Further accounts of the lives"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "translator's note and preface, lines 222-320, for when Thomas wrote his part"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he wrote, and Gerard Groote finds the place",
+   "ref": "preface and ch. 1",
+   "lines": [
+    290,
+    452
+   ],
+   "anchor": {
+    "line": 298,
+    "words": "I have gathered together a few things"
+   },
+   "speaker": "Thomas à Kempis",
+   "questions": [
+    "C6.S9",
+    "C16.S1"
+   ],
+   "establishes": "His aim and sources, the first brothers from Zwolle, Groote's preaching, and the choice of the hill.",
+   "limit": "Written by a member of the house about its own founders; he came after these events and reports them admiringly."
+  },
+  {
+   "id": "p2",
+   "label": "Poverty, food and mockery in the first years",
+   "ref": "ch. 4",
+   "lines": [
+    644,
+    748
+   ],
+   "anchor": {
+    "line": 650,
+    "words": "Who can tell how poor"
+   },
+   "speaker": "Thomas à Kempis",
+   "questions": [
+    "C12.S1",
+    "C12.S6"
+   ],
+   "establishes": "Coarse food and clothing, hard labour, gifts from friends, and the scorn the early brothers met.",
+   "limit": "One house's memory of its early days, told to edify."
+  },
+  {
+   "id": "p3",
+   "label": "Building, book copying and Thomas's arrival",
+   "ref": "ch. 8",
+   "lines": [
+    1042,
+    1111
+   ],
+   "anchor": {
+    "line": 1094,
+    "words": "appointed certain Brothers to write for sale"
+   },
+   "speaker": "Thomas à Kempis",
+   "questions": [
+    "C10.S7",
+    "C12.S3"
+   ],
+   "establishes": "The first prior's works, the labour of levelling the hill, copying books for sale, and the writer's own coming.",
+   "limit": "This concerns one monastery under its first prior."
+  },
+  {
+   "id": "p4",
+   "label": "Pestilence in the house",
+   "ref": "ch. 16",
+   "lines": [
+    1499,
+    1580
+   ],
+   "anchor": {
+    "line": 1504,
+    "words": "In the year 1421 there was"
+   },
+   "speaker": "Thomas à Kempis",
+   "questions": [
+    "C12.S4",
+    "C12.S5"
+   ],
+   "establishes": "The plague of 1421: who died, how the brothers prayed beside the dying, and where they were buried.",
+   "limit": "A list of one community's dead with praise of their lives; of the towns it says only that many people died."
+  },
+  {
+   "id": "p5",
+   "label": "Exile under the interdict",
+   "ref": "chs. 22-23",
+   "lines": [
+    1878,
+    2004
+   ],
+   "anchor": {
+    "line": 1883,
+    "words": "the strife between them that followed"
+   },
+   "speaker": "Thomas à Kempis",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "In a disputed bishopric the brothers kept the papal interdict, went to Frisia, and later returned.",
+   "limit": "Told by the side that obeyed the Apostolic See; he himself was among the exiles as sub-prior."
+  },
+  {
+   "id": "p6",
+   "label": "Choosing a prior and a sub-prior",
+   "ref": "ch. 26",
+   "lines": [
+    2322,
+    2388
+   ],
+   "anchor": {
+    "line": 2365,
+    "words": "So when he had been confirmed"
+   },
+   "speaker": "Thomas à Kempis",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "How this house elected a prior by separate votes with outside confirmation, and then chose Thomas sub-prior at sixty-seven.",
+   "limit": "Procedure in one house of canons regular in 1448."
+  },
+  {
+   "id": "p7",
+   "label": "The continuator's notice of Thomas",
+   "ref": "continuation, 1471",
+   "lines": [
+    3409,
+    3436
+   ],
+   "anchor": {
+    "line": 3426,
+    "words": "he wrote that complete copy of the Bible"
+   },
+   "speaker": "The anonymous continuator",
+   "questions": [],
+   "establishes": "A community member's account of Thomas's age, training, copying, little books for the young, and death.",
+   "limit": "A short memorial in praise of him, by a brother the volume leaves unnamed."
+  }
+ ]
+}

@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "Miller sends Franklin a collection of writings, leaving him free to burn, publish or alter them, and adds the Father's music book, mostly of his own compositions.",
+   "statement": "Miller sends Franklin a collection of writings, leaving him free to burn, publish or alter them. He adds the Father's music book, which he says holds most of the pieces the Father composed.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -87,7 +87,7 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a covering letter for a gift of writings and music, with news of the community and greetings.",
+   "statement": "It is a covering letter for a gift of writings and music, with news of how the community stood after the Father's death, and greetings.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -98,6 +98,10 @@
     {
      "line": 192,
      "words": "I have your kind Greeting communicated"
+    },
+    {
+     "line": 184,
+     "words": "As concerning our Oeconomy"
     }
    ]
   },
@@ -230,6 +234,32 @@
     {
      "line": 207,
      "words": "Peter Miller."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Miller says Beissel himself would never publish any tenets and protested against others, whose doing so, he says, increased division in the church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "for he himself would never"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "In 1912 Sachse reports no trace, in the American Philosophical Society's archives, of the music book Miller sent with the manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "No trace of this book is now to be found"
     }
    ]
   }

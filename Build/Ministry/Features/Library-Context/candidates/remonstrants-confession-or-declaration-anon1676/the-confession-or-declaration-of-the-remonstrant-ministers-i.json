@@ -1,0 +1,495 @@
+{
+ "schema_version": 1,
+ "work_key": "remonstrants-confession-or-declaration-anon1676/the-confession-or-declaration-of-the-remonstrant-ministers-i",
+ "file": "remonstrants_confession-or-declaration_anon1676.txt",
+ "title": "The Confession or Declaration of the Remonstrant ministers, in twenty-five chapters (English printing)",
+ "row_ids": [
+  "remonstrants_confession-or-declaration_anon1676--the-confession-or-declaration-of-the-remonstrant-ministers-2",
+  "remonstrants_confession-or-declaration_anon1676--the-confession-or-declaration-of-the-remonstrant-ministers"
+ ],
+ "work_lines": [
+  22,
+  14344
+ ],
+ "in_brief": "The Remonstrant ministers' statement of their faith in twenty-five chapters, issued after the Synod of Dort, when they had been dismissed and banished. A long preface says confessions do not bind consciences, and is meant to be read with the rest. The scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "It is issued in the name of the ministers called Remonstrants. The preface says all the brethren read and approved it, including those held in prison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "Ministers or Pastors,"
+    },
+    {
+     "line": 30,
+     "words": "are called REMONSTRANTS, or"
+    },
+    {
+     "line": 2486,
+     "words": "of all the Brethren, (not so much as"
+    },
+    {
+     "line": 2488,
+     "words": "Goals) all which jointly and severally"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Calder, a biographer of 1838 who favours the Remonstrants, says four ministers were chosen to draft it. Citing Limborch, he says Simon Episcopius did the writing at the others' request.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16596,
+     "words": "persons  chosen  by  the  brethren  to  draw  it  up  were",
+     "file": "calder_memoirs-of-simon-episcopius_1838.txt"
+    },
+    {
+     "line": 16601,
+     "words": "assigned  him,  and  drew  up  a  confession,",
+     "file": "calder_memoirs-of-simon-episcopius_1838.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Exile papers quoted by Tideman (1871) show the Dutch text reaching the directors in 1621, printed by January 1622, and Dutch and Latin copies received by May 1622.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8507,
+     "words": "Sept.  1621  lezen  wij",
+     "file": "tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt"
+    },
+    {
+     "line": 8527,
+     "words": "Wij verstaan dat sij in 't Nederduitsch",
+     "file": "tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt"
+    },
+    {
+     "line": 8574,
+     "words": "12 Duytsche Confessien in quarto",
+     "file": "tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The title page calls this an English translation of a work printed twice in Dutch and twice in Latin before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "Twice Printed in Dutch, Twice in Latine, and now"
+    },
+    {
+     "line": 49,
+     "words": "for its great worth Carefully Translated into English."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "This English printing was made in London for Francis Smith, at the Elephant and Castle in Cornhill.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52,
+     "words": "LOND O N,"
+    },
+    {
+     "line": 55,
+     "words": "Printed for Francis Smith at the Elephant and Casile"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A declaration of faith in twenty-five chapters with a long preface. The preface says such forms only set out what their authors believe, and bind no conscience as rules of faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42,
+     "words": "In XXV Chapters,"
+    },
+    {
+     "line": 1280,
+     "words": "to be had, to wit, for bare expositions of"
+    },
+    {
+     "line": 1271,
+     "words": "the same as Rules of Faith, either"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The preface says it answers charges that they hid errors, and shows why they opposed fatal predestination, a stand for which, they say, they were dismissed and banished.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2520,
+     "words": "clear and uniform - Judgment touching"
+    },
+    {
+     "line": 2942,
+     "words": "Dort, to be dismist with reproach, to"
+    },
+    {
+     "line": 2977,
+     "words": "our Country, and Banished for ever, for."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It speaks for the losing side after the Synod of Dort. The preface says the synod condemned them unheard and calls its predestination teaching a fiction hurtful to religion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2422,
+     "words": "deed cited in their Conventicle of Doxt,"
+    },
+    {
+     "line": 2423,
+     "words": "they very lately condemned,yetunheard,"
+    },
+    {
+     "line": 2866,
+     "words": "shed in the Synod of Doxt, as some"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The preface is addressed to the Christian reader, and the authors say they wish to testify to the whole Christian world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 377,
+     "words": "Christian Reader."
+    },
+    {
+     "line": 2431,
+     "words": "stian World, of their manifest calumnie,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "It rests its teaching on Scripture, cited in the margins, but was deliberately not framed in bare Scripture words, so that no one could say they hid meanings behind them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2555,
+     "words": "not in meer- Scripture-Words, lest we"
+    },
+    {
+     "line": 3901,
+     "words": "rich. them * alone,as by Touchstones and firm"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The authors say they added no curses on persons, only stated their view or rejected errors with moderation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3016,
+     "words": "Lastly, we have no where added to"
+    },
+    {
+     "line": 3020,
+     "words": "thread-bare worn, Dammam, We"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Calder says the work sold 2,800 copies in a month and that Grotius, after reading it, praised it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16663,
+     "words": "space  of  one  month,  two  thousand  eight  hundred",
+     "file": "calder_memoirs-of-simon-episcopius_1838.txt"
+    },
+    {
+     "line": 16657,
+     "words": "saying,  \"  I  hope  the  Confession  will  do  us  service",
+     "file": "calder_memoirs-of-simon-episcopius_1838.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Calder says two ministers objected to publishing any confession, as an infringement of Christian liberty; they had left the Remonstrants or refused to act with them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16614,
+     "words": "ministers  objected  to  it,  and  that  on  the",
+     "file": "calder_memoirs-of-simon-episcopius_1838.txt"
+    },
+    {
+     "line": 16618,
+     "words": "as  they  had  left  the  Remonstrants,  or  had  refused",
+     "file": "calder_memoirs-of-simon-episcopius_1838.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held copy is a rough microfilm scan with garbled words, stray margin marks and some lost lines. Check any quotation against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "some lost lines; the title-page block and the contents carry heavy noise"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Tideman (1871) calls the Latin the original text. Following Brandt, he says Uytenbogaert made the Dutch version, finishing in August 1621, though a letter of Episcopius names another man at work on it.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8579,
+     "words": "dagen  de  Belijdenis  met",
+     "file": "tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt"
+    },
+    {
+     "line": 8587,
+     "words": "Latijnsche  tekst",
+     "file": "tideman_stichting-der-remonstrantsche-broederschap-nld_1871.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The authors say they never want the preface separated from the Declaration. It explains how they mean the chapters to be used, so read the two together.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4305,
+     "words": "would never have at any time seycred or"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and preface (lines 22-60, 377-400, 2400-3030), and Calder's account of the drafting (lines 16540-16670)"
+  },
+  {
+   "field": "date",
+   "looked_in": "the year of this English printing: title page lines 22-60; only the repository's file header gives one"
+  },
+  {
+   "field": "transmission",
+   "looked_in": "who made the English translation: title page, contents, errata and opening of the preface (lines 22-400)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Confessions state belief and do not bind it",
+   "ref": "Preface, on the right use of confessions",
+   "lines": [
+    1150,
+    1390
+   ],
+   "anchor": {
+    "line": 1280,
+    "words": "to be had, to wit, for bare expositions of"
+   },
+   "speaker": "The Remonstrant ministers, in their preface",
+   "questions": [
+    "C6.S3",
+    "C5.S1d"
+   ],
+   "establishes": "Forms of confession should have no unquestionable authority; they show what their authors believe, not what must be believed, and the authors say the earliest church creeds did the same.",
+   "limit": "The authors' view of creeds, argued partly against how Dort's side used them. Their claim about early creeds is not a historical study."
+  },
+  {
+   "id": "p2",
+   "label": "Why they publish: Dort, dismissal and banishment",
+   "ref": "Preface, causes of the declaration",
+   "lines": [
+    2405,
+    3030
+   ],
+   "anchor": {
+    "line": 2942,
+    "words": "Dort, to be dismist with reproach, to"
+   },
+   "speaker": "The Remonstrant ministers, in their preface",
+   "questions": [
+    "C6.S5",
+    "C4.S3"
+   ],
+   "establishes": "They say Dort condemned them unheard, they were put from their places and banished for refusing to stay silent, and they publish to answer slanders, adding no curses on persons.",
+   "limit": "The banished party's own account of the synod and the state's action. The other side is not heard here."
+  },
+  {
+   "id": "p3",
+   "label": "Scripture alone as the rule, open to all to read",
+   "ref": "Chapter 1, paragraphs 10-18",
+   "lines": [
+    3891,
+    4345
+   ],
+   "anchor": {
+    "line": 3901,
+    "words": "rich. them * alone,as by Touchstones and firm"
+   },
+   "speaker": "The Remonstrant ministers",
+   "questions": [
+    "C5.S1d",
+    "C6.S3",
+    "C5.S6b",
+    "C5.S2a",
+    "C5.S2b"
+   ],
+   "establishes": "The canonical books alone try controversies; no visible judge binds consciences; unlearned readers should search them; the best reading gives the native, literal sense, which should not be drawn from creeds or councils.",
+   "limit": "One church's doctrine of Scripture from 1621, stated against claims for a judge or binding synod."
+  },
+  {
+   "id": "p4",
+   "label": "Adam's sin, its effect on all, and the remedy",
+   "ref": "Chapter 7, paragraph 4",
+   "lines": [
+    6716,
+    6815
+   ],
+   "anchor": {
+    "line": 6746,
+    "words": "cepted, are by this one only Sin of Adam"
+   },
+   "speaker": "The Remonstrant ministers",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Through Adam's one sin all except Christ are born liable to death and lack true righteousness, but God has provided a free remedy in Christ; they reject using this to ground reprobation.",
+   "limit": "Their own teaching on original sin, stated against those at Dort who, they say, used it to ground a decree of reprobation."
+  },
+  {
+   "id": "p5",
+   "label": "Grace is needed for all good, yet can be resisted",
+   "ref": "Chapter 17, paragraphs 5-8",
+   "lines": [
+    11052,
+    11298
+   ],
+   "anchor": {
+    "line": 11087,
+    "words": "grace of Godis t the beginning,"
+   },
+   "speaker": "The Remonstrant ministers",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "No one has saving faith from free will; grace begins, carries on and completes all good; people may still resist it, and God calls sincerely, with no decree of absolute reprobation beforehand.",
+   "limit": "Their side of the dispute with Dort, argued from Scripture. It does not give the Contra-Remonstrants' own wording."
+  },
+  {
+   "id": "p6",
+   "label": "Baptism and the Lord's Supper",
+   "ref": "Chapter 23, paragraphs 3-5",
+   "lines": [
+    12883,
+    13095
+   ],
+   "anchor": {
+    "line": 12890,
+    "words": "whereby all in Covenant (without any"
+   },
+   "speaker": "The Remonstrant ministers",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Baptism admits all in covenant, without difference of age or sex; the Supper is a thankful memorial and communion with Christ crucified, with no change of bread and wine into body and blood.",
+   "limit": "A statement of doctrine, not a description of how often or how their congregations held these rites."
+  },
+  {
+   "id": "p7",
+   "label": "No bodily punishment for heresy",
+   "ref": "Chapter 24, paragraph 9",
+   "lines": [
+    13769,
+    13815
+   ],
+   "anchor": {
+    "line": 13777,
+    "words": "extend it unto bodily and capital"
+   },
+   "speaker": "The Remonstrant ministers",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Those who extend church discipline to bodily or capital punishment for so-called heresy take unlawful power over consciences; defenders of killing heretics or persecution for conscience sin gravely.",
+   "limit": "A principle stated by people then suffering banishment and prison. It shows what they held, in their own cause."
+  },
+  {
+   "id": "p8",
+   "label": "Synods and the Christian magistrate",
+   "ref": "Chapter 25",
+   "lines": [
+    13845,
+    14145
+   ],
+   "anchor": {
+    "line": 14124,
+    "words": "Fines, muchiless by Banisbments,"
+   },
+   "speaker": "The Remonstrant ministers",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Synods may help if judged only by God's word and free to speak and revise; the magistrate may call and preside, but must not enforce decrees by force or trouble peaceful separate worship.",
+   "limit": "Their rules for councils and rulers, written after Dort. It shows what they thought should happen, not what any synod or magistrate did."
+  }
+ ]
+}

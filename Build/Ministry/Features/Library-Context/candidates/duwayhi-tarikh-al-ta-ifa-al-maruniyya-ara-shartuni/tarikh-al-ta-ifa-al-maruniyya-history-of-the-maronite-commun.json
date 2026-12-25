@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "transmission",
-   "statement": "To the first part the editor added selected events from Duwayhi's chronicle, running from the rise of Islam, plus further material from other chronicles that he says he marked off.",
+   "statement": "To the first part the editor added selected events from Duwayhi's chronicle, items from other chronicles that he says he marked off, and material on the Maronite monastic order.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -68,6 +68,10 @@
     {
      "line": 3860,
      "words": "غير الموٴلف بماتين الملامتين"
+    },
+    {
+     "line": 295,
+     "words": "ضمت ما تبسر لي جعه من تاريخ الرهبانية"
     }
    ]
   },
@@ -172,7 +176,7 @@
   {
    "id": "c15",
    "field": "date",
-   "statement": "The biography printed with it lists three books on the Maronite community among works he wrote after his election as patriarch, an office it says he held almost thirty-four years.",
+   "statement": "The biography printed with it, condensed from one by Patriarch Simeon Awwad, lists three books on the Maronite community among works written after his election as patriarch, an office held almost thirty-four years.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -187,26 +191,34 @@
     {
      "line": 842,
      "words": "ارب وثلاثين سنة الا"
+    },
+    {
+     "line": 909,
+     "words": "لصت هذه الترحجمة عن ترججمة من تاليف"
     }
    ]
   },
   {
    "id": "c9",
    "field": "language",
-   "statement": "The book is in Arabic. The editor kept its wording partly to show the state of Arabic among people who were still new to it after leaving Syriac.",
+   "statement": "The book is in Arabic, written in Syriac letters in the two copies the editor relied on. He kept its wording partly to show the Arabic of people newly come from Syriac.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 239,
      "words": "اعران الأول اطلاع القرّاء على حال العربية"
+    },
+    {
+     "line": 218,
+     "words": "ولا تلف عا الا في امور جزنمة"
     }
    ]
   },
   {
    "id": "c10",
    "field": "edition",
-   "statement": "Shartuni relied on two closely agreeing copies, one from the Louaize monastery and one belonging to a priest of the Jbeil district. He says he changed wording only where grammar or clear sense required it.",
+   "statement": "Shartuni relied on two closely agreeing copies, one from the Louaize monastery and one supplied by a priest of the Jbeil district. He says he changed wording only where grammar or clear sense required it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

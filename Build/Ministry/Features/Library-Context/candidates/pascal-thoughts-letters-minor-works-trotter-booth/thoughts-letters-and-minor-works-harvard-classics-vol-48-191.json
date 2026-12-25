@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The writings are presented as Pascal's. W. F. Trotter translated the Thoughts, M. L. Booth the letters and O. W. Wight the minor works.",
+   "statement": "The writings are presented as Pascal's; two letters are from him and his sister Jacqueline together. W. F. Trotter translated the Thoughts, M. L. Booth the letters and O. W. Wight the minor works.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -51,6 +51,10 @@
     {
      "line": 31,
      "words": "TRANSLATED BY O W WIGHT"
+    },
+    {
+     "line": 15871,
+     "words": "LETTER FROM PASCAL AND His SISTER JACQUELINE"
     }
    ]
   },
@@ -188,7 +192,7 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "The introduction says Pascal attacked Jesuit morality in eighteen pseudonymous Provincial Letters. In a polemical fragment here Pascal answers a condemnation of 'my Letters' at Rome.",
+   "statement": "The introduction says Pascal attacked Jesuit morality in eighteen pseudonymous Provincial Letters. In a polemical fragment here he writes that if 'my Letters' are condemned at Rome, what they condemn is condemned in heaven.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -256,7 +260,7 @@
   {
    "id": "c14",
    "field": "language",
-   "statement": "The volume is an English translation, with scattered Latin quotations that footnotes render into English.",
+   "statement": "The volume is an English translation with scattered Latin quotations, some of them put into English in footnotes.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -267,6 +271,10 @@
     {
      "line": 3191,
      "words": "Quid fict hominibiis"
+    },
+    {
+     "line": 3206,
+     "words": "What will happen to men who"
     }
    ]
   },

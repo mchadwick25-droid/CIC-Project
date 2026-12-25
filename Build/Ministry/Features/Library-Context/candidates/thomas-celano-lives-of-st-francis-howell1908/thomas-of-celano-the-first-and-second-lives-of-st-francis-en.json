@@ -84,10 +84,14 @@
   {
    "id": "c6",
    "field": "authorship",
-   "statement": "Howell argues the Second Life's companions might almost be called its authors, with Thomas as editor shaping their material and adding some of his own.",
+   "statement": "Howell calls the Second Life a supplement to the First. He says its companions might almost be described as its authors, with Thomas as editor shaping their material and adding some of his own.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 217,
+     "words": "the Second Life, which is in the nature of a"
+    },
     {
      "line": 219,
      "words": "We might almost go so far as to describe them"
@@ -136,8 +140,8 @@
      "words": "biography. The primary object of the author"
     },
     {
-     "line": 521,
-     "words": "putting before them selected incidents and say-"
+     "line": 528,
+     "words": "putting before them selected incidents and"
     }
    ]
   },
@@ -183,8 +187,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 532,
-     "words": "Miracles, moreover, were demanded as the creden-"
+     "line": 539,
+     "words": "Miracles, moreover, were demanded as the"
     },
     {
      "line": 550,
@@ -300,8 +304,8 @@
    "label": "The first brothers' poverty, work and discipline",
    "ref": "First Life, Part I, ch. 15",
    "lines": [
-    2228,
-    2377
+    2229,
+    2375
    ],
    "anchor": {
     "line": 2305,
@@ -369,7 +373,7 @@
    "questions": [
     "C12.S5"
    ],
-   "establishes": "Francis asks for praises and John's Gospel, lies on sackcloth and ashes, and dies; brothers and townspeople grieve and rejoice over the marks on his body.",
+   "establishes": "Francis asks for praises and John's Gospel, is laid on sackcloth sprinkled with ashes, and dies. The townspeople sing; the brothers weep, then turn to joy at the marks on his body.",
    "limit": "A saint's death shaped to edify; it shows how one community framed its grief."
   },
   {
@@ -381,15 +385,15 @@
     11515
    ],
    "anchor": {
-    "line": 11432,
-    "words": "dishonoured the holy Re-"
+    "line": 11439,
+    "words": "dishonoured the holy"
    },
    "speaker": "Thomas of Celano, with sayings and a prayer of Francis",
    "questions": [
-    "C6.S8"
+    "C14.S5"
    ],
    "establishes": "Francis praises brothers' humble apologies, curses those who shame the Order by evil example, and foretells a time when it will be ill spoken of.",
-   "limit": "Written years after Francis's death to admonish the brothers; words put in Francis's mouth reach us through the writer."
+   "limit": "Written years after Francis's death, with the writer's own warnings added; the words put in Francis's mouth reach us through him."
   },
   {
    "id": "p7",

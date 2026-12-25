@@ -1,0 +1,380 @@
+{
+ "schema_version": 1,
+ "work_key": "christian-east-v4-no4-november-1923/pan-orthodox-conference-of-constantinople-1923-decisions-in",
+ "file": "christian-east_v4-no4-november-1923.txt",
+ "title": "Decisions of the Pan-Orthodox Conference at Constantinople (1923)",
+ "row_ids": [
+  "christian-east_v4-no4-november-1923--pan-orthodox-conference-of-constantinople-1923-decisions-in"
+ ],
+ "work_lines": [
+  424,
+  942
+ ],
+ "in_brief": "Resolutions of a 1923 Orthodox conference under Patriarch Meletios IV, on the calendar, clergy marriage, church discipline and the imprisoned Patriarch Tikhon. Five of nine self-governing churches were represented. The quarterly's introduction doubts early general acceptance. The English scan is damaged in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The decisions speak as resolutions of the Pan-Orthodox Conference in Constantinople, meeting under the presidency of the Ecumenical Patriarch Meletios IV.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 615,
+     "words": "The Pan-Orthodox Conference in Constantinople, meeting under the Presidency"
+    },
+    {
+     "line": 616,
+     "words": "of His All-Holiness the Ecumenical Patriarch, Meletios IV."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The resolutions cite sessions held in May and June 1923.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 683,
+     "words": "its sessions of May 23rd and June 5th, 1923"
+    },
+    {
+     "line": 884,
+     "words": "according to its session of June Ist, 1923"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "According to the quarterly's introduction, the conference answered Meletios IV's February encyclical, whose first aims were calendar reform and relief from the many weekday feasts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 489,
+     "words": "The Conference came into being in response to the Encyclical"
+    },
+    {
+     "line": 491,
+     "words": "first objects being specified as the need"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The introduction reports delegates from five of nine autocephalous churches. Alexandria, Antioch, Jerusalem and Russia sent none, though the Russian Bishop Alexander of the Aleutian Islands attended without special authorisation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 507,
+     "words": "The Conference thus consisted of delegates of five out of the nine autocephalous"
+    },
+    {
+     "line": 508,
+     "words": "The Patriarchates of Alexandria, Antioch, Jerusalem and Russia sent"
+    },
+    {
+     "line": 501,
+     "words": "The Russian Bishop Alexander of"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The introduction reports the conference's own declaration that its decisions needed acceptance, also by churches not represented, to be valid.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 510,
+     "words": "that to obtain validity its decisions must be accepted"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "The text is a set of numbered resolutions, several stating reasons from Scripture and canons, with some carried unanimously and one group partly by majority.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 748,
+     "words": "deduced from the words of Scripture (1 Cor. ix. 5)"
+    },
+    {
+     "line": 749,
+     "words": "resolves, in part unanimously"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The held text stands in The Christian East, November 1923. The introduction cites a volume of proceedings and decisions from the Patriarchal Press, Constantinople.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 459,
+     "words": "and decisions Of which have been published recently"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "An editor's note says J. A. Douglas, then in the East, sent in the transactions of the conference, and that the Junior Editor alone compiled the number.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "Editor is alone responsible, the Rev. J. A. Douglas"
+    },
+    {
+     "line": 111,
+     "words": "the very important transactions of the Pan-Orthodox Conference"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The held English of the decisions is a translation, as the introduction itself calls it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 483,
+     "words": "cursory perusal of the translation appended below"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The introduction is written from an Anglican standpoint. It says Anglicans should not give an opinion on whether the proposed changes are desirable.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 603,
+     "words": "That we Anglicans should express"
+    },
+    {
+     "line": 605,
+     "words": "alike a mistake and an intrusion"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The 1923 introducer expected no immediate, unanimous adoption by the autocephalous churches, seeing material for vigorous controversy in the decisions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 601,
+     "words": "they contain material for very vigorous controversy"
+    },
+    {
+     "line": 602,
+     "words": "their immediate and unanimous adoption by the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "audience",
+   "statement": "The introduction offers its estimate and summary of the conference to readers of The Christian East.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 487,
+     "words": "interest to readers of THE CHRISTIAN East"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The marriage rulings for clergy claim canonical force only until a Pan-Orthodox Synod, which alone could give them catholic validity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 762,
+     "words": "This measure is held of canonical force until the summoning"
+    },
+    {
+     "line": 763,
+     "words": "to which alone it belongs to give this enactment Catholic validity"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is damaged, above all in numbers and footnotes; for instance the century leap-year rule reads 'divided by mine'. Check figures against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 648,
+     "words": "leap years when, divided by mine"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The introduction says the conference did not advise adopting the Gregorian Calendar, as newspapers reported, though its new calendar would give fixed feasts the same dates as Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 533,
+     "words": "It is true that the Conference"
+    },
+    {
+     "line": 534,
+     "words": "has not, as the Times and other journals have stated"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "introduction, decisions and editor's note (lines 105-113, 424-942) for the translator and the introduction's writer by name"
+  },
+  {
+   "field": "language",
+   "looked_in": "lines 424-942 for the original language of the proceedings; the Greek heading at line 426 is damaged in the scan"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the conference met, who came, and its standing",
+   "ref": "Introduction to the decisions",
+   "lines": [
+    489,
+    531
+   ],
+   "anchor": {
+    "line": 507,
+    "words": "The Conference thus consisted of delegates"
+   },
+   "speaker": "The quarterly's introducer",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The occasion, the delegates, the absent patriarchates, the stated need for wider acceptance and the interruption of the sessions, as the quarterly reports them.",
+   "limit": "An Anglican periodical's account of 1923, including its view of who caused the interruption; not the conference's own minutes."
+  },
+  {
+   "id": "p2",
+   "label": "Correcting the Julian calendar and fixing Easter",
+   "ref": "Decision I",
+   "lines": [
+    615,
+    678
+   ],
+   "anchor": {
+    "line": 623,
+    "words": "That there shall be blotted out the 13 days"
+   },
+   "speaker": "The Pan-Orthodox Conference, in English translation",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "The conference resolved to drop thirteen days, keep fixed feasts on their dates and compute Easter astronomically by the meridian of Jerusalem.",
+   "limit": "A resolution of one conference, not proof that churches adopted it. Figures in the scan are badly damaged."
+  },
+  {
+   "id": "p3",
+   "label": "Marriage after ordination and second marriage of widowed clergy",
+   "ref": "Decisions III and IV",
+   "lines": [
+    739,
+    795
+   ],
+   "anchor": {
+    "line": 753,
+    "words": "It finds that no dogmatic reason exists"
+   },
+   "speaker": "The Pan-Orthodox Conference, in English translation",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "The conference judged marriage after ordination permissible in principle, monks excepted, and allowed synods to permit widowed priests and deacons to remarry.",
+   "limit": "Provisional until a Pan-Orthodox Synod, and permission depends on local synods and bishops. It shows what was resolved, not what was practised."
+  },
+  {
+   "id": "p4",
+   "label": "Ordination ages, dress, vows, marriage and divorce, feasts and fasts",
+   "ref": "Decision V",
+   "lines": [
+    798,
+    877
+   ],
+   "anchor": {
+    "line": 849,
+    "words": "a marriage contracted ecclesiastically be held to be"
+   },
+   "speaker": "The Pan-Orthodox Conference, in English translation",
+   "questions": [
+    "C8.S4",
+    "C7.S5"
+   ],
+   "establishes": "Minimum ages for orders, rules on clergy hair and dress and monastic vows, limits on remarriage after divorce, and how the Forty Days fast canon should be applied.",
+   "limit": "Rules proposed by a 1923 conference. The closing quotation from Balsamon breaks off in the print."
+  },
+  {
+   "id": "p5",
+   "label": "Sympathy for the imprisoned Patriarch Tikhon",
+   "ref": "Decision VII",
+   "lines": [
+    919,
+    942
+   ],
+   "anchor": {
+    "line": 921,
+    "words": "the meeting in Moscow of an ecclesiastical assembly"
+   },
+   "speaker": "The Pan-Orthodox Conference, in English translation",
+   "questions": [],
+   "establishes": "The conference grieved at a Moscow assembly's decree degrading Tikhon, called him Confessor Patriarch and appealed for his release.",
+   "limit": "The conference's judgement of a live dispute; the Moscow assembly is heard here only as its opponents describe it."
+  },
+  {
+   "id": "p6",
+   "label": "Readiness for a new world calendar and a fixed Easter",
+   "ref": "Decision II",
+   "lines": [
+    681,
+    736
+   ],
+   "anchor": {
+    "line": 732,
+    "words": "the Orthodox Church is ready to concur in a fixed Easter"
+   },
+   "speaker": "The Pan-Orthodox Conference, in English translation",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "The conference would accept a new calendar, and a fixed Easter always on a Sunday, provided the Christian churches agreed.",
+   "limit": "A conditional offer by one conference, not a change made. The printed footnotes that interrupt it are badly damaged in the scan."
+  }
+ ]
+}

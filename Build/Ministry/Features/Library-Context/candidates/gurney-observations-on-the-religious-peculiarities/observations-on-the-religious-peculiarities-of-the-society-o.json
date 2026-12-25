@@ -10,7 +10,7 @@
   40,
   14074
  ],
- "in_brief": "Joseph John Gurney's 1824 defence of what sets the Society of Friends apart: the Spirit's perceptible guidance, silent worship, no outward rites, unpaid ministry, women's preaching, and refusal of oaths and war. He writes chiefly for younger Friends.",
+ "in_brief": "Joseph John Gurney's 1824 defence of the religious peculiarities of the Society of Friends: silent worship, no outward rites, unpaid ministry, women's preaching, and refusal of oaths and war. He roots them in the Spirit's perceptible guidance and writes chiefly for younger Friends.",
  "claims": [
   {
    "id": "c1",
@@ -248,6 +248,23 @@
      "words": "lut'itudiuarian  quaker"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "He says the doctrine of the Spirit's perceptible guidance lies at the root of all Friends' particular views and practices, but is by no means peculiar to them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1608,
+     "words": "by  no  means  peculiar  to  Friends"
+    },
+    {
+     "line": 1610,
+     "words": "which  lies  at  the  root  of  all  their"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -282,7 +299,7 @@
    "ref": "Chapter III, opening",
    "lines": [
     1619,
-    1760
+    1761
    ],
    "anchor": {
     "line": 1669,
@@ -372,7 +389,7 @@
     "C7.S4"
    ],
    "establishes": "Friends' meetings stay silent except when a minister is moved by the Spirit to speak, and Gurney values that silence as fitted to worship.",
-   "limit": "A description and defence by a member; he also says ministers were far more numerous in the Society's earlier days."
+   "limit": "A description and defence by a member. He also says the Society had very many ministers in its earlier days, and thinks a livelier body would hear more ministry now."
   },
   {
    "id": "p7",
@@ -380,7 +397,7 @@
    "ref": "Chapter XI, first part",
    "lines": [
     10261,
-    10697
+    10691
    ],
    "anchor": {
     "line": 10640,
@@ -411,7 +428,7 @@
     "C14.S7"
    ],
    "establishes": "Gurney admits Friends' failings, distinguishes sincere members who left for other churches from those who drop the testimonies to avoid their cost, and warns of hypocrisy in those who keep outward marks.",
-   "limit": "An insider's exhortation. He names no one, though he says such members exist, and he judges those who left by his own Society's standard."
+   "limit": "An insider's exhortation, partly describing imagined types of member; he judges those who left by his own Society's standard."
   }
  ]
 }

@@ -194,7 +194,7 @@
   {
    "id": "c12",
    "field": "perspective",
-   "statement": "Hamilton says the 'Period of Sifting', with its figurative Trinity and exaggeration about Christ's blood, added nothing permanent to the church's theology: Zinzendorf repudiated its main features and its peculiar liturgies were suppressed.",
+   "statement": "Hamilton says the 'Period of Sifting', with its figurative theory of the Trinity and exaggerated view of the power of Christ's blood, added nothing permanent to the church's theology: Zinzendorf repudiated its main features.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -316,7 +316,7 @@
   {
    "id": "p5",
    "label": "The killing of Christian Indians at Gnadenhuetten",
-   "ref": "American missions, chapter XXX",
+   "ref": "Chapter XXX",
    "lines": [
     13072,
     13126

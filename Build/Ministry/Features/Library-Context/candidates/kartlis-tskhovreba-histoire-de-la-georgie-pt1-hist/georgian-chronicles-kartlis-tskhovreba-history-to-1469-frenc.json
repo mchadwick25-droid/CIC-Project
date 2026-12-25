@@ -1,0 +1,384 @@
+{
+ "schema_version": 1,
+ "work_key": "kartlis-tskhovreba-histoire-de-la-georgie-pt1-hist/georgian-chronicles-kartlis-tskhovreba-history-to-1469-frenc",
+ "file": "kartlis-tskhovreba_histoire-de-la-georgie-pt1-histoire-ancienne-fra_brosset1849.txt",
+ "title": "The Georgian Chronicles (Kartlis Tskhovreba), ancient history to 1469, in Brosset's French (1849)",
+ "row_ids": [
+  "kartlis-tskhovreba_histoire-de-la-georgie-pt1-histoire-ancienne-fra_brosset1849--georgian-chronicles-kartlis-tskhovreba-history-to-1469-french-brosset-",
+  "kartlis-tskhovreba_histoire-de-la-georgie-pt1-histoire-ancienne-fra_brosset1849--georgian-chronicles-kartlis-tskhovreba-history-to-1469-french-brosset--2"
+ ],
+ "work_lines": [
+  200,
+  35136
+ ],
+ "in_brief": "A Georgian chronicle of the country's rulers, in Brosset's French with his notes. It is by more than one hand and gives few dates. Brosset thinks early reigns were largely written from memory. The held scan is poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Brosset says Georgians know the work simply as the Life of Karthli, and that Georgian historians call chronicles in general Lives.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 217,
+     "words": "connu  en  Géorgie  sous  le  simple  titre"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "A note in the chronicle says the history up to Vakhtang was written at intervals, and from Vakhtang to its own point was composed by Juansher.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13169,
+     "words": "Ce  livre  de  THistoire  de  la  Géorgie"
+    },
+    {
+     "line": 13170,
+     "words": "il  a  été  composé  par"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "A manuscript note says Leonti Mroveli wrote Archil's martyrdom, the history of the kings and Nino's conversion. Brosset thinks it refers to the copyist.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 13043,
+     "words": "été  écrits  par  Léonti"
+    },
+    {
+     "line": 13044,
+     "words": "Je  crois  que  cette  note"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Brosset rejects the old attribution to King Vakhtang VI: the prince's own preface says he only had existing chronicles gathered and oversaw the work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "brosset_histoire-de-la-georgie-pt1-fra_1849.txt",
+     "line": 815,
+     "words": "donné et surveillé la réunion des chroniques"
+    },
+    {
+     "file": "brosset_histoire-de-la-georgie-pt1-fra_1849.txt",
+     "line": 814,
+     "words": "préambule de la Chronique portant jusqu'à présent"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "For times after the martyr Archil, Brosset says the chronicle is a series of anonymous pieces by different authors, probably clergy, more or less contemporary.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "brosset_histoire-de-la-georgie-pt1-fra_1849.txt",
+     "line": 882,
+     "words": "que la série des Annales se compose de fragments"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "Brosset judges that even large early reigns seem to have been written from memory, except that of King Mirian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "brosset_histoire-de-la-georgie-pt1-fra_1849.txt",
+     "line": 878,
+     "words": "semblent avoir été rédigés de souvenir"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Brosset says an Armenian abridgement of the chronicle perhaps goes back to the start of the fourteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "brosset_histoire-de-la-georgie-pt1-fra_1849.txt",
+     "line": 965,
+     "words": "Ainsi la traduction abrégée des Annales géorgiennes"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Brosset says the life of King David II was written by someone of the king's own time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17846,
+     "words": "Ainsi  la  Biographie  du  roi  David"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The preface warns that the annals give few dates. Brosset says he took dates from the abridgement by Wakhoucht, an eighteenth-century prince who worked them out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 371,
+     "words": "dans  nos  Annales  on  trouve  peu  de  dates"
+    },
+    {
+     "file": "brosset_histoire-de-la-georgie-pt1-fra_1849.txt",
+     "line": 139,
+     "words": "j'en ai extrait les dates"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The opening preface is by the historian Wakhoucht, not part of the chronicle. Brosset printed it with his own notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "Cette  Introduction  n'appartient  pas  aux  Annales"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Brosset weighs whether the eyewitness accounts of the conversion are genuine or borrowed. He holds the tradition itself authentic and flags an anachronism in Sidonia's account.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6563,
+     "words": "croire  à  l'authenticité  des  récits"
+    },
+    {
+     "line": 6292,
+     "words": "anachronisme  dans  ta  soi"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The chronicle writes as a Christian history of Georgia's rulers: it calls a king who refused Islam a saint and says a queen came to the throne by God's will.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 13032,
+     "words": "Saint  Artchil  forma  alors  le  généreux"
+    },
+    {
+     "line": 20570,
+     "words": "monte  sur  le  trône,  par  la"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The chronicle was written in Georgian; this is Marie-Félicité Brosset's French translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 143,
+     "words": "DEPUIS   L'ANTIQUITÉ"
+    },
+    {
+     "line": 146,
+     "words": "TRADCITE     DD    GÉORGIEN"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This is Part One, the ancient history to 1469, printed by the Imperial Academy of Sciences at St Petersburg in 1849.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 162,
+     "words": "jusqu'en     lt-69"
+    },
+    {
+     "line": 167,
+     "words": "DE  L'ACADÉMIE  IMPÉRULE  DES  SCIENCES"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan is poor: names are garbled, and Brosset's long footnotes run into the chronicle text. Check the page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5736,
+     "words": "mes que  l'annaliste  de  la  Géorgie"
+    },
+    {
+     "line": 162,
+     "words": "HiSTOllE     ▲IfCIElflfE"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "Brosset thinks King Vakhtang VI seems to have added some details when he gathered the chronicles, without marking them, so his additions cannot now be told apart.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "brosset_histoire-de-la-georgie-pt1-fra_1849.txt",
+     "line": 821,
+     "words": "quelques détails , qu'il n'a malheureusement pas pris la peine"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "title page and preface, lines 135-460, and Brosset's introduction volume, lines 125-200 and 755-990"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "title page and preface, lines 135-460, and Brosset's introduction volume, lines 125-200 and 755-990"
+  },
+  {
+   "field": "place",
+   "looked_in": "Brosset's introduction volume, lines 755-990, for where the chronicle's parts were composed"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "King Mirian's conversion in the darkness",
+   "ref": "Mirian's reign, account of Sidonia",
+   "lines": [
+    5656,
+    5764
+   ],
+   "anchor": {
+    "line": 5662,
+    "words": "C'était  un  jour  d"
+   },
+   "speaker": "Sidonia, as the chronicle presents her account",
+   "questions": [
+    "C6.S9",
+    "C13.S3",
+    "C8.S2"
+   ],
+   "establishes": "Mirian, set on killing Christians, is lost in sudden darkness, calls on Nino's God, sees light again, confesses Christ and asks Constantine for priests.",
+   "limit": "A conversion story inside a later chronicle; Brosset discusses whether such accounts are genuine."
+  },
+  {
+   "id": "p2",
+   "label": "Priests arrive and the people are baptised",
+   "ref": "Mirian's reign, building of churches",
+   "lines": [
+    5765,
+    5935
+   ],
+   "anchor": {
+    "line": 5905,
+    "words": "Le  roi  reçut  le  baptême  de  la  main"
+   },
+   "speaker": "the account headed as Sidonia's",
+   "questions": [
+    "C6.S9",
+    "C7.S1",
+    "C8.S2"
+   ],
+   "establishes": "Constantine sends a bishop and priests; Nino baptises the king, and clergy baptise the great men and people. Caucasus mountaineers, most Jews of Mtskheta and the king's son-in-law Pheroz are not baptised.",
+   "limit": "The chronicle's telling, with Brosset's notes on dates and on which church sent the priests."
+  },
+  {
+   "id": "p3",
+   "label": "Martyrdom of King Archil",
+   "ref": "Life of Archil",
+   "lines": [
+    13018,
+    13143
+   ],
+   "anchor": {
+    "line": 13032,
+    "words": "Saint  Artchil  forma  alors  le  généreux"
+   },
+   "speaker": "the chronicle's account of the martyrdom",
+   "questions": [
+    "C9.S2",
+    "C11.S4"
+   ],
+   "establishes": "Archil goes to a Muslim commander to plead for land and churches, refuses to give up Christ and is beheaded. Nobles secretly take his body and bury him in a church he had built.",
+   "limit": "A saint's account that says it was found written briefly because troubled times left no fuller telling. Brosset's notes weigh rival dates for the death, 718 and about 784."
+  },
+  {
+   "id": "p4",
+   "label": "King David's council against unworthy bishops",
+   "ref": "Life of David II",
+   "lines": [
+    18021,
+    18123
+   ],
+   "anchor": {
+    "line": 18081,
+    "words": "un  concile  nombreux,  où  se  trouvaient"
+   },
+   "speaker": "the chronicle's biographer of David II",
+   "questions": [
+    "C6.S3",
+    "C6.S7",
+    "C6.S8"
+   ],
+   "establishes": "David calls a council that removes and excommunicates irregularly chosen leaders, installs others and writes a profession of faith; the writer compares him to Constantine.",
+   "limit": "Praise of a king by his biographer; the abuses are described from the reformers' side."
+  },
+  {
+   "id": "p5",
+   "label": "Tamar is crowned",
+   "ref": "Life of Tamar, opening",
+   "lines": [
+    20570,
+    20667
+   ],
+   "anchor": {
+    "line": 20597,
+    "words": "Les  inthawarB  et  didébouls  des  sept  royaumes"
+   },
+   "speaker": "the chronicle's historian of Tamar",
+   "questions": [],
+   "establishes": "Nobles, the patriarch and bishops enthrone Tamar; an archbishop presents the crown, and the writer praises her wisdom, generosity and humility.",
+   "limit": "Highly ornamented royal praise, not a neutral report."
+  }
+ ]
+}

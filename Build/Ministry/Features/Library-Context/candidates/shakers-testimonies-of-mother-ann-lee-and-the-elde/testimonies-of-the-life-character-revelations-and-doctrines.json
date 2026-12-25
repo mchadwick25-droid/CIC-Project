@@ -2,114 +2,105 @@
  "schema_version": 1,
  "work_key": "shakers-testimonies-of-mother-ann-lee-and-the-elde/testimonies-of-the-life-character-revelations-and-doctrines",
  "file": "shakers_testimonies-of-mother-ann-lee-and-the-elders_bishop-wells1888.txt",
- "title": "Testimonies of Mother Ann Lee and the Elders (Shakers, second edition, 1888)",
+ "title": "Shaker testimonies about Mother Ann Lee and the first Elders",
  "row_ids": [
   "shakers_testimonies-of-mother-ann-lee-and-the-elders_bishop-wells1888--testimonies-of-the-life-character-revelations-and-doctrines"
  ],
  "work_lines": [
-  69,
-  14071
+  65,
+  14069
  ],
- "in_brief": "The Shakers' own collection of followers' testimonies about Ann Lee and the first elders: their sayings, visions, teaching and sufferings. It was gathered to show believers that Christ had appeared again in her. This is the 1888 second edition.",
+ "in_brief": "Shaker believers' recollections of Ann Lee, William Lee and James Whittaker: their lives, sayings, teaching and the mobs they faced. It says it was first written in 1816; this is the 1888 second edition. It is the Society's own testimony, meant for the faithful.",
  "claims": [
   {
    "id": "c1",
-   "field": "genre",
-   "statement": "The book arranges many individuals' testimonies into short sketches of the lives of Ann Lee, William Lee and James Whittaker, with their sayings, sufferings and teaching.",
+   "field": "authorship",
+   "statement": "The book gathers statements from many Shaker witnesses, arranged by compilers who write as \"we\". Contributors' names or initials usually stand with their accounts.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 124,
-     "words": "eye and ear witnesses of what they contain. By a suitable"
+     "line": 125,
+     "words": "arrangement of the testimonies of many individuals"
     },
     {
-     "line": 126,
-     "words": "have been enabled to give short sketches of the lives"
+     "line": 201,
+     "words": "The names of individuals who have given particular"
     }
    ]
   },
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The preface speaks as \"we\". The Library's file header says the title page names no compiler, and the host catalogue names Rufus Bishop and Seth Youngs Wells.",
+   "statement": "The held file's header says the title page names no compiler. It reports that the host library catalogue names Rufus Bishop and Seth Youngs Wells.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 2,
-     "words": "the title page names no compiler; the host catalogue names Rufus Bishop and Seth Youngs Wells"
-    },
-    {
-     "line": 155,
-     "words": "We, therefore, feel it a duty to record these things"
+     "words": "the title page names no compiler; the host catalogue names Rufus Bishop"
     }
    ]
   },
   {
    "id": "c3",
-   "field": "transmission",
-   "statement": "Names of those who gave testimonies generally stand at the end of each article, or at its beginning with initials at the end.",
+   "field": "date",
+   "statement": "The book says its record was first written in 1816. This is the second edition, printed at Albany; the file dates it 1888, though the scanned title page garbles the year.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 201,
-     "words": "The names of individuals who have given particular tes"
-    }
-   ]
-  },
-  {
-   "id": "c4",
-   "field": "date",
-   "statement": "This is the second edition, printed at Albany in 1888. The text itself mentions when this record was first written, in 1816.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
+     "line": 8990,
+     "words": "record was first written in 1816."
+    },
     {
      "line": 55,
      "words": "SECOND EDITION."
     },
     {
-     "line": 58,
-     "words": "ALBANY, N. Y.:"
+     "line": 4,
+     "words": "Publication Date: 1888"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The preface speaks as eye and ear witnesses, yet also says the eyewitnesses have since died. It seems to join wording from different times.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 71,
+     "words": "Having been eye and ear witnesses of all that our"
     },
     {
-     "line": 8989,
-     "words": "was fresh in the memories of those who were there when this"
+     "line": 152,
+     "words": "who were eye and ear witnesses of these things, have also"
     }
    ]
   },
   {
    "id": "c5",
-   "field": "edition",
-   "statement": "The held file is an uncorrected scan of the 1888 second edition. The Library's file header says the testimonies were first printed at Hancock in 1816.",
-   "basis": "other_source",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 7,
-     "words": "The second edition of the testimonies first printed at Hancock in 1816"
-    }
-   ]
-  },
-  {
-   "id": "c6",
    "field": "occasion",
-   "statement": "The preface says the record answers a request from brothers and sisters who never saw the founders in the body.",
+   "statement": "The preface says members who had never seen Mother Ann and the first Elders asked for this record. It also answers reports that vilified them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 75,
      "words": "in answer to the request of our beloved Brethren and"
+    },
+    {
+     "line": 98,
+     "words": "and reported abroad in the world, to vilify and"
     }
    ]
   },
   {
-   "id": "c7",
+   "id": "c6",
    "field": "audience",
-   "statement": "It is written for believers who had confessed their sins and set out to follow Christ, not for those who go on in wrongdoing.",
+   "statement": "The compilers say they write for believers who have confessed and forsaken their sins, not for those who attack the work.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -124,9 +115,9 @@
    ]
   },
   {
-   "id": "c8",
+   "id": "c7",
    "field": "perspective",
-   "statement": "This is the Society's own witness. It aims to prove to faithful believers that Christ made a second appearance in Ann Lee.",
+   "statement": "This is the Society's own case: it aims to show faithful Believers that Christ made a second appearance in Ann Lee.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -137,105 +128,83 @@
    ]
   },
   {
-   "id": "c9",
-   "field": "caution",
-   "statement": "The preface opens as eye and ear witnesses, yet later says the eyewitnesses have followed the founders to the land of souls. The wording seems revised after the first writing.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "id": "c8",
+   "field": "genre",
+   "statement": "Numbered paragraphs grouped into chapters: Ann Lee's life, first meetings, mobbings, teaching, visions, miracles, sketches of the leaders, and judgments on persecutors.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 71,
-     "words": "Having been eye and ear witnesses of all that our"
+     "line": 387,
+     "words": "Chapter XLII. Of the judgments of God"
     },
     {
-     "line": 150,
-     "words": "It is now many years since Mother Ann, and those who"
+     "line": 216,
+     "words": "Chapter I. Introduction, birth, parentage, religious exercises"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The book is in English. It says Ann Lee could neither read nor write, so her words reach the reader through what others reported.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 443,
+     "words": "so that she could neither"
+    },
+    {
+     "line": 77,
+     "words": "to make a faithful record of those"
     }
    ]
   },
   {
    "id": "c10",
-   "field": "caution",
-   "statement": "Ann Lee died in September 1784; the book says she could not read or write. Her sayings reach us through others' memory, in a record first written in 1816.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "field": "edition",
+   "statement": "The second edition carries footnotes signed \"Editor\", for example explaining that God appears to mortals through representatives. Keep these apart from the witnesses' words.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
-     "line": 443,
-     "words": "of industry, but was very illiterate, so that she could neither"
+     "line": 7683,
+     "words": "God, to mortals is known through vicegerents. — Editor."
     },
     {
-     "line": 12813,
-     "words": "tember, 1784, between twelve and one o'clock in the morn"
-    },
-    {
-     "line": 8990,
-     "words": "record was first written in 1816"
+     "line": 7861,
+     "words": "A mediatorial Angel, representing God to the finite human perception."
     }
    ]
   },
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "The text refers to an earlier published work, The Testimony of Christ's Second Appearing, and says miracles told there need not be repeated.",
+   "statement": "On miracles, the compilers point readers to an earlier Shaker book, The Testimony of Christ's Second Appearing, and say they add only a few more accounts.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 9424,
-     "words": "Mother Ann's ministry, some of which have already been"
+     "line": 9425,
+     "words": "published, in \" The Testimony of Christ's Second"
     }
    ]
   },
   {
    "id": "c12",
    "field": "caution",
-   "statement": "A footnote signed Editor explains that angels appear to human souls as God himself, qualifying reports of seeing God face to face.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 7682,
-     "words": "Powerful angels, clothed with God's spirit and power, appear to human souls"
-    }
-   ]
-  },
-  {
-   "id": "c13",
-   "field": "caution",
-   "statement": "Chapter XLII reads later misfortunes and deaths of opponents as God's judgments. This is the believers' interpretation of events.",
+   "statement": "The closing chapter reads misfortunes and deaths of opponents as God's judgment. It gives the Believers' view; the people named do not answer.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 13866,
-     "words": "It therefore appears proper to record some of those"
-    }
-   ]
-  },
-  {
-   "id": "c14",
-   "field": "language",
-   "statement": "The book is in English.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
+     "line": 14046,
+     "words": "a drunkard, and died in poverty. He had been a bold"
+    },
     {
-     "line": 71,
-     "words": "Having been eye and ear witnesses of all that our"
-    }
-   ]
-  },
-  {
-   "id": "c15",
-   "field": "caution",
-   "statement": "A note to Chapter I separates Christ from Jesus: it was the Christ, not Jesus, who should appear a second time. The claim made for Ann Lee should be read with it.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 466,
-     "words": "It was the Christ, not Jesus, who should make a Second Appearance"
+     "line": 14062,
+     "words": "we are informed, none in Petersham street, except a few,"
     }
    ]
   }
@@ -243,176 +212,166 @@
  "gaps": [
   {
    "field": "place",
-   "looked_in": "where the testimonies were compiled: title page and preface, lines 25-210"
-  },
-  {
-   "field": "edition",
-   "looked_in": "how the 1888 text differs from the 1816 printing: title page and preface, lines 25-210"
+   "looked_in": "preface and title page, lines 25-208"
   }
  ],
  "passages": [
   {
    "id": "p1",
-   "label": "Ann Lee's early life and her revelation about sin",
-   "ref": "Ch. I",
+   "label": "Ann Lee's early life, revelation and voyage",
+   "ref": "Chapter I",
    "lines": [
     401,
     690
    ],
    "anchor": {
-    "line": 577,
-    "words": "year 1770, after a scene of deep tribulation"
+    "line": 578,
+    "words": "excessive sufferings and cries to God, she received a full"
    },
-   "speaker": "The compilers, narrating; Ann's followers' belief",
+   "speaker": "The compilers, narrating",
    "questions": [
-    "C4.S2",
+    "C6.S9",
     "C8.S5"
    ],
-   "establishes": "The book tells of Ann's Manchester childhood, marriage, suffering, the revelation about the first transgression, her testimony against sexual relations, and the voyage to America.",
-   "limit": "The Society's own account, told after her death to show her calling. It is not an outside record of her life."
+   "establishes": "How Believers told their beginning: Ann Lee's poverty, long distress, union with the Wardleys, a revelation that lust was the root of human loss, and the voyage to America.",
+   "limit": "Told by followers who held her to be Christ's second appearance. It is the community's account of its founder, written long afterwards."
   },
   {
    "id": "p2",
-   "label": "First inquirers, and Ann's right to lead as a woman",
-   "ref": "Ch. III and the opening of Ch. IV",
+   "label": "Samuel Johnson's witness against war, and imprisonment",
+   "ref": "Chapter X",
    "lines": [
-    875,
-    1132
+    2821,
+    3030
    ],
    "anchor": {
-    "line": 939,
-    "words": "To the married people Mother said,"
+    "line": 3004,
+    "words": "Church, but, in a night vision, which wrought so powerfully"
    },
-   "speaker": "Mother Ann and the Elders answering inquirers, as the compilers and Jethro Turner report",
+   "speaker": "The compilers, quoting Samuel Johnson before the Commissioners",
    "questions": [
-    "C4.S1",
-    "C7.S5",
-    "C8.S4",
-    "C8.S2"
+    "C9.S4"
    ],
-   "establishes": "Answers on confession to witnesses, leaving marriage, repentance as ceasing to sin, and living without sin. Asked about Paul's rule on women, Ann says government belongs to the woman when the man is gone.",
-   "limit": "Remembered summaries, the first called a short specimen, shaped to present the Society's teaching as convincing. Ann still ranks the husband first in a family where he is present."
+   "establishes": "Believers were jailed during the Revolutionary War as suspected enemies; Johnson told Commissioners a night vision convinced him that people cannot follow Christ and live in wars.",
+   "limit": "A Shaker account of the hearings. The officials' reasons are given only as the Believers saw them."
   },
   {
    "id": "p3",
-   "label": "Ann speaks of Christ as her head and husband",
-   "ref": "Ch. XXIII",
-   "lines": [
-    7582,
-    7759
-   ],
-   "anchor": {
-    "line": 7615,
-    "words": "His appearing first, to a woman, showed that his"
-   },
-   "speaker": "Ann Lee's reported words, with named witnesses",
-   "questions": [
-    "C8.S2",
-    "C2.S4"
-   ],
-   "establishes": "Reported sayings: Christ's second appearing would be in a woman; she had seen God; Christ is her husband and speaks in her.",
-   "limit": "Followers' recollections of visions and sayings. A footnote signed Editor reads one such claim as angels representing God."
-  },
-  {
-   "id": "p4",
-   "label": "Confessing every sin before witnesses",
-   "ref": "Ch. XXVIII",
-   "lines": [
-    9063,
-    9273
-   ],
-   "anchor": {
-    "line": 9137,
-    "words": "step of obedience that any soul can take is, to confess all"
-   },
-   "speaker": "Ann Lee, the Elders and named witnesses",
-   "questions": [
-    "C7.S5",
-    "C4.S1"
-   ],
-   "establishes": "Confession of every sin, one by one, before God's witnesses is taught as the first step, with accounts of pressure and of hidden sins exposed.",
-   "limit": "Told approvingly by the Society, including episodes of great distress. It shows the teaching as remembered, not how confessors later judged it."
-  },
-  {
-   "id": "p5",
-   "label": "Counsel on work, plainness, debt and the poor",
-   "ref": "Ch. XXX",
-   "lines": [
-    9706,
-    10027
-   ],
-   "anchor": {
-    "line": 9716,
-    "words": "to put their hands to work, and their hearts to God,"
-   },
-   "speaker": "Mother Ann, through named witnesses",
-   "questions": [
-    "C10.S4",
-    "C10.S2",
-    "C10.S7",
-    "C12.S2"
-   ],
-   "establishes": "Sayings on hard work, cleanliness, plain dress, avoiding debt, saving, and feeding and clothing the poor.",
-   "limit": "Single remembered sayings to particular people, gathered by topic. They state ideals, not how households behaved."
-  },
-  {
-   "id": "p6",
-   "label": "The gospel preached to the dead",
-   "ref": "Ch. XXVII",
-   "lines": [
-    8727,
-    9061
-   ],
-   "anchor": {
-    "line": 8731,
-    "words": "Mother Ann, and the Elders with her, uniformly taught"
-   },
-   "speaker": "The compilers and named witnesses",
-   "questions": [
-    "C3.S5",
-    "C3.S7",
-    "C4.S6"
-   ],
-   "establishes": "The book says the offer of salvation reaches souls in the spirit world, including those who never heard, and reports visions of Ann labouring with the dead.",
-   "limit": "The Society's doctrine and followers' reports of visions; the chapter shows belief, and what was said to have been seen."
-  },
-  {
-   "id": "p7",
-   "label": "A mob drives the Believers from Harvard, 1782",
-   "ref": "Ch. XIV",
+   "label": "The mob drives Believers from Harvard",
+   "ref": "Chapter XIV",
    "lines": [
     4335,
-    4895
+    4700
    ],
    "anchor": {
-    "line": 4440,
-    "words": "Early on the morning of the 19th of August, 1782, while it"
+    "line": 4485,
+    "words": "12. The mob no sooner discovered that the Believers were"
    },
-   "speaker": "The compilers, with named witnesses at the end",
+   "speaker": "The compilers, narrating",
    "questions": [
     "C9.S1"
    ],
-   "establishes": "A crowd breaks into the Square House, drives distant Believers out with whips and clubs, and whips some; several townspeople object.",
-   "limit": "The victims' side, naming leaders and reading their later poverty as judgment. It is the Believers' own telling."
+   "establishes": "In August 1782 an armed crowd drove Believers out of Harvard, beating them on the road and whipping James Shepherd.",
+   "limit": "One local episode, told by the sufferers' own community, with their language about the attackers. It is not an outside record."
+  },
+  {
+   "id": "p4",
+   "label": "Christ appearing in a woman",
+   "ref": "Chapter XXIII",
+   "lines": [
+    7582,
+    7700
+   ],
+   "anchor": {
+    "line": 7616,
+    "words": "Second Appearing would be in a woman."
+   },
+   "speaker": "Ann Lee and others, as reported by named witnesses",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Believers report Mother Ann arguing that the risen Jesus appeared first to a woman, showing that the second appearing would be in a woman.",
+   "limit": "Recollected sayings and visions gathered by followers. The editor's footnote on angels is a later comment, not a witness."
+  },
+  {
+   "id": "p5",
+   "label": "The gospel offered to the dead",
+   "ref": "Chapter XXVII",
+   "lines": [
+    8727,
+    8850
+   ],
+   "anchor": {
+    "line": 8731,
+    "words": "and the Elders with her, uniformly taught"
+   },
+   "speaker": "The compilers, with sayings reported by named Believers",
+   "questions": [
+    "C3.S7",
+    "C4.S6",
+    "C3.S5"
+   ],
+   "establishes": "The leaders are said to have taught that the gospel is freely offered to all, including the dead and those who never heard it.",
+   "limit": "Teaching and visions as remembered. It states what these Believers held, not what other Christians of the time taught."
+  },
+  {
+   "id": "p6",
+   "label": "Confessing every sin before witnesses",
+   "ref": "Chapter XXVIII",
+   "lines": [
+    9063,
+    9275
+   ],
+   "anchor": {
+    "line": 9068,
+    "words": "The doctrine of confessing every secret sin, one by one,"
+   },
+   "speaker": "The compilers, with accounts from named Believers",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Confession of each secret sin before God's witnesses was taught as the first step of obedience; accounts show the Elders pressing people to disclose what they hid.",
+   "limit": "Told as proof of the leaders' insight. It shows the practice from the inside; how those pressed felt is filtered by the compilers."
+  },
+  {
+   "id": "p7",
+   "label": "Work, thrift and giving to the poor",
+   "ref": "Chapter XXX",
+   "lines": [
+    9706,
+    9925
+   ],
+   "anchor": {
+    "line": 9713,
+    "words": "Great pains were taken by Mother Ann and the Elders"
+   },
+   "speaker": "The compilers and Ann Lee, as reported by named witnesses",
+   "questions": [
+    "C10.S2",
+    "C10.S4",
+    "C10.S7"
+   ],
+   "establishes": "Mother Ann is reported urging industry, cleanliness, freedom from debt, simplicity and giving bread and clothes to those in need.",
+   "limit": "Remembered counsel to particular people. It shows the ideal taught, not how consistently households lived it."
   },
   {
    "id": "p8",
-   "label": "Mother Ann's death and burial",
-   "ref": "Ch. XXXIX",
+   "label": "Children: blessing, prayer and discipline",
+   "ref": "Chapter XXXI",
    "lines": [
-    12795,
-    12854
+    10144,
+    10286
    ],
    "anchor": {
-    "line": 12811,
-    "words": "She continually grew weaker in body, without any"
+    "line": 10151,
+    "words": "10. In the spring of the year 1781, a large number of"
    },
-   "speaker": "The compilers, then James Whittaker at the grave",
+   "speaker": "Ann Lee and James Whittaker, as reported by named witnesses",
    "questions": [
-    "C12.S5"
+    "C8.S7"
    ],
-   "establishes": "She weakens, speaks of her dead brother calling her, dies on 8 September 1784, and James Whittaker speaks his grief at the grave.",
-   "limit": "Followers' memory of a revered leader's end, told to show her readiness; details come from within the Society."
+   "establishes": "Mother Ann is reported calling little children near the kingdom, teaching them short prayers, and telling parents to keep them clean, working and without playthings.",
+   "limit": "Counsel remembered by parents and members. It does not tell what children themselves experienced."
   }
  ]
 }

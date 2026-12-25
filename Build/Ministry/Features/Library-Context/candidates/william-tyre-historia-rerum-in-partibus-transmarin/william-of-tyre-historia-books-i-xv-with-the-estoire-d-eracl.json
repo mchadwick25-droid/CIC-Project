@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The history's title names William, archbishop of Tyre, as its author. In the prologue he calls himself an unworthy minister of the church of Tyre.",
+   "statement": "The printed title names William, archbishop of Tyre. In the prologue the writer says he presides over the church of Tyre and holds the office of chancellor in the king's palace.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 3894,
      "words": "DEI  PATIENTIA  SANCTiE  TYRENSIS  ECCLESLE  MINISTER  INDIGNUS"
+    },
+    {
+     "line": 4017,
+     "words": "in  cujus  sacro  palatio  cancellarii  fungimur"
     }
    ]
   },
@@ -75,26 +79,30 @@
   {
    "id": "c5",
    "field": "dependency",
-   "statement": "For this history William says he had no Greek or Arabic writing as a guide. He relied on traditions alone, apart from a few things he saw himself.",
+   "statement": "William says he had no Greek or Arabic writing to guide him and relied on traditions, apart from a few things he saw. Opening book XVI, he says everything earlier came from others' reports.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 4000,
      "words": "nullam ,  aut  Graecam  aut  Arabicato ,  habentes  pfâeducem  scripturam"
+    },
+    {
+     "line": 4162,
+     "words": "Quae  de  praesenti  hactenus  contexuimus  historia ,  aliorum  tantum"
     }
    ]
   },
   {
    "id": "c6",
-   "field": "dependency",
-   "statement": "Opening book XVI, he says everything before it was gathered only from what others reported, and was harder to establish.",
-   "basis": "text",
+   "field": "caution",
+   "statement": "The editors praise William highly, yet say he sometimes repeats himself needlessly, touches some things too lightly, and does not keep faithfully to the order of dates.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 4162,
-     "words": "Quae  de  praesenti  hactenus  contexuimus  historia ,  aliorum  tantum"
+     "line": 1031,
+     "words": "temporumque  rationi  non  fideliter"
     }
    ]
   },
@@ -203,7 +211,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "The editors say they found no name for the French translator and date the translation to the early thirteenth century.",
+   "statement": "The editors found no name for the French translator and date his version to the early thirteenth century. They contrast its many manuscripts with hardly eight Latin ones.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -214,16 +222,7 @@
     {
      "line": 1345,
      "words": "ineunte  xiii0  seculo,  confectam  esse  patet"
-    }
-   ]
-  },
-  {
-   "id": "c14",
-   "field": "transmission",
-   "statement": "The editors contrast a great number of French manuscripts with hardly eight Latin ones.",
-   "basis": "editor",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 1143,
      "words": "ingentem  gallicorum  codicum"
@@ -231,6 +230,23 @@
     {
      "line": 1144,
      "words": "dum  latinos  vix  octo  reperias"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editors note that the prologue's opening inscription, which carries William's name, was left out by the scribe in manuscripts A and C and is read only in B.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3926,
+     "words": "a  Hbrario  omissa  in  codd.  A  et  C"
+    },
+    {
+     "line": 3927,
+     "words": "legitur  in  uno  B"
     }
    ]
   },
@@ -244,6 +260,10 @@
     {
      "line": 949,
      "words": "Hierosolymis  natus2  circa"
+    },
+    {
+     "line": 956,
+     "words": "trans  mare5  et  ipsam  in  Gal"
     },
     {
      "line": 958,
@@ -326,7 +346,7 @@
    "ref": "Book I, ch. 14-15",
    "lines": [
     6064,
-    6346
+    6347
    ],
    "anchor": {
     "line": 6130,
@@ -338,7 +358,7 @@
     "C9.S4"
    ],
    "establishes": "The speech calls hearers to turn their weapons on the enemies of the faith, remits penance for those who go, and speaks of pardon for those who die truly penitent.",
-   "limit": "William's version of a speech, written long after 1095. It is not a record of the exact words spoken."
+   "limit": "William's version of a speech, written long after 1095, not a record of the exact words. Its charges against the Muslims are those of a preacher rousing his hearers to war."
   },
   {
    "id": "p4",
@@ -346,7 +366,7 @@
    "ref": "Book I, ch. 29",
    "lines": [
     7788,
-    7850
+    7858
    ],
    "anchor": {
     "line": 7804,
@@ -424,7 +444,7 @@
    "ref": "Book XII, ch. 13",
    "lines": [
     36336,
-    36420
+    36410
    ],
    "anchor": {
     "line": 36341,
@@ -435,7 +455,7 @@
     "C14.S1"
    ],
    "establishes": "Facing attacks, locusts, mice and famine, patriarch, king and leaders meet at Nablus, hold that the people's sins provoked God, and adopt twenty-five rules of conduct.",
-   "limit": "One kingdom's council in 1120 as William tells it. He names the rules as kept in church archives and does not quote them here."
+   "limit": "One kingdom's council in 1120 as William tells it. He says the rules can be found in many church archives and does not quote them here."
   }
  ]
 }

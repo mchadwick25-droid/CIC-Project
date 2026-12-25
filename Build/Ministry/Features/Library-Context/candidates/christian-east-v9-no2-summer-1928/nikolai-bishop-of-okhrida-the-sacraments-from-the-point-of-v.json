@@ -227,7 +227,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "The two printings differ a little in wording. This one lists 'Holy Unction' where the Lausanne proceedings print 'Extreme Unction'.",
+   "statement": "The two printings differ a little in wording. This one lists 'Holy Unction' where the Lausanne proceedings print 'Extreme Unction', though it too says 'Extreme Unction' once later.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -239,6 +239,10 @@
      "file": "faith-and-order_lausanne-1927-proceedings_bate1927.txt",
      "line": 15402,
      "words": "Marriage and Extreme Unction"
+    },
+    {
+     "line": 2657,
+     "words": "something greater than Extreme Unction"
     }
    ]
   }
@@ -271,7 +275,7 @@
     "C4.S5",
     "C7.S2"
    ],
-   "establishes": "Baptism cleanses from sin and is needed for salvation, martyrs excepted. At the priest's invocation the Spirit changes bread and wine into Christ's body and blood.",
+   "establishes": "Baptism cleanses from sin and is needed for salvation, martyrs excepted. Confirmation then gives the Spirit's gifts. At the priest's invocation the Spirit changes bread and wine into Christ's body and blood.",
    "limit": "A 1927 Orthodox bishop's summary for an interchurch conference, using the word 'transubstantiates'. It is not evidence for how early Christians spoke."
   },
   {
@@ -293,7 +297,7 @@
     "C7.S8"
    ],
    "establishes": "Sins after baptism are forgiven through confession and absolution. The Spirit, not the priest, is the real performer. Unction heals the sick and remits sins. Each rite is traced to the Lord or apostles.",
-   "limit": "The claims that the Lord or the apostles instituted each rite are the author's reading of the texts he cites."
+   "limit": "The claims that the Lord or the apostles instituted, ratified or ordered these rites are the author's reading of the texts he cites."
   },
   {
    "id": "p3",
@@ -310,7 +314,7 @@
    "speaker": "Bishop Nikolai",
    "questions": [],
    "establishes": "Ranking the seven would offend the Holy Spirit. Each meets a need of the soul or of the Church, and their truth rests on the experience of the saints.",
-   "limit": "Argues one side of a disagreement among the churches at the conference. A page break with scan junk interrupts the last page."
+   "limit": "Argues one side of a disagreement among the churches at the conference. Scan damage breaks off the sentence at line 2694; the Lausanne printing gives its ending, \"the Kingdom of God\"."
   }
  ]
 }

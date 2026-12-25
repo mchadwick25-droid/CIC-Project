@@ -10,7 +10,7 @@
   15274,
   28035
  ],
- "in_brief": "Cornelius's 1853 selection of letters, reports and prisoners' confessions on Anabaptist Münster, with a convent chronicle and the Münster congregation's Apology. It holds both the besieged and their opponents. Prisoners' confessions were made in captivity, one expressly under torture.",
+ "in_brief": "Cornelius's 1853 selection of letters, reports and prisoners' confessions on Anabaptist Münster, with a convent chronicle and the Münster congregation's Apology. It holds both the besieged and their opponents. Prisoners' confessions were made in captivity, one expressly under torture and one repeated under threat of it.",
  "claims": [
   {
    "id": "c1",
@@ -167,7 +167,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "Confessions were given by prisoners. Knipperdolling's of 21 January 1536 is headed as under torture; John of Leiden's of the day before as given without it.",
+   "statement": "Confessions were given by prisoners. Knipperdolling's of 21 January 1536 is headed as under torture. John of Leiden's of the day before was given without it, then upheld under threat of it.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -178,13 +178,17 @@
     {
      "line": 24144,
      "words": "usserhalb peinen gedaen anno IR den"
+    },
+    {
+     "line": 24350,
+     "words": "lich uf fridach den 24. dach Januarii nochmals mit dreu"
     }
    ]
   },
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Cornelius says Niesert's earlier printing of harder documents was badly marred by misreadings, so he adds corrections and reprints Vinne's confession.",
+   "statement": "Cornelius says Niesert's earlier printing of harder documents was badly marred by misreadings. He adds corrections and reprints Vinne's confession; numbers 71 to 73 differ in detail from Niesert's versions.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -195,13 +199,17 @@
     {
      "line": 4627,
      "words": "ständigen neuen Abdruck p. 272 gegeben."
+    },
+    {
+     "line": 4660,
+     "words": "No. 71. 72. 73. sind nur im Einzelnen abweichende"
     }
    ]
   },
   {
    "id": "c11",
    "field": "language",
-   "statement": "The documents are in forms of German: the congregation's May 1534 letter is in Low German, the 1535 answer to the Worms assembly in High German.",
+   "statement": "Most documents sampled are in forms of German: the congregation's May 1534 letter is Low German, its 1535 answer to Worms High German. A letter from Haarlem is in Dutch.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -212,16 +220,32 @@
     {
      "line": 20636,
      "words": "Wir verordente regenten und christliche gemein"
+    },
+    {
+     "line": 17919,
+     "words": "Weet, lieve nichte, Cornelis Claes dochter"
     }
    ]
   },
   {
    "id": "c12",
    "field": "audience",
-   "statement": "The Apology addresses all God-fearing and well-disposed lovers of truth, in the name of the Münster congregation.",
+   "statement": "The letters shown go to a prince, to envoys and to a relative. The Apology addresses all God-fearing and well-disposed lovers of truth, in the name of the Münster congregation.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 15313,
+     "words": "I. Franz Bischof zu Münster an Philipp"
+    },
+    {
+     "line": 16392,
+     "words": "Aufschrift der Rückseite: An Albricht van Belzigk"
+    },
+    {
+     "line": 17914,
+     "words": "ven min nichte, Cornelis Claes dochter binnen"
+    },
     {
      "line": 27075,
      "words": "Gnade von Got und ware erkentones Criste wenschen"
@@ -264,7 +288,7 @@
   {
    "id": "p1",
    "label": "The congregation offers talks and refuses surrender",
-   "ref": "Actenstücke XI, XII, XIV, XV (May 1534)",
+   "ref": "Actenstücke XII to XV (May 1534); the scan misnumbers the first two as XI",
    "lines": [
     16384,
     16582
@@ -292,9 +316,9 @@
    },
    "speaker": "Münster's regents and citizen congregation, repeating the Worms charges to answer them",
    "questions": [
-    "C9.S3"
+    "C9.S1"
    ],
-   "establishes": "They admit leaving what they call the false Roman church, deny rebelling against godly authority, ask for a Christian hearing, and say no force will make them submit unheard.",
+   "establishes": "They admit leaving what they call the false Roman church, deny rebelling against godly authority, decline to argue the charge about their king in writing, and refuse to submit unheard.",
    "limit": "A defence by the city's leaders under siege. Its account of who broke faith first is their side of a disputed quarrel."
   },
   {
@@ -354,7 +378,8 @@
     "C8.S4"
    ],
    "establishes": "Members' sins are to be punished. Marriage is one man and one woman in the Lord; a believer is not bound to an unbelieving partner; community of wives is denied.",
-   "limit": "Written, by Cornelius's account, before polygamy came in. It states what was professed then, not later practice."
+   "limit": "Written, by Cornelius's account, before polygamy came in. It states what was professed then, not later practice; Vinne's October 1534 confession defends having more than one wife.",
+   "read_with": "Actenstück XXXIV, article 71, lines 18321-18337"
   },
   {
    "id": "p6",
@@ -362,7 +387,7 @@
    "ref": "Actenstück XXXIV, Dionysius Vinne, October 1534",
    "lines": [
     17958,
-    18210
+    18347
    ],
    "anchor": {
     "line": 17958,
@@ -372,14 +397,15 @@
    "questions": [
     "C7.S1",
     "C10.S3",
-    "C7.S2"
+    "C7.S2",
+    "C8.S4"
    ],
-   "establishes": "Believers were baptised with water and no other ceremony. Church ornaments were taken and relics thrown out; they set no store by the sacrament; goods were collected to be shared later; deacons assigned housing.",
+   "establishes": "Believers were baptised with plain water. They set no store by the sacrament, yet held a Supper served by the king. Goods were shared out by rank. Having more than one wife is defended.",
    "limit": "A prisoner's answers to his captors' questions, summarised in the third person. Marginal notes are the clerk's follow-up points."
   },
   {
    "id": "p7",
-   "label": "John of Leiden's first recorded confession",
+   "label": "John of Leiden's confession of July 1535",
    "ref": "Actenstück LXXI, 25 July 1535",
    "lines": [
     22682,
@@ -389,7 +415,7 @@
     "line": 22682,
     "words": "LXXI Bekenntniss Johanns von Leiden."
    },
-   "speaker": "A record of John of Leiden's statements after capture",
+   "speaker": "A record of John of Leiden's statements after capture, before councillors of Cologne, Münster and Cleves",
    "questions": [
     "C10.S3",
     "C8.S4"

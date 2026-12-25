@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "mansi-sacrorum-conciliorum-collectio-tomus-25-1300/mansi-tomus-25-1300-1344-councils-of-the-latin-church",
+ "file": "mansi_sacrorum-conciliorum-collectio-tomus-25-1300-1344-lat_welter-facsimile1903.txt",
+ "title": "Councils of the Latin church from 1300 to 1344 (Mansi, volume 25)",
+ "row_ids": [
+  "mansi_sacrorum-conciliorum-collectio-tomus-25-1300-1344-lat_welter-facsimile1903--mansi-tomus-25-1300-1344-councils-of-the-latin-church"
+ ],
+ "work_lines": [
+  125,
+  118596
+ ],
+ "in_brief": "A volume of Latin church councils from 1300 to 1344, including Vienne, with provincial statutes, letters and editors' notes. It shows what church leaders decreed and condemned. A note says Vienne's own acts are lost or scattered. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers councils and synods from 1300 to 1344, with their decrees, related letters and editors' notes. It is a collection, not one work.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "ufque ad ann. MCCCXLIV"
+    },
+    {
+     "line": 152,
+     "words": "EORUM, QUA TOMO XXV. CONTINENTUR"
+    },
+    {
+     "line": 40217,
+     "words": "AD CONCILIUM VIENNENSE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The title leaves name Labbe, Cossart and Coleti, with Mansi's additions. The texts inside have their own authors, such as archbishops, a pope, a legate and later note writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "PHIL LABBEUS, ET GABR COSSARTIUS"
+    },
+    {
+     "line": 103,
+     "words": "JOANNES DOMINICUS MANSI"
+    },
+    {
+     "line": 28768,
+     "words": "N nomine Domini amen. Petrus Dei gratia"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The councils fall between 1300 and 1344. The texts and the editors' notes printed with them are of very different dates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 129,
+     "words": "ufque ad ann. MCCCXLIV"
+    },
+    {
+     "line": 40286,
+     "words": "in adnotationibus meis ad Raynal"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is Welter's 1903 facsimile of Zatta's Venice edition of 1782. The held file is uncorrected scan text: two columns are often mixed and letters misread.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Facsimile reproduction for H. Welter"
+    },
+    {
+     "line": 9,
+     "words": "Nothing was normalised, stripped, corrected"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The contents list marks items newly added in this edition. The Trier statutes are printed from three Metz manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 155,
+     "words": "huic noftre Editioni noviter acceffere"
+    },
+    {
+     "line": 23631,
+     "words": "Ex tribus MSS. codicibus, uno Ecclefie"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "A note says the acts of Vienne are lost, or so scattered through the Clementine collection that none have appeared separately.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40283,
+     "words": "coneilit hujus acta pevierunt"
+    },
+    {
+     "line": 40284,
+     "words": "vel ita in Clementinis difperfa funt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "An anonymous account quoted in the notes gives the pope's three reasons for calling Vienne: the Templars, help for the Holy Land, and reform of morals and clergy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40230,
+     "words": "Prima fuit pro negotio"
+    },
+    {
+     "line": 40234,
+     "words": "Secunda propter fuccurfum"
+    },
+    {
+     "line": 40220,
+     "words": "Auttor anonymus qui MS. extat"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Archbishop Peter of Mainz ordered his compiled statutes kept in cathedral and convent churches, where anyone who wished could read them, and read in synods yearly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28856,
+     "words": "Statuimus ut prefens libellus conftitutionum"
+    },
+    {
+     "line": 28862,
+     "words": "& in choro jaceat fic"
+    },
+    {
+     "line": 28877,
+     "words": "procurent, ac anno quolibet"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The texts are in Latin. Some order parts to be given to the people in their own tongue, as Mainz does for a statute on Jews and Valladolid for basic teaching.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32100,
+     "words": "tutum lingua materna exponere"
+    },
+    {
+     "line": 65601,
+     "words": "beat in Latina & vulgari lingua articu"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The Mainz statutes of 1310 are a compilation: Archbishop Peter gathered his predecessors' scattered constitutions, cut what was superfluous and added new pieces.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28808,
+     "words": "bono ftatu , diverfas"
+    },
+    {
+     "line": 28816,
+     "words": "in unam compilationem"
+    },
+    {
+     "line": 28820,
+     "words": "quafdam etiam per"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "These are largely rules made by bishops and legates. They show what leaders commanded and condemned; they do not by themselves show what people did.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 28843,
+     "words": "Canonum ftatuta primum & demum"
+    },
+    {
+     "line": 23648,
+     "words": "ipfum provinciale concilium"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The pope's summons recounts Templar confessions before an inquisitor. A Mainz commander answered that brothers burned elsewhere had steadily denied the charges. Read both as contested testimony.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 35864,
+     "words": "multas confeffiones , attefta"
+    },
+    {
+     "line": 28701,
+     "words": "traditi effent & combufti"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The Trier statutes are headed 1310, yet the scanned preamble gives a date that reads as 1338. The page image would be needed to settle it.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 23625,
+     "words": "Anno M. CCCX. celebratum"
+    },
+    {
+     "line": 23646,
+     "words": "anno Domini M. CCCXXXVIII"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title leaves and contents list, lines 55-1000; places are given per council, not for the volume"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Pope Clement's account of the charges against the Templars",
+   "ref": "Clement V, Regnans in coelis, to the king of France",
+   "lines": [
+    35675,
+    35900
+   ],
+   "anchor": {
+    "line": 35729,
+    "words": "quorumdam nobis infinuatio intimavit"
+   },
+   "speaker": "Pope Clement V, writing in his own name",
+   "questions": [],
+   "establishes": "How the pope says he first heard the accusations, doubted them, then examined members of the order and received confessions.",
+   "limit": "The pope's case for calling a council. The confessions were gathered by inquisitors; the letter does not test how they were obtained. Damaged scan."
+  },
+  {
+   "id": "p2",
+   "label": "Vienne on the soul, infant baptism and usury",
+   "ref": "Summary of the Clementine decrees, quoted from Antoninus in the notes",
+   "lines": [
+    39950,
+    40126
+   ],
+   "anchor": {
+    "line": 40069,
+    "words": "Baptifma unicum, baptizatos omnes"
+   },
+   "speaker": "Antoninus as quoted in the editorial notes, reporting the decrees",
+   "questions": [
+    "C4.S2",
+    "C4.S5",
+    "C7.S1",
+    "C10.S5"
+   ],
+   "establishes": "The soul is the form of the body; the council prefers the view that baptism gives infants and adults grace and virtues; stubbornly denying that usury is sin counts as heresy.",
+   "limit": "A later summary quoting decrees, not the council's own acts. Columns are mixed in the scan."
+  },
+  {
+   "id": "p3",
+   "label": "Errors charged against Beghards and Beguines",
+   "ref": "Note on Vienne, quoting Antoninus",
+   "lines": [
+    39812,
+    39933
+   ],
+   "anchor": {
+    "line": 39817,
+    "words": "In eodem concilio fuerunt damnati"
+   },
+   "speaker": "Antoninus as quoted in the editorial notes",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The listed errors: a person can become sinless in this life, then need not fast or pray, need not rise or show reverence at the raising of the host, and more.",
+   "limit": "A hostile list of condemned propositions. It is not the voice of the accused and does not show how many held them."
+  },
+  {
+   "id": "p4",
+   "label": "A Templar commander walks into the synod of Mainz",
+   "ref": "Mainz 1310, account from Serarius",
+   "lines": [
+    28621,
+    28741
+   ],
+   "anchor": {
+    "line": 28704,
+    "words": "Immo Dei optimi maximi"
+   },
+   "speaker": "Narrator (Serarius), reporting Commander Hugo's protest",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Hugo and twenty armed brothers enter unsummoned, deny the charges, appeal to a future pope and claim a miracle of unburnt cloaks; the archbishop admits the protest and they are later judged absolved.",
+   "limit": "A later historian's account (Serarius, drawing on a manuscript book), not synod acts. The miracle is the commander's own claim."
+  },
+  {
+   "id": "p5",
+   "label": "Can a priest in mortal sin consecrate and absolve?",
+   "ref": "Mainz statutes, against heretics",
+   "lines": [
+    28750,
+    28836
+   ],
+   "anchor": {
+    "line": 28793,
+    "words": "five bonus five malus fit"
+   },
+   "speaker": "Archbishop Peter of Mainz and his synod",
+   "questions": [
+    "C6.S8",
+    "C7.S2"
+   ],
+   "establishes": "The synod condemns teaching that a sinful priest cannot consecrate, bind or loose: God gives grace through good or bad ministers, and a tolerated priest's mass may be heard.",
+   "limit": "One province's ruling against an opinion it names heretical. The scan interleaves the opening of another text."
+  },
+  {
+   "id": "p6",
+   "label": "Mainz rules on Jews and Christians",
+   "ref": "Mainz statutes, De Judaeis",
+   "lines": [
+    32085,
+    32169
+   ],
+   "anchor": {
+    "line": 32139,
+    "words": "ftatuimus, ut omnes chriftiani"
+   },
+   "speaker": "Archbishop Peter of Mainz and his synod",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "Jews must wear a distinguishing sign and stay indoors during the Passion days; Christians living in Jewish homes must leave within two months, under excommunication.",
+   "limit": "Hostile church law that uses contemptuous language. It shows what was ordered, not how far it was obeyed."
+  },
+  {
+   "id": "p7",
+   "label": "Magic, charms, omens and night riders",
+   "ref": "Trier statutes, chapters 79 to 84",
+   "lines": [
+    25671,
+    25817
+   ],
+   "anchor": {
+    "line": 25773,
+    "words": "dominicam orationem & fymbolum"
+   },
+   "speaker": "Archbishop Baldwin's Trier council",
+   "questions": [
+    "C13.S6",
+    "C13.S2"
+   ],
+   "establishes": "Charms, divination and astrology are banned; herbs may be gathered with only the Lord's Prayer and Creed; a demon sufferer may keep stones and herbs without incantation; night rides with Diana are illusion.",
+   "limit": "One province's prohibitions. They imply such practices were feared or found, not how common they were."
+  },
+  {
+   "id": "p8",
+   "label": "Valladolid on Jews, Muslims and converts",
+   "ref": "Council of Valladolid 1322, chapter 21",
+   "lines": [
+    67359,
+    67512
+   ],
+   "anchor": {
+    "line": 67423,
+    "words": "ftatuimus, ut conver"
+   },
+   "speaker": "A papal legate's council in the diocese of Palencia",
+   "questions": [
+    "C11.S1",
+    "C11.S4"
+   ],
+   "establishes": "Christians are kept from Jewish and Muslim weddings and burials and from their doctors; poor converts should be fed by hospices, taught a trade and, if fit, admitted as clergy.",
+   "limit": "A legate's law for his territory, hostile in tone. It does not show whether hospices complied."
+  }
+ ]
+}

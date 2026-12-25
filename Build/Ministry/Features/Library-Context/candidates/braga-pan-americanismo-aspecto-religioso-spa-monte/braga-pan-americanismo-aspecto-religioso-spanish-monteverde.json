@@ -159,7 +159,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "Both are insiders. Braga served on the Congress's editorial committee and toured with its delegation; Monteverde was elected to preside over the Congress.",
+   "statement": "Both are insiders. Braga served on the Congress's editorial committee, discussed his outline with its head and toured with the delegation; Monteverde was elected to preside over the Congress.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -174,6 +174,10 @@
     {
      "line": 3688,
      "words": "recayendo la presidencia en el profesor"
+    },
+    {
+     "line": 421,
+     "words": "hecho un esbozo general de la obra"
     }
    ]
   },
@@ -272,7 +276,7 @@
   {
    "id": "c16",
    "field": "perspective",
-   "statement": "Braga, quoting Speer, says the movement's supreme contribution is to offer Latin America the Bible, a living Christ and a free, open school; the conquest gave a cross but never that vision of Christ.",
+   "statement": "Braga, quoting Speer, says the movement's supreme contribution is to offer Latin America the Bible, a living Christ and a free, open school; it had received a cross, never the sight of that Christ.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -339,7 +343,7 @@
    "label": "What conversion changed and cost",
    "ref": "First part, ch. IV",
    "lines": [
-    2453,
+    2451,
     2498
    ],
    "anchor": {

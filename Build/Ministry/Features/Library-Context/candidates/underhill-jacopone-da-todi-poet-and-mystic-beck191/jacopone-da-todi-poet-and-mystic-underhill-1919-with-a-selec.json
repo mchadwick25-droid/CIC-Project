@@ -74,7 +74,7 @@
   {
    "id": "c4",
    "field": "language",
-   "statement": "The English is a rhymed verse rendering. At places it is freer than the Italian: where the poem to Celestine speaks of a mouthful, the English says bribes of empery.",
+   "statement": "The English is a rhymed verse rendering. It can be freer than the Italian: where the poem to Celestine speaks of a mouthful, the English says bribes of empery.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -91,7 +91,7 @@
   {
    "id": "c5",
    "field": "transmission",
-   "statement": "Underhill reports that Bonaccorsi's 1490 edition prints 102 laude from old Todi copies, now lost. She holds the first ninety-three to be certainly authentic.",
+   "statement": "Underhill reports that Bonaccorsi's 1490 edition prints 102 laude, based mainly on old Todi manuscripts since lost. She holds the first ninety-three certainly authentic and the last one apocryphal.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -102,6 +102,10 @@
     {
      "line": 850,
      "words": "in all the best manuscripts, and are certainly authentic"
+    },
+    {
+     "line": 875,
+     "words": "last poem in the collection"
     }
    ]
   },
@@ -168,6 +172,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 161,
+     "words": "in history, and activities as a leader of the"
+    },
+    {
      "line": 8875,
      "words": "Jacopone — \" Frate Jacobo Benedicti de Tuderto"
     },
@@ -180,7 +188,7 @@
   {
    "id": "c10",
    "field": "occasion",
-   "statement": "Some songs answer public events. Underhill prints poetic epistles to Popes Celestine V and Boniface VIII, the second written from his excommunication.",
+   "statement": "Some songs answer public events. Underhill prints poetic epistles to Popes Celestine V and Boniface VIII, the second written while Jacopone was excommunicated.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -278,6 +286,23 @@
      "words": "from October, 1298, to October, 1303"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Underhill thinks the most virulent verses in the attack on Boniface, Lauda LVIII, are probably later additions, not Jacopone's, but defends the rest as authentic.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8968,
+     "words": "strong probability that the most virulent"
+    },
+    {
+     "line": 8971,
+     "words": "later interpolations, and must not be charged"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -323,7 +348,7 @@
    "questions": [
     "C9.S6"
    ],
-   "establishes": "How Jacopone came to side with the Colonna cardinals, signed their rejection of Boniface, and was with them when war followed.",
+   "establishes": "How one friar took a political side: Jacopone, first of three Spiritual friars, signed the Colonna rejection of Boniface and seems to have stayed with them when war followed.",
    "limit": "A modern narrative. The motives given for each side are partly Underhill's reading; the manifesto is reported, not printed here."
   },
   {

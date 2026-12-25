@@ -1,0 +1,424 @@
+{
+ "schema_version": 1,
+ "work_key": "birgitta-revelationes-libri-vi-viii-tomus-2-lat-du/birgitta-of-sweden-revelations-books-vi-viii-with-the-rule-a",
+ "file": "birgitta_revelationes-libri-vi-viii-tomus-2-lat_duranti1628.txt",
+ "title": "Birgitta of Sweden, Revelations Books VI-VIII, with the Rule of the Saviour and the Angelic Sermon (Duranti, 1628)",
+ "row_ids": [
+  "birgitta_revelationes-libri-vi-viii-tomus-2-lat_duranti1628--birgitta-of-sweden-revelations-books-vi-viii-with-the-rule-and-the-sermo-angelicus-duranti-1628-vol-ii"
+ ],
+ "work_lines": [
+  125,
+  44188
+ ],
+ "in_brief": "Latin revelations presented as speech from Christ and Mary to Birgitta, with a book addressed to kings, a rule for her order, and lessons for its nuns. A former bishop, Alfonso, defends her visions in a long prologue. A seventeenth-century bishop's notes are mixed in, and the scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "This is volume II of the edition with notes and variant readings by Consalvo Duranti, bishop of Feretro, printed at Rome in 1628 and dedicated to the King of Poland.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 32,
+     "words": "AConfaluo Duranto £ pb Feretrano nouis"
+    },
+    {
+     "line": 70,
+     "words": "CONSALVVS DVR^NTVS EPISCOPVS FERET^ANVS"
+    },
+    {
+     "line": 112,
+     "words": "Romae Pridie Idus Nouembns M D CX X V 1 1 1"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The books present revelations as speech from Christ, the Virgin Mary and others to Birgitta, called the Bride. Book VI opens with the Mother of God speaking to her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "VERBA MAfRIS DEI A D ^PONSAM"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Book VII gathers revelations tied to Birgitta's travels, including Jerusalem, Bethlehem, Cyprus and Naples, as its list of 31 chapters shows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21219,
+     "words": "Chriftus Romx prxdicit 6ponfx, vt pararL-t fe ad peregrinandum in Hierufalem"
+    },
+    {
+     "line": 21239,
+     "words": "Quaiitcr Bcata Brigitta dedit Regi, & RcginxCypri,bona confilia viuendi"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "One revelation is dated May 1371, when Birgitta had lived in Rome many years; in it Christ tells her to prepare to go to Jerusalem.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22155,
+     "words": "ANNOM. CCC. LXXI. ET"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Duranti reports a Vatican manuscript copied from the original of Alfonso, a former hermit and bishop, twenty-six years after Birgitta died in 1373.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21132,
+     "words": "geftmofexto pofi obttum H.Hrigitta, qtu obijt"
+    },
+    {
+     "line": 20112,
+     "words": "Originait VcherabttisEtemiu Alphonfi quo*"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "The prologue says Book VIII, addressed to kings, was compiled by taking matching revelations out of the large seven-book collection and joining others not included there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30558,
+     "words": "dc illo (paciofo vindario"
+    },
+    {
+     "line": 30560,
+     "words": "tincntes tranlumptiue extraximus"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "authorship",
+   "statement": "The long prologue before Book VIII is headed as a letter to kings by Lord Alfonso, former bishop, later a hermit; it is his voice, not Birgitta's.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28521,
+     "words": "EPISTOLA SOLITARII"
+    },
+    {
+     "line": 28524,
+     "words": "quondam Epiftttpi Giennenf. & poltea"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "Book VIII is headed as the book of the heavenly Emperor to kings, and its prologue urges kings and princes to receive it devoutly and act on it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30520,
+     "words": "nentiir Reges,& Principes,qu6d recipiant hunc Librum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Alfonso writes to defend Birgitta's visions and warns kings against hasty rejection, while submitting what he says to correction by holy Mother Church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28569,
+     "words": "Propterea mci Domini mctuendi,nc"
+    },
+    {
+     "line": 28595,
+     "words": "omnia,qux dixero correclioni fan&a?"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text held here is Latin. Alfonso says Birgitta wrote her revelations in her own Gothic tongue, and that a Cistercian prior, her spiritual father, translated all the books into Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 29036,
+     "words": "iua Gothica , ideocxcodcm prxccpto"
+    },
+    {
+     "line": 29037,
+     "words": "Chrifti, ifte Prior traftuhc de llla hngua"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The volume prints a bull of Pope Urban VI confirming the Rule of the Saviour; it says Birgitta made its constitutions, as is believed, from divine revelation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38406,
+     "words": "Super Confirmatione Regulae"
+    },
+    {
+     "line": 38440,
+     "words": "Reuclacionc diuina (vt creditur) fccit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Duranti's notes and variant readings stand between the chapters. They are a seventeenth-century commentator's voice and should not be quoted as Birgitta's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "CONSALVI DVRANTI"
+    },
+    {
+     "line": 213,
+     "words": "NOTAE, ET VARIAE LECTIONES"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scanned text is rough: long s reads as f, words break apart, and the notes are worse than the text. Check quotations against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: the Latin of the text is fair, with the long s read as f"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Duranti says Alfonso, who wrote the prologue to the additional revelations, also divided these revelations and set them out in several books.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 21136,
+     "words": "uagantes, @T has j\\cuelationcs diuiftt"
+    },
+    {
+     "line": 21137,
+     "words": "fitnxit tn plures Ubros"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The Sermo angelicus is a set of lessons in praise of Mary for the nuns' Matins. Its prologue says an angel dictated it to Birgitta in her mother tongue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40683,
+     "words": "cle. & .Qrdniate in lmgua matcrna Bcatc."
+    },
+    {
+     "line": 40700,
+     "words": "diones ad legendum in Matutinis Soro"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and dedication, lines 1-112; Book VII list of chapters, lines 21155-21272; not every revelation was read"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Alfonso defends visions given to simple people and women",
+   "ref": "Prologue to Book VIII, ch. 1",
+   "lines": [
+    28521,
+    28757
+   ],
+   "anchor": {
+    "line": 28663,
+    "words": "Condcmnantes prxcipue fimpliccs"
+   },
+   "speaker": "Alfonso, former bishop and hermit, writing to kings",
+   "questions": [
+    "C2.S4",
+    "C8.S2"
+   ],
+   "establishes": "Alfonso faults critics who despise unlearned people and women as unfit for visions, and lists biblical and other women who prophesied.",
+   "limit": "One advocate's case for Birgitta, made to kings; it shows that doubts about such visions existed, not how widely."
+  },
+  {
+   "id": "p2",
+   "label": "How to test a person who reports visions",
+   "ref": "Prologue to Book VIII, ch. 2",
+   "lines": [
+    28758,
+    28930
+   ],
+   "anchor": {
+    "line": 28770,
+    "words": "peribna Viiiones videns"
+   },
+   "speaker": "Alfonso, former bishop and hermit",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Alfonso sets tests: obedience to a spiritual father, humility and charity, agreement with Scripture, and whether the visions build up or lead into error.",
+   "limit": "A former bishop's method, written in support of Birgitta. It is not a church ruling; the scan is rough."
+  },
+  {
+   "id": "p3",
+   "label": "Sinful popes and priests keep their power",
+   "ref": "Book VII, ch. 7",
+   "lines": [
+    22191,
+    22329
+   ],
+   "anchor": {
+    "line": 22304,
+    "words": "fides cft , quod Papa, qui cft"
+   },
+   "speaker": "The Virgin Mary, in Birgitta's revelation, to a friar",
+   "questions": [
+    "C6.S2",
+    "C6.S8",
+    "C7.S2",
+    "C4.S4"
+   ],
+   "establishes": "Contrite sinners are promised ready mercy; a pope without heresy keeps the keys despite other sins, and priests who are not heretics truly consecrate.",
+   "limit": "A revelation answering one friar's doubts; its heresy condition matters. Duranti's note that follows is not Mary's speech."
+  },
+  {
+   "id": "p4",
+   "label": "God's will against married priests",
+   "ref": "Book VII, ch. 10",
+   "lines": [
+    22714,
+    22870
+   ],
+   "anchor": {
+    "line": 22718,
+    "words": "contaminentur vitiocarnis, prohtbcs"
+   },
+   "speaker": "The Virgin Mary, in Birgitta's revelation",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "Answering an archbishop who would let priests marry if he were pope, Mary says God forbids it. She grants that early Christian priests had wives, and calls the archbishop nonetheless God's friend.",
+   "limit": "A revelation taking one side. It tells how the rule changed as Mary's own words to Birgitta, not from church records."
+  },
+  {
+   "id": "p5",
+   "label": "The vision of the birth at Bethlehem",
+   "ref": "Book VII, ch. 21",
+   "lines": [
+    25975,
+    26101
+   ],
+   "anchor": {
+    "line": 25977,
+    "words": "Virgo Maria oftendit ei cocum modu"
+   },
+   "speaker": "Birgitta's vision, reported in her voice",
+   "questions": [
+    "C1.S2"
+   ],
+   "establishes": "Birgitta says she saw the Virgin give birth in an instant while praying. The child lay shining on the ground, and the Virgin, unweakened, adored him.",
+   "limit": "A fourteenth-century visionary's account, not a gospel source; it shows how the birth was pictured."
+  },
+  {
+   "id": "p6",
+   "label": "A devout monk purged through illness before death",
+   "ref": "Book VI, ch. 35",
+   "lines": [
+    8073,
+    8140
+   ],
+   "anchor": {
+    "line": 8101,
+    "words": "Purgatorium , & iftud purgatorium crac"
+   },
+   "speaker": "The Son of God, in Birgitta's revelation",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Christ tells Birgitta that a devout monk's purgatory was his own body, purged by pain and sickness, so that he went on to glory.",
+   "limit": "One case shown in a revelation; the chapter pairs it with a condemned religious. It is not a general doctrine of purgatory."
+  },
+  {
+   "id": "p7",
+   "label": "The double monastery under an abbess",
+   "ref": "Rule of the Saviour, chs. 12-15",
+   "lines": [
+    39450,
+    39680
+   ],
+   "anchor": {
+    "line": 39601,
+    "words": "in cxlos , capuc , & Regina cxtitic"
+   },
+   "speaker": "Christ, as the Rule presents him",
+   "questions": [
+    "C8.S1",
+    "C8.S2"
+   ],
+   "establishes": "The Rule fixes sixty sisters, with thirteen priests, four deacons and eight lay brothers housed separately. The abbess, elected by the community, is head in the Virgin's place; a chosen priest confesses and corrects.",
+   "limit": "A rule's prescription for Birgitta's order; it does not show how any house actually lived."
+  },
+  {
+   "id": "p8",
+   "label": "The world ruled by two powers, Church and lay",
+   "ref": "Book VIII, ch. 1",
+   "lines": [
+    30786,
+    31040
+   ],
+   "anchor": {
+    "line": 30808,
+    "words": "liter mundum ordinauit regendum duplici poteftate"
+   },
+   "speaker": "Christ, in Birgitta's revelation",
+   "questions": [
+    "C2.S3"
+   ],
+   "establishes": "Christ, as Emperor, explains how three persons are one God. He ordered the world under church and lay powers, figured in Peter and Paul, allowing clergy modest use of church goods and laity marriage.",
+   "limit": "Opening of a book of warnings to kings; a visionary's political theology, not a settled teaching."
+  }
+ ]
+}

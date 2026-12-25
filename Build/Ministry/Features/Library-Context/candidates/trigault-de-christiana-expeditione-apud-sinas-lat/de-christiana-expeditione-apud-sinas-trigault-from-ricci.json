@@ -188,7 +188,7 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "The held copy is the 1615 print made at Augsburg by Christopher Mang.",
+   "statement": "The held copy is the 1615 print made at Augsburg by Christopher Mang, in five books.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -199,6 +199,10 @@
     {
      "line": 4,
      "words": "apud Christophorum Mangium, 1615"
+    },
+    {
+     "line": 2,
+     "words": "Societatis commentarijs libri V"
     }
    ]
   },
@@ -231,6 +235,19 @@
      "words": "Quamobrem^vtfocietatisnoftr^ingreffuminocclufos"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The preface says it was thought best to put Ricci's Italian into Portuguese, lest so great a man's record be lost in the dangers of the long journey to Europe.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 312,
+     "words": "in  Lufitanum  idioma"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -253,7 +270,7 @@
     "C16.S1"
    ],
    "establishes": "Trigault tells of Ricci's life and Italian commentaries, his own translating and additions, his grounds for trusting them, and faults in earlier reports about China.",
-   "limit": "An editor's defence of his own book. It does not mark which later sentences are his additions."
+   "limit": "An editor's defence of his own book. His general statement about additions does not tell a reader which later sentences are his."
   },
   {
    "id": "p2",
@@ -296,20 +313,20 @@
   },
   {
    "id": "p4",
-   "label": "A Jew's report of people who honoured the cross",
+   "label": "People who honoured the cross, and claims of an older mission",
    "ref": "Book I, ch. 11",
    "lines": [
     6462,
-    6582
+    6651
    ],
    "anchor": {
     "line": 6471,
     "words": "eflet  ,Ifraelitaillenarrauic"
    },
-   "speaker": "The narrator, relaying a Jewish visitor",
+   "speaker": "The narrator, relaying a Jewish visitor and then citing church books from Malabar",
    "questions": [],
-   "establishes": "A Jewish informant reports people in some Chinese cities, of foreign descent, who revered the cross without knowing why; the writer guesses where they came from.",
-   "limit": "Second-hand report followed by conjecture. It does not show that a continuous church had survived."
+   "establishes": "A Jewish informant reports people of foreign descent who sign the cross without knowing why. The writer guesses at Armenian origins, then argues from Malabar books that the apostle Thomas's preaching reached China.",
+   "limit": "Second-hand report, conjecture, and the writer's reading of later church books. It does not prove that Thomas's mission happened or that a church had survived."
   },
   {
    "id": "p5",
@@ -365,7 +382,7 @@
    "questions": [
     "C7.S1"
    ],
-   "establishes": "Urged by her sons, a widow related to a royal-clan convert burns her images, is taught through a curtain, and is baptised with women of her household after questioning.",
+   "establishes": "Urged by her sons, the widowed mother of royal-clan converts has her images burned, is taught through a curtain, and is baptised with her daughter and other women of the household after questioning.",
    "limit": "A missionary success story about one high-ranking household. It does not show how ordinary converts were prepared."
   },
   {

@@ -34,7 +34,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "This volume reprints the 1619 text. The editors say Books X to XII are not in the 1570 edition, the last in Crespin's lifetime; Book X first appeared in 1582, XI and XII in 1597.",
+   "statement": "The editors say Books X to XII are not in Crespin's last edition, of 1570, except for three notices in Book X. Book X first appeared in 1582, XI and XII in 1597.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -57,6 +57,10 @@
     {
      "line": 100421,
      "words": "sera  possible.  Dans  ce  dixième  livre,  paru"
+    },
+    {
+     "line": 100428,
+     "words": "Trois notices seulement, celles"
     }
    ]
   },
@@ -171,6 +175,10 @@
     {
      "line": 100418,
      "words": "ractère d'une  compilation  un  peu  hâtive,  pour"
+    },
+    {
+     "line": 100423,
+     "words": "Goulart a le plus souvent résumé les noti"
     }
    ]
   },
@@ -211,10 +219,14 @@
   {
    "id": "c11",
    "field": "audience",
-   "statement": "The 1889 editors hoped the edition would help French Protestants of their day study their past and imitate their forebears.",
-   "basis": "editor",
+   "statement": "Goulart opens Book XI promising some notable treatises for the instruction and consolation of the faithful. The 1889 editors hoped to help French Protestants of their day study and imitate their forebears.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 114089,
+     "words": "pale de ces recueils ; item , quelques"
+    },
     {
      "line": 171,
      "words": "ce  long  travad  se  trouve  dans  l'espoir  qu'il  pourra  faciliter  aux  protestants  français"
@@ -254,14 +266,43 @@
      "words": "Martyrologe,  qui  parait  deux  cent  soixante  et  dix  ans  après  la  dernière,  publiée,  en  1619,"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
-   "field": "audience",
-   "looked_in": "for the compilers' own intended readers: the 1889 title pages and Avertissement, lines 24-180, and the openings of Books X to XII, lines 100385-100420, 114065-114120 and 125454-125520"
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Crespin's own books were also enlarged after his death. The editors say, for example, that Goulart added the notices of Garsias, Egidius and Constantin Ponce to Book VIII in 1582.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "Crespin.  Les  suivantes,  sur  Garsias,  Egidius"
+    },
+    {
+     "line": 225,
+     "words": "troduites dans  le  Martyrologe  par  Goulart  en"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor reports that Ernest Lavisse doubted the Vassy account, finding it strongly legendary and bent on heightening the horror. The editor was not convinced by his arguments.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30810,
+     "words": "de  M.  Ernest  Lavisse,  qui  met  en  doute  son"
+    },
+    {
+     "line": 30816,
+     "words": "ments  de  M.  Lavisse  ne  nous  ont  pas  con"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -288,13 +329,13 @@
    "ref": "Book VIII, Jean-Louis Pascal",
    "lines": [
     8265,
-    8592
+    8610
    ],
    "anchor": {
     "line": 8265,
     "words": "Lettres  dudit  à  J'a  femme  Camilla"
    },
-   "speaker": "Jean-Louis Pascal, in prison at Cosenza",
+   "speaker": "Jean-Louis Pascal, in prison at Cosenza, writing to Camilla and, in one part, to a male friend",
    "questions": [
     "C12.S6",
     "C8.S4"
@@ -308,7 +349,7 @@
    "ref": "Book VIII, the persecution of Vassy",
    "lines": [
     31714,
-    32340
+    32361
    ],
    "anchor": {
     "line": 31929,
@@ -318,8 +359,8 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "The Duke's troop attacks the barn where people are hearing a sermon; men, women and children are killed or maimed, and the minister is wounded and seized.",
-   "limit": "A partisan account written soon after; the editors' notes record other figures and a scholar's doubts."
+   "establishes": "The Duke's troop attacks the barn where people are hearing a sermon; men, women and children are struck down, and the minister is wounded and seized. The account counts fifty to sixty dead.",
+   "limit": "A partisan account, written about a year later in the editor's view. His notes record other figures and a scholar's doubts."
   },
   {
    "id": "p4",
@@ -357,7 +398,6 @@
    "speaker": "Guy de Brès, writing from prison to the faithful at Valenciennes",
    "questions": [
     "C10.S4",
-    "C6.S1",
     "C14.S7"
    ],
    "establishes": "He asks them to stay firm, grieves over the many who are falling away, and asks them to care for his widow and small children, having seen other widows left without help.",
@@ -369,7 +409,7 @@
    "ref": "Book IX, Jean Le Grain",
    "lines": [
     94524,
-    94737
+    94748
    ],
    "anchor": {
     "line": 94637,
@@ -390,7 +430,7 @@
    "ref": "Book X, Saint Bartholomew at Paris",
    "lines": [
     104188,
-    104470
+    104477
    ],
    "anchor": {
     "line": 104245,
@@ -401,7 +441,7 @@
     "C9.S1"
    ],
    "establishes": "Armed men break into the Admiral's lodging; he prays, sends others to escape, and is stabbed, thrown from the window and beheaded.",
-   "limit": "A Reformed account shaped to show his constancy; spoken words rest on reports, and one variant is given as what some add."
+   "limit": "A Reformed account shaped to show his constancy; spoken words rest on reports, and one variant is given as what some add. The notes quote another account that names a different claimant as killer."
   },
   {
    "id": "p8",
@@ -415,13 +455,13 @@
     "line": 131183,
     "words": "Massacre  des   Vavdois  de"
    },
-   "speaker": "Goulart's history, quoting a Catholic historian at length in order to answer him",
+   "speaker": "Goulart's history, quoting a Catholic letter from Montalto and a Catholic chronicler, then a later Vaudois account",
    "questions": [
     "C9.S1",
     "C9.S5"
    ],
-   "establishes": "Inquisitors and the lord of La Guardia destroy the Vaudois communities by deceit, force, torture and execution; the narrator rejects the charge that they took up arms.",
-   "limit": "Passages praising the executions are the quoted Catholic historian's words, not the narrator's. Numbers come from the sources he cites."
+   "establishes": "Inquisitors, the viceroy and the lord of La Guardia destroy the Vaudois communities by deceit, force, torture and execution. One part denies any armed resistance; a later part says fugitives fought back in just defence.",
+   "limit": "Words calling the deaths deserved are the quoted chronicler's. The closing account was added in 1619, which the editor traces to Perrin, so the passage does not speak with one voice."
   }
  ]
 }

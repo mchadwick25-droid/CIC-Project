@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The opening says the writers will not shrink from recording what they saw with their own eyes and what they heard from their fathers.",
+   "statement": "The opening, speaking as 'we', says it will not shrink from recording what the writer saw with his own eyes and what he heard from his fathers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -92,10 +92,14 @@
   {
    "id": "c5",
    "field": "genre",
-   "statement": "It is a running narrative of rulers and wars, broken by sections headed in effect 'let us also tell the affairs of the church', which follow the patriarchs.",
+   "statement": "It is a running narrative of rulers and wars, opening under the emperor Manuel II. Turns marked 'let us also tell the affairs of the church' follow the patriarchs.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 628,
+     "words": "Βασιλεύων γὰρ κῦρι Μανονὴλ ὁ Παλαιολόγος"
+    },
     {
      "line": 1755,
      "words": "Εἴπωμεν καὶ τὰ τῆς ἐκκλησίας"
@@ -130,7 +134,7 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "The narrative in the Athos manuscript reaches Suleiman's Hungarian wars and a French embassy, which Lambros puts in 1543, so the surviving text was finished no earlier.",
+   "statement": "Lambros says the Athos text reaches Suleiman's defeat of the Hungarians, which he dates 1543, and a French embassy. So the surviving text was finished no earlier than 1543.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -185,7 +189,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "This is Spyridon Lambros's Greek edition with a Latin preface and textual notes, printed by Methuen in London in 1902. No translation is included in it.",
+   "statement": "This is Spyridon Lambros's Greek edition with a Latin preface and textual notes, printed by Methuen in London in 1902.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -217,6 +221,27 @@
     {
      "line": 571,
      "words": "scriptione vocabulorum et nominum propriorum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Lambros describes two families of copies. The shorter, in an Oxford manuscript that Sathas printed in 1894, stops at the start of Selim's war against Egypt; the Athos copy goes on further.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 453,
+     "words": "primus sub hoc titulo anno Domini MDCCCXCIV"
+    },
+    {
+     "line": 467,
+     "words": "Lincolnensis pertinet, ut finis Historiae politicae docet"
+    },
+    {
+     "line": 500,
+     "words": "Hujus scilicet plenioris versionis exemplar in codice Athoo"
     }
    ]
   }
@@ -292,8 +317,8 @@
     "C6.S1",
     "C11.S4"
    ],
-   "establishes": "In this telling Mehmed orders a patriarch chosen, hands George Scholarius (Gennadius) the staff himself, and hears him explain the Trinity, incarnation, death, resurrection and judgment.",
-   "limit": "The chronicler's account, warm toward both men. The exchange is reported, not transcribed; the writer says the sultan became sure the faith was true and looked kindly on the Christians."
+   "establishes": "In this telling Mehmed orders a patriarch chosen, slyly, to draw Christians back to the city; he hands George Scholarius (Gennadius) the staff and hears him explain the Trinity, incarnation, death, resurrection and judgment.",
+   "limit": "The chronicler's account; he admires Gennadius and likens Mehmed to a fox. The exchange is summarised, not transcribed, and the sultan's certainty that the Christian faith is true is the writer's report."
   },
   {
    "id": "p4",
@@ -309,10 +334,9 @@
    },
    "speaker": "the chronicler",
    "questions": [
-    "C8.S4",
-    "C6.S8"
+    "C8.S4"
    ],
-   "establishes": "Amiroutzes wanted a second wife while his wife lived; the patriarch would not allow it, the sultan had the patriarch's beard cut off, and Joasaph was removed.",
+   "establishes": "Amiroutzes, the protovestiarios, wanted a second wife while his wife lived; the patriarch would not allow it. The sultan had Joasaph's beard cut and another churchman's nose slit, and Joasaph was removed.",
    "limit": "One story told with a moral ending (the offender dies and is sent to eternal fire); it shows the writer's judgment as much as the events."
   },
   {
@@ -349,15 +373,14 @@
    },
    "speaker": "the chronicler",
    "questions": [
-    "C6.S8",
-    "C9.S3"
+    "C6.S8"
    ],
    "establishes": "Niphon is chosen by vote and praised as a daily preacher; officials then seize Symeon's estate and church vessels, and a failed attempt to recover them with false witnesses ends in Niphon's expulsion.",
    "limit": "It shows one episode as this writer tells it, including false testimony arranged by the patriarch; it is not a general account of church property under Ottoman rule."
   },
   {
    "id": "p7",
-   "label": "A new church draws the sultan's anger",
+   "label": "A church building draws the sultan's anger",
    "ref": "ECTHESIS CHRONIKE, Patriarch Joakim",
    "lines": [
     3855,
@@ -371,7 +394,7 @@
    "questions": [
     "C11.S4"
    ],
-   "establishes": "Bayezid sees a tiled building, learns it is a church built with the patriarch's approval, and removes Joakim; a synod then chooses Pachomius.",
+   "establishes": "Bayezid sees a tiled building, learns it is a church built with the patriarch's approval, and removes Joakim; Niphon declines to return, and a synod chooses Pachomius.",
    "limit": "A single incident; the lines do not by themselves give the law on building churches."
   }
  ]

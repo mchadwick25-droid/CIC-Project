@@ -7,7 +7,7 @@
   "cooley_sketches-of-the-life-and-character-of-lemuel-haynes_1837--haynes-sermons-and-letters-in-cooley"
  ],
  "work_lines": [
-  3296,
+  1732,
   16053
  ],
  "in_brief": "Letters and sermons of Lemuel Haynes, a New England pastor of African and white parentage, printed inside Timothy Cooley's 1837 life of him. They include his sermon and reply against Hosea Ballou's universal salvation, farewell discourses at Rutland, and appended selections. Much is printed only in part.",
@@ -15,10 +15,14 @@
   {
    "id": "c1",
    "field": "genre",
-   "statement": "Haynes's writing here includes letters, a sermon against universal salvation, a printed reply to Hosea Ballou, farewell discourses at Rutland, and appended sermon selections.",
+   "statement": "Haynes's writing here includes an early sermon on the new birth, letters, a sermon against universal salvation, a printed reply to Hosea Ballou, farewell discourses at Rutland, and appended sermon selections.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 1734,
+     "words": "John iii., 3"
+    },
     {
      "line": 3298,
      "words": "FROM  MR.  HAYNES   TO   DEACON"
@@ -78,6 +82,10 @@
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 3295,
+     "words": "Extracts  from  Ids  Letters"
+    },
     {
      "line": 3303,
      "words": "*  *  *  We are  well"
@@ -230,7 +238,7 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "Ballou's side is seen here as Haynes quotes it in order to answer it. It is not a neutral report of Universalist teaching.",
+   "statement": "Ballou's side is seen here as Haynes quotes it to answer it, as with Ballou's complaint of his \"most unchristian-like behaviour\". It is not a neutral report of Universalist teaching.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -241,6 +249,10 @@
     {
      "line": 4497,
      "words": "In  your  first  page  you  charge  me"
+    },
+    {
+     "line": 4514,
+     "words": "most  unchristian-like  behaviour"
     }
    ]
   },
@@ -277,6 +289,48 @@
      "words": "There  is  no  greater  folly  than  for  men"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Cooley prints the early sermon from a manuscript kept with papers dated 1776. He thinks the evidence nearly conclusive that Haynes had read this very sermon aloud in Deacon Rose's household.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2214,
+     "words": "The papers with which this was found bear the date"
+    },
+    {
+     "line": 2218,
+     "words": "clusive evidence that this is the very discourse read on"
+    },
+    {
+     "line": 1694,
+     "words": "the family of Deacon Rose"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Cooley traces the 1818 parting at Rutland to political quarrels. Haynes's letters call it a mutual agreement, and his farewell speaks of divisions and spiritual dullness.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7644,
+     "words": "Political  excitement  interrupted"
+    },
+    {
+     "line": 7757,
+     "words": "It  was  by  mutual  agreement"
+    },
+    {
+     "line": 9352,
+     "words": "uncommon  stupidity"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -298,7 +352,7 @@
     "C8.S7",
     "C12.S4"
    ],
-   "establishes": "Haynes tells of many children buried, suggests God may be correcting neglect of family religion, and reports prayer for revival amid infidelity.",
+   "establishes": "Haynes reports about fifteen burials since spring, mostly children, suggests God may be correcting neglect of family religion, and tells of churches praying for revival amid infidelity.",
    "limit": "One pastor's private letters about Vermont from the late 1790s, printed in part. The reading of the deaths is offered as 'perhaps'."
   },
   {
@@ -328,8 +382,8 @@
    "label": "Reply to Ballou on the death threatened and a substitute",
    "ref": "Ch. VII, letter to Hosea Ballou, 1807",
    "lines": [
-    4887,
-    4952
+    4855,
+    4960
    ],
    "anchor": {
     "line": 4922,
@@ -340,7 +394,7 @@
     "C1.S3",
     "C3.S2"
    ],
-   "establishes": "Haynes argues that the law's penalty is eternal death, and that God may justly pardon believers by accepting a substitute, the Mediator.",
+   "establishes": "Haynes argues that Christ bore the law's curse in the place of believers, that its penalty is eternal death, and that God may justly pardon by accepting a substitute.",
    "limit": "One controversialist's argument, drawing on Hopkins in a footnote. Only part of a long letter.",
    "read_with": "p2"
   },
@@ -360,7 +414,7 @@
    "questions": [
     "C6.S8"
    ],
-   "establishes": "Haynes says divisions and dullness led him to ask dismissal after thirty years, and warns people and minister they will answer at judgment.",
+   "establishes": "Haynes says divisions and spiritual dullness satisfied him that it was his duty to be dismissed after more than thirty years, and warns that people and minister will answer at judgment.",
    "limit": "His own account of a painful separation, where the congregation does not speak for itself."
   },
   {
@@ -369,7 +423,7 @@
    "ref": "Appendix, funeral sermon for Abraham Carpenter",
    "lines": [
     14866,
-    15146
+    15192
    ],
    "anchor": {
     "line": 14962,
@@ -380,8 +434,8 @@
     "C3.S1",
     "C3.S6"
    ],
-   "establishes": "Haynes teaches that pastors and people will know each other at the judgment and answer for doctrine, worship, support and conduct.",
-   "limit": "A funeral sermon centred on ministry; it speaks of recognition for giving account, more than for reunion."
+   "establishes": "Haynes teaches that pastors and people will know each other at the judgment, give account of doctrine, worship, support and conduct, and that faithful ministers will share joy there with their converts.",
+   "limit": "A funeral sermon centred on ministers and their people; he does not set out how far this knowledge of each other will extend."
   },
   {
    "id": "p6",

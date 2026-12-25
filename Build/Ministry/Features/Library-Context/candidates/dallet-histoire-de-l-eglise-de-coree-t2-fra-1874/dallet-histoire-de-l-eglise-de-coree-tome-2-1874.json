@@ -37,19 +37,19 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 3,
-     "words": "Victor Palme, 1874"
+     "line": 4,
+     "words": "1874 (title page, read directly)"
     },
     {
-     "line": 4,
-     "words": "Publication Date: 1874"
+     "line": 3,
+     "words": "printed at Le Mans, Ed. Monnoyer, May 1874"
     }
    ]
   },
   {
    "id": "c3",
    "field": "genre",
-   "statement": "It is the second volume of a mission history, covering the years 1831 to 1866, from Korea's erection as a vicariate apostolic to the death of Bishop Berneux and his companions.",
+   "statement": "The second volume of a mission history. It runs from Korea's erection as a vicariate apostolic in 1831 to the killing of Bishop Berneux and his companions in 1866, then gives later news.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -60,6 +60,10 @@
     {
      "line": 9,
      "words": "Tome 2 of 2"
+    },
+    {
+     "line": 27933,
+     "words": "Au mois de septembre 1868"
     }
    ]
   },
@@ -249,7 +253,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The held file's header says the volume runs from 1784. The volume itself begins its narrative in 1831; 1784 to 1831 belongs to the first volume.",
+   "statement": "The held file's header says the volume runs from 1784. Its own narrative begins in 1831, after a short look back; the beginnings in 1784 are told in the first volume.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -260,6 +264,28 @@
     {
      "line": 194,
      "words": "De  l'érection  de  la  Corée"
+    },
+    {
+     "line": 15463,
+     "words": "kap-tsin (1784)",
+     "file": "dallet_histoire-de-l-eglise-de-coree-t1-fra_1874.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Dallet summarises the 1839 royal proclamation with open contempt, calling it stupid nonsense. Bishop Daveluy, whom he quotes, said he could not get its full sense explained even by learned Koreans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10110,
+     "words": "un fatras intraduisible"
+    },
+    {
+     "line": 10131,
+     "words": "stupides inepties"
     }
    ]
   }
@@ -274,7 +300,7 @@
   {
    "id": "p1",
    "label": "How Daveluy's records were gathered and saved",
-   "ref": "Part 2, Book IV",
+   "ref": "Part 2, Book IV, ch. 4",
    "lines": [
     21653,
     21720
@@ -288,7 +314,7 @@
     "C16.S4",
     "C16.S3"
    ],
-   "establishes": "Daveluy collected documents and oath-bound testimony, could not write them up, and sent them to France before the originals burned.",
+   "establishes": "Daveluy collected documents and sworn testimony, could not write them up, and sent his notes with a French translation to France before the originals burned.",
    "limit": "The author's account of his own main source. It concerns chiefly the history of the martyrs."
   },
   {
@@ -303,17 +329,17 @@
     "line": 289,
     "words": "la lettre écrite vers 1825"
    },
-   "speaker": "Korean Christians, in a letter of about 1825 signed with an assumed name, quoted by Dallet",
+   "speaker": "Korean Christians, in a letter Dallet says Augustin Niou wrote about 1825, signed with another name",
    "questions": [
     "C16.S5"
    ],
    "establishes": "They describe their suffering and isolation and ask for priests, and propose that help come by sea.",
-   "limit": "Quoted in French from a translation chain, and only in part. Dallet disputes one figure in it."
+   "limit": "Quoted in French from a translation chain; Dallet gives the greater part. He disputes one figure in it."
   },
   {
    "id": "p3",
    "label": "A Korean envoy reports on the church",
-   "ref": "Part 2, Book I, Bishop Bruguière's journey",
+   "ref": "Part 2, Book I, ch. 3",
    "lines": [
     3180,
     3235
@@ -327,13 +353,13 @@
     "C8.S1",
     "C12.S3"
    ],
-   "establishes": "They report several thousand Christians, some wholly Christian villages, many women vowed to virginity, prayer in families, catechists, and virgins teaching girls.",
+   "establishes": "They report several thousand Christians, some wholly Christian villages, many women vowed to virginity, prayer in families, catechists, and some virgins who keep schools for girls.",
    "limit": "Answers given to the bishop's envoy in Peking through writing and reported second-hand; the speakers say they do not know the exact number, and the bishop goes on to speak of thirty or forty thousand."
   },
   {
    "id": "p4",
    "label": "A bishop tells his priests to give themselves up",
-   "ref": "Part 2, Book II",
+   "ref": "Part 2, Book II, ch. 2",
    "lines": [
     8735,
     8807
@@ -346,29 +372,29 @@
    "questions": [
     "C9.S2"
    ],
-   "establishes": "Imbert ordered his two priests to surrender. Dallet says the act has been judged differently, and reports a Roman defence of it and Pius IX's declaring all three Venerable.",
+   "establishes": "Imbert told his two priests to surrender. Dallet says such acts break the general rule and this one was judged differently; a Roman official defended it, and Pius IX declared all three Venerable.",
    "limit": "The defence comes from the Catholic cause for their recognition. It is a hard case, not a rule for Christians generally."
   },
   {
    "id": "p5",
    "label": "A royal proclamation, and the deaths of Cecilia and Elizabeth",
-   "ref": "Part 2, Book II",
+   "ref": "Part 2, Book II, ch. 4",
    "lines": [
-    10145,
-    10258
+    10096,
+    10257
    ],
    "anchor": {
     "line": 10158,
     "words": "mère de Paul Tieng"
    },
-   "speaker": "Dallet",
+   "speaker": "Dallet, quoting Daveluy on the proclamation",
    "questions": [
     "C9.S1",
     "C8.S1",
     "C8.S5"
    ],
-   "establishes": "The king calls the faith a foreign doctrine to be fought by death. Cecilia, seventy-nine, dies in prison; her daughter Elizabeth, who vowed virginity and supported her family by sewing, is beheaded.",
-   "limit": "A missionary history's account of martyrs, told to honour them. The proclamation is reported in Dallet's words."
+   "establishes": "The king vows death for those who spread or lead the foreign doctrine. Cecilia, seventy-nine, dies in prison; her daughter Elizabeth, vowed to virginity and supporting her family by sewing, is beheaded.",
+   "limit": "A missionary history's account of martyrs, told to honour them. The proclamation is summarised by a hostile writer, not quoted in full."
   },
   {
    "id": "p6",
@@ -394,7 +420,7 @@
   {
    "id": "p7",
    "label": "Paul Tieng answers his judge",
-   "ref": "Part 2, Book II",
+   "ref": "Part 2, Book II, ch. 2",
    "lines": [
     8133,
     8160
@@ -422,12 +448,12 @@
     "line": 27933,
     "words": "Au mois de septembre 1868"
    },
-   "speaker": "Dallet",
+   "speaker": "Dallet, summarising news brought out by Korean Christians",
    "questions": [
     "C9.S1"
    ],
    "establishes": "Communities are scattered and prominent Christians killed; he gives the 1868 count and the 1870 rumour and says they cannot be checked.",
-   "limit": "Written from outside Korea after the priests had gone."
+   "limit": "Second-hand news, gathered outside Korea after the priests had gone. Dallet allows that the figures may be exaggerated."
   }
  ]
 }

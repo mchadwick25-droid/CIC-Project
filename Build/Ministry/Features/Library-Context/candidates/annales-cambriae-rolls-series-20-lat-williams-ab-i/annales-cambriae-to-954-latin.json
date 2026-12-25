@@ -9,7 +9,7 @@
  ],
  "work_lines": [
   2339,
-  3961
+  3957
  ],
  "in_brief": "Brief Latin annals of British, Irish and English events, year by year, in an edition of 1860 whose editor dates the oldest copy to the tenth or eleventh century. The A.D. years are his reckoning, and the words in brackets come from later copies.",
  "claims": [
@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The compiler is not named. The 1860 editor suggests he worked under Owain, son of Howel the Good, perhaps as a bard and churchman, but says the evidence cannot fix a name.",
+   "statement": "The 1860 editor does not know who compiled it. He suggests someone serving Owain, son of Howel the Good, perhaps a bard and churchman, but says the evidence cannot fix a name.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -52,6 +52,10 @@
     {
      "line": 851,
      "words": "mean to fix the compihition of"
+    },
+    {
+     "line": 859,
+     "words": "Whoever the compiler was, he appears"
     }
    ]
   },
@@ -206,7 +210,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "Entries for the fifth and sixth centuries stand in a copy made centuries later. This edition cannot show what earlier records lie behind each one.",
+   "statement": "On the editor's dating, entries for the fifth and sixth centuries stand in a copy made about four centuries or more after the events. He thinks older Irish and Welsh records lie behind the chronicle.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -217,6 +221,14 @@
     {
      "line": 380,
      "words": "3,859, on venum, in octavo, of tlie iatter part of"
+    },
+    {
+     "line": 861,
+     "words": "chronicle, which was also used by Tigernach, and"
+    },
+    {
+     "line": 915,
+     "words": "growth, which might, and no doubt were used in the"
     }
    ]
   },
@@ -353,7 +365,7 @@
    "speaker": "The annalist, with bracketed additions from later copies",
    "questions": [],
    "establishes": "Short entries record York laid waste, Alt Clut broken by pagans, Rhodri and his son killed by Saxons, and a battle at Conway called God's vengeance for Rhodri.",
-   "limit": "Bare notices from the Welsh side. The words on vengeance are the annalist's judgement, and the scan mixes the entries with footnotes."
+   "limit": "Bare notices from the Welsh side. The words on vengeance are the annalist's judgement. A footnote shows another copy calling Guriat Rhodri's brother, and the scan mixes entries with footnotes."
   }
  ]
 }

@@ -1,0 +1,394 @@
+{
+ "schema_version": 1,
+ "work_key": "calecas-opera-omnia-pg152-grc-lat-migne1866/patriarchal-diplomata-synodal-constitutions-and-letters-of-j",
+ "file": "calecas_opera-omnia-pg152-grc-lat_migne1866.txt",
+ "title": "Acts, synodal decisions and letters of six patriarchs of Constantinople, 1310-1372 (Migne PG 152)",
+ "row_ids": [
+  "calecas_opera-omnia-pg152-grc-lat_migne1866--patriarchal-diplomata-synodal-constitutions-and-letters-of-j"
+ ],
+ "work_lines": [
+  81563,
+  108711
+ ],
+ "in_brief": "Greek decisions and letters of the Patriarchate of Constantinople, printed by Migne from John Glykys to Philotheos. They deal with appointments, monasteries, marriage, discipline, magic, war captives, church union and the Palamite quarrel. This is the authority's own record.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Migne heads this section as diplomas, synodal decisions and letters; its first Greek heading calls it a codex of synodal notes made under Patriarch John Glykys.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81566,
+     "words": "DIPLOMATA, SYNODIC/E CONSTITUTIONES; EPISTOLA;"
+    },
+    {
+     "line": 81578,
+     "words": "ZYNOAIKQN HAPAZHMEIQZEQN"
+    },
+    {
+     "line": 81584,
+     "words": "HMEDPON TOY IIANATIQTATOY ΠΑΤΡΙΆΡΧΟΥ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The section heading gives the years 1310 to 1372. Documents run on to a ruling against a hieromonk that Miklosich and Muller date April 1372.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81569,
+     "words": "AB ANNO MCCCX AD ANNUM 1372."
+    },
+    {
+     "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+     "line": 27835,
+     "words": "(6880—1372) δ. aprili ind. X."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The footnote on John Glykys reads '1516 ad 1520' in this scan, which cannot be right in a section ending 1372; check the printed page.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 81621,
+     "words": "1516 ad 1520, quo abdicavit patriarchatum"
+    },
+    {
+     "line": 81569,
+     "words": "AB ANNO MCCCX AD ANNUM 1372."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The documents come from successive patriarchs and their synods, among them John Glykys, Esaias, John Calecas, Isidore, Callistus and Philotheos; some bishops' signatures follow synodal acts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81575,
+     "words": "JOANNES GLYCIS."
+    },
+    {
+     "line": 91427,
+     "words": "JOANNES CALECAS."
+    },
+    {
+     "line": 98148,
+     "words": "CALLISTUS ET PHILOTHEUS."
+    },
+    {
+     "line": 81955,
+     "words": "Ὁ ταπεινὸς μητροπολίτης Ἡρακλείας"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Each act has its own addressee: for example the patriarch of Antioch, the metropolitan of Trebizond, or the archbishop of Ochrid and Bulgaria.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81591,
+     "words": "T Πιττάχιον πατριαρχιχὸν πρὸς τὸν ᾿Αντιοχείας."
+    },
+    {
+     "line": 93320,
+     "words": "XXI. Joannes monet metropoliilam et clerum"
+    },
+    {
+     "line": 105523,
+     "words": "Μαχαριώτατε ἐπίσχοπε τῆς πρύτης"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The occasions are the daily business of a patriarchate: a new patriarch's announcement, marriage scandals, monastery rights, bishops' appointments, discipline of clergy and disputes over doctrine.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 81587,
+     "words": "Ad solium patriarchale evectus"
+    },
+    {
+     "line": 81798,
+     "words": "lll. Jura οἱ privilegia monasterii"
+    },
+    {
+     "line": 93322,
+     "words": "terio conniveant."
+    },
+    {
+     "line": 102721,
+     "words": "XXXVII. Synodus mores pravos ia sut"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "These are the voice of the Patriarchate and its synods; rulings state the authority's side, and the accused are mostly heard only as reported.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 108653,
+     "words": "Μηνὶ ᾿ἀπριλλίῳ"
+    },
+    {
+     "line": 108692,
+     "words": "δεέγνωσται τοῖς"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "A patriarch's section heading does not fix a document's standpoint: a synodal tome declaring the patriarch condemned stands among John Calecas's documents.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 95894,
+     "words": "Libellus synodalis confirmans"
+    },
+    {
+     "line": 96286,
+     "words": "ἔχειν αὐτὸν μοῖραν μετὰ τῶν εὐσεδῶν ἀπεφήναντο."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The documents are in Greek under Latin headings. No parallel Latin translation appears in the pages read for this record.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93320,
+     "words": "XXI. Joannes monet metropoliilam et clerum"
+    },
+    {
+     "line": 93327,
+     "words": "παρὰ Θεοῦ τῇ σῇ ἱερότητι."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The text is Migne's Patrologia Graeca 152, with 1866 on the scan's title page; the section is headed as taken from Vienna Palatine library manuscripts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 198,
+     "words": "NUNC VELO INTRA MOENIA PARISUNA. 1866"
+    },
+    {
+     "line": 81572,
+     "words": "(Acta Patriarchatus Cpolitapi, ia codd. mss. Ribliothecee Palatine Vindobon.)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Miklosich and Muller say their register comes from two Vienna manuscripts that Augier de Busbecq brought from Constantinople in the mid sixteenth century.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+     "line": 208,
+     "words": "duobus libris manu scriptis bibliothecae palatinae"
+    },
+    {
+     "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+     "line": 211,
+     "words": "mum sextum ab Augerio Gislain de Busbecke Constantinopoli"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Miklosich and Muller's volume of 1860 prints the documents checked here, with dating headings and a clearer Greek scan; use it to check readings.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+     "line": 9514,
+     "words": "Joannes . XIV, monet metropolitam et clerum Trapezuntis"
+    },
+    {
+     "file": "acta-et-diplomata-graeca_acta-patriarchatus-constantinopolitani-1315-1402-v1-grc-lat_miklosich-mueller1860.txt",
+     "line": 23129,
+     "words": "dum oecumenicam, deliberaturam de unione ecclesiae"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Some documents are incomplete: the editor marks a missing beginning or end, and two manuscript leaves cut out after the tome of 1347.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 81800,
+     "words": "(Initium deest.)"
+    },
+    {
+     "line": 92091,
+     "words": "Finis deest."
+    },
+    {
+     "line": 96651,
+     "words": "(a) Reliqua desuut, folia duo c codice exscissa."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan's Greek runs two columns together and has many wrong letters; quote only after checking the page image or the other edition.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 95829,
+     "words": "τοῦ ἀφορισμυῦ φροντίσας * ἐφωράθη δὲ ἔπειτα"
+    },
+    {
+     "line": 81563,
+     "words": "(POLITANORUM. PATRIABOHTABUM"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "section heading and passages listed, lines 81563-81720, 93320-93478, 98159-98488, 105518-105636, 108646-108711"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "who drafted the acts is not settled by the headings and passages read, lines 81563-81720"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A new patriarch writes to Antioch",
+   "ref": "John Glykys to the patriarch of Antioch",
+   "lines": [
+    81587,
+    81708
+   ],
+   "anchor": {
+    "line": 81650,
+    "words": "γραμμάτων, τὸ προσχαλέσασθαι δηλονότι τὴν σὴν"
+   },
+   "speaker": "Patriarch John XIII Glykys",
+   "questions": [],
+   "establishes": "Glykys announces his appointment, says the emperor has by letter summoned the patriarch of Antioch to the capital, and urges him to come despite the journey.",
+   "limit": "A formal letter between patriarchs, showing how communion and imperial backing were spoken of; it does not report a reply."
+  },
+  {
+   "id": "p2",
+   "label": "The ruler of Trebizond's adultery",
+   "ref": "John XIV to the metropolitan of Trebizond",
+   "lines": [
+    93320,
+    93478
+   ],
+   "anchor": {
+    "line": 93409,
+    "words": "ἁγίου pov αὐτοχράτοοος, τὴν γυναῖκα αὐτοῦ, ὥστε"
+   },
+   "speaker": "Patriarch John XIV Calecas",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "The Grand Komnenos has put aside his wife for another woman. The patriarch rebukes the metropolitan and clergy, and says he has told the ruler to banish that woman and take back his wife.",
+   "limit": "One side's report of a ruler's marriage, to a daughter of the patriarch's own emperor. It does not tell what followed. Miklosich and Muller give it no year."
+  },
+  {
+   "id": "p3",
+   "label": "A former practitioner of magic becomes a nun",
+   "ref": "Callistus, teaching on the woman Amarantina",
+   "lines": [
+    98159,
+    98488
+   ],
+   "anchor": {
+    "line": 98282,
+    "words": "τὴν ᾿Αμαραντίναν μαγείαις πρότερον"
+   },
+   "speaker": "Patriarch Callistus",
+   "questions": [
+    "C13.S6",
+    "C7.S5"
+   ],
+   "establishes": "The patriarch warns his people against sorcery and incantations, reads disasters as God's anger, and tells how Amarantina repented, confessed and took the monastic habit.",
+   "limit": "A pastoral sermon-letter using one case; her story is told by the authority that examined her, not by her."
+  },
+  {
+   "id": "p4",
+   "label": "Invitation to a council on church union",
+   "ref": "To the archbishop of Justiniana Prima (Ochrid) and Bulgaria",
+   "lines": [
+    105518,
+    105636
+   ],
+   "anchor": {
+    "line": 105546,
+    "words": "χῦρ Παῦλον, διεχόμισε λόγους τοῦ πάππα πρὸς τὸν"
+   },
+   "speaker": "the patriarch; the page heading names Philotheos",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Following the pope's message, the patriarch summons this archbishop and his bishops to an ecumenical council within two years; the Latins are to agree if the Greek teaching proves better from Scripture.",
+   "limit": "An invitation, not a record that any council met. It states the Byzantine terms as the patriarch puts them.",
+   "read_with": "Miklosich and Muller vol. 1, lines 23129-23229, for the full Greek"
+  },
+  {
+   "id": "p5",
+   "label": "A priest-monk who handed back escaped captives",
+   "ref": "Ruling on a hieromonk and people of Pharos (April 1372)",
+   "lines": [
+    108646,
+    108711
+   ],
+   "anchor": {
+    "line": 108661,
+    "words": "ἐλαλήθη χατὰ τοῦ ἀπὸ τοῦ Φάρου"
+   },
+   "speaker": "patriarch and synod",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Christian captives fled to a church; the priest-monk serving there led in putting them out and handing them back to the Turks. He is deposed, and the lay people receive the penances for murderers.",
+   "limit": "A single case, told in the ruling's own words after inquiry and the priest's admission. It shows this synod's judgement, not a general rule. The priest-monk is said to have pleaded necessity."
+  }
+ ]
+}

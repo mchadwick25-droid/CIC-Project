@@ -61,7 +61,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "D'Alençon says the First Life was finished by February 1229, when it was offered to Pope Gregory IX, citing a note in a Paris manuscript.",
+   "statement": "D'Alençon says the First Life was finished by February 1229, when it was offered to Pope Gregory IX, citing a note added by a later hand in a Paris manuscript.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -72,6 +72,10 @@
     {
      "line": 1030,
      "words": "Apud Perusium"
+    },
+    {
+     "line": 1034,
+     "words": "nota manu posteriori fuit in praedicto codice"
     }
    ]
   },
@@ -83,21 +87,25 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 617,
-     "words": "de mandato illius Ministri Ge-"
+     "line": 624,
+     "words": "de mandato illius Ministri"
     }
    ]
   },
   {
    "id": "c5",
    "field": "authorship",
-   "statement": "D'Alençon holds that John of Parma commissioned the miracle treatise from Thomas; the 1908 translator says this is not certain and reports Goetz's case for Julian of Spires.",
+   "statement": "D'Alençon holds that Thomas wrote the miracle treatise at John of Parma's command, and that no one can doubt it. The 1908 translator calls this uncertain and reports Goetz's case for Julian of Spires.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 626,
      "words": "beatus loannes a Parma"
+    },
+    {
+     "line": 3117,
+     "words": "qui de authenticitate huius Tractatus ambigere"
     },
     {
      "file": "thomas-celano_lives-of-st-francis_howell1908.txt",
@@ -131,8 +139,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 14424,
-     "words": "Placuit sanctae universitati olim capituli ge-"
+     "line": 14431,
+     "words": "Placuit sanctae universitati olim capituli"
     }
    ]
   },
@@ -144,8 +152,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 14419,
-     "words": "Generali ministro ordinis fra-"
+     "line": 14426,
+     "words": "Generali ministro ordinis"
     },
     {
      "line": 26449,
@@ -255,6 +263,23 @@
      "words": "nothing was stripped, normalized or corrected"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "D'Alençon says Thomas's return to Italy does not show he was at Assisi when Francis died, and that \"we have seen\" in the miracle treatise does not mark him as an eyewitness of the wounds.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 567,
+     "words": "Ex eo quod ad patriam redierit non sequitur illum Assisii"
+    },
+    {
+     "line": 579,
+     "words": "quendi, qua pluries in Leg. II utitur, non indicat scriptorem"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -269,8 +294,8 @@
    "label": "The First Life's prologue on its sources",
    "ref": "First Life, Prologue",
    "lines": [
-    6558,
-    6612
+    6556,
+    6609
    ],
    "anchor": {
     "line": 6563,
@@ -285,29 +310,29 @@
   },
   {
    "id": "p2",
-   "label": "The bishop, a cardinal and Pope Innocent approve the brothers",
+   "label": "A curial bishop and Pope Innocent approve the brothers",
    "ref": "First Life, Part I, ch. 13",
    "lines": [
-    8040,
-    8125
+    8002,
+    8119
    ],
    "anchor": {
     "line": 8089,
     "words": "Dei dominus Innocentius Papa tertius"
    },
-   "speaker": "Thomas of Celano, with speeches of a cardinal and the pope",
+   "speaker": "Thomas of Celano, with words of the pope",
    "questions": [
     "C6.S2"
    ],
-   "establishes": "A cardinal urges monastic or hermit life, Francis declines, and Innocent III approves the petition, sends the brothers to preach penance and promises more if they grow.",
-   "limit": "A later, friendly account of the approval; the speeches are as the writer gives them."
+   "establishes": "The bishop of Sabina urges monastic or hermit life and Francis humbly declines. Innocent III grants the petition, sends the brothers to preach penance, and promises more if they grow in number.",
+   "limit": "A later, friendly account of the approval; the pope's words are as the writer gives them."
   },
   {
    "id": "p3",
    "label": "The first brothers' poverty, work and discipline",
    "ref": "First Life, Part I, ch. 15",
    "lines": [
-    8340,
+    8344,
     8537
    ],
    "anchor": {
@@ -328,7 +353,7 @@
    "ref": "First Life, Part I, ch. 21",
    "lines": [
     9283,
-    9460
+    9472
    ],
    "anchor": {
     "line": 9376,
@@ -347,11 +372,11 @@
    "ref": "First Life, Part II, ch. 3",
    "lines": [
     11010,
-    11200
+    11160
    ],
    "anchor": {
-    "line": 11010,
-    "words": "Dei virum unum, quasi seraphim sex alas ha-"
+    "line": 11017,
+    "words": "Dei virum unum, quasi seraphim sex alas"
    },
    "speaker": "Thomas of Celano",
    "questions": [
@@ -362,21 +387,21 @@
   },
   {
    "id": "p6",
-   "label": "Francis's last hours",
-   "ref": "First Life, Part II, ch. 8",
+   "label": "Francis's last hours and the brothers' grief and joy",
+   "ref": "First Life, Part II, ch. 8 and the opening of ch. 9",
    "lines": [
-    11855,
-    11990
+    11859,
+    12035
    ],
    "anchor": {
-    "line": 11919,
-    "words": "tari, et evangelium secundum loannem sibi legi po-"
+    "line": 11926,
+    "words": "tari, et evangelium secundum loannem sibi legi"
    },
    "speaker": "Thomas of Celano, with Francis's words",
    "questions": [
     "C12.S5"
    ],
-   "establishes": "Francis asks two brothers to sing praises, forgives and blesses the brothers, has John's Gospel read, is laid on haircloth with ashes, and dies.",
+   "establishes": "Francis asks two brothers to sing praises, forgives and blesses all, hears John's Gospel, is laid on haircloth with ashes, and dies. The brothers weep, then their mourning turns to song.",
    "limit": "A saint's death told to edify; it shows how his followers framed a dying."
   },
   {
@@ -384,12 +409,12 @@
    "label": "The Second Life's prologue on its sources",
    "ref": "Second Life, Prologue",
    "lines": [
-    14423,
-    14510
+    14425,
+    14502
    ],
    "anchor": {
-    "line": 14424,
-    "words": "Placuit sanctae universitati olim capituli ge-"
+    "line": 14431,
+    "words": "Placuit sanctae universitati olim capituli"
    },
    "speaker": "Thomas of Celano, speaking for the companions",
    "questions": [
@@ -404,7 +429,7 @@
    "ref": "Second Life, ch. 139",
    "lines": [
     20612,
-    20750
+    20712
    ],
    "anchor": {
     "line": 20662,

@@ -1,0 +1,409 @@
+{
+ "schema_version": 1,
+ "work_key": "knox-works-v2-laing1895/the-confession-of-faith-professed-and-believed-by-the-protes",
+ "file": "knox_works-v2_laing1895.txt",
+ "title": "The Scots Confession of Faith, 1560",
+ "row_ids": [
+  "knox_works-v2_laing1895--scots-confession-1560"
+ ],
+ "work_lines": [
+  3802,
+  5005
+ ],
+ "in_brief": "Scotland's Protestants presented this confession of faith to Parliament, which ratified it in August 1560. Knox prints it in his History. It sets out their belief about God, salvation, the church, sacraments and rulers, openly against Rome.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Knox's History says the Protestant barons and ministers were told to draw up their doctrine under separate heads, and presented this Confession within four days.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3792,
+     "words": "And yitt war the Barronis"
+    },
+    {
+     "line": 3798,
+     "words": "within foure dayis presentit this CONFESSIOUN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Knox's History says Winram, Spottiswood, Willock, Douglas, Row and Knox were charged to draw up the Book of Discipline, as they had drawn up the doctrine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5286,
+     "words": "Commissioun and charge was gevin to Mr. Johne"
+    },
+    {
+     "line": 5290,
+     "words": "as weill as thei had done the Doctrin"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The text says its articles were read in Parliament and ratified at Edinburgh on 17 August 1560. Laing notes that Knox's manuscripts and Vautrollier's edition wrongly give 17 July.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5003,
+     "words": "EDINBURGH, THE SEVINTENE DAY OF AUGUST"
+    },
+    {
+     "line": 5008,
+     "words": "and in Vautrollier's edition, the erroneous"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "A supplication asked Parliament to abolish Roman doctrine and reform abuses. Parliament's answer included calling for a written summary of the doctrine the petitioners would maintain.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3699,
+     "words": "that the doctrin of the Roman Kyrk"
+    },
+    {
+     "line": 3795,
+     "words": "wald menteyne, and wald desyre that present Parliament"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The preface is addressed by the Estates and inhabitants of Scotland who profess the gospel to their countrymen and to other realms and nations of the same profession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3847,
+     "words": "professing Chryst Jesus his Holy Evangell"
+    },
+    {
+     "line": 3848,
+     "words": "naturall Cuntreymen, and to all utheris Realmeis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a confession of faith in twenty-five chapters. Its preface calls it a brief and plain confession, offered to satisfy supporters and to stop the mouths of critics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3867,
+     "words": "we could not bot sett furth this breve and playne"
+    },
+    {
+     "line": 3872,
+     "words": "for stopping of the mouthis of impudent blasphemaris"
+    },
+    {
+     "line": 4947,
+     "words": "THE GIFTIS FRELIE GEVIN TO THE KIRK"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is a Protestant statement written against the Roman church. It rejects transubstantiation and the Mass as a sacrifice, and uses very harsh names for its opponents.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4757,
+     "words": "transsubstantiatioun of bread into Christis"
+    },
+    {
+     "line": 4599,
+     "words": "that horrible harlote the Kirk malignant"
+    },
+    {
+     "line": 4874,
+     "words": "we utterlie abhorr, detest, and renunce"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The preface asks anyone who finds an article against Scripture to say so in writing, and promises either an answer from Scripture or a correction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3881,
+     "words": "gif any man will note in this oure"
+    },
+    {
+     "line": 3886,
+     "words": "that is, fra his holy Scriptures,) or ellis reformatioun"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Laing's printing of the Confession inside Knox's History. Chapter numbers and marginal Scripture references are not in Knox's manuscripts; Laing supplies them from the 1561 print and 1567 Acts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3946,
+     "words": "The numbers of the Chapters, and the marginal Scriptural"
+    },
+    {
+     "line": 3949,
+     "words": "Confession, printed by Lekprevik in 1561"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Laing reports that Queen Mary refused to ratify the 1560 Parliament's proceedings, and that the Confession was renewed by the Parliament of December 1567.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23710,
+     "words": "refused to ratify the Proceedings of the PARLIAMENT"
+    },
+    {
+     "line": 23714,
+     "words": "that the CONFESSION OF FAITH, and some special Acts, should be renewed"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The Confession stands here in older Scots spelling, using forms such as 'Kirk', where Laing notes that the 1561 editions uniformly print 'Church'.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 3934,
+     "words": "WE confesse and acknawledge ane onlie God"
+    },
+    {
+     "line": 4483,
+     "words": "Here and elsewhere, in the editions 1561"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Knox names Atholl, Somerville and Borthwick as the only lay lords voting against. Laing cites Randolph, the English envoy, who names Cassillis and Caithness as saying no.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5031,
+     "words": "the contrair, the Erle of Atholl"
+    },
+    {
+     "line": 5077,
+     "words": "Temporal Lords, the Earl of Cassillis"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The account of the vote is Knox's, a partisan's. He says the bishops said nothing and the estates approved the doctrine by public votes.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5034,
+     "words": "Bischoppis, (Papisticall, we meane,) spack nothing"
+    },
+    {
+     "line": 5035,
+     "words": "haill thre Estaittis, by thair publict votes"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Original sin",
+   "ref": "Ch. III",
+   "lines": [
+    3980,
+    3996
+   ],
+   "anchor": {
+    "line": 3984,
+    "words": "By quhilk transgressioun, commonlie callit Originall Syn"
+   },
+   "speaker": "The Scots Confession (a corporate statement)",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "The Kirk taught that the fall utterly defaced God's image, left Adam's descendants enslaved to sin, and that rebirth by the Spirit frees the elect through faith.",
+   "limit": "A short doctrinal article; it does not discuss infants."
+  },
+  {
+   "id": "p2",
+   "label": "Good works, the law and human imperfection",
+   "ref": "Chs. XIII-XV",
+   "lines": [
+    4300,
+    4479
+   ],
+   "anchor": {
+    "line": 4316,
+    "words": "So that the caus of Good workis"
+   },
+   "speaker": "The Scots Confession (a corporate statement)",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Good works come from Christ's Spirit, not free will; they are those God commands, done in faith; no one keeps the law perfectly, and trust in one's merits is condemned.",
+   "limit": "The Confession's own teaching, argued against views it opposes; it is not a record of how people lived."
+  },
+  {
+   "id": "p3",
+   "label": "The Kirk and the departed",
+   "ref": "Chs. XVI-XVII",
+   "lines": [
+    4481,
+    4558
+   ],
+   "anchor": {
+    "line": 4516,
+    "words": "blasphemye of those that affirme"
+   },
+   "speaker": "The Scots Confession (a corporate statement)",
+   "questions": [
+    "C4.S6",
+    "C11.S5",
+    "C3.S5"
+   ],
+   "establishes": "Outside the one church of the elect there is no life; just living in any religion does not save; the departed are in peace or in torment, not asleep.",
+   "limit": "A 1560 doctrinal statement by one national church's reformers. The article includes the children of the faithful with their parents."
+  },
+  {
+   "id": "p4",
+   "label": "True church, Scripture and councils",
+   "ref": "Chs. XVIII-XX",
+   "lines": [
+    4560,
+    4726
+   ],
+   "anchor": {
+    "line": 4608,
+    "words": "The Notis, thairfoir, of the trew Kirk of God"
+   },
+   "speaker": "The Scots Confession (a corporate statement)",
+   "questions": [
+    "C6.S4",
+    "C5.S1",
+    "C6.S3"
+   ],
+   "establishes": "Three marks identify the true church: preaching, sacraments rightly given, discipline. Scripture's authority does not depend on the church; councils are received only so far as Scripture proves them.",
+   "limit": "The Protestant side of the dispute with Rome, stating its own case."
+  },
+  {
+   "id": "p5",
+   "label": "The two sacraments and the Lord's Table",
+   "ref": "Ch. XXI",
+   "lines": [
+    4728,
+    4809
+   ],
+   "anchor": {
+    "line": 4752,
+    "words": "No, we assuredlie beleve, that by"
+   },
+   "speaker": "The Scots Confession (a corporate statement)",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Sacraments are not bare signs: by the Spirit and faith believers truly feed on Christ's body and blood, without any transubstantiation of bread and wine.",
+   "limit": "The Confession's doctrine; it does not describe how often the meal was held."
+  },
+  {
+   "id": "p6",
+   "label": "Who may minister and who may receive",
+   "ref": "Chs. XXII-XXIII",
+   "lines": [
+    4811,
+    4906
+   ],
+   "anchor": {
+    "line": 4893,
+    "words": "And so we dampne the errour"
+   },
+   "speaker": "The Scots Confession (a corporate statement)",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Sacraments need lawful ministers and God's appointed forms; infants of the faithful are baptised; the Supper is for those able to examine themselves, and ministers examine them first.",
+   "limit": "A rule as the reformers set it out, against Roman and Anabaptist practice; not evidence of how evenly it was kept."
+  },
+  {
+   "id": "p7",
+   "label": "The civil magistrate",
+   "ref": "Ch. XXIV",
+   "lines": [
+    4908,
+    4945
+   ],
+   "anchor": {
+    "line": 4927,
+    "words": "that cheiflie and maist principallie the reformatioun"
+   },
+   "speaker": "The Scots Confession (a corporate statement)",
+   "questions": [
+    "C9.S4",
+    "C9.S5"
+   ],
+   "establishes": "Rulers are God's ordinance, owed honour and help; reforming religion and suppressing idolatry belong chiefly to them; those who resist them in their rightful charge resist God.",
+   "limit": "Written to a Parliament whose support the authors sought; read with Ch. XIV, which limits obedience to rulers who keep within their office.",
+   "read_with": "p2"
+  },
+  {
+   "id": "p8",
+   "label": "Judgment, resurrection and forgiveness",
+   "ref": "Ch. XXV",
+   "lines": [
+    4947,
+    4999
+   ],
+   "anchor": {
+    "line": 4974,
+    "words": "shalbe adjudged to the fyre"
+   },
+   "speaker": "The Scots Confession (a corporate statement)",
+   "questions": [
+    "C3.S2",
+    "C3.S6",
+    "C3.S1"
+   ],
+   "establishes": "Not every church member is elect; believers have forgiveness by faith; all will rise in the same flesh, the wicked to endless torment and the faithful to glory.",
+   "limit": "The closing article of a confession; it states doctrine without arguing it at length."
+  }
+ ]
+}

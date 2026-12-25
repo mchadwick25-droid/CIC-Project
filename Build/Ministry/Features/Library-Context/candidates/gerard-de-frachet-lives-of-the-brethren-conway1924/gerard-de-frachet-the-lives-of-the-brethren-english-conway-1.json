@@ -28,7 +28,7 @@
   {
    "id": "c2",
    "field": "occasion",
-   "statement": "The prologue says the priors provincial decided at the General Chapter of Paris in 1256 that brethren should send in events worth remembering.",
+   "statement": "The prologue says the General Chapter of Paris in 1256, on the advice of the priors provincial, determined that brethren should report events worth remembering.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -58,13 +58,23 @@
   {
    "id": "c4",
    "field": "transmission",
-   "statement": "The introduction says the book was corrected and re-edited repeatedly, with details added to bring it up to date.",
+   "statement": "The 1924 introduction says the book was repeatedly re-edited. The 1896 Latin editor sorts its manuscripts into a first version, approved in 1260, and one Gerard enlarged between 1265 and 1271.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 183,
      "words": "Repeatedly the book was corrected and re-edited,"
+    },
+    {
+     "line": 1033,
+     "words": "In  duplicem  classem  dividi  possunt",
+     "file": "gerard-de-frachet_vitae-fratrum-lat_reichert1896.txt"
+    },
+    {
+     "line": 1039,
+     "words": "annos  1265-1271  suum  librum",
+     "file": "gerard-de-frachet_vitae-fratrum-lat_reichert1896.txt"
     }
    ]
   },
@@ -80,8 +90,8 @@
      "words": "shown outside the Order without our special leave."
     },
     {
-     "line": 706,
-     "words": "salvation hereafter in their home"
+     "line": 744,
+     "words": "all the Friars Preachers, beloved in the"
     }
    ]
   },
@@ -188,8 +198,8 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 712,
-     "words": "to record such words and"
+     "line": 7828,
+     "words": "caught up to the judgement"
     },
     {
      "line": 2999,
@@ -200,23 +210,76 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "This copy is a machine reading of a scan and garbles many words and headings; check the page before quoting.",
+   "statement": "This copy is a machine reading of a scan and garbles many words and headings. The introduction jumps from page vi to page ix. Check the page before quoting.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 3238,
      "words": "Vue No OF PART IRST"
+    },
+    {
+     "line": 254,
+     "words": "1264. Elected at the Provincial Chapter of"
+    },
+    {
+     "line": 267,
+     "words": "endless reminder of God"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "A note in this edition says Gerard compiled the legend of Dominic from Bartholomew of Trent's book and Jordan's history of the Order, and dates it between 1255 and 1257.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3254,
+     "words": "* This Legend was compiled by Gerard de Frachet from the"
+    },
+    {
+     "line": 3259,
+     "words": "Legend dates between 1255 and 1257."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The 1896 Latin editor grants that Gerard was perhaps too credulous and told miracles at too great length, but calls him truthful and careful to name and question his sources.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 939,
+     "words": "Fuit  forsitan  Gerardus  noster  nimis  credulus,",
+     "file": "gerard-de-frachet_vitae-fratrum-lat_reichert1896.txt"
+    },
+    {
+     "line": 942,
+     "words": "totum  librum  legerit,  non  potest  non  fateri  Gerardum  esse  virum",
+     "file": "gerard-de-frachet_vitae-fratrum-lat_reichert1896.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The 1896 Latin editor says the place of writing cannot be shown for certain, but thinks Limoges very probable.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 873,
+     "words": "Ubi  vero  liber  sit  scriptus  pro  certo  ostendi",
+     "file": "gerard-de-frachet_vitae-fratrum-lat_reichert1896.txt"
     }
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "place",
-   "looked_in": "introduction, lines 200-300, and prologue, lines 700-792, for where Gerard compiled the book"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -283,7 +346,7 @@
    "ref": "Part 4, ch. 6",
    "lines": [
     7819,
-    7965
+    7948
    ],
    "anchor": {
     "line": 7828,
@@ -299,7 +362,7 @@
   {
    "id": "p5",
    "label": "Warnings against preaching philosophy",
-   "ref": "Part 4, temptations: philosophical curiosity",
+   "ref": "Part 4, ch. 20",
    "lines": [
     9781,
     9828
@@ -308,11 +371,11 @@
     "line": 9793,
     "words": "My word is"
    },
-   "speaker": "The compiler, reporting dreams of friar students and preachers",
+   "speaker": "The compiler, reporting dreams and visions of friars who preached or studied",
    "questions": [
     "C11.S3"
    ],
-   "establishes": "Dream stories warn that philosophy can defile preaching of God's word or crowd out theology and religious life.",
+   "establishes": "Dream and vision stories warn that philosophy can defile the preaching of God's word or crowd out theology and religious life.",
    "limit": "Cautionary tales from one order; they are not the whole Dominican view of philosophy."
   },
   {
@@ -332,15 +395,15 @@
     "C9.S5"
    ],
    "establishes": "Says the Pope gave the friars the Inquisition against heresy, and honours inquisitors killed at Avignonnet in 1242 as martyrs.",
-   "limit": "Wholly the friars' side; the people they pursued do not speak here in their own right."
+   "limit": "Wholly the friars' side; those they pursued appear only as the friars describe them."
   },
   {
    "id": "p7",
    "label": "Praying for the dead or for sinners",
-   "ref": "Part 5, suffrages for the dead",
+   "ref": "Part 5, ch. 7",
    "lines": [
-    13937,
-    13975
+    13936,
+    13981
    ],
    "anchor": {
     "line": 13948,

@@ -8,7 +8,7 @@
  ],
  "work_lines": [
   22,
-  3127
+  3129
  ],
  "in_brief": "A Franciscan's report to Philip IV on the New Mexico missions, presented by his order's commissary in Madrid in 1630. It tells of peoples, conversions, miracles and riches to win more friars. Its large numbers are disputed, and Indigenous voices reach us only through the friar.",
  "claims": [
@@ -70,7 +70,7 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "It is addressed to King Philip IV, presented by Juan de Santander with his own letter, and ends asking the King to send more friars from Spain.",
+   "statement": "It is addressed to King Philip IV. Juan de Santander presents it with his own letter, and his closing statement asks the King to send more friars from Spain.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -142,8 +142,8 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "The last part, on the southern coast, Sonora, Cibola and towns beyond, recounts Coronado's expedition of about seventy years earlier, not the writer's own travels.",
-   "basis": "text",
+   "statement": "The last part, on the southern coast, Sonora, Cibola and towns beyond, recounts Coronado's expedition, not the writer's own travels. He puts it seventy years back; the 1916 notes date it 1540-42.",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -153,13 +153,18 @@
     {
      "line": 2844,
      "words": "Mendoza embió al Capitán A Ionio Vázquez"
+    },
+    {
+     "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+     "line": 10085,
+     "words": "the chroniclers of Coronado's expedition (1540-42)"
     }
    ]
   },
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "The presenting letter claims 500,000 converted souls and over 86,000 baptised; the 1627 royal order it quotes counts 34,320 Indians. Lummis's 1916 introduction discounts such figures by sixty per cent or more.",
+   "statement": "Santander's letter claims 500,000 converted souls, over 86,000 of them baptised; the 1627 royal order he quotes counts 34,320 Indians. Hodge, in 1916, thinks the larger figures refer to Mexico.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -177,8 +182,8 @@
     },
     {
      "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
-     "line": 335,
-     "words": "was optimistic, so far as populations go"
+     "line": 624,
+     "words": "by Santander toward the close of his letter doubtless refers to the missionary"
     }
    ]
   },
@@ -279,6 +284,30 @@
      "words": "young and beautiful nun was afterward asserted to be"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Lummis, introducing the 1916 translation, calls Benavides honest but enthusiastic, writing to win missionaries. He would cut the population figures by sixty per cent and says the promised mines never paid.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+     "line": 328,
+     "words": "honest chronicler, though an enthusiastic one"
+    },
+    {
+     "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+     "line": 335,
+     "words": "was optimistic, so far as populations go"
+    },
+    {
+     "file": "benavides_memorial-of-fray-alonso-de-benavides-1630_ayer1916.txt",
+     "line": 341,
+     "words": "which never panned out"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -331,7 +360,7 @@
    "ref": "How well they support Christianity",
    "lines": [
     1253,
-    1310
+    1315
    ],
    "anchor": {
     "line": 1270,
@@ -370,7 +399,7 @@
    "ref": "Apaches of Navajo",
    "lines": [
     1819,
-    2155
+    2158
    ],
    "anchor": {
     "line": 2065,
@@ -382,7 +411,7 @@
     "C7.S1",
     "C8.S4"
    ],
-   "establishes": "After peace embassies and oaths, Benavides marries converts to one wife each and tells an unbaptised captain to leave before Mass; fear of hell is voiced.",
+   "establishes": "After peace oaths, Benavides marries converts to one wife each and tells an unbaptised captain to leave before Mass. He refuses, is escorted to his lodging, takes offence, but stays three or four days listening.",
    "limit": "The friar's own diplomacy told by himself; the captain's feelings are his report."
   },
   {
@@ -390,8 +419,8 @@
    "label": "A governor's slaving raid",
    "ref": "Vaquero Apaches",
    "lines": [
-    2275,
-    2330
+    2269,
+    2332
    ],
    "anchor": {
     "line": 2296,
@@ -403,7 +432,7 @@
     "C9.S6"
    ],
    "establishes": "He says the Spanish governor, wanting slaves to sell, sent an Indian captain, who killed a chief pledged to become Christian. Amid the outcry the governor refused the captives, and the province rose.",
-   "limit": "A friar's charge against a governor, told from one side."
+   "limit": "A friar's charge against a governor, told from one side. He blames the devil, working through the governor's greed."
   },
   {
    "id": "p7",
@@ -431,7 +460,7 @@
    "ref": "Offices of the religious",
    "lines": [
     2729,
-    2800
+    2827
    ],
    "anchor": {
     "line": 2746,

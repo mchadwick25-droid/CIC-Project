@@ -10,7 +10,7 @@
   39628,
   40249
  ],
- "in_brief": "A 1929 article in a missionary quarterly by Michio Kozaki. It describes Toyohiko Kagawa's social work and his plan for nation-wide evangelism in Japan, which church leaders had newly accepted. Kozaki warmly supports it and argues that it must serve the denominations, not try to control them.",
+ "in_brief": "An October 1929 article by Michio Kozaki in the International Review of Missions. It describes Toyohiko Kagawa's social work and his plan for nation-wide evangelism in Japan, newly adopted by the National Christian Council. Kozaki warmly supports it and argues that it must serve the denominations, not try to control them.",
  "claims": [
   {
    "id": "c1",
@@ -28,17 +28,17 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "It appeared in the 1929 volume of the International Review of Missions and reports events up to June 1929 and a conference held that August.",
+   "statement": "It appeared in the October 1929 number of the International Review of Missions, pages 573-583, and reports events up to that August.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 39672,
-     "words": "INTERNATIONAL REVIEW OF MISSIONS"
+     "line": 43934,
+     "words": "Michio Kozaki. IRM, 1929"
     },
     {
-     "line": 40007,
-     "words": "from June 1928 to June 1929"
+     "line": 43935,
+     "words": "(Oct.), 573-83"
     },
     {
      "line": 40030,
@@ -79,7 +79,7 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "Kozaki writes as a supporter inside the Japanese church: he says \"we\" must shoulder its denominational divisions, and hopes Japan may be glorified through Kagawa.",
+   "statement": "Kozaki writes as a supporter inside the Japanese church: he says \"we\" must shoulder its denominational divisions, and says the Spirit working through Kagawa can glorify Japan.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -122,7 +122,7 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "The held copy is uncorrected OCR of the whole 1929 volume, published in London and New York. Some figures look misread; the text prints 'January 1980' for the campaign's next phase.",
+   "statement": "The held copy is uncorrected OCR. Some dates look misread: it prints 'January 1980' for the campaign's next phase, and '1928' for a request it places before events of 1925-26.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -131,8 +131,12 @@
      "words": "January 1980."
     },
     {
-     "line": 37,
-     "words": "419 FOURTH AVENUE, NEW YORK CITY"
+     "line": 39882,
+     "words": "the Government ever since the time, in 1928, when his"
+    },
+    {
+     "line": 39889,
+     "words": "months of 1925-26 which saw the organization of the first"
     }
    ]
   },
@@ -186,6 +190,61 @@
      "words": "intelligible to the churches and need to be interpreted"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Kozaki argues that the movement must offer itself to the denominations as a servant, and that a committee trying to control them would be doomed to failure.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 40113,
+     "words": "spirit of domination, but in the utmost humility of a willing"
+    },
+    {
+     "line": 40136,
+     "words": "If the Committee should try to control the denominations"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "genre",
+   "statement": "Much of the article describes the social work of Toyohiko Kagawa: slum settlements, labour unions, a farmers' union, relief work and service on government commissions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 39651,
+     "words": "the slums of Shinkawa, Kobe, when his church-settlement"
+    },
+    {
+     "line": 39698,
+     "words": "little slum chapel, and organized them into a Farmers"
+    },
+    {
+     "line": 39755,
+     "words": "been continuously on one or another government commission,"
+    },
+    {
+     "line": 46046,
+     "words": "led by Dr Toyohiko Kagawa"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The review says that, except where otherwise stated, the writers of its articles are alone responsible for the opinions in them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55,
+     "words": "but except where otherwise stated the writers of the articles are alone responsible"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -209,8 +268,7 @@
    },
    "speaker": "Michio Kozaki",
    "questions": [
-    "C10.S4",
-    "C9.S6"
+    "C10.S4"
    ],
    "establishes": "How Kozaki describes Kagawa's Christian social action: church as settlement in the slums, then organising factory labourers and tenant farmers into unions.",
    "limit": "A supporter's summary of one man's work; the figures on farming are Kozaki's and are not checked here."
@@ -248,8 +306,7 @@
    },
    "speaker": "Michio Kozaki",
    "questions": [
-    "C10.S7",
-    "C7.S4"
+    "C10.S7"
    ],
    "establishes": "Kagawa's view, as Kozaki reports it, that the Japanese church is too Confucian and class-bound, and needs pastors who visit, mutual aid and co-operatives.",
    "limit": "It mixes reported views of Kagawa with Kozaki's own appeal; it is a programme for 1929 Japan, not a description of what churches were doing."
@@ -267,9 +324,11 @@
     "words": "unhappy denominational divisions."
    },
    "speaker": "Michio Kozaki",
-   "questions": [],
+   "questions": [
+    "C6.S4"
+   ],
    "establishes": "Kozaki's view that the movement must humbly serve the denominations, some of which missionaries had forced on believers who wished to be one church.",
-   "limit": "One Japanese writer's judgment; he does not name the groups or cases where denominations were forced."
+   "limit": "One Japanese writer's judgment on his own church. The charge about missionaries is his general statement, made without cases in these lines."
   },
   {
    "id": "p5",
@@ -285,11 +344,10 @@
    },
    "speaker": "Michio Kozaki",
    "questions": [
-    "C15.S5",
-    "C9.S3"
+    "C15.S5"
    ],
    "establishes": "How Kozaki presents a Christian serving on government commissions and helping organise voters while refusing office and party membership.",
-   "limit": "Kozaki's favourable report of Kagawa's dealings with government up to 1929; it does not set out a general teaching on church and state."
+   "limit": "Kozaki's favourable report of one man's dealings with government up to 1929, not a general teaching on church and state. The date 1928 in lines 39711 and 39882 looks misread."
   }
  ]
 }

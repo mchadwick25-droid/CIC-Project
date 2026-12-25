@@ -286,9 +286,9 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The word \"Patarene\" shifts in the article: from one Dubrovnik record Truhelka infers it meant only the church's clergy, yet he later uses it for all its adherents.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The word \"Patarene\" shifts in the article: from one Dubrovnik record Truhelka infers it meant only the church's religious (redovnik), not every adherent, yet he later uses it for all its adherents.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 255,

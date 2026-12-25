@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "work_key": "niclaes-principall-epistles-bohmberg1575/the-principall-epistles-of-hn-epistolae-hn-1575",
+ "file": "niclaes_principall-epistles_bohmberg1575.txt",
+ "title": "The principal letters of HN (Hendrik Niclaes), in English",
+ "row_ids": [
+  "niclaes-principall-epistles-bohmberg1575-the-principall-epistles-of-hn-epistolae-hn-1575"
+ ],
+ "work_lines": [
+  10,
+  23318
+ ],
+ "in_brief": "Twenty numbered letters in English by HN, translated out of \"Base-almaine\". They call readers to repentance and to the House of Love, answer questions and requests, and warn against deceivers. The held copy is an uncorrected, badly damaged scan of black-letter print.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The book is a set of twenty numbered epistles, divided into chapters, running from a call to repentance to a rebuke of whoredom with instructions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 514,
+     "words": "The First Epistle."
+    },
+    {
+     "line": 521,
+     "words": "called and bidden by"
+    },
+    {
+     "line": 21531,
+     "words": "A Chaltiling aud Ueproofe of"
+    },
+    {
+     "line": 23315,
+     "words": "The Ende of the twentith E pi sile."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The letters present themselves as written by HN. The preface calls HN God's elected minister, whose writings give instruction in true godliness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18,
+     "words": "set· fooꝛth though the holy Spirit"
+    },
+    {
+     "line": 147,
+     "words": "and set- forth by HN? Gods clected"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The writer claims that he and his fellow ministers hold the office of the Service of Love from God himself, not from themselves or from men.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16630,
+     "words": "most{;zoip Office oꝛ Seruice of Lone: hut not"
+    },
+    {
+     "line": 16632,
+     "words": "the liueing God Himself - by his Wooꝛd of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The title page says the letters were written chiefly to lovers of the truth and to HN's acquaintance.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22,
+     "words": "most-checflin; vnto the Louers of y Urueth"
+    },
+    {
+     "line": 23,
+     "words": "and his Acquauitance."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Several letters answer requests. The Third replies to a brother's question, and the Ninth answers a second letter about Christian ceremonies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1578,
+     "words": "deferred foꝛto answer"
+    },
+    {
+     "line": 11023,
+     "words": "sneued our Favour of Toue on thee with"
+    },
+    {
+     "line": 11029,
+     "words": "Ho haue We row the secand-tyme"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The text is English. The title page says it was translated out of \"Base-almaine\", which the library header takes as Low German; the header says no translator is named.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "T ranslated out of Base-almaine,"
+    },
+    {
+     "line": 2,
+     "words": "translator from the Low German not named"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The title page says HN has newly gone over the letters and declared them more plainly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 26,
+     "words": "And ate by him newly perused"
+    },
+    {
+     "line": 27,
+     "words": "playnly declared,"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The library header gives 1575, the host's catalogue date, and says no imprint is legible in the scan.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "no imprint is legible in the OCR"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1575"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The writer says his time is perilous and full of false spirits and teachings, and he sets those who love the truth apart from a wicked world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16529,
+     "words": "perillous Tymes : also iudg faisly, against"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The writer says it is dangerous in this time to write out the deep things of godly wisdom to just anyone, so the letters may hold some teaching back.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1688,
+     "words": "8. Therfo2c it is daungerous in this perilloug"
+    },
+    {
+     "line": 1689,
+     "words": "Trme; to distoner oꝛ to wzpt-oucr the grotuid"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "In the held 1606 book that prints and attacks a Family of Love petition, the hostile examiner quotes the First Epistle, where all people are called to repentance through HN.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "family-of-love_supplication-examined-and-confuted_1606.txt",
+     "line": 1,
+     "words": "A Supplication of the Family of Love"
+    },
+    {
+     "file": "family-of-love_supplication-examined-and-confuted_1606.txt",
+     "line": 1177,
+     "words": "And finally inhis first Epistle"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held copy is an uncorrected scan of black-letter print with frequent misreadings and broken words. Check every quotation against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "SECOND WITNESS for exact wording"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "The library header identifies HN as Hendrik Niclaes, founder of the Family of Love.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "Hendrik Niclaes (H. N.), founder of the Family of Love"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "The host library catalogues the printer as N. Bohmberg of Cologne. The held scan shows no legible imprint to confirm it.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "The host catalogues the printer as N. Bohmberg (Cologne), 1575"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The opening call to repent and enter the House of Love",
+   "ref": "Epistle 1, ch. 1-2",
+   "lines": [
+    514,
+    925
+   ],
+   "anchor": {
+    "line": 525,
+    "words": "ch!istian Lyfe * and to the Howse of the"
+   },
+   "speaker": "HN, to all people",
+   "questions": [
+    "C4.S1",
+    "C6.S4"
+   ],
+   "establishes": "HN calls all people to repent and enter the House of Love, says judgment is near, and says those outside it and its service find no true rest.",
+   "limit": "A founder's summons for his own fellowship. The claim to be its only way is his. The scan is rough."
+  },
+  {
+   "id": "p2",
+   "label": "Why the letter of scripture is not enough",
+   "ref": "Epistle 3, ch. 1-2",
+   "lines": [
+    1575,
+    1967
+   ],
+   "anchor": {
+    "line": 1630,
+    "words": "5. S Eing now that the Stripture of the B"
+   },
+   "speaker": "HN, to a brother who asked about the Father and the Son",
+   "questions": [
+    "C5.S2",
+    "C5.S2a"
+   ],
+   "establishes": "Apostolic scripture is spiritual, he says; a fleshly mind reading the letter cannot reach God's meaning, which is given to obedient, humble hearers.",
+   "limit": "HN's rule of reading, argued against learned readers. His answer on Father and Son goes on past these lines."
+  },
+  {
+   "id": "p3",
+   "label": "Ceremonies: who may minister them and whom they serve",
+   "ref": "Epistle 9",
+   "lines": [
+    10866,
+    11818
+   ],
+   "anchor": {
+    "line": 11049,
+    "words": ". No mp Beloued we are not fo pꝛesiunp"
+   },
+   "speaker": "HN, answering a correspondent who seemed to think he rejected ceremonies",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "He denies calling Christian ceremonies useless. He says the scripture-learned do not truly baptise or break the bread of life, and treats ceremonies as guides for the immature until inner light rises.",
+   "limit": "One letter's position. It does not show what HN's followers actually did about baptism or the Supper."
+  },
+  {
+   "id": "p4",
+   "label": "One God and one Man, the fall and restoring",
+   "ref": "Epistle 17, ch. 1-3",
+   "lines": [
+    18901,
+    19512
+   ],
+   "anchor": {
+    "line": 18901,
+    "words": "Tht Senenienth Epistle."
+   },
+   "speaker": "HN, to lovers of the truth under the obedience of love",
+   "questions": [
+    "C2.S7",
+    "C4.S2",
+    "C13.S1"
+   ],
+   "establishes": "God and man were first one. Man turned to himself and took on the knowledge of good and evil; the god and kingdom he then imagined were devil and hell. Christ takes these captive.",
+   "limit": "HN's own theological telling of Genesis, in damaged print; its inward reading of devil and hell should not be generalised beyond him."
+  },
+  {
+   "id": "p5",
+   "label": "How newcomers should be tried",
+   "ref": "Epistle 19, ch. 2-3",
+   "lines": [
+    20416,
+    20783
+   ],
+   "anchor": {
+    "line": 20438,
+    "words": "If aefoiieth vs now tro hauen arne Circum"
+   },
+   "speaker": "HN, to brethren in the fellowship",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Newcomers are not to be trusted too quickly or treated like elders in the secrets of the kingdom. They should be watched over time, yet loved and urged to amend.",
+   "limit": "HN's instruction for his own fellowship. It shows what he asked, not how communities behaved."
+  },
+  {
+   "id": "p6",
+   "label": "Rules of conduct: confession, elders and rulers",
+   "ref": "Epistle 20, ch. 7",
+   "lines": [
+    23040,
+    23318
+   ],
+   "anchor": {
+    "line": 23150,
+    "words": "65. Blasufcan 110? resist not allo"
+   },
+   "speaker": "HN, to those under the obedience of love",
+   "questions": [
+    "C7.S5",
+    "C9.S4"
+   ],
+   "establishes": "He tells followers to take the elders' counsel, confess to them what is spoken secretly, not resist those in office but honour and obey them, keep the land's ordinances, and not offend the little ones.",
+   "limit": "A closing list of counsels from one leader. The wording is badly scanned, especially the numbered rules."
+  },
+  {
+   "id": "p7",
+   "label": "HN tells a friend not to be put off by his disgrace",
+   "ref": "Epistle 5, ch. 1-2",
+   "lines": [
+    4029,
+    4429
+   ],
+   "anchor": {
+    "line": 4038,
+    "words": "and sent by H N in the type of his Suf"
+   },
+   "speaker": "HN, to a friend",
+   "questions": [],
+   "establishes": "He says many despise and defame him, links his suffering with Christ's cross, and asks the friend not to turn from the Service of Love.",
+   "limit": "His own account of his reputation, in religious language; these lines do not by themselves establish what outward events lay behind it."
+  },
+  {
+   "id": "p8",
+   "label": "HN's account of his illumination and captivity",
+   "ref": "Epistle 6, ch. 2-4",
+   "lines": [
+    4882,
+    5401
+   ],
+   "anchor": {
+    "line": 5012,
+    "words": "HDeaurn illuminate mp Heart - with his Cleer"
+   },
+   "speaker": "HN, answering a correspondent's report and questions",
+   "questions": [
+    "C6.S9"
+   ],
+   "establishes": "He tells of seeking righteousness, of God lighting his heart, then of being taken captive by enemies, lamenting in mourning songs, and seeking release.",
+   "limit": "A spiritual self-account told in imagery of sleep and bondage. It should not be read as a plain record of events."
+  }
+ ]
+}

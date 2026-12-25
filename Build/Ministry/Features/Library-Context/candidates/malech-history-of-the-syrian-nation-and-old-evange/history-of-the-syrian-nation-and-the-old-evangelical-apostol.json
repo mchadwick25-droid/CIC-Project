@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "malech-history-of-the-syrian-nation-and-old-evange/history-of-the-syrian-nation-and-the-old-evangelical-apostol",
+ "file": "malech_history-of-the-syrian-nation-and-old-evangelical-apostolic-church-of-the-east_1910.txt",
+ "title": "Malech's History of the Syrian Nation and Church, chapter 30: the fourteenth and fifteenth centuries",
+ "row_ids": [
+  "malech_history-of-the-syrian-nation-and-old-evangelical-apostolic-church-of-the-east_1910--chapters-xxxi-xxxii-the-sixteenth-to-nineteenth-centuries-2"
+ ],
+ "work_lines": [
+  16390,
+  16598
+ ],
+ "in_brief": "A short chapter of a 1910 history by a Syrian Christian from Urmia, published by his son. It covers patriarchs, Timur's violence and Christians of India asking for bishops, with those bishops' report. Its dates and names clash in places and need checking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is George David Malech of Urmia. His son Nestorius George Malech, an archdeacon, edited the book after his father's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "author of this book is my dear, highly beloved and blessed, now"
+    },
+    {
+     "line": 278,
+     "words": "dedicated by the editor"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "The manuscript was in modern Syriac. The son turned it into Norwegian, Ingeborg Rasmussen put that into English, and A. H. Gjevre revised it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 341,
+     "words": "The original manuscript is written in the modern Syriac"
+    },
+    {
+     "line": 343,
+     "words": "the Norwegian, which I know better"
+    },
+    {
+     "line": 345,
+     "words": "Chicago, to translate it into good English"
+    },
+    {
+     "line": 357,
+     "words": "dear brother, the Rev. A. H. Gjevre"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The son says his father worked on the history during the last fifteen years of his life and died in June 1909; the preface is dated October 1910.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 297,
+     "words": "during the last fifteen"
+    },
+    {
+     "line": 313,
+     "words": "15th of June, 1909"
+    },
+    {
+     "line": 416,
+     "words": "October 26th. 1910"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is the English edition, copyrighted 1910 by Nestorius George Malech at Minneapolis. The reviser Gjevre, not the author, divided the book into chapters; Chapter XXX covers the fourteenth and fifteenth centuries.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 262,
+     "words": "COPYRIGHTED, 1910, BY"
+    },
+    {
+     "line": 264,
+     "words": "MINNEAPOLIS, MINN."
+    },
+    {
+     "line": 16393,
+     "words": "THE FOURTEENTH AND FIFTEEN TE CENT URiiS"
+    },
+    {
+     "line": 624,
+     "words": "I have divided the book into chapters"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The text held here is in English, at the end of a chain of translation from the author's modern Syriac.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 341,
+     "words": "The original manuscript is written in the modern Syriac"
+    },
+    {
+     "line": 345,
+     "words": "Chicago, to translate it into good English"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The son meant the English book to inform Western Christians about the Syrians, and hoped its sales would pay for a Syriac edition for Syrians.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 301,
+     "words": "to get the work printed in Syriac for the Syrians"
+    },
+    {
+     "line": 302,
+     "words": "benefit of the Christians in the West"
+    },
+    {
+     "line": 405,
+     "words": "publish this same history in the original"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The son says his father wrote because no history of the Syrian nation and church existed, though good material for one did.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 291,
+     "words": "there has not existed a history of the Syrian Nation and church"
+    },
+    {
+     "line": 292,
+     "words": "good material for such a work was in existence"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The author was an insider: born to Syrian parents near Urmia, trained at its Mission College, and later a professor at the Presbyterian Mission College there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 428,
+     "words": "education. He studied theology at the Mission College at Seeri, Urmia"
+    },
+    {
+     "line": 437,
+     "words": "ature at the Presbyterian Mission College in Urmia"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The chapter is a short survey: patriarch lists, Timur, visitors from India, and a letter from bishops there to the patriarch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16396,
+     "words": "ATRIARCHS: Timotheus II"
+    },
+    {
+     "line": 16402,
+     "words": "Timur or Timurlane"
+    },
+    {
+     "line": 16479,
+     "words": "Visits to the Patriarch from Christians in India"
+    },
+    {
+     "line": 16512,
+     "words": "A Letter to the Patriarch From India"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "For the Indian visit of 1490 the chapter reports what Raban Abraham Slokaja writes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16482,
+     "words": "Raban Abraham Slokaja writes about three Syrian Christians"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "A passage at the chapter's end on Nestorian zeal and Saint Thomas's tomb is marked as reprinted from the Open Court company, so do not quote it as Malech's.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 16563,
+     "words": "reprinted here with the consent of the"
+    },
+    {
+     "line": 16567,
+     "words": "These Syrian Christians shared the fervor"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The chapter's dates clash. It lists Shimon III for 1385 to 1405 and Shimon V for 1472 to 1503, yet has Indian visitors meet Shimon III in 1490.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16398,
+     "words": "III, 1385-1405"
+    },
+    {
+     "line": 16455,
+     "words": "Shimon V, 1472-1503"
+    },
+    {
+     "line": 16483,
+     "words": "visited Mar Shimon III, the patriarch, 1490"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Malech heads the letter to Elias IV, dead when it arrived, yet lists Elias IV from 1405 and Elias V in 1503-1504. Mackenzie dates the report 1504, after an Elias succeeded in 1502.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16508,
+     "words": "A letter sent to the patriarch from India to Elias IV"
+    },
+    {
+     "line": 16454,
+     "words": "1405-14235 2 shimon lV 1433-9472"
+    },
+    {
+     "line": 16606,
+     "words": "Elias V, 1503-1504"
+    },
+    {
+     "line": 807,
+     "words": "died in 1 502 and was succeeded by Elias",
+     "file": "mackenzie_christianity-in-travancore_1901.txt"
+    },
+    {
+     "line": 815,
+     "words": "and in 1504 they wrote a long report to",
+     "file": "mackenzie_christianity-in-travancore_1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Mackenzie's 1901 book quotes this report in English and says the Syriac is in the Vatican Library with a Latin translation. It too gives thirty thousand families, and can serve as a check.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 771,
+     "words": "this Syriac report is in the Vatican Library",
+     "file": "mackenzie_christianity-in-travancore_1901.txt"
+    },
+    {
+     "line": 817,
+     "words": "about thirty thousand families common in faith with us",
+     "file": "mackenzie_christianity-in-travancore_1901.txt"
+    },
+    {
+     "line": 16543,
+     "words": "Here are about 30,000 families of Syrian Christians"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Malech has both Thomas and David, called Jahb Alahah, ordained metropolitan. Mackenzie calls David the metropolitan, and Thomas a bishop consecrated earlier.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 16499,
+     "words": "Thomas was. ordained metropolitan by his successor"
+    },
+    {
+     "line": 16502,
+     "words": "With him were ordained three learned monks, Raban David"
+    },
+    {
+     "line": 794,
+     "words": "Patriarch under the names Thomas and John",
+     "file": "mackenzie_christianity-in-travancore_1901.txt"
+    },
+    {
+     "line": 809,
+     "words": "as bishops for India. Of these three, David",
+     "file": "mackenzie_christianity-in-travancore_1901.txt"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The letter as printed here has explorers reaching Calcutta; the report in Mackenzie names Calecut. Check the wording before citing the place.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16553,
+     "words": "at sea before they came to Calcutta"
+    },
+    {
+     "line": 829,
+     "words": "rich city, Calecut",
+     "file": "mackenzie_christianity-in-travancore_1901.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the history was written: the son's preface and the biography, lines 283-532, and Gjevre's introduction, lines 544-673"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Timur's conquests and the Christians",
+   "ref": "Chapter XXX, Timur",
+   "lines": [
+    16402,
+    16446
+   ],
+   "anchor": {
+    "line": 16419,
+    "words": "He was no friend of the Christians"
+   },
+   "speaker": "Malech, as narrator",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Timur expelled Christians from Turkestan and Persia, ruined churches and schools and killed opposers, as he did others; the Syrian church grew weaker.",
+   "limit": "A 1910 insider's summary, written centuries later. It cites Christian and Muslim authors only in general."
+  },
+  {
+   "id": "p2",
+   "label": "Indian Christians ask the patriarch for bishops",
+   "ref": "Chapter XXX, visits from India",
+   "lines": [
+    16479,
+    16507
+   ],
+   "anchor": {
+    "line": 16482,
+    "words": "Raban Abraham Slokaja writes about three Syrian Christians"
+   },
+   "speaker": "Malech, reporting Raban Abraham Slokaja",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Visitors from India ask for clergy in 1490; the patriarch ordains two of them priests and two monks bishops; later more bishops are ordained and go to India.",
+   "limit": "A brief late retelling. Its patriarch numbering clashes with the chapter's own list, so check names and dates."
+  },
+  {
+   "id": "p3",
+   "label": "The bishops' report from India",
+   "ref": "Chapter XXX, letter from India",
+   "lines": [
+    16508,
+    16561
+   ],
+   "anchor": {
+    "line": 16543,
+    "words": "Here are about 30,000 families of Syrian Christians"
+   },
+   "speaker": "The bishops Jahb Alahah, Thomas, Jacob and Denkah, as quoted by Malech",
+   "questions": [
+    "C12.S3"
+   ],
+   "establishes": "The bishops greet the patriarch, report safe arrival, about thirty thousand Christian families and church building, and tell of conflict after ships from the West arrived.",
+   "limit": "A version in English translation. Mackenzie's extracts also tell of a warm welcome from the Portuguese, so read the two together. The numbers and the account of the Europeans are the senders' own.",
+   "read_with": "Mackenzie, Christianity in Travancore (1901), lines 770-850"
+  }
+ ]
+}

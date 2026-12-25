@@ -10,7 +10,7 @@
   1033,
   38813
  ],
- "in_brief": "French letters by the Ursuline superior at Quebec to her director, son, relatives, nuns and patrons, from the 1630s to 1652. They tell of her inner life, her school for girls, converts and war, as a Catholic missionary saw them. The 1876 editor admired her.",
+ "in_brief": "French letters by the first superior of the Quebec Ursulines to her director, son, relatives, nuns and patrons, from the 1630s to 1652. They tell of her inner life, her school for girls, converts and war, as a Catholic missionary saw them. The 1876 editor admired her.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Dated letters in this volume run from 3 May 1633 at Tours to 24 October 1652 at Quebec. The first letters carry no date.",
+   "statement": "Letters with a year in this volume run from 3 May 1633 at Tours to 24 October 1652 at Quebec. The first letters carry no year.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -47,6 +47,10 @@
     {
      "line": 1126,
      "words": "Cette lettre n'est pas datée"
+    },
+    {
+     "line": 1253,
+     "words": "De Tours, le 27 juillet."
     }
    ]
   },
@@ -57,6 +61,10 @@
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 5244,
+     "words": "De Rouen, le 2 avril 1639"
+    },
     {
      "line": 5075,
      "words": "De Paris, le 26 février 1639."
@@ -99,13 +107,17 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The heading of an early letter to her director says it tells of a vision showing her Canada, and another in which God commanded her to found a monastery there.",
+   "statement": "In an early letter she says that, praying as the year began, she understood a place seen in a dream to be New France, and felt ordered to found a house there.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1491,
-     "words": "Récit d'une vision dans laquelle Dieu lui fit voir"
+     "line": 1684,
+     "words": "la pensée que ce lieu si affligé que j'avais vu était la"
+    },
+    {
+     "line": 1771,
+     "words": "une maison à JESUS"
     }
    ]
   },
@@ -144,6 +156,10 @@
     {
      "line": 7465,
      "words": "tout ce qu'elles ont de sauvage sitôt qu'elles sont lavées"
+    },
+    {
+     "line": 9141,
+     "words": "sur des âmes qui sortent de la barbarie"
     }
    ]
   },
@@ -190,7 +206,7 @@
    "field": "transmission",
    "statement": "Her son Claude Martin published the letters in 1681. Richaudeau says Martin had the autographs, and supposes he cut greetings from her letters.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 19048,
@@ -211,7 +227,7 @@
    "field": "transmission",
    "statement": "Richaudeau charges Claude Martin with deliberately changing his mother's words about the Heart of Jesus in the letter summaries, for example writing of the side of Jesus Christ instead.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 493,
@@ -243,7 +259,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The scan is rough: margin fragments repeat words, running heads and footnotes break into sentences, and letters are often wrong, and one date reads 1659 among letters of 1639. Check page images.",
+   "statement": "The scan is rough: margin fragments repeat words, running heads and footnotes break into sentences, letters are often misread, and one date reads 1659 among letters of 1639. Check page images.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -271,6 +287,44 @@
     {
      "line": 28281,
      "words": "le voyiez plus au long dans la Relation"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Richaudeau says Martin sometimes split one letter into two printed far apart. He also moves a letter that Martin dated 1643, calling the date plainly wrong.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 907,
+     "words": "diviser une même lettre en deux, qu'il sépare par plusieurs"
+    },
+    {
+     "line": 19048,
+     "words": "cette lettre est datée du"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "genre",
+   "statement": "The Quebec letters report on the school for Native and French girls, on baptisms and new Christians, and on Iroquois attacks.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7451,
+     "words": "Nous avons toujours fait nos fonctions envers"
+    },
+    {
+     "line": 7488,
+     "words": "que douze cents personnes ont été baptisées"
+    },
+    {
+     "line": 27989,
+     "words": "la nouvelle que les Iroquois avaient martyrisé"
     }
    ]
   }
@@ -313,7 +367,7 @@
    "ref": "Letter XXVIII, to a lady of rank, 3 September 1640",
    "lines": [
     5827,
-    6711
+    6678
    ],
    "anchor": {
     "line": 6422,
@@ -327,7 +381,7 @@
     "C12.S4"
    ],
    "establishes": "Her report on pupils: their baptisms, prayers and lessons, washing and clothing them, a smallpox outbreak that killed four, non-Christians blaming baptism and the French, and cramped, poor housing.",
-   "limit": "A fund-raising letter to a possible patron, seen through the teacher's eyes. The girls' own thoughts reach us only as she reports them."
+   "limit": "A letter asking for alms, to a lady who was godmother to one pupil. The girls' own thoughts reach us only as the teacher reports them."
   },
   {
    "id": "p3",
@@ -335,7 +389,7 @@
    "ref": "Letter XXXII, to a brother-in-law, 4 September 1640",
    "lines": [
     7374,
-    7555
+    7518
    ],
    "anchor": {
     "line": 7513,
@@ -343,8 +397,7 @@
    },
    "speaker": "Marie de l'Incarnation",
    "questions": [
-    "C11.S6",
-    "C8.S7"
+    "C11.S6"
    ],
    "establishes": "She describes studying Algonquin, teaching French and Native girls, and feeding Native guests, and says plainly that a material attraction is how they are drawn to the grace of Jesus Christ.",
    "limit": "The missionary's own explanation of her method, to a relative. It does not show how the guests understood the meal."
@@ -426,8 +479,8 @@
     "C2.S6",
     "C12.S6"
    ],
-   "establishes": "She answers his reproach for leaving him, promises to hide nothing of her inner state, and describes a continual familiar presence of God that continues through business affairs, then copies a written prayer.",
-   "limit": "One woman's own account of an unusual prayer life; the editor's footnote calls such a presence extremely rare."
+   "establishes": "She answers his reproach for leaving him, promises to hide nothing of her inner state, and describes a continual, familiar presence of God that lasts through business affairs. She then copies a written prayer.",
+   "limit": "One woman's own account of an unusual prayer life; the editor's footnote calls such a presence extremely rare. He prints only the prayer's opening here."
   },
   {
    "id": "p8",
@@ -435,7 +488,7 @@
    "ref": "Letter LVIII, to her son, 26 August 1644",
    "lines": [
     14165,
-    14983
+    14967
    ],
    "anchor": {
     "line": 14502,

@@ -1,0 +1,444 @@
+{
+ "schema_version": 1,
+ "work_key": "olavus-petri-samlade-skrifter-v2-swe-hesselman1915/en-nyttog-postilla-1528-en-liten-ingong-j-then-helga-scrifft",
+ "file": "olavus-petri_samlade-skrifter-v2-swe_hesselman1915.txt",
+ "title": "Olavus Petri: the 1528 Postil, A Short Way into Holy Scripture (1529) and the book on salvation (1535)",
+ "row_ids": [
+  "olavus-petri_samlade-skrifter-v2-swe_hesselman1915--en-nyttog-postilla-and-the-doctrinal-writings"
+ ],
+ "work_lines": [
+  628,
+  25046
+ ],
+ "in_brief": "Three Swedish evangelical works: sermons on Sunday gospels, short definitions of Christian terms, and a full argument that salvation comes by grace through faith. The first two are largely taken from German originals. The volume's other works stand between them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The postil's preface says the sermons are mostly drawn from the newest German postil. Westman identifies this as Luther's summer church postil, and notes that neither Luther nor the translator, Olavus, is named.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 702,
+     "words": "tyska postillan som nw nylegast giord är"
+    },
+    {
+     "line": 171,
+     "words": "Det är Luthers kyrkopostillas sommardel"
+    },
+    {
+     "line": 141,
+     "words": "nyaste tyska postillan — att denna var af Luther, säges icke"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "Westman says A Short Way into Scripture is essentially a translation of Johann Toltz's German handbook for the young, made from the Low German edition, with some additions by Olavus, including two closing sections.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 278,
+     "words": "i det väsentliga en öfversättning från ett tyskt"
+    },
+    {
+     "line": 315,
+     "words": "plattyska upplagan, såsom framgår"
+    },
+    {
+     "line": 321,
+     "words": "tillfogade af Olavus"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Westman dates the postil 1528 and A Short Way into Scripture 1529, both printed at Stockholm's royal press. The book on salvation appeared there on 22 July 1535 under Olavus's name.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "Så utgaf Olavus 1528 denna postilla"
+    },
+    {
+     "line": 276,
+     "words": "Utkom i Stockholm (Kungl. boktryckeriet) 1529."
+    },
+    {
+     "line": 483,
+     "words": "boktryckeriet) under Olavus' namn den 22 juli 1535"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The postil was made because many simple clergy complained they could not manage with the bare gospel text and preach from it to their common people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 697,
+     "words": "Pter månge enfallughe clerker haffua beclaghat sich"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface says work was cut short, partly because the German sermons' talk of abuses might not suit the weak. It was printed hastily, and a simpler postil for the whole year is promised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 705,
+     "words": "wordo the icke aldeles"
+    },
+    {
+     "line": 712,
+     "words": "slätt postilla på Euangelien öffuer hela året"
+    },
+    {
+     "line": 719,
+     "words": "ty thetta arbete toogs före"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The 1535 book answers people who said that teaching justification by faith alone throws out good works. It restates Paul's teaching in ordinary Swedish so that simple people can grasp it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21700,
+     "words": "then tro hon setter til Jesum Christum, så tagha ther monga"
+    },
+    {
+     "line": 21693,
+     "words": "sett ord och taal som j wort Swenska tungomål"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The postil holds sermons on Sunday and feast-day gospels. A Short Way explains key terms one by one. The 1535 book is a four-part treatise ending in short summary theses.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 723,
+     "words": "Hwar och någhor wille hasteliga weta"
+    },
+    {
+     "line": 18207,
+     "words": "trachteras här korteliga noghor aff the stycke"
+    },
+    {
+     "line": 24783,
+     "words": "man thet nw summera j korta reglor"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The voice is that of the Swedish evangelical movement: it denies that works earn salvation and attacks papal power. In the postil and A Short Way much of this voice is German in origin.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 22328,
+     "words": "bewijsat at wij icke kunne warda rettferdige for wår forskyllan"
+    },
+    {
+     "line": 5384,
+     "words": "haffua the draghit jn på påuan"
+    },
+    {
+     "line": 171,
+     "words": "Det är Luthers kyrkopostillas sommardel"
+    },
+    {
+     "line": 278,
+     "words": "i det väsentliga en öfversättning från ett tyskt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "All three are in sixteenth-century Swedish. The 1535 book says it sets out Paul's grounds in the manner of speech used in the Swedish tongue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21693,
+     "words": "sett ord och taal som j wort Swenska tungomål"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is volume 2 of Olavus Petri's collected writings, edited by Bengt Hesselman with introductions by Knut B. Westman, dated 1915 by the host. It also holds his church manual, mass and songs.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "edited by Bengt Hesselman"
+    },
+    {
+     "line": 4,
+     "words": "1915 (host date"
+    },
+    {
+     "line": 96,
+     "words": "Een handbock påå Swensko 1529"
+    },
+    {
+     "line": 108,
+     "words": "Swenske songer eller wisor 1536"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "A Short Way was reprinted in Sweden in 1538. This edition takes its ending, marked by a bracket, from that later printing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18969,
+     "words": "Slutet (inom [) är här insatt efter upplagan af år 1538"
+    },
+    {
+     "line": 323,
+     "words": "en ny upplaga (1538)"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Westman calls the 1535 book the most mature and considered expression of Olavus's doctrinal position and of the main content of his preaching.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 511,
+     "words": "det mognaste och mest genomtänkta"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The postil covers only Easter to the seventh Sunday after Trinity, about half of Luther's summer part. Its sermons should not be cited as Olavus's own composition.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 183,
+     "words": "Ungefär hälften af nämnda del"
+    },
+    {
+     "line": 158,
+     "words": "af sommarhalfåret, från påskdagen"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "An Uppsala fragment of A Short Way has been thought to come from an edition older than 1529. Westman gives a reason that might support this, but says the question cannot at present be decided.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 345,
+     "words": "ett i Uppsala Universitetsbibliotek befintligt fragment"
+    },
+    {
+     "line": 347,
+     "words": "skulle tillhöra en upplaga äldre än 1529"
+    },
+    {
+     "line": 355,
+     "words": "Afgöras kan frågan f. n. icke"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who may come to communion, and how faith is examined",
+   "ref": "Postil, Easter Day, second sermon (from p. 11)",
+   "lines": [
+    1080,
+    1410
+   ],
+   "anchor": {
+    "line": 1080,
+    "words": "En nyttog predikan huru man skal gåå til gudz bordh"
+   },
+   "speaker": "The postil's preacher, in a volume Westman says mostly translates Luther",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Argues that believing Christ's body is in the bread is not enough; communicants should be asked why they come and whether they trust the words 'for you'.",
+   "limit": "One evangelical sermon's proposal for practice, not a record of what Swedish parishes did; it grants that the weak are tolerated for a time."
+  },
+  {
+   "id": "p2",
+   "label": "Confession without listing every sin",
+   "ref": "Postil, Easter Day sermon on the sacrament (pp. 23-25)",
+   "lines": [
+    1588,
+    1668
+   ],
+   "anchor": {
+    "line": 1590,
+    "words": "wilie wij och noghot tala om scrifftemål"
+   },
+   "speaker": "The postil's preacher",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Keeps confession and absolution but forces no one to list every sin; stresses amendment of life and faith that God speaks in the absolving words.",
+   "limit": "Preacher's teaching in a largely translated postil; its account of papal rules is polemic."
+  },
+  {
+   "id": "p3",
+   "label": "Spiritual and worldly power, and hired shepherds",
+   "ref": "Postil, second sermon for the second Sunday after Easter (from p. 100)",
+   "lines": [
+    5195,
+    5508
+   ],
+   "anchor": {
+    "line": 5199,
+    "words": "THetta euangelium lärer oss om then offuerheten"
+   },
+   "speaker": "The postil's preacher",
+   "questions": [
+    "C6.S8",
+    "C9.S3"
+   ],
+   "establishes": "Church office is service by God's word; worldly rulers keep outward peace and are owed taxes, but must not be obeyed against God.",
+   "limit": "A polemical sermon on John 10 attacking pope, bishops and greedy clergy; its charges are one side's view."
+  },
+  {
+   "id": "p4",
+   "label": "Do councils add to what Christ taught?",
+   "ref": "Postil, sermon on John 16, fourth Sunday after Easter (pp. 133-135)",
+   "lines": [
+    6752,
+    6884
+   ],
+   "anchor": {
+    "line": 6752,
+    "words": "Jach haffuer än nw mykit ath seya jdher"
+   },
+   "speaker": "The postil's preacher, answering opponents he quotes",
+   "questions": [
+    "C5.S1d",
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "Answers the claim that what Christ left unsaid was entrusted to councils and popes: the Spirit was to teach the apostles all of it.",
+   "limit": "The opposing argument is reported by its opponent in order to refute it; its defenders are not heard."
+  },
+  {
+   "id": "p5",
+   "label": "Short definitions: law, gospel, faith, sacraments, baptism, mass",
+   "ref": "A Short Way into Holy Scripture, opening articles (pp. 371-372)",
+   "lines": [
+    18218,
+    18294
+   ],
+   "anchor": {
+    "line": 18218,
+    "words": "Hwadh lagh är epter scrifftenne sätt"
+   },
+   "speaker": "The handbook's text, mostly Toltz's, rendered by Olavus",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C4.S5"
+   ],
+   "establishes": "Names two true sacraments, baptism and Christ's body and blood; baptism is new birth through water and the Spirit, lived out until death.",
+   "limit": "A short teaching compendium taken largely from a German schoolmaster; definitions, not argument."
+  },
+  {
+   "id": "p6",
+   "label": "God's eternal choosing as the ground of salvation",
+   "ref": "Book on salvation, part two (pp. 467-469)",
+   "lines": [
+    22353,
+    22470
+   ],
+   "anchor": {
+    "line": 22353,
+    "words": "först besinna at menniskiones saligheet"
+   },
+   "speaker": "Olavus Petri, in the 1535 book",
+   "questions": [
+    "C4.S3",
+    "C4.S1"
+   ],
+   "establishes": "Teaches that salvation rests first on God's eternal foreknowledge and election, before creation, in Christ, and so comes by grace and not merit.",
+   "limit": "The author's own argument from Scripture within one book; other places in his work are not surveyed here."
+  },
+  {
+   "id": "p7",
+   "label": "Answering 'James says we are justified by works'",
+   "ref": "Book on salvation, answers to objections (pp. 512-514)",
+   "lines": [
+    24640,
+    24722
+   ],
+   "anchor": {
+    "line": 24640,
+    "words": "Bäärs her ock emoot thet som S. Jacob segher"
+   },
+   "speaker": "Olavus Petri, answering an objection he states",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Argues James wrote against idle claims to faith: works show whether faith is real, but are not how a person becomes righteous before God.",
+   "limit": "An evangelical reading of James written to defend the author's teaching. If others read James differently, he says, Paul and the whole of Scripture must count for more."
+  },
+  {
+   "id": "p8",
+   "label": "Summary theses: assurance, grace and good works",
+   "ref": "Book on salvation, closing summary (pp. 515-520)",
+   "lines": [
+    24783,
+    25046
+   ],
+   "anchor": {
+    "line": 24783,
+    "words": "man thet nw summera j korta reglor"
+   },
+   "speaker": "Olavus Petri, in his own summary",
+   "questions": [
+    "C4.S4",
+    "C4.S1"
+   ],
+   "establishes": "Says a person can be sure of God's friendship because it rests on Christ, not on one's own works; good works follow sonship.",
+   "limit": "Compressed theses summarising the book; they state conclusions with little supporting argument."
+  }
+ ]
+}

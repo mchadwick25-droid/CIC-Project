@@ -10,7 +10,7 @@
   8056,
   37795
  ],
- "in_brief": "A Latin Life of Archbishop Dunstan by a writer signing himself B., and letters and documents of his age, edited by Stubbs in 1874. B. admires his subject and claims to have seen or heard much. Stubbs dates the Life about 1000. Many letters survive in a damaged manuscript.",
+ "in_brief": "A Latin Life of Archbishop Dunstan by a writer signing himself B., with letters and documents of his age, edited by Stubbs in 1874. B. admires his subject and says he draws on what he saw or heard and on Dunstan's pupils. Stubbs dates the Life about 1000. Most of the letters come from a badly damaged manuscript.",
  "claims": [
   {
    "id": "c1",
@@ -68,6 +68,10 @@
     {
      "line": 1432,
      "words": "was  a  foreigner,  a  pupil  of  the  school"
+    },
+    {
+     "line": 35565,
+     "words": "omnium  faex  Chris"
     }
    ]
   },
@@ -91,13 +95,17 @@
   {
    "id": "c5",
    "field": "perspective",
-   "statement": "B. says he will record at least what he himself saw or heard. Stubbs says he knew Dunstan personally.",
+   "statement": "B. says he learned things from Dunstan himself, by seeing or hearing, or from Dunstan's pupils. Stubbs says he knew Dunstan personally.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 11460,
-     "words": "vel  egomet  vidi  vel"
+     "line": 8217,
+     "words": "nisi  forte  quae  vel  videndo  vel  audiendo"
+    },
+    {
+     "line": 8219,
+     "words": "alumnis,  quos  a  tenella  juventutis"
     },
     {
      "line": 509,
@@ -274,6 +282,35 @@
      "words": "niled  Flanders  from  the"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Between B.'s Life and the letters the volume prints later Lives by Adelard, Osbern, Eadmer, William of Malmesbury and Capgrave. Check which Life a line belongs to before citing it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "Adelardi  ad"
+    },
+    {
+     "line": 161,
+     "words": "Auctore  Osberno"
+    },
+    {
+     "line": 165,
+     "words": "Auctore  Eadmero"
+    },
+    {
+     "line": 168,
+     "words": "Auctore  Willelmo"
+    },
+    {
+     "line": 173,
+     "words": "Dunstani  a  J.  Capgravio"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -293,7 +330,7 @@
    "ref": "Life of Dunstan by B., chapters 14-15",
    "lines": [
     9650,
-    9960
+    9831
    ],
    "anchor": {
     "line": 9763,
@@ -312,7 +349,7 @@
    "ref": "Life of Dunstan by B., chapters 21-23",
    "lines": [
     10244,
-    10478
+    10474
    ],
    "anchor": {
     "line": 10257,
@@ -322,8 +359,8 @@
    "questions": [
     "C9.S6"
    ],
-   "establishes": "Sent by the nobles, Dunstan and a bishop fetch King Eadwig from two women back to his coronation feast; property seizure and exile overseas follow.",
-   "limit": "A hostile portrait of the king and the women by Dunstan's admirer; their side is not heard here."
+   "establishes": "Sent by the nobles, Dunstan and a bishop bring King Eadwig back from two women to his coronation feast. Seizure of Dunstan's property and exile overseas follow, with some of his own pupils conspiring.",
+   "limit": "A hostile portrait of the king and the women by Dunstan's admirer; one woman's retort and the king's anger reach us only in his telling."
   },
   {
    "id": "p3",
@@ -371,7 +408,7 @@
    "ref": "Life of Dunstan by B., chapter 38",
    "lines": [
     11556,
-    11644
+    11708
    ],
    "anchor": {
     "line": 11637,
@@ -382,7 +419,7 @@
     "C7.S4"
    ],
    "establishes": "On Ascension Day Dunstan celebrates Mass, preaches three times at set points in the service, blesses the people and then falls ill; he dies soon after.",
-   "limit": "A pious deathbed narrative; the footnotes show a change of manuscript near the end."
+   "limit": "A pious deathbed narrative. The footnotes show a change of manuscript near the end, and another manuscript adds a miracle there."
   },
   {
    "id": "p6",
@@ -422,20 +459,22 @@
   },
   {
    "id": "p8",
-   "label": "B. asks Archbishop Aethelgar for renewed learning",
-   "ref": "Letters and documents, no. XXI",
+   "label": "The devil comes as a bear, a dog and a fox",
+   "ref": "Life of Dunstan by B., chapters 16-17",
    "lines": [
-    35559,
-    35773
+    9833,
+    9959
    ],
    "anchor": {
-    "line": 35665,
-    "words": "sanctse  scilicet  sapienti"
+    "line": 9841,
+    "words": "in  ursina  specie"
    },
-   "speaker": "A writer signing as B., to Archbishop Aethelgar",
-   "questions": [],
-   "establishes": "The writer mourns the bishop of Liege who once fed him with learning, offers service, and proposes going to Winchester to read Aldhelm on virginity.",
-   "limit": "Its identity with the Life's author rests on Stubbs's argument from style; the Latin is very involved."
+   "speaker": "B., the narrator, including Dunstan's words to the devil",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "B. tells how the devil tried to frighten Dunstan from night prayer in animal shapes. Dunstan keeps on with his psalms, makes the sign of the cross and strikes out with his staff.",
+   "limit": "An admirer's story told as fact. In the second scene B. says Dunstan was half asleep and leaves open whether the devil or long watching caused it."
   }
  ]
 }

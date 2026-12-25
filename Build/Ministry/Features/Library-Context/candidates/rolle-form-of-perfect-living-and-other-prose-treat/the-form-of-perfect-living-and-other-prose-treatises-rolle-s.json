@@ -1,0 +1,419 @@
+{
+ "schema_version": 1,
+ "work_key": "rolle-form-of-perfect-living-and-other-prose-treat/the-form-of-perfect-living-and-other-prose-treatises-rolle-s",
+ "file": "rolle_form-of-perfect-living-and-other-prose-treatises_hodgson1910.txt",
+ "title": "The Form of Perfect Living and other prose treatises (Rolle, in Hodgson's modern English)",
+ "row_ids": [
+  "rolle_form-of-perfect-living-and-other-prose-treatises_hodgson1910--the-form-of-perfect-living-and-other-prose-treatises-rolle-s-english-prose-modern-english-by-geraldine-e-hodgs"
+ ],
+ "work_lines": [
+  71,
+  2931
+ ],
+ "in_brief": "Devotional prose given under Richard Rolle's name, in Hodgson's 1910 modern English: a rule of life for Margaret, a solitary, and shorter pieces on daily conduct, prayer, grace, charity and contrition. Horstman was less sure that two pieces are Rolle's. The wording is the translator's.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume gathers English prose given under Rolle's name: The Form of Perfect Living, Our Daily Work, On Grace, a letter on charity, a tale of contrition and short verse scraps.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "The Form of Perfect Living                      1"
+    },
+    {
+     "line": 120,
+     "words": "Our Daily Work (a Mirror of Discipline)."
+    },
+    {
+     "line": 125,
+     "words": "An Epistle on Charity                         185"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Hodgson's 1910 introduction calls Richard Rolle of Hampole a hermit and mystic, born in or about 1300 in Yorkshire, who died in 1349.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 138,
+     "words": "Mystics. Born in or about 1300, he died in 1349"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "Hodgson presents all the pieces as Rolle's. Horstman in 1895 lists On Grace and Our Daily Work among anonymous works only probably or possibly his.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "rolle_yorkshire-writers-enm_horstman1895.txt",
+     "line": 2773,
+     "words": "probably or possibly his:"
+    },
+    {
+     "file": "rolle_yorkshire-writers-enm_horstman1895.txt",
+     "line": 2782,
+     "words": "On grace, and"
+    },
+    {
+     "line": 183,
+     "words": "four of his Prose Treatises have been selected"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The Form of Perfect Living is addressed to Margaret, whom Hodgson identifies as Margaret Kirkby, a nun of Anderby. Horstman calls her a recluse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1514,
+     "words": "Lo, Margaret, I have told thee shortly the Form of Living"
+    },
+    {
+     "line": 189,
+     "words": "wrote for a nun of Anderby, Margaret Kirkby"
+    },
+    {
+     "file": "rolle_yorkshire-writers-enm_horstman1895.txt",
+     "line": 859,
+     "words": "cell 12 miles from his spiritual friend Margaret (Kirkby), a recluse"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Hodgson says Our Daily Work was meant for people living in the world. Horstman says it seems to be a rule for anchorites.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "which was meant for"
+    },
+    {
+     "file": "rolle_yorkshire-writers-enm_horstman1895.txt",
+     "line": 2783,
+     "words": "Our daily work (a rule, it seems, for anchorets)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The Form of Perfect Living speaks to a reader who has left the world for a solitary life, and counsels her on how to think, pray and live in it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 641,
+     "words": "Because thou hast forsaken the solace and the joy of this world"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Horstman assigns Rolle's first English prose, including his letters to women, to the later period when he befriended recluses and nuns.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "rolle_yorkshire-writers-enm_horstman1895.txt",
+     "line": 2031,
+     "words": "first English prose works must be assigned to this"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Horstman explains that Rolle wrote in English for women who could no longer be expected to understand Latin.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "file": "rolle_yorkshire-writers-enm_horstman1895.txt",
+     "line": 2029,
+     "words": "he had perforce to write in English if he wished to be understood"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is Geraldine Hodgson's modern English of 1910, made from Horstman's printed texts for readers without Middle English. She replaced words she thought would not be understood.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 97,
+     "words": "The rendering is made from the texts printed by Professor Horstman"
+    },
+    {
+     "line": 76,
+     "words": "My one aim has"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Hodgson took Our Daily Work from the longer of two manuscripts. Her notes mark an imperfect or defective text in places and one addition from the Thornton manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 221,
+     "words": "The present rendering has been taken from the longer and more elaborate"
+    },
+    {
+     "line": 1524,
+     "words": "The text is imperfect here."
+    },
+    {
+     "line": 2618,
+     "words": "The MS. is defective."
+    },
+    {
+     "line": 2615,
+     "words": "added here from the _Thornton"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The writing is that of medieval church devotion: it urges confession, honours saints as helpers, and asks prayer for those in purgatory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 946,
+     "words": "shrift of mouth"
+    },
+    {
+     "line": 1861,
+     "words": "Saints we honour and pray to, not as givers of goodness"
+    },
+    {
+     "line": 1869,
+     "words": "Purgatory, whom GOD'S mercy awaits"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The treatises support their teaching by quoting scripture and earlier church writers by name, among them Jerome, Bernard, Gregory and Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 582,
+     "words": "S. Jerome says that he makes an offering of robbery"
+    },
+    {
+     "line": 2724,
+     "words": "And S. Austin says; \"GOD, working with us"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Quoted wording is the translator's, not Rolle's Middle English. Check any phrase that matters against the Middle English before treating it as his word.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 79,
+     "words": "When I could not, I have replaced it with"
+    },
+    {
+     "line": 81,
+     "words": "the best modern equivalent I could find or invent"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "Horstman introduction, lines 2676-2860, for an entry on the English letter on charity; none was identified"
+  },
+  {
+   "field": "place",
+   "looked_in": "Hodgson preface and introduction, lines 71-488; Horstman introduction around lines 1960-2045; no statement of where each treatise was written was found there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Dreams and deceiving visions",
+   "ref": "The Form of Perfect Living, ch. 2",
+   "lines": [
+    662,
+    751
+   ],
+   "anchor": {
+    "line": 726,
+    "words": "suffers not that our sleep be without reward"
+   },
+   "speaker": "Richard Rolle, in Hodgson's modern English",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "Rolle warns a solitary that the devil can appear as a good angel, counsels asking those who know, and sorts dreams into six kinds.",
+   "limit": "One adviser's counsel to a woman in solitary life. The story of the recluse is something he says he found written."
+  },
+  {
+   "id": "p2",
+   "label": "What cleanses from sin, and measure in food",
+   "ref": "The Form of Perfect Living, ch. 6",
+   "lines": [
+    939,
+    1036
+   ],
+   "anchor": {
+    "line": 946,
+    "words": "shrift of mouth"
+   },
+   "speaker": "Richard Rolle, in Hodgson's modern English",
+   "questions": [
+    "C7.S5",
+    "C4.S1"
+   ],
+   "establishes": "Sorrow of heart, confession to one priest, and satisfaction by fasting, prayer and alms cleanse sin; food should be taken in measure.",
+   "limit": "Advice written to one solitary reader; it shows what Rolle taught, not how people practised."
+  },
+  {
+   "id": "p3",
+   "label": "Three degrees of love",
+   "ref": "The Form of Perfect Living, ch. 8",
+   "lines": [
+    1081,
+    1172
+   ],
+   "anchor": {
+    "line": 1084,
+    "words": "Three degrees of love I shall tell thee"
+   },
+   "speaker": "Richard Rolle, in Hodgson's modern English",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Love of God grows in three degrees; in the highest it is felt as fire and turns into song. Scarcely any reach the third.",
+   "limit": "Rolle's own account of contemplative experience, offered to a solitary; it is not a claim about ordinary believers' experience."
+  },
+  {
+   "id": "p4",
+   "label": "Can one know one is in charity",
+   "ref": "The Form of Perfect Living, ch. 10",
+   "lines": [
+    1350,
+    1395
+   ],
+   "anchor": {
+    "line": 1350,
+    "words": "how thou mightest know that thou wast in love"
+   },
+   "speaker": "Richard Rolle, in Hodgson's modern English",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Rolle says no one on earth knows this apart from special grace, then gives seven signs that a person is in charity.",
+   "limit": "One writer's answer; he speaks of charity and love, not of the later debates on assurance."
+  },
+  {
+   "id": "p5",
+   "label": "Active and contemplative life",
+   "ref": "The Form of Perfect Living, ch. 12",
+   "lines": [
+    1453,
+    1519
+   ],
+   "anchor": {
+    "line": 1453,
+    "words": "Two lives there are that Christian men live"
+   },
+   "speaker": "Richard Rolle, in Hodgson's modern English",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Rolle ranks contemplative life higher, and binds active people with property to all the works of mercy.",
+   "limit": "Written to commend the solitary life to someone already in it; the ranking is his."
+  },
+  {
+   "id": "p6",
+   "label": "How to pray, to whom and for whom",
+   "ref": "Our Daily Work, second part",
+   "lines": [
+    1806,
+    1938
+   ],
+   "anchor": {
+    "line": 1861,
+    "words": "Saints we honour and pray to, not as givers of goodness"
+   },
+   "speaker": "Richard Rolle, in Hodgson's modern English",
+   "questions": [
+    "C7.S3",
+    "C7.S7",
+    "C3.S5"
+   ],
+   "establishes": "Prayer needs a prepared heart; God is prayed to before all others, saints as helpers, and the living and the dead in purgatory are prayed for.",
+   "limit": "From a treatise whose authorship Horstman leaves only probable or possible; teaching, not a record of practice."
+  },
+  {
+   "id": "p7",
+   "label": "Grace and free will",
+   "ref": "On Grace",
+   "lines": [
+    2637,
+    2729
+   ],
+   "anchor": {
+    "line": 2654,
+    "words": "Two things are needful"
+   },
+   "speaker": "Richard Rolle, in Hodgson's modern English",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Grace knocks before it is deserved, yet free will must assent; after sin the will cannot free itself without grace.",
+   "limit": "Horstman lists this work as only probably or possibly Rolle's; it states one view and is not a full account of predestination."
+  },
+  {
+   "id": "p8",
+   "label": "Loving an enemy as Christ loved Judas",
+   "ref": "An Epistle on Charity",
+   "lines": [
+    2814,
+    2876
+   ],
+   "anchor": {
+    "line": 2825,
+    "words": "And if thou beest not stirred against the person by anger"
+   },
+   "speaker": "Richard Rolle, in Hodgson's modern English",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "Perfect charity pities and prays for one who shames you, after the pattern of Stephen and of Christ toward Judas.",
+   "limit": "A short exhortation; it does not discuss whether forgiveness waits on repentance. The volume presents it among Rolle's works."
+  }
+ ]
+}

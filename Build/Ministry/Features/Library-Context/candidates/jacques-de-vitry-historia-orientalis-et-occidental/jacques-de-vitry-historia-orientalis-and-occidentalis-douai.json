@@ -10,7 +10,7 @@
   13,
   25166
  ],
- "in_brief": "A Latin history in two books by Jacques de Vitry, once bishop of Acre: the Holy Land and its peoples and wars, then the Western church and its religious orders. It is vivid and often hostile. The 1597 scan is badly garbled.",
+ "in_brief": "A Latin history in two books by Jacques de Vitry, once bishop of Acre: the Holy Land with its peoples and wars, then the Western church and its religious orders. It is often harshly hostile to Muslims, Eastern Christians and Latins born in the East. The scan of the 1597 printing is badly garbled.",
  "claims": [
   {
    "id": "c1",
@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The Life printed in front, by Andreas Hojus, says Jacques preached the crusade against the Albigensians, became bishop of Acre, later resigned it, and was made cardinal bishop of Tusculum.",
+   "statement": "The Life printed in front, compiled by Andreas Hojus, says Jacques preached the crusade against the Albigensians, became bishop of Acre, was later released from that see, and was made cardinal bishop of Tusculum.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -243,6 +243,52 @@
      "words": "vLatinonim.  Vnde  & eorum  Patriarcha"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The editor used an old parchment manuscript. The closing approval by Estius says it was kept at the Oignies monastery, and that Hojus compared and corrected the copy made from it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 482,
+     "words": "bus in charta pergamenaM.S"
+    },
+    {
+     "line": 489,
+     "words": "Cuiusquidemliirteopiammthtfecii^"
+    },
+    {
+     "line": 25124,
+     "words": "bros»ex veturto membranaceo exemplari, quod"
+    },
+    {
+     "line": 25128,
+     "words": "Hoio fideliter collatos & emendatos"
+    },
+    {
+     "line": 25133,
+     "words": "Gvltelmvs Estivs"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "place",
+   "statement": "Hojus reports the view that Jacques wrote the Western history after he had returned from Palestine to Europe. He gives this as an opinion, not a proven fact.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 861,
+     "words": "Occidentalem feri-»"
+    },
+    {
+     "line": 863,
+     "words": "pfifle cenfeatur iam h Palaeftina in Europam"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -262,11 +308,11 @@
  "passages": [
   {
    "id": "p1",
-   "label": "The character of Muhammad's life, as a crusade-era bishop told it",
-   "ref": "Book I, origin and life of Muhammad",
+   "label": "Muhammad's early life, as a crusade-era bishop told it",
+   "ref": "Book I, ch. 5",
    "lines": [
     2499,
-    2640
+    2671
    ],
    "anchor": {
     "line": 2503,
@@ -276,16 +322,16 @@
    "questions": [
     "C11.S4"
    ],
-   "establishes": "Jacques traces Muhammad to Ishmael, tells of his orphaned youth, work as a hired trader and marriage to a rich widow, then of bands he calls robbers and their raids on merchants.",
+   "establishes": "Jacques traces Muhammad to Ishmael and tells of his orphaned youth, work as a hired trader and marriage to a rich widow, then of robber bands, raids on merchants and killings of opponents.",
    "limit": "Hostile polemic by a Latin churchman. It shows what he wrote about Islam, not what Muslims held or what happened."
   },
   {
    "id": "p2",
    "label": "How the Templars began",
-   "ref": "Book I, on the Knights of the Temple",
+   "ref": "Book I, ch. 65",
    "lines": [
     8209,
-    8335
+    8346
    ],
    "anchor": {
     "line": 8226,
@@ -301,7 +347,7 @@
   {
    "id": "p3",
    "label": "The Latins born in the East",
-   "ref": "Book I, on the Pullani",
+   "ref": "Book I, ch. 73",
    "lines": [
     9049,
     9189
@@ -313,12 +359,12 @@
    "speaker": "Jacques de Vitry",
    "questions": [],
    "establishes": "He attacks the descendants of the first crusaders, called Pullani, as soft and quarrelsome, making treaties with Muslims, shutting up their wives and exploiting pilgrims.",
-   "limit": "A newcomer's moral denunciation. He himself allows that there may be good people among them."
+   "limit": "A moral denunciation by a churchman from France. He himself allows that there may be good people among them."
   },
   {
    "id": "p4",
    "label": "The Syrian Christians and their languages",
-   "ref": "Book I, on the Syrians",
+   "ref": "Book I, ch. 75",
    "lines": [
     9221,
     9345
@@ -337,10 +383,10 @@
   {
    "id": "p5",
    "label": "Fulk the preacher against greed and priests' concubines",
-   "ref": "Book II, on Fulk",
+   "ref": "Book II, ch. 6",
    "lines": [
     16512,
-    16603
+    16656
    ],
    "anchor": {
     "line": 16551,
@@ -348,19 +394,20 @@
    },
    "speaker": "Jacques de Vitry",
    "questions": [
-    "C10.S5",
+    "C10.S4",
+    "C6.S6",
     "C6.S8"
    ],
-   "establishes": "Jacques tells how Fulk denounced moneylenders and grain hoarders and shamed priests with concubines, and how many prostitutes left their trade to marry or live under a religious rule.",
-   "limit": "Admiring stories about a preacher, told as examples; effects on crowds are the author's report."
+   "establishes": "Fulk denounced hoarders when food was dear and shamed priests with concubines. Prostitutes left their trade. A follower who preached poverty grew rich, and Fulk's own standing fell once he collected crusade money.",
+   "limit": "Stories told as examples by an admirer, who says Fulk did not collect money from greed. Effects on crowds are the author's report."
   },
   {
    "id": "p6",
    "label": "Noble canonesses who could leave and marry",
-   "ref": "Book II, on secular canonesses",
+   "ref": "Book II, ch. 31",
    "lines": [
     19169,
-    19236
+    19255
    ],
    "anchor": {
     "line": 19181,
@@ -370,8 +417,8 @@
    "questions": [
     "C8.S1"
    ],
-   "establishes": "In Hainaut, Brabant and some German lands, he says, noblemen's daughters lived as canonesses, dressed richly, sang opposite canons, and sometimes gave up their stipends to marry.",
-   "limit": "A disapproving churchman's description; the women do not speak for themselves."
+   "establishes": "In Hainaut, Brabant and some German lands, he says, noblemen's daughters lived as canonesses, dressed richly and sometimes left to marry. Others he knew joined the Cistercians or lived there humbly and chastely.",
+   "limit": "A churchman's description, largely disapproving; the women do not speak for themselves."
   },
   {
    "id": "p7",
@@ -390,7 +437,7 @@
     "C11.S4",
     "C11.S6"
    ],
-   "establishes": "He praises the new order's poverty and preaching, says he saw its founder, who went to the Sultan near Damietta, and reports that Muslims listened until the friars attacked Muhammad.",
+   "establishes": "He praises the new order's poverty and says he saw its founder, who went to the Sultan near Damietta. Muslims, he reports, listened until the friars attacked Muhammad, then beat and expelled them.",
    "limit": "Admiring account near the order's beginnings. The founder's name is damaged in the scan."
   }
  ]

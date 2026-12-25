@@ -129,7 +129,7 @@
   {
    "id": "c7",
    "field": "caution",
-   "statement": "His call to take no thought is not a call to stop working. He separates the labour of the body from trouble of the heart, and condemns idleness.",
+   "statement": "His call to take no thought is not a call to stop working. He separates the labour of the body from trouble of the heart, and says whoever does not work shall not eat.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -138,8 +138,8 @@
      "words": "not to perceive the Difference betwixt"
     },
     {
-     "line": 1575,
-     "words": "work co avoid"
+     "line": 1567,
+     "words": "doth not work, shall not eat"
     }
    ]
   },
@@ -163,7 +163,7 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The title page says the sermon is now done into English, so this is a translation. That the original was German is our inference from the Halle setting.",
+   "statement": "The title page reads \"Now done into\" and breaks off; the added heading supplies \"English\". So this is a translation. That the original was German is our inference from the Halle setting.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -358,8 +358,8 @@
    "questions": [
     "C7.S3"
    ],
-   "establishes": "Believers must still work, to avoid idleness and help the needy, and must still pray for daily bread. A heart free from cares prays better.",
-   "limit": "The objections are Francke's summary of what some say. The scan is rough here."
+   "establishes": "Believers must still work, even if they lack nothing, and to have something to give the needy. They must still pray for daily bread. A heart free from cares prays better.",
+   "limit": "The objections are Francke's summary of what some say. The scan is rough here: the word for what work avoids, \"the root of all evil\", is unreadable at line 1575."
   },
   {
    "id": "p7",

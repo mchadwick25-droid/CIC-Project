@@ -284,7 +284,7 @@
   {
    "id": "c16",
    "field": "transmission",
-   "statement": "Levison reports that some scholars think the Life has not survived whole, since chapter eight begins abruptly and is loosely told. He finds the idea of deliberate cuts clever but quite uncertain.",
+   "statement": "Some scholars, Levison reports, think the Life has not survived whole, since chapter eight begins abruptly and is loosely told. He thinks it likelier that Willibald flagged than that text was lost or censored.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -297,6 +297,11 @@
      "file": "willibald_vitae-sancti-bonifatii-mgh-srg-57-lat_levison1905.txt",
      "line": 520,
      "words": "iudicio  erasas  esse.  Quae  sententia  acuta  id  est,  tamen  satis"
+    },
+    {
+     "file": "willibald_vitae-sancti-bonifatii-mgh-srg-57-lat_levison1905.txt",
+     "line": 564,
+     "words": "opere  progrediente  defecerit"
     }
    ]
   }

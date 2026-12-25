@@ -10,12 +10,12 @@
   5912,
   5999
  ],
- "in_brief": "Theiner's 1863 volume of Vatican documents prints the 1203 undertaking in which Bosnian priors, known as Christians, promised obedience to Rome before a papal envoy and Ban Culin. Nearby letters show the pope's suspicion of them. It is a pledge made under threat, in Latin, read here from an uncorrected scan.",
+ "in_brief": "Theiner's 1863 volume of Vatican documents prints the 1203 undertaking in which Bosnian priors, until then called Christians, promised obedience to Rome before a papal envoy and Ban Culin. Nearby letters show the pope's suspicion of such people. It is a pledge made under penalty, in Latin, read here from an uncorrected scan.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "Document XXXV is a solemn undertaking in the first person plural, dated, sworn before witnesses and subscribed, printed among papal register letters.",
+   "statement": "Document XXXV is a solemn undertaking in the first person plural, dated and subscribed, then sworn to before the king of Hungary. It is printed among papal register letters.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 5991,
      "words": "Marinus  archidiaconus  Ragusii  subscripsimus"
+    },
+    {
+     "line": 5995,
+     "words": "omnium iuravimus hoc statuta servare"
     }
    ]
   },
@@ -86,7 +90,7 @@
   },
   {
    "id": "c5",
-   "field": "transmission",
+   "field": "date",
    "statement": "Lubin and Brageta then went to the king of Hungary and swore to it for all. The scan damages that date; Theiner's list of contents gives 30 April.",
    "basis": "editor",
    "confidence": "Documented",
@@ -108,7 +112,7 @@
   {
    "id": "c6",
    "field": "relationship",
-   "statement": "The priors promise to obey the Roman church, renounce the schism they are reputed to hold, and receive no Manichaean or other heretic to live with them.",
+   "statement": "The priors promise to obey the Roman church, renounce the schism they are reputed to hold, and never knowingly receive a Manichaean or other heretic to live with them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -125,7 +129,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "The words were pledged to Rome under penalty: their places and goods were put at stake should they follow heresy. They are not a free statement of belief.",
+   "statement": "The promise was made to Rome under penalty: the priors staked their places and goods against following heresy. It is better read as terms accepted than as their own free account of their belief.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -142,10 +146,14 @@
   {
    "id": "c8",
    "field": "occasion",
-   "statement": "In 1200 Innocent III urged the Hungarian king to act against Culin unless he banished heretics, who Innocent had heard were honoured by Culin and called Christians.",
+   "statement": "In 1200 Innocent III wrote that he had heard Culin sheltered Patarines driven from Split and Trogir and called them Christians. He urged Hungary's king to act unless Culin banished all heretics.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 5451,
+     "words": "non paucos de Spalatensi et Tragoriensi"
+    },
     {
      "line": 5464,
      "words": "vocans  eos  antonomasice  Christianos"
@@ -218,10 +226,14 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The text is papal-register Latin. This copy is an uncorrected scan, badly damaged in headings and some words, so exact wording needs the page images.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The text is in Latin. This copy is an uncorrected scan, badly damaged in headings and in some words.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
+    {
+     "line": 7,
+     "words": "Language: lat"
+    },
     {
      "line": 5957,
      "words": "Instrumenlum.  quo  Bo  Boiac  monachi"
@@ -235,7 +247,7 @@
   {
    "id": "c13",
    "field": "relationship",
-   "statement": "Casamaris, reporting to the pope, speaks of the business of those former Patarines in Bosnia as dealt with, and proposes Latin and new bishoprics there.",
+   "statement": "Casamaris, reporting to the pope, speaks of the business of those former Patarines in Bosnia as dealt with. He suggests a Latin bishop there and three or four new ones.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -252,13 +264,53 @@
   {
    "id": "c14",
    "field": "audience",
-   "statement": "The undertaking is addressed to the Roman church: the priors promise before God and the saints to stand by its ordering and commands.",
+   "statement": "The undertaking is made to the Roman church: the priors promise before God and the saints to stand by its ordering and commands.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 5964,
      "words": "promittimus  coram  deo  et  sanctis  eius  stare"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The priors promise to stop calling themselves Christians, as they had until then, and to be called brothers, so that the special name does no wrong to other Christians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5985,
+     "words": "Nos  autem  decetero  non"
+    },
+    {
+     "line": 5986,
+     "words": "sicut  hactenus,  sed  fratres"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "The text says \"schism\", and Theiner's contents list calls them schismatic monks. Rački argued in 1869 that they were converted Patarenes, not Eastern Christians, and judged the Latin a translation from his own language.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 341,
+     "words": "Monachi  schismatici  Bosnensos"
+    },
+    {
+     "line": 3179,
+     "words": "od obraćenika patarenskih a ne od bivših članova",
+     "file": "racki_bogomili-i-patareni-rad-vii-hrv_jazu1869.txt"
+    },
+    {
+     "file": "racki_bogomili-i-patareni-rad-vii-hrv_jazu1869.txt",
+     "line": 3053,
+     "words": "latinskom  slogu  imalo  biti  izvorno  pisano"
     }
    ]
   }
@@ -284,10 +336,11 @@
     "C7.S3",
     "C7.S4",
     "C6.S5",
-    "C12.S2"
+    "C12.S2",
+    "C7.S5"
    ],
-   "establishes": "The priors pledge prayer hours, altars and crosses, both Testaments, communion seven times yearly, fasts, separate quarters for women, plain habit and a prelate confirmed by Rome.",
-   "limit": "These are promises made to a papal envoy, so they do not show what the brotherhood had practised or believed before.",
+   "establishes": "The priors pledge prayer hours, altars and crosses, both Testaments, communion at least seven times yearly, fasts, separate quarters for women, plain habit and a prelate confirmed by Rome.",
+   "limit": "Promises made to a papal envoy, under penalty. By themselves they do not show which of these things the brotherhood already did or believed.",
    "read_with": "p4"
   },
   {
@@ -302,11 +355,9 @@
     "line": 5917,
     "words": "Tractato  negotio  illorum  quondam  Patarinorum"
    },
-   "speaker": "John de Casamaris, papal legate, writing to the pope",
-   "questions": [
-    "C6.S1"
-   ],
-   "establishes": "The legate reports the Patarine business handled, says Culin's realm has a single bishopric now vacant, and suggests a Latin and three or four new bishops.",
+   "speaker": "John de Casamaris, papal chaplain and envoy, writing to the pope",
+   "questions": [],
+   "establishes": "The envoy reports the Patarine business handled, says Culin's realm has a single bishopric whose bishop has just died, and suggests a Latin and three or four new bishops.",
    "limit": "A Roman envoy's brief report on his mission; it names these people from outside.",
    "read_with": "p1"
   },
@@ -348,6 +399,26 @@
    ],
    "establishes": "The pope reports Culin's defence and orders an inquiry into the faith and life of Culin, his wife and people, with power to proceed against heresy.",
    "limit": "The ban's answer reaches us only as the pope repeats it; the suspicion of Cathar heresy is the pope's wording.",
+   "read_with": "p1"
+  },
+  {
+   "id": "p5",
+   "label": "The king of Hungary reports the oath and a money penalty",
+   "ref": "Doc. XXXVIII",
+   "lines": [
+    6110,
+    6132
+   ],
+   "anchor": {
+    "line": 6129,
+    "words": "mille  marcas  argenti  persolvet"
+   },
+   "speaker": "The king of Hungary, writing to Pope Innocent III",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "The king says he gave the sealed articles to Culin's son, who bound himself to pay a thousand marks if he knowingly protected heretics. Two priors swore to keep the envoy's rules.",
+   "limit": "The king's own report to the pope. Theiner's heading names Culin as the one bound, but the letter says Culin's son.",
    "read_with": "p1"
   }
  ]

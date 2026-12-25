@@ -1,0 +1,462 @@
+{
+ "schema_version": 1,
+ "work_key": "sagard-theodat-histoire-du-canada-fra-sonnius1636/sagard-th-odat-histoire-du-canada-1636",
+ "file": "sagard-theodat_histoire-du-canada-fra_sonnius1636.txt",
+ "title": "History of Canada, by the Recollect friar Gabriel Sagard",
+ "row_ids": [
+  "sagard-theodat_histoire-du-canada-fra_sonnius1636--histoire-du-canada"
+ ],
+ "work_lines": [
+  53,
+  42979
+ ],
+ "in_brief": "A French history in four books of the Recollect friars' mission in Canada, by Gabriel Sagard, printed in 1636. It reports Native customs and baptisms, argues why conversion lagged, and ends with the friars' return to France in 1629. The scan is poor.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is by Gabriel Sagard, a Recollect friar, who signs the dedication and is named in the superiors' permission to print.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 268,
+     "words": "CF. Gabriel Sagard"
+    },
+    {
+     "line": 675,
+     "words": "mettons à Fr. Gabriel Sagard"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "A closing note to the printed privilege says the book was first finished printing on the last day of August 1636.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 790,
+     "words": "^fcheué tf imprimer pour la première fois te"
+    },
+    {
+     "line": 791,
+     "words": "dernier Aouft 16 36."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a history, in four books, of the Recollect friars' voyages and mission work in New France, with accounts of Native peoples.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30,
+     "words": "DV CANADA ET"
+    },
+    {
+     "line": 34,
+     "words": "VOYAGES QVE LÈS FRERES"
+    },
+    {
+     "line": 815,
+     "words": "LIVRE PREMIER."
+    },
+    {
+     "line": 36784,
+     "words": "LIVRE QVATRIESME."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Sagard says readers of his first sketch, the journey to the Hurons, asked him to enlarge it into a full history of the mission.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 305,
+     "words": "publique le premier crayon de"
+    },
+    {
+     "line": 317,
+     "words": "qu'au contraire ils mont fupplié"
+    },
+    {
+     "line": 318,
+     "words": "de l'amplifier"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "Sagard signs the dedication at Paris in September. The year is garbled in the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 264,
+     "words": "Paris ce j, Septembre"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "He says he writes to edify good souls, and for simple readers, not for the learned, whom he cannot satisfy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 584,
+     "words": "les fimpies peur lefqucls i'cfcris,&"
+    },
+    {
+     "line": 396,
+     "words": "difier les bonnes âmes qui verront"
+    },
+    {
+     "line": 589,
+     "words": "non pour les do&cs"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "A Catholic missionary, Sagard calls Native people barbarians yet holds up their patience and peace, and says he spoke up for them against those who neglected their conversion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 398,
+     "words": "en cette Hiftoire vne grande exé"
+    },
+    {
+     "line": 503,
+     "words": "pour mes Sauuages contre ceux"
+    },
+    {
+     "line": 624,
+     "words": "mes vertus que les barbares"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "He writes as a partisan against French Protestants, complaining that their leading men aboard the fleet disrupted the friars' Mass.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 36805,
+     "words": "guenocs t «noient par tout le dcfïus"
+    },
+    {
+     "line": 36814,
+     "words": "que les principaux de la flotte"
+    },
+    {
+     "line": 36818,
+     "words": "rottes, pendant quVn de nos Frères"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The doctors of Paris certified in July 1636 that they found nothing against the Catholic faith, so the book passed church approval before printing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 646,
+     "words": "noirs nauons rien trouué"
+    },
+    {
+     "line": 651,
+     "words": "ge, ce vnzicfme Iuilletmil (ix cent"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Sagard says he left the planned dictionaries and phrase lists of Native languages for a separate volume, to keep this one from growing too large.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 572,
+     "words": "qu'il valloit mieux laiiïct toutes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The work is written in French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 815,
+     "words": "LIVRE PREMIER."
+    },
+    {
+     "line": 593,
+     "words": "tit labeur, THiftoire du Canada"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held copy is a poor scan of the old print. Place names and Huron words cannot be trusted, and quotations need checking against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The OCR is poor throughout"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Sagard says the Huron creation tales have slipped his memory, so he reports the Montagnais ones, refreshed by talk with his fellow friars.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21701,
+     "words": "npsHuroris, lefquels mefontefchnppczdela"
+    },
+    {
+     "line": 21706,
+     "words": "pourenauoir eu la mémoire rafraîchie"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The book draws on what other friars saw and told as well as Sagard's own stay; he speaks of fourteen or fifteen years of the mission.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 321,
+     "words": "nada, pendant quatorze ou"
+    },
+    {
+     "line": 21706,
+     "words": "pourenauoir eu la mémoire rafraîchie"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The history ends with the English taking Quebec in 1629 and the Recollects sent home. They reached Calais on 29 October, then walked to their Paris convent. The scan garbles the year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42577,
+     "words": "LE matin venu qui eftoit le Vendredy"
+    },
+    {
+     "line": 42969,
+     "words": "à Calais où ils"
+    },
+    {
+     "line": 42971,
+     "words": "29- iour d'Octobre 1 6i9"
+    },
+    {
+     "line": 42972,
+     "words": "puis de leur pieds en noftic"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "Sagard holds that the French themselves were the greatest hindrance to conversion, many fearing it would reduce the beaver trade.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7524,
+     "words": "si que nous n'auôs eu aucun plus grâd empechç.r"
+    },
+    {
+     "line": 7540,
+     "words": "d'vn caftor que du falut d'vn peuple qui"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Sagard wrote the history",
+   "ref": "To the reader",
+   "lines": [
+    278,
+    630
+   ],
+   "anchor": {
+    "line": 503,
+    "words": "pour mes Sauuages contre ceux"
+   },
+   "speaker": "Sagard",
+   "questions": [],
+   "establishes": "He explains the enlarged history, defends Native people against those who neglected their conversion, blames merchants' lack of care, and says he writes for simple readers.",
+   "limit": "His own statement of purpose, with a friar's case to make."
+  },
+  {
+   "id": "p2",
+   "label": "Why conversion made little progress",
+   "ref": "Book II, ch. 5",
+   "lines": [
+    7490,
+    7645
+   ],
+   "anchor": {
+    "line": 7524,
+    "words": "si que nous n'auôs eu aucun plus grâd empechç.r"
+   },
+   "speaker": "Sagard",
+   "questions": [],
+   "establishes": "Answering critics, he blames mostly the French: traders feared conversion would cut the beaver trade. He wants Native people settled in villages beside good Catholic families.",
+   "limit": "A Recollect's defence of his order. The settlement proposal is his own and calls Native life barbarous."
+  },
+  {
+   "id": "p3",
+   "label": "A father offers his son for baptism, then is urged to withdraw him",
+   "ref": "Book II, ch. 34",
+   "lines": [
+    23258,
+    23604
+   ],
+   "anchor": {
+    "line": 23262,
+    "words": "vn principalement mérite que ie vous"
+   },
+   "speaker": "Sagard, reporting the father Choumin, his son and French opponents",
+   "questions": [
+    "C7.S1",
+    "C8.S7"
+   ],
+   "establishes": "Choumin brings his son to the friars; the boy learns the doctrine and asks for baptism; French and Native people urge the father to withdraw him, and the boy holds out.",
+   "limit": "The friar's telling, which casts the opposition as the devil's work. The speeches are his rendering."
+  },
+  {
+   "id": "p4",
+   "label": "The boy's public baptism day and the speeches after",
+   "ref": "Book II, ch. 34",
+   "lines": [
+    23876,
+    24190
+   ],
+   "anchor": {
+    "line": 23936,
+    "words": "nommé Louys par le fïeur Champlain, qui le"
+   },
+   "speaker": "Sagard, with speeches by Joseph Le Caron and two Native captains",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Champlain forbade a public ceremony; the boy was baptised in the chapel and named Louis. A friar urged others to seek instruction; captains answered, and a great feast followed.",
+   "limit": "One celebrated baptism, told by a friar. The captains' words reach us through him, and here they promise only to deliberate."
+  },
+  {
+   "id": "p5",
+   "label": "Mécabau's quarrel over bad peas, his baptism and his death",
+   "ref": "Book II, ch. 37",
+   "lines": [
+    25346,
+    26004
+   ],
+   "anchor": {
+    "line": 25356,
+    "words": "LeSauuageMecabau5autrementappellé"
+   },
+   "speaker": "Sagard, reporting Mécabau (called Martin) and the friars",
+   "questions": [
+    "C4.S5",
+    "C7.S1",
+    "C12.S5"
+   ],
+   "establishes": "After bad peas and a Jesuit's faulty words made him think he was being killed, Mécabau fell ill, asked for baptism, gave his family parting counsel and was buried among his people.",
+   "limit": "Told by a friar who says he had known the man well; the death speeches are shaped for edification."
+  },
+  {
+   "id": "p6",
+   "label": "What the Montagnais told of their gods and of creation",
+   "ref": "Book II, ch. 31",
+   "lines": [
+    21677,
+    21986
+   ],
+   "anchor": {
+    "line": 21744,
+    "words": "Nos Montagnais recognoiffènt trois Dci-"
+   },
+   "speaker": "Sagard, reporting Montagnais accounts",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He reports three gods and a mother, no sacrifices or prayers to them, and a making of the earth and humans by Messou, then a flood, and reads them through Christian and biblical likenesses.",
+   "limit": "A missionary's report of others' beliefs, filtered through his own categories; he says accounts differ among tellers."
+  },
+  {
+   "id": "p7",
+   "label": "How the Hurons and others mourned and buried their dead",
+   "ref": "Book II, ch. 45",
+   "lines": [
+    29838,
+    30237
+   ],
+   "anchor": {
+    "line": 29999,
+    "words": "Auant que le corps du derTun& forte de la"
+   },
+   "speaker": "Sagard",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "He describes wrapping the body, feasts, weeping by women and girls that starts and stops at a captain's word, the walk to a cemetery of raised bark coffins, and different customs among the Montagnais.",
+   "limit": "An outsider's description of Huron and Montagnais practice, with his moral comparisons mixed in."
+  },
+  {
+   "id": "p8",
+   "label": "The Recollects invite the Jesuits",
+   "ref": "Book IV, ch. 1",
+   "lines": [
+    36793,
+    37060
+   ],
+   "anchor": {
+    "line": 36879,
+    "words": "Entre tous les Religieux nous proposâmes"
+   },
+   "speaker": "Sagard",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "He says their rule barred fixed incomes, so to fund schools for children and converts the Recollects proposed the Jesuits, then tells of a dispute over two friars' upkeep, which the Viceroy settled.",
+   "limit": "The Recollects' own side of a dealing between two orders."
+  }
+ ]
+}

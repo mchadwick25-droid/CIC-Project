@@ -1,0 +1,422 @@
+{
+ "schema_version": 1,
+ "work_key": "bullarium-franciscanum-v5-lat-eubel1898/bullarium-franciscanum-v-eubel-1898-papal-constitutions-of-b",
+ "file": "bullarium-franciscanum_v5-lat_eubel1898.txt",
+ "title": "Franciscan Bullarium, volume 5: papal letters and constitutions, 1303-1334 (Eubel, 1898)",
+ "row_ids": [
+  "bullarium-franciscanum_v5-lat_eubel1898--bullarium-franciscanum-v-eubel-1898-papal-constitutions-of",
+  "bullarium-franciscanum_v5-lat_eubel1898--bullarium-franciscanum-v-eubel-1898-papal-constitutions-of-2"
+ ],
+ "work_lines": [
+  14,
+  100198
+ ],
+ "in_brief": "A Latin collection of papal letters about the Franciscan orders from Benedict XI to John XXII, edited by Conrad Eubel. It includes John XXII's rulings in the quarrels over poverty and obedience. It gives the popes' side, with Eubel's notes. Some entries are only summaries.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letters and constitutions are papal: this volume holds those of Benedict XI, Clement V and John XXII, edited by Conrad Eubel, a Conventual Franciscan, continuing the Bullarium that Sbaralea began.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "Itaque Bullarii Franciscani tomus quintus complectitur"
+    },
+    {
+     "line": 188,
+     "words": "Conradus Eubel Confrater Noster dilectissimus digessit"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The volume covers 1303 to 1334, from Benedict XI to the death of John XXII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "Itaque Bullarii Franciscani tomus quintus complectitur"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "Entries carry their place of issue: for example the Lateran under Benedict XI, and Vienne or Avignon later.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8722,
+     "words": "Datum Laterani, kalendis martii"
+    },
+    {
+     "line": 17714,
+     "words": "Datum Viennae,"
+    },
+    {
+     "line": 25417,
+     "words": "tionis et constitutionum etc. Datum Avinione"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Addressees vary by letter: an inquisitor, a Franciscan provincial minister, bishops with inquisitors, or, in some constitutions, a general heading for lasting record.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8696,
+     "words": "Dilecto filio fratri Symoni"
+    },
+    {
+     "line": 38095,
+     "words": "Dilecto filio .. ministro fratrum ordinis Mino"
+    },
+    {
+     "line": 38136,
+     "words": "Venerabilibus fratribus, arckiepiscopis"
+    },
+    {
+     "line": 25287,
+     "words": "Ad perpetuam rei memoriam."
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Entries are in date order. Eubel prints some documents whole, some with familiar formulas left out, and some only as summaries, with explanatory notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "Documentorum verba referendi haec est lex"
+    },
+    {
+     "line": 150,
+     "words": "chronologico afferantur, eorum argumenta"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "One strand is the quarrel over Franciscan poverty and obedience: John XXII ruled on the Rule, abolished the groups called Fraticelli, and forbade attacks on his poverty constitutions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24388,
+     "words": "Quorumdam exigit caecae scrupolositatis"
+    },
+    {
+     "line": 25393,
+     "words": "stolica nullius fuisse et esse decernimus"
+    },
+    {
+     "line": 44110,
+     "words": "554. Inhibet, ne quis constitutiones"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The bulls speak for the papacy. Those against Spirituals and Fraticelli report their opponents' views in hostile terms; they are not those groups' own statements.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 25955,
+     "words": "Primus itaque error , qui de istorum officina"
+    },
+    {
+     "line": 25376,
+     "words": "a veritate catholicae fidei deviantes"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The documents are in Latin, and so are Eubel's preface and notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 152,
+     "words": "Documentorum verba referendi haec est lex"
+    },
+    {
+     "line": 7,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This is volume five of the Bullarium Franciscanum, printed at Rome by the Vatican press in 1898, with a licence from the Conventuals' Minister General.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78,
+     "words": "TYPIS VATICANIS"
+    },
+    {
+     "line": 188,
+     "words": "Conradus Eubel Confrater Noster dilectissimus digessit"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Eubel says authentic copies of nearly all the bulls survive in the Vatican registers. For John XXII he had to search fifty-five registers for Franciscan items.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "quod bullarum fere omnium in registris Vaticanis"
+    },
+    {
+     "line": 142,
+     "words": "quinquaginta quinque registra Ioannis XXII"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Eubel says bulls of Benedict XI and Clement V had recently been checked and published by others, which made filling the gaps easier. His notes also cite Wadding and Ehrle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 128,
+     "words": "iam recognitae publicique iuris nuper sunt factae"
+    },
+    {
+     "line": 25429,
+     "words": "iudicarent. Enimvero Angelus de Clarino"
+    },
+    {
+     "line": 25306,
+     "words": "Reg. Vat. t. 67, ep. 789, apud Wadd"
+    },
+    {
+     "line": 25439,
+     "words": "Qua in re sequimur Ehrle"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Eubel argues, against some historians, that Angelo of Clareno and his followers, whom John XXII called Fraticelli, certainly belonged to the Franciscan order. He allows doubt only about later adherents.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 25427,
+     "words": "Neque tamen id quosdam historicos"
+    },
+    {
+     "line": 25430,
+     "words": "Enimvero Angelus de Clarino atque ipsius assecta"
+    },
+    {
+     "line": 25434,
+     "words": "Dubitari solummodo potest, num"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The constitution Cum inter nonnullos is headed 12 November 1323, but its closing date line, as scanned, reads 12 December in the pope's seventh year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41932,
+     "words": "1323, novembris 12, Avinione."
+    },
+    {
+     "line": 42387,
+     "words": "Datum Avinione, II idus decembris, anno septimo"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan sets long footnotes, page headings and columns into the middle of bulls. Check where a sentence belongs before quoting it as a pope's.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 41987,
+     "words": "Exiit qui semviat"
+    },
+    {
+     "line": 42233,
+     "words": "utendi competierit nec illa vendendi seu donandi"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Eubel says the poverty constitutions caused continual dispute. His note prints an old reply, apparently written to advise John XXII, arguing that Cum inter nonnullos does not contradict the earlier bull Exiit qui seminat.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 41957,
+     "words": "argumenta praebuit continuae"
+    },
+    {
+     "line": 41963,
+     "words": "quod Ioanni XXII hac de quaestione consilium"
+    },
+    {
+     "line": 41971,
+     "words": "non obvient nec con"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Eubel explains how the volume was made",
+   "ref": "Praefatio",
+   "lines": [
+    100,
+    170
+   ],
+   "anchor": {
+    "line": 152,
+    "words": "Documentorum verba referendi haec est lex"
+   },
+   "speaker": "Conrad Eubel, the editor",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "He describes the Vatican registers used, the span covered, and his rule for printing some documents whole, others shortened or summarised.",
+   "limit": "An editor of 1898 describing his own method; it says nothing about any single bull's genuineness."
+  },
+  {
+   "id": "p2",
+   "label": "An inquisitor told to ease unjust or harsh penalties",
+   "ref": "No. 26",
+   "lines": [
+    8689,
+    8724
+   ],
+   "anchor": {
+    "line": 8708,
+    "words": "iniuste privatos"
+   },
+   "speaker": "Pope Benedict XI, to the Franciscan inquisitor Simon, 1304",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "The pope lets the inquisitor restore offices and surviving goods to people whom two earlier inquisitors had, in Simon's judgement, punished unjustly or too harshly for heresy.",
+   "limit": "One commission for the Roman province. It provides for review; it does not say how many were wronged or restored."
+  },
+  {
+   "id": "p3",
+   "label": "John XXII: obedience is greater than poverty",
+   "ref": "No. 289, Quorumdam exigit",
+   "lines": [
+    24388,
+    24737
+   ],
+   "anchor": {
+    "line": 24697,
+    "words": "cuamus. Religio namque perimitur"
+   },
+   "speaker": "Pope John XXII, 1317",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Some friars wore short, tight habits and refused orders to change them. John rules that ministers and guardians decide about habits, and says religion perishes without obedience, which he ranks above poverty.",
+   "limit": "The pope's ruling. The friars' arguments are given in his summary, not in their own document. Page breaks and footnotes interrupt the scan."
+  },
+  {
+   "id": "p4",
+   "label": "The Fraticelli are abolished",
+   "ref": "No. 297, Sancta Romana",
+   "lines": [
+    25282,
+    25420
+   ],
+   "anchor": {
+    "line": 25331,
+    "words": "qui vulgariter « fraticelli"
+   },
+   "speaker": "Pope John XXII, 30 December 1317",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "He describes men called Fraticelli, poor brothers, bizzochi or beguines forming unapproved communities, voids their way of life, and threatens excommunication for them and for bishops who allow it without special papal authority.",
+   "limit": "A condemnation reporting opponents partly from what the pope calls trustworthy report. It orders; it does not show what was carried out."
+  },
+  {
+   "id": "p5",
+   "label": "The charge of two churches, and Rome's answer",
+   "ref": "No. 302, Gloriosam ecclesiam",
+   "lines": [
+    25935,
+    26200
+   ],
+   "anchor": {
+    "line": 25956,
+    "words": "tenebrosa prorumpit, duas fingit ecclesias"
+   },
+   "speaker": "Pope John XXII, 1318, listing and answering errors he attributes to Spirituals who had fled to Sicily",
+   "questions": [
+    "C6.S4",
+    "C6.S2",
+    "C6.S5"
+   ],
+   "establishes": "He accuses them of dividing a rich carnal church from their own poor spiritual one, and answers that there is one Roman church, with primacy from Christ through Peter.",
+   "limit": "The listed errors are the pope's account of opponents, not their words. The replies are his own teaching."
+  },
+  {
+   "id": "p6",
+   "label": "Stubborn claims that Christ owned nothing are declared heresy",
+   "ref": "No. 518, Cum inter nonnullos",
+   "lines": [
+    41926,
+    42390
+   ],
+   "anchor": {
+    "line": 41936,
+    "words": "Cum inter nonnullos viros scholasticos"
+   },
+   "speaker": "Pope John XXII",
+   "questions": [
+    "C6.S3",
+    "C6.S5"
+   ],
+   "establishes": "To end a scholars' dispute, he declares heretical the stubborn claims that Christ and the apostles owned nothing, singly or together, and that they had no right to use, sell or give what they had.",
+   "limit": "A long footnote by another writer interrupts the bull in this scan; do not quote it as the pope's. The two date lines disagree."
+  }
+ ]
+}

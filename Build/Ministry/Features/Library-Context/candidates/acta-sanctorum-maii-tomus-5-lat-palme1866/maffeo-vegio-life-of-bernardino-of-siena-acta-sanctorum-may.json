@@ -98,6 +98,10 @@
     {
      "line": 18366,
      "words": "tribus post Canonizationem annis"
+    },
+    {
+     "line": 18429,
+     "words": "absoluta an. 1453"
     }
    ]
   },
@@ -176,7 +180,7 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "The editors print an earlier Life by Barnabas of Siena and this one, but place a third, later Life first because it reads better.",
+   "statement": "The editors print an earlier Life by Barnabas of Siena and this one, but place a third, later Life first, saying the older style may please less and the later is more complete.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -187,6 +191,10 @@
     {
      "line": 18478,
      "words": "ultimam tempore, decrevimus ponere in fronte"
+    },
+    {
+     "line": 18475,
+     "words": "eo stilo procedunt, qui fastidioso lectori"
     }
    ]
   },
@@ -274,6 +282,23 @@
      "words": "Surius ista addit"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The editors say Vegio shows he was personally known to Bernardino, and take this as a sign that he wrote honestly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18376,
+     "words": "Alibi se ipsi Sancto"
+    },
+    {
+     "line": 18379,
+     "words": "ut sinceram cjus fidem in scribendo"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -290,7 +315,7 @@
   {
    "id": "p1",
    "label": "A boy raised by devout women of his family",
-   "ref": "Vita II, Liber 1",
+   "ref": "Vita II, Liber 1, ch. 1",
    "lines": [
     24673,
     25115
@@ -304,15 +329,15 @@
     "C8.S7"
    ],
    "establishes": "Orphaned young, Bernardino is brought up by aunts, who teach him modesty, prayer, devotion to Mary and whom to keep company with.",
-   "limit": "One saint's upbringing, told in praise. It shows what Vegio held up as good training, not how children generally lived."
+   "limit": "One saint's upbringing, told in praise: what Vegio held up as good training, not how children generally lived. The scan mixes another text's miracle reports into the opening."
   },
   {
    "id": "p2",
    "label": "Serving the plague-stricken in Siena",
-   "ref": "Vita II, chapter 2",
+   "ref": "Vita II, Liber 1, ch. 2",
    "lines": [
-    25336,
-    25450
+    25337,
+    25426
    ],
    "anchor": {
     "line": 25343,
@@ -329,10 +354,10 @@
   {
    "id": "p3",
    "label": "Bernardino's voice and way of preaching",
-   "ref": "Vita II, Liber 2",
+   "ref": "Vita II, Liber 2, ch. 3",
    "lines": [
     25882,
-    26030
+    26044
    ],
    "anchor": {
     "line": 25898,
@@ -348,10 +373,10 @@
   {
    "id": "p4",
    "label": "Vanities, charms and dice given up",
-   "ref": "Vita II, Liber 2",
+   "ref": "Vita II, Liber 2, ch. 3",
    "lines": [
-    26060,
-    26180
+    26045,
+    26206
    ],
    "anchor": {
     "line": 26097,
@@ -367,7 +392,7 @@
   {
    "id": "p5",
    "label": "Refusing to be made a bishop",
-   "ref": "Vita II, chapter on honours",
+   "ref": "Vita II, Liber 2, ch. 4",
    "lines": [
     26447,
     26646
@@ -386,7 +411,7 @@
   {
    "id": "p6",
    "label": "Years unnoticed, then fame in Milan",
-   "ref": "Vita II, chapter 5",
+   "ref": "Vita II, Liber 3, ch. 5",
    "lines": [
     26836,
     27050
@@ -403,10 +428,10 @@
   {
    "id": "p7",
    "label": "Accused of heresy and cleared at Rome",
-   "ref": "Vita II, chapter 5",
+   "ref": "Vita II, Liber 3, ch. 5",
    "lines": [
     27052,
-    27165
+    27142
    ],
    "anchor": {
     "line": 27078,
@@ -422,10 +447,10 @@
   {
    "id": "p8",
    "label": "Death on the road to Aquila",
-   "ref": "Vita II, Liber 4",
+   "ref": "Vita II, Liber 3, ch. 5",
    "lines": [
-    27380,
-    27500
+    27362,
+    27487
    ],
    "anchor": {
     "line": 27459,

@@ -134,7 +134,7 @@
   {
    "id": "c8",
    "field": "caution",
-   "statement": "Miller sets the end about 1843 and says that if it does not come, he will still wait and look for it.",
+   "statement": "Miller expects the saints to be raised and judged about 1843, and says that if this does not come he will wait and look until it does.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -241,7 +241,7 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "Himes reports that ministers called Miller's lectures demoralising and judged them unfavourably. He answers with testimony that they led to orderly revivals.",
+   "statement": "Himes reports a clergyman calling Miller's lectures more demoralising than the theatre, and most ministers who had not heard him judging unfavourably. He answers with testimony that they led to orderly revivals.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -252,6 +252,23 @@
     {
      "line": 983,
      "words": "The above testimony to the salutary influence of Mr. Miller's labors"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Himes thinks Miller's calculation the more satisfactory, but allows that they may be mistaken in the chronology by a few years. He remains persuaded that the end is near.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 301,
+     "words": "We think he has given the more"
+    },
+    {
+     "line": 304,
+     "words": "mistaken in the chronology. It may vary a few years"
     }
    ]
   }
@@ -376,7 +393,7 @@
     "C11.S1"
    ],
    "establishes": "Miller argues that the Jews have no further national restoration and that the Gospel makes no difference between Jew and Gentile.",
-   "limit": "A polemical letter against named opponents, one side of a dispute among Christians. It calls the Jews a sample of God's wrath on the ungodly."
+   "limit": "A polemical letter against named opponents, one side of a dispute among Christians. It says the Jews have met God's wrath, as a sample to those who later live ungodly."
   },
   {
    "id": "p7",

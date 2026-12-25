@@ -83,9 +83,9 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The editor says no date, even approximate, can be given to the separate parts; only the penalty examples near the end can be dated.",
+   "statement": "The editor says no date, even approximate, can be given to the separate parts, except the historical penalty examples near the end, which he places between 1257 and 1265 from events mentioned and not mentioned.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 200,
@@ -94,19 +94,29 @@
     {
      "line": 241,
      "words": "nous pouvons fixer des dates"
+    },
+    {
+     "line": 247,
+     "words": "années (entre 1257 et 1265)"
     }
    ]
   },
   {
    "id": "c6",
-   "field": "date",
-   "statement": "From events it mentions and does not mention, the editor dates the chapter of historical penalty examples between 1257 and 1265.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "field": "uncertainty",
+   "statement": "Which language came first was disputed. Schnürer (1903) reports that Prutz held the French Rule older than the Latin; Schnürer himself calls the French a considerably later translation of the Latin.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 247,
-     "words": "années (entre 1257 et 1265)"
+     "file": "templars_die-urspruengliche-templerregel-lat-deu_schnuerer1903.txt",
+     "line": 405,
+     "words": "daß der franzöfiihe Tert der als urjprünglich geltenden Regel älter"
+    },
+    {
+     "file": "templars_die-urspruengliche-templerregel-lat-deu_schnuerer1903.txt",
+     "line": 7269,
+     "words": "Die lateiniihe Tempflerregel ift die Borlage"
     }
    ]
   },
@@ -228,7 +238,7 @@
   {
    "id": "c14",
    "field": "audience",
-   "statement": "Full copies were restricted: the Rule itself says no brother should hold the statutes or the Rule without the convent's leave, unless his office required it.",
+   "statement": "Copies were restricted: the Rule itself says no brother should hold the statutes or the Rule without the convent's leave, unless he was an officer who could hold them for his duties.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -347,7 +357,7 @@
     "C16.S4"
    ],
    "establishes": "The Latin sends brothers to knights who are not excommunicated; the French sends them to excommunicated knights. A bishop must then hear an applicant.",
-   "limit": "The editor's footnote flags the change. It shows that the French cannot be quoted as the 1128 wording without checking the Latin."
+   "limit": "A rule on recruiting, with the editor's footnote on the change. It shows that the French cannot be quoted for what the Latin says without checking it."
   },
   {
    "id": "p4",
@@ -363,7 +373,6 @@
    },
    "speaker": "The Rule's legislators",
    "questions": [
-    "C8.S4",
     "C8.S5"
    ],
    "establishes": "Married men could join the confraternity on terms but not wear white or live with the brothers; receiving sisters is stopped; brothers may kiss no woman, even mother or sister.",
@@ -421,7 +430,7 @@
    "questions": [
     "C12.S6"
    ],
-   "establishes": "The applicant is told of the hardships, gives his motives, answers questions on marriage, debt, health and status, and vows obedience, chastity, no property and help for the Holy Land.",
+   "establishes": "The applicant hears the hardships and the motives he should have, answers questions on marriage, other vows, debt, health and status, and vows obedience, chastity, poverty and help for the Holy Land.",
    "limit": "A scripted form of admission, not a record of one man's reception. The footnotes report a lost leaf in the Paris and in the Rome manuscript."
   }
  ]

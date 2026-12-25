@@ -232,7 +232,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Tideman does not always keep the old spelling: the letter of 17 March 1623 is quoted in modern Dutch with breaks marked by dashes. Spelling alone does not separate document from narrator.",
+   "statement": "Tideman does not always keep the old spelling: the letter of 17 March 1623 is quoted in nineteenth-century spelling with breaks marked by dashes. Spelling alone does not separate document from narrator.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -396,7 +396,7 @@
    "ref": "Part 2, introduction of the fixed service",
    "lines": [
     33711,
-    33810
+    33823
    ],
    "anchor": {
     "line": 33728,

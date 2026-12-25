@@ -1,0 +1,366 @@
+{
+ "schema_version": 1,
+ "work_key": "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/piotr-skarga-the-synod-of-brest-and-its-defence-1596-text-of",
+ "file": "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882.txt",
+ "title": "Piotr Skarga, The Synod of Brest and its defence (1596)",
+ "row_ids": [
+  "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882--skarga-the-synod-of-brest-and-its-defence-1596"
+ ],
+ "work_lines": [
+  54398,
+  57830
+ ],
+ "in_brief": "A Polish account of the 1596 Synod of Brest, where Ruthenian bishops declared union with Rome, followed by a defence of it in chapters. The 1882 editors give it to Piotr Skarga. It argues one side. The scan of the Polish is badly garbled.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1882 editors head the work as Piotr Skarga's, of 1596.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54408,
+     "words": "ПЕТРА СВКАРГИ"
+    },
+    {
+     "line": 199,
+     "words": "Сочинеше Петра Скарги «БервотЕйский соворъ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editors date the work 1596. The synod's declaration within it is dated October 1596 by the old calendar.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54409,
+     "words": "1596 года '."
+    },
+    {
+     "line": 55195,
+     "words": "Райзезо 1596, ша 9 пме"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "The editors lacked the 1596 first edition and reprinted a later one. The scan reads its year as 1733 in their preface, but 1738 at the head and end of the text.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 200,
+     "words": "за отсутетыемь перваго издашя (1596), еъ излашя 1733"
+    },
+    {
+     "line": 54462,
+     "words": "это сочинен!е съ изданйя 1738 года"
+    },
+    {
+     "line": 57830,
+     "words": "Печатано съ издашя 1738"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The work is in Polish, printed in Latin letters. The scan mixes Cyrillic look-alikes into it, so quotations need the page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Polish passages in Latin script are badly garbled"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It has two parts: a narrative of the synod with speeches and a declaration, then a defence of the synod in numbered chapters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 54398,
+     "words": "БЕРЕСТЕЙСЕЙ СОБОРЪ"
+    },
+    {
+     "line": 54404,
+     "words": "ОБОРОНА ЕГО."
+    },
+    {
+     "line": 55413,
+     "words": "Рогла@ме у мее Воса"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Chapter XI of the defence is headed as a Christian exhortation to the Ruthenian peoples, and calls on the devout Ruthenian people to care for their salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57240,
+     "words": "Орошшап1е спгиезелайзк1е 4о"
+    },
+    {
+     "line": 57247,
+     "words": "Месвйе с1е \\ухгизиу Чозбаллеше"
+    },
+    {
+     "line": 57248,
+     "words": "ВазК! пабойту патодже"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writer argues for the union and for the authority of Peter and his successors in Rome, against those who refused the synod.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55742,
+     "words": "Рап Сфтгузбиз Р1юфта $. затзлут"
+    },
+    {
+     "line": 57581,
+     "words": "а]е па зеушИка Шегебускиа"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The editors say this work drew a reply from the Orthodox side, the Apokrisis of Christopher Philalethes, printed after it in the same volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 200,
+     "words": "сочинеше вызвало:"
+    },
+    {
+     "line": 203,
+     "words": "отвфть во стороны православныхъ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The same volume prints Skarga's earlier treatise of 1577 on the unity of the church under one shepherd.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "Скарги «О кдинствь церкви Божтей"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The speeches and declaration reach us inside a partisan's account. They should not be treated as a neutral record of what was said at Brest.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 55111,
+     "words": "Рофу зю\\а 1ей шт. рапом розюж."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "The defence opens by saying that holy synods have always met slander, that the recent Brest synod meets it too, and that a short defence therefore seemed right.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 55371,
+     "words": "Часпо\\упусВ, па Кботусй зе"
+    },
+    {
+     "line": 55398,
+     "words": "111)а. Гефпак, па обгопе {ео №"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The defence gives long extracts from others. Chapter IX, on the fall of Constantinople, is presented as the account of Gennadius, patriarch of Constantinople.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56914,
+     "words": "Со $1е 421а40 2 @тек!"
+    },
+    {
+     "line": 56916,
+     "words": "Е] отепск1т—ро\\1е56 беппадуизха,"
+    },
+    {
+     "line": 57044,
+     "words": "у». Робу беппа@ и."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title and closing lines of this work, lines 54398-54470 and 57820-57830, for where it was written or first printed"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Orthodox side's conditions and the refusal",
+   "ref": "Narrative of the synod",
+   "lines": [
+    54671,
+    54858
+   ],
+   "anchor": {
+    "line": 54783,
+    "words": "«Рглебой фа зепа@хка маза"
+   },
+   "speaker": "Skarga, reporting the king's answers and his envoys' speech",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "The palatine of Kyiv asks the king for a marshal, open attendance, admission of a certain Greek, and no decision before the diet. The king refuses; his envoys say a synod belongs to clergy.",
+   "limit": "A partisan report of an exchange. The scan is garbled; check every detail against the page images."
+  },
+  {
+   "id": "p2",
+   "label": "The envoys' appeal to join the union",
+   "ref": "Narrative of the synod",
+   "lines": [
+    54861,
+    55136
+   ],
+   "anchor": {
+    "line": 54901,
+    "words": "«А шу, КаоЦеу, сехетиа$ту"
+   },
+   "speaker": "The king's envoys, as reported by Skarga",
+   "questions": [
+    "C6.S4",
+    "C6.S2"
+   ],
+   "establishes": "Speaking as Catholics, they urge the Orthodox side to leave the patriarchs of Constantinople and accept one church under Peter's successor.",
+   "limit": "One side's appeal, in the author's wording. The other side's answer is only briefly reported by the same author."
+  },
+  {
+   "id": "p3",
+   "label": "The bishops declare the union",
+   "ref": "Declaration of the synod",
+   "lines": [
+    55185,
+    55359
+   ],
+   "anchor": {
+    "line": 55195,
+    "words": "Райзезо 1596, ша 9 пме"
+   },
+   "speaker": "The Metropolitan and Ruthenian bishops, in the declaration as printed; then Skarga's narrative",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "They say Christ founded one church on Peter, recall the union of Florence, say they have sent two bishops to Pope Clement VIII, and celebrate the union with the Latin clergy.",
+   "limit": "The declaration of those bishops who accepted union, given inside its defender's book."
+  },
+  {
+   "id": "p4",
+   "label": "Why the synod was lawful",
+   "ref": "Defence, chapter I",
+   "lines": [
+    55411,
+    55549
+   ],
+   "anchor": {
+    "line": 55411,
+    "words": "Рогла@ме у мее Воса у ргах"
+   },
+   "speaker": "Skarga, as the editors name him",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He argues the synod was lawfully gathered by the Metropolitan at the pope's direction, and that bishops, not lay people, rule the church.",
+   "limit": "A polemicist's legal argument for his own side."
+  },
+  {
+   "id": "p5",
+   "label": "Church matters belong to bishops, not rulers or lay people",
+   "ref": "Defence, chapter II",
+   "lines": [
+    55562,
+    55728
+   ],
+   "anchor": {
+    "line": 55570,
+    "words": "Кое у М3Кир! 7 пааёЕ Кабвопеюеу"
+   },
+   "speaker": "Skarga, as the editors name him",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "He argues from scripture and older church examples that laity and emperors should not judge matters of faith, which are for bishops to decide.",
+   "limit": "His selection of examples, used against lay opposition in 1596; it is not a history of the events he cites."
+  },
+  {
+   "id": "p6",
+   "label": "Florence and the fall of Constantinople",
+   "ref": "Defence, chapter IX",
+   "lines": [
+    56914,
+    57044
+   ],
+   "anchor": {
+    "line": 56981,
+    "words": "змесо 1451 еп 156 пар1заф"
+   },
+   "speaker": "Gennadius, patriarch of Constantinople, as quoted by Skarga",
+   "questions": [],
+   "establishes": "The account says the Greeks abandoned the union of Florence, quotes a pope's warning letter of 1451 as fulfilled when the city fell in 1453, and blames the break with Rome for the fall.",
+   "limit": "A providential reading, quoted by a defender of Rome for his own case; the attribution to Gennadius is Skarga's. It does not settle why the city fell."
+  },
+  {
+   "id": "p7",
+   "label": "Answer to those who rejected the synod",
+   "ref": "Defence, chapter XII",
+   "lines": [
+    57543,
+    57826
+   ],
+   "anchor": {
+    "line": 57581,
+    "words": "а]е па зеушИка Шегебускиа"
+   },
+   "speaker": "Skarga, as the editors name him",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He says the two bishops who stayed away met in a heretic's house, went back on their own signatures, and had no power to undo a synod the Metropolitan called.",
+   "limit": "A hostile description of opponents. The Orthodox reply, the Apokrisis, follows in the volume."
+  }
+ ]
+}

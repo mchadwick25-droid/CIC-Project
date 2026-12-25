@@ -282,6 +282,23 @@
      "words": "Fiirsten von Sachsen, vom aufriihrischen Geist"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Enders quotes a letter in which Müntzer says people in Nuremberg urged him to preach, and he replied that he had come instead to answer for himself in print.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 328,
+     "words": "Schuld gibt... Viel vom Niirnberger Volk riethen mir zu"
+    },
+    {
+     "line": 330,
+     "words": "hinkommen, sondern mich durch den Druck zu verantworten."
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -309,7 +326,7 @@
    "ref": "Against the scribes",
    "lines": [
     1579,
-    1630
+    1639
    ],
    "anchor": {
     "line": 1579,
@@ -396,15 +413,15 @@
     "C2.S4"
    ],
    "establishes": "Müntzer says that whatever God does or says with him, he claims little for it beyond what he preaches from scripture; he also attacks Luther over free will.",
-   "limit": "His reply to a charge of claiming heavenly voices; it is self-defence, and it offers to accept correction from God and friends."
+   "limit": "His reply to a charge of claiming heavenly voices; it is self-defence. He offers to accept correction from God and God's friends, but not from his mocker."
   },
   {
    "id": "p7",
    "label": "Mocking Luther's courage at Leipzig, Augsburg and Worms",
    "ref": "Near the end",
    "lines": [
-    2334,
-    2410
+    2333,
+    2408
    ],
    "anchor": {
     "line": 2373,

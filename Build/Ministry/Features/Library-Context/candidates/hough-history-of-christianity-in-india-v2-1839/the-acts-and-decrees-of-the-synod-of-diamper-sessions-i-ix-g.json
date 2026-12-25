@@ -36,8 +36,8 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The title page dates the synod 20 July 1599; the first session's opening and Menezes's summons, as Hough prints it, give 20 June 1599.",
-   "basis": "text",
+   "statement": "The title page dates the synod 20 July 1599; the first session's opening, Menezes's summons as Hough prints it, and Raulin's Latin text of 1745 give 20 June 1599.",
+   "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
@@ -51,6 +51,11 @@
     {
      "line": 2546,
      "words": "on  the  20th  of  June,  of  this  present  year,  1599"
+    },
+    {
+     "line": 5366,
+     "words": "die  XX.  Menfis  Junii",
+     "file": "raulin_historia-ecclesiae-malabaricae-cum-diamperitana-synodo-lat_1745.txt"
     }
    ]
   },
@@ -104,7 +109,7 @@
   {
    "id": "c6",
    "field": "edition",
-   "statement": "Hough reprints Michael Geddes's English, which Hough says is translated literally from the Portuguese, adding only the heading to each decree from the original.",
+   "statement": "Hough reprints Michael Geddes's English, which he says is translated literally from the Portuguese. He restores each decree's heading from the original and omits the Bishop of Cochin's letter and the synod's answer.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -115,6 +120,10 @@
     {
      "line": 2880,
      "words": "only  addition  that  will  be  observed  to  the  translations  of  Geddes"
+    },
+    {
+     "line": 40100,
+     "words": "The  congratulatory  letter  of  the  Bishop  of  Cochin"
     }
    ]
   },
@@ -122,7 +131,7 @@
    "id": "c7",
    "field": "language",
    "statement": "This text is English, translated from the Portuguese. The synod itself calls the Malabar text the original, from which every church's copy was to be made.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -194,8 +203,8 @@
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 2798,
-     "words": "Romish  officials"
+     "line": 2808,
+     "words": "little  the  papists  have  scrupled  to  contradict"
     },
     {
      "line": 36667,
@@ -242,7 +251,7 @@
    "field": "transmission",
    "statement": "Hough says defenders of Rome tried to discredit La Croze's abridgment of the decrees. He answers that Gouvea, who wrote under Menezes's direction, published the original, and that Geddes's English agrees with a Latin translation.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 2704,
@@ -255,6 +264,44 @@
     {
      "line": 2824,
      "words": "found  faithful,  and  perfectly  to  agree  with  a  Latin  translation"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The opening address gives the synod's aims: to destroy heresies, purge books, bring the church to obey the pope, end simony, and reform the sacraments, clergy and people's customs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30104,
+     "words": "for  the  destruction  of  the  heresies"
+    },
+    {
+     "line": 30109,
+     "words": "the  yielding  of  obedience  to  the  supreme  Bishop  of  Rome"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Hough says Menezes laid his prepared decrees before eight priests, then four lay procurators, before the synod met. He made only slight changes, and the decrees were given out as that committee's work.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2684,
+     "words": "the  most  popular  cattanars"
+    },
+    {
+     "line": 2688,
+     "words": "Archbishop  made  a  few  immaterial  alterations"
+    },
+    {
+     "line": 2699,
+     "words": "therefore,  given  out  as  emanating  from  this"
     }
    ]
   }
@@ -283,7 +330,8 @@
     "C6.S3"
    ],
    "establishes": "Menezes presided, spoke through a sworn interpreter with two Jesuits to correct him, asked the assembly's assent, and invited open dissent. Members were forbidden, under excommunication, to leave without his permission before signing or dismissal.",
-   "limit": "The official record made by the synod's side. It reports assent and does not show how free the assembly was."
+   "limit": "The official record made by the synod's side. It reports assent and does not show how free the assembly was.",
+   "read_with": "Hough's account of how the decrees were prepared before the synod met, lines 2676-2700"
   },
   {
    "id": "p2",

@@ -1,0 +1,450 @@
+{
+ "schema_version": 1,
+ "work_key": "langenberg-quellen-und-forschungen-niederdeutschen/langenberg-quellen-und-forschungen-groote-s-tract-on-simony",
+ "file": "langenberg_quellen-und-forschungen-niederdeutschen-mystik-gml_1902.txt",
+ "title": "Langenberg's sources and studies on German mysticism: Groote's tract on simony among beguines, a lay rule and other texts",
+ "row_ids": [
+  "langenberg_quellen-und-forschungen-niederdeutschen-mystik-gml_1902--langenberg-quellen-und-forschungen-groote-s-tract-on-simony"
+ ],
+ "work_lines": [
+  117,
+  10507
+ ],
+ "in_brief": "A 1902 German study that prints vernacular religious texts. Chief among them are a tract, headed with Gerrit de Groote's name, on whether paying for a beguine place is simony, and a rule for lay people. The held scan has misreadings, so check quotations against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume is Rudolf Langenberg's 1902 study with printed texts: Groote's simony tract, poems, a lay rule, five short rules, a letter, a commandments exposition and discussions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 187,
+     "words": "1. Gerrit de Grootes verlorener Traktat"
+    },
+    {
+     "line": 201,
+     "words": "5. Eine Laienregel des XV. Jahrhunderts"
+    },
+    {
+     "line": 213,
+     "words": "10. Dekalog -Erklärung aus der Groote"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The printed simony tract is headed with the name Gherd de groet. Langenberg also cites an old library catalogue and the style to argue that Gerrit de Groote wrote it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2161,
+     "words": "zunächst durch die gleichzeitige Ueberschrift"
+    },
+    {
+     "line": 2166,
+     "words": "Doch haben wir noch ein anderes Zeugnis"
+    },
+    {
+     "line": 2187,
+     "words": "Doch sprechen auch innere Gründe dafür"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The tract answers a question put to the writer: whether it is simony to buy a place or a prebend in a beguine house.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 489,
+     "words": "Dit is my ghevraghet, oftet symonia sy"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The writer addresses dear sisters. Langenberg thinks beguines of some house asked for his opinion, and suggests with caution that it may have gone to Kampen.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 505,
+     "words": "Hoert, myne leuen zusteren"
+    },
+    {
+     "line": 2146,
+     "words": "Wahrscheinlich haben die Beghinen irgend eines Hofes"
+    },
+    {
+     "line": 2156,
+     "words": "die Schrift nach Kampen gerichtet gewesen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Langenberg places the tract after Groote's 1374 gift of his house, when he was already a travelling preacher, since the writer says he lacks his law books.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2738,
+     "words": "Wann hat Groote die Schrift verfasst"
+    },
+    {
+     "line": 2741,
+     "words": "Er war bereits reisender Prediger"
+    },
+    {
+     "line": 562,
+     "words": "want ic myne boke van den rechte nicht"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The tract is in the vernacular, not Latin. Langenberg calls it German and contrasts it with Groote's Latin writings for clergy. The held file's header calls it Middle Dutch or Low German.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1872,
+     "words": "Lateinisch und für"
+    },
+    {
+     "line": 1921,
+     "words": "weil sie deutsch geschrieben ist"
+    },
+    {
+     "line": 10,
+     "words": "The surviving Groote text is in Middle Dutch/Low German, not Latin"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Langenberg prints the tract from a fifteenth-century paper manuscript from Frenswegen near Nordhorn, in three parts by different hands. An old catalogue records another copy at a house near Brussels.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1924,
+     "words": "Die Hs., welche die betr. Schrift enthält"
+    },
+    {
+     "line": 1929,
+     "words": "Hs. besteht aus 3 verschiedenen Teilen"
+    },
+    {
+     "line": 2171,
+     "words": "Nach Bunderius besass das"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Langenberg says his print follows the manuscript exactly, except that the punctuation and the joining of sentences are his own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2725,
+     "words": "Der folgende Abdruck entspricht genau der Hs."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The tract argues one side of a dispute. It attacks a book it calls the counter-book of Cologne, which Langenberg reports he could not find.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2301,
+     "words": "Gegenschrift von Köln nennt"
+    },
+    {
+     "line": 2361,
+     "words": "Leider ist es ^mir trotz alles Suchens"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "authorship",
+   "statement": "Langenberg identifies the printed Rule of the Lay People as the work of the chronicler Theodorich (Dietrich) Engelhus, and says two further manuscripts exist.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7050,
+     "words": "Die abgedruckte ,Regule der leyen' ist das Werk"
+    },
+    {
+     "line": 162,
+     "words": "es die des Dietrich Engelhusen ist"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The lay rule's writer says few of those learned in Latin truly know and love God, so he wrote this small book in the vernacular for those seeking instruction.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4101,
+     "words": "de in deme latine"
+    },
+    {
+     "line": 4102,
+     "words": "to dude dit cleyne bock gescreuen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "genre",
+   "statement": "The lay rule is a practical guide in chapters. Its own list runs from faith, fasting, prayer, confession and communion to clothes, games, work, marriage, children and death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4022,
+     "words": "Hyr begynnet de Capittele van der leyen"
+    },
+    {
+     "line": 4062,
+     "words": "Van der echtschop"
+    },
+    {
+     "line": 4068,
+     "words": "Van der steruinge eder pestilencien"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Langenberg presents Groote as a pupil of Ruysbroeck from whom the Brethren of the Common Life and the Windesheim congregation are traced. This is the 1902 editor's account.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 301,
+     "words": "Groote war ein Schüler Ruysbroecs gewesen"
+    },
+    {
+     "line": 322,
+     "words": "Die Geschichte der Genossenschaften, die auf Groote"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is an uncorrected scan with misreadings, such as 'Grpotes' for 'Grootes'. Check any quotation from it against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Nothing was corrected, re-spaced or retyped"
+    },
+    {
+     "line": 2475,
+     "words": "Grpotes Ansicht"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "Langenberg assigns the printed lay rule to the fifteenth century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 201,
+     "words": "5. Eine Laienregel des XV. Jahrhunderts"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface and introduction, the commentary on the tract (lines 2040-2750) and the manuscript description (lines 1855-2030), for where the tract was composed; Langenberg only guesses where it was copied or sent"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Is it simony to buy a place among beguines?",
+   "ref": "Simony tract, opening",
+   "lines": [
+    489,
+    566
+   ],
+   "anchor": {
+    "line": 489,
+    "words": "Dit is my ghevraghet, oftet symonia sy"
+   },
+   "speaker": "Gerrit de Groote (as the manuscript heading and Langenberg name him)",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Paying is simony if a spiritual thing hangs on the place. The writer compares hospitals and leper houses, cites canon lawyers, then turns to the third order and beguine life.",
+   "limit": "One writer's legal and moral opinion on a disputed practice, argued from canon law. It does not show what beguine houses actually charged."
+  },
+  {
+   "id": "p2",
+   "label": "The beguine way of life is spiritual before God",
+   "ref": "Simony tract, first chapter",
+   "lines": [
+    566,
+    661
+   ],
+   "anchor": {
+    "line": 568,
+    "words": "vmme entlike, vm van der werlt wat te"
+   },
+   "speaker": "Gerrit de Groote (as the manuscript heading and Langenberg name him)",
+   "questions": [
+    "C14.S7"
+   ],
+   "establishes": "Beguine life, set apart to serve God, is spiritual in conscience, though the church does not count beguines as religious. A beguine cannot return to the world with a good conscience.",
+   "limit": "One man's view of what beguines owed; he says himself that church law outwardly does not bind them longer than they wish. It is not a beguine's own voice.",
+   "read_with": "p4"
+  },
+  {
+   "id": "p3",
+   "label": "Shutting out the poor woman",
+   "ref": "Simony tract, first chapter",
+   "lines": [
+    704,
+    848
+   ],
+   "anchor": {
+    "line": 786,
+    "words": "Wat heuet een arm mensche misdaen"
+   },
+   "speaker": "Gerrit de Groote (as the manuscript heading and Langenberg name him)",
+   "questions": [
+    "C10.S6",
+    "C10.S7"
+   ],
+   "establishes": "The writer rebukes the sisters for taking a richer, less fit woman over a poor, humble one for lack of money, and argues that Christ chose the poor for his apostles and disciples.",
+   "limit": "A reproach addressed to these sisters by an outside adviser. It shows what he charges them with, not an independent record of their admissions."
+  },
+  {
+   "id": "p4",
+   "label": "Religious life inside and outside cloisters",
+   "ref": "Simony tract, third chapter",
+   "lines": [
+    1640,
+    1789
+   ],
+   "anchor": {
+    "line": 1739,
+    "words": "Nochtan ist moghelic dat een mensche"
+   },
+   "speaker": "Gerrit de Groote (as the manuscript heading and Langenberg name him)",
+   "questions": [],
+   "establishes": "Full self-giving to God can be had outside cloisters. Someone with property and a wife might be more detached at heart than some who gave these up, though church law counts only the vowed.",
+   "limit": "Stated as possibility within an argument about simony; the writer also praises companions living together. It is not a rejection of vows or of the church's definition."
+  },
+  {
+   "id": "p5",
+   "label": "Sunday and holy days",
+   "ref": "Lay rule, chapter 5",
+   "lines": [
+    4498,
+    4525
+   ],
+   "anchor": {
+    "line": 4500,
+    "words": "Alse geboden is, de hilligen dage sal"
+   },
+   "speaker": "The lay rule's writer (Dietrich Engelhus, on Langenberg's identification)",
+   "questions": [
+    "C7.S6",
+    "C12.S1"
+   ],
+   "establishes": "The rule asks for rest from work and sin, a decorated house, best clothes, early rising, attendance at Mass, preaching and the hours, and no drunkenness, idle songs or round dances.",
+   "limit": "Instruction on what people ought to do. Its complaint about those who dance and parade in the street on holy days suggests that practice did not always match it."
+  },
+  {
+   "id": "p6",
+   "label": "How a lay person should pray",
+   "ref": "Lay rule, chapter 7 and following",
+   "lines": [
+    4527,
+    4708
+   ],
+   "anchor": {
+    "line": 4527,
+    "words": "Van bedene vnde van den seuen tyden"
+   },
+   "speaker": "The lay rule's writer (Dietrich Engelhus, on Langenberg's identification)",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "At least seven Our Fathers and Hail Marys daily; those living on rents keep the hours; simple prayers for the unlearned. Pray quietly, not hurriedly, hearing and understanding what you say.",
+   "limit": "One writer's rule for lay people, not church law for all. The longer set of hours is given in between."
+  },
+  {
+   "id": "p7",
+   "label": "The Trinity and the work of the Son",
+   "ref": "Lay rule, chapter 1",
+   "lines": [
+    4119,
+    4253
+   ],
+   "anchor": {
+    "line": 4135,
+    "words": "Nym ene gelicknisse in der sunnen"
+   },
+   "speaker": "The lay rule's writer (Dietrich Engelhus, on Langenberg's identification)",
+   "questions": [
+    "C2.S3",
+    "C1.S3"
+   ],
+   "establishes": "One God in three, pictured as the sun's body, light and heat; the Son born of Mary, dying to pay for disobedience, rising and returning. Readers must believe, not probe.",
+   "limit": "A catechism for simple readers, one writer's teaching and picture. It forbids argument on these points and does not answer objections."
+  },
+  {
+   "id": "p8",
+   "label": "Going to communion",
+   "ref": "Lay rule, chapter 9",
+   "lines": [
+    5134,
+    5188
+   ],
+   "anchor": {
+    "line": 5136,
+    "words": "Godes licham vakene to entfane"
+   },
+   "speaker": "The lay rule's writer (Dietrich Engelhus, on Langenberg's identification)",
+   "questions": [
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "He advises communion three times a year, after full confession, washed, fasting and abstinent; women with heavy periods should wait. Skipping it yearly, unless prevented or advised by a priest, brings the pope's ban.",
+   "limit": "His advice mixed with church rule; Langenberg reports that the writer elsewhere marks some such abstinences as counsel, not command."
+  }
+ ]
+}

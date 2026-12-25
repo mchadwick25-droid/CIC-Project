@@ -93,19 +93,43 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "It is a church law in chapters and numbered canons; its own last canon calls them articles contained in the Book of Discipline.",
+   "statement": "It is a church law in numbered canons, set out in chapters by subject, such as ministers, elders and deacons, the consistory, baptism, the Lord's Supper and marriage.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 5266,
      "words": "These Articles contained in this Book of Discipline"
+    },
+    {
+     "line": 1778,
+     "words": "Of Mumisters. CANON LI"
+    },
+    {
+     "line": 2682,
+     "words": "Of Elders and Deacons"
+    },
+    {
+     "line": 2897,
+     "words": "Of the Consistory"
+    },
+    {
+     "line": 4121,
+     "words": "Of Baptifm, CANON"
+    },
+    {
+     "line": 4361,
+     "words": "Of the Lord's Supper"
+    },
+    {
+     "line": 4506,
+     "words": "Marriage without the Con"
     }
    ]
   },
   {
    "id": "c7",
-   "field": "genre",
+   "field": "caution",
    "statement": "The articles may be changed for the churches' good, but only with the advice or consent of a National Synod.",
    "basis": "text",
    "confidence": "Documented",
@@ -214,12 +238,29 @@
      "words": "Chap 111. be there composed"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Quick says he no longer had one Quevilly edition, returned to a friend twenty years before, and checked it only through his own translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2411,
+     "words": "for I have not"
+    },
+    {
+     "line": 2412,
+     "words": "which I returned twenty Tears ago"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "authorship",
-   "looked_in": "For who penned the first draft of the Discipline: Quick's remarks at lines 1739-1766 and the chapter I canons; no single drafter found there."
+   "looked_in": "who penned the first draft of the Discipline: Quick's remarks at lines 1739-1766 and the canons of chapter I"
   }
  ],
  "passages": [
@@ -229,7 +270,7 @@
    "ref": "Chap. I, canons I-X",
    "lines": [
     1778,
-    2000
+    1990
    ],
    "anchor": {
     "line": 1836,
@@ -239,7 +280,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "Candidates are examined in conduct, scripture and languages; the people are given time to object, and ordination is by prayer and laying on of hands.",
+   "establishes": "Candidates are examined in scripture, languages and philosophy; the people hear them three Sundays and may object; no pastor is forced on an unwilling majority. Ordination is by prayer and laying on of hands.",
    "limit": "A rule for how ministers should be admitted. It does not show how often the steps were followed."
   },
   {
@@ -248,7 +289,7 @@
    "ref": "Chap. I, canons XVI-XVIII",
    "lines": [
     2075,
-    2105
+    2101
    ],
    "anchor": {
     "line": 2076,
@@ -258,7 +299,7 @@
    "questions": [
     "C6.S1"
    ],
-   "establishes": "No minister may claim primacy over another; they preside by turns, and offices such as superintendent are rejected.",
+   "establishes": "No minister may claim primacy over another; they preside by turns, and titles such as superintendent are rejected.",
    "limit": "The churches' own principle of parity, stated as law."
   },
   {
@@ -278,7 +319,7 @@
     "C6.S1",
     "C10.S4"
    ],
-   "establishes": "Elders oversee the church with the pastors; deacons gather and give out money for the poor, sick and prisoners; poor travellers carry letters.",
+   "establishes": "Where the order is established, the consistory chooses elders and deacons with the people's consent. Elders oversee the church with the pastors; deacons gather and give out money for the poor, sick and prisoners.",
    "limit": "Prescribed duties. The office is said to be not perpetual, and some arrangements answer to a time of distress."
   },
   {
@@ -286,8 +327,8 @@
    "label": "Suspension and excommunication",
    "ref": "Chap. V, canons XV-XVIII",
    "lines": [
-    3057,
-    3200
+    3055,
+    3192
    ],
    "anchor": {
     "line": 3130,
@@ -344,7 +385,7 @@
    "ref": "Chap. XIII, first canons",
    "lines": [
     4505,
-    4540
+    4535
    ],
    "anchor": {
     "line": 4507,
@@ -363,7 +404,7 @@
    "ref": "Chap. XIV, canons XXVII-XXIX",
    "lines": [
     5166,
-    5200
+    5219
    ],
    "anchor": {
     "line": 5168,
@@ -373,8 +414,8 @@
    "questions": [
     "C12.S1"
    ],
-   "establishes": "Dances are to be suppressed, stage plays and games of chance forbidden, with a narrow allowance for history plays in a college.",
-   "limit": "What the synods forbade. Repeated exhortation to enforce it suggests nothing certain about actual behaviour."
+   "establishes": "Dances are to be suppressed; stage plays, games of chance and lotteries are forbidden. A college may rarely act a history, if it is not from the Bible and the colloquy has read it first.",
+   "limit": "What the synods forbade. The order that consistories enforce it does not show how well it was kept."
   }
  ]
 }

@@ -1,0 +1,424 @@
+{
+ "schema_version": 1,
+ "work_key": "las-casas-apologetica-historia-de-las-indias-spa-s/las-casas-apolog-tica-historia-sumaria-serrano-y-sanz-s-edit",
+ "file": "las-casas_apologetica-historia-de-las-indias-spa_serrano-y-sanz1909.txt",
+ "title": "Las Casas, Summary Apologetic History of the peoples of the Indies (1909 edition)",
+ "row_ids": [
+  "las-casas_apologetica-historia-de-las-indias-spa_serrano-y-sanz1909--las-casas-apologetica-historia-sumaria"
+ ],
+ "work_lines": [
+  629,
+  91113
+ ],
+ "in_brief": "Las Casas argues that the peoples of the Indies are fully rational, well governed and able to receive the Gospel, often comparing them favourably with ancient nations. He says he began it in 1527 on Hispaniola. It is in Spanish with Latin quotations, printed in 1909 from his own manuscript.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work names its writer as Friar Bartolomé de las Casas, a Dominican and former bishop of Chiapa, who promises to tell the truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 750,
+     "words": "Escribió esta historia, movido por"
+    },
+    {
+     "line": 753,
+     "words": "Obispo que fue de la ciudad Real de Chiapa"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "He says he wrote to make known the nations of this new world, which some had defamed as unable to govern themselves.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 646,
+     "words": "La causa final de escrebilla"
+    },
+    {
+     "line": 650,
+     "words": "no eran gentes de buena razón"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "He is an advocate: he sets out to prove by natural causes and by their deeds that these peoples have good and capable minds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 705,
+     "words": "y prueba haciendo evidencia, ser todas"
+    },
+    {
+     "line": 708,
+     "words": "de muy buenos, sotiles y naturales ingenios"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The work describes lands, governments, religion and customs of the Indies and repeatedly compares them with Greeks, Romans and other peoples.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 646,
+     "words": "La causa final de escrebilla"
+    },
+    {
+     "line": 743,
+     "words": "tumbres, se igualaron, y á las muy"
+    },
+    {
+     "line": 62955,
+     "words": "CAPÍTULO CLXXXIII"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "It is written in Spanish, with quotations in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17041,
+     "words": "Nee eat quisquam"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The 1909 editor calls Las Casas a zealous panegyrist and defender of the Indians. He leaves a close study of his historical statements to a later volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 201,
+     "words": "celoso panegirista y defensor de los"
+    },
+    {
+     "line": 160,
+     "words": "contendrá un amplio estudio del B. Las Casas"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "He remarks that he has known Hispaniola for nearly sixty years, which places that passage late in his life.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5983,
+     "words": "cerca de sesenta años que ha que cognosco"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Serrano y Sanz's 1909 edition copies the author's own manuscript at the Royal Academy of History, with his corrections as notes. The last ten chapters are left in the manuscript's spelling.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 189,
+     "words": "ha copiado, hasta con las enmiendas"
+    },
+    {
+     "line": 190,
+     "words": "nuscrito ológrafo que posee la Real Academia"
+    },
+    {
+     "line": 191,
+     "words": "capítulos con la misma ortografía del original"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editor says Fabié had already printed many chapters and Jiménez de la Espada twenty-seven on Peru, and that he gives the whole.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 194,
+     "words": "Una buena parte de la Apologética"
+    },
+    {
+     "line": 199,
+     "words": "He juzgado conveniente dar á conocer"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The argument answers people who had spoken ill of the Indians, asking those who defamed them to be shamed by the evidence.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 647,
+     "words": "todas y tan infinitas naciones"
+    },
+    {
+     "line": 89636,
+     "words": "las an infamado, fuesen confundidos"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "His argument reaches to human sacrifice. He says nations that offered people held, by natural reason, a nobler estimate of their supposed gods, then ranks New Spain's sacrifices above all ancient ones.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 63161,
+     "words": "ofrecían en sacrificio hombres, por la misma"
+    },
+    {
+     "line": 64803,
+     "words": "desta Nueva España, en los sacrificios, á to"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "He says Peter Martyr relates word for word the matter of his two chapters on Cumaná and Chiribichi. He rejects as slander what Martyr was told about the friars' killing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84170,
+     "words": "Todas las cosas"
+    },
+    {
+     "line": 84183,
+     "words": "Y porque también Pedro Mártir"
+    },
+    {
+     "line": 84173,
+     "words": "fiere á la letra Pedro Mártir"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held copy is a scan of the 1909 print, with footnote variants and page headings mixed into the text; check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 17140,
+     "words": "y así como rarísimauíente acaecen"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "He says this history was begun in 1527. It was still unfinished when he wrote that passage: it will end when and where God has ordained.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1452,
+     "words": "donde se comen"
+    },
+    {
+     "line": 1453,
+     "words": "zó á escrebir esta Historia el año de mili y"
+    },
+    {
+     "line": 1454,
+     "words": "quinientos y veinte y siete; acabarse ha"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "He says he began it in the Dominican monastery on a hill above Puerto de Plata, on the island of Hispaniola.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1449,
+     "words": "está el puerto de Plata"
+    },
+    {
+     "line": 1451,
+     "words": "della, en un cerro, hay un monasterio de la"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "MacNutt, in 1909, says this work and Las Casas's General History were first planned as one. He cites Fabié that its first chapter was once the General History's fifty-eighth.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "macnutt_bartholomew-de-las-casas-his-life-apostolate-and-writings_1909.txt",
+     "line": 803,
+     "words": "were originally designed"
+    },
+    {
+     "file": "macnutt_bartholomew-de-las-casas-his-life-apostolate-and-writings_1909.txt",
+     "line": 817,
+     "words": "getica was originally the fifty-eighth of the Historia"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why he wrote: defaming a whole world",
+   "ref": "Argument of the whole work",
+   "lines": [
+    629,
+    758
+   ],
+   "anchor": {
+    "line": 646,
+    "words": "La causa final de escrebilla"
+   },
+   "speaker": "Las Casas",
+   "questions": [],
+   "establishes": "He states that the peoples were defamed, and announces proofs from climate, bodies, diet, temperance and their own deeds that they are rational and prudent.",
+   "limit": "His own statement of aim; it is a thesis to be judged against the chapters."
+  },
+  {
+   "id": "p2",
+   "label": "All nations of the world are human",
+   "ref": "Chapter 48",
+   "lines": [
+    16889,
+    17207
+   ],
+   "anchor": {
+    "line": 17024,
+    "words": "del mundo son hombres, y de todos los"
+   },
+   "speaker": "Las Casas, drawing on Cicero",
+   "questions": [],
+   "establishes": "He argues that no nation is so rude that love and gentleness cannot bring it to good order, since all share reason, will and God's image.",
+   "limit": "An argument from philosophy and theology; it grants that some customs are corrupt and need teaching."
+  },
+  {
+   "id": "p3",
+   "label": "Human sacrifice weighed by natural reason",
+   "ref": "Chapter 183",
+   "lines": [
+    62955,
+    63282
+   ],
+   "anchor": {
+    "line": 63161,
+    "words": "ofrecían en sacrificio hombres, por la misma"
+   },
+   "speaker": "Las Casas",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "Comparing religions, he argues that where no positive law forbade it, offering the most precious thing showed a higher idea of deity, though the worshippers were deceived.",
+   "limit": "Argued within the worshippers' own error; he even says rulers who ordered such sacrifice acted prudently by natural reason. Read with great care."
+  },
+  {
+   "id": "p4",
+   "label": "The peoples of the north as ready for conversion",
+   "ref": "Chapter 187",
+   "lines": [
+    64592,
+    64781
+   ],
+   "anchor": {
+    "line": 64631,
+    "words": "dadas y rescebir el convite de las bodas de"
+   },
+   "speaker": "Las Casas",
+   "questions": [
+    "C11.S2"
+   ],
+   "establishes": "He says sun-worshippers of Florida, Cíbola and beyond are near to receiving Christ: they need only exchange the material sun for the Creator, the sun of justice.",
+   "limit": "A missionary's hope, built on reports of peoples he compares with ancient ones."
+  },
+  {
+   "id": "p5",
+   "label": "Why the Indians of Chiribichi killed two friars",
+   "ref": "Chapter 246",
+   "lines": [
+    84176,
+    84569
+   ],
+   "anchor": {
+    "line": 84179,
+    "words": "ribichi dieron á ciertos religiosos por las"
+   },
+   "speaker": "Las Casas",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He tells of a slave raid by a young Spaniard named Alonso de Hojeda, the people's conclusion that the friars were spies, and the killings. He calls the friars martyrs and blames the raiders.",
+   "limit": "His account, partly from people who escaped, argued against a version he calls slanderous."
+  },
+  {
+   "id": "p6",
+   "label": "The Indians as able as any nation to receive the Gospel",
+   "ref": "Chapter 263",
+   "lines": [
+    89538,
+    89914
+   ],
+   "anchor": {
+    "line": 89540,
+    "words": "Que los indios eran ian capaces"
+   },
+   "speaker": "Las Casas",
+   "questions": [],
+   "establishes": "He sums up that these peoples have good understanding, and that no nation, however sunk in vice, is shut out from the Gospel, citing Peter's vision and the apostles.",
+   "limit": "His conclusion as advocate; he still speaks of corrupt customs that preaching should heal."
+  },
+  {
+   "id": "p7",
+   "label": "Kinds of barbarian, and war on them",
+   "ref": "Chapter 267 and Epilogue",
+   "lines": [
+    90693,
+    91104
+   ],
+   "anchor": {
+    "line": 90979,
+    "words": "De todo el discurso traydo de los bárbaros"
+   },
+   "speaker": "Las Casas",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He allows war on unbelievers who attack the Church, but not on peoples merely for being barbarians. He calls the Indians barbarians only in a broad sense, never harmful to the Church.",
+   "limit": "A scholastic argument from law and history; it defends war against Turks and Moors."
+  }
+ ]
+}

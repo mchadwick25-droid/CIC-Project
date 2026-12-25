@@ -1,0 +1,372 @@
+{
+ "schema_version": 1,
+ "work_key": "blair-robertson-philippine-islands-v12-1904/the-philippine-islands-vol-xii-1601-1604-chirino-s-relacion",
+ "file": "blair-robertson_philippine-islands-v12_1904.txt",
+ "title": "The Philippine Islands, Vol. XII: documents of 1601-1603 and Chirino's account of the Jesuit mission, part 1",
+ "row_ids": [
+  "blair-robertson_philippine-islands-v12_1904--chirino-relacion-part-1",
+  "blair-robertson_philippine-islands-v12_1904--chirino-relacion-part-1-2"
+ ],
+ "work_lines": [
+  555,
+  7925
+ ],
+ "in_brief": "English versions of documents from the Spanish Philippines, 1601-1603, and the first part of the Jesuit Chirino's account of the mission. They give Spanish voices; the people described rarely speak for themselves.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume joins documents of 1601-1603 with the first part of Pedro Chirino's Relacion, an account of the Jesuit mission; the Relacion is concluded in Volume XIII.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "mainly intended as a history of the missions"
+    },
+    {
+     "line": 137,
+     "words": "present volume, and will be concluded in"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Chirino, a Jesuit, writes as procurator for the islands, reporting to Claudio Aquaviva, general of the Society.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4177,
+     "words": "I am about to relate to your Paternity the state and condition"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The Relacion was printed at Rome in 1604; the editors say the events it relates end in 1602.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 95,
+     "words": "they are followed by Chirino's _Relacion_, which was published in 1604"
+    },
+    {
+     "line": 4114,
+     "words": "in the year MDCIV."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "The editors' preface says Chirino arrived in 1595; a note signed by Pastells says 1590. Chirino himself writes of fourteen years spent there.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "Chirino himself arrived there in 1595"
+    },
+    {
+     "line": 8196,
+     "words": "in 1590 with the new governor"
+    },
+    {
+     "line": 4181,
+     "words": "there fourteen years of the best of his life"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "He reports the Society's doings and hardships as his office required, and says a full history was not his duty, since Antonio de Morga had written one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4195,
+     "words": "it is neither my obligation nor"
+    },
+    {
+     "line": 4191,
+     "words": "for a complete and copious history of those islands"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The account is a missionary's from inside the Society; it treats native religion as the devil's work and reports the Jesuits' successes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6407,
+     "words": "worthy of its inventor, although in examining the walls within"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Chirino wrote in Spanish; a Spanish reprint of the Relacion is held, and this volume gives an English version.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "chirino_relacion-islas-filipinas-spa_manila1890.txt",
+     "line": 779,
+     "words": "Relación de las Islas Filipinas"
+    },
+    {
+     "line": 132,
+     "words": "here presented for the first time in an English dress"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Blair and Robertson edited the series; Frederic Morrison and Emma Helen Blair translated the Relacion from the original printed work, with notes by Pablo Pastells.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4120,
+     "words": "_Translation_: This is made by Frederic W. Morrison"
+    },
+    {
+     "line": 134,
+     "words": "valuable annotations from the hand of Rev. Pablo Pastells"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editors say the documents of 1603 come from manuscripts in the Archivo general de Indias at Seville.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1959,
+     "words": "All these documents are obtained from MSS. in the Archivo"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "The documents of 1603 include letters from Archbishop-elect Benavides to King Philip III, criticising officials and religious orders from his own standpoint.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2308,
+     "words": "LETTERS FROM BENAVIDES TO FELIPE III"
+    },
+    {
+     "line": 2716,
+     "words": "The religious orders are generally defective in a matter pertaining"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Benavides names a Father Chirinos as the Jesuit procurator he had heard was about to claim the village of Quiapo for the Society.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2826,
+     "words": "is Father Chirinos. They do not make this claim"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The documents and the Relacion speak harshly of Chinese, Muslims, Negritos and native religion; Benavides asks for the Chinese to be driven out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2529,
+     "words": "be sent out of the realms of your Majesty"
+    },
+    {
+     "line": 7250,
+     "words": "propagating their cursed"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Mission work and an epidemic at Balayan",
+   "ref": "Chirino, ch. VIII",
+   "lines": [
+    4926,
+    4990
+   ],
+   "anchor": {
+    "line": 4948,
+    "words": "There was an epidemic of small-pox"
+   },
+   "speaker": "Pedro Chirino",
+   "questions": [
+    "C12.S4",
+    "C7.S6"
+   ],
+   "establishes": "During a smallpox epidemic the writer walked the streets to find those wanting confession or baptism; he also describes crowded Ash Wednesday rites and his claim of thousands baptized around Taitai.",
+   "limit": "A missionary's own report, with his numbers and his reading of how people felt; the people's own voices are not given."
+  },
+  {
+   "id": "p2",
+   "label": "School and catechism at Tigbauan",
+   "ref": "Chirino, ch. XI",
+   "lines": [
+    5248,
+    5307
+   ],
+   "anchor": {
+    "line": 5261,
+    "words": "For that reason we did not dare to baptize adults"
+   },
+   "speaker": "Pedro Chirino",
+   "questions": [
+    "C7.S1",
+    "C8.S7"
+   ],
+   "establishes": "The Jesuits preached and catechised in the local Haraya language, ran a school for children, and held back from baptizing outside main villages for lack of priests.",
+   "limit": "The missionaries' account of their own work in one district; it does not show how much local people understood or accepted."
+  },
+  {
+   "id": "p3",
+   "label": "Sundays and catechism in a mission village",
+   "ref": "Chirino, ch. XX",
+   "lines": [
+    6229,
+    6283
+   ],
+   "anchor": {
+    "line": 6236,
+    "words": "It is a general custom, in all the"
+   },
+   "speaker": "Pedro Chirino",
+   "questions": [
+    "C7.S4",
+    "C8.S7"
+   ],
+   "establishes": "Villagers attended mass and sermon on Sundays; doctrine was spread across Sunday rotations; bells called people to prayer for the dead and sinners; children taught old men.",
+   "limit": "One Jesuit's picture of mission villages under his Society; it presents attendance and devotion favourably."
+  },
+  {
+   "id": "p4",
+   "label": "Filipino religion as a missionary described it",
+   "ref": "Chirino, ch. XXI",
+   "lines": [
+    6402,
+    6596
+   ],
+   "anchor": {
+    "line": 6444,
+    "words": "Accordingly one of Ours converted many"
+   },
+   "speaker": "Pedro Chirino",
+   "questions": [
+    "C11.S2",
+    "C3.S1"
+   ],
+   "establishes": "Chirino reports songs about creation and a chief god, veneration of ancestors, animals, rocks and trees, and offerings at sea; he says a painting of hell converted many.",
+   "limit": "A hostile outsider's description meant to show error; useful for what he says was practised, not for how believers understood it."
+  },
+  {
+   "id": "p5",
+   "label": "Priestesses suppressed at Taytay",
+   "ref": "Chirino, ch. XXII",
+   "lines": [
+    6597,
+    6722
+   ],
+   "anchor": {
+    "line": 6600,
+    "words": "The devil was gradually introducing into the village"
+   },
+   "speaker": "Pedro Chirino",
+   "questions": [
+    "C11.S2",
+    "C9.S5"
+   ],
+   "establishes": "Women priestesses kept offerings and healing rites secretly among baptized people; a Jesuit, under the vicar-general's orders, seized and burned idols and placed the priestesses under supervision.",
+   "limit": "Told by the side that did the suppressing; the women's repentance is his report, under church authority and pressure."
+  },
+  {
+   "id": "p6",
+   "label": "Marriage, dowry and divorce",
+   "ref": "Chirino, ch. XXX",
+   "lines": [
+    7181,
+    7264
+   ],
+   "anchor": {
+    "line": 7181,
+    "words": "Of marriages, dowries, and divorces among the Filipinos"
+   },
+   "speaker": "Pedro Chirino",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "He reports mostly single wives, some polygamy, child betrothal compacts, the husband's dowry, easy divorce with rules on who keeps the dowry, and children divided between parents.",
+   "limit": "Based partly on others' reports; he blames polygamy on Muslim influence in words that show his hostility."
+  },
+  {
+   "id": "p7",
+   "label": "Missions left without priests",
+   "ref": "Benavides, second letter to Philip III, July 1603",
+   "lines": [
+    2716,
+    2790
+   ],
+   "anchor": {
+    "line": 2716,
+    "words": "The religious orders are generally defective"
+   },
+   "speaker": "Miguel de Benavides, archbishop-elect of Manila",
+   "questions": [
+    "C6.S8",
+    "C10.S4"
+   ],
+   "establishes": "Benavides complains that religious orders baptize in villages and then abandon them, so people return to old ways; he praises other conduct and asks for a visitor for the Augustinians.",
+   "limit": "One prelate pressing the king in a dispute over authority; the orders' answers are not given."
+  },
+  {
+   "id": "p8",
+   "label": "Quiapo villagers against the Jesuits",
+   "ref": "Benavides, letter to Philip III, 1603",
+   "lines": [
+    2791,
+    2840
+   ],
+   "anchor": {
+    "line": 2810,
+    "words": "They only ask your Majesty to protect them from the Jesuits"
+   },
+   "speaker": "Miguel de Benavides, archbishop-elect of Manila",
+   "questions": [
+    "C10.S6",
+    "C9.S6"
+   ],
+   "establishes": "Benavides reports that the Indians of Quiapo complain the Jesuits took their lands and houses, and asks the king to restore them; he says they are descendants of Raja Soliman.",
+   "limit": "His side of a contested claim; the Jesuits' account is not given, and Chirino, the Society's procurator, is named as interested."
+  }
+ ]
+}

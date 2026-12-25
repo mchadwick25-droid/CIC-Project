@@ -10,7 +10,7 @@
   44,
   8664
  ],
- "in_brief": "A Spanish pamphlet printed in 1899. A Filipino journalist, writing from a Manila political prison in 1897, blames the friar orders for the uprising, reports abuses against people and native priests, and proposes reforms. Later sections tell of his part in events, his imprisonment in Spain and a disputed retraction.",
+ "in_brief": "A Spanish pamphlet printed in 1899. A Filipino journalist, writing from a Manila political prison in 1897, blames the friar orders for the uprising, lists grievances, and proposes reforms. Later sections tell of his part in events, his imprisonment in Spain and a disputed retraction.",
  "claims": [
   {
    "id": "c1",
@@ -24,8 +24,8 @@
      "words": "modesto hijo del país, direclor ie los"
     },
     {
-     "line": 6195,
-     "words": "Manila, SI de Mayo de 1897."
+     "line": 6194,
+     "words": "Isabelo de los Beyes,"
     }
    ]
   },
@@ -215,8 +215,8 @@
    "id": "c12",
    "field": "language",
    "statement": "The work is in Spanish. The scan's text is uneven, with garbled words and page marks, so quotations should be checked against page images.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 381,
@@ -293,6 +293,10 @@
     {
      "line": 533,
      "words": "á causa de esta Memoria"
+    },
+    {
+     "line": 540,
+     "words": "libertad en 9 de Bnero ,de 1898"
     }
    ]
   }
@@ -355,7 +359,7 @@
    "questions": [
     "C9.S6"
    ],
-   "establishes": "Initiates were taught to answer that friar missionaries taught only Catholicism's outward forms, dazzled Tagalogs with costly feasts, and oppressed the people with abuses and illegal privileges.",
+   "establishes": "Initiates were taught to answer that friar missionaries taught only Catholicism's outward forms, dazzled Tagalogs with splendid feasts that Filipinos paid for, and oppressed the people with abuses and illegal privileges.",
    "limit": "A secret society's catechism reported second-hand by the author; not his own statement of faith."
   },
   {
@@ -391,7 +395,7 @@
    },
    "speaker": "Isabelo de los Reyes",
    "questions": [],
-   "establishes": "He says he wrote a kind of retraction while hungry, ill and isolated in Montjuich, that Retana cut his reservations before publishing it, and that he had told only the truth.",
+   "establishes": "He says he wrote a kind of retraction while hungry, ill and isolated, and that Retana cut its reservations. He grants writing that he was wrong to think any power could counter the friars.",
    "limit": "His own defence. He quotes a line of his letter and sums up part of it, so compare Retana's printed version before judging what it said."
   }
  ]

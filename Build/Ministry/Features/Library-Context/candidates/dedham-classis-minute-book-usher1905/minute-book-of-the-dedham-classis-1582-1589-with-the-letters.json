@@ -10,7 +10,7 @@
   3088,
   7103
  ],
- "in_brief": "The record of a local conference of Elizabethan ministers who met from 1582 to 1589, with letters and papers. It shows their rules, the questions they brought and where they disagreed. Usher says Richard Parker, a member, wrote it out, finishing in 1604.",
+ "in_brief": "The record of a local conference of Elizabethan ministers who met from 1582 to 1589, with letters and papers. It holds their opening agreements, the questions members raised and the answers given. Usher says Richard Parker, a member, wrote it out, finishing in 1604.",
  "claims": [
   {
    "id": "c1",
@@ -136,6 +136,10 @@
     {
      "line": 3136,
      "words": "for the further-Inge of the gospell"
+    },
+    {
+     "line": 3177,
+     "words": "first Monday after the first Sunday"
     }
    ]
   },
@@ -161,6 +165,10 @@
     {
      "line": 6700,
      "words": "mynisters of the word of god in"
+    },
+    {
+     "line": 6380,
+     "words": "Certain requests to be moued to D. Withers Archdeacon of"
     }
    ]
   },
@@ -197,13 +205,17 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "Usher reads the opening order as almost literally that for a 'prophesy' the government had suppressed, so at first no attempt at a presbytery.",
+   "statement": "Usher reads the opening order as almost literally one for a 'prophesy', like those suppressed in 1577, not a presbytery. He adds that the group's talk of discipline soon gave it a decidedly different character.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 3124,
      "words": "is almost literally an order for a"
+    },
+    {
+     "line": 3286,
+     "words": "This and the continual discussion of other matters of discipline"
     }
    ]
   },
@@ -274,7 +286,7 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "The dates and headings printed beside meetings stand in the manuscript's margin, and heavily bracketed parts are in a different ink and larger letters.",
+   "statement": "The dates and headings placed before the meetings stand at the side of the manuscript's page, and heavily bracketed parts are in a different ink and larger letters.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

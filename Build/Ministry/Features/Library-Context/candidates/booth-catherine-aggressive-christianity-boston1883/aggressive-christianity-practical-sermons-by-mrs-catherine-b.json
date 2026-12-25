@@ -1,0 +1,352 @@
+{
+ "schema_version": 1,
+ "work_key": "booth-catherine-aggressive-christianity-boston1883/aggressive-christianity-practical-sermons-by-mrs-catherine-b",
+ "file": "booth-catherine_aggressive-christianity_boston1883.txt",
+ "title": "Aggressive Christianity: ten sermons by Catherine Booth (Boston, 1883)",
+ "row_ids": [
+  "booth-catherine_aggressive-christianity_boston1883--aggressive-christianity-practical-sermons-by-mrs-catherine"
+ ],
+ "work_lines": [
+  24,
+  6737
+ ],
+ "in_brief": "Ten sermons by Catherine Booth of the Salvation Army, preached in London's West End in 1880 and reprinted in Boston. She urges Christians to live a holy life by the Holy Spirit's power, to go out to the unconverted, and to speak for Christ, women as well as men.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The sermons are Catherine Booth's. The American introduction calls her the wife of William Booth, commander-in-chief of the Salvation Army.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "MRS.  CATHERINE  BOOTH,"
+    },
+    {
+     "line": 121,
+     "words": "Commander-in-Chief  of  the  Salvation  Army."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Booth's preface, dated December 1880, says the addresses were given in the summer of 1880. This American printing carries an 1883 copyright notice.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "in  the  summer  of  1880."
+    },
+    {
+     "line": 51,
+     "words": "in  the  year  1883,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "place",
+   "statement": "The addresses were given during a series of services in the West End of London.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "ered during  a  series  of  services  at  the  West  End"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Daniel Steele's introduction says she gathered the cultured and aristocratic class in western London, while William Booth preached to the slums of the east.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 178,
+     "words": "ing  the  cultured  and  aristocratic  class  in  the  western  part"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "These are sermons printed from a shorthand writer's notes. Booth calls them largely unpremeditated and regrets that she could not revise the notes as thoroughly as she wished.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "shorthand  writer's  notes  being  revised  as  thoroughly"
+    },
+    {
+     "line": 100,
+     "words": "were  themselves  largely  unpremeditated  utterances."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Booth speaks from within the Salvation Army and believes it has come nearer than any people before it to the meaning of Christ's commissions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 676,
+     "words": "Divine  commissions.  I  believe  the  Salvation  Army"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Steele, who recommends the book, says it teaches Wesley's doctrine of an instant finishing stroke against original sin, a cardinal doctrine of the Salvation Army.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 228,
+     "words": "sanctifying  it  by  an  instantaneous  finishing  stroke  given  to"
+    },
+    {
+     "line": 229,
+     "words": "original  sin,  as  taught  by  John  Wesley."
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Steele says the book was reprinted in America at his repeated suggestion. The Boston publishers were McDonald and Gill.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 109,
+     "words": "This  volume  is  reprinted  in  America  at  my  oft-repeated"
+    },
+    {
+     "line": 45,
+     "words": "Mcdonald  &  gill,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The sermons are in English. Steele praises her plain, terse speech, the language of home, shop and street.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 210,
+     "words": "plain,  stout,  terse  Saxon  speech,  not  slang,  but  the  language"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This copy is an uncorrected scan of the Boston printing, with running heads and page numbers in the text and some misread letters.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "OCR quality: clean to fair."
+    },
+    {
+     "line": 2440,
+     "words": "ASSURANCE  OF  SALVATION."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "Booth holds that outward forms, baptism and the Lord's Supper included, are nothing in themselves unless they express real spiritual life and obedience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1808,
+     "words": "circumcision  is  nothing ;  baptism  is  nothing,"
+    },
+    {
+     "line": 1816,
+     "words": "if  you  keep  not  the  commandments  of  God"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "Booth says she consented to print the addresses because she had abundant evidence that the Lord had used them when they were given.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93,
+     "words": "Lord  I  had  abundant  evidence,  and  on  that  account  I  have"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Go to people where they are",
+   "ref": "Sermon I, 'Aggressive Christianity'",
+   "lines": [
+    660,
+    760
+   ],
+   "anchor": {
+    "line": 663,
+    "words": "I  may  call  a  namby-pamby,  kid-glove  kind  of  system"
+   },
+   "speaker": "Catherine Booth",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "Booth reads Christ's commission as a duty to seek people out and persuade them, not wait for them to come to chapel; she cites early lay men and women.",
+   "limit": "A revivalist's reading of the New Testament and early church, argued to her hearers; not a historical study."
+  },
+  {
+   "id": "p2",
+   "label": "A lowered standard of holiness",
+   "ref": "Sermon I, on Satan's first deception",
+   "lines": [
+    533,
+    630
+   ],
+   "anchor": {
+    "line": 533,
+    "words": "He  has  succeeded,  first,  in  deceiving  them"
+   },
+   "speaker": "Catherine Booth",
+   "questions": [],
+   "establishes": "She holds that victory over sin can be attained, and that a lowered standard has made more unbelievers than infidel books.",
+   "limit": "Her holiness teaching, preached against other Christians' view; their case is heard only through her."
+  },
+  {
+   "id": "p3",
+   "label": "Methods may change, the gospel may not",
+   "ref": "Sermon III, 'Adaptation of Measures'",
+   "lines": [
+    1774,
+    1830
+   ],
+   "anchor": {
+    "line": 1808,
+    "words": "circumcision  is  nothing ;  baptism  is  nothing,"
+   },
+   "speaker": "Catherine Booth",
+   "questions": [
+    "C4.S5"
+   ],
+   "establishes": "She keeps the gospel's matter and order unchanged, frees modes and measures, and calls forms, baptism included, nothing in themselves.",
+   "limit": "A defence of Salvation Army methods; it gives one preacher's view of ordinances, not a whole teaching on them."
+  },
+  {
+   "id": "p4",
+   "label": "Every convert may witness",
+   "ref": "Sermon III, on witnessing by the Holy Ghost",
+   "lines": [
+    2209,
+    2240
+   ],
+   "anchor": {
+    "line": 2216,
+    "words": "Therefore,  give  me  man,  woman,  or  child"
+   },
+   "speaker": "Catherine Booth",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "The one needed qualification for witnessing is the Holy Spirit, and the church is bound to give a man, woman or child convert the opportunity.",
+   "limit": "Concerns testimony by converts; these lines do not discuss church office."
+  },
+  {
+   "id": "p5",
+   "label": "Assurance of salvation",
+   "ref": "Sermon V, 'How Christ Transcends the Law'",
+   "lines": [
+    3028,
+    3085
+   ],
+   "anchor": {
+    "line": 3033,
+    "words": "the  testimony  of  God's  Spirit  to  a  fact"
+   },
+   "speaker": "Catherine Booth",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Assurance is the Spirit's witness to a salvation that has happened; she treats it as the normal state of God's children, who may still slip.",
+   "limit": "Her answer to hearers who wrote of having no peace; other views of assurance are not set out."
+  },
+  {
+   "id": "p6",
+   "label": "How she began to preach",
+   "ref": "Sermon VII, 'Witnessing for Christ'",
+   "lines": [
+    4835,
+    5032
+   ],
+   "anchor": {
+    "line": 4880,
+    "words": "It  was  that  word  settled  it."
+   },
+   "speaker": "Catherine Booth",
+   "questions": [
+    "C8.S2",
+    "C8.S1"
+   ],
+   "establishes": "Booth tells of first speaking in her husband's chapel, then preaching while raising four small children, and urges a hesitant 'sister' to witness.",
+   "limit": "Her own account told in a sermon many years later, to move hearers; it is a testimony."
+  },
+  {
+   "id": "p7",
+   "label": "The Spirit still comes",
+   "ref": "Sermon VIII, 'Filled with the Spirit'",
+   "lines": [
+    5525,
+    5565
+   ],
+   "anchor": {
+    "line": 5539,
+    "words": "my  friends,  He  comes  yet."
+   },
+   "speaker": "Catherine Booth",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "She says the Spirit filled women as well as men at Pentecost and still comes, sometimes prostrating bodies, as at an all-night prayer meeting she attended.",
+   "limit": "Her report and interpretation of what happened; she notes that others rejected these signs."
+  },
+  {
+   "id": "p8",
+   "label": "One standard for every believer",
+   "ref": "Sermon VIII, opening",
+   "lines": [
+    5078,
+    5135
+   ],
+   "anchor": {
+    "line": 5098,
+    "words": "two  standards  of  Christian  experience  here  at  all."
+   },
+   "speaker": "Catherine Booth",
+   "questions": [],
+   "establishes": "Being filled with the Spirit is for all believers; she denies a lower and a higher Christian life and demands God first above family, goods and life.",
+   "limit": "Her teaching on consecration, preached to believers; the demand is stated as her own religion."
+  }
+ ]
+}

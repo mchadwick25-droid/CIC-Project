@@ -57,7 +57,7 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "The narrative says one of the four appealing priests faithfully collected it. The narrative names the four as Cecil, Bluet, Mush and Champney.",
+   "statement": "The narrative's title says one of the priests themselves faithfully collected it. The text names the four as Cecil, Bluet, Mush and Champney.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -117,7 +117,7 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "The narrative is in Latin, some memorials are in Italian, and Law supplies English headings for documents.",
+   "statement": "The narrative is in Latin. Some of the memorials are in Italian, one address to the King of Spain is in Spanish, and Law supplies English headings for some papers.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -132,6 +132,10 @@
     {
      "line": 4420,
      "words": "Memorial, setting forth on the part of the Jesuits"
+    },
+    {
+     "line": 105,
+     "words": "Oratio hecha a la Magestad del Rey Cattolico"
     }
    ]
   },
@@ -193,7 +197,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The closing list of rash propositions is drawn mostly from books that Law says are attributed to William Watson and were disowned by the delegates.",
+   "statement": "Law says most propositions in the closing list of rash statements come from four books attributed to William Watson and disowned by the appellants at Rome.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -245,6 +249,23 @@
      "words": "I do not know of any such papal prohibition"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The quarrel turned on the Archpriest: the four say they had put off obeying him until the Pope's brief arrived, and asked Rome whether that made them schismatics.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7712,
+     "words": "rationes quibus ducti distulimus"
+    },
+    {
+     "line": 5807,
+     "words": "decidatur controuersia"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -260,7 +281,7 @@
    "ref": "Brevis Relatio, the first audience",
    "lines": [
     3170,
-    3240
+    3220
    ],
    "anchor": {
     "line": 3196,
@@ -270,7 +291,7 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "In this account the Pope greeted the priests with charges that the Queen had sent them, and Cecil replied that they came to have the question of obedience to the Apostolic See decided.",
+   "establishes": "In this account the Pope told the priests of charges that the Queen had sent and paid for them, and said persecution was perhaps more necessary for them. Cecil denied being sent by her.",
    "limit": "An appellant's report of a private audience, not an official record. The Pope's words are as the priest reports them."
   },
   {
@@ -287,10 +308,9 @@
    },
    "speaker": "The English priests petitioning, in their own name",
    "questions": [
-    "C6.S1",
     "C9.S6"
    ],
-   "establishes": "The priests asked for a ruling on schism, relief from persecution, a ban on clergy meddling in politics, bishops or suffragans for England, and a duty to reveal plots against the Queen.",
+   "establishes": "The priests' six requests include a ruling on schism, relief from persecution, a ban on clergy meddling in politics, bishops or suffragans for England, and a duty to reveal plots against the Queen.",
    "limit": "What one party asked of Rome. It is not what was granted."
   },
   {
@@ -318,7 +338,7 @@
    "ref": "Brevis Relatio, no. 23",
    "lines": [
     6485,
-    6594
+    6642
    ],
    "anchor": {
     "line": 6492,
@@ -348,7 +368,7 @@
     "C9.S6"
    ],
    "establishes": "It argues that liberty granted on the conditions proposed, including an oath to defend the Queen against the Pope, would harm the church more than persecution, under which it had grown.",
-   "limit": "A polemical memorial naming its opponents' proposals as they present them. It is one side's forecast."
+   "limit": "A polemical memorial. The conditions are ones it says it draws from a book by Watson, so they are an opponent's report of the appellants' terms, and its forecast is one side's."
   },
   {
    "id": "p6",
@@ -367,7 +387,7 @@
     "C6.S3"
    ],
    "establishes": "They report that the Cardinals told them their delay in obeying the Archpriest had not made them schismatics, rebels or disobedient, and that silence was imposed on the dispute.",
-   "limit": "The winning side's own report of the ruling. Law notes that another account omits the command of silence."
+   "limit": "The appellants' own report of a ruling in their favour. Law notes that another account of it leaves out the command of silence."
   }
  ]
 }

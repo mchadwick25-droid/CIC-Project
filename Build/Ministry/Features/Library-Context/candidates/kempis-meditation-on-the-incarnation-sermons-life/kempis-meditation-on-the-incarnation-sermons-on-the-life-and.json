@@ -1,0 +1,433 @@
+{
+ "schema_version": 1,
+ "work_key": "kempis-meditation-on-the-incarnation-sermons-life/kempis-meditation-on-the-incarnation-sermons-on-the-life-and",
+ "file": "kempis_meditation-on-the-incarnation-sermons-life-passion_scully1907.txt",
+ "title": "Kempis: A Meditation on the Incarnation, sermons on Christ's life and Passion (Scully, 1907)",
+ "row_ids": [
+  "kempis_meditation-on-the-incarnation-sermons-life-passion_scully1907--kempis-meditation-on-the-incarnation-sermons-on-the-life-and"
+ ],
+ "work_lines": [
+  992,
+  11706
+ ],
+ "in_brief": "Scully's 1907 English of a meditation on the Old and New Testament witness to the incarnation, sermons from Advent to the early church, and a short piece on good words, under Thomas a Kempis's name. Scully says much seems addressed to religious. It includes sharp language against Jews.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the works to Thomas a Kempis, canon regular of the Congregation of Windesheim.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "THOMAS A KEMPIS CANON REGULAR"
+    },
+    {
+     "line": 87,
+     "words": "CANON REGULAR OF THE CONGREGATION"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "This is Dom Vincent Scully's 1907 translation from the text of Michael Joseph Pohl's edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 91,
+     "words": "AUTHORISED TRANSLATION FROM THE TEXT OF THE"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Scully says Pohl's text carefully edits an autograph manuscript in the Royal Library at Brussels, which holds the meditation, the sermons and other pieces.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 498,
+     "words": "text is a careful edition of the autograph MS."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The last piece ends with a note dated 1456: ended and written by brother Thomas Kempis's hands (scan: \"bands\"). Pohl says this marks him as scribe, though he never doubts Thomas is author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11703,
+     "words": "In the year of the Lord 1456."
+    },
+    {
+     "line": 11705,
+     "words": "Ended and written by the bands of brother"
+    },
+    {
+     "file": "kempis_opera-omnia-v3-meditatio-incarnatione-sermones-lat_pohl1904.txt",
+     "line": 18067,
+     "words": "Quibus verbis ipsis Thomam scribam"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Scully says 1456 shows only when the manuscript was completed; Pohl judges from internal evidence that the other works here are of the same period.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 535,
+     "words": "This date, 1456, at which time Thomas a"
+    },
+    {
+     "line": 539,
+     "words": "from internal evidence Dr. Pohl is of opinion that"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "Scully infers the sermons were first preached to the faithful, while noting that much in them seems addressed directly to religious and too elevated for people generally.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 622,
+     "words": "would be that these present Sermons, treating of"
+    },
+    {
+     "line": 627,
+     "words": "in seems addressed directly to religious, and that"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The volume holds a meditation on Scripture's testimonies to the incarnation, two prayers, thirty-five sermons from Advent to the Jerusalem church, and a short piece on words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 997,
+     "words": "HERE BEGINNETH A MEDITATION ON THE IN"
+    },
+    {
+     "line": 296,
+     "words": "primitive Church in Jerusalem"
+    },
+    {
+     "line": 299,
+     "words": "OF HEARING AND SPEAKING GOOD WORDS"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "A Pentecost sermon calls Augustine \"our glorious Father\", who founded a community of clerics living in common and gave them his rule.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11061,
+     "words": "glorious Father Augustine, the noble doctor,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The work is translated from Pohl's Latin text. In the manuscript the closing piece is in Low German, and Pohl gives a Latin version of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 522,
+     "words": "a fragment in Low German,"
+    },
+    {
+     "line": 529,
+     "words": "fragment, of which Dr. Pohl gives a Latin version,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Scully's introduction traces the Windesheim canons, Kempis's own congregation, to Gerard Groote's New Devotion and the Brothers of the Common Life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 785,
+     "words": "six Devout Brethren founded the monastery of"
+    },
+    {
+     "line": 801,
+     "words": "cloistral home of our venerable author, is a striking"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Scully says he reproduces the author's underlining and follows his punctuation as closely as English allows, as Pohl gives them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 947,
+     "words": "view, I have underlined and double-underlined"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The meditation argues against Jews, speaking of their \"perfidy\" and urging Israel to be converted; a sermon on the cross speaks of \"the perfidious Jews\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1781,
+     "words": "back in thy perfidy: love of temporal goods,"
+    },
+    {
+     "line": 7860,
+     "words": "and derision from the perfidious Jews in the Pas"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "Scully answers his own difficulty by pointing to the Devout, lay people and clerics close to the Windesheim canons, as the likely hearers.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 639,
+     "words": "class of faithful who would form the majority of"
+    },
+    {
+     "line": 883,
+     "words": "When we consider that it was to such as these"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Scully reports close likenesses with Kempis's Prayers and Meditations on the Life of Christ. Pohl thinks that is the older work, reworked in these pieces.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 571,
+     "words": "contents of the present volume and Dr. Duthoit's"
+    },
+    {
+     "file": "kempis_opera-omnia-v3-meditatio-incarnatione-sermones-lat_pohl1904.txt",
+     "line": 17997,
+     "words": "existimem antiquius opus esse, quod in"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "An earlier editor, Sommalius, printed the meditation and sermons under one head, saying the sermons seem to be meditations and sermons could be made of the meditations.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 566,
+     "words": "mons are such that they seem to be meditations."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Scully's introduction (lines 305-985), the opening of the meditation, the first sermon's heading and the closing colophon"
+  },
+  {
+   "field": "place",
+   "looked_in": "the introduction, the title page and the colophon (lines 11700-11706)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Address to Jews to read their own books for Christ",
+   "ref": "Meditation, Old Testament testimonies, close",
+   "lines": [
+    1705,
+    1839
+   ],
+   "anchor": {
+    "line": 1705,
+    "words": "Having heard then such great attestations of"
+   },
+   "speaker": "The author, addressing Jews, and then his own soul",
+   "questions": [
+    "C11.S1",
+    "C5.S2d",
+    "C11.S6"
+   ],
+   "establishes": "Urges Jews to leave the \"naked letter\", believe the prophets speak of Christ and be converted, blaming their refusal on worldly goods and carnal reading.",
+   "limit": "A Christian writer's polemic, not a report of what any Jew held or said; its language of \"perfidy\" is hostile."
+  },
+  {
+   "id": "p2",
+   "label": "Prophecy read by letter and by spirit",
+   "ref": "Meditation, Old Testament testimonies, end",
+   "lines": [
+    1841,
+    1981
+   ],
+   "anchor": {
+    "line": 1895,
+    "words": "prophets are not to be taken according to the"
+   },
+   "speaker": "The author, reflecting and then addressing Christ",
+   "questions": [
+    "C5.S2a",
+    "C5.S2b",
+    "C5.S2c"
+   ],
+   "establishes": "All prophecy tends to Christ; some of it he fulfilled literally, some only in a mystical sense, plain sayings for the simple and darker ones for the acute.",
+   "limit": "One writer's rule for reading prophecy, set within an argument against Jewish readers."
+  },
+  {
+   "id": "p3",
+   "label": "Keeping the Lenten fast",
+   "ref": "Sermon XII",
+   "lines": [
+    5643,
+    5886
+   ],
+   "anchor": {
+    "line": 5684,
+    "words": "time of penance? Penance therefore thou must do"
+   },
+   "speaker": "The preacher, and a voice given to Christ",
+   "questions": [
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "Lent is a church-appointed time of penance, fasting, watching and more prayer, for all the faithful and most of all religious, after Christ's forty days.",
+   "limit": "Exhortation, not a fasting rule with quantities; Christ's words in the dialogue are the writer's own composition."
+  },
+  {
+   "id": "p4",
+   "label": "Following the poverty of Jesus",
+   "ref": "Sermon XVII",
+   "lines": [
+    6363,
+    6493
+   ],
+   "anchor": {
+    "line": 6442,
+    "words": "Do thou also therefore lay aside all useless"
+   },
+   "speaker": "The preacher, to one aiming at religious life",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Jesus owned nothing for himself; his follower should drop needless anxiety and excess, while necessities are allowed to weaker brethren.",
+   "limit": "Addressed to someone seeking a religious life; it is not a rule for all householders."
+  },
+  {
+   "id": "p5",
+   "label": "Mercy to the sinful woman, and writing books",
+   "ref": "Sermon XIX",
+   "lines": [
+    6656,
+    6814
+   ],
+   "anchor": {
+    "line": 6667,
+    "words": "A good writer, Who wrote out mercy for the"
+   },
+   "speaker": "The preacher, on John 8",
+   "questions": [
+    "C4.S4",
+    "C12.S3"
+   ],
+   "establishes": "Christ pardons the penitent and bids her sin no more; from his writing on the ground the preacher commends copying holy books as work pleasing God.",
+   "limit": "One sermon's moral reading of the story; the praise of copying fits a community that copied books."
+  },
+  {
+   "id": "p6",
+   "label": "The merit of the Passion and honour to the cross",
+   "ref": "Sermon XXIII",
+   "lines": [
+    7626,
+    7951
+   ],
+   "anchor": {
+    "line": 7643,
+    "words": "whereby Christ redeemed us and satisfied unto"
+   },
+   "speaker": "The preacher, then in prayer addressing the cross",
+   "questions": [
+    "C1.S3",
+    "C2.S8"
+   ],
+   "establishes": "Christ redeemed and made satisfaction to the Father for sins; images of the cross are held in honour and the cross is adored.",
+   "limit": "Devotional praise in high style, not a reasoned account of atonement or images; it includes hostile words about Jews."
+  },
+  {
+   "id": "p7",
+   "label": "The gifts of the Holy Spirit",
+   "ref": "Sermon XXXIII, Pentecost",
+   "lines": [
+    10975,
+    11174
+   ],
+   "anchor": {
+    "line": 11100,
+    "words": "Even yet the Holy Ghost works in His faithful"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Tongues and signs marked the first Pentecost; the Spirit still works charity and inner comfort, if not evident miracles, ruling through prelates and giving sacraments by priests.",
+   "limit": "A feast-day sermon's view of the Spirit's present work, from within a religious community."
+  },
+  {
+   "id": "p8",
+   "label": "The first church in Jerusalem and its troubles",
+   "ref": "Sermon XXXV",
+   "lines": [
+    11386,
+    11630
+   ],
+   "anchor": {
+    "line": 11398,
+    "words": "fectly, very great help is found in the renunciation"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C10.S3",
+    "C14.S2"
+   ],
+   "establishes": "Holding goods in common helped unity and is commended to religious and prelates; God often delays relief, hearing for salvation though not always as desired.",
+   "limit": "A moral reading of Acts for religious life, not historical evidence about the Jerusalem church."
+  }
+ ]
+}

@@ -10,7 +10,7 @@
   185,
   27262
  ],
- "in_brief": "The yearly money accounts of the wardens of All Saints', Bristol, up to 1530, with Clive Burgess's introduction. They show rents, repairs, lights, organs, prayers for benefactors and payments to clergy. Burgess modernises the English and warns that much parish life goes unrecorded here.",
+ "in_brief": "The yearly money accounts of the wardens of All Saints', Bristol, up to 1530, with Clive Burgess's introduction. They cover rents, repairs, lights, church equipment and anniversaries for benefactors. Burgess modernises the English and warns that much parish life goes unrecorded here.",
  "claims": [
   {
    "id": "c1",
@@ -68,7 +68,7 @@
    "field": "occasion",
    "statement": "Burgess holds that the records were kept so that at an official church visitation the parish could show that the laity's basic duties were being met.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 1327,
@@ -249,6 +249,48 @@
      "words": "great  majority  of  which  are  in  sound  condition"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "genre",
+   "statement": "Burgess says the wardens' spending went on rented property and the church building, on services owed to benefactors, and on cleaning, lights, vestments, books and other equipment.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1210,
+     "words": "Not  only  did  churchwardens  have  to  maintain"
+    },
+    {
+     "line": 1253,
+     "words": "wardens  had  to  orchestrate  the  reciprocal"
+    },
+    {
+     "line": 1302,
+     "words": "Third,  the  wardens  paid  for"
+    },
+    {
+     "line": 1426,
+     "words": "obliged  to  provide  lights"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "How fully such accounts reflect parish life is disputed. Burgess says Kümin and Hutton assume they record most of what went on; he argues that they do not.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1395,
+     "words": "Both  authors  proceed  on  the"
+    },
+    {
+     "line": 1378,
+     "words": "serious  shortcomings  in  the  accounts"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -258,7 +300,7 @@
    "label": "The General Mind and the wardens' duties",
    "ref": "Introduction",
    "lines": [
-    1255,
+    1252,
     1300
    ],
    "anchor": {
@@ -267,8 +309,7 @@
    },
    "speaker": "Clive Burgess, editor",
    "questions": [
-    "C3.S5",
-    "C10.S6"
+    "C3.S5"
    ],
    "establishes": "Benefactors and their gifts were declared to the parish before Ash Wednesday, followed by a communal anniversary with requiem; its cost grew despite a parish rule to limit it.",
    "limit": "A modern editor's summary and judgement, quoting the parish's own wording in places."
@@ -278,8 +319,8 @@
    "label": "Seats, burial places and the costs of 1449",
    "ref": "Accounts, 1449",
    "lines": [
-    2222,
-    2375
+    2224,
+    2398
    ],
    "anchor": {
     "line": 2357,
@@ -299,7 +340,7 @@
    "ref": "Accounts, 1472-73",
    "lines": [
     4640,
-    4672
+    4676
    ],
    "anchor": {
     "line": 4661,
@@ -319,7 +360,7 @@
    "ref": "Accounts, 1521",
    "lines": [
     19283,
-    19420
+    19455
    ],
    "anchor": {
     "line": 19350,
@@ -338,7 +379,7 @@
    "label": "Closing the account before vicar and parish",
    "ref": "Accounts, 1530, end",
    "lines": [
-    27200,
+    27210,
     27262
    ],
    "anchor": {
@@ -358,7 +399,7 @@
    "ref": "Introduction, Editorial technique",
    "lines": [
     1982,
-    2070
+    2076
    ],
    "anchor": {
     "line": 1999,

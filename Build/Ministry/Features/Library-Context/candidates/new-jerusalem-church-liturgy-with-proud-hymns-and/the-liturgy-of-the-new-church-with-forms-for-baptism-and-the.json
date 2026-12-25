@@ -79,6 +79,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 287,
+     "words": "The  fourth  Edition"
+    },
+    {
      "line": 662,
      "words": "+§+  The  third  Edition  of  the"
     },
@@ -136,6 +140,10 @@
     {
      "line": 423,
      "words": "them,  and  yet  retain  the  Doftrine  of  a  Trinity"
+    },
+    {
+     "line": 381,
+     "words": "that  there  are  Three  Gods"
     }
    ]
   },
@@ -236,6 +244,23 @@
      "words": "ed proper,  by  a  General  Conference  of  the  New"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The preface says the only conditions for baptism are the church's two essentials, which replace the creed in the baptism forms: one God in one person, Jesus Christ, and a life by the Ten Commandments.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 628,
+     "words": "the  only  Conditions  of  Ad"
+    },
+    {
+     "line": 354,
+     "words": "That  God  is  One  both"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -261,7 +286,7 @@
    "questions": [
     "C2.S3"
    ],
-   "establishes": "States the two essentials, one God in one person, who is Jesus Christ, and life by the Ten Commandments, and rejects three persons and justification by faith alone.",
+   "establishes": "Two essentials: one God in one person, Jesus Christ, and life by the Ten Commandments. It rejects three persons, justification by faith alone, and the Son's blood appeasing the Father's wrath.",
    "limit": "The New Church's own polemic. Its account of what other Christians believe is an opponent's view, not their own."
   },
   {
@@ -281,15 +306,15 @@
     "C5.S1a",
     "C7.S1"
    ],
-   "establishes": "Lists as the Word only books with an internal sense, names which these are, and explains baptism by sprinkling and why godparents are thought unnecessary.",
-   "limit": "This church's own ruling on canon and practice, explained by Swedenborg's teaching; it does not speak for other churches."
+   "establishes": "Names as the Word only the books held to have an internal sense throughout, and calls the others useful. Baptism is by sprinkling or pouring, though immersion is not condemned; godparents are thought unnecessary.",
+   "limit": "This church's own ruling on canon and practice; it does not speak for other churches."
   },
   {
    "id": "p3",
    "label": "A defence of set forms of prayer",
    "ref": "Preface, closing",
    "lines": [
-    665,
+    662,
     746
    ],
    "anchor": {
@@ -309,7 +334,7 @@
    "ref": "Liturgy, morning service",
    "lines": [
     3390,
-    4005
+    3999
    ],
    "anchor": {
     "line": 3505,
@@ -328,7 +353,7 @@
    "ref": "Form of baptism to infants",
    "lines": [
     4481,
-    4800
+    4784
    ],
    "anchor": {
     "line": 4604,
@@ -336,9 +361,11 @@
    },
    "speaker": "The form read by the minister",
    "questions": [
-    "C7.S1"
+    "C7.S1",
+    "C4.S5",
+    "C13.S4"
    ],
-   "establishes": "Infants may be baptised; baptism marks entry to the church and regeneration but by itself gives neither faith nor salvation. Parents or friends affirm two beliefs and are urged to have the child taught.",
+   "establishes": "Infants may be baptised; guardian angels then watch over them. Baptism signifies entry and regeneration but itself gives neither faith nor salvation. Parents or friends affirm two beliefs.",
    "limit": "A prescribed form of this church. Its teaching about guardian angels and spiritual association is its own doctrine."
   },
   {
@@ -347,7 +374,7 @@
    "ref": "Form of the holy supper",
    "lines": [
     5071,
-    5427
+    5413
    ],
    "anchor": {
     "line": 5078,
@@ -372,14 +399,15 @@
     "line": 5447,
     "words": "Repeat  the  Articles  of  thy  Belief"
    },
-   "speaker": "Question and answer for members",
+   "speaker": "The catechism's questions and the learner's set answers",
    "questions": [
     "C2.S3",
     "C3.S5",
+    "C3.S2",
     "C3.S8",
     "C5.S1a"
    ],
-   "establishes": "A short statement of belief: one God as Jesus Christ; rising at once after death in a spiritual body; the Second Advent as not in person; the books of the Word.",
+   "establishes": "A short statement of belief: one God as Jesus Christ; rising at once after death in a spiritual body; endless happiness or misery; the Second Advent as not in person; the books of the Word.",
    "limit": "Answers set for learners to repeat. They state what was taught, not what each person believed."
   }
  ]

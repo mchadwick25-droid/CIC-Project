@@ -45,7 +45,7 @@
   {
    "id": "c3",
    "field": "occasion",
-   "statement": "The foreword says he had promised to send more priests, and to write a booklet setting out the faith and the advice he had given them.",
+   "statement": "The foreword says he had promised to work for more priests to go to Canada, and to write a booklet setting out the faith and the advice he had given them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -231,6 +231,23 @@
      "line": 780
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "The booklet also presses a hope: that Rome will give Canada's Ruthenians a bishop of their own. He urges prayer for it after every Sunday and feast service.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1630,
+     "words": "щоби Сьвятійший Отець вам"
+    },
+    {
+     "line": 1640,
+     "words": "в деяких церквах, що по кождій відправі"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -293,8 +310,7 @@
    },
    "speaker": "Sheptytsky",
    "questions": [
-    "C14.S7",
-    "C14.S5"
+    "C14.S7"
    ],
    "establishes": "He asks for prayer and love without insults, forbids shared worship, and calls those who left to repent like the prodigal son, warning of judgment.",
    "limit": "His own counsel to the faithful and his own appeal, with sharp warnings. Those who left do not speak here."
@@ -354,10 +370,11 @@
    "questions": [
     "C7.S2",
     "C3.S5",
-    "C6.S2"
+    "C6.S2",
+    "C11.S5"
    ],
-   "establishes": "Sets out Trinity, church and papal infallibility, seven sacraments, the bread and wine changed into Christ's body and blood, purgatory and prayer for the dead.",
-   "limit": "A summary for lay readers in Catholic form; it states doctrine and does not argue it or describe practice."
+   "establishes": "Sets out Trinity, church and papal infallibility, seven sacraments, the bread and wine changed into Christ's body and blood, purgatory and prayer for the dead. Says no one can be saved outside the Catholic faith.",
+   "limit": "A summary for lay readers in Catholic form. It states doctrine rather than arguing it."
   },
   {
    "id": "p7",

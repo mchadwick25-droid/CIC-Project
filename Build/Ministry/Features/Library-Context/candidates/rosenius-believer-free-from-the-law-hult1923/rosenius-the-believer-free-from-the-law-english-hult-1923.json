@@ -119,6 +119,23 @@
    ]
   },
   {
+   "id": "c16",
+   "field": "audience",
+   "statement": "Hult says Rosenius spoke and wrote for the common Christian, and that Lutheran lay people were his keenest readers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 537,
+     "words": "ship.  Rosenius  spoke  and  wrote  for  the  common"
+    },
+    {
+     "line": 525,
+     "words": "actly  the  Lutheran  laity"
+    }
+   ]
+  },
+  {
    "id": "c7",
    "field": "genre",
    "statement": "Nine chapters of devotional teaching argued from Scripture. Hult calls it a masterpiece of intensive Bible study and ranks it among devotional classics.",
@@ -327,7 +344,7 @@
     "C4.S1"
    ],
    "establishes": "Freedom belongs to those whose self-reliance the Law has broken; he names signs of pious people still under the Law, including fear that free grace invites sin.",
-   "limit": "His test of true Christianity, aimed at respectable piety; it is not how those so described saw themselves."
+   "limit": "His own test of true Christianity, aimed at respectable piety; he describes other people's inner state from outside."
   },
   {
    "id": "p3",
@@ -405,7 +422,7 @@
     "C14.S8"
    ],
    "establishes": "In conscience before God the believer refuses the Law's condemnation and pleads Christ; in daily conduct he accepts its correction; those who fall are to flee to their Advocate.",
-   "limit": "Devotional counsel on religious despair over sin, not on illness; the closing hymn's signature line is damaged in the scan."
+   "limit": "Devotional counsel on despair over sin and pardon; the replies are words he offers believers to use, not a report of anyone's experience."
   }
  ]
 }

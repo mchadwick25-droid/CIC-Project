@@ -1,0 +1,438 @@
+{
+ "schema_version": 1,
+ "work_key": "kempis-opera-omnia-sermones-de-compunctione-lat-po/opera-omnia-de-vera-compunctione-sermones",
+ "file": "kempis_opera-omnia-sermones-de-compunctione-lat_pohl1902.txt",
+ "title": "Thomas a Kempis: the Imitation of Christ and nine short tracts (Pohl, volume 2, Latin)",
+ "row_ids": [
+  "kempis_opera-omnia-sermones-de-compunctione-lat_pohl1902--opera-omnia-de-vera-compunctione-sermones"
+ ],
+ "work_lines": [
+  85,
+  24980
+ ],
+ "in_brief": "Despite its catalogue title, this is volume two of Pohl's Latin edition: the Imitation of Christ and nine short tracts, edited from a manuscript in Thomas's hand whose closing note gives 1441. Much of the advice is for people in religious life. The scan is uncorrected.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "caution",
+   "statement": "The file and catalogue title name On True Compunction and Sermons, but the printed volume is volume two. Pohl's plan puts those two works in volume one.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 102,
+     "words": "VOLVMEN ALTERVM"
+    },
+    {
+     "line": 278,
+     "words": "Vol. I : Liber de tribus tabemaculis."
+    },
+    {
+     "line": 279,
+     "words": "De vera compunctione. — Sermones IX"
+    },
+    {
+     "line": 283,
+     "words": "Vol. II, quod ex autographo Bruxellensi"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The volume holds the four books of the Imitation of Christ and nine shorter devotional tracts, followed by Pohl's Latin study, textual notes and indexes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 283,
+     "words": "Vol. II, quod ex autographo Bruxellensi"
+    },
+    {
+     "line": 285,
+     "words": "Christi quae dicitur libri IIII."
+    },
+    {
+     "line": 558,
+     "words": "Epilegomena 433"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The manuscript's closing note, in red, says brother Thomas of Kempen finished it in 1441 at Mount St Agnes near Zwolle. Pohl says the words belong only to the last tract, not to all.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17941,
+     "words": "Cum in extremo codice A"
+    },
+    {
+     "line": 17947,
+     "words": "Finit9 2 gplet9 ano. dnU m. CCCC."
+    },
+    {
+     "line": 17950,
+     "words": "In mote s agnef prope * zwoW"
+    },
+    {
+     "line": 17956,
+     "words": "tus illa verba pertinent, sed tantum ad"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Pohl holds that Thomas wrote these works and did not merely copy them, arguing from the manuscript's many corrections. He says some in his own day still called Thomas only the scribe.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18420,
+     "words": "esse constat, qui A non auctoris, sed"
+    },
+    {
+     "line": 18428,
+     "words": "nisi studio auctoris, quale scribentes et"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "Pohl accepts Spitzen's dating of the first four tracts to about 1416-1420, which Hölscher had scorned. Thomas's spelling, he argues, puts at least three Imitation books before his 1427-1439 Bible volumes.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 17967,
+     "words": "circiter et 1420 scriptos esse"
+    },
+    {
+     "line": 17979,
+     "words": "Holscher ^ argumenta Spitzeniana praeter"
+    },
+    {
+     "line": 18098,
+     "words": "tationis certe libros I, II, IIII"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "place",
+   "statement": "The 1441 copy was completed at Mount St Agnes near Zwolle. An old note in it records its rescue from that house's ruins and arrival at Antwerp in 1577.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17950,
+     "words": "In mote s agnef prope * zwoW"
+    },
+    {
+     "line": 16874,
+     "words": "uerpiam allatum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Much of the advice is addressed to people in religious life, with tracts on cloister discipline and rules for a religious on prayer, reading, work and choir.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10468,
+     "words": "INCIPIT LIBELLVS DE DISCIPLINA"
+    },
+    {
+     "line": 15935,
+     "words": "Tria sunt omni religioso necessaria"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The spiritual exercise speaks from a house under Saint Augustine's rule, with a superior standing for Christ among brothers at table.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13369,
+     "words": "Sit praelatus tuus in"
+    },
+    {
+     "line": 13377,
+     "words": "ordium: ut docet regula beatissimi"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Thomas's community chronicle says he wrote little books to build up the young, plain in style and strong in effect. The passage does not name them.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3428,
+     "words": "composed divers little books for the edification of the young",
+     "file": "kempis_chronicle-of-mount-st-agnes_arthur1906.txt"
+    },
+    {
+     "line": 3429,
+     "words": "books were plain and simple in style",
+     "file": "kempis_chronicle-of-mount-st-agnes_arthur1906.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The works are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 985,
+     "words": "Eritas est in scripturis sanctis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Michael Joseph Pohl edited the volume from the Brussels autograph; Herder published it at Freiburg in 1904.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 146,
+     "words": "EX AVTOORAPHO EDIDIT"
+    },
+    {
+     "line": 148,
+     "words": "MICHAEL lOSEPHVS POHL"
+    },
+    {
+     "line": 122,
+     "words": "MDCCCCIIII VINDOBONAE"
+    },
+    {
+     "line": 116,
+     "words": "FRIBVRGI BRISIGAVORVM"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Pohl keeps the manuscript's order, so his third tract is the communion book usually numbered four, and his fourth is the usual Book Three.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 459,
+     "words": "nem (= De Imitatione Christi liber IIII)"
+    },
+    {
+     "line": 5989,
+     "words": "LIBER INTERNAE"
+    },
+    {
+     "line": 5996,
+     "words": "LIBER TERTIVS"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text, with garbled page heads and margin line numbers run into the Latin. Check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16,
+     "words": "Body text unaltered including its own OCR"
+    },
+    {
+     "line": 696,
+     "words": "DE IMITATIONE CHRISTI"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Pohl says the authorship of the Imitation had been disputed for almost three centuries. Titles he lists show claims for John Gersen, a Benedictine abbot, and John Gerson, abbot of the Celestines at Lyons.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18190,
+     "words": "Etsi famosissimam illam de auctore"
+    },
+    {
+     "line": 16418,
+     "words": "Imitatione Christi inter Thomae Kempensis Canonici Regularis"
+    },
+    {
+     "line": 16474,
+     "words": "Gerson Abbas Coelestinorum Lugduni"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Pohl leaves open whether this is the only autograph of the thirteen tracts. The early editor Sommalius reported finding manuscripts in Thomas's own hand at St Martin's, Louvain.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 18623,
+     "words": "esse video: uni, num A unicum"
+    },
+    {
+     "line": 18630,
+     "words": "rem quidem quaestionem mihi non liquere"
+    },
+    {
+     "line": 18638,
+     "words": "D. Martini Louanij perlustro"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Pohl's preface, lines 236-439; the opening of the Imitation, lines 640-745; the colophon discussion, lines 17941-18080"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How to read Scripture",
+   "ref": "Imitation, Book I, ch. 5",
+   "lines": [
+    980,
+    1015
+   ],
+   "anchor": {
+    "line": 985,
+    "words": "Eritas est in scripturis sanctis"
+   },
+   "speaker": "The writer, to the reader",
+   "questions": [
+    "C5.S2a"
+   ],
+   "establishes": "Look in Scripture for truth and profit, not eloquence or subtlety; read it in the spirit in which it was made, humbly and simply, listening to the sayings of the holy.",
+   "limit": "A short piece of devotional counsel. It warns against curiosity and the wish to seem learned; it gives no method for interpreting particular texts."
+  },
+  {
+   "id": "p2",
+   "label": "Judgment, punishment and purging now",
+   "ref": "Imitation, Book I, ch. 24",
+   "lines": [
+    2402,
+    2538
+   ],
+   "anchor": {
+    "line": 2439,
+    "words": "Melius est modo purgare peccata"
+   },
+   "speaker": "The writer, warning a sinner",
+   "questions": [
+    "C3.S1",
+    "C3.S5"
+   ],
+   "establishes": "A strict judge will judge justly; it is better to purge sins now than later. Each vice will have its own torment, and fear of hell should restrain where love does not yet.",
+   "limit": "Exhortation meant to move the reader to repent, in vivid terms. It also says perfect love fears neither death, judgment nor hell."
+  },
+  {
+   "id": "p3",
+   "label": "Faith, not probing, at the sacrament",
+   "ref": "Imitation, Book IV, ch. 18 (Pohl's third tract)",
+   "lines": [
+    5901,
+    5983
+   ],
+   "anchor": {
+    "line": 5933,
+    "words": "tari voluerunt. Fides a te exigitur"
+   },
+   "speaker": "Christ, as the writer presents him; the chapter is headed voice of the Beloved",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The communicant should not pry into this sacrament: faith and a sincere life are asked, not depth of intellect. Reason is weak and must follow faith, not go before it.",
+   "limit": "One devotional writer's counsel about receiving the sacrament. It urges trust over inquiry and does not set out a theory of how Christ is present."
+  },
+  {
+   "id": "p4",
+   "label": "God's hidden judgments and who is greater",
+   "ref": "Imitation, Book III, ch. 58 (Pohl's fourth tract)",
+   "lines": [
+    10146,
+    10328
+   ],
+   "anchor": {
+    "line": 10217,
+    "words": "praedestinavi sine ullis praecedentibus"
+   },
+   "speaker": "Christ speaking to a disciple, as the writer presents it",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "Do not dispute why one is left and another given great grace. Christ says he chose and called the saints beforehand, without prior merits of their own.",
+   "limit": "A devotional dialogue that forbids prying rather than working out a doctrine of predestination. The same passage ties entry to the kingdom to humility."
+  },
+  {
+   "id": "p5",
+   "label": "Meals, the dead, and idle talk",
+   "ref": "Spiritual exercise, chs. 6-7",
+   "lines": [
+    13342,
+    13454
+   ],
+   "anchor": {
+    "line": 13347,
+    "words": "Nte refectionis horam"
+   },
+   "speaker": "The writer, to a religious",
+   "questions": [
+    "C3.S5",
+    "C12.S1"
+   ],
+   "establishes": "Before meals pray for dead benefactors and friends; at table remember the Last Supper and attend to the reading; eat in the common refectory and avoid idleness.",
+   "limit": "Rules urged on a member of a religious house. They show the ideal set out, not how far it was kept."
+  },
+  {
+   "id": "p6",
+   "label": "Prayer, reading and manual work",
+   "ref": "Brief admonition on spiritual exercise",
+   "lines": [
+    15923,
+    16049
+   ],
+   "anchor": {
+    "line": 15935,
+    "words": "Tria sunt omni religioso necessaria"
+   },
+   "speaker": "The writer, to religious",
+   "questions": [
+    "C7.S3",
+    "C12.S1"
+   ],
+   "establishes": "Every religious needs prayer, reading and work each day. Prayer is as necessary as grace; reading should be like prayer; choir brings all three together.",
+   "limit": "Advice for those in religious life, not for lay households. 'Work' here is useful outward labour fitted between prayer and reading."
+  }
+ ]
+}

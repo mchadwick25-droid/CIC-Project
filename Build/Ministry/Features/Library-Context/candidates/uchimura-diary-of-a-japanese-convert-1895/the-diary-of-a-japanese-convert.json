@@ -47,6 +47,10 @@
     {
      "line": 251,
      "words": "will  onlj  describe"
+    },
+    {
+     "line": 844,
+     "words": "A  few  extracts  from  my  Diary  may  now  be"
     }
    ]
   },
@@ -247,14 +251,47 @@
      "words": "NEW   YOHK  CHICAGO  TOROWTO"
     }
    ]
-  }
- ],
- "gaps": [
+  },
   {
+   "id": "c15",
+   "field": "genre",
+   "statement": "The story runs from a boyhood of praying to many gods, through conversion at a government college, to more than three years in America and the return home.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 574,
+     "words": "The  number  of  dieties  to  be  worsliipped  increased"
+    },
+    {
+     "line": 4015,
+     "words": "At  the  day-break  of  Nov.  24,  1884,"
+    },
+    {
+     "line": 8378,
+     "words": "Midnight.  Reached  home"
+    }
+   ]
+  },
+  {
+   "id": "c16",
    "field": "place",
-   "looked_in": "title page, preface and ending, lines 38-210 and 8320-8478, for where the book was written; the preface gives only 'An Isle in the Pacific'"
+   "statement": "The publisher's note says he wrote it from his Japanese home. He signs the preface only from \"An Isle in the Pacific\".",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 142,
+     "words": "himself,  from  his  Japanese  home,"
+    },
+    {
+     "line": 209,
+     "words": "An  Isle  in  the  Pacific."
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -293,8 +330,8 @@
     "C6.S1",
     "C7.S4"
    ],
-   "establishes": "The seven students stood on one footing and took turns as pastor, with prayer, Bible reading, talks and refreshments.",
-   "limit": "One small student group in its first months; the claim that this was apostolic is their own."
+   "establishes": "The Christian second-year students stood on one footing and took turns as pastor, with prayer, Bible reading, talks and refreshments.",
+   "limit": "One small student group; the claim that this was biblical and apostolic is their own."
   },
   {
    "id": "p3",
@@ -333,7 +370,7 @@
     "C10.S6"
    ],
    "establishes": "The believers paid back a Methodist mission loan to stand on their own, and he defends this as self-reliance, not rebellion.",
-   "limit": "A leading participant's defence of his church's step; the missionaries' side appears only through their letters as he reports them."
+   "limit": "A leading participant's defence of his church's step. The missionaries' side comes to us through his report of their letters."
   },
   {
    "id": "p5",

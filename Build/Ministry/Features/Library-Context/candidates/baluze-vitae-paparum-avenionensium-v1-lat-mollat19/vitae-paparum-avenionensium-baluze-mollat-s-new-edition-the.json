@@ -1,0 +1,345 @@
+{
+ "schema_version": 1,
+ "work_key": "baluze-vitae-paparum-avenionensium-v1-lat-mollat19/vitae-paparum-avenionensium-baluze-mollat-s-new-edition-the",
+ "file": "baluze_vitae-paparum-avenionensium-v1-lat_mollat1921.txt",
+ "title": "Old documents for the Lives of the Avignon popes (Baluze, edited by Mollat; the documents volume)",
+ "row_ids": [
+  "baluze_vitae-paparum-avenionensium-v1-lat_mollat1921--vitae-paparum-avenionensium-baluze-mollat-s-new-edition-the"
+ ],
+ "work_lines": [
+  208,
+  27977
+ ],
+ "in_brief": "Despite its title in the catalogue, this file holds not the Lives of the Avignon popes but a large Latin collection of documents cited in Baluze's notes to them. It includes letters, rulings, sentences and reports from the thirteenth and fourteenth centuries, re-edited by Mollat.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "caution",
+   "statement": "Despite its file name and catalogue title, this volume does not hold the Lives of the popes. It is the collection of old documents mentioned in Baluze's notes to those Lives.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 208,
+     "words": "COLLECTIO ACTORUM VETERUM"
+    },
+    {
+     "line": 210,
+     "words": "QUORUM FACTA EST MENTIO"
+    },
+    {
+     "line": 215,
+     "words": "AD VITAS PAPARUM AVENIONENSIUM"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "It is a numbered run of separate documents, among them papal letters and bulls, royal letters, a university ruling, court sentences, wills and an eyewitness report.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2251,
+     "words": "EPISTOLAE LXXI"
+    },
+    {
+     "line": 475,
+     "words": "HAGISTnORUM TREOLOGICAB"
+    },
+    {
+     "line": 14228,
+     "words": "lata^ contra fratrem BERNARnuM Delitiosi"
+    },
+    {
+     "line": 18783,
+     "words": "Testamentvm^ Reginae"
+    },
+    {
+     "line": 24396,
+     "words": "RELATIO DE mNERE ITAllCO"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The first document is a 1256 letter of Alexander IV. Later ones reach well into the fourteenth century, including a bull of Benedict XII dated April 1340.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "Lc LatraD, 3 mars 1256"
+    },
+    {
+     "line": 24037,
+     "words": "Avignon,17 avril 1340"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The documents are by many hands, such as popes, the French king Philip IV, Louis IV as king of the Romans, Paris theologians and a bishop of Butrinto.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2249,
+     "words": "PHILIPPI IV, REGIS FRANCORUM ET ALIORUM"
+    },
+    {
+     "line": 19390,
+     "words": "Nos Ludwicus Dei gratia Romanorum rex"
+    },
+    {
+     "line": 24395,
+     "words": "NICOLAI EPISCOPI BOTRONTINENSIS"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Mollat's preface says Baluze's notes to the Lives rest partly on documents he printed in a second volume, so Mollat chose to reprint those notes last, after the documents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 165,
+     "words": "Ces notes 6tant, en partie, basees sur les"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This is Mollat's revised edition of Baluze, printed in Paris in 1921. Its preface warns that Baluze often restored texts without telling the reader.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 181,
+     "words": "a cependant eu le tort de restituer souveat des"
+    },
+    {
+     "line": 132,
+     "words": "PARIS LIBRAIRIE LETOUZEY ET ANE"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Mollat warns that Baluze misdated letters between Clement V and Philip IV, and that dates here differ notably from the first edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "de n'avoir pas su dater la correspondance"
+    },
+    {
+     "line": 196,
+     "words": "uotables qui existent entte cette secocde edition"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Footnotes give the archive register or manuscript behind a document, and say when the original could not be found again.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 502,
+     "words": "D'apr^ le nu. I&tin"
+    },
+    {
+     "line": 597,
+     "words": "piice noa r«trouv£e; non enregistrie"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The documents printed are in Latin, with Mollat's preface and notes in French. The held text is an uncorrected machine scan with many letter errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "Language: lat (mixed"
+    },
+    {
+     "line": 9,
+     "words": "readable, with scattered letter errors"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Many pieces are acts by one side in a quarrel, such as Louis IV's appeal against a pope or a sentence against a friar. Each shows its issuer's case.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19391,
+     "words": "contra Johannem qui se dicit papam"
+    },
+    {
+     "line": 14228,
+     "words": "contra fratrem BERNARnuM Delitiosi"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Mollat could not find every document again; some originals burned in Paris in 1737 and others are lost. For those, he says, Baluze's printed text matters greatly, and it is generally excellent.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 174,
+     "words": "d'ailleurs, ont p6ri dans l'incendie"
+    },
+    {
+     "line": 177,
+     "words": "le recueil de Baluze"
+    },
+    {
+     "line": 177,
+     "words": "acquiert une grande importance"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Mollat's preface and the collection's heading, lines 158-215; each document has its own addressee"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Must absolved sins be confessed again?",
+   "ref": "Paris theologians' ruling, November 1282",
+   "lines": [
+    475,
+    528
+   ],
+   "anchor": {
+    "line": 517,
+    "words": "quantum adprimum quod vere"
+   },
+   "speaker": "The bishop of Paris with named theology masters",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "They ruled that a truly penitent person, rightly absolved, who remembers the penance need not confess the same sins again, and that no confessor may forbid confessing them to another.",
+   "limit": "A Paris academic and episcopal ruling on a disputed case in 1282; it does not show ordinary practice. It answers two set questions only."
+  },
+  {
+   "id": "p2",
+   "label": "A pope on the Beguines",
+   "ref": "John XXII to the bishop of Strasbourg",
+   "lines": [
+    17769,
+    17933
+   ],
+   "anchor": {
+    "line": 17770,
+    "words": "ADVERSUS BeGUINAS"
+   },
+   "speaker": "Pope John XXII, answering the bishop's report",
+   "questions": [
+    "C8.S1",
+    "C6.S5"
+   ],
+   "establishes": "He orders punishment for those who wander, dispute about the faith and claim the 'free spirit', but forbids troubling women of good life, enclosed women included, until Rome decides otherwise.",
+   "limit": "A pope's view built on a bishop's letter. The women themselves do not speak. The date in the heading is marked with a question mark."
+  },
+  {
+   "id": "p3",
+   "label": "The sentence on friar Bernard Delicieux",
+   "ref": "Carcassonne, 8 December 1319",
+   "lines": [
+    14228,
+    14787
+   ],
+   "anchor": {
+    "line": 14625,
+    "words": "perpetue depositionis et degradationis"
+   },
+   "speaker": "The bishops of Pamiers and Saint-Papoul as judges delegated by the pope",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "The judges found him guilty of stirring towns against the inquisitors, a treasonable plot, favouring heretics and owning a book of necromancy. They cleared him of plotting a pope's death, then degraded and imprisoned him.",
+   "limit": "The judges' account of a man they condemned; his replies appear only through them. That day they let an inquisitor ease his chains and diet; royal officers appealed, calling the sentence inadequate."
+  },
+  {
+   "id": "p4",
+   "label": "Louis IV's appeal against John XXII (the friars' form)",
+   "ref": "Sachsenhausen appeal, 22 May 1324, opening",
+   "lines": [
+    19378,
+    19522
+   ],
+   "anchor": {
+    "line": 19391,
+    "words": "contra Johannem qui se dicit papam"
+   },
+   "speaker": "Issued in the name of Louis IV, king of the Romans",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Louis accuses John XXII of stirring discord and misusing the power of the keys, so challenging whether he rightly holds Peter's office.",
+   "limit": "A political enemy's indictment. Mollat says it survives in two forms, the Franciscan friars' and the imperial chancery's; this is the friars', printed before the chancery's."
+  },
+  {
+   "id": "p5",
+   "label": "Did Christ and the apostles own anything?",
+   "ref": "The appeal of 1324, section 28, part I",
+   "lines": [
+    19957,
+    20246
+   ],
+   "anchor": {
+    "line": 19977,
+    "words": "Christum el apostolos vixisse in"
+   },
+   "speaker": "Issued in the name of Louis IV; the friars' form of the appeal, defending the Franciscan position",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "It argues that Christ and the apostles owned nothing, privately or in common, and had only the use of things, and calls the pope's contrary teaching heresy.",
+   "limit": "One side of a fierce dispute. John XXII's teaching appears only as his opponents report and attack it."
+  },
+  {
+   "id": "p6",
+   "label": "A bishop's report on Henry VII in Italy",
+   "ref": "Nicholas of Butrinto, opening",
+   "lines": [
+    24396,
+    24628
+   ],
+   "anchor": {
+    "line": 24407,
+    "words": "Sanctissime Pater! Infra scripta aunt que acta sunt"
+   },
+   "speaker": "Nicholas, bishop of Butrinto, writing to Clement V",
+   "questions": [],
+   "establishes": "Nicholas sets down what he recalls of the emperor's Italian journey after crossing the mountains, including events at Turin and the parties there.",
+   "limit": "One participant's recollection. Mollat's note calls it impartial though favourable to the emperor, and dates it 1313-1314; the excerpt is only the opening."
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "schema_version": 1,
+ "work_key": "birgitta-revelations-enm-cumming1929/the-revelations-of-saint-birgitta-middle-english-version-cum",
+ "file": "birgitta_revelations-enm_cumming1929.txt",
+ "title": "The Revelations of Saint Birgitta in Middle English (Cumming's edition of the Garrett manuscript)",
+ "row_ids": [
+  "birgitta_revelations-enm_cumming1929--the-revelations-of-saint-birgitta-middle-english-version"
+ ],
+ "work_lines": [
+  1845,
+  9338
+ ],
+ "in_brief": "A fifteenth-century English selection from the Latin revelations of Birgitta of Sweden, edited in 1929. Christ, Mary and others speak of sin, judgment, Church leaders, death and prayer for the dead. It is a translation, not her own words.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Editor Cumming says Birgitta wrote or dictated each revelation just after the vision, in Swedish; a confessor put it into Latin, and the Latin was read back to her.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1101,
+     "words": "immediately after beholding a vision, wrote down the"
+    },
+    {
+     "line": 1103,
+     "words": "write it herself. She wrote in Swedish, and one of her"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "This is a Middle English version of the Latin. Cumming says it follows the Latin closely, that neither scribe adds anything, and that some phrases are dropped, probably by accident.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 832,
+     "words": "The translation follows the Latin closely"
+    },
+    {
+     "line": 837,
+     "words": "the pictorial qualities of the revelations. Neither scribe"
+    },
+    {
+     "line": 839,
+     "words": "which are made occasionally by the first scribe are probably"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a book of visions and spoken messages. Christ, Mary, saints, angels and fiends speak to or before Birgitta, on sin, judgment, Church leaders, dying and help for the dead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1848,
+     "words": "Owr' lorde Ihesu Cryst tellyth seynte Birgitte"
+    },
+    {
+     "line": 2561,
+     "words": "Oure blessede lady spekyth to seynte Birgitt"
+    },
+    {
+     "line": 2126,
+     "words": "Bot now I compleyne on pe, thow hedde of my chyrch"
+    },
+    {
+     "line": 2473,
+     "words": "Owr lorde Ihesu Cryste techyth seynte Birgitt the"
+    },
+    {
+     "line": 4433,
+     "words": "How saynte Birgitte see in gostely vision the dome of"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "W. P. Cumming edited it from the Garrett manuscript in Princeton for the Early English Text Society, Original Series 178, dated 1929 (for 1928).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "EDITED FROM THE GARRETT MS."
+    },
+    {
+     "line": 40,
+     "words": "Original Series, No. 178"
+    },
+    {
+     "line": 41,
+     "words": "1929 (for 1928)"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The Garrett manuscript is a selection of revelations on general subjects, in its own order. Many written for particular people are left out as unsuited to English readers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 767,
+     "words": "and uninteresting. The Garrett MS. is a selection of the best"
+    },
+    {
+     "line": 775,
+     "words": "The sequence of chapters in the Garrett MS. is independent"
+    },
+    {
+     "line": 828,
+     "words": "many of her revelations for particular persons"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Cumming dates the manuscript on internal evidence: the first scribe shortly before 1450, the second probably towards the end of the third quarter of the century.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 514,
+     "words": "first scribe wrote shortly before 1450"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The text is in the London English of the fifteenth century, with some northern forms in the first scribe's work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 353,
+     "words": "Language. Both scribes write in the London dialect of"
+    },
+    {
+     "line": 408,
+     "words": "scribe has a number of Northern or North-Eastern forms"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Cumming puts her birth in 1302 or a year the scan prints as 1308, and her death in Rome in July 1373. An old epilogue he quotes dates the death to 1372.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 857,
+     "words": "In the year 1302 or 1308"
+    },
+    {
+     "line": 1184,
+     "words": "Birgitta died in Rome, 28 July 1373"
+    },
+    {
+     "line": 541,
+     "words": "LXXII the 10"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Cumming says the revelations usually arose from a particular situation, such as a question about a dead relative or a ruler's or prelate's sin, and were sent to the person concerned.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1111,
+     "words": "revelations were usually the result of some particular situation"
+    },
+    {
+     "line": 1133,
+     "words": "or occasion. A friend would inquire about the condition of"
+    },
+    {
+     "line": 1139,
+     "words": "copy of it was made and immediately sent"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Cumming says the English version may have been made for nuns of the Birgittine house at Syon, who could not read Latin. He offers this as possibility, not proof.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 309,
+     "words": "catalogue. However, the catalogue is for the men"
+    },
+    {
+     "line": 311,
+     "words": "and this manuscript may have been a copy of a translation for"
+    },
+    {
+     "line": 328,
+     "words": "had other books translated for them because of their inability"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Cumming describes her as denouncing kings, prelates and Church corruption, and pressing for the papacy to return from Avignon to Rome.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 978,
+     "words": "of her stay in Rome she waged ceaseless war against"
+    },
+    {
+     "line": 984,
+     "words": "She was especially anxious that the papal seat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with letter errors. Side notes give the Latin book and chapter; check wording and references against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1889,
+     "words": "The corresponding chapters in the complete Latin text"
+    },
+    {
+     "line": 1855,
+     "words": "that bene in hem. Iam on wyth the fader"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The Garrett manuscript lost its last leaf, so Cumming prints the end of the final revelation from another English manuscript, Julius F. II, which he says somewhat shortens the Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9624,
+     "words": "The following leaf, the eighth leaf of the last gathering"
+    },
+    {
+     "line": 9629,
+     "words": "The translation of the remainder of the chapter in Julius"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Cumming says her canonization on 8 October 1391 was questioned because of the papal schism, and was confirmed in 1414 and, after another investigation, in 1419.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1086,
+     "words": "8 October 1391. On account of the great schism"
+    },
+    {
+     "line": 1089,
+     "words": "Order were confirmed by John XXIII in 1414"
+    },
+    {
+     "line": 1091,
+     "words": "signed a confirmation in 1419"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the name of the English translator: the introduction, lines 240-1900"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ takes Birgitta as his spouse",
+   "ref": "opening revelation, pp. 1-3",
+   "lines": [
+    1845,
+    1986
+   ],
+   "anchor": {
+    "line": 1869,
+    "words": "nowe spekys wyth pe wyth my spiryte. I haue chosse"
+   },
+   "speaker": "Christ, as Birgitta reports him",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Christ declares who he is, says he has chosen her as his bride since her husband's death, and tells her to love nothing above him and to make amends for sin.",
+   "limit": "A visionary's report of words addressed to her, in an English translation."
+  },
+  {
+   "id": "p2",
+   "label": "How to tell a good spirit from an evil one",
+   "ref": "Book I, ch. 4 as noted in the edition",
+   "lines": [
+    1989,
+    2072
+   ],
+   "anchor": {
+    "line": 2004,
+    "words": "Then seyde our lorde: I bade thee iij thynges"
+   },
+   "speaker": "Christ and Birgitta",
+   "questions": [
+    "C13.S1",
+    "C14.S8"
+   ],
+   "establishes": "A good spirit moves her to worship God, right faith and temperance; an evil one to pride and excess. Christ denies that devotion drives people mad, blaming weakness of brain or another hidden cause.",
+   "limit": "Tests given as Christ's words in her vision; not a church ruling, and not a medical account."
+  },
+  {
+   "id": "p3",
+   "label": "A charge against the head of the Church, lay people, Jews and heathens",
+   "ref": "Book I, ch. 41 as noted in the edition",
+   "lines": [
+    2075,
+    2406
+   ],
+   "anchor": {
+    "line": 2126,
+    "words": "Bot now I compleyne on pe, thow hedde of my chyrch"
+   },
+   "speaker": "Christ, with John the Baptist and Peter, as Birgitta reports them",
+   "questions": [
+    "C6.S8",
+    "C6.S2",
+    "C4.S6",
+    "C11.S1"
+   ],
+   "establishes": "Christ accuses the head of the Church of killing souls, then lay people, Jews and heathens, and sentences follow unless they amend. Heathens who would obey him if they knew how are excepted.",
+   "limit": "A prophetic denunciation in vision form. Its words about Jews are hostile. It speaks to the office of Peter's successor."
+  },
+  {
+   "id": "p4",
+   "label": "A good death and a bad death",
+   "ref": "Book IV, ch. 40 as noted in the edition",
+   "lines": [
+    2473,
+    2553
+   ],
+   "anchor": {
+    "line": 2488,
+    "words": "Bot that is veraly to be called deth when pe sowle"
+   },
+   "speaker": "Christ, as Birgitta reports him",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "A painful or despised death does not mean rejection: the chosen suffer as Christ did, and suffering here may spare a contrite person harsher purgation.",
+   "limit": "A consolation within a vision, not a full account of why people suffer."
+  },
+  {
+   "id": "p5",
+   "label": "A soul judged, purged and helped by prayer",
+   "ref": "Book IV, ch. 7-8 as noted in the edition",
+   "lines": [
+    4433,
+    4885
+   ],
+   "anchor": {
+    "line": 4592,
+    "words": "And than anon, the same virgyne apperinge"
+   },
+   "speaker": "Birgitta's vision: a fiend, a knight who is an angel, Mary, Christ, the soul and an explaining angel",
+   "questions": [
+    "C3.S5",
+    "C13.S5"
+   ],
+   "establishes": "Mary and praying friends win a dying man contrition, so he goes to purgatory, not hell. An angel describes three places of purgatory and says prayers and good works by the living shorten the stay.",
+   "limit": "Dramatised dialogue; the fiend's speeches are not the author's own judgment."
+  },
+  {
+   "id": "p6",
+   "label": "Three kings: alive, in hell and in purgatory",
+   "ref": "Book VIII, ch. 48 as noted in the edition",
+   "lines": [
+    5943,
+    6126
+   ],
+   "anchor": {
+    "line": 6009,
+    "words": "a kynge pat was o-lyve in the werld"
+   },
+   "speaker": "Birgitta, describing a vision, with an explaining voice",
+   "questions": [
+    "C3.S1",
+    "C13.S1"
+   ],
+   "establishes": "She sees a great pulpit in heaven and three kings, one living, one damned and one in purgatory. An angel and a fiend contend for the living king; the damned king is then shown.",
+   "limit": "The kings are not named in these lines. It is the start of a longer vision."
+  },
+  {
+   "id": "p7",
+   "label": "Pride in dress and rank: a mother, daughter and granddaughter",
+   "ref": "Book VI, ch. 52 as noted in the edition",
+   "lines": [
+    8287,
+    8913
+   ],
+   "anchor": {
+    "line": 8288,
+    "words": "What sayen fe proude wommen in thy kyngdome"
+   },
+   "speaker": "Mary, Birgitta and three women in a vision",
+   "questions": [
+    "C3.S1",
+    "C8.S1",
+    "C3.S5"
+   ],
+   "establishes": "Birgitta admits she has been one of the proud women of her rank. A vision then shows one woman in hell, one in purgatory and one alive who turns to religious life.",
+   "limit": "Severe moral teaching by means of frightening images. It is aimed at noble display."
+  },
+  {
+   "id": "p8",
+   "label": "Her son's soul and a mother's tears",
+   "ref": "Book VII, ch. 13 as noted in the edition",
+   "lines": [
+    8925,
+    9330
+   ],
+   "anchor": {
+    "line": 8940,
+    "words": "1 wole tell the hou I did to the soule of Charles"
+   },
+   "speaker": "Mary, a fiend, an angel and Christ, as Birgitta reports",
+   "questions": [
+    "C3.S5",
+    "C4.S7",
+    "C13.S5"
+   ],
+   "establishes": "Mary protects the soul of Birgitta's son Charles; an angel answers the fiend with his mother's prayers, tears and alms and with indulgence from pilgrimage, and Christ welcomes him.",
+   "limit": "The ending is supplied from another manuscript, as the edition marks. A mother's vision about her own son."
+  }
+ ]
+}

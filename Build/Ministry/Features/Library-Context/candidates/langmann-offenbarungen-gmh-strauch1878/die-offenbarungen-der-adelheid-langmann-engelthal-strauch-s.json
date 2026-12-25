@@ -1,0 +1,413 @@
+{
+ "schema_version": 1,
+ "work_key": "langmann-offenbarungen-gmh-strauch1878/die-offenbarungen-der-adelheid-langmann-engelthal-strauch-s",
+ "file": "langmann_offenbarungen-gmh_strauch1878.txt",
+ "title": "The Revelations of Adelheid Langmann, sister of Engelthal (Strauch's edition)",
+ "row_ids": [
+  "langmann_offenbarungen-gmh_strauch1878--die-offenbarungen-der-adelheid-langmann-engelthal-strauch-s"
+ ],
+ "work_lines": [
+  96,
+  8220
+ ],
+ "in_brief": "A Middle High German account of the visions of a sister at Engelthal, with dated entries from 1330, printed by Strauch in 1878. It is devotional testimony and speaks of suicidal struggle. The held file also binds unrelated books.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "An account in Middle High German of a convent sister's visions and inner life, opening with her childhood and told mostly in the third person.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2050,
+     "words": "ich diser rede beginnen von einer closterfrauwen"
+    },
+    {
+     "line": 2064,
+     "words": "daz ditz kint gewuebsc hintz dreizehen"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Strauch holds that someone compiled the visions from written pieces and oral report, using Adelheid's own notes, which show where the third person suddenly turns to 'I'.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 368,
+     "words": "einer stellt die Visionen nach schriftlichen Vorlagen"
+    },
+    {
+     "line": 374,
+     "words": "Persönliche Aufzeichnungen der Adelheid als"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The text says a learned Dominican lector weighed her experiences, encouraged her in them and told her to write them down.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3299,
+     "words": "ein hoher lesmeister predier"
+    },
+    {
+     "line": 3303,
+     "words": "du hiez si der selb lesmeister daz si ez"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Some entries carry years, among them 1330, 1331 and 1336. Strauch says that from 1336 on the visions can no longer be dated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2712,
+     "words": "Anno domini MCCCXXX0"
+    },
+    {
+     "line": 2960,
+     "words": "Anno domini MCCCXXXI0"
+    },
+    {
+     "line": 4694,
+     "words": "Anno domini MCCCXXXVI"
+    },
+    {
+     "line": 7059,
+     "words": "Von 1336 an"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "Strauch gives 1375 as the year she died. A slightly later note closing the Munich manuscript puts her death on St Cecilia's day in a year ending seventy-five.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 655,
+     "words": "starb, also 19 Jahre nach dem Tode"
+    },
+    {
+     "line": 656,
+     "words": "Ebnerin (f 1356)"
+    },
+    {
+     "line": 6049,
+     "words": "jor vnd dor nnch in demLXXIIIII"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "Two manuscripts carry the work: a paper one in Berlin, once owned by St Catherine's convent in Nuremberg, and a parchment one in Munich that lacks the long prayer and the letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "die Handschrift einst dem St. Katharinen Kloster"
+    },
+    {
+     "line": 289,
+     "words": "enthält gleichfalls die Gesichte der"
+    },
+    {
+     "line": 338,
+     "words": "fehlen demnach in M das lange Gebet"
+    },
+    {
+     "line": 387,
+     "words": "In der Pergamenthandschrift M dagegen"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Strauch's 1878 text follows the Berlin manuscript, taking readings from the Munich one only where it clearly corrects it, and puts other differences in the notes below.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 422,
+     "words": "Wenn ich bei der Textherstellung B zu Grunde"
+    },
+    {
+     "line": 425,
+     "words": "Die Mischung beider"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Strauch says both manuscripts are written in the Bavarian dialect, with a strong influence of Middle German.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 691,
+     "words": "sowohl I) als auch M in der bairischen Mundart"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The account speaks from within the convent's devotion. It tells as fact that Christ spoke to her directly and gave her thirty thousand souls out of purgatory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2248,
+     "words": "er gab ir drizzik tausent seile6 auz dem"
+    },
+    {
+     "line": 2267,
+     "words": "du pist mein swester, du pist mein gemahel"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Strauch supposes that Engelthal sisters kept records of visionary life, and judges that writing them could become a mania fed by rivalry. This is his 1877 view.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 664,
+     "words": "geradezu Buch gelUhrt wurde über du visionäre Leben"
+    },
+    {
+     "line": 672,
+     "words": "mag das Aufzeichnen leicht zur Manie"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Strauch identifies her spiritual friend at Kaisheim as Ulrich III Niblung, abbot there from 1340 to 1360, who also corresponded with Margaretha Ebner.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8002,
+     "words": "Der geistliche Freund Adelheids ist Ulrich III."
+    },
+    {
+     "line": 8003,
+     "words": "Magaretba Ebnerin in Medingen"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The work contains suicidal struggle: a five-year affliction in which she would gladly have been killed, and a villager who for ten years was tempted to kill himself.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4169,
+     "words": "si het sich gern do für"
+    },
+    {
+     "line": 4225,
+     "words": "der het ein anfehtung gehabt zehen"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held file binds other books after Langmann's, from about line 8220: on the subjunctive, Williram's Song of Songs and the sources of Notker's Psalms. Do not cite those as hers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8246,
+     "words": "ÜBER E1NIUE FALLE"
+    },
+    {
+     "line": 12155,
+     "words": "PARAPHRASE DES HOHENLIEDES"
+    },
+    {
+     "line": 21971,
+     "words": "NOTKERS PSALMEN."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text with many letter errors, mixed with page variants and notes. No quotation should be taken from it without the page image.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "The text pages read with errors of about one word in eight"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Strauch's preface and introduction (lines 130-700), the opening of the text (lines 2047-2260) and its ending (lines 6650-7100), for whom the account was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "From a broken betrothal to the convent",
+   "ref": "Text pages 1-4",
+   "lines": [
+    2049,
+    2221
+   ],
+   "anchor": {
+    "line": 2064,
+    "words": "daz ditz kint gewuebsc hintz dreizehen"
+   },
+   "speaker": "The account's narrator, about Adelheid, with words given as hers and Christ's",
+   "questions": [
+    "C8.S1",
+    "C12.S6"
+   ],
+   "establishes": "Her betrothed dies; she resists the cloister until a vision at communion; relatives who want her in the world try to marry her off and take her goods.",
+   "limit": "A devotional life told to show her calling. It is one woman's case and not a picture of how sisters usually entered."
+  },
+  {
+   "id": "p2",
+   "label": "A five-year affliction and prayers for the tempted",
+   "ref": "Text pages 43-45",
+   "lines": [
+    4163,
+    4274
+   ],
+   "anchor": {
+    "line": 4168,
+    "words": "si was zwei jor in sogtan leiden"
+   },
+   "speaker": "The account's narrator, about Adelheid, with words given as hers and Christ's",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "After years of illness and temptation she is freed before a crucifix and receives a prayer; she then teaches prayers to Hermann Kromer, a peasant tempted to kill himself, who finds relief.",
+   "limit": "A wonder story about prayer. It touches self-harm and must not be offered as counsel to anyone in present distress."
+  },
+  {
+   "id": "p3",
+   "label": "Seeing the child in the host",
+   "ref": "Text pages 18-19",
+   "lines": [
+    2912,
+    2958
+   ],
+   "anchor": {
+    "line": 2912,
+    "words": "tages do der convent unsern herren name"
+   },
+   "speaker": "The account's narrator, about Adelheid, with words given as hers and Christ's",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "During Mass she sees the Lord as a child on the altar who turns into the wafer in the priest's hands, then embraces her and shows his wounds.",
+   "limit": "One sister's vision. It shows how the sacrament could be experienced in her circle, not a doctrinal statement or what others saw."
+  },
+  {
+   "id": "p4",
+   "label": "Names written in two hearts",
+   "ref": "Text pages 15-16",
+   "lines": [
+    2756,
+    2823
+   ],
+   "anchor": {
+    "line": 2797,
+    "words": "sin in dein eigen hertze"
+   },
+   "speaker": "The account's narrator, about Adelheid, with words given as hers and Christ's",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Asking to see God, she is told to look into her own heart and sees her soul with him. At her request he writes his name in her heart and hers in his.",
+   "limit": "Visionary experience told as dialogue. The language of bride and union is the account's own devotional idiom."
+  },
+  {
+   "id": "p5",
+   "label": "A judge learns to pray and becomes a monk",
+   "ref": "Text pages 53-60",
+   "lines": [
+    4694,
+    5024
+   ],
+   "anchor": {
+    "line": 4771,
+    "words": "und lert mich waz ich peten sülle"
+   },
+   "speaker": "The account's narrator, about Adelheid, with words given as hers and Christ's",
+   "questions": [
+    "C4.S1",
+    "C7.S3"
+   ],
+   "establishes": "A godless judge, Eberhard, asks what to pray and do to win God's favour; she gives him watchfulness of eye and speech and short prayers; he later enters Kaisheim.",
+   "limit": "Told as proof of her gift. Her counsel is for one man, and the account frames his conversion through her visions."
+  },
+  {
+   "id": "p6",
+   "label": "A widow who would not give up the world",
+   "ref": "Text page 77",
+   "lines": [
+    5872,
+    5889
+   ],
+   "anchor": {
+    "line": 5872,
+    "words": "Si het ein muemen di was gar ein werbliche"
+   },
+   "speaker": "The account's narrator, about Adelheid, with words given as hers and Christ's",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "A young widow asks how to live; the vision says to leave the world or her days will be cut short. She marries, falls sick, admits fault and dies.",
+   "limit": "A warning story told from the convent side. It does not show that the church forbade widows to remarry."
+  },
+  {
+   "id": "p7",
+   "label": "A journey into purgatory",
+   "ref": "Text pages 77-78",
+   "lines": [
+    5891,
+    5958
+   ],
+   "anchor": {
+    "line": 5891,
+    "words": "An aller heiigen tag do wart si geistlichen31"
+   },
+   "speaker": "The account's narrator, about Adelheid, with words given as hers and Christ's",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Taken in spirit to purgatory, she finds souls wrongly thought to be in heaven, shares their thirst, and learns that each Hail Mary relieves them.",
+   "limit": "A vision, not teaching laid down by the church. It shows convent practice of praying for dead sisters and relatives."
+  }
+ ]
+}

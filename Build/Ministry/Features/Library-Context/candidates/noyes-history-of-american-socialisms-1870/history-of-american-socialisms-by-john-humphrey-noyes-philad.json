@@ -125,26 +125,34 @@
   {
    "id": "c7",
    "field": "dependency",
-   "statement": "Noyes says the plan and theory are the writers' own, widely different from any Macdonald would have endorsed.",
+   "statement": "Noyes says the plan and theory are the writers' own, widely different from any Macdonald would have endorsed, and that Macdonald's material is often reconstructed and generally condensed.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 635,
      "words": "The plan and theory of this history"
+    },
+    {
+     "line": 633,
+     "words": "we use will often be reconstructed and generally"
     }
    ]
   },
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "The Oneida chapter is the community describing itself, led by its own founder. It is not an outside assessment.",
+   "statement": "The Oneida chapter is the community described from inside, in a book by its own founder. It is not an outside assessment.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 25104,
      "words": "in the bosom of which, this history has been written"
+    },
+    {
+     "line": 25123,
+     "words": "John Humphrey Noyes was born at Brattleboro"
     }
    ]
   },
@@ -404,7 +412,7 @@
     "line": 26129,
     "words": "From the Hand-Book of the Oneida Community"
    },
-   "speaker": "The Oneida Community, quoted from its Hand-Book",
+   "speaker": "Noyes, then the Oneida Community, quoted from its Hand-Book",
    "questions": [
     "C8.S4"
    ],

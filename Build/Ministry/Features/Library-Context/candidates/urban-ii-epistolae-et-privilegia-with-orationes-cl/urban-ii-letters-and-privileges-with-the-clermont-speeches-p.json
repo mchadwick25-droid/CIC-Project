@@ -107,7 +107,7 @@
   {
    "id": "c5",
    "field": "transmission",
-   "statement": "The letters were gathered from many places: printed collections, manuscripts, and church-law books such as Gratian's Decretum, where some survive only as fragments.",
+   "statement": "The letters were gathered from many places: printed collections, manuscripts, and church-law books such as Gratian's Decretum. Some items are only fragments.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -170,7 +170,7 @@
   {
    "id": "c8",
    "field": "occasion",
-   "statement": "Many items answer particular business: an election to announce, a monastery's rights to confirm, a ruling on a case put to the pope.",
+   "statement": "Many items answer particular business: an election to announce, monks to protect from invaders, a ruling on a case put to the pope.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -179,8 +179,8 @@
      "words": "de zug in summum pontificem"
     },
     {
-     "line": 32189,
-     "words": "Urbani II epistola ad Rogeriam ducem"
+     "line": 32190,
+     "words": "Monachos ab in asoribus deſendit"
     },
     {
      "line": 29172,
@@ -242,7 +242,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The volume's two commentators judge the versions differently: Ruinart says reporters gave only the sense; the French note thinks Baudri's nearly as spoken and Fulcher's probably composed afterwards.",
+   "statement": "The volume's two commentators differ: Ruinart says most reporters, Baudri included, gave only the sense; the French note thinks Baudri's version nearly as spoken, and Fulcher's crusade speech probably composed afterwards.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -263,7 +263,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The collection marks some items as doubtful. The first under that heading is a bull in which Saint Benedict appears to assure the pope that his body lies at Monte Cassino.",
+   "statement": "The collection marks some items as doubtful. The first is a bull telling how Saint Benedict appeared to the pope and said his body lay at Monte Cassino.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -272,8 +272,25 @@
      "words": "DUBIA. CCC. Bulla"
     },
     {
-     "line": 45413,
-     "words": "Bulla Urbani [7 pape qua beatissimi legislatoris"
+     "line": 45461,
+     "words": "Ego sum ſrater Benedictus, hujus Casinensis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Both commentators think Urban spoke on the expedition more than once, so differences between the reported speeches may partly come from different occasions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14677,
+     "words": "cum non semel ea de re pontiſex sermonem"
+    },
+    {
+     "line": 46327,
+     "words": "leur diversite vient plut6t de leur mulliplicite"
     }
    ]
   }
@@ -313,15 +330,15 @@
    },
    "speaker": "Urban II",
    "questions": [
-    "C6.S7"
+    "C6.S2"
    ],
-   "establishes": "He tells a king that priests rank above royal power, since they answer to God even for kings, and orders a deposed bishop restored, citing Constantine's refusal to judge priests.",
+   "establishes": "He tells a king that priestly dignity ranks above royal power, since priests answer to God even for kings, and orders a deposed bishop restored, citing Constantine's refusal to judge priests.",
    "limit": "One pope's claim, made to one king, in a letter that also gives thanks that Toledo has been taken from the Saracens."
   },
   {
    "id": "p3",
    "label": "Killing the excommunicated",
-   "ref": "Fragment on those who killed excommunicated people",
+   "ref": "Letter CXXII, to Bishop Godfrey ('Lucanum'), fragment, 1088-95",
    "lines": [
     32131,
     32152
@@ -335,7 +352,7 @@
     "C9.S5"
    ],
    "establishes": "Urban does not count as murderers those who killed excommunicated people out of zeal for the church, yet orders a fitting penance in case their motive was mixed.",
-   "limit": "A short fragment, printed from Mansi's collection of councils, without its full case. It is one ruling whose circumstances are not given here."
+   "limit": "A short fragment, printed from Mansi's collection of councils. It is one ruling to one bishop, without the circumstances. The scan separates part of its heading from the text."
   },
   {
    "id": "p4",
@@ -374,7 +391,7 @@
     "C9.S4"
    ],
    "establishes": "One version has the pope rebuke knights for killing one another, summon them to defend eastern Christians, and promise pardon to those who confess.",
-   "limit": "A reported speech: the French note thinks it close to what was said, Ruinart that reporters gave only the sense. Its language about Muslims is hostile."
+   "limit": "A reported speech. The French note thinks it close to what was said; Ruinart says Baudri himself admits giving only the sense. Its language about Muslims is hostile."
   },
   {
    "id": "p6",
@@ -393,7 +410,7 @@
     "C9.S4"
    ],
    "establishes": "Here bishops are told to reform themselves, ban simony and keep the Truce of God, then robbers are urged to become soldiers, with sins remitted for those who die.",
-   "limit": "One chronicler's wording; the French note in the volume suspects it was composed afterwards from other versions."
+   "limit": "One chronicler's wording. The French note finds the address to bishops in a style not Urban's, and suspects the crusade speech was composed afterwards from his other speeches."
   },
   {
    "id": "p7",

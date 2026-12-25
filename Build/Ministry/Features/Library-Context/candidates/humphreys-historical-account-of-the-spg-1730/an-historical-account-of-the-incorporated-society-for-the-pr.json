@@ -32,17 +32,13 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The account reports events as late as 1728. The scan garbles the printed year and gives the title's closing year as 1718; the held file's header dates the book 1730.",
+   "statement": "The account reports events as late as 1729. The scan garbles the printed year and gives the title's closing year as 1718; the held file's header dates the book 1730.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 5353,
-     "words": "their Minifter. Upon the repeated Defires"
-    },
-    {
-     "line": 4970,
-     "words": "Office, till the Year 1728, in which he"
+     "line": 4335,
+     "words": "diately after, in the Year 1729, appointed"
     },
     {
      "line": 99,
@@ -258,6 +254,23 @@
      "words": "and the embracing of"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The book admits that only some hundreds of enslaved people had been taught, among many thousands who were not, and calls this 'as nothing' beside what a true Christian would hope.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9527,
+     "words": "what is the Inftrudlion of a few Hundreds,"
+    },
+    {
+     "line": 9531,
+     "words": "feffed, what hath been done is as nothing,"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -315,7 +328,7 @@
    },
    "speaker": "Humphreys, summarising Keith's account",
    "questions": [],
-   "establishes": "Keith, a travelling preacher, is welcomed by Keithians who had left the Quakers. With John Talbot he baptises at least 200 in the middle colonies. He meets reviling language from other Quakers.",
+   "establishes": "Keith is welcomed by Keithians he had earlier led from the Quakers. With John Talbot he baptises at least 200 in Pennsylvania, the Jerseys and New York. Other Quakers revile him.",
    "limit": "A summary of one missionary's own report, told by the body that sent him."
   },
   {
@@ -335,7 +348,7 @@
     "C8.S3"
    ],
    "establishes": "The Society directs missionaries to instruct enslaved people; lack of time, distance and above all the masters hinder it.",
-   "limit": "The Society aims at conversion and order; the passage does not let enslaved people speak for themselves."
+   "limit": "The Society aims at conversion. The enslaved person's plea for time is given only in the author's words."
   },
   {
    "id": "p5",

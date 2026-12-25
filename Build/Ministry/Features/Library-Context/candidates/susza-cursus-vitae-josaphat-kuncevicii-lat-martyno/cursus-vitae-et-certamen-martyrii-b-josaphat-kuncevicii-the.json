@@ -1,0 +1,413 @@
+{
+ "schema_version": 1,
+ "work_key": "susza-cursus-vitae-josaphat-kuncevicii-lat-martyno/cursus-vitae-et-certamen-martyrii-b-josaphat-kuncevicii-the",
+ "file": "susza_cursus-vitae-josaphat-kuncevicii-lat_martynov1865.txt",
+ "title": "Jacob Susza, The Life and Martyrdom of Blessed Josaphat Kuntsevych (Martinov's 1865 edition)",
+ "row_ids": [
+  "susza_cursus-vitae-josaphat-kuncevicii-lat_martynov1865--cursus-vitae-et-certamen-martyrii-of-josaphat-kuntsevych"
+ ],
+ "work_lines": [
+  282,
+  6649
+ ],
+ "in_brief": "A Latin life of Josaphat Kuntsevych, the archbishop of Polotsk killed at Vitebsk in 1623, by Jacob Susza, a bishop in union with Rome. It draws on the 1637 church inquiry and argues for Josaphat as a martyr of the union.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The author is Jacob Susza, Basilian monk and bishop of Chełm and Belz in union with Rome; he signs his dedication as united bishop of Chełm.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "EP. CHELMENSIS ET BBLZBNSIS"
+    },
+    {
+     "line": 335,
+     "words": "Jacobus Susza,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Susza dedicates the work to Pope Alexander VII and speaks of troubles lasting from 1648 to his own time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "DIVJNA PROVIDENTIA PAPJE VII"
+    },
+    {
+     "line": 3391,
+     "words": "ab anno 1648 in hanc usque tempesta"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The title page says this 1865 printing follows rare copies of a Roman edition. The scan reads its year as MDCLXY, most likely 1665.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 108,
+     "words": "JOXTA RARISSIMA EXEMPLARIA"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "Susza says he took as his guide the inquiry held at Polotsk in 1637 about Josaphat's life, death and miracles, ordered by Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 344,
+     "words": "Vitam, martyrium, et miractila"
+    },
+    {
+     "line": 350,
+     "words": "Sacra hunc Rituum Congregatio"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "He says he added matter from outside that inquiry, drawing on a Polish life by Josaphat's Jesuit confessor Kosinski, on Morochowski, Gerardi and Roman reports.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "nulla adjecisse , quoe tum ante"
+    },
+    {
+     "line": 413,
+     "words": "Quorum nonnulla ex Stanislao Kosinscio"
+    },
+    {
+     "line": 429,
+     "words": "Alia petita sunt ex Joachim Morochovii"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Susza says nobody had yet published the life in full. His dedication asks the pope that Josaphat, already called Blessed, receive the full crown of the saints.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 532,
+     "words": "cum sciam a nemine hucusque integre"
+    },
+    {
+     "line": 330,
+     "words": "plenissimo sanctorum hnnine coronetur"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "A saint's life in five chapters, covering birth, monastic years, time as archbishop, death, and later honour and miracles, written to show holiness and martyrdom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 498,
+     "words": "M4RTYRI0 ET MIRACULIS"
+    },
+    {
+     "line": 528,
+     "words": "Josaphat servitio Dei magnus"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It speaks wholly for the union with Rome: those who rejected it are called schismatics, and Josaphat's death is told as martyrdom for the union.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 641,
+     "words": "Recens tum Russiae efferbuit schisma"
+    },
+    {
+     "line": 867,
+     "words": "DomineDeus , tolle sckismaia"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Martinov, the Jesuit editor, writing in 1864, hopes a true picture of Josaphat will confound or win over those outside the union.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "Ad quos confundendos"
+    },
+    {
+     "line": 280,
+     "words": "Dabam Parisiis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Susza addresses Pope Alexander VII and then a general reader. Martinov dedicates the new edition to the apostolic nuncio in France.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 289,
+     "words": "DIVJNA PROVIDENTIA PAPJE VII"
+    },
+    {
+     "line": 340,
+     "words": "AD LEGTOREM."
+    },
+    {
+     "line": 131,
+     "words": "Quod ego Tibi offero Jacobi Susza"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Martinov says he restored the Roman text untouched, keeping Susza's spellings, and enlarged the edition with various documents about Josaphat.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 463,
+     "words": "genuinus romance editionis textus"
+    },
+    {
+     "line": 487,
+     "words": "Superestj ut lector benevolusmoneatury novam"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The book is in Latin, quoting some words and sayings from Ruthenian speech.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 528,
+     "words": "Josaphat servitio Dei magnus"
+    },
+    {
+     "line": 2864,
+     "words": "se dici duszochvat"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Susza also wrote a life of Meletius Smotrytsky, Josaphat's rival; here he traces the hostility that led to the killing back to Smotrytsky's letters and books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "de Meletio Smotriscio"
+    },
+    {
+     "line": 3801,
+     "words": "Quae originem suam derivavere"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Susza records that Josaphat was accused in his lifetime of violence and rash zeal, including by a leading Lithuanian statesman, and he answers the charge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3320,
+     "words": "Vitebscenses et alii ad aulam principis"
+    },
+    {
+     "line": 3332,
+     "words": "litteras ad eum peracres, indiscreti zeli"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held file is an uncorrected machine reading: side notes break into sentences and some words are garbled. Check quotations against the printed page.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 994,
+     "words": "Quare schismatici , rem Unionis"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Susza wrote: title page, dedications, preface to the reader and editor's note, lines 75-495"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Josaphat's prayer at Vilnius: bows and the short prayer to Jesus",
+   "ref": "Ch. II",
+   "lines": [
+    757,
+    785
+   ],
+   "anchor": {
+    "line": 769,
+    "words": "Domine Jesu Christe, Fili"
+   },
+   "speaker": "Susza, partly reporting a fellow religious",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Josaphat bowed many times while praying to Jesus Christ for mercy, added the word 'sinner', and repeated it even in sleep; he also prayed outdoors in winter.",
+   "limit": "A hagiographer's portrait of one monk's devotion, in a life written to promote his cause."
+  },
+  {
+   "id": "p2",
+   "label": "How Josaphat worked to bring people into the union",
+   "ref": "Ch. III",
+   "lines": [
+    2810,
+    2884
+   ],
+   "anchor": {
+    "line": 2870,
+    "words": "sermonibus apostolicis, catechismis editis"
+   },
+   "speaker": "Susza",
+   "questions": [
+    "C9.S5",
+    "C7.S4"
+   ],
+   "establishes": "Susza praises argument, preaching, catechisms, gifts and home visits, and also royal edicts and courts, closed churches, punished or excluded priests and burned books.",
+   "limit": "Praise from the union side; it admits the coercion without giving the opponents' account of it."
+  },
+  {
+   "id": "p3",
+   "label": "A leading statesman warns Josaphat against rash zeal",
+   "ref": "Ch. III",
+   "lines": [
+    3324,
+    3425
+   ],
+   "anchor": {
+    "line": 3348,
+    "words": "Monebatvirille gravissimusJosaphatum"
+   },
+   "speaker": "Susza, summarising a senator's letter and Josaphat's reply of 1622",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The senator warned that people said they would prefer Turkish rule with religious freedom; Josaphat answered that the crowd must be restrained and foresaw Cossack revolt.",
+   "limit": "Reported and interpreted by Susza, who says the senator was won over and the prediction came true."
+  },
+  {
+   "id": "p4",
+   "label": "Polotsk turns to Smotrytsky and rejects its archbishop",
+   "ref": "Ch. III",
+   "lines": [
+    2985,
+    3125
+   ],
+   "anchor": {
+    "line": 3072,
+    "words": "neque esse , neque fore se unitos"
+   },
+   "speaker": "Susza, quoting the townspeople's shouts",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Susza says thousands in Polotsk swore obedience to Smotrytsky; when a royal order was read at the town hall in 1622, the citizens refused union and rioted.",
+   "limit": "A hostile witness to the other side, whose motives he mocks; it still shows open popular refusal."
+  },
+  {
+   "id": "p5",
+   "label": "Josaphat speaks of his coming death",
+   "ref": "Ch. III",
+   "lines": [
+    3808,
+    3925
+   ],
+   "anchor": {
+    "line": 3819,
+    "words": "mortem se pro Christo,pro"
+   },
+   "speaker": "Susza, quoting Josaphat and his friends",
+   "questions": [
+    "C9.S2"
+   ],
+   "establishes": "Warned of plots, he preached that he wished to die for Christ, the union and the pope, refused an armed escort and had a grave prepared.",
+   "limit": "Told after the death by an advocate of martyrdom; sayings and foreknowledge are shaped toward that claim."
+  },
+  {
+   "id": "p6",
+   "label": "The killing at Vitebsk in November 1623",
+   "ref": "Ch. IV",
+   "lines": [
+    3940,
+    4215
+   ],
+   "anchor": {
+    "line": 4079,
+    "words": "dimitti jubet; et post matutinas preces"
+   },
+   "speaker": "Susza, with words he gives to Josaphat and the attackers",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "After a priest of the other side was seized and then released on Josaphat's order, a crowd broke into the residence, wounded his staff and killed him.",
+   "limit": "The union's account. It records that Josaphat had allowed the priest's arrest, on his archdeacon's advice, the evening before."
+  },
+  {
+   "id": "p7",
+   "label": "The royal commission punishes Vitebsk",
+   "ref": "After Ch. IV",
+   "lines": [
+    4809,
+    4975
+   ],
+   "anchor": {
+    "line": 4906,
+    "words": "Post multa innocentiae inducta"
+   },
+   "speaker": "Susza, summarising the citizens' plea and the judges' sentence",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The town lost privileges and church bells; Susza counts nineteen beheaded, though common report said twenty-four, and notes critics called the judgement too severe.",
+   "limit": "Susza defends the sentence as just. The citizens' plea reaches us only through his summary."
+  }
+ ]
+}

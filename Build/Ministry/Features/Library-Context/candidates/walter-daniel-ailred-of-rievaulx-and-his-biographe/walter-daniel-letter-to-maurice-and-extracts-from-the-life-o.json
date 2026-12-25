@@ -15,13 +15,17 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Walter Daniel wrote the letter and the Life. He says he lived seventeen years under Ailred's rule, and he names Daniel, his father, among the monks.",
+   "statement": "Walter Daniel, a monk of Rievaulx, wrote the letter and the Life. He says he lived seventeen years under Ailred's rule, and he names Daniel, his father, among the monks.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 3622,
      "words": "Mauricio suo Walterus"
+    },
+    {
+     "line": 247,
+     "words": "century monk of Rievaulx"
     },
     {
      "line": 4988,
@@ -93,7 +97,7 @@
    "field": "audience",
    "statement": "The Life is dedicated to an Abbot H. and the letter is addressed to one Maurice. Powicke finds both identities uncertain.",
    "basis": "editor",
-   "confidence": "Contested",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 4128,
@@ -129,13 +133,17 @@
   {
    "id": "c7",
    "field": "caution",
-   "statement": "Walter says he praised Ailred's humility in his youth at the Scots court and kept silent about faults, though critics objected that Ailred had not then been chaste.",
+   "statement": "Walter answers two friends who objected that Ailred was not always chaste as a youth at the Scots court. He says he praised Ailred's humility there and kept silent about faults.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 3956,
      "words": "Alredus eodem"
+    },
+    {
+     "line": 3964,
+     "words": "De uiciis tacui"
     },
     {
      "line": 3962,
@@ -222,7 +230,7 @@
   {
    "id": "c12",
    "field": "transmission",
-   "statement": "Powicke says the Life survives in one late fourteenth-century manuscript, probably written at Durham, now at Jesus College, Cambridge, with the letter before it.",
+   "statement": "Powicke says the Life survives in a late fourteenth-century manuscript, probably written at Durham, now at Jesus College, Cambridge, with the letter before it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -273,12 +281,12 @@
     "C13.S3",
     "C16.S1"
    ],
-   "establishes": "How a twelfth-century biographer answers doubters: he names monks and lay brothers for miracle after miracle, and says he wrote only what was seen or heard.",
+   "establishes": "How a twelfth-century biographer answers doubters: he names monks and lay brothers for miracle after miracle, declines to name them for one, and says he wrote only what was seen or heard.",
    "limit": "A defender's case. Naming witnesses shows what he claimed; it does not let a reader test the events."
   },
   {
    "id": "p2",
-   "label": "Defending what the critics attacked",
+   "label": "Defending what two friends attacked",
    "ref": "Letter to Maurice",
    "lines": [
     3945,
@@ -293,7 +301,7 @@
     "C16.S2"
    ],
    "establishes": "He admits that calling young Ailred a monk was a figure of speech, and defends his account of the shining corpse as lawful exaggeration of what he saw.",
-   "limit": "Walter's own defence; the critics' words reach us only as he reports them."
+   "limit": "Walter's own defence; the two friends' words reach us only as he reports them."
   },
   {
    "id": "p3",
@@ -373,11 +381,11 @@
   },
   {
    "id": "p7",
-   "label": "Anointing and death of an abbot",
-   "ref": "Life, chapters LII-LVII",
+   "label": "Anointing, death and burial of an abbot",
+   "ref": "Life, chapters LII-LX",
    "lines": [
     5449,
-    5578
+    5645
    ],
    "anchor": {
     "line": 5451,
@@ -388,7 +396,7 @@
     "C7.S7",
     "C12.S5"
    ],
-   "establishes": "A monastic death: anointing and communion, the Passion read aloud, Ailred laid on sackcloth and ashes, and the brothers weeping and rejoicing.",
+   "establishes": "A monastic death: anointing and communion, the Passion read aloud, Ailred laid on sackcloth and ashes, the brothers weeping and rejoicing, his body washed, then buried in the chapter house.",
    "limit": "An eyewitness account shaped to show a holy death; the talk with angels is Walter's own guess."
   },
   {
@@ -406,7 +414,7 @@
    "speaker": "Walter Daniel",
    "questions": [],
    "establishes": "Walter paints Galloway as savage and lawless, then tells how Ailred reconciled its quarrelling rulers and moved the old ruler into religious life.",
-   "limit": "A hostile outsider's picture, not evidence of how people there lived. Powicke finds its chronology confused."
+   "limit": "A hostile outsider's picture, weak evidence for how people there lived. Powicke finds its chronology confused."
   }
  ]
 }

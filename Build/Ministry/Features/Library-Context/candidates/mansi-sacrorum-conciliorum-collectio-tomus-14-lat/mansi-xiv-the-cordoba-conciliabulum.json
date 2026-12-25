@@ -91,7 +91,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "According to the note, some of the Christians he had imprisoned and spared advised the Arab king to call all the bishops of his realm to a council, whose decrees would forbid martyrdom.",
+   "statement": "According to the note, some imprisoned Christians, kept alive by the Arab king to fall from the faith, advised him to call all his bishops to a council whose decrees would forbid martyrdom.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -112,7 +112,7 @@
   {
    "id": "c6",
    "field": "perspective",
-   "statement": "The note is hostile to the gathering: it calls it a conciliabulum and an assembly of the ill-disposed, and calls its decree impious.",
+   "statement": "The note is hostile to the gathering: it calls it a conciliabulum and an assembly of the wicked, and calls its decree impious.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -247,6 +247,30 @@
      "words": "tamen (4) inculpabile illud"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "A note in Migne's 1852 Eulogius reads the meeting more kindly: the bishops came to seek a remedy in a terrible persecution, and framed a decree that could please the king at a passing glance.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852.txt",
+     "line": 72493,
+     "words": "concilio episcoporum. In tanla"
+    },
+    {
+     "file": "eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852.txt",
+     "line": 72495,
+     "words": "prelati, ut de remedio"
+    },
+    {
+     "file": "eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852.txt",
+     "line": 72509,
+     "words": "placere posset leviter intuentibus"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -277,7 +301,7 @@
     "C9.S1",
     "C9.S2"
    ],
-   "establishes": "It reports martyrdoms from 840, imprisonment of the bishop of Cordoba and clergy, the king's summoned council, volunteer martyrs, and Christians fleeing, hiding or joining the unbelievers.",
+   "establishes": "It reports two martyrdoms in 840, then the imprisonment of the bishop of Cordoba and clergy, the king's summoned council, volunteer martyrs, and Christians fleeing, hiding or joining the unbelievers.",
    "limit": "A later, hostile retelling that depends on Eulogius, not a contemporary record of the council; the scan is uncorrected."
   },
   {
@@ -298,7 +322,7 @@
     "C13.S5"
    ],
    "establishes": "The bishops are said to have ended the martyrs' cult and denied volunteers the name, chiefly for lack of miracles and incorrupt bodies. Eulogius's refutation and a story of the king's death follow.",
-   "limit": "The bishops' reasons come only through a hostile note, and Eulogius describes the decree differently. The king's death is told as God's vengeance, which is the note's interpretation.",
+   "limit": "The bishops' reasons come only through a hostile note, and Eulogius describes the decree differently. The king's death is called God's vengeance, the note's own reading. The sentence's opening words are displaced to line 102265.",
    "read_with": "p1; Eulogius, Memoriale sanctorum, Book II, chs. 15-16, in the held Migne volume 115"
   }
  ]

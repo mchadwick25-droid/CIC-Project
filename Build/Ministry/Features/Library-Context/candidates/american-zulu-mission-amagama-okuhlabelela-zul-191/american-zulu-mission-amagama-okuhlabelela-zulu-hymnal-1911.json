@@ -121,7 +121,7 @@
   {
    "id": "c7",
    "field": "authorship",
-   "statement": "The preface says the original authors' names are kept in the index. The index of first lines prints names or sources beside many hymns, among them J. C. Bryant and Bishop Callaway's hymns.",
+   "statement": "The preface says original authors' names are kept in the index. The first-line index prints names or sources beside many hymns, among them J. C. Bryant, Bishop Callaway's hymns, Ngazana Lutuli and Posselt J. Gumede.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -136,6 +136,14 @@
     {
      "line": 25020,
      "words": "Bishop Callaway’s Hy's"
+    },
+    {
+     "line": 25184,
+     "words": "Ngazana Lutuli"
+    },
+    {
+     "line": 25302,
+     "words": "Posselt J. Gumede"
     }
    ]
   },
@@ -163,9 +171,9 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "The preface is in English and the hymns and readings in Zulu. The renderings of Zulu passages in this record are the record writer's own and need a Zulu reader's check.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The preface is in English; the hymns and the responsive readings are in Zulu.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 190,
@@ -180,7 +188,7 @@
   {
    "id": "c10",
    "field": "audience",
-   "statement": "The preface says the book is prepared solely for mission work among the natives of South Africa. Choruses were added for \"barrack and ricksha boys\" in the city, whom it calls thoughtless and untaught.",
+   "statement": "The preface says the book is prepared solely for mission work among \"the natives of South Africa\". Catchy choruses were added to reach \"the thoughtless and untaught among barrack and ricksha boys\" in the city.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -227,7 +235,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The scan is noisy, above all in the sol-fa notation. Check any Zulu wording against the page images.",
+   "statement": "The scan is noisy, above all in the sol-fa notation, so check Zulu wording against the page images. This record's renderings from Zulu are its writer's own and need a Zulu reader's check.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -270,7 +278,7 @@
   },
   {
    "id": "p2",
-   "label": "A set order of worship with responsive readings",
+   "label": "A sample order of worship with responsive readings",
    "ref": "Tsifundo Zenkonzo (readings for worship), opening",
    "lines": [
     25462,
@@ -285,7 +293,7 @@
     "C7.S4"
    ],
    "establishes": "A sample service: opening prayer ending with the Lord's Prayer, responsive Bible reading, Scripture, prayer, offering and notices, sermon, prayer and blessing, with singing between. Leader and people read in turn.",
-   "limit": "The book offers it as an example that may be varied; it does not show what any congregation did. The rendering from Zulu is the record writer's."
+   "limit": "The book calls it only an example, and seems to let it be followed as people like; it does not show what any congregation did. The rendering from Zulu is the record writer's and unchecked."
   },
   {
    "id": "p3",
@@ -316,7 +324,7 @@
     "line": 23976,
     "words": "Kwa menywa uJesu nabafundi bake ukuza emtimbeni. JOHN 2:2."
    },
-   "speaker": "Hymn texts; writers not traced",
+   "speaker": "Hymn texts; the index gives D. Rood for 323 and a Janet, surname damaged in the scan, for 324",
    "questions": [
     "C7.S7"
    ],

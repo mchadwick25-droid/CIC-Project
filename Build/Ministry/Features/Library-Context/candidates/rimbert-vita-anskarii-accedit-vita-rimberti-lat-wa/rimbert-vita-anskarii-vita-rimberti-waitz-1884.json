@@ -113,13 +113,17 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "Both are lives of holy bishops with visions and wonders. Waitz judges that the Life of Anskar dwells perhaps too long on relating visions.",
+   "statement": "Both are lives of holy bishops with visions and wonders. Waitz judges that the Life of Anskar dwells perhaps too long on visions and does not pay enough heed to dates.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 212,
      "words": "fortasse visionibus enarrandis immoratur"
+    },
+    {
+     "line": 212,
+     "words": "Non satis quidem"
     }
    ]
   },
@@ -177,7 +181,7 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "Waitz thinks the Life of Anskar was probably interpolated after 1073. Dahlmann, whom he quotes, suspected Archbishop Adalbert of Bremen; others blamed Archbishops Liemar or Frederick.",
+   "statement": "Waitz prints the genuine form of the Life of Anskar. A second form, cut and added to, he thinks probably arose after 1073; Dahlmann suspected Archbishop Adalbert, others Liemar or Frederick.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -196,6 +200,10 @@
     {
      "line": 238,
      "words": "Nunc vero alii, potius a Liemaro"
+    },
+    {
+     "line": 348,
+     "words": "necnon lectiones eas, quas cum"
     }
    ]
   },
@@ -299,7 +307,7 @@
    "ref": "Life of Anskar, ch. 3",
    "lines": [
     1042,
-    1216
+    1220
    ],
    "anchor": {
     "line": 1098,

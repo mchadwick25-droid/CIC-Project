@@ -1,0 +1,367 @@
+{
+ "schema_version": 1,
+ "work_key": "chalcocondyles-historiarum-libri-x-with-isidore-le/joseph-of-methone-joannes-plusiadenos-on-the-differences-bet",
+ "file": "chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866.txt",
+ "title": "Joseph of Methone (John Plusiadenos): writings defending the union of Florence (in Migne, PG 159)",
+ "row_ids": [
+  "chalcocondyles_historiarum-libri-x-with-isidore-leonard-plusiadenos-pg159-grc-lat_migne1866--joseph-of-methone-joannes-plusiadenos-on-the-differences"
+ ],
+ "work_lines": [
+  56228,
+  66834
+ ],
+ "in_brief": "Greek writings with Latin versions defending the 1439 union of Florence: a staged debate on the differences between Greeks and Latins, a reply to Mark of Ephesus, a hymn on the council, and a short account of it. Migne's volume names the author Joseph, bishop of Methone, also called John Plusiadenos.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Migne's volume lists these works under Joseph, bishop of Methone, giving John Plusiadenos as his other name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 340,
+     "words": "JOSEPHUS, METHONENSIS EPISCOPUS."
+    },
+    {
+     "line": 341,
+     "words": "(JOANNES PLUSIADENUS. )"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The hymn is headed as the priest John Plusiadenos's poem. The editors say the short account appended to it is also his, as appears from the account itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66027,
+     "words": "AUCTORE JOANNE PLUSIADENO"
+    },
+    {
+     "line": 66515,
+     "words": "ut colligere est ex ipso Synaxario"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "The works are a dialogue with named speakers, a section-by-section reply that quotes Mark before answering, a hymn with an acrostic, and a short narrative of the council.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56323,
+     "words": "Persone hujus Dissertationis."
+    },
+    {
+     "line": 61140,
+     "words": "Responsio ad libellum domini Marci Eugenici"
+    },
+    {
+     "line": 66030,
+     "words": "Cujus acrostichis"
+    },
+    {
+     "line": 66514,
+     "words": "brevis narratio eorum quas in concilio Florentino gesta"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The reply answers a statement by Mark of Ephesus, sent to Christians everywhere, urging them to reject the council and follow his words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61153,
+     "words": "quam ad omnes ubique"
+    },
+    {
+     "line": 61165,
+     "words": "Quoniam igitur ad nos etiam nuper"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The writing is partisan for the union. Opposing voices, a tax-collector and a monk in the dialogue and Mark in the reply, appear in order to be answered.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 56272,
+     "words": "cum Publicano, cui"
+    },
+    {
+     "line": 61176,
+     "words": "aversari nos"
+    },
+    {
+     "line": 58775,
+     "words": "Ephesius unionem"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The dialogue opens by saying that learned and unlearned alike should proclaim the orthodox faith and defend it, even to blood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56254,
+     "words": "sed imperiti etiam, et rerum omnium"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "In the dialogue the Catholic priest says he had been a child, not yet ten, at the time of the council, which suggests it was written well afterwards.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 60725,
+     "words": "κὸν δέκα ἔτη ἔχοντες"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "place",
+   "statement": "The dialogue is set where a herald cries at Saint Mark's column in a city on an island, where twelve priests who accepted the union are at issue.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56417,
+     "words": "qui insulam, et urbem"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The works are in Greek, with Latin versions beside them; this scan mixes the two columns and damages many Greek and Latin words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 61144,
+     "words": "Interprete Josnne Matthaeo Caryophyllo"
+    },
+    {
+     "line": 56232,
+     "words": "L. Allauo interprete io Griec. orthod."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Migne prints Leo Allatius's Latin of the dialogue and Caryophyllus's of the reply, and takes the hymn from a Turin manuscript catalogued by Pasini.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 56232,
+     "words": "L. Allauo interprete io Griec. orthod."
+    },
+    {
+     "line": 61144,
+     "words": "Interprete Josnne Matthaeo Caryophyllo"
+    },
+    {
+     "line": 66036,
+     "words": "Pasioi, Codd. Tauri. Gr."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editors give the Defence of the Five Chapters, printed next under Gennadius Scholarius's name, to Joseph, citing the Bollandist Cuperus.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 66855,
+     "words": "Josepho Methonensi ascribendam esse"
+    },
+    {
+     "line": 66838,
+     "words": "Sub nomine Gennadii Scholarii"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The reply mocks Mark's illness, and the account presents his death as a punishment. These are an opponent's claims, not neutral facts about him.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 61323,
+     "words": "Ubicunque enim te morbus"
+    },
+    {
+     "line": 66814,
+     "words": "ejus tempus advenissct, convolvulo"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan garbles figures: the Latin of the account prints 1459 and 1429 where the dates need checking against the Greek and the page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 66559,
+     "words": "ah incarnatione Domini 1459"
+    },
+    {
+     "line": 66638,
+     "words": "Julii, auni 1429"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A herald, twelve priests and a city divided",
+   "ref": "Dialogue on the differences, opening",
+   "lines": [
+    56315,
+    56560
+   ],
+   "anchor": {
+    "line": 56417,
+    "words": "Duodecim sscerdotes"
+   },
+   "speaker": "Pius (the inquirer) and the Publican",
+   "questions": [
+    "C15.S4",
+    "C6.S3"
+   ],
+   "establishes": "In the dialogue's scene, twelve priests who accept Florence are summoned before the magistrates; opponents tell people not to share church or sacraments with them.",
+   "limit": "A staged debate by a supporter of union. It pictures the quarrel; it is not an independent record of an event."
+  },
+  {
+   "id": "p2",
+   "label": "Which teachers may decide the question",
+   "ref": "Dialogue, on the doctors before and after the schism",
+   "lines": [
+    56630,
+    56850
+   ],
+   "anchor": {
+    "line": 56684,
+    "words": "Qui ante schisma floruere"
+   },
+   "speaker": "Pius, with the monk (Rhacendytes) replying",
+   "questions": [
+    "C6.S4",
+    "C15.S4"
+   ],
+   "establishes": "Pius accepts Greek and Latin teachers from before the schism but not later ones; the monk admits the Latins were then orthodox.",
+   "limit": "A character in a union writer's dialogue wins the point. The monk's concession is written for him."
+  },
+  {
+   "id": "p3",
+   "label": "Why Rome should be first",
+   "ref": "Dialogue, on the fifth chapter of the decree",
+   "lines": [
+    60440,
+    60600
+   ],
+   "anchor": {
+    "line": 60493,
+    "words": "Verumtamen in Dei Ecclesia"
+   },
+   "speaker": "The Catholic priest, answering the monk",
+   "questions": [
+    "C6.S2",
+    "C15.S4"
+   ],
+   "establishes": "The Pope is counted as one of the patriarchs, yet the Church needs a head; Christ made Peter first and his successors share that rule.",
+   "limit": "One Greek unionist's defence of the decree. Orthodox opponents, here voiced by the monk, did not accept it."
+  },
+  {
+   "id": "p4",
+   "label": "The five differences, listed by an opponent",
+   "ref": "Dialogue, the monk's summary",
+   "lines": [
+    58790,
+    58860
+   ],
+   "anchor": {
+    "line": 58808,
+    "words": "Latini dicunt, « Spiritum sanctum"
+   },
+   "speaker": "The monk Rhacendytes, an opponent of union",
+   "questions": [
+    "C15.S4",
+    "C3.S5",
+    "C7.S2",
+    "C6.S2"
+   ],
+   "establishes": "He lists Latin and Greek positions on the Spirit's procession, unleavened bread, purgatory, the saints after death and the pope.",
+   "limit": "An anti-union character's short version, written by a unionist who goes on to answer it."
+  },
+  {
+   "id": "p5",
+   "label": "Mark's case stated and answered",
+   "ref": "Response to Mark, preface",
+   "lines": [
+    61126,
+    61300
+   ],
+   "anchor": {
+    "line": 61165,
+    "words": "Quoniam igitur ad nos etiam nuper"
+   },
+   "speaker": "Joseph, quoting Mark of Ephesus",
+   "questions": [
+    "C6.S3",
+    "C15.S4"
+   ],
+   "establishes": "Joseph says Mark claims others agreed for promises and honours while he refused; he proposes testing Mark's words against the saints' theology.",
+   "limit": "Mark's words appear only as Joseph quotes and frames them. It is a polemical reply."
+  },
+  {
+   "id": "p6",
+   "label": "A short account of the Council of Florence",
+   "ref": "Synaxarion appended to the hymn",
+   "lines": [
+    66510,
+    66834
+   ],
+   "anchor": {
+    "line": 66558,
+    "words": "Sancte hec, magnaque synodus facia est"
+   },
+   "speaker": "John Plusiadenos, narrating",
+   "questions": [
+    "C6.S3",
+    "C3.S5",
+    "C6.S2"
+   ],
+   "establishes": "Pope Eugenius gathered it; five points were debated; the decree was signed and sworn in Latin and Greek; Mark refused to sign and later opposed it.",
+   "limit": "A supporter's summary with harsh words for Mark. The numbers of those present and the dates need checking."
+  }
+ ]
+}
