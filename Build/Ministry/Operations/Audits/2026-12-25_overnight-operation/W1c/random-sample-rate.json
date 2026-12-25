@@ -1,0 +1,59 @@
+{
+ "seed": 20261225,
+ "worlds": {
+  "ijc": {
+   "pool": 44,
+   "sample": 12,
+   "any_fault": 4,
+   "serious_fault": 4,
+   "not_checkable": 0
+  },
+  "hal": {
+   "pool": 65,
+   "sample": 12,
+   "any_fault": 6,
+   "serious_fault": 0,
+   "not_checkable": 0
+  },
+  "pahc": {
+   "pool": 49,
+   "sample": 12,
+   "any_fault": 4,
+   "serious_fault": 2,
+   "not_checkable": 1
+  },
+  "rzg": {
+   "pool": 43,
+   "sample": 12,
+   "any_fault": 6,
+   "serious_fault": 5,
+   "not_checkable": 0
+  },
+  "witt": {
+   "pool": 114,
+   "sample": 12,
+   "any_fault": 4,
+   "serious_fault": 1,
+   "not_checkable": 0
+  }
+ },
+ "all": {
+  "pool": 315,
+  "sample": 60,
+  "any_fault": 24,
+  "serious_fault": 12,
+  "not_checkable": 1,
+  "any_fault_percent": 40,
+  "any_fault_95_percent_range": [
+   29,
+   53
+  ],
+  "any_fault_percent_weighted_by_pool": 39,
+  "serious_fault_percent": 20,
+  "serious_fault_95_percent_range": [
+   12,
+   32
+  ],
+  "serious_fault_percent_weighted_by_pool": 16
+ }
+}

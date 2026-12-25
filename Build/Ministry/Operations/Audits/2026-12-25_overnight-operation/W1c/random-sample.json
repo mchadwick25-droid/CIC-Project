@@ -1,0 +1,91 @@
+{
+ "seed": 20261225,
+ "frame": "records in screening.csv whose source W1c had not opened at 1714166c",
+ "worlds": {
+  "ijc": {
+   "pool": 44,
+   "sample": [
+    "ijc.contested.damasine-decretals",
+    "ijc.demo.bread-and-cup",
+    "ijc.dw.how-we-read",
+    "ijc.figure.marcian",
+    "ijc.force.chalcedon-failed-consensus",
+    "ijc.force.inherited-episcopal-church",
+    "ijc.force.transmission-schism-selection",
+    "ijc.force.western-collapse",
+    "ijc.gravity.church-state-alliance",
+    "ijc.term.nea-rhome",
+    "ijc.term.presbeia",
+    "ijc.term.primatus"
+   ]
+  },
+  "hal": {
+   "pool": 65,
+   "sample": [
+    "hal.dw.jesus",
+    "hal.dw.record",
+    "hal.figure.damasus",
+    "hal.figure.fabiola",
+    "hal.force.jerome-arrival",
+    "hal.gravity.hebraica-veritas",
+    "hal.gravity.marcella-authority",
+    "hal.term.exegesis-as-practiced-authority",
+    "hal.term.matrona",
+    "hal.term.origenism",
+    "hal.term.praefatio",
+    "hal.term.scriptorium"
+   ]
+  },
+  "pahc": {
+   "pool": 49,
+   "sample": [
+    "pahc.contested.didache-dating",
+    "pahc.demo.honest-limit-material-remains",
+    "pahc.demo.identity-collision-someone-like-me",
+    "pahc.figure.ignatius",
+    "pahc.figure.pliny",
+    "pahc.force.apostolic-testimony-inheritance",
+    "pahc.force.selective-canonization",
+    "pahc.force.systematic-theological-mode-elsewhere",
+    "pahc.story.one-eucharist-under-bishop",
+    "pahc.story.two-ways-catechumen",
+    "pahc.term.ministrae",
+    "pahc.term.two-ways"
+   ]
+  },
+  "rzg": {
+   "pool": 43,
+   "sample": [
+    "rzg.core.the-reformed-cities-zurich-and-geneva",
+    "rzg.figure.beza",
+    "rzg.figure.calvin",
+    "rzg.force.counter-reformation-sustained-pressure",
+    "rzg.force.marburg-colloquy",
+    "rzg.force.second-helvetic-confession-heidelberg-catechism",
+    "rzg.force.selective-reception-four-descendant-traditions",
+    "rzg.force.transmission-author-gravity-genre-asymmetries",
+    "rzg.term.disputation",
+    "rzg.term.excommunication",
+    "rzg.term.heads-of-agreement",
+    "rzg.term.mutual-consent"
+   ]
+  },
+  "witt": {
+   "pool": 114,
+   "sample": [
+    "witt.figure.luther",
+    "witt.force.confessional-territorial-transformation",
+    "witt.gravity.promise-and-sign",
+    "witt.story.household-catechism-lesson-typical-practice",
+    "witt.term.assurance",
+    "witt.term.free-will",
+    "witt.term.grace",
+    "witt.term.sacrament-of-the-altar",
+    "witt.term.sects-and-new-spirits",
+    "witt.term.the-devil",
+    "witt.term.the-keys",
+    "witt.term.the-two-governments"
+   ]
+  }
+ }
+}

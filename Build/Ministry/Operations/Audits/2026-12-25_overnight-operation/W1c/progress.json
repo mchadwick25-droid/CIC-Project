@@ -1,56 +1,59 @@
 {
  "workstream": "W1c",
- "updated_utc": "2026-12-25T06:30Z",
+ "updated_utc": "2026-12-25T07:49Z",
  "done": [
-  "screening of all five worlds",
-  "all witness, contested, limit, story and figure records read; force and gravity records read outside witt",
-  "source checks on 217 records, with a per-world fault rate",
-  "candidate records with gate checks",
-  "repeats listed in world cores, facilitator briefs and site text"
+  "correction pass on every candidate, following both reviews",
+  "safeguards compared with the originals and restored",
+  "candidates rewritten as minimal edits",
+  "random sample of 60 records, 12 a world, with sources opened",
+  "gates run on all five worlds: nothing new"
  ],
  "in_progress": [],
  "remaining": [
-  "witt terms: searched for absence claims only",
-  "witt forces and gravities: first part of each description read",
-  "sources not opened for most terms, forces, gravities and many figures (fault-rate.json, opened_by_type)"
+  "candidates for the 23 faults found by the random sample",
+  "255 screened records with no source check"
  ],
  "blockers": [],
  "counts": {
   "screened": 530,
-  "findings": 109,
+  "findings": 134,
+  "withdrawn": 2,
+  "held_for_mark": 15,
   "findings_by_status": {
    "candidate_prepared": 100,
-   "examined": 1,
-   "source_verified": 7,
+   "examined": 3,
+   "source_verified": 30,
    "unresolved": 1
   },
   "findings_by_severity": {
-   "blocking": 27,
-   "major": 66,
-   "minor": 16
+   "blocking": 21,
+   "major": 77,
+   "minor": 34
   },
-  "candidate_files": 118,
-  "examined_correct": 119
+  "candidate_files": 120,
+  "examined_correct": 154
  },
  "paths": [
   "SUMMARY.md",
-  "build_outputs.py",
   "candidates",
-  "data_1_ijc.py",
-  "data_2_hal.py",
-  "data_3_pahc.py",
-  "data_4_rzg.py",
-  "data_5_witt.py",
-  "data_6_second_pass.py",
-  "data_7_third_batch.py",
+  "correction_pass.py",
+  "corrections.py",
+  "draw_sample.py",
   "examined-correct.jsonl",
   "fault-rate.json",
   "fault_rate.py",
   "findings.jsonl",
-  "finish.py",
+  "first-pass",
+  "guard_check.py",
   "progress.json",
+  "random-sample-rate.json",
+  "random-sample-results.jsonl",
+  "random-sample.json",
+  "render_minimal.py",
+  "sample_results.py",
   "screen.py",
   "screening.csv",
+  "update_findings.py",
   "validate.py",
   "validation.md",
   "validation_hal.json",

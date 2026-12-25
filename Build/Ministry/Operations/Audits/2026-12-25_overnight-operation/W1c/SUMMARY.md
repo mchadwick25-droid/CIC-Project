@@ -1,67 +1,99 @@
 # W1c summary: ijc, hal, pahc, rzg, witt
 
-Proposed work for review. Nothing here is approved. Details: `findings.jsonl`, `candidates/`, `examined-correct.jsonl`, `fault-rate.json`, `validation.md`.
+Proposed work for Mark's review. Nothing here is approved. This is the second pass, after both reviews. Details: `findings.jsonl` (each finding carries the reviewers' verdicts and what changed), `candidates/`, `random-sample-results.jsonl`, `validation.md`.
 
-**Main pattern.** The quotations hold up. What fails is the speaker's statement that something is missing. A world tells a visitor "we have no such thing", and a source it already cites, or one the corpus map gives it, has it. These often fall on personal questions: grief, divorce, forgiving, unbelief, slavery, women and the Jews.
+**Main pattern.** The quotations hold up. What fails is the speaker's statement that something is missing. A world tells a visitor "we have no such thing", and a source it already cites has it. These often fall on personal questions: grief, divorce, forgiving, unbelief, slavery, women and the Jews.
 
-## Fault rate
+## How many records have a fault?
 
-| World | Source opened | Held | Faulty | Root faults | Other records repeating a fault | Records about nothing (missing) |
-|---|---|---|---|---|---|---|
-| ijc | 44 | 25 | 19 | 19 | 8 | 0 |
-| hal | 36 | 17 | 19 | 16 | 5 | 1 |
-| pahc | 53 | 26 | 27 | 27 | 10 | 1 |
-| rzg | 42 | 21 | 20 | 16 | 7 | 1 |
-| witt | 42 | 24 | 18 | 15 | 8 | 0 |
-| All | 217 | 113 | 103 | 93 | 38 | 3 |
+**The fair estimate: about two in five have some fault, and about one in five a serious one.** I drew 60 records at random, 12 a world, from the 315 whose source had not been opened (seed 20261225), and opened the sources.
 
-One rzg record is faithful in its own quotation and repeats a fault, so it is counted in neither column.
+| World | Drawn from | Any fault | Serious fault |
+|---|---|---|---|
+| ijc | 44 | 4 of 12 | 4 of 12 |
+| hal | 65 | 6 of 12 | 0 of 12 |
+| pahc | 49 | 4 of 12 | 2 of 12 |
+| rzg | 43 | 6 of 12 | 5 of 12 |
+| witt | 114 | 4 of 12 | 1 of 12 |
+| **All** | **315** | **24 of 60 (40%; range 29 to 53%)** | **12 of 60 (20%; range 12 to 32%)** |
 
-**Do not read this as "half the records are wrong".** I opened sources first for the records most likely to fail, so the rate for all records should be lower; I have not measured it. "Faulty" also runs from a wrong word to a false statement. "Held" means the claims named in `examined-correct.jsonl` match the source. It does not mean that every line of the record was checked.
+- Weighted by the size of each world's pool, the figures are 39% and 16%.
+- Twelve a world is too few to compare the worlds.
+- One record rests on modern scholars the Library does not hold (`pahc.contested.didache-dating`), so I could not test it. It is counted as having no fault found.
+- I drew, opened and judged these myself. No reviewer has seen them.
 
-109 findings: 27 blocking, 66 major, 16 minor. Eleven were already logged as open, fully or in part. Severity is my own judgment.
+**The risk-ordered rate is separate.** I took the records most likely to fail first, so it says nothing about the rest: of 218 opened, 104 were faulty, 81 of them seriously. The 104 come from 91 separate mistakes.
+
+## What changed in this pass
+
+- **Two findings withdrawn:** W1c-005 (the baptism chapter is outside the licence) and W1c-008 (the circus is in Rufinus, about 402).
+- **Two missed faults added, with candidates:** `ijc.dw.room-for-hesitation` (110) and `rzg.witness.triple-refusal` (111). The random sample adds 23 more (112 to 134), with wording but no candidates.
+- **Every text change the reviewers asked for is made.** The commonest was a use note or position that kept the old claim after the text had changed.
+- **Candidates are now the smallest edit to each original**, so a comparison shows only the real changes. There are 120.
+- **Severity:** I took the reviewers' lower grade on 13 findings. They differ on eight, and both grades are recorded: 004, 007, 015, 033, 034, 040, 054, 055.
+
+Findings now: 134, two withdrawn. Of the rest, 21 are blocking, 77 major and 34 minor.
+
+## Safeguards
+
+`guard_check.py` lists every guard a candidate drops, rewords or adds. **Put back:**
+
+| Record | Guard |
+|---|---|
+| `ijc.limit.earlier-windows` | martyrdom sought among us |
+| `hal.dw.inner-life` | that Jerome forgave his enemies |
+| `hal.demo.hell` | the line "treated no living person's end as sealed" |
+| `pahc.witness.prayer-and-struggle` | a teaching about forgiving someone unrepentant |
+| `pahc.witness.god-and-argument` | that a council settled a question about God's nature |
+| `rzg.witness.defending-the-anabaptist-suppression` | that Scripture alone settles the church-city question |
+
+**Added where new text brings in harsh words:**
+
+| Subject | Records | The voice must not |
+|---|---|---|
+| Seeking death | `ijc.limit.earlier-windows`, `witt.demo.true-priests-by-no-ordination` | praise it or offer it to copy |
+| Forgiving | `ijc.limit.inner-life`, `pahc.witness.prayer-and-struggle` | tell a harmed person to forgive or go back |
+| Marriage and force | `hal.demo.marriage-ending`, `hal.dw.marriage-ending` | use the ruling as advice, or pass on Jerome's doubts about a woman who said she was forced |
+| Grief | `hal.demo.suffering` | call a visitor's tears unbelieving |
+| A child's death | `ijc.demo.ordinary-day`, `ijc.limit.f5-ordinary-day` | pass on praise for a mother who would sooner see her child die than use a charm |
+| Hell and election | `hal.demo.hell`, `hal.dw.hell`, `rzg.demo.predestination-and-dread` | tell anyone that they are lost or not chosen |
+| The Jews | `hal.dw.what-jerome-said-of-the-jews`, `pahc.witness.what-we-said-of-the-jews`, `witt.limit.1543-treatise-not-held` | repeat the charges as true |
+| Slavery | `hal.limit.f5-enslaved` | treat Jerome's instructions as proof of how women were treated |
+
+Two stories came out of spoken text for safety: a woman at Edessa hurrying to her death, and Leo on forgiving (he speaks to people who had jailed others).
 
 ## Most serious
 
-1. **Published site text.** The ijc page says Constantine "had once persecuted" the church. Lactantius says his first act as emperor was to restore Christian worship. The records repeat it (`ijc.story.vision-and-alliance`, `ijc.figure.constantine`, `ijc.force.constantine-alliance`).
-2. `hal.demo.marriage-ending` and `hal.dw.marriage-ending` tell a visitor there was no ruling on remarriage. Jerome's Letter 55 is that ruling.
-3. `hal.demo.suffering` tells a grieving visitor that weeping was never called faithless. Jerome called it "unbelieving".
-4. `pahc.witness.prayer-and-struggle` says the manual has nothing on someone who will not be reconciled. Its first chapter says to bless those who curse you and pray for your enemies.
-5. `pahc` says no enslaved person and no woman speaks in its texts. In the account of Justin's trial, Euelpistus and Charito both do.
-6. `pahc.demo.lament-suffering` says no answer was ever given on why God allows suffering. Justin gives one.
-7. `ijc.demo.woman-authority` says no woman held a church office. Chalcedon canon 15 regulates ordaining deaconesses.
-8. `ijc.limit.earlier-windows` says martyrdom was not sought in these years. Sozomen and Socrates tell of a woman at Edessa who hurried to it with her child.
-9. `rzg.gravity.council-led-authority-vs-consistorial-independence` says the two cities' ways of discipline "never had occasion to meet". In 1553 Calvin asked Zurich for support on exactly this.
-10. `rzg.witness.defending-the-anabaptist-suppression` admits "civil force" and never says it meant drowning. The council's sentence on Felix Manz (January 1527) is in the Library. No voiced record tells that Geneva burned Servetus. `rzg.witness.triple-refusal` also says only "civil force".
-11. `witt.demo.the-way-in` explains how a person joined and leaves out baptism. `witt.limit.record-thinnest` says it cannot report what the parish visits found; Luther did.
-12. No record of `pahc` or `hal` tells what their writers said against the Jews.
+1. **Published site text.** The ijc page says Constantine "had once persecuted" the church. Lactantius says his first act was to restore Christian worship (071).
+2. `hal.demo.marriage-ending` and `hal.dw.marriage-ending` say there was no ruling on remarriage. Jerome gave one (017, 018).
+3. `hal.demo.suffering` tells a grieving visitor that weeping was never called faithless. Jerome called it "unbelieving" (016).
+4. `pahc.demo.lament-suffering` says no answer was ever given on suffering. Justin gives one (035).
+5. `rzg.witness.defending-the-anabaptist-suppression` and `triple-refusal` say only "civil force". The council ordered drowning (040, 111).
+6. From the sample: `ijc.force.chalcedon-failed-consensus` says Egypt rejected the council at once and that this edition lacks the scene. Canon XXX has it, and says that the bishops asked to wait (114).
 
-## Needs a decision before use
+## Held for Mark
 
-- `pahc.gravity.martyrdom-meaning` and `pahc.gravity.boundary-drawing` rest on "only two witnesses" and "no other voice". Polycarp, Justin and Hermas supply more. The "Strand A only" labels depend on those claims, so I drafted nothing for them.
-- The 1543 limit (`witt`) sits under an existing ruling. The candidate adds letters and does not describe the treatise.
-- `ijc.dw.baptism-threshold` needs the Confessions licence widened by one chapter (IX.6).
-- The two new records on the Jews, and the Servetus story, are new content, not corrections. They are left as they were.
-- Katharina Zell's writings are in the Library. Entry OG-1 places her outside `witt`, and I left that boundary alone.
+Do not use these until he decides. The finding says what the question is.
+- **Licence or mapping:** 005, 006 (usable now without Chrysostom), 012, 013, 023, 024, 036.
+- **New records:** 041 (Servetus), 063 and 065 (the Jews).
+- **Wording or a standing rule:** 043, 054 to 056, 058.
+- `pahc.gravity.martyrdom-meaning` and `boundary-drawing` rest on "only two witnesses", which is wrong (086, 087). No draft.
 
 ## Coverage
 
 | World | Records | Screened | Findings | Candidates |
 |---|---|---|---|---|
-| ijc | 158 | 88 | 21 | 21 |
-| hal | 163 | 101 | 20 | 26 |
-| pahc | 151 | 102 | 29 | 27 |
-| rzg | 122 | 84 | 21 | 24 |
-| witt | 263 | 155 | 18 | 20 |
+| ijc | 158 | 88 | 26 | 22 |
+| hal | 163 | 101 | 26 | 26 |
+| pahc | 151 | 102 | 32 | 27 |
+| rzg | 122 | 84 | 28 | 25 |
+| witt | 263 | 155 | 22 | 20 |
 
-"Records" includes quotes and sources, which were not screened. Candidate counts include new source records.
-
-- **Read in full:** all witness, contested, limit, story and figure records in the five worlds, all force and gravity records outside `witt`, and the `pahc` terms.
-- **Read in part:** `witt` force and gravity descriptions, first part only. The 72 `witt` terms were only searched for sentences that claim something is absent or unique.
-- **Source not opened:** `fault-rate.json` gives the count by record type. The gaps are largest in terms, forces, gravities and figures. Claims that rest on modern scholarship not held in the Library, such as most dating disputes, could not be checked.
+"Records" includes quotes and sources, which were not screened. After both passes, 255 screened records still have no source check.
 
 ## Limits
 
-- No independent reviewer has read these findings or candidates.
-- Repeats in world cores, facilitator briefs and site text are listed under `dependencies` where I found them. That was a phrase search, so a repeat in other words may be missed.
-- Candidates add no new gate defects beyond the expected draft status. The gates do not test whether a claim is true.
+- No reviewer has read the corrected candidates or the random sample.
+- Rufinus and the Zurich council acts were read in machine scans, and the English is mine.
+- Leisnig and Bremen rest on modern editors' summaries.
+- The gates do not test whether a claim is true.
