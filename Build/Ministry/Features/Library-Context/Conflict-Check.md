@@ -35,7 +35,7 @@ So all 7 look like real disagreements that the audit had missed. No person has r
 
 ## Where it fails
 
-The search is the weak part. It put the logged proof in front of the reader for 14 of the 34 serious cases. It reached the right text for 22. Of 1,976 places shown, 57 were used in a finding, so about 97% of what the reader reads is noise.
+The search is the weak part. Read by hand, it put the logged proof in front of the reader for 12 of the 34 serious cases, and the reader caught 11 of them. `Conflict-Diagnosis.md` gives the causes of the misses. Of 1,976 places shown, 57 were used in a finding, so about 97% of what the reader reads is noise.
 
 ## Time and cost, held-back half (150 items)
 
