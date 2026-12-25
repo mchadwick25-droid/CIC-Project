@@ -1,25 +1,26 @@
 {
  "workstream": "W1e",
- "updated_utc": "2026-12-25T08:25Z",
+ "updated_utc": "2026-12-25T08:45Z",
  "done": [
   "133 claim records of rzg and witt that W1c left",
-  "candidates for every blocking and major fault",
-  "candidates for W1c-125 to 134",
-  "guards, gates and quoted passages checked"
+  "fourth review applied: grades, four candidates on hold, three changes, one missed fault added"
  ],
  "in_progress": [],
  "remaining": [
-  "no reviewer has read this work"
+  "the four candidates on hold",
+  "review of the images candidate and the three changed ones"
  ],
  "blockers": [],
  "counts": {
   "records_opened": 133,
-  "findings": 58,
-  "candidate_prepared": 36,
+  "findings": 59,
+  "candidate_prepared": 33,
   "source_verified": 22,
-  "examined_correct": 76,
-  "candidate_records": 46,
-  "new_source_records": 5
+  "unresolved": 4,
+  "examined_correct": 75,
+  "candidate_records": 43,
+  "new_source_records": 5,
+  "on_hold": 4
  },
  "paths": [
   "SUMMARY.md",
@@ -27,6 +28,8 @@
   "examined-correct.jsonl",
   "fault-rate.json",
   "candidates",
-  "validation.md"
+  "validation.md",
+  "on-hold",
+  "review4_verdicts.json"
  ]
 }

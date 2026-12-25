@@ -27,7 +27,7 @@ sources:
   locus: "'.thinness': 'we can tell you exactly what a household was to do, morning, table, and night... but whether any household actually carried it out the way the catechism asks is not something our own record speaks to from inside'"
   license: public-domain
 - source_id: witt.source.luther-letters-currie
-  locus: "cic/texts/luther_letters-of-martin-luther_currie1908.txt, lines 13090-13096, 14036-14073, 19196-19204, 26632-26665"
+  locus: "cic/texts/luther_letters-of-martin-luther_currie1908.txt, lines 13090-13096, 14036-14073, 19196-19204, 26652-26653"
   license: public-domain
 retrieval:
   tier: 2

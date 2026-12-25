@@ -1,0 +1,303 @@
+{
+ "W1e-001": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "The treatise is held, in English, and is mapped to this world. But the sentence is a stale note about holdings; the teaching in the entry is right. The second reviewer graded such notes minor (W1c-128).",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-002": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "The trial papers hold Bolsec's requests from prison and the sentence. The answer says that only Calvin's side survives.",
+  "candidate": "sound",
+  "candidate_check": "The corpus map row for this volume covers the Servetus papers (from lines 1191, 29303 and 47410), not lines 10240-16960. The world and author fit, but the map needs a row."
+ },
+ "W1e-003": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "The register says that he was led to prison the same day. The record tells the quarrel and not what was done to the man.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-004": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Calvin writes to Bullinger, 'I feel grieved beyond measure that there is not a better understanding between us'. A count of two hides this.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-005": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Zwingli in 1530: 'the true body of Christ is present by the contemplation of faith'. He denies the natural body in the same place, and the candidate says both.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-007": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Calvin calls God's call 'the evidence of election' and tells people to 'cleave to those posterior signs'. 'The only evidence' is false. The confession, chapter XI, does deny that the human nature is everywhere.",
+  "candidate": "sound",
+  "candidate_check": "The guard for anxious visitors is kept, and a second one is added."
+ },
+ "W1e-008": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "The councils' final text says that the Consistory takes nothing from the authority of the city. The council of March 1543 ruled that it could only admonish.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-009": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Calvin himself says that Farel and Viret had overthrown the old church shortly before he came. Farel's letters to Zwingli are in Herminjard volume 2, so 'no contact' is false.",
+  "candidate": "sound",
+  "candidate_check": "Cite Herminjard volume 2 (for example lines 883 and 17576) for Farel's letters. The candidate names no source for them."
+ },
+ "W1e-010": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Schaff: written in 1562 'for his own use'. The cause given in the record has no source.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-011": {
+  "verdict": "confirmed_with_changes",
+  "severity_after_review": "major",
+  "reasons": "The final text of 1541 did not set down independence, and Kidd reports 'banishment and executions'.",
+  "candidate": "needs a change",
+  "candidate_check": "The executions rest on the modern editor's one-sentence summary of registers that are not held. Say so in the text, or at least in the record."
+ },
+ "W1e-012": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "No one attacked the articles; Zwingli dared them to. The decree told other priests to preach only what Scripture could prove, not to preach his articles.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-013": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "'Defended, article by article' is loose about procedure. It does not carry the wrong account of the decree that makes 012 serious.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-014": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "What the record says is mostly true: the organs did fall silent. It is graded too low and gives no dates. 'No voice' has no source.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-022": {
+  "verdict": "confirmed",
+  "severity_after_review": "blocking",
+  "reasons": "I read the record first, then the preface. Parents and employers were to refuse food and drink, and to say that the government would banish such people. 'We did not drive anyone toward it by force' is false, and it is said to a visitor who asks how they would have been treated. The same preface says that no one can be forced to believe, and the candidate keeps that.",
+  "candidate": "sound",
+  "candidate_check": "It reports what was ordered and does not say that it was done. The guard is right."
+ },
+ "W1e-023": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "The same denial, in the world core.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-024": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "The Recess says that the Emperor refuted the confession and gave the princes until 15 April. An account of how the dispute was decided must say so.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-025": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "'They say nothing on it in either direction' is false. The preface says that Moses teaches 'how all creatures were made', and the Table Talk says that as God made it, 'even so it is'.",
+  "candidate": "sound",
+  "candidate_check": "It still declines the question of science, which is right."
+ },
+ "W1e-026": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Luther names Henry of Zutphen, Tauber and George the bookseller. The record's own positions contradict 'exactly one case'.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-027": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "The spoken text already says 'mostly' and already uses two letters. Only one line under tensions says 'everything'.",
+  "candidate": "needs a change",
+  "candidate_check": "The cited lines 26632-26665 include Luther blaming the Jews for his illness and planning to banish them. Narrow the citation to 26652-26653, or add a guard."
+ },
+ "W1e-028": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Luther's letter of February 1546 quotes a second saying of hers: 'This book tells all about me'.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-029": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "He also wrote the Apology, which this world quotes throughout. The guard forbade saying so.",
+  "candidate": "sound",
+  "candidate_check": "Reworded guard is good: it names the four sources and marks the Table Talk as other people's notes."
+ },
+ "W1e-030": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Extracts of the Instructions and of Luther's preface are in Kidd No. 96. 'Only through references' is false.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-031": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "A stale note about what the Library holds, in a record that no voice speaks.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-032": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "The Edict of Worms, article 31, orders the books burned. 'None did' is false.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-033": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Luther, 1526: 'there is clamor for German masses and services everywhere'.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-034": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "The third report is a small matter. What makes this serious is the pressure that is left out.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-035": {
+  "verdict": "confirmed_with_changes",
+  "severity_after_review": "major",
+  "reasons": "Smalcald Articles, 1537: 'The first and chief article'. 'After 1531 only in hymn and Table Talk' is false.",
+  "candidate": "needs a change",
+  "candidate_check": "Half finished: use_note still says 'traced from the 1517 disputation to 1531', and the years still end in 1531."
+ },
+ "W1e-036": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "An omission from a summary of the princes' changing part. Nothing in the sentence is false.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-037": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Luther writes to Strassburg that he is 'delighted to hear of the marriages of the priests, monks, and nuns among you'. 'Reaches only Wittenberg and the knights' is false.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-038": {
+  "verdict": "confirmed_with_changes",
+  "severity_after_review": "major",
+  "reasons": "'We never force it' leaves out that the Supper was tied to being examined and absolved.",
+  "candidate": "candidate_faulty",
+  "candidate_check": "It overstates. The confession says 'it is not usual' to give the Supper otherwise; the candidate says 'no one came'. Use: 'It was not our custom to give the Supper to anyone who had not been examined and absolved.'"
+ },
+ "W1e-039": {
+  "verdict": "confirmed_with_changes",
+  "severity_after_review": "major",
+  "reasons": "Luther did use the word of his own duty: 'my conscience will not allow me to leave the truth in the lurch'. The main sense stands.",
+  "candidate": "candidate_faulty",
+  "candidate_check": "Two faults. The short meaning now reads 'A court first, not a guide', which repeats the error; use 'A court first, and also a guide'. And 'must not act against it' rests on the Worms answer, which the world core bars in any wording; the two letters cited do not say it. The guard itself is well reworded."
+ },
+ "W1e-040": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "The Formula of Concord gives it a chapter. 'Nowhere taught as a subject' is false for this world's own years.",
+  "candidate": "sound",
+  "candidate_check": "The years should run past 1531."
+ },
+ "W1e-041": {
+  "verdict": "confirmed_with_changes",
+  "severity_after_review": "major",
+  "reasons": "Luther's history of Henry of Zutphen and his letter of 1523 are both held.",
+  "candidate": "candidate_faulty",
+  "candidate_check": "Half finished: line 33 still says 'our library holds only this one ballad', and the years are still 1523 to 1523."
+ },
+ "W1e-042": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Smalcald Articles: 'the Pope is the very Antichrist'. The entry forbade the voice to say that this was taught.",
+  "candidate": "sound",
+  "candidate_check": "The new guard is better than the old one: it protects Catholics today without denying the past."
+ },
+ "W1e-043": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "A count of voices in the Library, in a side note. The teaching on prayer is not touched.",
+  "candidate": "candidate_faulty",
+  "candidate_check": "Half finished: the divergence note still says 'the one non-founder voice in our library'."
+ },
+ "W1e-044": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "The preface describes the time before the catechism, so the balance of the contest does not change. The worker says this too.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1e-016": {
+  "verdict": "confirmed",
+  "severity_after_review": "minor",
+  "reasons": "Council papers read 'unser cristenlich reformacion'.",
+  "candidate": "none",
+  "candidate_check": ""
+ },
+ "W1e-019": {
+  "verdict": "confirmed",
+  "severity_after_review": "minor",
+  "reasons": "Beza did come to Zurich. But 'the first document that the two churches made together' is a new claim that nobody has tested; say 'a document'.",
+  "candidate": "none",
+  "candidate_check": ""
+ },
+ "W1e-045": {
+  "verdict": "confirmed",
+  "severity_after_review": "minor",
+  "reasons": "Smalcald Articles mention transubstantiation.",
+  "candidate": "none",
+  "candidate_check": ""
+ },
+ "W1e-046": {
+  "verdict": "confirmed",
+  "severity_after_review": "minor",
+  "reasons": "The letter of 1523 names both men.",
+  "candidate": "none",
+  "candidate_check": ""
+ },
+ "W1e-049": {
+  "verdict": "confirmed",
+  "severity_after_review": "minor",
+  "reasons": "Kidd No. 38 has the bull in extracts.",
+  "candidate": "none",
+  "candidate_check": ""
+ },
+ "W1e-055": {
+  "verdict": "confirmed",
+  "severity_after_review": "minor",
+  "reasons": "The quotation is cut short as described.",
+  "candidate": "none",
+  "candidate_check": ""
+ },
+ "W1e-057": {
+  "verdict": "confirmed",
+  "severity_after_review": "minor",
+  "reasons": "The Small Catechism says that whoever does not believe the words is unprepared.",
+  "candidate": "none",
+  "candidate_check": ""
+ }
+}

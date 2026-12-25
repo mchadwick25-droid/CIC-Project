@@ -4,11 +4,12 @@
   "held": 10,
   "any_fault": 21,
   "any_fault_pct": 68,
-  "serious_fault": 13,
-  "serious_fault_pct": 42,
+  "serious_fault": 10,
+  "serious_fault_pct": 32,
+  "serious_fault_as_first_graded": 13,
   "blocking": 0,
-  "major": 13,
-  "minor": 8,
+  "major": 10,
+  "minor": 11,
   "separate_faults_new_here": 14,
   "faults_repeating_a_W1c_finding": 4,
   "by_type": {
@@ -44,15 +45,16 @@
  },
  "witt": {
   "source_opened": 102,
-  "held": 66,
-  "any_fault": 36,
-  "any_fault_pct": 35,
-  "serious_fault": 23,
-  "serious_fault_pct": 23,
+  "held": 65,
+  "any_fault": 37,
+  "any_fault_pct": 36,
+  "serious_fault": 19,
+  "serious_fault_pct": 19,
+  "serious_fault_as_first_graded": 23,
   "blocking": 1,
-  "major": 22,
-  "minor": 13,
-  "separate_faults_new_here": 14,
+  "major": 18,
+  "minor": 18,
+  "separate_faults_new_here": 15,
   "faults_repeating_a_W1c_finding": 8,
   "by_type": {
    "contested_claim": {
@@ -84,8 +86,8 @@
     "held": 1
    },
    "term": {
-    "faulty": 11,
-    "held": 51
+    "faulty": 12,
+    "held": 50
    },
    "world_core": {
     "faulty": 1,

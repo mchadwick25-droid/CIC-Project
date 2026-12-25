@@ -66,7 +66,7 @@ for rid, spec in mod.EDITS.items():
     new, _ = front(text)
     a, b = dict(leaves(orig)), dict(leaves(new))
     ch = [k for k in b if a.get(k) != b[k]] + [k for k in a if k not in b]
-    out = H / "candidates" / W / f"{rid}.md"; out.write_text(text, encoding="utf-8")
+    out = H / ("on-hold" if rid in getattr(mod, "HOLD", ()) else "candidates") / W / f"{rid}.md"; out.write_text(text, encoding="utf-8")
     print(rid, ch)
 for rid, body in getattr(mod, "NEW", {}).items():
     (H / "candidates" / W / f"{rid}.md").write_text(body, encoding="utf-8"); front(body); print("new", rid)

@@ -80,7 +80,7 @@ EDITS = {
              "Two letters of Luther's from 1530 say that young people were learning the catechism and praying. The one home we do see is our founder's own. His letters speak of his wife's Bible reading, of his small children, and of the beer she praised. That is one house, and not a common one. No ordinary household speaks for itself."),
             ("everything we can say about daily life describes what was commanded, not what was done -- and our own record cannot close that gap from the inside",
              "most of what we can say about daily life describes what was commanded, not what was done -- our founder's letters show his own home, and no ordinary one")],
-  "sources": [(CU, f"{CUR}, lines 13090-13096, 14036-14073, 19196-19204, 26632-26665")]},
+  "sources": [(CU, f"{CUR}, lines 13090-13096, 14036-14073, 19196-19204, 26652-26653")]},
  "witt.figure.katharina-von-bora": {
   "edits": [("beyond the one recorded question - this library holds nothing else in her own voice", "beyond the two sayings others recorded - this library holds nothing written by her"),
             ("A student set it down, and it is the only sentence we hold spoken by a woman in her own voice.",
@@ -121,7 +121,9 @@ EDITS = {
  "witt.gravity.justified-by-faith-alone": {
   "edits": [("It persists from 1517 to 1531 in every kind of writing, but by the 1540s it thins to hymn and Table Talk only.",
              "It persists from 1517 to 1531 in every kind of writing. In the Smalcald Articles of 1537 it is still the first and chief article, of which nothing can be yielded. The Formula of Concord gives it a chapter again before our years close."),
-            ("After 1531 it is carried only in hymn and Table Talk.", "After 1531 it is carried on in the later confessional articles, in hymn and in Table Talk.")],
+            ("After 1531 it is carried only in hymn and Table Talk.", "After 1531 it is carried on in the later confessional articles, in hymn and in Table Talk."),
+            ("traced from the 1517 disputation to 1531.", "traced from the 1517 disputation to the Formula of Concord.")],
+  "set": {"years": "{from: 1517, to: 1580}"},
   "sources": [(BC, f"Smalcald Articles, Part II, Article I; Formula of Concord, chapter III ({BOC}, lines 15980-16010, 25412)")]},
  "witt.gravity.two-governments": {
   "edits": [("Under the territorial princes it changed direction three times: in 1520 the princes were summoned as priests, in 1523 came the limit of obedience, and in 1530 the princes stood as confessors.",
@@ -172,6 +174,13 @@ EDITS = {
  "witt.contested.household-catechism-reception": {
   "edits": [("That the founder believed reception was failing is Documented;", "Luther was also a visitor himself. His preface to the Small Catechism of 1529 reports what he saw in the villages before the catechism was in use, so it shows the need and not the result. That the founder believed reception was failing is Documented;")],
   "sources": [(SC, f"{BOC}, lines 18435-18450")]},
+ "witt.term.images": {
+  "edits": [("We remove them only where people begin to worship them, and never by force.", "We remove them only where people begin to worship them, and never by force. In 1522 some in Wittenberg did use force. They tore images down and burned them. Our founder came back and preached against it."),
+            ("assuming we smashed images, or forbade them outright", "assuming that our teaching called for smashing images, or forbade them outright"),
+            ("Do not assume we smashed or forbade images outright: we mean", "Do not assume that we taught people to smash images, or forbade them outright. In 1522 the council set a day to take them out of the parish church, and a crowd did not wait for it. Our founder preached against what they did. We mean"),
+            ("removed only where people began to worship them and never by force.", "removed only where people began to worship them and never by force, though a Wittenberg crowd burned some in 1522."),
+            ("a claim that Wittenberg smashed images or forbade them outright", "a claim that Wittenberg's teaching called for smashing images or forbade them outright")],
+  "sources": [("witt.source.luther-eight-wittenberg-sermons", "the editor's introduction on January and February 1522, and Luther's third sermon (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 14478-14490, 15034-15035, 15113-15116)")]},
  # Wording that W1c left without a candidate.
  "witt.figure.luther": {"edits": [("to 9 June 1532 (the prayer for rain);", "to February 1546 (his last letters);")],
   "sources": [(CU, f"Luther to Katharina, 1 February 1546 ({CUR}, lines 26626-26665)")]},
@@ -180,3 +189,6 @@ EDITS = {
  "witt.term.free-will": {"edits": [("a developed doctrine of predestination, which our texts do not carry", "a developed doctrine of predestination, which this entry does not give"), ("which our library does not develop", "which this entry does not develop")]},
  "witt.term.sects-and-new-spirits": {"edits": [("We make it against people whose own account we do not have.", "We make it against people whose own account we do not give here."), ("These names went to people whose own account we do not have.", "These names went to people whose own account we do not give here. Thomas Muentzer printed his own defence in 1524."), ("the radicals' own account of themselves -- our library does not carry it", "the radicals' own account of themselves -- this entry does not give it"), ("the radicals' own account of themselves, which our texts do not carry", "the radicals' own account of themselves, which this entry does not give")]},
 }
+
+# Held after the fourth review; written to on-hold/, not candidates/. Reasons in on-hold/README.md.
+HOLD = {"witt.term.confession-and-absolution", "witt.term.conscience", "witt.term.martyr", "witt.term.prayer"}

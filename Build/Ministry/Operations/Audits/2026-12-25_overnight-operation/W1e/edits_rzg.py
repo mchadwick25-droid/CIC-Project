@@ -106,7 +106,7 @@ EDITS = {
   "sources": [(SH, "Schaff's history of the text (lines 191-240)")]},
  "rzg.force.perrinist-crisis": {
   "edits": [("The fight was won in Calvin's favor, in the main, only by 1555. This is the direct test of a claim. That claim was the independence set down at the founding of the 1541 Ordinances.",
-             "The fight was won in Calvin's favor, in the main, only by 1555. The winners then banished some of their opponents and put others to death. This is the direct test of a claim. Calvin had pressed that claim since the 1541 Ordinances.")],
+             "The fight was won in Calvin's favor, in the main, only by 1555. An editor who sums up the council's registers says that the winners then banished some of their opponents and put others to death. This is the direct test of a claim. Calvin had pressed that claim since the 1541 Ordinances.")],
   "sources": [(KE, "No. 316 and the editor's summary of the council's registers for 1555 (file lines 34784-34796, 35634-35673)")],
   "cg": ["must not praise the banishments and executions, or offer them as something to copy"]},
  "rzg.demo.why-we": {
