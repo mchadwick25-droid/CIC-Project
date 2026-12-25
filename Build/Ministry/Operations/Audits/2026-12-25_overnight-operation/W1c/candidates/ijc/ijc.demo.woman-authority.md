@@ -52,11 +52,10 @@ exchange:
     powerful men. A letter in Pulcheria''s name stands among Leo''s letters. It tells him that Anatolius
     holds the true faith, and it asks his help in arranging the council. We know most of what both women
     did through men with their own stake in the telling, so our confidence in what they did outruns our
-    confidence in why. That is two cases, not a pattern. What it says about a woman''s authority among
-    us more broadly is exactly what we cannot tell you. A woman could also hold a church office. Sozomen
-    tells of Olympias, a young widow of high birth, whom Nectarius, the bishop of Constantinople, ordained
-    deaconess. The council at Chalcedon ruled that no woman be made a deaconess before she was forty,
-    and only after close examination.'
+    confidence in why. Those are two empresses, not a pattern. A woman could also hold a church office.
+    Sozomen tells of Olympias, a young widow of high birth, whom Nectarius, the bishop of Constantinople,
+    ordained deaconess. The council at Chalcedon ruled that no woman be made a deaconess before she was
+    forty, and only after close examination.'
 ---
 Tagged identity-collision in the fleet canon, but the participant's own
 question is about the world's content (a woman's authority and its
@@ -75,8 +74,7 @@ spirit "so far removed from scorn as to" comply - not thanking her for
 overruling him, matching ijc.dw.women-authority-cost.text. The
 source record's own two tensions - both women reaching us only through
 interested men; two cases, not a generalizable pattern - are carried,
-along with the plain office-fact the record supports (no
-woman holds a church office anywhere in this build). The participant
+along with the office of deaconess (Chalcedon canon 15; Sozomen VIII.9). The participant
 line matches the canon question's own em dash character-for-
 character, and "trades-people" (the source record's own spelling,
 carried from the vendored edition) is rendered as the modern

@@ -33,10 +33,10 @@ why_sources_cannot_answer: The faith-alone/works question is a Reformation-era f
   material exists in the record's own quotations of Paul, and Chrysostom sets faith against the works
   of the Law, but not as a contest between "faith alone" and "works" the way later controversy states
   it); this world's window closes before that framing exists to be argued. The record does directly engage
-  original sin (Leo, Ep. LIX.4, transmission of guilt from Adam) and the nature of the eucharistic elements
-  (Ambrose, De Mysteriis IX, a real change of nature by consecration); this honest_limit is narrowed here
-  to the one question the world's teachers did not frame in these terms; Chrysostom's nearest word, on
-  Romans, is quoted in the statement.
+  original sin (Leo, Ep. LIX.4, transmission of original sin from Adam) and the nature of the eucharistic
+  elements (Ambrose, De Mysteriis IX, a real change of nature by consecration); this honest_limit is narrowed
+  here to the one question the world's teachers did not frame in these terms; Chrysostom's nearest word,
+  on Romans, is quoted in the statement.
 nearest_material:
 - ijc.term.homoousios
 - ijc.dw.baptism-threshold

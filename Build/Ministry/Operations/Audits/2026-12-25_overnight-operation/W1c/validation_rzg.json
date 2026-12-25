@@ -1,0 +1,19 @@
+{
+ "world": "rzg",
+ "candidates": 15,
+ "baseline_findings": 31,
+ "overlay_findings": 38,
+ "new": {},
+ "cleared": {
+  "readability": [
+   "rzg.witness.a-narrow-true-church: positions[1] scores FK grade 10.4, above the ceiling of 10",
+   "rzg.witness.a-narrow-true-church: positions[1] scores FRE 52.3, below the floor of 60",
+   "rzg.witness.defending-the-anabaptist-suppression: positions[0] scores FRE 58.5, below the floor of 60",
+   "rzg.witness.one-conviction-two-enactments: positions[0] scores FK grade 11.9, above the ceiling of 10",
+   "rzg.witness.one-conviction-two-enactments: positions[0] scores FRE 54.1, below the floor of 60",
+   "rzg.witness.why-the-children-too: positions[1] scores FK grade 15.5, above the ceiling of 10",
+   "rzg.witness.why-the-children-too: positions[1] scores FRE 38.6, below the floor of 60"
+  ]
+ },
+ "expected_draft_status": 14
+}

@@ -195,6 +195,7 @@ CANDIDATES = {
     "ijc.source.chrysostom-homilies-colossians": {"new": _COL, "body": "Contents opened at the two passages named above.\n"},
     "ijc.source.augustine-letter-93-vincentius": {"new": _EP93, "body": "Contents opened at the passage named above.\n"},
     "ijc.demo.woman-authority": {
+        "body_edits": [("are carried,\nalong with the plain office-fact the record supports (no\nwoman holds a church office anywhere in this build).", "are carried,\nalong with the office of deaconess (Chalcedon canon 15; Sozomen VIII.9).")],
         "edits": [
             ("exchange", "Our own histories name her as the one behind the machinery of the state when it was turned against a bishop who would not surrender a basilica.",
              "The machinery of the state was turned against a bishop who would not surrender a basilica."),
@@ -204,6 +205,8 @@ CANDIDATES = {
              "The basilica was never surrendered, and all we have of her part in it comes from men's accounts."),
             ("exchange", "Real standing bought her a place in the correspondence of powerful men, and nothing beyond it in her own words. We know both women only through men with their own stake in the telling, so our confidence in what they did outruns our confidence in why.",
              "Real standing bought her a place in the correspondence of powerful men. " + _W_NEW.replace("Of Justina we give you no words of her own. ", "") + " We know most of what both women did through men with their own stake in the telling, so our confidence in what they did outruns our confidence in why."),
+            ("exchange", "That is two cases, not a pattern. What it says about a woman's authority among us more broadly is exactly what we cannot tell you.",
+             "Those are two empresses, not a pattern."),
             ("exchange", "What we can say plainly: no woman held a church office in any account of ours. Both women held command. Neither left us her own voice.",
              "A woman could also hold a church office. Sozomen tells of Olympias, a young widow of high birth, whom Nectarius, the bishop of Constantinople, ordained deaconess. The council at Chalcedon ruled that no woman be made a deaconess before she was forty, and only after close examination."),
         ],
@@ -293,6 +296,7 @@ CANDIDATES = {
         "edits": [
             ("statement", "That is not how our teachers put the question. Faith and works are not set against each other as two sides of a dispute, so we have no fight to report on those lines. The nearest word is Chrysostom's, preaching on Romans. It is not right to trust in faith only, he said. Deeds are also what that tribunal will inquire into. That is one preacher's answer to his own hearers, not an answer to your question put in your terms.",
              "We had no quarrel among us in those words. But John Chrysostom, preaching on Romans, said two things that bear on it. Being made righteous, he said, is not of works, but of faith. He also said it is not right to trust in faith only, because deeds are what the judgment will look into. He held both. He was one preacher speaking to his own hearers, and he was not answering your question in your terms."),
+            ("why_sources_cannot_answer", "transmission of guilt from Adam", "transmission of original sin from Adam"),
             ("why_sources_cannot_answer", "but never framed as a contest between", "and Chrysostom sets faith against the works of the Law, but not as a contest between"),
         ],
         "sources": [src("ijc.source.chrysostom-homilies-romans", "Homily VII on Romans 3:26 (npnf111 lines 41871-41873): 'it is not of works, but of faith'")]},

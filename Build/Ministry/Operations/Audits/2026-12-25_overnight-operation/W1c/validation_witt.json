@@ -1,0 +1,9 @@
+{
+ "world": "witt",
+ "candidates": 10,
+ "baseline_findings": 106,
+ "overlay_findings": 113,
+ "new": {},
+ "cleared": {},
+ "expected_draft_status": 7
+}

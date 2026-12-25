@@ -59,7 +59,13 @@ def build(rid, spec):
         for field, value in spec.get("set", {}).items():
             rec[field] = value
         rec["sources"] = (rec.get("sources") or []) + spec.get("sources", [])
+        if "add_relations" in spec:
+            rec["relations"] = (rec.get("relations") or []) + spec["add_relations"]
         body = spec.get("body", body)
+        for old, new in spec.get("body_edits", []):
+            if body.count(old) != 1:
+                raise SystemExit(f"{rid} body: {body.count(old)} hits")
+            body = body.replace(old, new)
     rec["status"] = "draft"
     if "use_note" in rec:
         rec["use_note"]["status"] = "provisional"
