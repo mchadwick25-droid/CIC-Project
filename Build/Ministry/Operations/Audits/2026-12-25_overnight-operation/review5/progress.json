@@ -1,3 +1,4 @@
-{"workstream": "review5", "reviewed": "claude/overnight-w4d at e90e4bc7", "updated_utc": "2026-12-25T08:40Z", "done": ["41 findings", "15 controls"], "in_progress": [], "remaining": [], "blockers": [],
- "counts": {"independently_checked": 48, "examined": 8}, "verdicts": {"confirmed": 28, "confirmed_with_changes": 8, "candidate_faulty": 3, "severity_changed": 2, "not_a_defect": 0},
- "paths": ["SUMMARY.md", "verdicts.jsonl", "controls.jsonl", "sample.md", "scripts/"]}
+{"workstream": "review5", "reviewed": ["claude/overnight-w4d at e90e4bc7", "claude/overnight-w4e at 540e0c6a"], "updated_utc": "2026-12-25T09:10Z", "done": ["W4d: 41 findings, 15 controls", "W4e: 18 findings, 12 controls"], "in_progress": [], "remaining": [], "blockers": [],
+ "counts": {"independently_checked": 78, "examined": 8},
+ "verdicts": {"W4d": {"confirmed": 28, "confirmed_with_changes": 8, "candidate_faulty": 3, "severity_changed": 2}, "W4e": {"confirmed": 15, "confirmed_with_changes": 1, "candidate_faulty": 1, "severity_changed": 1}},
+ "paths": ["SUMMARY.md", "verdicts.jsonl", "controls.jsonl", "sample.md", "W4e-SUMMARY.md", "W4e-verdicts.jsonl", "W4e-controls.jsonl", "scripts/"]}
