@@ -25,3 +25,7 @@ Seed: `20261225` (Python `random.Random`), used once for W1c and once for W2.
 **Third round**
 - W2: the 8 findings not yet reviewed, and 25 more "direct" passages from the 132 unread ones at `203617f6` (seed 2026122502).
 - W1c third batch (070 to 109, at `d538184f`): all 4 blocking findings and 14 of 27 major ones (seed 2026122503).
+
+**W4c eras 8 and 9** (at `a53d900d`)
+- All 5 blocking findings. Majors: 14 drawn by seed 2026122504 (5 of 9 in era 8, 9 of 18 in era 9), then 8 more, one or more for each story called serious and not yet covered, so that the rate could be tested.
+- 8 stories called correct, 4 per era, drawn by the same seed from those with no finding.

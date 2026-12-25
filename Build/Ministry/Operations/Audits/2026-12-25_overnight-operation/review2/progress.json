@@ -1,28 +1,29 @@
 {
  "workstream": "review2",
- "updated_utc": "2026-12-25T06:31Z",
+ "updated_utc": "2026-12-25T06:39Z",
  "reviewed_commits": {
-  "W1c": "d538184f",
+  "W1c": "1714166c (no new findings after d538184f)",
   "W2": "203617f6",
-  "W4c": "fcff6d57"
+  "W4c": "a53d900d"
  },
  "done": [
   "W1c to 1e136645: 23 blocking, 39 major, licence check",
   "W1c batch 3: 4 blocking, 14 of 27 major",
   "W2: 65 of 222 passages, all 14 findings (F01 also confirmed by the coordinator)",
-  "W4c era 7: 8 blocking, 19 major, 8 stories called correct"
+  "W4c era 7: 8 blocking, 19 major, 8 stories called correct",
+  "W4c eras 8 and 9: 5 blocking, 22 of 27 major, 8 stories called correct"
  ],
  "in_progress": [
-  "waiting for W4c eras 6 and 8 to 10"
+  "waiting for W4c eras 6 and 10"
  ],
  "remaining": [
-  "W1c: 13 major and 9 minor of batch 3, 7 earlier minor",
+  "W1c: 13 major and 9 minor of batch 3, 7 earlier minor; 6 findings reworded in 1714166c",
   "W2: 157 passages",
-  "W4c: other eras"
+  "W4c: 5 major of eras 8 and 9, all minors, eras 6 and 10"
  ],
  "blockers": [],
  "counts": {
-  "independently_checked": 219,
+  "independently_checked": 254,
   "examined": 3
  },
  "paths": [
