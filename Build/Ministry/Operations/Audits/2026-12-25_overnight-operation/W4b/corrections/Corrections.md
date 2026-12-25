@@ -880,3 +880,46 @@ Proposed for Mark’s review. Nothing here is approved and no live text was chan
 - **Now:** was suspended by a second synod in 1240, and died in 1243 still in office
 - **Proposed:** was found guilty of simony by eleven bishops in 1240, signed new promises, kept his office by paying, and died in 1243, shunned by the best of his own church
 - **Source:** `cic/texts/renaudot_historia-patriarcharum-alexandrinorum-jacobitarum-lat_1713.txt`, lines 35300-35470. “pecuniam pro ordi”
+
+## Era 2
+
+### W4b-107, minor: The Bishops Who Would Not Eat the Emperor’s Bread
+
+`gallic-nicene-episcopate#0`. Sulpicius, the source the story follows, says the emperor saw the ten delegates and forced them to join in communion with the other side. When they came back, their own party refused them communion.
+
+- **Now:** the emperor refused to receive their delegates
+- **Proposed:** the emperor pressed their delegates into communion with the other side
+- **Source:** `cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml`, lines 11285-11312. “when the deputies returned, they were refused communion”
+- **Limit:** Other accounts, not reread here, have him put the delegates off.
+
+### W4b-108, minor: The Moses of the Goths
+
+`homoian-arian-christianity#0`. Philostorgius’s chapter gives the ruler no such name. It is Auxentius, Ulfila’s pupil, who calls him irreligious, sacrilegious and tyrannical. The seven years are his too.
+
+- **Now:** Philostorgius, the Arian historian who is the main source, calls him ‘the impious’
+- **Proposed:** Ulfila’s pupil Auxentius calls him ‘irreligious and sacrilegious’
+- **Source:** `cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt`, lines 7173-7176. “iudice gothorum tyrannico”
+
+### W4b-109, major: Aetius the Goldsmith, in Two Biographies
+
+`anomoean-eunomian-christianity#0`. Neither quoted phrase is in the chapter cited, Against Eunomius I.6. Gregory calls Aetius himself a serf who had escaped from a vineyard. He also tells of a cheat: Aetius was punished for swapping a woman’s gold trinket for a gilded one.
+
+- **Now:** a slave’s son, a vine-dresser, a tinker who took up medicine to make money, who ‘turned to the study of Aristotle’ and practiced disputation ‘like the gladiators’
+- **Proposed:** a runaway serf from a vineyard, a tinker punished for swapping a woman’s gold trinket for a gilded one, a quack’s assistant, who argued from what he remembered of Aristotle
+- **Source:** `cic/texts/npnf205_gregory-nyssa-dogmatic-treatises.txt`, lines 3294-3345. “serfdom in the vineyard to which he belonged”
+
+### W4b-110, minor: Aetius the Goldsmith, in Two Biographies
+
+`anomoean-eunomian-christianity#0`. Philostorgius says he came from Coele-Syria. His father, an army supply officer, died in debt, and the governor took what was left.
+
+- **Now:** says he was born poor at Antioch, lost his father young
+- **Proposed:** says he came from Coele-Syria and was left destitute when his father, an army supply officer, died in debt
+- **Source:** `cic/texts/philostorgius_ecclesiastical-history_walford1855.txt`, lines 178. “He says that Aetius”
+
+### W4b-111, minor: Excommunicated for a Friendship with a Sophist
+
+`apollinarian-christianity#1`. It was Theodotus who took the two back, before George’s time. Sozomen says George would not relent. With W4’s correction in place this sentence would contradict it.
+
+- **Now:** The two were eventually restored and Apollinaris the younger became bishop
+- **Proposed:** Apollinaris the younger later became bishop
+- **Source:** `cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml`, lines 39070-39086. “besought him repeatedly to restore him to communion”

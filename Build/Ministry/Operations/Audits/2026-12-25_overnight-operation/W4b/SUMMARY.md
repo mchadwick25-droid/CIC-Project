@@ -13,7 +13,7 @@ Proposed work for Mark’s review. Nothing is approved and no live text was chan
 | 5 | 39 | 23 | 5 | 18 | 15 | 6 | 5 | 5 |
 | **All** | **171** | **125** | **60** | **65** | **44** | **14** | **8** | **24** |
 
-“Serious” means at least one blocking or major finding. The 24 stories W4 had already corrected are left out of the rate; adding them would raise it. In all there are 106 findings: 13 blocking, 52 major, 41 minor. Each has exact replacement wording in `corrections/Corrections.md`.
+“Serious” means at least one blocking or major finding. The 24 stories W4 had already corrected are left out of the rate; adding them would raise it. In all there are 111 findings: 13 blocking, 53 major, 45 minor. Five of them (W4b-107 to 111) add to stories W4 corrected. Each has exact replacement wording in `corrections/Corrections.md`.
 
 ## Blocking findings
 - **The raped captives** (anatolian, W4b-011): Gregory’s ruling is reversed.
@@ -27,6 +27,18 @@ Proposed work for Mark’s review. Nothing is approved and no live text was chan
 - **Novatian’s confessors** (W4b-007), **Avarayr** (W4b-031), **Movses of Tsurtavi** (W4b-039): an invented admission, an invented officer, and an ally made an enemy.
 
 **The usual fault** is not a wrong date. It is a scene made neater or kinder than its source: a motive supplied, a threat or a killing left out, a paraphrase in quotation marks.
+
+## Stories labelled “checked directly against the primary text”
+The page gives this label to 48 stories in these eras (three say “in translation”). All were checked except the Easter hold.
+
+| Group | Read | Faulty | of which serious |
+|---|---|---|---|
+| Labelled as checked, read by W4b | 42 | 11 (26%) | 5 |
+| Labelled as checked, corrected by W4 and reread here | 5 | 5 | 5 |
+| **Labelled as checked, all** | **47** | **16 (34%)** | **10 (21%)** |
+| Labelled “from reference summaries”, read by W4b | 83 | 54 (65%) | 39 (47%) |
+
+So the label means fewer faults, but not none. The five serious ones read by W4b: Novatian’s confessors, Gregory’s canonical letter, Ambrose, Priscillian and Eleusius. The five from W4: the bishops at Ariminum, Ulfila, Aetius and both Apollinarian stories. The results for each story are in `primary-text-match.csv`, column `tree_label`.
 
 ## Texts not held (14)
 Chrysostom’s homilies against the Judaizers; the Life of Sabas, chs. 83–90; Barsanuphius’s letters; the Martyrdom of Shushanik; the Apocalypse of Samuel; the Kollam plates; Heimskringla; the Life of Grigol of Khandzta; the Cistercian statutes; Walter Map; the continuator of Nangis (Molay); Sava’s Life of his father; Choniates; the letters of Nerses. The eight uncertain stories are explained in `primary-text-match.csv`. One of them, the Easter controversy, is a blind review and was not opened.

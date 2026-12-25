@@ -31,7 +31,7 @@ for f in common.FIND:
         for part in re.split(r'…|\.\.\.|\[[^\]]*\]', f['source_passage']):
             if norm(part) and norm(part) not in t: print('PASSAGE NOT FOUND', f['item'], part[:70]); bad += 1
 order = {k: n for n, k in enumerate(S)}
-common.FIND.sort(key=lambda f: order[f['item']])
+common.FIND.sort(key=lambda f: (f.pop('late', 0), order[f['item']]))
 sevs = collections.Counter(f['severity'] for f in common.FIND)
 with open(OUT / 'findings.jsonl', 'w') as o:
     for n, f in enumerate(common.FIND, 1):
@@ -51,7 +51,7 @@ for k, (era, s) in S.items():
     if not v and k in faulty: v = 'faulty'
     if not v and k in {r['item'] for r in common.OK}: v = 'correct'
     rows.append(dict(key=k, era=era, title=s['title'], tree_label=s['verification'], w4_status=w['status'], match=m.get('match', 'held' if v else ''),
-        primary_file=m.get('file') or next((r['source_file'] for r in common.OK + common.FIND if r['item'] == k), ''), work=m.get('work', ''), verdict=v, worst=('serious' if k in serious else 'minor' if k in faulty else ''), note=m.get('note', '')))
+        primary_file=m.get('file') or next((r['source_file'] for r in common.OK + common.FIND if r['item'] == k), ''), work=m.get('work', ''), verdict=v, worst=('' if v == 'w4' else 'serious' if k in serious else 'minor' if k in faulty else ''), note=m.get('note', '')))
 with open(OUT / 'primary-text-match.csv', 'w', newline='') as f:
     w = csv.DictWriter(f, rows[0].keys()); w.writeheader(); w.writerows(rows)
 c = ['# Proposed corrections, eras 1 to 5 documented stories (W4b)', '',
