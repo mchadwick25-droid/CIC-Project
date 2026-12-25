@@ -1,13 +1,14 @@
 {
  "workstream": "W1c",
- "updated_utc": "2026-12-25T06:11Z",
+ "updated_utc": "2026-12-25T06:14Z",
  "done": [
   "screening of all five worlds",
   "ijc and hal read in full",
   "pahc and rzg read except some terms",
   "witt doctrinal, contested, demonstration, limit and figure records, and selected terms and stories",
   "candidate records with gate checks",
-  "source passages re-matched to their cited lines"
+  "source passages re-matched to their cited lines",
+  "searches that found nothing re-run allowing for line breaks and hyphens; two rzg entries corrected"
  ],
  "in_progress": [],
  "remaining": [

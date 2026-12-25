@@ -86,7 +86,7 @@ FINDINGS = [
          source_file="cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml", source_lines="16517-16527",
          source_passage="slew innocent and guilty together. No trial preceded the sentence. ... Multitudes were mowed down like ears of corn in harvest-tide.",
          supporting_evidence="cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml:42169-42183; cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt:4278-4362.",
-         conflicting_evidence="The circus is common in modern retellings. A search of the Ambrose, Theodoret and Paulinus volumes for 'circus' and 'hippodrome' found no passage placing the killing there.",
+         conflicting_evidence="The circus is common in modern retellings. A search of the Ambrose, Theodoret and Paulinus volumes for 'circus' and 'hippodrome' found no passage placing the killing there. The search was rerun with Sozomen and Socrates added, allowing for line breaks and hyphens, with the same result.",
          proposed_wording="His soldiers killed great numbers in the city with no trial, innocent and guilty together.",
          confidence="Documented", remaining_uncertainty="Other Latin and Greek sources outside these files were not searched.", dependencies=""),
     dict(record_id="ijc.story.emperor-penance",

@@ -10,7 +10,7 @@ Proposed work for review. Nothing here is approved. Details: `findings.jsonl`, `
 3. `pahc` says no enslaved person and no woman speaks in its texts. In the account of Justin's trial, Euelpistus and Charito both do.
 4. `pahc.demo.lament-suffering` says no answer was ever given on why God allows suffering. Justin gives one.
 5. `ijc.demo.woman-authority` says no woman held a church office. Chalcedon canon 15 regulates ordaining deaconesses.
-6. `rzg` never says that Zurich's "civil force" meant drowning, and tells nobody that Geneva burned Servetus.
+6. `rzg.witness.defending-the-anabaptist-suppression` admits "civil force" and never says it meant drowning, though the world's own contested record quotes the decree. The council's sentence on Felix Manz (January 1527) is in the Library too. No voiced record tells that Geneva burned Servetus.
 7. `witt.demo.the-way-in` explains how a person joined and leaves out baptism. `witt.limit.record-thinnest` says it cannot report what the parish visits found; Luther did.
 8. No record of `pahc` or `hal` tells what their writers said against the Jews. Two new candidate records do. `witt.limit.1543-treatise-not-held` can add Luther's own letter of 1546.
 

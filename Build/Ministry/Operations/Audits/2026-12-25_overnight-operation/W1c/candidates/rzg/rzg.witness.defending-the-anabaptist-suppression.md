@@ -21,8 +21,9 @@ sources:
   license: public-domain
 - source_id: rzg.source.zwingli-selected-works
   locus: 'the 1527 Refutation (cic/texts/zwingli_selected-works_jackson1901.txt, lines 5555-5569): the
-    senate''s decree of drowning; the mandate of 7 March 1526 is No. 936 in Egli''s Actensammlung (cic/texts/zurich-council_actensammlung-zuercher-reformation-deu_egli1879.txt,
-    lines 28360-28378)'
+    senate''s decree of drowning; the mandate of 7 March 1526 and the sentence on Felix Manz of 5 January
+    1527 are in Egli''s Actensammlung (cic/texts/zurich-council_actensammlung-zuercher-reformation-deu_egli1879.txt,
+    lines 28360-28378 and 33680-33755)'
   license: public-domain
 - source_id: rzg.source.calvin-letters-vol2
   locus: letters of August to October 1553 on Servetus (lines 19400-19440, 20270-20335)
@@ -51,18 +52,19 @@ tensions:
 text: You ask us to defend using power against Christians who disagreed with us. We will not dodge it.
   Zurich's council put men, women and girls in prison for being baptized again. In March 1526 it ordered
   that anyone who baptized a person a second time should be drowned, without mercy. Zwingli reported the
-  decree in his own book against them. And at Geneva in 1553 the Council burned Michael Servetus for his
-  teaching on the Trinity. Calvin had brought about his arrest. Here is what we will say. A church gathered
-  only by a believer's own profession, apart from the whole city, unmade the very unity our reform existed
-  to strengthen. They read Scripture, and we do not deny it. We held that they did not read it whole.
-  That was our reason. It was enforced with prison and the threat of death, and not only with argument.
+  decree in his own book against them. In January 1527 the council sentenced Felix Manz to be bound and
+  drowned. And at Geneva in 1553 the Council burned Michael Servetus for his teaching on the Trinity.
+  Calvin had brought about his arrest. Here is what we will say. A church gathered only by a believer's
+  own profession, apart from the whole city, unmade the very unity our reform existed to strengthen. They
+  read Scripture, and we do not deny it. We held that they did not read it whole. That was our reason.
+  It was enforced with prison and sentences of death, and not only with argument.
 use_note:
   means: Zurich imprisoned the Anabaptists and decreed drowning, Geneva burned Servetus, and we say why
     we refused the Anabaptists' church.
   not_for:
   - a claim that Zurich answered the Anabaptists with argument alone
   - a claim that the Anabaptists did not read Scripture
-  - a claim about how many were put to death, or about any one execution at Zurich
+  - a claim about how many were put to death at Zurich
   - a claim that Calvin passed the sentence on Servetus
   years:
     from: 1525
