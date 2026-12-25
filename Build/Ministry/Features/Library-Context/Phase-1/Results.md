@@ -50,6 +50,8 @@ By language and era, correct passages before and after: other side in English on
 
 ## A hint, not a result
 
+**Tested since, and not borne out:** see `Results-2.md`.
+
 Keeping the old search as it was and simply adding the linked records would have reached 49 of the 88 in one round, against 41, for about 900 more characters. On the 127 known disputes it made almost no difference (39 before, 36 to 40 after). This was worked out after the test, on the same cases, so it proves nothing. It suggests the links are worth perhaps 5 to 10 points on some disputes and little on others.
 
 ## What now exists

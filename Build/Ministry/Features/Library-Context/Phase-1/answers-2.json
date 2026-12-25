@@ -1,0 +1,362 @@
+{
+ "x001": {
+  "before": false,
+  "after": false
+ },
+ "x002": {
+  "before": false,
+  "after": false
+ },
+ "x003": {
+  "before": false,
+  "after": false
+ },
+ "x004": {
+  "before": false,
+  "after": false
+ },
+ "x006": {
+  "before": false,
+  "after": true
+ },
+ "x007": {
+  "before": true,
+  "after": true
+ },
+ "x008": {
+  "before": false,
+  "after": false
+ },
+ "x009": {
+  "before": true,
+  "after": true
+ },
+ "x010": {
+  "before": true,
+  "after": true
+ },
+ "x011": {
+  "before": false,
+  "after": false
+ },
+ "x014": {
+  "before": false,
+  "after": false
+ },
+ "x015": {
+  "before": false,
+  "after": false
+ },
+ "x016": {
+  "before": false,
+  "after": false
+ },
+ "x017": {
+  "before": false,
+  "after": false
+ },
+ "x018": {
+  "before": false,
+  "after": true
+ },
+ "x019": {
+  "before": true,
+  "after": true
+ },
+ "x020": {
+  "before": true,
+  "after": false
+ },
+ "x021": {
+  "before": false,
+  "after": false
+ },
+ "x022": {
+  "before": false,
+  "after": false
+ },
+ "x023": {
+  "before": false,
+  "after": true
+ },
+ "x024": {
+  "before": false,
+  "after": true
+ },
+ "x025": {
+  "before": false,
+  "after": false
+ },
+ "x026": {
+  "before": true,
+  "after": true
+ },
+ "x027": {
+  "before": false,
+  "after": false
+ },
+ "x028": {
+  "before": true,
+  "after": false
+ },
+ "x029": {
+  "before": true,
+  "after": true
+ },
+ "x030": {
+  "before": true,
+  "after": false
+ },
+ "x031": {
+  "before": false,
+  "after": false
+ },
+ "x033": {
+  "before": false,
+  "after": true
+ },
+ "x034": {
+  "before": false,
+  "after": false
+ },
+ "x035": {
+  "before": false,
+  "after": false
+ },
+ "x037": {
+  "before": false,
+  "after": false
+ },
+ "x038": {
+  "before": false,
+  "after": false
+ },
+ "x039": {
+  "before": false,
+  "after": false
+ },
+ "x040": {
+  "before": false,
+  "after": false
+ },
+ "x041": {
+  "before": false,
+  "after": false
+ },
+ "x042": {
+  "before": false,
+  "after": false
+ },
+ "x043": {
+  "before": false,
+  "after": false
+ },
+ "x044": {
+  "before": false,
+  "after": false
+ },
+ "x045": {
+  "before": false,
+  "after": false
+ },
+ "x046": {
+  "before": false,
+  "after": false
+ },
+ "x047": {
+  "before": false,
+  "after": false
+ },
+ "x048": {
+  "before": true,
+  "after": true
+ },
+ "x050": {
+  "before": true,
+  "after": false
+ },
+ "x051": {
+  "before": true,
+  "after": true
+ },
+ "x052": {
+  "before": false,
+  "after": false
+ },
+ "x054": {
+  "before": true,
+  "after": false
+ },
+ "x056": {
+  "before": true,
+  "after": true
+ },
+ "x057": {
+  "before": true,
+  "after": false
+ },
+ "x058": {
+  "before": false,
+  "after": false
+ },
+ "x059": {
+  "before": false,
+  "after": false
+ },
+ "x061": {
+  "before": true,
+  "after": false
+ },
+ "x062": {
+  "before": false,
+  "after": false
+ },
+ "x063": {
+  "before": true,
+  "after": true
+ },
+ "x064": {
+  "before": true,
+  "after": true
+ },
+ "x065": {
+  "before": false,
+  "after": false
+ },
+ "x066": {
+  "before": true,
+  "after": true
+ },
+ "x067": {
+  "before": true,
+  "after": true
+ },
+ "x068": {
+  "before": false,
+  "after": false
+ },
+ "x069": {
+  "before": true,
+  "after": true
+ },
+ "x070": {
+  "before": false,
+  "after": true
+ },
+ "x071": {
+  "before": true,
+  "after": true
+ },
+ "x072": {
+  "before": true,
+  "after": true
+ },
+ "x073": {
+  "before": false,
+  "after": false
+ },
+ "x074": {
+  "before": true,
+  "after": false
+ },
+ "x075": {
+  "before": true,
+  "after": true
+ },
+ "x076": {
+  "before": false,
+  "after": false
+ },
+ "x077": {
+  "before": false,
+  "after": false
+ },
+ "x078": {
+  "before": true,
+  "after": true
+ },
+ "x080": {
+  "before": true,
+  "after": false
+ },
+ "x081": {
+  "before": true,
+  "after": true
+ },
+ "x082": {
+  "before": true,
+  "after": true
+ },
+ "x083": {
+  "before": true,
+  "after": false
+ },
+ "x084": {
+  "before": false,
+  "after": false
+ },
+ "x085": {
+  "before": true,
+  "after": true
+ },
+ "x086": {
+  "before": false,
+  "after": false
+ },
+ "x087": {
+  "before": true,
+  "after": true
+ },
+ "x088": {
+  "before": true,
+  "after": true
+ },
+ "x089": {
+  "before": false,
+  "after": false
+ },
+ "x090": {
+  "before": false,
+  "after": true
+ },
+ "x091": {
+  "before": true,
+  "after": false
+ },
+ "x092": {
+  "before": true,
+  "after": true
+ },
+ "x093": {
+  "before": false,
+  "after": false
+ },
+ "x094": {
+  "before": false,
+  "after": false
+ },
+ "x095": {
+  "before": false,
+  "after": false
+ },
+ "x096": {
+  "before": false,
+  "after": false
+ },
+ "x097": {
+  "before": false,
+  "after": false
+ },
+ "x098": {
+  "before": false,
+  "after": true
+ },
+ "x099": {
+  "before": false,
+  "after": false
+ },
+ "x100": {
+  "before": false,
+  "after": false
+ }
+}

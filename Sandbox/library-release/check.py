@@ -1,13 +1,12 @@
 """Find held texts that disagree with a claim. The Library proposes places, a reader judges them, code checks the quotes.
 
   python Sandbox/library-release/check.py <release> <work> asks    <claims.json> <folder>
-  python Sandbox/library-release/check.py <release> <work> cards   <claims.json> <searches.json> <cards.json> <folder>
-  python Sandbox/library-release/check.py <release> <work> open    <claims.json> <cards.json> <choices.json> <folder>
+  python Sandbox/library-release/check.py <release> <work> packets <claims.json> <searches.json> <folder> [--again] [--top 12]
   python Sandbox/library-release/check.py <release> <work> mends   <claims.json> <findings.json> <out.txt>
   python Sandbox/library-release/check.py <release> <work> missing <claims.json> <answers folder>
   python Sandbox/library-release/check.py <release> <work> look    --who a,b --point c,d [--rival e,f] [--part file-name-part]
 
-<release> comes from build.py and <work> from words.py. A claim is {"id", "file", "title", "row_ids", "claim", "hide"?}.
+<release> comes from build.py and <work> from words.py. A claim is {"id", "file", "title", "row_ids", "claim"}.
 The four printed instructions are the only place where a model's work is described, and any reader can follow them.
 A reader who finds nothing answers "none_found": the search met no disagreement, which is never evidence that there is none.
 """
@@ -33,9 +32,6 @@ REACH = 6
 PER_FILE = {"same volume": 8, "other edition": 5}   # places kept from one book; three from any other
 PER_SEARCH = PER_CLAIM = 40
 SHARE = {"same volume": 8, "other edition": 6, "same author": 4, "same tradition": 4, "scholarship": 10}
-CARDS, CARD = 36, 90  # places offered for one claim, and characters shown of each
-OPEN, PLACE = 6, 380   # places a reader may open, and characters printed of each
-SIGNPOSTS = 8
 SEEK = """Write the searches that would find a rival view.
 
 You are given claims about old Christian texts. Each is one item from a finding aid. The Library holds about 3,400 texts: the works themselves, and many scholarly editions, introductions, notes, church histories and reference works, mostly printed 1700 to 1935, in English, Latin, German, French, Greek and some others.
@@ -73,19 +69,13 @@ Write a JSON list, one object for each claim:
 For "told" and "none_found" give only id and verdict. "none_found" means only that this search met no disagreement. It never
 means that scholars agree, and must not be reported so.
 """
-CHOOSE = """Which of these places should be opened? Each claim is followed by its own lines and by numbered cards. A card is one line
-from a held text, or a statement our records make about one (marked R). Somewhere among them may stand a source, editor or
-scholar who gives a different answer to a point the claim makes, or who doubts it. Most cards are noise.
-
-For each claim choose the cards most likely to open on such a difference, best first, six at most, fewer when fewer are
-promising. Prefer a card that speaks of this very work, person or event and touches the point at issue. Look for another date,
-name, number, reading or judgment, in any language. A record's statement that already tells of a difference is a strong lead.
-Choose from what is on the card, not from what you know, and never settle the question here.
-If the cards miss the point that is likely to be disputed, add one search in the form
-{"who": [], "point": [], "rival": [], "part": ""}: names, words and numbers the place would print, as word beginnings;
-`part` is a piece of a file name, or "".
-
-Write one JSON object: {"<claim id>": {"open": [numbers], "search": null or one search}, ...} with every claim id present.
+AGAIN = """
+You may ask for more searches before you decide. Do so when scholars or sources are likely to differ on the claim's point
+and the places shown do not settle it; use what they taught you (which book discusses this, in what language and words).
+Do not ask for a plain description of the text with nothing to dispute. For such a claim answer
+{"id": "", "verdict": "search", "searches": [{"who": [], "point": [], "rival": [], "part": ""}]} with one to three searches.
+`who`: names near the place. `point`, `rival`: 4 to 12 words or numbers the place would print, in the book's own language.
+Terms are word beginnings. `part`: a piece of a file name, to search one book closely; otherwise "".
 """
 MEND = """
 A first reader says a held text disagrees with each claim below. Try to refute it from the lines shown: is it the same
@@ -192,65 +182,23 @@ def anchors(claim: dict) -> list[tuple[str, int]]:
     return [(a.get("file", claim["file"]), a["line"]) for a in item.get("anchors") or [item["anchor"]]]
 
 
-class Checker:
-    def __init__(self, release: Path, work: Path) -> None:
-        self.links = links.Links(release)
-        self.folded = work / "folded"
-
-    def known(self, claim: dict) -> tuple[dict, list[dict]]:
-        hide = claim.get("hide", "")
-        books = self.links.books(claim["file"], anchors(claim), claim["row_ids"], hide)
-        return books, self.links.signposts(f"{claim['title']} {wording(claim['claim'])}", books, hide, SIGNPOSTS)
-
-    def cards(self, claims: list[dict], searches: dict[str, list[dict]]) -> dict[str, list[dict]]:
-        """For each claim, the numbered places a reader may open: our records' own first, then what the searches found."""
-        jobs, signs = [], {}
-        for c in claims:
-            _, signs[c["id"]] = self.known(c)
-            jobs.append((self.folded, searches.get(c["id"], []), self.links.relations(c["file"], c["title"], c["row_ids"])))
-        with ProcessPoolExecutor(4) as pool:
-            found = dict(zip(signs, pool.map(find, jobs)))
-        out = {}
-        for cid, places in found.items():
-            told = [{"file": f, "lines": [a, min(b, a + 6)], "card": f"R {s['says'][:140]}",
-                     "also": [{"file": g, "lines": [x, min(y, x + 6)]} for g, x, y in s["places"][1:3]]}
-                    for s in signs[cid] for f, a, b in s["places"][:1]]
-            new = [p for p in places if not any(p["file"] == t["file"] and p["lines"][0] <= t["lines"][1] and t["lines"][0] <= p["lines"][1]
-                                                for t in told)]
-            out[cid] = (told + [{**p, "card": card(p)} for p in new])[:CARDS]
-        return out
+def packets(release: Path, work: Path, claims: list[dict], searches: dict[str, list[dict]], top: int) -> list[str]:
+    held = links.Links(release)
+    asked = [c for c in claims if c["id"] in searches]
+    jobs = [(work / "folded", searches[c["id"]], held.relations(c["file"], c["title"], c["row_ids"])) for c in asked]
+    with ProcessPoolExecutor(4) as pool:
+        return [packet(c, places, top) for c, places in zip(asked, pool.map(find, jobs))]
 
 
-def card(place: dict) -> str:
-    """The printed line that carries most of the words sought, with the start of the next."""
-    first, last = place["lines"]
-    held = [store.plain(x) for x in store.lines(place["file"])[first - 1:last + 2]]
-    score = lambda n: sum(f" {t}" in words.fold(f"{held[n]} {held[n + 1]}") for t in place["terms"])
-    best = max(range(max(1, len(held) - 1)), key=score, default=0) if len(held) > 1 else 0
-    text = " ".join(held[best:best + 3])
-    at = min((i for t in place["terms"] if (i := text.lower().find(t[:4])) >= 0), default=0)
-    return text[max(0, at - 30):][:CARD]
-
-
-def head(claim: dict, own_places: int, limit: int) -> str:
-    own = [f"--- {f}\n{window(f, n - 1, n + 4, limit)}" for f, n in dict.fromkeys(anchors(claim))][:own_places]
-    return "\n".join([f"CLAIM {claim['id']}", f"WORK: {claim['title']} (text: {claim['file']})", wording(claim["claim"]), "ITS OWN LINES", *own])
-
-
-def choice(claim: dict, cards: list[dict]) -> str:
-    books: dict[str, list[str]] = {}
-    for n, c in enumerate(cards, 1):
-        books.setdefault(c["file"], []).append(f"{n} {c['card']}")
-    return "\n".join([head(claim, 2, 240), "CARDS", *(f"[{name.rsplit('.', 1)[0][:52]}]\n" + "\n".join(held) for name, held in books.items())]) + "\n"
-
-
-def opened(claim: dict, cards: list[dict], numbers: list[int], extra: list[dict]) -> str:
-    """The source lines behind the chosen cards. What the reader sees here is text, never a card."""
-    picks = [cards[n - 1] for n in numbers[:OPEN] if isinstance(n, int) and 0 < n <= len(cards)] + extra[:2]
-    parts = [head(claim, 1, 220), "", "PLACES OPENED IN HELD TEXTS"]
-    for n, p in enumerate(picks, 1):
-        rest = p.get("also") or []
-        parts += [f"--- [{n}] {q['file']}\n{window(q['file'], q['lines'][0] - 2, q['lines'][1] + 3, 240 if rest else PLACE)}" for q in [p, *rest]]
+def packet(claim: dict, windows: list[dict], top: int) -> str:
+    item = claim["claim"]
+    own = item.get("anchors") or [item["anchor"]]
+    parts = [f"CLAIM {claim['id']}", f"WORK: {claim['title']} (text: {claim['file']})", wording(item), "", "ITS OWN ANCHORS"]
+    parts += [f"--- {a.get('file', claim['file'])}\n{window(a.get('file', claim['file']), a['line'] - 2, a['line'] + 5)}" for a in own[:3]]
+    parts += ["", "PLACES FOUND IN HELD TEXTS"]
+    parts += [f"--- [{n}] {w['file']} ({w['relation']})\n{window(w['file'], w['lines'][0] - 1, w['lines'][1] + 1)}" for n, w in enumerate(windows[:top], 1)]
+    if len(windows) > top:
+        parts += ["", "ALSO MET, NOT SHOWN: " + "; ".join(dict.fromkeys(f"{w['file']} ({w['relation']})" for w in windows[top:]))]
     return "\n".join(parts) + "\n"
 
 
@@ -299,11 +247,12 @@ def main(argv=None) -> int:
     parser.add_argument("release", type=Path)
     parser.add_argument("work", type=Path)
     sub = parser.add_subparsers(dest="command", required=True)
-    for name, given in (("asks", ("claims", "out")), ("cards", ("claims", "searches", "held", "out")),
-                        ("open", ("claims", "held", "choices", "out")), ("mends", ("claims", "findings", "out")), ("missing", ("claims", "answers"))):
+    for name, given in (("asks", ("claims", "out")), ("packets", ("claims", "searches", "out")), ("mends", ("claims", "findings", "out")), ("missing", ("claims", "answers"))):
         one = sub.add_parser(name)
         for a in given:
             one.add_argument(a)
+    sub.choices["packets"].add_argument("--again", action="store_true", help="let the reader ask for more searches")
+    sub.choices["packets"].add_argument("--top", type=int, default=12)
     one = sub.add_parser("look")
     for name in ("--who", "--point", "--rival", "--part"):
         one.add_argument(name, default="")
@@ -322,16 +271,8 @@ def main(argv=None) -> int:
     if args.command == "asks":
         items = [f"{c['id']} | WORK: {c['title']} (text: {c['file']})\n{wording(c['claim'])}" for c in claims]
         write(args.out, SEEK, items, 25, "\n\n")
-    elif args.command == "cards":
-        held = Checker(args.release, args.work).cards(claims, load(args.searches))
-        Path(args.held).write_text(json.dumps(held, ensure_ascii=False), encoding="utf-8")
-        write(args.out, CHOOSE, [choice(c, held[c["id"]]) for c in claims], 15, line)
-    elif args.command == "open":
-        held, chosen = load(args.held), load(args.choices)
-        extra = {c: [v["search"]] for c, v in chosen.items() if v.get("search")}
-        found = Checker(args.release, args.work).cards([c for c in claims if c["id"] in extra], extra)
-        new = {c: [p for p in places if not p["card"].startswith("R ")] for c, places in found.items()}
-        write(args.out, ASK, [opened(c, held[c["id"]], chosen.get(c["id"], {}).get("open", []), new.get(c["id"], [])) for c in claims], 15, line)
+    elif args.command == "packets":
+        write(args.out, ASK + AGAIN * args.again, packets(args.release, args.work, claims, load(args.searches), args.top), 15, line)
     else:
         by_id = {c["id"]: c for c in claims}
         found = [f for f in load(args.findings) if f["verdict"] == "conflict"]

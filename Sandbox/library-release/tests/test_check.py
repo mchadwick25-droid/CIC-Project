@@ -47,15 +47,6 @@ def test_another_edition_need_not_repeat_the_name(library):
     assert check.find((folded, [search], {"book_1930.txt": "other edition"}))
 
 
-def test_opening_a_record_card_prints_every_side_it_cites(library):
-    library(own_1900="one\n" * 9, east_1901="in the year 391\n" * 9, west_1902="in the year 400\n" * 9)
-    claim = {"id": "c", "title": "T", "file": "own_1900.txt", "claim": {"field": "date", "confidence": "Documented", "statement": "S",
-                                                                          "anchors": [{"line": 2}]}}
-    cards = [{"file": "east_1901.txt", "lines": [3, 3], "card": "R they differ", "also": [{"file": "west_1902.txt", "lines": [4, 4]}]}]
-    text = check.opened(claim, cards, [1, 99, "x"], [])
-    assert "year 391" in text and "year 400" in text
-
-
 def test_a_silent_claim_is_noticed(tmp_path):
     (tmp_path / "a.json").write_text(json.dumps([{"id": "c1"}]))
     (tmp_path / "b.json").write_text(json.dumps({"c2": {"open": []}}))

@@ -1,4 +1,9 @@
-"""Follow the release's relationships from a claim to the books and statements that bear on it. No model, no word search."""
+"""Follow the release's relationships from a text to the books and statements that bear on it. No model, no word search.
+
+  python Sandbox/library-release/links.py <release> <text file> <line> ["words about the point"]
+
+A statement is a signpost. What it says must be read in the lines it cites.
+"""
 from __future__ import annotations
 
 import functools
@@ -130,3 +135,19 @@ class Links:
         ranked.sort(key=lambda r: (-r[0], r[1]))
         return [{"thing": t, "says": s, "voice": v, "score": round(n, 1),
                  "places": [(self.file[e], a, b) for e, a, b in self.cited[t]]} for n, t, s, v in ranked[:top]]
+
+
+def main() -> int:
+    release, file, line, *said = sys.argv[1:]
+    held = Links(Path(release))
+    rows = [r[0].removeprefix("MR:") for r in held.shelves[file]]
+    books = held.books(file, [(file, int(line))], rows)
+    for edition, (weight, reason) in sorted(books.items(), key=lambda b: (-b[1][0], b[0]))[:15]:
+        print(f"{edition} {held.file[edition]} ({reason})")
+    for s in held.signposts(" ".join(said), books) if said else []:
+        print(f"\n{s['thing']} [{s['voice']}] {s['says']}\n   " + "; ".join(f"{f}:{a}" for f, a, _ in s["places"]))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
