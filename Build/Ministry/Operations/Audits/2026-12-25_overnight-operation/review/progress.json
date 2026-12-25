@@ -1,33 +1,30 @@
 {
  "workstream": "review",
- "updated_utc": "2026-12-25T06:30Z",
+ "updated_utc": "2026-12-25T06:50Z",
  "done": [
-  "all 71 blocking findings pushed so far in W1a, W1b, W1c, W4 and W4b",
-  "W4b first batch: 2 blocking, 5 of 10 majors, 8 clean stories",
-  "all major findings in W1a, W1b and W4",
-  "sampled W1c majors",
-  "12 worker controls",
-  "9 unflagged W1 records",
-  "8 unflagged W4 stories",
-  "W4 broad claim",
-  "source-ownership test on W1a and W1b blocking findings"
+  "all 89 blocking findings pushed so far in W1a, W1b, W1c, W4 and W4b",
+  "W1a second pass: 84 of 92 majors, fault-rate sample of 35 records, recheck of 17 corrected texts",
+  "W1b: 64 of 78 majors",
+  "W4: all majors; W4b: 26 of 52 majors, 16 clean stories",
+  "W1c: sampled majors",
+  "worker controls, unflagged records and stories, broad claim, source-ownership test"
  ],
  "in_progress": [],
  "remaining": [
-  "16:32 UTC pass: new blocking findings (W1a, W1b, W4, W4b, W4c) and the corrected texts of W1c-007, W1c-017 and W1c-041"
+  "16:32 UTC pass: any newer push in W1a, W1b, W4, W4b, and the corrected texts of W1c-007, 017 and 041"
  ],
  "blockers": [],
  "reviewed_commits": {
-  "W1a": "0843163a",
-  "W1b": "57994ced",
+  "W1a": "0fd77af3",
+  "W1b": "9a7e582d",
   "W1c": "1e136645",
   "W4": "607f76f1",
-  "W4b": "e95c62dc"
+  "W4b": "df954cac"
  },
  "counts": {
-  "independently_checked": 216,
+  "independently_checked": 298,
   "unresolved": 1,
-  "controls": 37
+  "controls": 80
  },
  "paths": [
   "verdicts.jsonl",

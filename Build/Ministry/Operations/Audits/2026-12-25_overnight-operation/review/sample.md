@@ -11,6 +11,13 @@
 - **Remaining majors:** at the coordinator's request, every other major in W1a, W1b and W4 was then reviewed (75). No sampling. The claim and the source passage were read together with the worker's reasoning, so these are less blind than the first set. The two Serapeum and qyama-related points that may touch blind-review records were left unjudged.
 - **W1b, third batch (`57994ced`):** all ten new blocking findings and all new majors (28). No sampling.
 - **W4b, first batch (`e95c62dc`):** both blocking findings; five of ten majors, seed 20261228 (W4b-008, 010, 013, 014, 022); eight stories from its `examined-correct.jsonl`, same seed.
+- **Fourth batch (W1a `5308abb8` and `0fd77af3`, W1b `9a7e582d`, W4b `df954cac`):** every new blocking finding, and about half of the new majors:
+  - W1a, seed 20261229: 088, 094, 096, 097, 098, 108, 115, 116, 118, 126, 127, 131, 139, 140; plus 137, 138, 123, 125 as asked. 092, 095, 107, 110, 113, 114 were added because they rest on Greek or Latin, or were in the fault-rate sample. Minors 086, 111, 121, 122, 133, 134, 135 were read for the same reasons.
+  - W1b, seed 20261232: 091, 098, 102, 103, 104, 105, 106, 111, 116, 121, 126, 134, 136, 138.
+  - W4b, seed 20261232 on `24e945a5`, now numbered 009, 028, 030, 032, 047, 052, 057, 058, 060, 066, 070; then seed 20261234 on `df954cac`: 002, 018, 034, 081, 090, 093, 096, 103, 104, 105.
+- **W4b renumbered its findings at `df954cac`.** All W4b verdicts now use the new numbers. Seven older ones keep the old number in `earlier_id`; only 022 changed (now 023).
+- **W1a fault rate, seed 20261230:** 20 records marked correct and 15 marked faulty, drawn from records outside its first pass. One of the 20 touched a record under blind review; `syr.dw.unsettled` replaced it (seed 20261231). For the 20 I compared the main claims with the cited lines, not every sentence.
+- **W4b stories marked clean, second draw:** seed 20261233, eight from 44 with no finding and no earlier control.
 - **Worker controls:** seed 20261225, three from each `examined-correct.jsonl` (12).
 - **Unflagged W1 records:** seed 20261225, three from each W1 worker, each from a different world, among stories, witnesses, demonstrations and limits that no finding, control or candidate names (9). Blind-review records were excluded.
 - **Unflagged W4 stories:** seed 20261225 drew 21 stories of eras 1 to 7, three from each era, all marked "primary text not yet read" and not flagged. I tested the eight whose source I could open most easily. That second step was not random, so the result is a warning and not a rate.
