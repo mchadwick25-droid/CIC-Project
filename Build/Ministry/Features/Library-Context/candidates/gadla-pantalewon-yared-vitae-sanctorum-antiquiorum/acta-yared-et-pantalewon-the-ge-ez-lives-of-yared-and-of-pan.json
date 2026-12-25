@@ -105,7 +105,7 @@
   {
    "id": "c6",
    "field": "uncertainty",
-   "statement": "The editor finds many idle things in Yared's Life and very little about his actual life and deeds, matching the Ethiopian Synaxarium, sometimes word for word.",
+   "statement": "The editor says Yared's Life reports many idle things and very little about his life and deeds. That little, he adds, is also in the Ethiopian Synaxarium, sometimes in the same words.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -160,7 +160,7 @@
   {
    "id": "c9",
    "field": "perspective",
-   "statement": "The Yared author defends Ethiopian chant as heaven-given and attacks monks who had called it a dance and Yared a devil.",
+   "statement": "The author of Yared's book defends Ethiopian chant as heaven-given. He attacks despisers of it, one of whose monks had called it dancing and play, and Yared a devil.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -211,7 +211,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Pantalewon's closing dates name a Roman emperor, an Ethiopian king and a year by the era of Diocletian. The editor notes that Ethiopian accounts of foreign peoples are commonly confused.",
+   "statement": "Pantalewon's closing dates name a Roman emperor, an Ethiopian king and a year by the era of Diocletian. The editor warns that Ethiopian accounts of foreign peoples are commonly few and very confused.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -232,6 +232,10 @@
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 3,
+     "words": "Anonymous Ge'ez hagiographers"
+    },
     {
      "line": 146,
      "words": "INTERPRETATUS EST"
@@ -260,6 +264,44 @@
     {
      "line": 2683,
      "words": "TEXTUS SERIES ALTERA"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "A Yeshaq also appears inside the story: he comes to receive the saint's body and speaks with him. The editor's Yeshaq reached Ethiopia only in 1480, so do not assume an eyewitness.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2625,
+     "words": "de hoc Yeshaq certiorem fecit"
+    },
+    {
+     "line": 2654,
+     "words": "Quam historiam ego Yeshaq literis consignavi"
+    },
+    {
+     "line": 1827,
+     "words": "qui, cum anno Domini 1480 in Aethiopiam"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The editor reports the tradition: Pantalewon, one of nine saints who spread Christianity in Ethiopia, came from the Byzantine empire, lived near Aksum and urged King Kaleb to war in Arabia.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1810,
+     "words": "unus ex novem sanctis qui christianam"
+    },
+    {
+     "line": 1815,
+     "words": "in Arabiam, Nagranensium claclis causa, gereret hortatus"
     }
    ]
   }
@@ -293,8 +335,8 @@
    "label": "Birds lead Yared to heaven's chant",
    "ref": "Yared, p. 9-10",
    "lines": [
-    451,
-    540
+    453,
+    536
    ],
    "anchor": {
     "line": 506,
@@ -305,7 +347,7 @@
     "C7.S4",
     "C13.S6"
    ],
-   "establishes": "Heavenly birds turn Yared from killing his wife's seducer and teach him chant in heaven. The author rejects a story that magic names won him God's voice.",
+   "establishes": "Heavenly birds turn Yared from killing his wife's seducer. In heaven he receives chant from its twenty-four priests. The author rejects a story that magic names revealed God's voice to him.",
    "limit": "A visionary account of where the chant came from. The text is partly corrupt here, according to the editor's note."
   },
   {
@@ -313,8 +355,8 @@
    "label": "A spear in the foot, and Yared leaves to be a monk",
    "ref": "Yared, p. 11-13",
    "lines": [
-    564,
-    635
+    566,
+    624
    ],
    "anchor": {
     "line": 568,
@@ -344,7 +386,7 @@
     "C9.S5",
     "C13.S3"
    ],
-   "establishes": "Priests singing Yared's chant survive a fire ordeal that destroys sorcerers, persuade the governor to condemn all sorcerers to death, and are later freed by King 'Amda Syon.",
+   "establishes": "Priests singing Yared's chant surround sorcerers sitting unharmed in a fire, who then burn to dust. The governor is persuaded to condemn all sorcerers to death; King 'Amda Syon later frees the priests.",
    "limit": "A triumph story approving the killing of opponents, told as proof of the chant's power. Its figures, such as three hundred sorcerers, belong to the story."
   },
   {
@@ -353,7 +395,7 @@
    "ref": "Pantalewon, ch. III-IV",
    "lines": [
     1963,
-    2125
+    2143
    ],
    "anchor": {
     "line": 1983,
@@ -364,7 +406,7 @@
     "C8.S5",
     "C7.S3"
    ],
-   "establishes": "Pantalewon shuts himself in a tiny cell, stands without sleep or food, and prays for king, clergy, monks, married people, the sick, captives and unbelievers, including exile for Jews.",
+   "establishes": "Pantalewon shuts himself in a tiny cell, stands without sleep or food, and prays for king, clergy, monks, married people, the sick and captives, for unbelievers' conversion and for the Jews' exile.",
    "limit": "Praise of an extreme ascetic by a later bishop. It shows an ideal, not a report of what a body can bear."
   },
   {
@@ -382,19 +424,18 @@
    "speaker": "Yeshaq, giving speeches of King Kaleb and Pantalewon",
    "questions": [
     "C9.S4",
-    "C9.S3",
     "C10.S2"
    ],
    "establishes": "Asked by the patriarch of Alexandria to help Najran, Kaleb seeks the saint's counsel; Pantalewon promises victory, refuses gold hidden in incense, and tells him to give to the poor.",
-   "limit": "The speeches are the author's. The war is shown as holy, and its enemy is described in hostile religious terms."
+   "limit": "The speeches reach us only in the author's telling. The war is shown as holy, and its enemy is described in hostile religious terms."
   },
   {
    "id": "p7",
    "label": "Victory over the Jewish king, credited to the saint",
    "ref": "Pantalewon, ch. IX",
    "lines": [
-    2392,
-    2465
+    2393,
+    2467
    ],
    "anchor": {
     "line": 2415,

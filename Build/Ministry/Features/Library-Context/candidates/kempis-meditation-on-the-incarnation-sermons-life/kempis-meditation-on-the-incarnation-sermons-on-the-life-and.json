@@ -58,7 +58,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The last piece ends with a note dated 1456: ended and written by brother Thomas Kempis's hands (scan: \"bands\"). Pohl says this marks him as scribe, though he never doubts Thomas is author.",
+   "statement": "The last piece ends with a note dated 1456: ended and written by brother Thomas Kempis's hands (scan: \"bands\"). Pohl says this marks him as scribe, but that nobody can doubt he is author.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -195,7 +195,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The meditation argues against Jews, speaking of their \"perfidy\" and urging Israel to be converted; a sermon on the cross speaks of \"the perfidious Jews\".",
+   "statement": "The meditation argues against Jews, speaking of their \"perfidy\" and urging Israel to be converted. A Passion sermon blames \"the Jews\" for the crucifixion as an \"awful and accursed wickedness\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -204,8 +204,8 @@
      "words": "back in thy perfidy: love of temporal goods,"
     },
     {
-     "line": 7860,
-     "words": "and derision from the perfidious Jews in the Pas"
+     "line": 8525,
+     "words": "O awful and accursed wickedness of the Jews"
     }
    ]
   },
@@ -368,7 +368,7 @@
     "C12.S3"
    ],
    "establishes": "Christ pardons the penitent and bids her sin no more; from his writing on the ground the preacher commends copying holy books as work pleasing God.",
-   "limit": "One sermon's moral reading of the story; the praise of copying fits a community that copied books."
+   "limit": "One sermon's moral reading of the story; the praise of copying is addressed to a religious who is \"not suited for preaching\"."
   },
   {
    "id": "p6",

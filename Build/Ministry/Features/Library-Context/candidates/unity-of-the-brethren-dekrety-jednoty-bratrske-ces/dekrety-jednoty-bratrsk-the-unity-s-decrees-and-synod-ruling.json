@@ -1,0 +1,397 @@
+{
+ "schema_version": 1,
+ "work_key": "unity-of-the-brethren-dekrety-jednoty-bratrske-ces/dekrety-jednoty-bratrsk-the-unity-s-decrees-and-synod-ruling",
+ "file": "unity-of-the-brethren_dekrety-jednoty-bratrske-ces_gindely1865.txt",
+ "title": "Decrees of the Unity of the Brethren: synod rulings on faith, order and discipline (Gindely's edition)",
+ "row_ids": [
+  "unity-of-the-brethren_dekrety-jednoty-bratrske-ces_gindely1865--dekrety-jednoty-bratrsk-the-unity-s-decrees-and-synod-ruling",
+  "unity-of-the-brethren_dekrety-jednoty-bratrske-ces_gindely1865--dekrety-jednoty-bratrsk-the-unity-s-decrees-and-synod-ruling-2"
+ ],
+ "work_lines": [
+  444,
+  17266
+ ],
+ "in_brief": "Czech rulings of the synods of the Unity of the Brethren on faith, discipline and government, printed by Gindely in 1865. The earliest material, up to 1529, was rearranged into a system by an unnamed Brother. Gindely says the collection is not complete.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Gindely explains that the Brethren meant by decrees the resolutions of individual synods of the Unity on matters of faith, discipline or general government.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 149,
+     "words": "SluŠí zde poznamenati"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The rulings are collective, from synods and the narrow council. An unnamed Brother compiled the oldest ones, after the Brethren saw in 1617 that a collection was needed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 157,
+     "words": "Než 1, 1617"
+    },
+    {
+     "line": 159,
+     "words": "Prací touto zaraěstknával se jeden Bratr"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "caution",
+   "statement": "Up to 1529 the compiler did not give the synod rulings side by side in their original form. He arranged them so as to show the Unity's system of teaching and discipline.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 160,
+     "words": "Místo aby sněmy položil vedle sebe"
+    },
+    {
+     "line": 180,
+     "words": "Kdežto první díl, jak podotknuto, nedával sněmy"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The printed rulings carry different dates. Those cited early include 1488 and 1499, and the contents list runs on to synods held at Leszno in the 1630s.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 251,
+     "words": "obcování svatých z sněmu 1. P. 1488"
+    },
+    {
+     "line": 1271,
+     "words": "O iiioci církve souzeno léta Páue 1499"
+    },
+    {
+     "line": 440,
+     "words": "1636 v Lesně 302—306"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Gindely says the compilation had four parts, meant to be kept in only three copies. The third and fourth, covering up to 1608 and 1609 to 1617, are lost.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "zachoval se jedině druhý sahající"
+    },
+    {
+     "line": 185,
+     "words": "Třetí sahal až do 1. 1G08"
+    },
+    {
+     "line": 189,
+     "words": "určeno bylo, že dekrety tyto jen v 3 exemplářích"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "For synods from 1592 on, Gindely used a manuscript found at Leszno. It holds original notes of synods in Poland after 1620, some in Comenius's own hand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 197,
+     "words": "Co se ostatních sněmů bratrských zde podaných"
+    },
+    {
+     "line": 205,
+     "words": "Některé z těch sněmů jsou"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "Antonín Gindely's edition (Prague, 1865) prints the decrees from a copy partly in the Bohemian Museum and partly at Leszno. The held file is an uncorrected scan text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 145,
+     "words": "Co se zde podaných dekretíi"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "uncertainty",
+   "statement": "Gindely states that his collection of the Brethren's synod records is not complete and hopes more may still come to light.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 210,
+     "words": "Ze všeho toho vysvítá, že sbírka sněmův"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "A 1512 meeting at Brandýs accepted the narrow council's synod rulings, to be read to priests and ministers, who were to instruct the people by them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 462,
+     "words": "I usouzeno, aby přijata byla k zprávě"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The rulings were to guide ministers, after scripture, the common Christian faith, and the example of Christ, the apostles and the first church.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 466,
+     "words": "čím z p r á v c o v é"
+    },
+    {
+     "line": 468,
+     "words": "Nejprv a prvotně písmy svatými"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "This is the Unity speaking for itself. It holds its separation from the Roman church to be just, more for wrong belief than for wrong deeds.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 575,
+     "words": "Nejprv na tom zavříno"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "A 1495 ruling at Rychnov declined to defend earlier writings, including Brother Řehoř's to Master Rokycana, as free of fault. They stand only where they agree with scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 501,
+     "words": "Léta Páně tisícího čtyrstého devadesátého pátého"
+    },
+    {
+     "line": 504,
+     "words": "psal k mistru"
+    },
+    {
+     "line": 518,
+     "words": "Než pokudžby se s písmy svatými srovnaly"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The decrees are in Czech. Gindely's preface is also in Czech.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 459,
+     "words": "liéta Páně tisícího pětislého dvanáctého stalo se"
+    },
+    {
+     "line": 6,
+     "words": "Language: ces"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "one place of composition for the whole collection: Gindely's preface, lines 70-222, and the opening, lines 440-560; rulings name different meeting places"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "What ministers are to be guided by",
+   "ref": "Opening, meeting of 1512 and a synod saying",
+   "lines": [
+    459,
+    500
+   ],
+   "anchor": {
+    "line": 468,
+    "words": "Nejprv a prvotně písmy svatými"
+   },
+   "speaker": "The elders and synods of the Unity",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Ministers follow scripture first, then the common faith, the apostolic example and the Unity's synods. Synod judgements rank far below prophets and apostles, yet are not changed without those who made them.",
+   "limit": "A statement of the Unity's own rule of order. It does not show how disputes were in fact settled."
+  },
+  {
+   "id": "p2",
+   "label": "The Unity sets aside its own early writings as rules",
+   "ref": "Rychnov, 1495",
+   "lines": [
+    501,
+    548
+   ],
+   "anchor": {
+    "line": 515,
+    "words": "jsme zůstali: abychom těmi věcmi"
+   },
+   "speaker": "Brethren who had been there from the beginning, and later members, signing by name",
+   "questions": [
+    "C6.S4",
+    "C5.S1d"
+   ],
+   "establishes": "They say some things in earlier writings went beyond measure. Those writings bind nobody, except as they agree with scripture and build up; scripture is enough for them.",
+   "limit": "One decision about the Unity's own earlier books. The passage gives examples of those books but does not say which statements were judged excessive."
+  },
+  {
+   "id": "p3",
+   "label": "Why the Brethren separated from Rome",
+   "ref": "O příčinách oddělení",
+   "lines": [
+    573,
+    748
+   ],
+   "anchor": {
+    "line": 575,
+    "words": "Nejprv na tom zavříno"
+   },
+   "speaker": "The Unity, giving its reasons",
+   "questions": [
+    "C13.S5",
+    "C4.S7",
+    "C6.S4"
+   ],
+   "establishes": "Separation is judged just. Charges include worship of images, saints and relics, people who claim divine honour, trust in saints' merits, and forgiveness sought through indulgences and pilgrimages.",
+   "limit": "A polemical account by those who left, set against the creed. It is not evidence of what Catholics themselves taught."
+  },
+  {
+   "id": "p4",
+   "label": "Where the Unity's priesthood came from",
+   "ref": "O původu kněžství, synod of 1499 and after",
+   "lines": [
+    2191,
+    2312
+   ],
+   "anchor": {
+    "line": 2194,
+    "words": "K vydání počtu o původu"
+   },
+   "speaker": "A synod of 1499, then the narrow council",
+   "questions": [
+    "C6.S4",
+    "C6.S1"
+   ],
+   "establishes": "God is the source; the congregation chose worthy men, confirmed through a priest of Roman consecration. Priest and bishop were one office in the first church. A bad bishop may be deposed.",
+   "limit": "The Unity's own defence of its orders, not an outside test of them. The last pages report Brother Matěj and later meetings."
+  },
+  {
+   "id": "p5",
+   "label": "The bread as Christ's body, and not adoring it",
+   "ref": "Rulings of 1494 and 1498 on the Lord's Supper",
+   "lines": [
+    3979,
+    4090
+   ],
+   "anchor": {
+    "line": 3979,
+    "words": "Léta Páně 1494. Přitom mluveno jest o svátosti"
+   },
+   "speaker": "Synod rulings and a confession sent in a letter to the king",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The bread is Christ's body sacramentally, by figure or signification, and spiritually, powerfully and truly. Both kinds are to be received. Members must not kneel to the churches' sacrament in processions.",
+   "limit": "The Unity's teaching in its own terms. The words sacramentally and figuratively should not be read through later Protestant disputes."
+  },
+  {
+   "id": "p6",
+   "label": "Two ministering powers, worldly and church",
+   "ref": "O moci církve, 1499",
+   "lines": [
+    1271,
+    1345
+   ],
+   "anchor": {
+    "line": 1285,
+    "words": "Služebná moc jest dvoje."
+   },
+   "speaker": "A synod of 1499",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "Worldly power is from God when it rests on natural justice, and is otherwise the beast's power. Unjust commands are refused by disobedience. Church power used against truth is Antichrist's.",
+   "limit": "A theoretical ruling. The clause on overthrowing unjust power is terse and needs checking against the page before quotation."
+  },
+  {
+   "id": "p7",
+   "label": "Advice to those going to war",
+   "ref": "Zpráva na vojnu jdoucím",
+   "lines": [
+    5418,
+    5454
+   ],
+   "anchor": {
+    "line": 5420,
+    "words": "Učeni býti mají, aby, pokudž nejvíc mohou"
+   },
+   "speaker": "The Unity's instruction to its members",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Members avoid war as far as they can, never serve for pay, and hire substitutes or take rear duties if possible. Defence against unjust violence under a ruler's authority is judged more bearable.",
+   "limit": "Undated in these lines and part of the rearranged early material. It is a rule for members, not evidence of what they did."
+  },
+  {
+   "id": "p8",
+   "label": "What the rich are to do with their goods",
+   "ref": "Zpráva bohatým",
+   "lines": [
+    5542,
+    5583
+   ],
+   "anchor": {
+    "line": 5544,
+    "words": "Aby se v soud vzali, spravedlivěli"
+   },
+   "speaker": "The Unity's instruction to its members",
+   "questions": [
+    "C10.S1",
+    "C10.S2"
+   ],
+   "establishes": "The rich must ask whether they got wealth justly, restore what was wrongly taken or give it to the poor, see themselves as God's stewards, and give readily.",
+   "limit": "Moral instruction, undated in these lines. It assumes rich members and does not say wealth itself is sin."
+  }
+ ]
+}

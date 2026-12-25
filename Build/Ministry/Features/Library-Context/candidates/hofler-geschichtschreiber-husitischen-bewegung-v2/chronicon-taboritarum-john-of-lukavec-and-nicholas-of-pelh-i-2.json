@@ -185,7 +185,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "It stands as item XXIV in Höfler's second volume of Hussite historians. Höfler left his introduction, additions, corrections and index to a third volume.",
+   "statement": "It stands as item XXIV in Höfler's second volume, with a museum manuscript's shelfmark, garbled by the scan, under its heading. Höfler left his introduction, additions, corrections and index to a third volume.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -196,6 +196,10 @@
     {
      "line": 25290,
      "words": "Chronieon  Taboritarum."
+    },
+    {
+     "line": 25293,
+     "words": "Cod.  Musti  4/C,3Z."
     }
    ]
   },
@@ -251,6 +255,36 @@
     {
      "line": 25556,
      "words": "Qui articulus ad istum senium est haereticus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The first part has its own closing note, which says that work was finished in 1435, on a day the editor reckons as 22 December.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35934,
+     "words": "Finitum  est  hoc  opus  ad  honorem  Dei"
+    },
+    {
+     "line": 35936,
+     "words": "domini  MCCCCXXXV.  (22.  Dec.)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "The story opens after the deaths of Jan Hus and Jerome of Prague, with people gathering on a mountain in 1419 to hear preaching and take communion.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25423,
+     "words": "MCDXIX  facta  fuit  populi  in  loco  cujusdam  montis"
     }
    ]
   }
@@ -313,7 +347,7 @@
     "line": 25702,
     "words": "Tertio  praefati  sacerdotes  videntes"
    },
-   "speaker": "Taborite priests meeting in synods, as reported",
+   "speaker": "Taborite priests at their own meetings of 1422 and 1424, as the chronicler reports",
    "questions": [
     "C9.S4",
     "C5.S2a"
@@ -357,7 +391,7 @@
     "C7.S4",
     "C7.S8"
    ],
-   "establishes": "They argue the Roman rite and vestments were added long after the apostles. They keep what belongs to the substance, with moderate singing in the vernacular, scripture reading and preaching.",
+   "establishes": "They argue the Roman rite was made by popes long after the apostles, and vestments came from emperors and popes. They keep the substance, with moderate vernacular singing, scripture reading and preaching.",
    "limit": "A defence of their own practice. Its history of the early mass is part of the argument, not a tested account."
   },
   {
@@ -415,7 +449,7 @@
     "C6.S3"
    ],
    "establishes": "They say the synod's edict left disputed points undecided and ruled on matters never raised. They decline to consent where scripture and teachers seem contrary, and appeal to their 1436 agreement about rites.",
-   "limit": "The losing side's reply to a synod. It does not give the masters' answer; they say they will not oppose what is truly shown from scripture."
+   "limit": "The losing side's reply to a synod; read it as one party's case. They say they will not oppose a sound sense of the edict once truly shown from scripture and teachers."
   }
  ]
 }

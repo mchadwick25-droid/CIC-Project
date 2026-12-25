@@ -10,7 +10,7 @@
   16390,
   16598
  ],
- "in_brief": "A short chapter of a 1910 history by a Syrian Christian from Urmia, published by his son. It covers patriarchs, Timur's violence and Christians of India asking for bishops, with those bishops' report. Its dates and names clash in places and need checking.",
+ "in_brief": "A short chapter of a 1910 history by a Syrian Christian from Urmia, published by his son. It covers patriarchs, Timur's violence, Christians of India asking for bishops, and a later report from bishops there. Its dates and names clash in places and need checking.",
  "claims": [
   {
    "id": "c1",
@@ -158,10 +158,14 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "The author was an insider: born to Syrian parents near Urmia, trained at its Mission College, and later a professor at the Presbyterian Mission College there.",
+   "statement": "The author was an insider: born to Syrian parents in Persian Azerbaijan, trained at the Mission College at Seeri, Urmia, and for several years a professor at the Presbyterian Mission College in Urmia.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 423,
+     "words": "born in the year 1837 of Syrian parents"
+    },
     {
      "line": 428,
      "words": "education. He studied theology at the Mission College at Seeri, Urmia"
@@ -251,7 +255,7 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Malech heads the letter to Elias IV, dead when it arrived, yet lists Elias IV from 1405 and Elias V in 1503-1504. Mackenzie dates the report 1504, after an Elias succeeded in 1502.",
+   "statement": "Malech heads the letter to Elias IV, dead when it arrived. His list, damaged in the scan, seems to start Elias IV in 1405. Mackenzie dates the report 1504, after an Elias succeeded in 1502.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -262,10 +266,6 @@
     {
      "line": 16454,
      "words": "1405-14235 2 shimon lV 1433-9472"
-    },
-    {
-     "line": 16606,
-     "words": "Elias V, 1503-1504"
     },
     {
      "line": 807,

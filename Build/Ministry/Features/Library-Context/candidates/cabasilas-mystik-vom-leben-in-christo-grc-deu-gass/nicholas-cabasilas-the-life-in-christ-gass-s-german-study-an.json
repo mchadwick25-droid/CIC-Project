@@ -210,7 +210,7 @@
   {
    "id": "c11",
    "field": "transmission",
-   "statement": "The last book is missing from many manuscripts and from Pontanus's older Latin version. Gass thinks the author wrote it later and added it; he prints it from one manuscript.",
+   "statement": "The last book is missing from several manuscripts and from Pontanus's older Latin version. Gass thinks the author wrote it later and added it; he prints it from one manuscript.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [

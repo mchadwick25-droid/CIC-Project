@@ -1,0 +1,364 @@
+{
+ "schema_version": 1,
+ "work_key": "gonsalvius-montanus-discovery-and-playne-declarati/gonsalvius-montanus-a-discovery-and-playne-declaration-engli",
+ "file": "gonsalvius-montanus_discovery-and-playne-declaration-of-the-inquisition-of-spayne_day1568.txt",
+ "title": "A Discovery and Plain Declaration of the Spanish Inquisition (Gonsalvius Montanus, English, 1568)",
+ "row_ids": [
+  "gonsalvius-montanus_discovery-and-playne-declaration-of-the-inquisition-of-spayne_day1568--gonsalvius-montanus-a-discovery-and-playne-declaration"
+ ],
+ "work_lines": [
+  13,
+  11780
+ ],
+ "in_brief": "An English version of a Latin attack on the Spanish Inquisition, printed in 1568. It describes the court's procedure and tells stories of accused people, mostly Protestants of Seville. Author and translator are openly hostile to the Inquisition. The scan text is poor, so check quotations against the page.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book was set forth in Latin by Reginaldus Gonsalvius Montanus, the name on the Latin title page.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567.txt",
+     "line": 194,
+     "words": "REGINALDO GONSALVIO"
+    },
+    {
+     "line": 51,
+     "words": "Set forth in Latine, by"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The English translator's address is headed as from the translator to the reader, and asks pardon for faults in the translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 214,
+     "words": "Thetranslatour to the Reader."
+    },
+    {
+     "line": 439,
+     "words": "And if in this translation,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The Latin author writes as one of the heretics who detest the Inquisition, and admits that readers may suspect him as a party to the case.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 591,
+     "words": "if we heretickes that detest the Inquisition"
+    },
+    {
+     "line": 651,
+     "words": "bicause we be as it were a partie"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The English translator is fiercely anti-papal; he calls the Pope the great abuser and very undoubted Antichrist of the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 362,
+     "words": "the great abuser and very vndoubted eAntichrifte"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The Latin original is dated 1567 on its title page, according to the held Latin file's description.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567.txt",
+     "line": 4,
+     "words": "Publication Date: 1567"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "This English version is dated 1568. The file's description says the year was read on the title-page image and is not legible in the scan text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "1568 (read on the title-page image by the batch's search"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The book was first written in Latin and newly translated into English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "Set forth in Latine, by"
+    },
+    {
+     "line": 53,
+     "words": "and newly Tran"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The translator addresses English readers and warns that England may have one of the last parts in the tragedy of persecution.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 236,
+     "words": "if we Englishmen haue one of the last"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The translator says the Inquisition is now being brought with fire and sword into the Low Countries, and he translated to make the peril quickly understood.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 174,
+     "words": "now is brought with fire and sword into the low Countreis"
+    },
+    {
+     "line": 441,
+     "words": "meaning of the translatour was onely to make"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "A polemical account: chapters on the Inquisition's procedure, followed by special examples of accused people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 466,
+     "words": "The Preface of the"
+    },
+    {
+     "line": 7399,
+     "words": "Certayne speciall examples wherein a man may more"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The translator offers the book as a taste to use while the Book of Martyrs is being finished.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 444,
+     "words": "booke of Martires be fini"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The special examples come, the book says, from the single Inquisition court at Seville, within six or seven years after it began persecuting the Lutherans.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7442,
+     "words": "at Siui, whoſe ſecrets alone"
+    },
+    {
+     "line": 7449,
+     "words": "all within the compaſſe"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The book says its reporters could reveal the Seville court's secrets because most of the practices had been used on them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7442,
+     "words": "whoſe ſecrets alone the repoꝛters hereof"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "The held text is scan text from a microfilm, rated poor in the file's description. For example, a young woman's age reads as two years.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7,
+     "words": "An Early English Books microfilm scan"
+    },
+    {
+     "line": 8,
+     "words": "OCR poor: second witness."
+    },
+    {
+     "line": 8599,
+     "words": "she was scarcely 2. peares"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, lines 13-60; end of the book, lines 11640-11780 (colophon damaged)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The translator warns English readers against the Inquisition",
+   "ref": "The translator to the Reader",
+   "lines": [
+    165,
+    446
+   ],
+   "anchor": {
+    "line": 174,
+    "words": "now is brought with fire and sword into the low Countreis"
+   },
+   "speaker": "The unnamed English translator",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Shows how one Protestant Englishman read the book: the Inquisition is spreading, England is at risk, and readers should pray and be ready to resist.",
+   "limit": "One translator's polemic, fiercely anti-papal; evidence for English reaction, not for what happened in Spain."
+  },
+  {
+   "id": "p2",
+   "label": "Testing the Inquisition by its fruits, and the oath of silence",
+   "ref": "The Preface of the Author",
+   "lines": [
+    466,
+    735
+   ],
+   "anchor": {
+    "line": 623,
+    "words": "worse then iron bittes, taken from their tongues"
+   },
+   "speaker": "The Latin author, in English translation",
+   "questions": [
+    "C16.S1",
+    "C16.S3"
+   ],
+   "establishes": "The author asks the king to hear former prisoners, freed from their sworn silence, and admits his own side will be suspected.",
+   "limit": "The author's own case for his reliability; he is a party, as he says, and his claims are not tested here."
+  },
+  {
+   "id": "p3",
+   "label": "Should heretics be punished with death? Titus and Matthew",
+   "ref": "The Preface of the Author",
+   "lines": [
+    1000,
+    1090
+   ],
+   "anchor": {
+    "line": 1040,
+    "words": "one or two admonitions.First he would haue him charitably ad"
+   },
+   "speaker": "The Latin author, in English translation",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Argues that faith cannot be forced; an obstinate heretic should be admonished, then excommunicated, and that killing him cuts off his chance of salvation.",
+   "limit": "One persecuted writer's argument; the lines that follow allow that the ordinary magistrate might punish the obstinate more severely."
+  },
+  {
+   "id": "p4",
+   "label": "María Bohórquez and three other women of Seville",
+   "ref": "Of 4 women of Seville",
+   "lines": [
+    8586,
+    8730
+   ],
+   "anchor": {
+    "line": 8626,
+    "words": "where the congregation assembled to sing Psalmes"
+   },
+   "speaker": "The author, narrating",
+   "questions": [
+    "C5.S6b",
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Describes a house where the congregation met to sing, a young woman's study of scripture in Latin, her torture, her refusal to recant and her execution.",
+   "limit": "A sympathetic account by the victims' own side; her age is damaged in the scan text."
+  },
+  {
+   "id": "p5",
+   "label": "Julián Hernández carries Spanish Bibles into Seville",
+   "ref": "Iuliano Ferdinando",
+   "lines": [
+    8823,
+    9010
+   ],
+   "anchor": {
+    "line": 8841,
+    "words": "full of Bibles pꝛinted in the Spaniſh tong"
+   },
+   "speaker": "The author, narrating",
+   "questions": [
+    "C5.S6b",
+    "C9.S2"
+   ],
+   "establishes": "Tells how Julián brought two barrels of Spanish Bibles into Seville, was betrayed, imprisoned and tortured, and held firm.",
+   "limit": "Admiring martyr narrative; some details are given as report, and the numbers are not checked against other evidence."
+  },
+  {
+   "id": "p6",
+   "label": "A noblewoman dies after torture and is then declared innocent",
+   "ref": "Certain special examples",
+   "lines": [
+    7636,
+    7775
+   ],
+   "anchor": {
+    "line": 7671,
+    "words": "ding within foure dapes after her deliueraunce"
+   },
+   "speaker": "The author, narrating",
+   "questions": [
+    "C9.S1",
+    "C9.S5"
+   ],
+   "establishes": "Tells how Joanna Bohorquia, taken while pregnant, was racked after childbirth, died, and was later publicly acquitted by the Inquisition.",
+   "limit": "One case as told by the Inquisition's opponents; the text is scan-damaged in places."
+  }
+ ]
+}

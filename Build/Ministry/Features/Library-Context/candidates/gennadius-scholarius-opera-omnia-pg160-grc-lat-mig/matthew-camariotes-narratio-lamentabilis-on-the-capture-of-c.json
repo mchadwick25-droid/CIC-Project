@@ -45,9 +45,9 @@
   {
    "id": "c3",
    "field": "transmission",
-   "statement": "Migne reprints it from Martin Crusius's Turco-Graecia. Between quoted stretches, third-person remarks sum up what the author went on to say, so this is partly an excerpt.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "statement": "The index says the account comes from Martin Crusius's Turco-Graecia. It is an excerpt: between quoted stretches, third-person remarks sum up what the author went on to say.",
+   "basis": "editor",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 112451,
@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "A note on Camariotes's rhetoric handbook, elsewhere in the volume, says he lived at the time of the city's capture, as this letter shows.",
+   "statement": "A note on a rhetoric handbook elsewhere in the volume says Matthew Camariotes lived when the city was taken, as gathered from his letter about it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -189,7 +189,7 @@
   {
    "id": "c11",
    "field": "edition",
-   "statement": "This copy is in volume 160 of Migne's Greek patrology, Paris 1866, with Latin in the second column; the scan is rough.",
+   "statement": "This copy is in volume 160 of Migne's Greek patrology, Paris 1866, with a Latin version; the scan is rough.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -200,6 +200,40 @@
     {
      "line": 4,
      "words": "Publication Date: 1866"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "authorship",
+   "statement": "The notice before his works calls Camariotes a philosopher and rhetorician, son of a priest killed at the city's fall, and present at its capture. It gives Constantinople, or by others Thessalonica, as his home.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93709,
+     "words": "patria Constantinopolitanus, aliis"
+    },
+    {
+     "line": 93711,
+     "words": "capte urbi prasens interfuit"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "The same notice says this is a large part of a long letter on the city's capture, copied by Theodore Zygomalas into a letter of his own and printed in Crusius's book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 93711,
+     "words": "Epistole de capta Constantinopoli portio"
+    },
+    {
+     "line": 93712,
+     "words": "Zygomala in epistolam suam"
     }
    ]
   }
@@ -227,11 +261,10 @@
     "line": 97213,
     "words": "nomino beatum : pariqne. cum martyribus"
    },
-   "speaker": "Camariotes, with Crusius's linking summaries",
+   "speaker": "Camariotes, with a later excerptor's linking summaries",
    "questions": [
     "C9.S2",
-    "C12.S5",
-    "C9.S1"
+    "C12.S5"
    ],
    "establishes": "He counts his father blessed and worthy of the martyrs' memory, though killed by the sword and perhaps unburied, and grieves instead for himself as a survivor.",
    "limit": "A son's tribute in high rhetoric. Calling his father a martyr is his own judgement, not a church's recognition."
@@ -252,7 +285,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "He describes churches overturned, altars profaned, the old scorned, many of fighting age killed or enslaved, women and children abused, some turned to Islam, and the dispersed begging.",
+   "establishes": "He describes churches overturned, altars profaned, the old scorned, many of fighting age killed or enslaved, women and children abused, some of the young turned to Islam, and the dispersed begging.",
    "limit": "A rhetorical lament, not a count. It gives no numbers, and its scale is that of one mourner's sweeping picture."
   },
   {
@@ -288,8 +321,7 @@
    },
    "speaker": "Camariotes",
    "questions": [
-    "C12.S6",
-    "C9.S1"
+    "C12.S6"
    ],
    "establishes": "Three of his brother's four sons changed religion. He found and ransomed his sister, his mother and a nephew with great difficulty. He speaks of wanting to die and fearing judgement.",
    "limit": "One family's story told by one of its members. The scan's Latin repeats and is damaged in places."

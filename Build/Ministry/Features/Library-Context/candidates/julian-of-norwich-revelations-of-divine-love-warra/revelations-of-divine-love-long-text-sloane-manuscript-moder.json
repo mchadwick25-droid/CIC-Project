@@ -216,7 +216,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "Warrack's closing note calls the chapter headings probably an early scribe's work. She assigns that scribe the ending, praying the book reach only Christ's faithful lovers and those submitting to the Church's faith.",
+   "statement": "Warrack's closing note calls the chapter headings probably an early scribe's work. She thinks the same scribe may have added the ending, which prays that the book reach only Christ's faithful lovers.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -254,7 +254,7 @@
   {
    "id": "c14",
    "field": "relationship",
-   "statement": "A shorter form survives in one manuscript, edited by Harford in 1911. He takes it for the first version and the long form as her later expansion; others, he notes, thought it an abridgement.",
+   "statement": "Harford's 1911 edition prints a much shorter form. He takes it for the first version and the long form as her later expansion; he notes a suggestion that the shorter was abridged from the longer.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -375,7 +375,7 @@
     "C14.S1"
    ],
    "establishes": "Her grief over sin, the answer that all shall be well, her view that sin has no substance, and her further question.",
-   "limit": "An answer she says she received; she also says the reason why sin was permitted stays hidden until heaven.",
+   "limit": "An answer she says she received; she also says the reason why sin was permitted stays hidden until heaven. The long note quoting Augustine is Warrack's.",
    "read_with": "Read on into chapters 30-32."
   },
   {
@@ -398,7 +398,7 @@
     "C11.S1"
    ],
    "establishes": "She states the teaching that many are condemned to hell, including heathens and Christians who live unchristian lives. She cannot square it with the promise, and holds both.",
-   "limit": "Includes her statement that the Jews who killed Jesus were accursed unless converted. She does not teach here that all are saved.",
+   "limit": "Includes her statement that the Jews who killed Jesus were accursed unless converted. She affirms both teachings and leaves how they meet to a deed God keeps secret.",
    "read_with": "Chapter 31 before it."
   },
   {

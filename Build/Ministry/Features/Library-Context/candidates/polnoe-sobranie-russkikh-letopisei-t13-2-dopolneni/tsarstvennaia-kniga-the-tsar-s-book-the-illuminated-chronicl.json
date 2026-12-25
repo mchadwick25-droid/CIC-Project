@@ -1,0 +1,402 @@
+{
+ "schema_version": 1,
+ "work_key": "polnoe-sobranie-russkikh-letopisei-t13-2-dopolneni/tsarstvennaia-kniga-the-tsar-s-book-the-illuminated-chronicl",
+ "file": "polnoe-sobranie-russkikh-letopisei_t13-2-dopolneniia-i-tsarstvennaia-kniga-rus_1906.txt",
+ "title": "The Tsar's Book: an illustrated Moscow chronicle of 1533-1553",
+ "row_ids": [
+  "polnoe-sobranie-russkikh-letopisei_t13-2-dopolneniia-i-tsarstvennaia-kniga-rus_1906--tsarstvennaia-kniga-the-tsar-s-book-the-illuminated"
+ ],
+ "work_lines": [
+  6177,
+  13134
+ ],
+ "in_brief": "An illustrated court chronicle of 1533-1553, from Vasily III's death through Ivan IV's early reign and the taking of Kazan. A corrector reworked it, and it was left unfinished. It speaks for the ruler's side. The scan needs checking against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A year-by-year court chronicle in an illustrated manuscript written in semi-uncial hand on 683 leaves, one of a set of illustrated manuscripts forming a single chronicle compilation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 205,
+     "words": "принадлежить къ числу лицевыхъ"
+    },
+    {
+     "line": 208,
+     "words": "Писанная въ большой листъ, полууставомъ, на 683 листахъ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1906 preface says the book covers September 1533 to 1553: the death of Vasily III, then the childhood and early rule of his son Ivan IV.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 210,
+     "words": "обнимаетъь собою время съ сентября 1533 г."
+    },
+    {
+     "line": 211,
+     "words": "по 1553 годь"
+    },
+    {
+     "line": 6674,
+     "words": "Варлаамъ въ лЪто 7042"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "The preface reports A. E. Presniakov's 1893 finding: the book reworks part of the Nikon compilation, unfinished in both text and pictures.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 229,
+     "words": "ственная книга представляеть собою переработку н$которой части"
+    },
+    {
+     "line": 230,
+     "words": "не законченную ни въ текстЪ, ни въ рисункахь"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Many corrections and additions stand between lines and in margins, in one cursive hand. The edition prints them in square brackets or in a parallel column.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 214,
+     "words": "сдфланы многочисленныя поправки"
+    },
+    {
+     "line": 219,
+     "words": "въ прямыя скобки, или же помфщались параллельно"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "The preface says the manuscript has no binding, its leaves are sewn in the wrong order, and some news appears twice, in an earlier and later version.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "сохранившаяся безъ переплета"
+    },
+    {
+     "line": 234,
+     "words": "и повторен извЪсй въ двухь редакияхъ"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "This is the Imperial Archaeographic Commission's 1906 St Petersburg edition, printed from Moscow Synodal Library manuscript no. 149 and edited by S. F. Platonov.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 202,
+     "words": "2) Текстъь Царственной книги напечатанъ въ настоящемъ томБ по"
+    },
+    {
+     "line": 203,
+     "words": "Синодальной БиблютекЪ подъ № 149"
+    },
+    {
+     "line": 252,
+     "words": "Вторая половина тринадцатаго тома приготовлена"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The chronicle is in Russian chronicle prose, printed in the old orthography; prayers, speeches and letters are set inside the narrative.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: rus"
+    },
+    {
+     "line": 12297,
+     "words": "РЁчь царя и"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The narrator writes from the side of Moscow's Orthodox ruler: the tsar is pious, the Kazan fighters on his side are the Orthodox, their enemies pagans and unbelievers.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11882,
+     "words": "страшно же убо и умилен!о достойно въ то время благочестиваго царя"
+    },
+    {
+     "line": 11964,
+     "words": "Божтею помощтю одолъьшл ПРАВОСЛАВНГИ"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The story of the 1553 succession quarrel, with its attack on the priest Sylvester, is printed as a cursive addition to the manuscript, not as the original semi-uncial text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12555,
+     "words": "слова но понеже... во всемъ скудость"
+    },
+    {
+     "line": 12626,
+     "words": "зовомъ Оеливестръ"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "uncertainty",
+   "statement": "The connected text breaks off mid-sentence; what follows are separate fragments, including copies of marginal additions, printed in the order in which they were bound.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12955,
+     "words": "связный эпексть Царственной книги"
+    },
+    {
+     "line": 13128,
+     "words": "Царственной книги; см. выше"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Metropolitan Macarius is central: the chronicle quotes his letter to the tsar on campaign and his speech of welcome after the capture of Kazan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10677,
+     "words": "Млкар1я митрРОПОЛИиТА всЕя Русги"
+    },
+    {
+     "line": 12486,
+     "words": "со всфмъ соборомъ и со всЪмъ христьяньскымъ народомъ предъ наремъ на землю падаютъ"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text: letters are misread, footnotes are mixed into the narrative and parallel columns are interleaved. Check quotations against page images.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "readable Cyrillic with the yat letter misread"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "the 1906 preface, lines 81-254, and the title and opening pages, lines 6177-6220"
+  },
+  {
+   "field": "audience",
+   "looked_in": "the preface, lines 81-254, and the opening, lines 6177-6220"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "a stated reason for making the book: the preface, lines 202-254"
+  },
+  {
+   "field": "place",
+   "looked_in": "a stated place of composition: the preface, lines 202-254"
+  },
+  {
+   "field": "date",
+   "looked_in": "when the manuscript and its corrections were written: the preface, lines 202-254"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Vasily III takes the monk's habit as he dies",
+   "ref": "December 1533 (year 7042)",
+   "lines": [
+    6613,
+    6720
+   ],
+   "anchor": {
+    "line": 6619,
+    "words": "желане мое давно бысть постричися"
+   },
+   "speaker": "The chronicler; speeches by Vasily III, his brother Andrei, Vorontsov, Shigona and Metropolitan Daniel",
+   "questions": [
+    "C12.S5"
+   ],
+   "establishes": "The dying prince asks to be made a monk. Kin and courtiers object; Metropolitan Daniel overrides them, tonsures him as Varlaam, and he dies.",
+   "limit": "One ruler's death as the court chronicle tells it, with signs of holiness at the end. It is not evidence for how ordinary people died or were buried."
+  },
+  {
+   "id": "p2",
+   "label": "Boyars drive out one metropolitan and Macarius is installed",
+   "ref": "January-March 1542 (year 7050)",
+   "lines": [
+    7812,
+    7892
+   ],
+   "anchor": {
+    "line": 7834,
+    "words": "безчесте и срамоту чинити великую и камешемъ по"
+   },
+   "speaker": "The chronicler",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "During a boyar coup, stones are thrown at Metropolitan Ioasaf, who is sent to Beloozero. Macarius of Novgorod is then chosen by the hierarchs with the ruler's will.",
+   "limit": "A short account of one coup, told as part of the boyars' quarrel. It reports the violence and the outcome, not the metropolitan's own view."
+  },
+  {
+   "id": "p3",
+   "label": "Ivan IV is crowned with the metropolitan's prayers",
+   "ref": "January 1547 (year 7055)",
+   "lines": [
+    8494,
+    8600
+   ],
+   "anchor": {
+    "line": 8550,
+    "words": "покажи его опасна хранителя святыя твоея церкве"
+   },
+   "speaker": "The chronicler; prayers of Metropolitan Macarius",
+   "questions": [
+    "C9.S3"
+   ],
+   "establishes": "Macarius places cross, collar and cap on the ruler and prays that God make him a guardian of the church, a just judge of the people and saviour of the poor.",
+   "limit": "A formal rite as recorded at court, with later notes on anointing in the margin. It shows the ideal prayed for, not how the reign went."
+  },
+  {
+   "id": "p4",
+   "label": "The great fire of Moscow and the riot after it",
+   "ref": "June 1547",
+   "lines": [
+    8663,
+    8874
+   ],
+   "anchor": {
+    "line": 8731,
+    "words": "за умножене нашихъ согрёшевй не пощади Богъ"
+   },
+   "speaker": "The chronicler; crowd accusations reported in an original and a corrected version",
+   "questions": [
+    "C14.S1",
+    "C13.S6"
+   ],
+   "establishes": "The fire is explained as God's anger at many sins. A crowd then accuses Anna Glinskaya of sorcery with human hearts and kills her son Iuri in church.",
+   "limit": "The sorcery charge is the crowd's, reported by a chronicler who blames boyar hostility. The two versions are printed side by side and the scan mixes them."
+  },
+  {
+   "id": "p5",
+   "label": "Liturgy while the walls of Kazan are blown up",
+   "ref": "October 1552",
+   "lines": [
+    11875,
+    12022
+   ],
+   "anchor": {
+    "line": 11901,
+    "words": "«и будетъ едино. стадо и единъ пастырь»"
+   },
+   "speaker": "The chronicler; a prayer put in the tsar's mouth",
+   "questions": [
+    "C9.S4",
+    "C7.S3"
+   ],
+   "establishes": "The tsar prays armed in church; an explosion comes at a line of the Gospel reading; he waits for the liturgy to end before riding to the fighting.",
+   "limit": "A victors' religious telling of a siege. The timing with the reading is the chronicle's presentation; the Tatar side is heard only through hostile narration."
+  },
+  {
+   "id": "p6",
+   "label": "Tsar and metropolitan speak after the victory",
+   "ref": "1552",
+   "lines": [
+    12297,
+    12494
+   ],
+   "anchor": {
+    "line": 12453,
+    "words": "благочестивому и равноапостольному Констянтину царю"
+   },
+   "speaker": "Tsar Ivan and Metropolitan Macarius, quoted by the chronicler",
+   "questions": [
+    "C9.S3",
+    "C9.S4"
+   ],
+   "establishes": "Ivan thanks the clergy for their prayers and tells of the cross and churches set up in Kazan. Macarius answers by setting him beside Constantine, Vladimir, Dmitry Donskoi and Alexander Nevsky.",
+   "limit": "Ceremonial speeches in praise of conquest, as the court records them. No dissenting or Muslim voice appears."
+  },
+  {
+   "id": "p7",
+   "label": "Two khans of Kazan are baptised",
+   "ref": "January-February 1553",
+   "lines": [
+    12799,
+    12827
+   ],
+   "anchor": {
+    "line": 12813,
+    "words": "велфлъ его крестити. а его истинное желан!е"
+   },
+   "speaker": "The chronicler; a petition reported from the captive Ediger-Magmet",
+   "questions": [
+    "C7.S1",
+    "C11.S4"
+   ],
+   "establishes": "A child khan is baptised and ordered to be taught letters and Christian law. The captive khan asks for baptism; the metropolitan sends clergy to test that he is not forced.",
+   "limit": "Told by the captors. The stated free will comes from a prisoner who also asked for his life, so it cannot by itself show what he wanted."
+  },
+  {
+   "id": "p8",
+   "label": "The boyars quarrel over swearing to the infant heir",
+   "ref": "March 1553",
+   "lines": [
+    12580,
+    12752
+   ],
+   "anchor": {
+    "line": 12653,
+    "words": "ещо въ пеленицахъ, а владЪти нами Захарьинымъ"
+   },
+   "speaker": "The chronicler of the addition; speeches by the sick tsar and boyars",
+   "questions": [],
+   "establishes": "During the tsar's illness some boyars resist swearing loyalty to his baby son; the priest Sylvester is accused of ruling both church and state and favouring Prince Vladimir.",
+   "limit": "A cursive addition, written after the events it narrates, hostile to Sylvester and the resisting boyars. Treat its speeches and motives as the reviser's case."
+  }
+ ]
+}

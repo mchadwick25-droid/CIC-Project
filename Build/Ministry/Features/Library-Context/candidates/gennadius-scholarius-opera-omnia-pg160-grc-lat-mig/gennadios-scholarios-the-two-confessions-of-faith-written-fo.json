@@ -10,7 +10,7 @@
   26244,
   28595
  ],
- "in_brief": "Two Christian statements of faith under the name of Patriarch Gennadios, addressed to the Muslim sultan: a question-and-answer dialogue and a speech in twenty chapters. Migne prints Greek with Latin. The dialogue's Greek and Latin differ on the Holy Spirit, so check both.",
+ "in_brief": "Two Christian statements of faith under the name of Patriarch Gennadios, given for the Muslim sultan and his wise men: a question-and-answer dialogue and a speech in twenty chapters. Migne prints Greek with Latin. On the source of the Holy Spirit, the dialogue's Greek and Latin differ at one point, so check both.",
  "claims": [
   {
    "id": "c1",
@@ -20,8 +20,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 26267,
-     "words": "SERMOCINATIO BREVIS ET SAPIENS DE NONNULLIS CAPITIBUS FIDEI NOSTRA"
+     "line": 26264,
+     "words": "GENNADIH SCHOLARII"
     },
     {
      "line": 27272,
@@ -66,10 +66,14 @@
   {
    "id": "c4",
    "field": "occasion",
-   "statement": "A history of the patriarchs, put into common Greek in 1577, says the sultan visited Gennadios, who then wrote twenty chapters answering his questions and gave them to him.",
+   "statement": "A history of the patriarchs in common Greek, copied for Crusius in 1577, says the sultan visited Gennadios, who then wrote twenty chapters answering his questions and gave them to him.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 25734,
+     "words": "MANUEL. Málaxus, Peloponnesius"
+    },
     {
      "line": 25735,
      "words": "Martino Crusio describens anno Domini 1577"
@@ -96,17 +100,17 @@
   {
    "id": "c6",
    "field": "uncertainty",
-   "statement": "The editors disagree on order. Kimmel holds that the continuous speech reworks the dialogue. Renaudot says Gennadios gave the speech before writing the short exposition.",
+   "statement": "Kimmel, quoted in a note, infers that the dialogue came first and that Gennadios reworked it into a continuous speech when the sultan wanted it written.",
    "basis": "editor",
-   "confidence": "Contested",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 22424,
      "words": "unam, dialogica forma Cconscriptau, alteram"
     },
     {
-     "line": 20381,
-     "words": "Apologia scripta est, se] continua oratione, qualem"
+     "line": 22447,
+     "words": "cum imperator eam professioni. litteris"
     }
    ]
   },
@@ -126,7 +130,7 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "Migne's footnotes say the dialogue was edited by W. Gass in 1844 after earlier printings, and the speech's text, from Crusius's Turco-Graecia, was compared with Gass.",
+   "statement": "Migne's footnotes say the dialogue was edited by Gass in 1844 after earlier printings, and the speech's text, from Crusius's Turco-Graecia, was compared with Gass.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -160,8 +164,8 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The dialogue's sun comparison, in Greek and Latin, says the Holy Spirit proceeds from the Father and the Son. Editors discuss how this fits Gennadios's other writing.",
-   "basis": "text",
+   "statement": "The dialogue's sun comparison, in Greek and Latin, says the Holy Spirit proceeds from the Father and the Son. Kimmel, quoted in Migne's notes, sees a departure from his own Church's teaching.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -171,13 +175,17 @@
     {
      "line": 26465,
      "words": "et a sole et radiis procedit lumen"
+    },
+    {
+     "line": 24374,
+     "words": "siz dogmate descivisse"
     }
    ]
   },
   {
    "id": "c11",
    "field": "caution",
-   "statement": "Later in the dialogue the Greek says the Father alone is the cause within God, but the facing Latin names Father and also Son as productive principle.",
+   "statement": "Later in the dialogue the Greek says the Father alone is the cause within God. The Latin there calls Father \"and also Son\" the productive principle, then names only the Father.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -207,12 +215,50 @@
      "words": "(1) Turco-Grecia, p. 100. Textum contulimus cum edit"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "occasion",
+   "statement": "Renaudot quotes a manuscript heading: Gennadios gave the sultan a longer work, at his request, after talks before him at the patriarchate; a shorter one followed. He identifies the shorter with the speech Crusius printed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22392,
+     "words": "Datum vero est hoc opus sultano pelenti"
+    },
+    {
+     "line": 22403,
+     "words": "vius alterum opusculum idem est quod edidit"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Renaudot reports that Caryophyllus and Allatius, and theologians after them, made two different men named Gennadios out of the one author. He rejects this as a fable.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 19303,
+     "words": "quidem possint qui duos Gennadios"
+    },
+    {
+     "line": 19312,
+     "words": "primi luserunt"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
    "looked_in": "headings of both texts and the patriarchal history extract, lines 25625-27300"
+  },
+  {
+   "field": "date",
+   "looked_in": "a year for either statement: their headings, lines 26244-27345, the patriarchal history, lines 26060-26180, and the notes at lines 22360-22450"
   }
  ],
  "passages": [
@@ -222,7 +268,7 @@
    "ref": "Dialogue, opening",
    "lines": [
     26244,
-    26600
+    26852
    ],
    "anchor": {
     "line": 26276,
@@ -231,10 +277,11 @@
    "speaker": "A questioner (the Turk) and the Patriarch",
    "questions": [
     "C2.S3",
-    "C2.S2"
+    "C2.S2",
+    "C2.S5"
    ],
-   "establishes": "Short answers on what God is, why there is one God in three persons, with the sun and the human soul as comparisons.",
-   "limit": "A Christian explanation shaped for a Muslim questioner. The sun comparison has the Spirit from Father and Son; see the caution claims."
+   "establishes": "Short answers on what God is, why there is one God in three persons, with sun, soul and fire comparisons, and the two births of the Word.",
+   "limit": "A Christian explanation shaped for a Muslim questioner. The sun comparison has the Spirit from Father and Son, while the soul comparison names only the Father; see the caution claims."
   },
   {
    "id": "p2",
@@ -304,7 +351,7 @@
    "ref": "Speech, chapters 6-10",
    "lines": [
     27707,
-    28120
+    28199
    ],
    "anchor": {
     "line": 27955,
@@ -331,12 +378,11 @@
    },
    "speaker": "Gennadios, speaking for Christians",
    "questions": [
-    "C1.S3",
     "C3.S6",
     "C3.S1"
    ],
-   "establishes": "Christ died willingly and rose; souls are immortal; bodies will rise; the good go to paradise and the impenitent to punishment.",
-   "limit": "A compact summary; chapter 11 says explaining the benefits of the death would need a long speech, and gives none."
+   "establishes": "Christ died willingly, in his human nature, and rose; souls are immortal; the saints' bodies will rise free of decay; the good go to paradise and the impenitent to punishment.",
+   "limit": "A compact summary; chapter 11 says explaining the benefits of the death would need a long account, and does not set them out there."
   },
   {
    "id": "p7",
@@ -354,7 +400,7 @@
    "questions": [
     "C13.S3"
    ],
-   "establishes": "Arguments offered: prophecies, agreement of the scriptures, spread despite danger, spiritual character, holy lives and miracles, answerable objections, survival under persecution.",
+   "establishes": "Arguments offered: Jewish prophecies and pagan oracles, agreement of the scriptures, spread despite danger, spiritual character, holy lives and miracles, answerable objections, survival under persecution.",
    "limit": "Apologetic claims, not evidence for the events. A year figure in chapter 20 is damaged in the scan."
   }
  ]

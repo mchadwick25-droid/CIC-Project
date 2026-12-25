@@ -1,0 +1,425 @@
+{
+ "schema_version": 1,
+ "work_key": "perrin-histoire-des-vaudois-fra-1619/histoire-des-vaudois-part-i-the-medieval-chapters-waldo-s-di",
+ "file": "perrin_histoire-des-vaudois-fra_1619.txt",
+ "title": "History of the Vaudois, Part I: Waldo, the Alpine valleys and their persecutions (Perrin, 1619)",
+ "row_ids": [
+  "perrin_histoire-des-vaudois-fra_1619--histoire-des-vaudois-premiere-partie-2"
+ ],
+ "work_lines": [
+  1177,
+  12998
+ ],
+ "in_brief": "Jean Paul Perrin's French history of the Vaudois, from Valdo of Lyon to persecutions in the Alps, using old books and trial files. He argues their faith matched the Reformed churches. He is a later, committed witness, and Montet, in 1885, charges him with altering Vaudois texts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The book is by Jean Paul Perrin, a Lyonnais, who signs the dedication at Nyons in Dauphiné.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "Par IEAN PavL PERRIN"
+    },
+    {
+     "line": 187,
+     "words": "De Nyonsen Dauphiné"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "Perrin dedicates the history to François de Bonne, Duke of Lesdiguières, under whose government, he says, the most populous Vaudois churches lie.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "SANTSEIGNEVRMON"
+    },
+    {
+     "line": 75,
+     "words": "les plus populeufes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The dedication is dated in January, but the scan damages the year. Read with the 1619 printing the library records, it is probably 1618.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 190,
+     "words": "cer.lanuier 16158"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface answers those who ask where the church was before the Reformation, by pointing to the Vaudois and Albigensians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 224,
+     "words": "quelle a donc efté"
+    },
+    {
+     "line": 237,
+     "words": "Cesle hifloire des Chrestiens appelés"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Perrin writes as a Reformed advocate: his thesis is that for over four hundred and fifty years these people held a faith like that of the Reformed churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 241,
+     "words": "defpuis plus de qua"
+    },
+    {
+     "line": 251,
+     "words": "glifes reformees"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A history in two books on the Vaudois: their origin, teaching, writings and pastors, then their persecutions country by country.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 807,
+     "words": "PITRES DV PREMIER LIVRE"
+    },
+    {
+     "line": 875,
+     "words": "Par qui les Vaudois ont eftéperfe"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "The title page announces three parts, but the body of this scan holds the Vaudois history only and closes after their persecutions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19,
+     "words": "DIVISEE EN TROIS PARTIES"
+    },
+    {
+     "line": 15923,
+     "words": "Qui vaincra;heritera"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Perrin writes in French. He prints some documents in the Vaudois language beside a French version, such as a pastor's letter to the Pragela churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6920,
+     "words": "Epifire du Barbe Barthelemi T ertian"
+    },
+    {
+     "line": 6923,
+     "words": "Jefus foitauec nous."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Perrin says old Vaudois books were handed to him as proof. He credits a pastor, Vignaux, with gathering them in the valleys.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6011,
+     "words": "Or tous lesiures fufinentionnés"
+    },
+    {
+     "line": 5975,
+     "words": "nous auons l'obligation de l'amas"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "For the Dauphiné he draws on inquisitors' trial files, saved when fire struck the Archbishop's house at Embrun and passed to him by Sieur de Vulson.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "qui retira le fac defdits procez"
+    },
+    {
+     "line": 114,
+     "words": "Sicur de Vulçon"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "Perrin reports that a book on Antichrist bears the date 1120. Montet, writing in 1885, rejects that: he notes its author cites Laurent Valla, and calls the work Hussite in origin.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 6023,
+     "words": "Item vn liure intitulé l’'Antechrift"
+    },
+    {
+     "line": 6029,
+     "words": "dafte de l’animillecent & vingt"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9402,
+     "words": "il n'hésite pas à déclarer que le traité"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 8788,
+     "words": "d'origine hussite"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Perrin dates the Angrogne assembly that adopted the articles to 12 September 1535. The year 1532 is where he places the resolve to worship openly.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11956,
+     "words": "a duré jufqu'à l'antiee"
+    },
+    {
+     "line": 11971,
+     "words": "imille cinq cens trente cinq"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan reads long s as f and damages many words. Check wording against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6011,
+     "words": "Or tous lesiures fufinentionnés"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Montet, writing in 1885, accuses Perrin of altering Vaudois documents. He names the papers of the pastor Morel and the text of the decisions of the Angrogne synod.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9308,
+     "words": "Mais ces falsifications ne suffisent point"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9405,
+     "words": "jusqu'à altérer le"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Valdo of Lyon: his turn to poverty and his condemnation",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    1216,
+    1385
+   ],
+   "anchor": {
+    "line": 1246,
+    "words": "Pierre Valdo citoyen de Lion fut desplus"
+   },
+   "speaker": "Jean Paul Perrin",
+   "questions": [
+    "C6.S5",
+    "C6.S9",
+    "C6.S2"
+   ],
+   "establishes": "Perrin's account: Valdo's change of life after a companion's sudden death, his alms and teaching, his attack on the pope's authority, the archbishop's ban, and the pope's anathema.",
+   "limit": "A later Reformed narrative, citing other writers in the margins; the speeches and motives are not contemporary testimony."
+  },
+  {
+   "id": "p2",
+   "label": "The old Vaudois books Perrin says he held",
+   "ref": "Book I, ch. 7",
+   "lines": [
+    5959,
+    6200
+   ],
+   "anchor": {
+    "line": 6015,
+    "words": "Premierement nous auons en main VNn nou-"
+   },
+   "speaker": "Jean Paul Perrin, quoting Vignaux",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "A list of manuscripts in the Vaudois language, including a New Testament, catechisms, sermons and tracts, and Perrin's reading of what they prove.",
+   "limit": "Perrin's inventory and his conclusion. Montet disputes the great age claimed for the book on Antichrist and calls it Hussite in origin.",
+   "read_with": "c11"
+  },
+  {
+   "id": "p3",
+   "label": "How the Vaudois barbes were trained and received",
+   "ref": "Book I, ch. 10",
+   "lines": [
+    6626,
+    6915
+   ],
+   "anchor": {
+    "line": 6689,
+    "words": "tous les chapitres de"
+   },
+   "speaker": "Perrin, quoting Vaudois writings",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "Candidates memorise Matthew, John and the letters and are received by laying on of hands. Pastors meet yearly and live on the people's gifts; one who falls into sexual sin is expelled.",
+   "limit": "Drawn from texts Perrin attributes to the Vaudois, partly George Morel's book; it reflects later practice more surely than early. Montet says Perrin left passages of Morel out.",
+   "read_with": "c14"
+  },
+  {
+   "id": "p4",
+   "label": "The Pragela valley: memory, teaching and daily prayer",
+   "ref": "Book II, ch. 3",
+   "lines": [
+    10100,
+    10240
+   ],
+   "anchor": {
+    "line": 10121,
+    "words": "Pragela , laquelle ils ont habité"
+   },
+   "speaker": "Jean Paul Perrin, citing Vignaux",
+   "questions": [
+    "C7.S3",
+    "C8.S7"
+   ],
+   "establishes": "Perrin praises Pragela as an old Vaudois retreat where parents teach children, pastors visit hamlets and people pray morning and night.",
+   "limit": "Admiring description of churches in his own day, not a medieval witness."
+  },
+  {
+   "id": "p5",
+   "label": "Inquisitor Borelli's prosecutions from 1380",
+   "ref": "Book II, ch. 3",
+   "lines": [
+    10241,
+    10362
+   ],
+   "anchor": {
+    "line": 10244,
+    "words": "nommé François Borrelli"
+   },
+   "speaker": "Jean Paul Perrin",
+   "questions": [
+    "C6.S5",
+    "C9.S1"
+   ],
+   "establishes": "Summons of the valley people, excommunication, burnings at Grenoble, confiscations and a ban on helping the condemned.",
+   "limit": "Perrin reports from the trial files he describes, with his own judgment that some were pursued for their goods."
+  },
+  {
+   "id": "p6",
+   "label": "The 1488 assault on the Val Louise",
+   "ref": "Book II, ch. 3",
+   "lines": [
+    10861,
+    10962
+   ],
+   "anchor": {
+    "line": 10865,
+    "words": "Albert de Capitaneis Archidia"
+   },
+   "speaker": "Jean Paul Perrin",
+   "questions": [
+    "C9.S1",
+    "C6.S5"
+   ],
+   "establishes": "Troops smoked families out of mountain caves; Perrin gives heavy death figures and says the valley was repeopled.",
+   "limit": "Numbers such as three thousand dead are what the neighbouring valleys held for certain, as Perrin reports it."
+  },
+  {
+   "id": "p7",
+   "label": "The 1488 war in Angrogne and the duke's pardon",
+   "ref": "Book II, ch. 4",
+   "lines": [
+    11823,
+    11949
+   ],
+   "anchor": {
+    "line": 11833,
+    "words": "Il y eut dixhui"
+   },
+   "speaker": "Jean Paul Perrin",
+   "questions": [
+    "C9.S4",
+    "C9.S1"
+   ],
+   "establishes": "Perrin tells how the valleys defended themselves, how fog scattered the attackers, and how the Duke of Savoy then pardoned them on payment of a sum.",
+   "limit": "A confessional narrative that reads events as providence; soldiers' numbers are his."
+  },
+  {
+   "id": "p8",
+   "label": "The articles adopted at Angrogne",
+   "ref": "Book II, ch. 4",
+   "lines": [
+    11950,
+    12145
+   ],
+   "anchor": {
+    "line": 11971,
+    "words": "imille cinq cens trente cinq"
+   },
+   "speaker": "Perrin, then the assembly's articles as he prints them",
+   "questions": [
+    "C4.S3",
+    "C7.S5",
+    "C7.S2"
+   ],
+   "establishes": "Why the valleys chose open worship after consulting Reformers, and articles on election, free will, confession, Sunday, marriage, ministers and two sacraments.",
+   "limit": "A moment of union with the Reformation. Perrin says the articles matched what fathers had long taught; do not take that as shown. Montet charges him with altering the synod's text.",
+   "read_with": "c14"
+  }
+ ]
+}

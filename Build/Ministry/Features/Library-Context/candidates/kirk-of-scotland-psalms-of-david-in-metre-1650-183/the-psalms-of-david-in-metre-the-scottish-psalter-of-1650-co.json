@@ -1,0 +1,492 @@
+{
+ "schema_version": 1,
+ "work_key": "kirk-of-scotland-psalms-of-david-in-metre-1650-183/the-psalms-of-david-in-metre-the-scottish-psalter-of-1650-co",
+ "file": "kirk-of-scotland_psalms-of-david-in-metre-1650_1833.txt",
+ "title": "The Psalms of David in Metre (the Scottish Psalter of 1650)",
+ "row_ids": [
+  "kirk-of-scotland_psalms-of-david-in-metre-1650_1833--the-psalms-of-david-in-metre-the-scottish-psalter-of-1650-complete-150"
+ ],
+ "work_lines": [
+  72,
+  15712
+ ],
+ "in_brief": "The Psalms in English verse, allowed by the Kirk of Scotland's General Assembly for singing in congregations and families. Later writers name Francis Rous as author of the version from England that Scots revised from 1647. This copy is an 1833 Philadelphia printing; check quotations, as the scan has errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "perspective",
+   "statement": "The title page speaks for the Kirk. It presents a version allowed by the General Assembly, and calls it plainer, smoother and closer to the text than any before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 89,
+     "words": "More plain, smooth, and agreeable to the Text,"
+    },
+    {
+     "line": 92,
+     "words": "ALLOWED BY THE AUTHORITY OF THE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "dependency",
+   "statement": "In 1648 the General Assembly sent \"Rouse' Paraphrase of the Psalms\", with corrections from the revisers the last Assembly had appointed, to presbyteries to examine.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17985,
+     "words": "The Generall Assembly appoints Rouse’ Paraphrase of the Psalms, with the",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    },
+    {
+     "line": 17947,
+     "words": "ACTS OF THE GENERAL ASSEMBLY | 1648.",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "In August 1647 the Assembly appointed four men to revise the paraphrase sent from England, drawing on Rowallan, Zachary Boyd, others and especially \"our own Paraphrase\".",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15535,
+     "words": "Sess. 25, August 28, 1647",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    },
+    {
+     "line": 15541,
+     "words": "the Paraphrase of the Psalmes sent from England, and finding",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    },
+    {
+     "line": 15547,
+     "words": "recommends to them to make use of the travels of",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    },
+    {
+     "line": 15548,
+     "words": "Rowallen, Master Zachary Boyd, or of any other on that subject, but especially of",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "The 1647 act asked that psalms in metres not fitting the common tunes be turned again into lines of eight and six syllables, so congregations could use either version.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15555,
+     "words": "land are composed in verses which do not agree with the common tunes",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "In 1649 the Assembly gave its Commission for Public Affairs full power to conclude, establish and publish the new paraphrase after a last review.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19535,
+     "words": "1649. OF THE CHURCH OF SCOTLAND.",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    },
+    {
+     "line": 19567,
+     "words": "re-eramining the Paraphrase of the",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    },
+    {
+     "line": 19581,
+     "words": "is hereby authorized with full",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "uncertainty",
+   "statement": "A 1708 Assembly act recalls the version as published in 1649. The 1868 editors date its acceptance and ordered use to 1650.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 35087,
+     "words": "April 27, 1708.—Act and Reference concerning the Publishing a Version of",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    },
+    {
+     "line": 35095,
+     "words": "the Psalms was published in Ke year 1649",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    },
+    {
+     "line": 21600,
+     "words": "it was finally accepted in",
+     "file": "kirk-of-scotland_book-of-common-order-and-westminster-directory_sprott-leishman1868.txt"
+    },
+    {
+     "line": 16434,
+     "words": "mission of Assembly, in 1650, ordered its introduction, and forbade",
+     "file": "kirk-of-scotland_book-of-common-order-and-westminster-directory_sprott-leishman1868.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "In 1644 the Scots commissioners in London said they wanted one psalm book for all three kingdoms, and opposed approving a new version until the Scottish Kirk had seen it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11457,
+     "words": "The Letter from the Commissioners at London",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    },
+    {
+     "line": 11515,
+     "words": "we conceived that one Psalme Book in all the three",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    },
+    {
+     "line": 11518,
+     "words": "thereof till the Kirk of Scotland should be acquainted with it",
+     "file": "church-of-scotland_acts-of-the-general-assembly-1638-1842_church-law-society1843.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Robert Baillie wrote in January 1647 that the Westminster Assembly had long passed the psalm translation, but the Lords had not. He said obscurities that displeased the Kirk's commission had been mended.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 80676,
+     "words": "Excerpts from Principal BailUe's",
+     "file": "kirk-of-scotland_records-of-the-kirk-1638-1654_peterkin1838.txt"
+    },
+    {
+     "line": 80679,
+     "words": "To Mr William Spang. Edinburgh, Jan. 1647.",
+     "file": "kirk-of-scotland_records-of-the-kirk-1638-1654_peterkin1838.txt"
+    },
+    {
+     "line": 80766,
+     "words": "The translation of the psalms is passed",
+     "file": "kirk-of-scotland_records-of-the-kirk-1638-1654_peterkin1838.txt"
+    },
+    {
+     "line": 80778,
+     "words": "we have got all those obscurities",
+     "file": "kirk-of-scotland_records-of-the-kirk-1638-1654_peterkin1838.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The title page says these psalms are appointed to be sung in congregations and families.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "And appointed to be sung in"
+    },
+    {
+     "line": 98,
+     "words": "CONGREGATIONS AND FAMILIES."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The text is English verse. The title page says it was translated and compared with the original text and former translations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87,
+     "words": "FORMER TRANSLATIONS,"
+    },
+    {
+     "line": 89,
+     "words": "More plain, smooth, and agreeable to the Text,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "A metrical psalter: the psalms turned into numbered verses for singing. Some psalms are given a second time, headed \"Another of the same\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 98,
+     "words": "CONGREGATIONS AND FAMILIES."
+    },
+    {
+     "line": 406,
+     "words": "Another of the same."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "An 1868 editor says the \"present second version\" of Psalm 100 and of Psalm 124 come, slightly changed, from the old Psalter, by Kethe and Whittingham.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16440,
+     "words": "It may be added that the present second version of the 100th Psalm,",
+     "file": "kirk-of-scotland_book-of-common-order-and-westminster-directory_sprott-leishman1868.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "John Cunningham's 1859 history calls this the version then sung every Sabbath in Scotland's churches. He finds it less classical and melodious than he would expect, yet true to the original.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7622,
+     "words": "that version of the psalms now sung every Sabbath in our",
+     "file": "cunningham-john_church-history-of-scotland-v2_1859.txt"
+    },
+    {
+     "line": 7637,
+     "words": "nor so melodious in its measures",
+     "file": "cunningham-john_church-history-of-scotland-v2_1859.txt"
+    },
+    {
+     "line": 7639,
+     "words": "so true to the original",
+     "file": "cunningham-john_church-history-of-scotland-v2_1859.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "This copy is an 1833 Philadelphia printing by Alex. Towar and Hogan and Thompson, with a third name at Pittsburgh, and an index of first lines at the end.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "PHILADELPHIA :"
+    },
+    {
+     "line": 103,
+     "words": "ALEX. TO WAR, 19 ST. JAMES-ST;"
+    },
+    {
+     "line": 15364,
+     "words": "Table to find any Psalm by the first line."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The scan has errors, and running page heads break into psalms. Check any quotation against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5026,
+     "words": "PSALM LI. 83"
+    },
+    {
+     "line": 5043,
+     "words": "JBenoId, I m miquity"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Writers of 1859 and 1868 name Francis Rous, a member of the English House of Commons, as author of the version. Both say it was revised before Scotland used it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7612,
+     "words": "Mr Rouse, a member of the English House",
+     "file": "cunningham-john_church-history-of-scotland-v2_1859.txt"
+    },
+    {
+     "line": 21594,
+     "words": "most likely to be adopted was that of Francis Rous",
+     "file": "kirk-of-scotland_book-of-common-order-and-westminster-directory_sprott-leishman1868.txt"
+    },
+    {
+     "line": 21599,
+     "words": "after further changes by various hands, it was finally accepted",
+     "file": "kirk-of-scotland_book-of-common-order-and-westminster-directory_sprott-leishman1868.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages, lines 60-117, and the end of the volume, lines 15337-15712"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The title page: authority and use",
+   "ref": "Title page",
+   "lines": [
+    72,
+    110
+   ],
+   "anchor": {
+    "line": 96,
+    "words": "And appointed to be sung in"
+   },
+   "speaker": "The title page",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The Kirk's General Assembly allowed this version and appointed it for singing in congregations and in families.",
+   "limit": "A title page states what was appointed. It does not show how people actually sang, or with what tunes."
+  },
+  {
+   "id": "p2",
+   "label": "The Lord's my shepherd",
+   "ref": "Psalm 23",
+   "lines": [
+    1876,
+    1905
+   ],
+   "anchor": {
+    "line": 1878,
+    "words": "THE Lord's my shepherd, I'll not want."
+   },
+   "speaker": "The psalmist, in the metrical English version",
+   "questions": [],
+   "establishes": "The words appointed for singing Psalm 23, including fearing no ill in death's dark vale.",
+   "limit": "This is the biblical psalm in verse, not a Scottish writer's own comment on it."
+  },
+  {
+   "id": "p3",
+   "label": "A sung confession of sin",
+   "ref": "Psalm 51",
+   "lines": [
+    5018,
+    5128
+   ],
+   "anchor": {
+    "line": 5036,
+    "words": "'Gainst thee, thee only, have I sinn'd,"
+   },
+   "speaker": "The psalmist, in the metrical English version",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "A sung confession that asks for cleansing, and speaks of being formed in iniquity and conceived in sin.",
+   "limit": "The words are the psalm's. They do not by themselves set out the Kirk's doctrine of original sin or its practice of penance."
+  },
+  {
+   "id": "p4",
+   "label": "A lament that ends in darkness",
+   "ref": "Psalm 88",
+   "lines": [
+    8769,
+    8860
+   ],
+   "anchor": {
+    "line": 8830,
+    "words": "14 Why, Lord, dost thou cast off my soul,"
+   },
+   "speaker": "The psalmist, in the metrical English version",
+   "questions": [
+    "C14.S2",
+    "C14.S3"
+   ],
+   "establishes": "The appointed words let a singer ask God why he casts off the soul and hides his face.",
+   "limit": "It shows what was authorised to be sung, not how often this psalm was chosen or how singers felt."
+  },
+  {
+   "id": "p5",
+   "label": "Two versions of Psalm 100",
+   "ref": "Psalm 100",
+   "lines": [
+    9963,
+    10016
+   ],
+   "anchor": {
+    "line": 9964,
+    "words": "-people that on earth do dwell."
+   },
+   "speaker": "The psalmist, in two metrical English versions",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Two sung versions of one psalm: a call to all people to serve God with mirth and a cheerful voice.",
+   "limit": "The first version is partly garbled in the scan. This printing puts \"All people that on earth do dwell\" first; the 1868 editor speaks of the old Psalter's version as the second."
+  },
+  {
+   "id": "p6",
+   "label": "A psalm of curses",
+   "ref": "Psalm 109",
+   "lines": [
+    11490,
+    11671
+   ],
+   "anchor": {
+    "line": 11535,
+    "words": "9 His ckildren let be fatherless,"
+   },
+   "speaker": "The psalmist, in the metrical English version",
+   "questions": [
+    "C5.S7"
+   ],
+   "establishes": "The appointed psalter includes the curses, among them that the enemy's children be fatherless and his wife a widow.",
+   "limit": "It shows the words were authorised for singing. It gives no explanation of how the Kirk understood them."
+  },
+  {
+   "id": "p7",
+   "label": "By Babel's streams",
+   "ref": "Psalm 137",
+   "lines": [
+    14099,
+    14147
+   ],
+   "anchor": {
+    "line": 14139,
+    "words": "Bless'd shall he be that thee rewards,"
+   },
+   "speaker": "Captives in Babylon, in the metrical English version",
+   "questions": [
+    "C5.S7b"
+   ],
+   "establishes": "The sung version runs through all nine verses, ending by calling happy the one who dashes Babylon's little ones against the stones.",
+   "limit": "It gives the words only. Whether the violence troubled anyone who sang it is not shown here."
+  }
+ ]
+}

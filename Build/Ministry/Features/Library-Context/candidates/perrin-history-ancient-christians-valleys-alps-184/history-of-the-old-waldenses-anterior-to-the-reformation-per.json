@@ -136,8 +136,8 @@
    "id": "c9",
    "field": "genre",
    "statement": "It is an argued history that joins narrative with adversaries' testimony, inquisitors' records and Waldensian writings, including confessions, a catechism and a discipline.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 2935,
@@ -146,6 +146,10 @@
     {
      "line": 1165,
      "words": "Mr. Vulcon, counsellor in the parliament at Grenoble"
+    },
+    {
+     "line": 8005,
+     "words": "Catechism of the Ancient Waldenaea"
     }
    ]
   },
@@ -184,7 +188,7 @@
   {
    "id": "c12",
    "field": "uncertainty",
-   "statement": "The volume dates a confession of faith to 1120. Montet says Perrin presented as very ancient a confession drawn from much later documents, including Morel's of the Reformation period.",
+   "statement": "The volume dates a confession of faith to 1120. Montet says Perrin passed off as very ancient a text drawn partly from Morel's Reformation-period papers, and that Léger later gave it that date.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -196,19 +200,28 @@
      "line": 9342,
      "words": "Perrin fait mieux encore : il transcrit comme très ancienne",
      "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9413,
+     "words": "assigne cette dernière date à la confession de foi"
     }
    ]
   },
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "This volume dates the Noble Lesson to 1100. Montet's 1888 edition argues that the Cambridge copies read 1400 and that 1100 falsifies the original.",
+   "statement": "This volume dates the Noble Lesson to 1100 and quotes writers who defend that date. Montet's 1888 edition argues that the Cambridge copies read 1400 and that 1100 falsifies the original.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 16081,
      "words": "year 1100, which was in the public Library"
+    },
+    {
+     "line": 16674,
+     "words": "scribing to the opinion of Raynonard"
     },
     {
      "line": 569,
@@ -238,6 +251,29 @@
      "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Perrin dates the Angrogne assembly to 12 September 1535. Montet dates the synod of Angrogne to 12 September 1532, and says Perrin altered the text of its decisions.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5264,
+     "words": "September 12, in the year 1535"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9125,
+     "words": "synode d'Angrogne décidait"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9406,
+     "words": "texte des décisions du synode d'Angrogne"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -264,8 +300,8 @@
     "C6.S9",
     "C6.S2"
    ],
-   "establishes": "Perrin's story: Waldo of Lyons opposed transubstantiation, rejected papal headship, turned to scripture after a friend's sudden death, refused the archbishop's ban on teaching, and was anathematized.",
-   "limit": "A Protestant account written centuries after the events, citing older writers. The list of Waldo's teachings is given in Perrin's wording."
+   "establishes": "Perrin's story: Waldo of Lyons opposed transubstantiation, rejected papal headship, turned to scripture after a companion's sudden death, refused the archbishop's ban on teaching, and was anathematized.",
+   "limit": "A Protestant account written centuries after the events, citing older writers. The list of Waldo's teachings is footnoted to a chronicler, Guido of Perpignan, not to Waldo's own words."
   },
   {
    "id": "p2",
@@ -304,12 +340,12 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "Perrin says enemies attacked the people of Pragela about Christmas, around 1400, that they fled into the snow, and that eighty small children were found dead of cold.",
-   "limit": "One episode told about two centuries later from a Waldensian memorial. The figure is as Perrin gives it."
+   "establishes": "Perrin says enemies attacked Pragela about Christmas, around 1400, and killed many. The rest fled into the snow, where eighty small children were found dead and most of their mothers died after them.",
+   "limit": "One episode told about two centuries later. Perrin cites the memorials of Vignaux, a pastor in the valleys who wrote about 1580, and local memory. The figure is as Perrin gives it."
   },
   {
    "id": "p4",
-   "label": "The Angrogne articles of 1535",
+   "label": "The Angrogne articles, which Perrin dates 1535",
    "ref": "Part I, Book II, ch. 4",
    "lines": [
     5228,
@@ -325,9 +361,9 @@
     "C7.S5",
     "C6.S6"
    ],
-   "establishes": "After consulting Oecolampadius and Bucer, heads of families and pastors at Angrogne adopted articles on election, free will, confession, fasting, clergy marriage and two sacraments.",
-   "limit": "Shows the position after contact with the Reformers, not earlier Waldensian belief. Montet says Perrin altered the text of this synod's decisions.",
-   "read_with": "c11"
+   "establishes": "After hearing what Oecolampadius and Bucer had told their envoys, heads of families and pastors at Angrogne adopted articles on election, free will, confession, fasting, marriage and two sacraments.",
+   "limit": "Shows the position after contact with the Reformers. Perrin says it matched inherited belief; Montet says Protestant ideas replaced Waldensian ones, dates the synod 1532 and says Perrin altered its text.",
+   "read_with": "c15"
   },
   {
    "id": "p5",
@@ -348,7 +384,7 @@
     "C13.S5"
    ],
    "establishes": "A confession listing canonical and apocryphal books, naming Christ the only mediator, rejecting purgatory and accepting two sacraments.",
-   "limit": "Do not use it as evidence for 1120: Montet says it rests on much later documents. The scan's heading misreads the date; the contents page reads 1120.",
+   "limit": "Do not use it as evidence for 1120: Montet says it rests on much later documents and was given that date later. The scan's heading misreads the date; the contents page reads 1120.",
    "read_with": "c12"
   },
   {
@@ -388,9 +424,10 @@
    "questions": [
     "C6.S1",
     "C8.S7",
-    "C10.S6"
+    "C10.S6",
+    "C12.S1"
    ],
-   "establishes": "Rules on training and ordaining pastors, raising children, choosing elders, handling alms before the yearly assembly, and correcting offenders.",
+   "establishes": "Rules on training and ordaining pastors, raising children, choosing elders, handing alms over at an assembly, and correcting offenders, with warnings against taverns and dancing.",
    "limit": "Rules, not a record of practice. The volume says they come from old manuscripts; the passage itself gives no date."
   },
   {

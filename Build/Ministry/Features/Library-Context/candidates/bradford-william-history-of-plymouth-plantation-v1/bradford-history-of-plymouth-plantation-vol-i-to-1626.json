@@ -1,0 +1,398 @@
+{
+ "schema_version": 1,
+ "work_key": "bradford-william-history-of-plymouth-plantation-v1/bradford-history-of-plymouth-plantation-vol-i-to-1626",
+ "file": "bradford-william_history-of-plymouth-plantation-v1_ford1912.txt",
+ "title": "William Bradford, History of Plymouth Plantation, volume I (to 1626)",
+ "row_ids": [
+  "bradford-william_history-of-plymouth-plantation-v1_ford1912--history-of-plymouth-plantation-v1"
+ ],
+ "work_lines": [
+  1457,
+  26123
+ ],
+ "in_brief": "Governor William Bradford's own account of a Separatist church from England through Leyden to Plymouth, up to 1626. He writes for later generations and takes his church's side. This 1912 edition mixes long editorial footnotes into the text.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Bradford sets out to tell the story of Plymouth from its root, in a plain style and with regard to simple truth. His second Book is handled as annals, noting the chief events in order.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1462,
+     "words": "very roote and rise of the same. The which I shall"
+    },
+    {
+     "line": 1463,
+     "words": "endevor to manefest in a plaine stile"
+    },
+    {
+     "line": 12013,
+     "words": "of annalls, noteing only the heads of principall"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The 1912 editors say Bradford began writing in 1630, that his annals end at 1646, and that he wrote as late as 1650.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1389,
+     "words": "Bradford began to write his History in 1630"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The narrative is William Bradford's own, written partly in the first person. He counts himself among those cared for in the first winter's sickness, and records that he was then chosen governor.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12716,
+     "words": "unto whom my selfe"
+    },
+    {
+     "line": 13706,
+     "words": "Shortly after William Bradford was chosen Gove[rno]r"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Bradford writes so that the settlers' children may see what difficulties their fathers struggled through, and so that others in later times may use the account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8436,
+     "words": "that their children may see with what"
+    },
+    {
+     "line": 8439,
+     "words": "some use may"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Bradford writes as one of the Separatists' own. He presents the English bishops' offices, courts and ceremonies as antichristian, and his own side as seeking the church's ancient purity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1673,
+     "words": "churches of God reverte to their anciente puritie"
+    },
+    {
+     "line": 1919,
+     "words": "formerly upheld their antichristian"
+    },
+    {
+     "line": 2565,
+     "words": "offices and calings; courts and cannons &c. were unlawfull"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The book is in Bradford's English. The 1912 editors keep his spelling, with some obvious slips corrected.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1417,
+     "words": "In the present edition of the Bradford History the text is printed in its"
+    },
+    {
+     "line": 1420,
+     "words": "graphy of the original has been preserved"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This is volume I of the Massachusetts Historical Society edition of 1912. Its editors say the text is printed there entire for the first time, checked against a photographic facsimile.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1417,
+     "words": "In the present edition of the Bradford History"
+    },
+    {
+     "line": 1418,
+     "words": "entirety for the first time"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The editors list earlier printings: 1856 with Charles Deane's notes, a photographic reproduction in 1895, a state edition, and Jameson's series of 1908, which omitted important parts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1396,
+     "words": "chusetts Historical Society printed it in 1856"
+    },
+    {
+     "line": 1397,
+     "words": "In 1895 the Bradford ms. was reproduced"
+    },
+    {
+     "line": 1401,
+     "words": "original ms. In 1908"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Bradford calls the peoples of America savage and brutish when he reports the Leyden plan to settle there, and calls the land unpeopled. These are his judgements.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5071,
+     "words": "devoyd of all civill inhabitants"
+    },
+    {
+     "line": 5072,
+     "words": "salvage, and brutish men"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The editors' long footnotes are mixed into the running text of this scan, with other writers quoted in them. Check who is speaking before quoting any line.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1430,
+     "words": "Notes by Bradford and Prince are not quoted"
+    },
+    {
+     "line": 1432,
+     "words": "All else has been added by the Editor"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan is machine-read: some words are run together or misread, and plates and letter facsimiles turn to noise. Check any quotation against the page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1465,
+     "words": "asnear as my slender fudgmentecanattaine the same"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "Bradford himself writes as late as 1646 in places: he says the practice of civil marriage has been followed in the churches there up to that year.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13818,
+     "words": "the famous churches of Christ in these parts to this time"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "Bradford copies letters and documents into his story, among them letters from John Robinson, so parts of the book speak in other people's words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21486,
+     "words": "inserte -2- other letters from Mr. Robinson"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the editors' note, lines 1370-1443, and the opening of the narrative, lines 1457-1700"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the editors' note, lines 1370-1443, and the opening, lines 1457-1700; no particular event that prompted writing was found there"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Scrooby church: covenant, persecution, and the resolve to go to Holland",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    2464,
+    2938
+   ],
+   "anchor": {
+    "line": 2764,
+    "words": "selves (by a covenant of the Lord) into a church estate"
+   },
+   "speaker": "Bradford",
+   "questions": [
+    "C9.S1",
+    "C6.S1"
+   ],
+   "establishes": "Bradford says reformers in the north joined by covenant into a church, were hunted and imprisoned, and resolved to move to the Low Countries.",
+   "limit": "A member's account written years later. It gives his side of the quarrel with the English church. Editors' footnotes interrupt the text."
+  },
+  {
+   "id": "p2",
+   "label": "Why they left Leyden",
+   "ref": "Book I, ch. 4",
+   "lines": [
+    4884,
+    5073
+   ],
+   "anchor": {
+    "line": 4890,
+    "words": "reasons, and causes of their remoovall"
+   },
+   "speaker": "Bradford",
+   "questions": [
+    "C12.S6",
+    "C8.S7"
+   ],
+   "establishes": "Bradford gives the reasons: hard living, old age, children worn down by labour or drawn away by bad example, and hope of spreading the gospel in remote parts.",
+   "limit": "Bradford's own explanation, looking back. It does not record how each member weighed the choice."
+  },
+  {
+   "id": "p3",
+   "label": "The fast and farewell at Delfshaven",
+   "ref": "Book I, ch. 7",
+   "lines": [
+    8447,
+    8660
+   ],
+   "anchor": {
+    "line": 8460,
+    "words": "So being ready to departe, they had a day of"
+   },
+   "speaker": "Bradford",
+   "questions": [
+    "C7.S5",
+    "C7.S3"
+   ],
+   "establishes": "Before sailing they kept a day of humiliation with a sermon on Ezra 8:21 and tearful prayer, and parted with their pastor praying on his knees.",
+   "limit": "One occasion, as Bradford tells it years later. The footnotes quoting Winslow are a different witness."
+  },
+  {
+   "id": "p4",
+   "label": "Arrival at Cape Cod and what they faced",
+   "ref": "Book I, ch. 9",
+   "lines": [
+    10190,
+    10342
+   ],
+   "anchor": {
+    "line": 10197,
+    "words": "they fell upon their knees and blessed the God of heaven"
+   },
+   "speaker": "Bradford",
+   "questions": [],
+   "establishes": "On landing they gave thanks; Bradford then reflects that they had no friends, houses or help, and only God's spirit and grace to sustain them.",
+   "limit": "A later reflection, shaped by scripture. Its picture of the land and its peoples is the newcomers' fear and judgement."
+  },
+  {
+   "id": "p5",
+   "label": "The Mayflower compact and the first winter's sickness",
+   "ref": "Book II, 1620",
+   "lines": [
+    12302,
+    12740
+   ],
+   "anchor": {
+    "line": 12408,
+    "words": "civill body politick, for our better ordering"
+   },
+   "speaker": "Bradford",
+   "questions": [
+    "C12.S4"
+   ],
+   "establishes": "Bradford gives the compact and why it was made, then says half the company died in two or three months and a few healthy ones nursed the rest.",
+   "limit": "His account and his copy of the compact. The numbered footnotes and the other writers quoted in them are not his."
+  },
+  {
+   "id": "p6",
+   "label": "Marriage made a civil act",
+   "ref": "Book II, 1621",
+   "lines": [
+    13712,
+    13800
+   ],
+   "anchor": {
+    "line": 13772,
+    "words": "was thought most requisite to be performed by the"
+   },
+   "speaker": "Bradford",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "The first Plymouth marriage was made by the magistrate, following Dutch custom, as a civil matter that the gospel does not give to ministers.",
+   "limit": "Plymouth's practice and Bradford's defence of it. It does not speak for other churches."
+  },
+  {
+   "id": "p7",
+   "label": "Ending the common course: each family sets its own corn",
+   "ref": "Book II, 1623",
+   "lines": [
+    18209,
+    18383
+   ],
+   "anchor": {
+    "line": 18233,
+    "words": "set corne every man for his owne perticuler"
+   },
+   "speaker": "Bradford",
+   "questions": [
+    "C10.S3"
+   ],
+   "establishes": "In want, the governor and leading men let families plant for themselves; Bradford says the earlier common course bred discontent and confusion.",
+   "limit": "Bradford's judgement as governor on one settlement's arrangement. It is not a general account of Christian sharing."
+  },
+  {
+   "id": "p8",
+   "label": "John Robinson on the killing of Indians",
+   "ref": "Book II, letter of Robinson",
+   "lines": [
+    21486,
+    21600
+   ],
+   "anchor": {
+    "line": 21508,
+    "words": "thing had it been, if you had converted some"
+   },
+   "speaker": "John Robinson, the Leyden pastor, in a letter Bradford copies in",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Robinson regrets that Indians were killed before any were converted, says the settlers were not magistrates over them, and warns about their captain's temper.",
+   "limit": "One pastor writing from Leyden on reports he had received. He grants that those killed deserved it."
+  }
+ ]
+}

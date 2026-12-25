@@ -238,6 +238,10 @@
     {
      "line": 601,
      "words": "often found bound up with it"
+    },
+    {
+     "line": 1476,
+     "words": "made  one  pamphlet,  independent  in  form"
     }
    ]
   },
@@ -257,9 +261,9 @@
   {
    "id": "c15",
    "field": "uncertainty",
-   "statement": "The printers have not been fully identified. The editors think Cartwright's secret press at Wandsworth a very likely guess, but one without positive evidence.",
+   "statement": "The printers of this group of books have not been fully identified. The editors think Cartwright's secret press at Wandsworth a very likely guess, but one without positive evidence.",
    "basis": "editor",
-   "confidence": "Contested",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 1491,

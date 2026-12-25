@@ -1,0 +1,450 @@
+{
+ "schema_version": 1,
+ "work_key": "cardim-fernao-do-principio-e-origem-dos-indios-do/do-principio-e-origem-dos-indios-do-brazil-rio-de-janeiro-18",
+ "file": "cardim-fernao_do-principio-e-origem-dos-indios-do-brazil-por_rio1881.txt",
+ "title": "On the Origin of the Indians of Brazil and their Customs (Rio de Janeiro, 1881)",
+ "row_ids": [
+  "cardim-fernao_do-principio-e-origem-dos-indios-do-brazil-por_rio1881--cardim-do-principio-e-origem-dos-indios-do-braz"
+ ],
+ "work_lines": [
+  25,
+  4264
+ ],
+ "in_brief": "A Portuguese account of the beliefs and customs of Brazil's Indians. The manuscript is anonymous; the 1881 editor argues it is Fernão Cardim's, from 1584. The writer counts himself with the Jesuit side and judges the killing feasts harshly. Long language notes of 1881 follow the treatise.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1881 editor says the manuscript in the Évora library names no author.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 74,
+     "words": "O manuscripto da Bibliotheca de Évora em nada"
+    },
+    {
+     "line": 75,
+     "words": "nos esclarece a este respeito porque é anonymo."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Purchas gave the work to a Brother Manuel Tristão, infirmarian of the Jesuit college in Bahia. The 1881 editor rejects this.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 78,
+     "words": "opusculo ao irmão Manuel Tristão enfermeiro do"
+    },
+    {
+     "line": 81,
+     "words": "Ora esta opinião é insustentável."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The 1881 editor argues for Fernão Cardim: corsairs captured him in 1601, when Purchas's manuscript was taken from a Jesuit, and its wording matches Cardim's Narrativa.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "Diz Purchas que o Mss que reproduz foi tomado"
+    },
+    {
+     "line": 115,
+     "words": "ver na Synopsü de Franco, o padro Fernão Cardim"
+    },
+    {
+     "line": 302,
+     "words": "Parece-nos incontestável a identidade fundamental"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The 1925 edition names Capistrano de Abreu as the 1881 editor and says he gave full proof that the treatise is Cardim's.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 561,
+     "words": "do Dr Capistrano de Abreu, cujos serviços",
+     "file": "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt"
+    },
+    {
+     "line": 571,
+     "words": "Publicando, em 1881, o tratado Do Principio e Origem",
+     "file": "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The 1881 editor dates the treatise to 1584. Its own text speaks of Paraíba as taken \"now\" in the year '84.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 119,
+     "words": "Pela pagina 34 deste opusculo se vê que elle"
+    },
+    {
+     "line": 1463,
+     "words": "mas agora na era de 84 foi a Parahiba tomada"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The 1881 editor says Cardim entered the Company of Jesus in 1555, was sent to Brazil with the visitor Christovão de Gouvêa, and later became provincial.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 444,
+     "words": "Nasceu em Vianna em 1540. Entrou para a Companhia"
+    },
+    {
+     "line": 446,
+     "words": "foi designado para acompanhar o visitador Christovão de Gouvêa"
+    },
+    {
+     "line": 451,
+     "words": "tornou ao Brazil feito provincial."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "His life dates differ: the 1881 editor gives 1540 to 1623; the 1925 editor calls the birth uncertain, finds 1548 in Cardim's own statement, and gives death in 1625.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 444,
+     "words": "Nasceu em Vianna em 1540."
+    },
+    {
+     "line": 453,
+     "words": "aos 27 de Janeiro de 1623."
+    },
+    {
+     "line": 185,
+     "words": "A data de seu nascimento é incerta.",
+     "file": "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt"
+    },
+    {
+     "line": 421,
+     "words": "a 27 de Janeiro de 1625, náquella mesma aldeia,",
+     "file": "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "According to the 1925 editor, the Englishman Francis Cook took the manuscripts from Cardim at sea in 1601, and they later reached the London collector Samuel Purchas.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 298,
+     "words": "Eram os corsários commandados pelo capitão Francis Cook,",
+     "file": "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt"
+    },
+    {
+     "line": 302,
+     "words": "Nessa occasião foi despojado dos manuscriptos que levava comsigo",
+     "file": "cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This 1881 Rio printing was made from a copy of the original, with modern spelling, some variants from Purchas, and notes by Baptista Caetano.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 62,
+     "words": "primeira foi encontrar cópia tirada do original,"
+    },
+    {
+     "line": 440,
+     "words": "Antes de terminar: adoptamos em todo o volume"
+    },
+    {
+     "line": 458,
+     "words": "Juntamos algumas variantes de"
+    },
+    {
+     "line": 482,
+     "words": "As notas do Dr. Baptista Caetano são especial*"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The treatise is in Portuguese. The 1881 editor says it had not yet been printed in Portuguese, though Purchas had printed it in English in 1625.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50,
+     "words": "O pequeno tratado sobre os índios que agora"
+    },
+    {
+     "line": 55,
+     "words": "Os Inglezes não pensaram do mesmo modo: desde"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "A short descriptive treatise on the Indians of Brazil: their origin, customs, worship and ceremonies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 500,
+     "words": "Do principio e origem dos índios do Brasil"
+    },
+    {
+     "line": 501,
+     "words": "e de seus costumes, adoração e"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The writer counts himself with the Jesuit side: he speaks of \"our holy faith\", and calls the Fathers whom the Indians trust \"ours\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1534,
+     "words": "aos Padres da Companhia"
+    },
+    {
+     "line": 1540,
+     "words": "que os vão buscar para as igrejas dos seus pais,"
+    },
+    {
+     "line": 1550,
+     "words": "forão convertidos á nossa santa fé."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "He judges what he describes: he calls the killing feasts unhappy ones, in which these people set their happiness before knowing their Creator.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1428,
+     "words": "estas são as infelizes festas, em que estes tristes"
+    },
+    {
+     "line": 1429,
+     "words": "antes de terem conhecimento de seu Creador põem"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "The 1881 editor says Purchas printed two works together by one author: this one, and another on trees, fish and the like, left out here.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 137,
+     "words": "é necessária uma observação. Purchas reúne sob o"
+    },
+    {
+     "line": 140,
+     "words": "dos índios que agora publicamos; outro é das arvores; peixes"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The editor reports many irregularities in the copy used. In the scan, footnotes with Purchas's English and page numbers break into the Portuguese.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 457,
+     "words": "exemplo de Varnhagen, em parte pelas muitas irregularidades da copia,"
+    },
+    {
+     "line": 541,
+     "words": "(1) and they «ay that the SoTües are converted into devils"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The treatise ends near line 1760. The rest of the volume is the 1881 notes, chiefly on word origins, which the editor credits to Baptista Caetano. They are not the old writer's words.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 482,
+     "words": "As notas do Dr. Baptista Caetano são especial*"
+    },
+    {
+     "line": 1764,
+     "words": "meio da palavra, o espirito deve procurar no exame"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "editor's preface, lines 50-496, and the treatise's opening and ending, lines 500-565 and 1739-1760"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "editor's preface, lines 50-496, and the treatise's opening and ending, lines 500-565 and 1739-1760"
+  },
+  {
+   "field": "place",
+   "looked_in": "the treatise's opening and ending, lines 500-565 and 1739-1760, and the editor's preface, lines 50-496"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Who wrote it: the editor's case",
+   "ref": "Editor's preface",
+   "lines": [
+    71,
+    130
+   ],
+   "anchor": {
+    "line": 72,
+    "words": "Este tratado dos índios do Brazil suscita"
+   },
+   "speaker": "The 1881 editor",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "The manuscript is anonymous; Purchas named a Jesuit brother; the editor argues for Cardim from the 1601 capture and likeness to the Narrativa.",
+   "limit": "This is an editor's argument, not the treatise itself. The argument continues past these lines with parallel extracts."
+  },
+  {
+   "id": "p2",
+   "label": "Belief about God, the soul and demons",
+   "ref": "Do conhecimento que têm do Greador",
+   "lines": [
+    500,
+    565
+   ],
+   "anchor": {
+    "line": 513,
+    "words": "Este gentio não tem conhecimento algum de seu"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [
+    "C11.S8"
+   ],
+   "establishes": "He says they have no knowledge of a Creator and no worship or idols, though some reportedly leave offerings to a feared demon. They hold that the soul does not die, and call God Tupã.",
+   "limit": "An outsider's account through a missionary's categories. It is not the people's own voice."
+  },
+  {
+   "id": "p3",
+   "label": "Care of children, and the Fathers as teachers",
+   "ref": "Da creação dos filhos",
+   "lines": [
+    724,
+    758
+   ],
+   "anchor": {
+    "line": 755,
+    "words": "e agora estimão muito e amão os padres,"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "He says they love their children greatly, do not punish them, and now esteem the Fathers who teach the children to read, write, count, sing and play.",
+   "limit": "A claim from the teachers' side about how parents felt. It gives no count of children or schools."
+  },
+  {
+   "id": "p4",
+   "label": "War captives: killing and eating",
+   "ref": "Do modo que este gentio tem ácerca de matar e comer carne humana",
+   "lines": [
+    1034,
+    1430
+   ],
+   "anchor": {
+    "line": 1036,
+    "words": "De todas as honras e gostos da vida, nenhum"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [],
+   "establishes": "His long account of how a war captive was kept, given a wife, feasted, killed and eaten, and what the killer then underwent.",
+   "limit": "A harshly judging outsider's description, told in general terms as custom. It is not the captives' or captors' own account."
+  },
+  {
+   "id": "p5",
+   "label": "Portuguese violence against the coast peoples",
+   "ref": "Da diversidade de nações e línguas",
+   "lines": [
+    1435,
+    1550
+   ],
+   "anchor": {
+    "line": 1537,
+    "words": "que alguns Portuguezes de ruim consciência se"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "He says the Portuguese have killed or driven off many peoples, and that some posed as Jesuit Fathers to lead people to the coast and sell them.",
+   "limit": "One writer on the Jesuit side reporting on colonists. The footnotes and scan noise interrupt the passage."
+  },
+  {
+   "id": "p6",
+   "label": "Christians among the Tapuyas, and the limits of conversion",
+   "ref": "End of the treatise",
+   "lines": [
+    1739,
+    1760
+   ],
+   "anchor": {
+    "line": 1747,
+    "words": "trazidos pelos Padres do sertão, e aprendendo a"
+   },
+   "speaker": "The author of the treatise",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "Many Tapuyas of certain groups, brought from the interior by the Fathers, were baptised; many live married in the Fathers' villages. With the others he sees little hope, except through teaching their children.",
+   "limit": "One writer's expectation of mission prospects, told from the Fathers' side. It is not the baptised people's own account."
+  }
+ ]
+}

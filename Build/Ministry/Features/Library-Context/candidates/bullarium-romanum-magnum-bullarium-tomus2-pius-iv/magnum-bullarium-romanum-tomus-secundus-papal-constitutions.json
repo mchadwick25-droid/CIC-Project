@@ -1,0 +1,424 @@
+{
+ "schema_version": 1,
+ "work_key": "bullarium-romanum-magnum-bullarium-tomus2-pius-iv/magnum-bullarium-romanum-tomus-secundus-papal-constitutions",
+ "file": "bullarium-romanum_magnum-bullarium-tomus2-pius-iv-to-innocent-ix-lat_cherubini.txt",
+ "title": "The Great Roman Bullarium, volume 2: papal constitutions from Pius IV to Innocent IX",
+ "row_ids": [
+  "bullarium-romanum_magnum-bullarium-tomus2-pius-iv-to-innocent-ix-lat_cherubini--papal-constitutions-pius-iv-to-innocent-ix"
+ ],
+ "work_lines": [
+  14,
+  201963
+ ],
+ "in_brief": "A Latin collection of the acts of six popes from Pius IV to Innocent IX, with compilers' notes. It holds texts on Trent, worship, nuns, Jews, England, the calendar and the Roman congregations. The scan mixes columns and margins.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This volume is a collection of papal constitutions, printed with the compilers' rubrics, summaries, scholia and indexes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 44,
+     "words": "CUM RUBRICIS, SUMMARIIS, SCHOLIIS"
+    },
+    {
+     "line": 80,
+     "words": "Quorum | Conftitutiones juxta temporum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The acts were issued by six popes: Pius IV, Pius V, Gregory XIII, Sixtus V, Gregory XIV and Innocent IX.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 84,
+     "words": "IUS IV. AMediolamenfiss, habet Conf"
+    },
+    {
+     "line": 86,
+     "words": "PIUS V. Ztalus , Conft"
+    },
+    {
+     "line": 92,
+     "words": "INNOCENTIUS IX."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The collection is credited to Laertius Cherubinus, expanded by Angelus Maria Cherubinus, Angelus a Lantusca and Joannes Paulus a Roma.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2,
+     "words": "collected by Laertius Cherubinus, expanded by Angelus Maria Cherubinus"
+    },
+    {
+     "line": 33,
+     "words": "LAERTII CHERUBINI"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This is Tomus Secundus, Pius IV to Innocent IX, printed at Luxembourg by Gosse and company after a Roman copy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "TOMUS SECUNDUS"
+    },
+    {
+     "line": 60,
+     "words": "Sumptibus HENRICI-ALBERTI GOSSE"
+    },
+    {
+     "line": 3,
+     "words": "juxta exemplar Romae"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The imprint year is garbled in the scan. The host catalogue dates the set 1727, but the title page names Benedict XIV, whom the held copy's header places in 1740-1758, so the year is unsure.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "The Internet Archive catalogue dates this set 1727"
+    },
+    {
+     "line": 27,
+     "words": "S.D.N. BENEDICTUM XIV"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The acts run from Pius IV's pontificate, beginning 1560, into Innocent IX's; a publication note near the end, after Innocent's death, is dated January 1592.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 176,
+     "words": "ANNO CHRISTI MDLX"
+    },
+    {
+     "line": 201729,
+     "words": "Anno à Nativitate Domini No[lri JESU"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The constitutions and the compilers' apparatus are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 80,
+     "words": "Quorum | Conftitutiones juxta temporum"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The acts have their own addressees. The confirmation of Trent, for one, commands patriarchs, archbishops, bishops and other prelates to observe the Council's decrees.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28892,
+     "words": "Maudamus autem in virtute fanis obe-"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "These are the papacy's own acts, gathered by later compilers. Their judgments on Jews, on heretics and on Elizabeth of England are the issuing popes'.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 77784,
+     "words": "Ebrzorum gens fola quondam à Domino"
+    },
+    {
+     "line": 85657,
+     "words": "declaramus predi&am Elifabeth hzreticam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "Several acts grow out of the Council of Trent. The preface to the revised Missal cites its decrees on sacred books, catechism, missal and breviary.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 87976,
+     "words": "Cumque inter alia facri Tridentini"
+    },
+    {
+     "line": 87978,
+     "words": "Catechifmo , Miffali , & Breviario"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The rubrics, summaries, margin notes and scholia around each act are the compilers' commentary, not the popes' words.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "with the editors' rubrics, summaries and scholia"
+    },
+    {
+     "line": 44,
+     "words": "CUM RUBRICIS, SUMMARIIS, SCHOLIIS"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The machine-read text mixes the two printed columns with the margin notes. Check page images before quoting any sentence.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 28891,
+     "words": "Confirmiamus, & fuícipi obfervarique decernimus"
+    },
+    {
+     "line": 28895,
+     "words": "Enedi&us Deus,& Pater D. N. Jefa Chrifti"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The compilers cross-refer between volumes and popes, for example from the confirmation of Trent to Sixtus V's constitution 74 on the cardinals' congregations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 28891,
+     "words": "Sixt. V. inconft.74. Immenfa, in Congregat"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "genre",
+   "statement": "Among the acts are Pius V's ban on nuns leaving their monasteries, Gregory XIII's calendar reform and Sixtus V's setting up of fifteen congregations of cardinals.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51973,
+     "words": "ordinamus nulli Abbatiffarum"
+    },
+    {
+     "line": 127987,
+     "words": "Hoc veró 5 quód nimirüm exigit legitimam"
+    },
+    {
+     "line": 170978,
+     "words": "Congregationes quindecim conflituimus"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The compilers do not always print an act whole. Closing formulas are cut to '&c.', and a note in Sixtus V's act on the congregations says the cardinals' names are left out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 171188,
+     "words": "Omittuntur bic nomina Cardinalium"
+    },
+    {
+     "line": 16015,
+     "words": "Nulli ergo &c."
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "who the compilers meant the volume for: title page and front matter, lines 14-100, and the volume's end, lines 201700-201981"
+  },
+  {
+   "field": "place",
+   "looked_in": "where the compilers did their work, beyond the Luxembourg imprint: title page and front matter, lines 14-100"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Pius IV confirms the Council of Trent",
+   "ref": "Pius IV, Benedictus Deus",
+   "lines": [
+    28864,
+    29083
+   ],
+   "anchor": {
+    "line": 28891,
+    "words": "Confirmiamus, & fuícipi obfervarique decernimus"
+   },
+   "speaker": "Pius IV",
+   "questions": [
+    "C6.S3",
+    "C6.S2"
+   ],
+   "establishes": "The pope confirms Trent's decrees at the council's request, orders prelates to observe them, forbids commentaries or glosses without his authority, and reserves doubtful points to the Apostolic See.",
+   "limit": "The pope's own statement of his authority over the council's decrees. It does not show how fully they were received."
+  },
+  {
+   "id": "p2",
+   "label": "Expulsion of Jews from most papal lands",
+   "ref": "Pius V, Hebraeorum gens",
+   "lines": [
+    77771,
+    77988
+   ],
+   "anchor": {
+    "line": 77913,
+    "words": "omnes & finguli utriufque fexus Hebrzi"
+   },
+   "speaker": "Pius V",
+   "questions": [
+    "C11.S1",
+    "C9.S5"
+   ],
+   "establishes": "With harsh accusations, Pius V orders all Jews out of the lands under his temporal rule within three months, excepting Rome and Ancona, with loss of goods and enslavement for those found.",
+   "limit": "The pope's charges are his justification, not evidence about Jews. The order covers his own temporal territory; enforcement is not shown here."
+  },
+  {
+   "id": "p3",
+   "label": "Elizabeth declared heretic and deprived",
+   "ref": "Pius V, Regnans in excelsis",
+   "lines": [
+    85416,
+    85704
+   ],
+   "anchor": {
+    "line": 85657,
+    "words": "declaramus predi&am Elifabeth hzreticam"
+   },
+   "speaker": "Pius V",
+   "questions": [
+    "C6.S2",
+    "C9.S6"
+   ],
+   "establishes": "Pius V declares Elizabeth a heretic, excommunicated and deprived of rule, frees her subjects from their oaths, and forbids obedience to her commands on pain of the same sentence.",
+   "limit": "A papal sentence from one side, with its own account of events in England. It does not show how English Catholics responded."
+  },
+  {
+   "id": "p4",
+   "label": "One form of the Mass from the revised Missal",
+   "ref": "Pius V, Quo primum",
+   "lines": [
+    87965,
+    88282
+   ],
+   "anchor": {
+    "line": 87984,
+    "words": "modum, unum Miffe celebranda ritum maximé"
+   },
+   "speaker": "Pius V",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "The revised Missal is imposed on the churches of the Roman rite, with an exception for rites approved from the start or in use over two hundred years, and nothing may be added or removed.",
+   "limit": "A decree for how Mass must be said; it does not show what parishes actually did. The scan is hard to read, so check the exceptions."
+  },
+  {
+   "id": "p5",
+   "label": "Nuns forbidden to leave their enclosure",
+   "ref": "Pius V, Decori",
+   "lines": [
+    51948,
+    52187
+   ],
+   "anchor": {
+    "line": 52067,
+    "words": "aliave occafione & praetextu , nifi ex caufa magni"
+   },
+   "speaker": "Pius V",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "Nuns may not leave their monasteries, even to visit family, except for great fire, leprosy or epidemic, with approval; breaking this brings excommunication and loss of office.",
+   "limit": "A rule imposed on women religious, in the pope's words about their honour. It is not their voice and does not show how far it was kept."
+  },
+  {
+   "id": "p6",
+   "label": "Ten days dropped from the calendar",
+   "ref": "Gregory XIII, Inter gravissimas",
+   "lines": [
+    127863,
+    128321
+   ],
+   "anchor": {
+    "line": 128058,
+    "words": "ut de menfe Octobris anni 1582"
+   },
+   "speaker": "Gregory XIII",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "To restore the date of Easter, ten days are removed from October 1582 and the leap-year rule changed; Gregory urges rulers to accept the new calendar.",
+   "limit": "The pope's account and command. It does not show which rulers or churches adopted the reform."
+  },
+  {
+   "id": "p7",
+   "label": "Fifteen congregations of cardinals",
+   "ref": "Sixtus V, Immensa aeterni Dei, preamble and first congregation",
+   "lines": [
+    170905,
+    171143
+   ],
+   "anchor": {
+    "line": 170978,
+    "words": "Congregationes quindecim conflituimus"
+   },
+   "speaker": "Sixtus V",
+   "questions": [
+    "C6.S2",
+    "C6.S5"
+   ],
+   "establishes": "Sixtus V sets up fifteen congregations of cardinals to share the burden of government; first he confirms the existing Inquisition, with power over heresy, schism, magic and related cases.",
+   "limit": "The founding charter's own description; only the preamble and first congregation are covered here."
+  }
+ ]
+}

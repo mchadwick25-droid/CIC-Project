@@ -277,7 +277,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "Brightman says Wright's copy, which lies behind the 1675 text, left out most of the petitions for the departed. He supposes it was prepared for more popular use.",
+   "statement": "Brightman says Wright's copy, which lies behind the 1675 text, left out most petitions for the departed, perhaps for popular use. Several of its omissions were filled in before 1675.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -295,6 +295,11 @@
      "file": "andrewes_preces-privatae_brightman1903.txt",
      "line": 590,
      "words": "adapted  to  more  or  less  popular  use ;  and  it  might  well  be"
+    },
+    {
+     "file": "andrewes_preces-privatae_brightman1903.txt",
+     "line": 628,
+     "words": "omissions,  including  the  personal  references,  have  been  sup"
     }
    ]
   },
@@ -312,6 +317,10 @@
     {
      "line": 19061,
      "words": "Sequitur Hymnus Matutinus"
+    },
+    {
+     "line": 19250,
+     "words": "IN CHRISTUM CRUCIFIXUM"
     },
     {
      "file": "andrewes_preces-privatae_brightman1903.txt",

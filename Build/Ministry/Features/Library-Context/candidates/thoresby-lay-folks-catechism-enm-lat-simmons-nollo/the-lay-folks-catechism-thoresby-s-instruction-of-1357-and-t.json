@@ -1,0 +1,454 @@
+{
+ "schema_version": 1,
+ "work_key": "thoresby-lay-folks-catechism-enm-lat-simmons-nollo/the-lay-folks-catechism-thoresby-s-instruction-of-1357-and-t",
+ "file": "thoresby_lay-folks-catechism-enm-lat_simmons-nolloth1901.txt",
+ "title": "The Lay Folks' Catechism (Archbishop Thoresby's instruction of 1357, with a Wycliffite version)",
+ "row_ids": [
+  "thoresby_lay-folks-catechism-enm-lat_simmons-nolloth1901--the-lay-folks-catechism-thoresby-s-instruction-of-1357-and-the-wycliffite-version-ed-simmons-and-nolloth-eets"
+ ],
+ "work_lines": [
+  1000,
+  12280
+ ],
+ "in_brief": "Archbishop Thoresby of York's basic instruction for lay people, issued in 1357 in Latin and in English verse. This 1901 edition prints beside it an expanded Wycliffite version and earlier Lambeth canons. Whether Wyclif wrote that version, and with whose consent, is the editors' argument.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The editor says Archbishop John de Thoresby of York put out this catechism to mend the ignorance and neglect of parish priests and the godlessness of their flocks.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1440,
+     "words": "In his anxiety to amend the ignorance and neglect"
+    },
+    {
+     "line": 1442,
+     "words": "bishop put forth the Catechism printed in this volume."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The English version was made from the Latin at Thoresby's order by a monk of St Mary's Abbey, York, John de Garryk or Gaytrik, alias Taystek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1519,
+     "words": "The English version of Thoresby's Instruction"
+    },
+    {
+     "line": 887,
+     "words": "John de Garryk, or Gaytrik"
+    },
+    {
+     "line": 1527,
+     "words": "Transumpta erat ista praedi-"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Both Latin and English versions were dated from Thoresby's manor of Cawood on 25 November 1357; the Latin text's closing lines give the same date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1445,
+     "words": "Both versions were dated from his manor of Cawood"
+    },
+    {
+     "line": 8533,
+     "words": "Data apud Cawode xxvto. die mensis Novembris"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The text orders parish clergy to teach their parishioners six things, and parishioners to teach them to their children.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4068,
+     "words": "And he comandes and biddes"
+    },
+    {
+     "line": 4154,
+     "words": "teche tham thair childir, if thai any haue,"
+    },
+    {
+     "line": 4187,
+     "words": "Enquere diligently of thair sugettes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The York text says many do not know God well enough to love and serve him, perhaps through the fault of the clergy who are bound to teach them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2953,
+     "words": "Ne is noght wele ynogh lered to knawe god"
+    },
+    {
+     "line": 2958,
+     "words": "In grete peril of thaime to lyue and to sawle,"
+    },
+    {
+     "line": 2962,
+     "words": "Als prelates, parsons, vikers, and prestes"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a short instruction in six things: the articles of belief, ten commandments, seven sacraments, seven works of mercy, seven virtues and seven deadly sins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4046,
+     "words": "The lawe and the lore to knawe god all-mighten,"
+    },
+    {
+     "line": 4053,
+     "words": "In the ten comandemente"
+    },
+    {
+     "line": 4064,
+     "words": "vertues that ilk man sal use"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "There is a Latin original and a Middle English version in rude, almost unrhymed verse, which the editor thinks was made easy to learn by heart.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1519,
+     "words": "The English version of Thoresby's Instruction"
+    },
+    {
+     "line": 1551,
+     "words": "into the form of verse (unpoetical though it be"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The editor says the step was evidently suggested by Archbishop Peckham's Lambeth canons, and that the Latin catechism is closely framed on them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1446,
+     "words": "The step was evidently suggested by the action of"
+    },
+    {
+     "line": 1453,
+     "words": "ensure their sympathy and co-operation. How closely the Catechism,"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The Early English Text Society edition of 1901 was begun by Canon Simmons and finished by H. E. Nolloth, who wrote the introduction and revised the notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1064,
+     "words": "and then, at the suggestion of a mutual friend,"
+    },
+    {
+     "line": 1071,
+     "words": "and made sundry additions to the notes, and written an Introduction,"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editor says the English text is taken from Thoresby's official register, with the Latin from the same source. The Wycliffite text comes from Lambeth manuscript 408, with York additions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1522,
+     "words": "enrolled in the Archbishop's official"
+    },
+    {
+     "line": 2742,
+     "words": "THORESBY, FROM THE LAMBETH MS., NO. 408"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "A Wycliffite adaptation put out under Thoresby's name expands the catechism. It adds, for example, expositions of the Lord's Prayer and Ave Maria with no counterpart in the York text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2739,
+     "words": "A WYCLIFFITE ADAPTATION OF THE CATECHISM"
+    },
+    {
+     "line": 3099,
+     "words": "qui es in cells. The Lord's"
+    },
+    {
+     "line": 3492,
+     "words": "THE AYE-MARIA. 13"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Nolloth holds that Wyclif wrote the adaptation and had Thoresby's consent; he says Simmons ascribed it to Wyclif but appears to have thought it a forgery in Thoresby's name.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1796,
+     "words": "Was it a forgery, as Canon Simmons appears to have thought,"
+    },
+    {
+     "line": 1804,
+     "words": "version appears, as we have said, to have been the work"
+    },
+    {
+     "line": 2013,
+     "words": "Wyclif asked for and obtained the consent of the Archbishop,"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "perspective",
+   "statement": "The York text is an official rule: priests must ask at Lenten confession whether people know the six things, and impose penance on those who do not.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4187,
+     "words": "Enquere diligently of thair sugettes, in the lentyn"
+    },
+    {
+     "line": 4193,
+     "words": "And if it be funden that thai kun thaim noght,"
+    },
+    {
+     "line": 4196,
+     "words": "And of payne of pcnaunce for to kun tham."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The Wycliffite text reports what some think, that certain popes and prelates are not part of holy church, since they must live after Christ to be saved.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3926,
+     "words": "And so as sum men thynke. fese popys ne Jjese"
+    },
+    {
+     "line": 3935,
+     "words": "sythen fey mot leue aftyr crist."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Facing pages carry different texts: York English and Latin on the left, the Wycliffite text and Lambeth canons on the right. The scan interleaves them with margin summaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2732,
+     "words": "On the upper part of the even, or left-hand, pages."
+    },
+    {
+     "line": 2744,
+     "words": "On the upper part of the odd, or right-hand, pages."
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The scan is uncorrected and misreads Middle English letters, so use it as a second witness and check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Provenance note: Header prepended; the OCR text follows"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The duty to teach, ask and learn",
+   "ref": "York text, the six things",
+   "lines": [
+    4046,
+    4279
+   ],
+   "anchor": {
+    "line": 4183,
+    "words": "What tyme so thai er of eld to lere tham."
+   },
+   "speaker": "Archbishop Thoresby's instruction, in York English",
+   "questions": [
+    "C8.S7",
+    "C7.S5"
+   ],
+   "establishes": "Clergy must teach six things, question people in Lent confession, give penance for not knowing them, and have them teach their children; they are shown openly in English.",
+   "limit": "A norm for one province; it shows what was required, not how far parishes carried it out. The pages interleave the Wycliffite text."
+  },
+  {
+   "id": "p2",
+   "label": "The Trinity and the Church among the points of belief",
+   "ref": "York text, fourteen points",
+   "lines": [
+    4206,
+    4460
+   ],
+   "anchor": {
+    "line": 4374,
+    "words": "Is hali and allane thurgh-out the world,"
+   },
+   "speaker": "The York instruction and its Wycliffite adaptation",
+   "questions": [
+    "C2.S3",
+    "C6.S4"
+   ],
+   "establishes": "Three persons and one God, maker of all; holy church is one through the world, and without it no soul is saved.",
+   "limit": "A short statement for learning by heart, not an argument. Both versions appear side by side."
+  },
+  {
+   "id": "p3",
+   "label": "Baptism, confirmation, penance and the Eucharist",
+   "ref": "York text, the sacraments",
+   "lines": [
+    6200,
+    6620
+   ],
+   "anchor": {
+    "line": 6540,
+    "words": "For he that takes it worthili"
+   },
+   "speaker": "The York instruction, with the Wycliffite text beside it",
+   "questions": [
+    "C4.S5",
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "Baptism washes away original and other sin; penance needs sorrow, spoken confession and amends; the altar's sacrament is Christ's body in likeness of bread, received yearly at Easter.",
+   "limit": "Official teaching for lay people in York, 1357; the Wycliffite wording of baptism and the altar stands beside it."
+  },
+  {
+   "id": "p4",
+   "label": "Anointing, orders and marriage",
+   "ref": "York text, sacraments five to seven",
+   "lines": [
+    6627,
+    6761
+   ],
+   "anchor": {
+    "line": 6672,
+    "words": "Withouten ony lousy"
+   },
+   "speaker": "The York instruction, with the Wycliffite text beside it",
+   "questions": [
+    "C7.S7",
+    "C8.S4"
+   ],
+   "establishes": "Anointing is for those of age in danger of death; marriage is a lawful lifelong bond by both parties' assent, a remedy against sin and a means of grace.",
+   "limit": "A brief norm for lay people, not an account of actual marriages or deathbeds."
+  },
+  {
+   "id": "p5",
+   "label": "The seven bodily works of mercy",
+   "ref": "York text, works of mercy",
+   "lines": [
+    6772,
+    6905
+   ],
+   "anchor": {
+    "line": 6777,
+    "words": "That us behoues fulfill in al that we mai,"
+   },
+   "speaker": "The York instruction, with the Wycliffite text beside it",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Feed the hungry, give drink, clothe, house, visit the sick, help prisoners and bury the dead; all who are able ought to do these.",
+   "limit": "A list of duties; it does not show what charity was actually done."
+  },
+  {
+   "id": "p6",
+   "label": "Killing, extortion and negligent rulers",
+   "ref": "Wycliffite text, fifth commandment",
+   "lines": [
+    5486,
+    5578
+   ],
+   "anchor": {
+    "line": 5520,
+    "words": "Also wikkyd extorsioneris and fals oppressoris"
+   },
+   "speaker": "The Wycliffite adaptation",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The commandment also covers clergy who withhold God's word, backbiters, extortioners who rob the poor of their living, and lords and prelates who fail to stop wrongdoers.",
+   "limit": "The Wycliffite expansion, not the York text; a moral judgment, not a record of particular cases."
+  },
+  {
+   "id": "p7",
+   "label": "The Ave Maria and doubts about papal pardon",
+   "ref": "Wycliffite text, Ave Maria",
+   "lines": [
+    3380,
+    3600
+   ],
+   "anchor": {
+    "line": 3544,
+    "words": "jsythe godis lawe seys fat mew schulde nat vp-on"
+   },
+   "speaker": "The Wycliffite adaptation",
+   "questions": [
+    "C7.S7",
+    "C4.S7"
+   ],
+   "establishes": "It teaches that Christ does at Mary's prayer what is reasonable, then questions trusting a papal pardon for adding words to the angel's greeting.",
+   "limit": "The Wycliffite adaptation's view, absent from the York text on these pages; its argument is compressed and the scan is hard to read."
+  }
+ ]
+}

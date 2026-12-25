@@ -298,10 +298,14 @@
   {
    "id": "c16",
    "field": "caution",
-   "statement": "Charge eleven says some 'Remonstrants' deny magistrates this authority. The argument requires their opponents, so check the page before quoting.",
+   "statement": "Charges nine and eleven name 'Remonstrants' as the ones condemning or refusing. The argument requires their opponents, so check the page before quoting.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
+    {
+     "line": 873,
+     "words": "vero  damnant fententiam  noftram  nofque  indignos"
+    },
     {
      "line": 894,
      "words": "nonnulli Remonftrantes non concedunt"
@@ -333,9 +337,7 @@
     "words": "jpl-os  admirari"
    },
    "speaker": "The Remonstrant ministers",
-   "questions": [
-    "C6.S5"
-   ],
+   "questions": [],
    "establishes": "They report opponents' accusations, a campaign of subscriptions against toleration, and refusal of congregations, then say the cry of novelty was once used against Christians.",
    "limit": "A petitioner's account of its opponents. The motives and the plot it alleges are its own claims."
   },
@@ -357,7 +359,7 @@
     "C6.S4"
    ],
    "establishes": "They ask to be shown new from Scripture or the early Fathers, and say forty years of opposing teaching cannot outweigh the antiquity of Scripture.",
-   "limit": "A challenge, not a demonstration from the Fathers. These lines quote no Father on the disputed points."
+   "limit": "A challenge, not a demonstration. They appeal to the Fathers here but do not work through their writings on the disputed points."
   },
   {
    "id": "p3",
@@ -438,8 +440,8 @@
     "C5.S1d",
     "C6.S4"
    ],
-   "establishes": "They object to new baptismal questions, to condemning them unheard by any synod, to binding ministers to human writings, and to denying magistrates final oversight of church affairs.",
-   "limit": "A party's case made to magistrates. Charge eleven prints 'Remonstrantes' where the context requires their opponents."
+   "establishes": "They object to new baptismal questions, to being condemned though no synod had condemned them, to binding ministers to human writings, and to denying magistrates final oversight of church affairs.",
+   "limit": "A party's case made to magistrates. Charges nine and eleven print 'Remonstrants' where the context requires their opponents."
   },
   {
    "id": "p7",
@@ -454,9 +456,7 @@
     "words": "rcat  Chriftianorum  mcmbrorura Ecclefia?  in  urbc  Amftelodamcn-  t;  Vf ...  -."
    },
    "speaker": "The Remonstrant ministers",
-   "questions": [
-    "C6.S7"
-   ],
+   "questions": [],
    "establishes": "They ask not to be judged by slanders, and for Remonstrant members at Amsterdam and elsewhere to have public worship, or free exercise for both parties.",
    "limit": "A request only. It does not show what the States answered."
   },

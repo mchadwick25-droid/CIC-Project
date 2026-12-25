@@ -1,0 +1,475 @@
+{
+ "schema_version": 1,
+ "work_key": "church-of-england-two-liturgies-1549-1552-ketley18/the-primer-1553-a-short-catechism-and-the-forty-two-articles",
+ "file": "church-of-england_two-liturgies-1549-1552_ketley1844.txt",
+ "title": "Edward VI's Primer, Short Catechism and Articles of 1553, with the Latin catechism",
+ "row_ids": [
+  "church-of-england_two-liturgies-1549-1552_ketley1844--the-primer-1553-the-catechism-and-the-forty-two-articles-1553"
+ ],
+ "work_lines": [
+  20373,
+  35686
+ ],
+ "in_brief": "Three texts of 1553 in one 1844 volume: a book of private prayer; a catechism for schools with Articles of religion, set out by royal authority; and the catechism and Articles in Latin. They show what Edward VI's church told people to pray, learn and believe.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The Primer is a book of private prayer. The Short Catechism is a dialogue between a master and a scholar, followed by Articles of religion and prayers. A Latin form follows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20376,
+     "words": "BOOK OF PRIVATE PRAYER"
+    },
+    {
+     "line": 31238,
+     "words": "conveyed the whole sum into"
+    },
+    {
+     "line": 32926,
+     "words": "ARTICLES AGREED UPON IN THE CONVOCATION"
+    },
+    {
+     "line": 33621,
+     "words": "CATECHISMUS BREVIS,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The royal order for schoolmasters says the catechism was written by \"a certain godly and learned man\" and was examined by certain bishops and other learned men.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 31174,
+     "words": "short and plain order of Catechism written by a certain"
+    },
+    {
+     "line": 31176,
+     "words": "diligent examination thereof, to certain Bishops"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The 1844 editor reports that Heylyn said Bishop Poinet set the catechism forth, and quotes Cheke in 1553 calling it the Bishop of Winchester's catechism.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 701,
+     "words": "says, that this"
+    },
+    {
+     "line": 710,
+     "words": "Nuper etiam J. Wintoniensis Episcopi Catechismum"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "One part of the Primer names its maker: the preparative to prayer asks readers to remember Thomas Cottesforde, \"the preparer of this preparative\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 24651,
+     "words": "And in thy faithful prayers remember Thomas Cottesforde"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The books belong to 1553, the seventh year of Edward VI: the Primer privilege is dated 6 March, the catechism privilege 25 March, the schoolmasters' order 20 May.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20473,
+     "words": "At Westminster, the sixth day of March, the seventh"
+    },
+    {
+     "line": 30691,
+     "words": "xxv. day of March, the vii. year of our Reign"
+    },
+    {
+     "line": 31211,
+     "words": "Given at Greenwich, the xx. of"
+    },
+    {
+     "line": 20388,
+     "words": "AUTHORISED AND SET FORTH BY ORDER OF"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The Articles are presented as agreed by bishops and learned men in the convocation at London in 1552. The editor says they were published on 20 May 1553.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 225,
+     "words": "Articles adjoined, agreed upon by the Bishops and other"
+    },
+    {
+     "line": 629,
+     "words": "the articles appended to it, though agreed"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The Primer is headed as needful for all Christians. The catechism is for schoolmasters to teach the young, after a briefer catechism already set out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20382,
+     "words": "NEEDFUL TO BE USED OF"
+    },
+    {
+     "line": 31193,
+     "words": "and diligently teach this Catechism in your schools"
+    },
+    {
+     "line": 31194,
+     "words": "mediately after the other brief Catechism which we have"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "The Articles are described as made to root out discord of opinions and settle agreement in true religion; the catechism was issued so the young might learn godliness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 227,
+     "words": "root out the discord of opinions and establish the"
+    },
+    {
+     "line": 31184,
+     "words": "may learn godliness together with wisdom"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "These are official texts of Edward VI's church. They call the king supreme head on earth under Christ and deny the Bishop of Rome any jurisdiction in England.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 33420,
+     "words": "The king of England is Supreme head in earth, next"
+    },
+    {
+     "line": 33423,
+     "words": "The Bishop of Rome hath no jurisdiction in this realm"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The Primer, Catechism and Articles are in English; the volume also prints the Catechism and Articles in Latin. The editor says the catechism appears to have been printed first in Latin, in 1552.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 628,
+     "words": "This Catechism appears to have been first printed in Latin"
+    },
+    {
+     "line": 33621,
+     "words": "CATECHISMUS BREVIS,"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Joseph Ketley's 1844 Parker Society volume reprints the Primer from a Bodleian copy, the catechism from Thomas Grenville's copy and the Latin from G. Stokes's copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 573,
+     "words": "is in the Bodleian Library, Oxford. By comparing it with"
+    },
+    {
+     "line": 625,
+     "words": "the copy from which it has been reprinted is in the possession"
+    },
+    {
+     "line": 692,
+     "words": "which has been followed, is in the possession of G. Stokes, Esq."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The Primer's privilege covers primers that agree with the Book of Common Prayer, and the Primer prints a question-and-answer catechism to be learned before confirmation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20451,
+     "words": "be set forth agreeable and according to the book of common"
+    },
+    {
+     "line": 24181,
+     "words": "AN INSTRUCTION TO BE LEARNED OF EVERY CHILD"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The editor says these Articles were changed between Edward VI's issue and their final settlement under Elizabeth in 1571, and points to Lamb's history of the changes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "The changes made in the articles from their first promulgation"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Another copy of the Primer prays for Queen Mary. The editor thinks it may have been in the press when Edward died, but says this cannot be stated as certain.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 614,
+     "words": "prayers remember that thou pray for Mary, our most virtuous"
+    },
+    {
+     "line": 621,
+     "words": "was in the press when King Edward expired"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The Latin copy followed numbers 42 Articles. The editor notes that the British Museum copy is unnumbered originally, and that an inked numbering there gives only 41.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 35666,
+     "words": "42. Hn quoque damnatione digni sunt"
+    },
+    {
+     "line": 35195,
+     "words": "The Articles are not numbered originally in the B. M. copy"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Ketley's sources differ on the catechism's first printing. He says it appears to have been first printed in Latin in 1552; Randolph, whom he quotes, says English and Latin came out in the same year.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 628,
+     "words": "This Catechism appears to have been first printed in Latin"
+    },
+    {
+     "line": 671,
+     "words": "King's authority. It was printed both in English and Latin"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where the Primer's prayers and the Articles were composed: Ketley's preface, lines 570-735, and the title pages and privileges, lines 20373-20480 and 30560-30695"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "who compiled the Primer as a whole and who drafted the Articles: Ketley's preface, lines 570-735, and the Primer's privilege and table, lines 20436-20480 and 30315-30460"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How to prepare for prayer, in eight points",
+   "ref": "Primer, 'Before thou pray'",
+   "lines": [
+    24542,
+    24679
+   ],
+   "anchor": {
+    "line": 24542,
+    "words": "Before thou pray."
+   },
+   "speaker": "The preparative, which names Thomas Cottesforde as its preparer",
+   "questions": [
+    "C7.S3",
+    "C14.S2"
+   ],
+   "establishes": "Pray knowing one's need, God's command and promise, in faith, in Christ's name and in charity; ask worldly things conditionally, and set God no time.",
+   "limit": "Advice printed in an official book of private prayer. It shows what readers were taught, not how they prayed."
+  },
+  {
+   "id": "p2",
+   "label": "Prayers for gentlemen, landlords and merchants",
+   "ref": "Primer, sundry godly prayers",
+   "lines": [
+    29070,
+    29158
+   ],
+   "anchor": {
+    "line": 29109,
+    "words": "thou hast given the possession thereof"
+   },
+   "speaker": "The Primer's set prayers",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "The prayers ask that gentlemen not oppress those below them, landlords not rack rents or join land to land, and merchants trade without fraud.",
+   "limit": "Prayers state the duties the compilers wished for. They do not show how landlords or merchants behaved."
+  },
+  {
+   "id": "p3",
+   "label": "Faith, choice, works and being made righteous",
+   "ref": "Short Catechism",
+   "lines": [
+    32153,
+    32215
+   ],
+   "anchor": {
+    "line": 32158,
+    "words": "I use (master) as you have taught me, to"
+   },
+   "speaker": "The Scholar answering the Master",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "God's love and choice are the first cause of salvation; 'only faith' means righteousness is given freely; good works cannot earn it but are never absent from true faith.",
+   "limit": "A school catechism's statement of one church's teaching in 1553, put as a pupil's answer to his master."
+  },
+  {
+   "id": "p4",
+   "label": "What the church is and how to know it",
+   "ref": "Short Catechism",
+   "lines": [
+    32203,
+    32250
+   ],
+   "anchor": {
+    "line": 32231,
+    "words": "according to the ordinance of the gospel : last of all, brotherly"
+   },
+   "speaker": "The Scholar answering the Master",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The visible church is known by pure preaching, brotherly love, right use of the sacraments, and correction including excommunication; it holds the keys through ministry of the word.",
+   "limit": "The catechism's own definition of a visible church, written for pupils. It is one church's account of itself."
+  },
+  {
+   "id": "p5",
+   "label": "Baptism and the Lord's supper",
+   "ref": "Short Catechism",
+   "lines": [
+    32403,
+    32486
+   ],
+   "anchor": {
+    "line": 32453,
+    "words": "The Supper (as I have shewed a little before)"
+   },
+   "speaker": "Master and Scholar",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Believing adults are dipped or washed, infants on parents' or church's profession; the supper is a thankful remembrance in which the soul is fed on Christ through faith.",
+   "limit": "Official teaching of 1553 for schools. It states a doctrine and does not describe how services were actually held."
+  },
+  {
+   "id": "p6",
+   "label": "Predestination and salvation only by Christ",
+   "ref": "Articles, on predestination",
+   "lines": [
+    33116,
+    33162
+   ],
+   "anchor": {
+    "line": 33153,
+    "words": "We must trust to obtain eternal Salvation, only by the"
+   },
+   "speaker": "The Articles, published by royal authority",
+   "questions": [
+    "C4.S3",
+    "C4.S4",
+    "C11.S5"
+   ],
+   "establishes": "Predestination is comfort to the godly but dangerous for the curious; those who say each may be saved by their own law or sect are condemned.",
+   "limit": "The 1553 form of one church's Articles, which the editor says were later changed. It gives the ruling, not the debate behind it."
+  },
+  {
+   "id": "p7",
+   "label": "The Lord's supper against transubstantiation and bodily presence",
+   "ref": "Articles, Of the Lord's Supper",
+   "lines": [
+    33316,
+    33344
+   ],
+   "anchor": {
+    "line": 33326,
+    "words": "Transubstantiation, or the change of the substance of"
+   },
+   "speaker": "The Articles, published by royal authority",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The bread is a communion of Christ's body to the faithful; transubstantiation is rejected, and so is a real and bodily presence, since Christ's body is in heaven.",
+   "limit": "The 1553 position of this church, stated against opposing views. The editor says the Articles were changed between this issue and 1571."
+  },
+  {
+   "id": "p8",
+   "label": "Councils, purgatory, ministry and the people's tongue",
+   "ref": "Articles",
+   "lines": [
+    33211,
+    33250
+   ],
+   "anchor": {
+    "line": 33223,
+    "words": "Of Purgatory."
+   },
+   "speaker": "The Articles, published by royal authority",
+   "questions": [
+    "C6.S3",
+    "C3.S5",
+    "C13.S5"
+   ],
+   "establishes": "General councils may err and need scripture's warrant; purgatory, images, relics and invoking saints are rejected; preachers need a lawful call; public worship should be understood.",
+   "limit": "Short rulings, not full arguments. The one on purgatory is aimed at what it calls the doctrine of school authors."
+  }
+ ]
+}

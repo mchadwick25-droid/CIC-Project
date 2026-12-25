@@ -1,0 +1,401 @@
+{
+ "schema_version": 1,
+ "work_key": "hardt-magnum-oecumenicum-constantiense-concilium-t/jakoubek-of-stribro-jacobellus-de-misa-demonstratio-for-the",
+ "file": "hardt_magnum-oecumenicum-constantiense-concilium-t3-lat_1698.txt",
+ "title": "Jacobellus of Misa's case that lay people must receive the cup (1415)",
+ "row_ids": [
+  "hardt_magnum-oecumenicum-constantiense-concilium-t3-lat_1698--jakoubek-of-stribro-jacobellus-de-misa-demonstratio-for-the-lay-chalice-1415-von-der-hardt-iii"
+ ],
+ "work_lines": [
+  50831,
+  52263
+ ],
+ "in_brief": "A Latin tract headed with Jacobellus of Misa's name, arguing from Scripture, church writers and canon law that lay Christians should receive both bread and cup. Von der Hardt printed it in 1698 inside Mauritius of Prague's reply. The scan is badly garbled in places.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The heading names Jacobellus, or James, of Misa as author. Von der Hardt says a Vienna manuscript also gives his other name, of Stříbro (Strziebro).",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50833,
+     "words": "JACOBELLI,f.  JACOBI   de  MISA"
+    },
+    {
+     "line": 1009,
+     "words": "proprio  nomine  Strzrebro  appellatum"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The heading says the tract was issued in 1415, under the Council of Constance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50840,
+     "words": "Sub  Confbntienn  Concilio  A.  1415"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Von der Hardt says Jacobellus raised communion in both kinds, in lecture hall and pulpit, while Hus was away at Constance. He argues Hus did not prompt it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1021,
+     "words": "Huflb  namque  Conftanrite  hcerente"
+    },
+    {
+     "line": 1027,
+     "words": "profedam  banc  effe  rem"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "relationship",
+   "statement": "The editor quotes Aeneas Sylvius, a hostile witness, who says one Peter “Drasensis” prompted Jacobellus to restore the cup. The editor doubts whether this Peter was from Dresden or a Bohemian.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1039,
+     "words": "Aum  efle  refert  iPetro  Drafenfi"
+    },
+    {
+     "line": 1043,
+     "words": "Sed  attulit  mvam  pefiem  Petrus"
+    },
+    {
+     "line": 1146,
+     "words": "fenftSi  quod  mihi  fif  verofimile"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "The editor accepts Rokycana's report that one Matthias had urged the cup in Prague some twenty-five years earlier. John of Polemar left it doubtful whether Matthias actually gave it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1165,
+     "words": "viginti&quinque  circiter  annos.idem  plane  negotium"
+    },
+    {
+     "line": 1186,
+     "words": "anMatthias  calicem  populo  dcdcrif"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The volume prints the tract from a very old imperial manuscript at Vienna, where it stands inserted in Mauritius of Prague's refutation of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50828,
+     "words": "Bx  antiquiffimo  Codice  MSC"
+    },
+    {
+     "line": 50842,
+     "words": "A  Mauricio  dcPraga  fuae  illius  Rcfutacioni"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Mauritius of Prague answers it in the next book. He calls two of its conclusions erroneous and contrary to church custom and the Council of Constance's ruling.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 52266,
+     "words": "MAURITII  DE  PRAGA"
+    },
+    {
+     "line": 52319,
+     "words": "Ecquiaiftae  dma  ctnclMfiona  practenfae"
+    },
+    {
+     "line": 52322,
+     "words": "confvctudini  ecclcfiac ,  im6"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a chain of quoted authorities: Scripture texts, then church writers and canon law, then stated conclusions, then authorities ranking Scripture above custom.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50844,
+     "words": "Diaa  Scrifturgfpro  Communione  calicis"
+    },
+    {
+     "line": 50939,
+     "words": "Teftimonia  Patrum  pro  Commumotje"
+    },
+    {
+     "line": 51942,
+     "words": "Voftclujjottes  facoheUi  De  tieceffaria"
+    },
+    {
+     "line": 51981,
+     "words": "Quod  autoritas  fcriptura  praferenda"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It argues one side: Christ's faithful should be given the sacrament under both bread and wine, and no custom, pope or council may take this away.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51948,
+     "words": "EXpraemiflisfacris  fcripturis"
+    },
+    {
+     "line": 51952,
+     "words": "vencrabilts  ficrameHti"
+    },
+    {
+     "line": 51963,
+     "words": "fiMtHdintm  ^uahTumcuhqu6"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Besides Scripture it leans on older writers and church law, naming among others Augustine, Cyprian, Pope Gelasius and Thomas Aquinas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50939,
+     "words": "Teftimonia  Patrum  pro  Commumotje  laicali"
+    },
+    {
+     "line": 51357,
+     "words": "CyfrianMS.  Etcumad  hoc  fiac  eucha-"
+    },
+    {
+     "line": 51808,
+     "words": "Cela/iHiPapa:  Compcrithusautein"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The tract is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 50842,
+     "words": "A  Mauricio  dcPraga  fuae  illius"
+    },
+    {
+     "line": 6,
+     "words": "Language: lat"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is volume 3 of von der Hardt's collection on the Council of Constance, printed at Frankfurt and Leipzig in 1698.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3,
+     "words": "Publisher: Francofurti et Lipsiae"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1698"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The scan is badly garbled and printed in two columns, which it often runs together on one line. Check any wording against the page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "long s, two columns, and confusions of c and e"
+    },
+    {
+     "line": 51328,
+     "words": "imc.Siquis  dc  anteccflbribusnollris  vcl  tradcns."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In this scan the chapter headed III, with the conclusions, is followed directly by one headed VII. The cause of the jump is not established.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 51942,
+     "words": "Voftclujjottes  facoheUi  De  tieceffaria"
+    },
+    {
+     "line": 51981,
+     "words": "Quod  autoritas  fcriptura  praferenda"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Von der Hardt says Mauritius wrote this reply in 1417 on the Council's order. In his preface the editor calls Jacobellus's tract a booklet on the early church's agreement about lay communion.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1445,
+     "words": "wpolemicum,A.i4i7"
+    },
+    {
+     "line": 1450,
+     "words": "Alrerum  ejusdem  Matiritii  dePraga  opus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the tract's headings, opening and conclusions, lines 50831-50945 and 51942-52263, and von der Hardt's preface, lines 996-1470"
+  },
+  {
+   "field": "place",
+   "looked_in": "the tract's heading and ending, lines 50805-50860 and 52200-52263, and von der Hardt's preface, lines 996-1470"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The Gospel and Pauline texts for the cup",
+   "ref": "Liber I, ch. 1",
+   "lines": [
+    50844,
+    50936
+   ],
+   "anchor": {
+    "line": 50913,
+    "words": "Nili  manducavcritis  carncm"
+   },
+   "speaker": "Jacobellus, arranging Scripture texts and short comments on them",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He rests the case on the Last Supper words, John 6 on eating flesh and drinking blood, and Paul in 1 Corinthians 11.",
+   "limit": "One side's selection of proof texts in a live dispute. It shows which texts he used, not that others read them his way."
+  },
+  {
+   "id": "p2",
+   "label": "Cyprian: how deny the cup to future martyrs?",
+   "ref": "Liber I, ch. 2, excerpts headed Cyprian",
+   "lines": [
+    51281,
+    51385
+   ],
+   "anchor": {
+    "line": 51367,
+    "words": "qvomodo docemus ,  aut  provocamus"
+   },
+   "speaker": "Cyprian's words as quoted by Jacobellus, in the left-hand column",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The excerpt holds that the Lord's example binds, and asks how those called to shed their blood can be refused Christ's blood.",
+   "limit": "An early bishop quoted second-hand for a later cause, in a scan that mixes columns. Read Cyprian's own letters before relying on it."
+  },
+  {
+   "id": "p3",
+   "label": "Gelasius against taking the bread without the cup",
+   "ref": "Liber I, ch. 2, excerpt headed Pope Gelasius",
+   "lines": [
+    51800,
+    51822
+   ],
+   "anchor": {
+    "line": 51808,
+    "words": "Cela/iHiPapa:  Compcrithusautein"
+   },
+   "speaker": "Pope Gelasius as quoted by Jacobellus",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The quoted ruling tells those who take only the body and leave the cup to receive the whole or be kept from the whole.",
+   "limit": "An excerpt cited as proof, without its original setting. The scan interleaves it with the neighbouring column."
+  },
+  {
+   "id": "p4",
+   "label": "The conclusions: both kinds for all the faithful",
+   "ref": "Liber I, ch. 3",
+   "lines": [
+    51942,
+    51978
+   ],
+   "anchor": {
+    "line": 51952,
+    "words": "vencrabilts  ficrameHti"
+   },
+   "speaker": "Jacobellus, stating his own conclusions",
+   "questions": [
+    "C7.S2",
+    "C6.S3",
+    "C6.S4"
+   ],
+   "establishes": "He concludes that both kinds are Christ's institution and the early church's practice, which no custom, pope or synod can rightly remove.",
+   "limit": "His own claim, which Mauritius attacks in the next book. It states a position and does not show what churches then did."
+  },
+  {
+   "id": "p5",
+   "label": "Scripture and truth must outrank custom",
+   "ref": "Liber I, ch. 7",
+   "lines": [
+    51979,
+    52263
+   ],
+   "anchor": {
+    "line": 51981,
+    "words": "Quod  autoritas  fcriptura  praferenda"
+   },
+   "speaker": "Jacobellus, quoting Scripture, Augustine, Cyprian, popes and canon law",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "A chain of authorities saying that custom yields to God's word and to truth, however old or widespread the custom is.",
+   "limit": "Quotations gathered to defeat the argument from custom. They are chosen for that end and need checking in their own settings."
+  }
+ ]
+}

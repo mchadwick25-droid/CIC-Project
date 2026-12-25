@@ -1,0 +1,430 @@
+{
+ "schema_version": 1,
+ "work_key": "groote-epistolae-xiv-lat-acquoy1857/gerardi-magni-epistolae-xiv-fourteen-letters-of-gerard-groot",
+ "file": "groote_epistolae-xiv-lat_acquoy1857.txt",
+ "title": "Fourteen letters of Gerard Groote (Latin, edited by Acquoy, 1857)",
+ "row_ids": [
+  "groote_epistolae-xiv-lat_acquoy1857--gerardi-magni-epistolae-xiv-fourteen-letters-of-gerard"
+ ],
+ "work_lines": [
+  605,
+  7952
+ ],
+ "in_brief": "Fourteen Latin letters of Gerard Groote, edited from a Hague manuscript in 1857. The editor links several to a quarrel with a friar over heresy, and one to Groote's loss of the right to preach. His notes are mixed into the scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Fourteen Latin letters of Gerard Groote, printed with the editor's Latin preface, an introduction to each letter and running notes.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 429,
+     "words": "EPISTOLAE XIV,"
+    },
+    {
+     "line": 605,
+     "words": "PRAEFATIO. Fuit quondam tempus"
+    },
+    {
+     "line": 431,
+     "words": "E CODICE REGIO HAGANO NUNC PRIMUM ED1TAE"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Acquoy argues the letters are genuine from the short time since Groote's death, the reverence for him, their style and outside quotations, which he says do not cover all of them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 927,
+     "words": "utrum sincerae an spuriae sint habendae. Mortuus erat"
+    },
+    {
+     "line": 937,
+     "words": "Fateor ea non ad omnes spectare epistolas"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The source is a manuscript in the royal library at The Hague. Its third part holds sixty-six letters, two of which Acquoy says are another writer's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 891,
+     "words": "Hae epistolae sunt numero sexaginta sex"
+    },
+    {
+     "line": 894,
+     "words": "Undevigesima et vigesima non sunt Gerardi Magni"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "This 1857 printing was submitted by J. G. R. Acquoy for a theology doctorate, and he calls it a first instalment of the letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 461,
+     "words": "JOHANNES GERHARDUS RICHARDUS ACQUOY"
+    },
+    {
+     "line": 764,
+     "words": "laru^m fasciculum, juvenili ardore"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "Acquoy modernised the spelling but says he kept the wording even where corrupt, offering corrections only in his notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1323,
+     "words": "hodiernum scribendi morem , exceptis interdum nominibus"
+    },
+    {
+     "line": 1351,
+     "words": "ipsas si ve verborum contextura ita descripsi ut inveneram"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "caution",
+   "statement": "The held file is uncorrected scan text in which the editor's footnotes are mixed into the letters, so a sentence must be sorted from the notes before use.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "body unaltered including its own OCR errors"
+    },
+    {
+     "line": 2558,
+     "words": "Ad episcqpum Florentium."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The letters and the editor's apparatus are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1410,
+     "words": "[Ad fratrem Johannem.]"
+    },
+    {
+     "line": 1323,
+     "words": "hodiernum scribendi morem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The letters go to varied people, among them a brother John, the Zwolle pastor, the bishop of Utrecht and a friend studying in Paris.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1410,
+     "words": "[Ad fratrem Johannem.]"
+    },
+    {
+     "line": 1778,
+     "words": "Ad curatum S wollensem."
+    },
+    {
+     "line": 2551,
+     "words": "Ad episcopnm Florentium de Bartholomaeo."
+    },
+    {
+     "line": 7221,
+     "words": "Ad magistrum Rodolphum de Enteren."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Acquoy ties letters II to V to Groote's dispute with the Augustinian friar Bartholomew, adds two closely linked letters, and dates the whole group between 1379 and 1384.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1763,
+     "words": "Epistola nostra et tres sequentes"
+    },
+    {
+     "line": 1766,
+     "words": "id est intra annum 1379"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "Acquoy says that a bishop's decree limiting sermons to priests stopped Groote, a deacon, from preaching; the letter to Bernard concerns a petition to the pope for licence.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3773,
+     "words": "ex episcopi decreto omnibus praeter aaeerdotes"
+    },
+    {
+     "line": 3908,
+     "words": "papam et ad unum cubicularium suum"
+    },
+    {
+     "line": 3911,
+     "words": "mea impetranda in provincia Coloniensi destinatae"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "Acquoy judges Groote a church reformer in life and morals, not in doctrine, and says he was seen, and saw himself, as a pursuer of heretics.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1744,
+     "words": "sibi ipsnm visum esse haereticomm persecutorem. Fuit et esse voluit"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Acquoy corrects two manuscript headings. He thinks the fourth letter went to the bishop's vicar, not the bishop, and the fifth to the brothers at Kampen, not to Bartholomew.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2749,
+     "words": "Sed an recte, jare in dabiam poteat vocari duplicem ob cansam"
+    },
+    {
+     "line": 2863,
+     "words": "tolam scripsit ad fratres Campenses"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "date",
+   "statement": "Acquoy dates single letters from their contents: letter VIII near the end of 1383, letter XI before 1383, and letter XIV among the oldest of Groote's that survive.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3866,
+     "words": "ad annum 1383 referri debent"
+    },
+    {
+     "line": 6069,
+     "words": "Igitur anno 1383 sunt antiquiores"
+    },
+    {
+     "line": 7218,
+     "words": "eam esse ex antiqnissimis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Acquoy thinks the part of the manuscript that holds the letters was written about the middle of the fifteenth century, though the letters may have been gathered earlier. Groote died in 1384.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 922,
+     "words": "in tertia parte obviarum , medio"
+    },
+    {
+     "line": 927,
+     "words": "Mortuus erat Gerardus Magnus anno 1384"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "preface and title pages, lines 420-1380, for one place of writing for the whole set"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Asking the bishop to act against a suspected heretic",
+   "ref": "Letter III, to Bishop Florentius",
+   "lines": [
+    2551,
+    2739
+   ],
+   "anchor": {
+    "line": 2694,
+    "words": "Sed hoc prò fintassimo mihi"
+   },
+   "speaker": "Gerard Groote",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Groote complains that the vicar only had Bartholomew of Dordrecht deny the charges, and begs the bishop to pursue the inquiry and not readmit him.",
+   "limit": "One side of a quarrel, written by the accuser. Editor's notes are interleaved in the scan."
+  },
+  {
+   "id": "p2",
+   "label": "Preaching licence and doubt about the pope",
+   "ref": "Letter VIII, to Bernard",
+   "lines": [
+    3878,
+    4594
+   ],
+   "anchor": {
+    "line": 4586,
+    "words": "cara animarum hoc ultimo tempore , edam si solo intuita"
+   },
+   "speaker": "Gerard Groote",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Groote seeks papal permission to preach. He holds Urban to be pope but will not swear it is certain, and thinks he should die rather than join the other side before a general council.",
+   "limit": "A private letter in a crisis of his own. Long stretches of the page are the editor's notes."
+  },
+  {
+   "id": "p3",
+   "label": "How to rebuke hearers, and not to withdraw",
+   "ref": "Letter IX",
+   "lines": [
+    4702,
+    5300
+   ],
+   "anchor": {
+    "line": 4711,
+    "words": "Scitis dissolutiones meas, quas vidistis"
+   },
+   "speaker": "Gerard Groote",
+   "questions": [],
+   "establishes": "Groote confesses his own distractions and faults, advises rebuking hearers in the words of the saints, and wishes, perhaps foolishly, he says, that his friend stay in the world rather than enter an order.",
+   "limit": "Advice to one unnamed preacher, not a general rule. It comes from a damaged scan with notes mixed in."
+  },
+  {
+   "id": "p4",
+   "label": "Confession and absolution of the hardened",
+   "ref": "Letter X, to John de Gronde",
+   "lines": [
+    5382,
+    5980
+   ],
+   "anchor": {
+    "line": 5492,
+    "words": "mine hominum obstinatorum vel non contritorum"
+   },
+   "speaker": "Gerard Groote",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Groote says God does not absolve the hardened and unrepentant, and that prayer, preaching and warning serve them better than governing or absolving them.",
+   "limit": "One man's pastoral counsel on a question put to him. Footnotes interrupt the letter."
+  },
+  {
+   "id": "p5",
+   "label": "A priest who made money from spiritual office",
+   "ref": "Letter XI, to Henry of Schoonhoven",
+   "lines": [
+    6072,
+    6648
+   ],
+   "anchor": {
+    "line": 6110,
+    "words": "Secundo, quod doleat quod ita vilipendit"
+   },
+   "speaker": "Gerard Groote",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "Groote sets terms of amends for a priest who made gain from spiritual office: repentance, ending the trade, giving up the income, and handing over land, houses and money for God's servants.",
+   "limit": "Counsel on one case; it does not show what was done. The editor says he had leased out church goods; the letter speaks of simony and of a church held at a yearly rent."
+  },
+  {
+   "id": "p6",
+   "label": "No cure of souls for an under-age brother",
+   "ref": "Letter XII",
+   "lines": [
+    6723,
+    6953
+   ],
+   "anchor": {
+    "line": 6731,
+    "words": "vestro resignaretis. Haec res est piena fraudibus"
+   },
+   "speaker": "Gerard Groote",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Groote calls it fraud to take a parish in one's own name to hold it for a brother too young, and says the income must be restored.",
+   "limit": "A single case and Groote's reading of church law. The editor's notes break up the text."
+  },
+  {
+   "id": "p7",
+   "label": "Astrology and distrust of God",
+   "ref": "Letter XIV, to Rodolphus de Enteren",
+   "lines": [
+    7221,
+    7927
+   ],
+   "anchor": {
+    "line": 7523,
+    "words": "praecipue horrere facit astronomiam, quod tot errores"
+   },
+   "speaker": "Gerard Groote",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "Groote urges a friend in Paris to attend to his own soul, says the errors of Albumasar turned him from astrology, and blames superstition and distrust of God more than books.",
+   "limit": "Advice to one friend, whom the editor describes as a former fellow student. The scan is damaged and the editor's notes break in."
+  },
+  {
+   "id": "p8",
+   "label": "Driving out a false healer",
+   "ref": "Letter XIII, against John Heyden",
+   "lines": [
+    7002,
+    7142
+   ],
+   "anchor": {
+    "line": 7080,
+    "words": "quamvis nigromantiam et alias putativas"
+   },
+   "speaker": "Gerard Groote",
+   "questions": [
+    "C13.S6"
+   ],
+   "establishes": "Groote says a man practising medicine had passed as a Jew, then as a baptised Saracen, and dealt with the devil unknowingly. He asks that he be driven out, but not killed or maimed.",
+   "limit": "One accuser's letter; the man's own answer is known only through Groote. It shows Groote's suspicion of one healer, not a general view of medicine."
+  }
+ ]
+}

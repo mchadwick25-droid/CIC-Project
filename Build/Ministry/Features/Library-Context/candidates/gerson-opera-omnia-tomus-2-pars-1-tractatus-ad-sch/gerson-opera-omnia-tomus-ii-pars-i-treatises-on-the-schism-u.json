@@ -10,7 +10,7 @@
   231,
   14143
  ],
- "in_brief": "Jean Gerson, chancellor of Paris, on the divided papacy: tracts, sermons and speeches in Latin, edited by Du Pin in 1706. They move from caution about deposing Benedict XIII to defending a council at Pisa. A few pieces are not his. The scan continues into later parts of the volume.",
+ "in_brief": "Jean Gerson, chancellor of Paris, on the divided papacy: tracts, letters, sermons and speeches in Latin, edited by Du Pin in 1706. An early piece opposes accusing Benedict XIII so as to depose him; a later one defends a council. Not everything is Gerson's. The scan continues into later parts of the volume.",
  "claims": [
   {
    "id": "c1",
@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The main writer is Jean Gerson, chancellor of the church of Paris, who speaks in his own name in these pieces.",
+   "statement": "The main writer is Jean Gerson, chancellor of the church of Paris. The opening Protestation speaks in his own name as \"Joannes Cancellarius\".",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -117,6 +117,10 @@
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 264,
+     "words": "Facultate ea qux fequuntur"
+    },
+    {
      "line": 3863,
      "words": "Ifte SermoprimusefieorumcjHOshabuit coram BenediBo"
     },
@@ -137,7 +141,7 @@
   {
    "id": "c7",
    "field": "perspective",
-   "statement": "Gerson speaks as a man of the University of Paris, at times as its envoy or spokesman, writing from France within the divided Latin church.",
+   "statement": "Gerson speaks as a man of the University of Paris, at times as its envoy. He writes from the French side, which had held to Clement and then to Benedict XIII.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -148,6 +152,10 @@
     {
      "line": 11210,
      "words": "te Univerfitatis Tarifienfis"
+    },
+    {
+     "line": 282,
+     "words": "minum Clementcm , & confequenter ad Dominnm"
     }
    ]
   },
@@ -264,6 +272,27 @@
      "words": "Pertinere videtur iftac Proteftatio"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The pieces do not hold one fixed line. The Protestation judges it harmful to accuse Benedict so as to depose him; On Unity says a council may set both rivals aside and elect one pope.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 293,
+     "words": "rentium & adhxfurorum. Ego coaftus confcientia"
+    },
+    {
+     "line": 10392,
+     "words": "Vicarium unum & ceitum femet"
+    },
+    {
+     "line": 10461,
+     "words": "contemptis ambobus contendentibus"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -279,7 +308,7 @@
    "ref": "Protestatio super statum ecclesiae",
    "lines": [
     231,
-    399
+    380
    ],
    "anchor": {
     "line": 293,
@@ -287,8 +316,7 @@
    },
    "speaker": "Gerson, before the Paris theology faculty",
    "questions": [
-    "C6.S2",
-    "C6.S5"
+    "C6.S2"
    ],
    "establishes": "He seeks union and will not reopen past royal decisions; charging Benedict with heresy so as to depose him he judges unnecessary and harmful, and likely to multiply the schism.",
    "limit": "One scholar's formal protest at one moment. The columns are interleaved in the scan, and the next tract's conclusions are mixed into these lines."
@@ -307,8 +335,7 @@
    },
    "speaker": "Gerson, in numbered conclusions with reasons",
    "questions": [
-    "C6.S2",
-    "C6.S4"
+    "C6.S2"
    ],
    "establishes": "In a doubtful schism, he says, it is rash to condemn all on either side as outside salvation; excommunication applies only to the obstinate, and sacraments remain real.",
    "limit": "Written, Du Pin thinks, near the start of the schism. A theologian's counsel for that doubtful case, not a general rule about popes."
@@ -319,7 +346,7 @@
    "ref": "Trilogus on the schism",
    "lines": [
     7475,
-    7720
+    7840
    ],
    "anchor": {
     "line": 7512,
@@ -338,7 +365,7 @@
    "ref": "De unitate ecclesiastica",
    "lines": [
     10289,
-    10560
+    10550
    ],
    "anchor": {
     "line": 10392,
@@ -350,7 +377,7 @@
     "C6.S2"
    ],
    "establishes": "Against objections from positive law, he argues the church may assemble a general council to give itself one certain pope, with fair interpretation overriding legal forms.",
-   "limit": "A case made for Pisa before it met. It is one side of a live dispute, answering opponents' allegations."
+   "limit": "A case made for Pisa before it met, offered for examination and not as a ruling. It is one side of a live dispute, answering opponents' allegations."
   },
   {
    "id": "p5",
@@ -358,7 +385,7 @@
    "ref": "Sermon at Pisa, Sermo coram Alexandro",
    "lines": [
     12440,
-    12970
+    12967
    ],
    "anchor": {
     "line": 12440,
@@ -378,8 +405,8 @@
    "label": "Peace with the Greeks allows different customs",
    "ref": "Sermon before the king on peace and union of the Greeks",
    "lines": [
-    13385,
-    13520
+    13376,
+    13505
    ],
    "anchor": {
     "line": 13387,
@@ -391,7 +418,7 @@
     "C6.S6",
     "C7.S2"
    ],
-   "establishes": "He argues that local customs such as leavened bread and married priests need not block union, and that Greeks asking for a common council should not be called obstinate.",
+   "establishes": "He argues that customs such as leavened bread and married priests, where they do not touch the faith, need not block union, and that Greeks appealing to a common council should not be called obstinate.",
    "limit": "A proposal from the Latin side, holding papal and council rulings on faith as true. It does not report Greek views."
   }
  ]

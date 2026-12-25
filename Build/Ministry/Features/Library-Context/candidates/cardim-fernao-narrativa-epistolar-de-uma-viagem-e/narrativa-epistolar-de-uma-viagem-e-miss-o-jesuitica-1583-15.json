@@ -1,0 +1,390 @@
+{
+ "schema_version": 1,
+ "work_key": "cardim-fernao-narrativa-epistolar-de-uma-viagem-e/narrativa-epistolar-de-uma-viagem-e-miss-o-jesuitica-1583-15",
+ "file": "cardim-fernao_narrativa-epistolar-de-uma-viagem-e-missao-jesuitica-por_lisboa1847.txt",
+ "title": "Two letters on a Jesuit visitation of Brazil, 1583 to 1590 (Cardim)",
+ "row_ids": [
+  "cardim-fernao_narrativa-epistolar-de-uma-viagem-e-missao-jesuitica-por_lisboa1847--narrativa-epistolar-de-uma-viagem-e-missao-jesuitica"
+ ],
+ "work_lines": [
+  228,
+  4381
+ ],
+ "in_brief": "Two Portuguese letters by the Jesuit Fernão Cardim report to the provincial in Portugal on an official visitation of the Brazil province. They describe colleges, Indian villages, sugar plantations and voyages. This is a missionary insider's view, held in an uncorrected scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the two letters to Father Fernão Cardim, a Jesuit of the college of Évora. The second letter ends with his name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "P. FERNÃO CARDIM"
+    },
+    {
+     "line": 4381,
+     "words": "Fernão Carditn."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "These are two letters of report to the Jesuit provincial in Portugal: the first on the voyage and visitation, the second on what followed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 228,
+     "words": "Ao P. e Provincial em Portugal"
+    },
+    {
+     "line": 3963,
+     "words": "Continuarei nesta o que succedeu"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Both letters are signed at Bahia. The second dates the first 16 October 1585 and is itself dated 1 May 1590.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3964,
+     "words": "escrevia a vossa reverencia em 1 G de Outubro de 85"
+    },
+    {
+     "line": 4376,
+     "words": "Bahia a 1 de Maio de 90"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Christovão de Gouvea was sent by the Jesuit general Aquaviva to visit the Brazil province. Cardim went as his companion and writes to report the voyage and visit.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 246,
+     "words": "Recebendo o padre Christovão de Gouvea patente de nosso padre geral"
+    },
+    {
+     "line": 232,
+     "words": "darei conta a Vossa Reverendíssima da nossa viagem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "The first letter addresses the provincial in Portugal and also wants to share news with the other fathers and brothers of that province.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 241,
+     "words": "desejo de communicar-me com Vossa Reverendíssima e mais padres e irmãos"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Cardim writes as a member of the visiting party who preached and heard confessions. By the second letter he had been put in charge of the Bahia college.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2101,
+     "words": "os domingos pela inanhãa na sé"
+    },
+    {
+     "line": 4005,
+     "words": "me encarregasse deste collegio da Bahia"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "He praises the Jesuits' work and the Christian villages warmly, while calling the Indians barbarous and fierce in places. This is a missionary's view, not the Indians' own account.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1804,
+     "words": "e certo que consola ver esta noya christandade"
+    },
+    {
+     "line": 721,
+     "words": "de gente tão barbara"
+    },
+    {
+     "line": 1382,
+     "words": "domar-se gente tão fera"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "With Indians he did not always speak directly: he reports hearing many Indians' confessions through an interpreter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1308,
+     "words": "confessar muitos indios e indias, por interprete"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The letters are written in Portuguese, with some words and short phrases in the Indians' language, which Cardim glosses.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 739,
+     "words": "o Ereiupe ao padre que quer dizer vieste"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is a Lisbon printing by the Imprensa Nacional with an unsigned editor's prologue. The year 1847 comes from the library's record; the scanned title page does not show it legibly.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "NA IsmUiXSA NATIONAL"
+    },
+    {
+     "line": 71,
+     "words": "pois seria ella suspeita sendo do Editor"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The editor says that he had meant to add long notes, but official orders made him leave the capital, so the letters went out without them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4393,
+     "words": "com intentos de concluir com vagar a sua publicação"
+    },
+    {
+     "line": 4400,
+     "words": "obrigam-nos a pór termo aqui"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editor presents this as a curious sixteenth-century writing that had remained unpublished, and he says he hurried it into print.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4404,
+     "words": "tão curioso escripto quinhentista ainda por mais tempo inédito"
+    },
+    {
+     "line": 4405,
+     "words": "Á mesma pressa que demos na impressão delle"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held text is an uncorrected scan of a small-format printing. Names, dates and figures are often garbled, so check quotations and numbers against the page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "DESDE O ANNO DE ! 3ÍIS"
+    },
+    {
+     "line": 2626,
+     "words": "Sào passante de íiOO almas"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "An Indian village welcomes the Visitor",
+   "ref": "First letter, village of Espírito Santo near Bahia",
+   "lines": [
+    653,
+    796
+   ],
+   "anchor": {
+    "line": 656,
+    "words": "partimos para a aldêa do Espirito Sancto"
+   },
+   "speaker": "Cardim",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Cardim describes one welcome: flutes, children's devotional songs, a devil figure in the festivity, night preaching by Indian headmen, and a sung Mass with Indian singers.",
+   "limit": "A Jesuit's account of a visit by his own superior, a festive occasion. It does not show ordinary village days or what the Indians thought."
+  },
+  {
+   "id": "p2",
+   "label": "Baptisms, weddings, first communions and self-flagellation",
+   "ref": "First letter, Epiphany in Espírito Santo village",
+   "lines": [
+    1231,
+    1324
+   ],
+   "anchor": {
+    "line": 1231,
+    "words": "Dia dos Reis renovaram os votos"
+   },
+   "speaker": "Cardim",
+   "questions": [
+    "C7.S1",
+    "C7.S2",
+    "C7.S5"
+   ],
+   "establishes": "At one feast about thirty adults were baptised, couples married and 180 received communion; men whipped themselves beforehand, and women fasted.",
+   "limit": "One feast day in one village, told approvingly by a visitor who heard confessions through an interpreter. The numbers come from an uncorrected scan."
+  },
+  {
+   "id": "p3",
+   "label": "Village schools, confraternities and favourite feasts",
+   "ref": "First letter, the three villages near Bahia",
+   "lines": [
+    1773,
+    1878
+   ],
+   "anchor": {
+    "line": 1773,
+    "words": "Em todas estas tres aldôas ha escola"
+   },
+   "speaker": "Cardim",
+   "questions": [
+    "C8.S7",
+    "C7.S3",
+    "C7.S6"
+   ],
+   "establishes": "The fathers taught boys reading, writing and music; villagers heard Mass daily and learned prayers; confraternities visited the sick and buried the dead; Ash Wednesday was especially loved.",
+   "limit": "Speaks of three villages in Jesuit care. The claims about devotion and obedience are a Jesuit's praise of his Society's own work."
+  },
+  {
+   "id": "p4",
+   "label": "Sugar mills, enslaved workers and owners' sins",
+   "ref": "First letter, the plantations around the Bahia",
+   "lines": [
+    1992,
+    2080
+   ],
+   "anchor": {
+    "line": 1992,
+    "words": "Os engenhos deste reconcavo sao trinta"
+   },
+   "speaker": "Cardim",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Cardim counts the mills and their enslaved workers, calls the labour unbearable with many deaths, and says the sweetness is full of sins.",
+   "limit": "He notes the deaths as a cause of owners' debts, and had just enjoyed the owners' hospitality. Do not read it as a case for ending slavery."
+  },
+  {
+   "id": "p5",
+   "label": "Lent, Holy Week processions and self-whipping",
+   "ref": "First letter, Bahia college and Espírito Santo village",
+   "lines": [
+    2143,
+    2187
+   ],
+   "anchor": {
+    "line": 2143,
+    "words": "O padre visitador Leve as endoenças"
+   },
+   "speaker": "Cardim",
+   "questions": [
+    "C7.S5",
+    "C7.S6"
+   ],
+   "establishes": "In the village most Indians whipped themselves severely in the Holy Thursday procession, which Cardim says they held to be both virtue and bravery; Easter followed with communion.",
+   "limit": "One year's Holy Week as a Jesuit saw it. The Indians' motives are reported by him, not by them."
+  },
+  {
+   "id": "p6",
+   "label": "Famine, and a headman asks for fathers",
+   "ref": "First letter, Pernambuco",
+   "lines": [
+    2531,
+    2629
+   ],
+   "anchor": {
+    "line": 2531,
+    "words": "houve tão grande secca e esterilidade"
+   },
+   "speaker": "Cardim",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Drought drove thousands of Indians to the Portuguese, some kept there willingly or not; a headman, Mitaguaya, asked for baptism and fathers, and a village and church followed.",
+   "limit": "Cardim's telling of the headman's wishes and the elders' council. Its figure for those seeking baptism is damaged in the scan."
+  },
+  {
+   "id": "p7",
+   "label": "A relic of Saint Sebastian arrives at Rio",
+   "ref": "First letter, Rio de Janeiro",
+   "lines": [
+    3244,
+    3328
+   ],
+   "anchor": {
+    "line": 3293,
+    "words": "devoto dialogo do martyrio do santo"
+   },
+   "speaker": "Cardim",
+   "questions": [
+    "C13.S5",
+    "C7.S4"
+   ],
+   "establishes": "The city met the relic with boats, guns, procession, a play of the martyrdom, a sermon preached by Cardim, children's dancing, and the kissing of the relic.",
+   "limit": "One civic celebration, told by its preacher, who says it moved the city to tears."
+  },
+  {
+   "id": "p8",
+   "label": "The Visitor captured by French raiders on the way home",
+   "ref": "Second letter, the voyage of 1589",
+   "lines": [
+    4111,
+    4370
+   ],
+   "anchor": {
+    "line": 4111,
+    "words": "Em Pernambuco esteve até á vespera"
+   },
+   "speaker": "Cardim, relaying the Visitor's letter and his companion",
+   "questions": [
+    "C12.S6"
+   ],
+   "establishes": "French raiders seized the ship, beat the Jesuits, tried to force bacon on Gouvea on a Friday, and set them adrift; they reached Spain starving.",
+   "limit": "Cardim was not aboard; he says he relies on the Visitor's letter and Father Francisco Soares. It is the Jesuits' side of the encounter."
+  }
+ ]
+}

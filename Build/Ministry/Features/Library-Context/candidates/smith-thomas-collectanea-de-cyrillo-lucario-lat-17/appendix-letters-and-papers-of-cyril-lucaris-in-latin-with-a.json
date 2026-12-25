@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "smith-thomas-collectanea-de-cyrillo-lucario-lat-17/appendix-letters-and-papers-of-cyril-lucaris-in-latin-with-a",
+ "file": "smith-thomas_collectanea-de-cyrillo-lucario-lat_1707.txt",
+ "title": "Appendix to Thomas Smith's collection on Patriarch Cyril Lucaris (1707)",
+ "row_ids": [
+  "smith-thomas_collectanea-de-cyrillo-lucario-lat_1707--appendix-letters-and-papers-of-cyril-lucaris-with-ottoman-command",
+  "smith-thomas_collectanea-de-cyrillo-lucario-lat_1707--appendix-letters-and-papers-of-cyril-lucaris-with-ottoman-command-2"
+ ],
+ "work_lines": [
+  4405,
+  7003
+ ],
+ "in_brief": "Thomas Smith's appendix of papers on Patriarch Cyril Lucaris: Smith's own supplement, a Dutch ambassador's letter, a life taken from Cyril's telling, and a narrative of his quarrel with the Jesuits, with a Roman instruction and an Ottoman command. Most speak for Cyril's side.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The appendix opens with Smith's own supplement, then prints an ambassador's French letter, a Latin life account under Antoine Leger's name, and a narrative of the 1627-28 quarrel with the Jesuits.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4408,
+     "words": "Appendicis loco"
+    },
+    {
+     "line": 4856,
+     "words": "cette ville alla visiter le noveau"
+    },
+    {
+     "line": 5420,
+     "words": "NARRATI0 EersTotica"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "The catalogue title calls these Lucaris's letters. The pieces read here are mostly by others about him; his own words appear in brief inscriptions and in reports of his speech.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4525,
+     "words": "Cyrillus Oecumenicus Patriarch. beatissimo"
+    },
+    {
+     "line": 4570,
+     "words": "ropria manu seripsit"
+    },
+    {
+     "line": 5395,
+     "words": "tur ex Cyrillt narrantis ore"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Smith adds his supplement to a new edition of his narrative, which he says had come out in English in 1680.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4415,
+     "words": "en enim prodiit anno 1680."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Smith's preface, damaged in this scan, says the Dutch envoy Cornelius Haga wrote the letter to Sir Thomas Roe, and that Archbishop Sancroft gave Smith a copy.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 919,
+     "words": "EpiRclani, Jin Viri"
+    },
+    {
+     "line": 923,
+     "words": "Thomam Rom, Eyuitem Auratum"
+    },
+    {
+     "line": 934,
+     "words": "D. Guilie ls Sanderoftus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Smith says the narrative of the Jesuit quarrel was already printed in a book called Mysteries of the Jesuit Fathers, reportedly of 1633, and he reprints it from there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1059,
+     "words": "Mysferia Patrum Jesuitarum"
+    },
+    {
+     "line": 1062,
+     "words": "Lampropyli A. 1633"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The narrative closes with a letter's farewell dated at Galata in November 1628; the Leger account says it was taken from Cyril's own telling in June 1629.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6996,
+     "words": "Galatz $9 No-"
+    },
+    {
+     "line": 5395,
+     "words": "tur ex Cyrillt narrantis ore"
+    },
+    {
+     "line": 5398,
+     "words": "1629. mensis Junii 13 dies"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Smith is Cyril's defender: he praises his learning and character, says he hated papal tyranny, and says he thought especially well of the Church of England.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4425,
+     "words": "Linguz Latinz ab ipsa juventute assuetus"
+    },
+    {
+     "line": 4467,
+     "words": "ab ipsa juventute tyrannidem Papalem"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The narrative is hostile to the Jesuits and to the French ambassador who backed them, and tells events from the Patriarch's side.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5477,
+     "words": "orta hic est inter"
+    },
+    {
+     "line": 5710,
+     "words": "En zelum Religionis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The appendix is mostly Latin, with the ambassador's letter in French and two official papers in Italian set beside Latin versions.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4856,
+     "words": "cette ville alla visiter"
+    },
+    {
+     "line": 5796,
+     "words": "INSTRUTTIONE"
+    },
+    {
+     "line": 6797,
+     "words": "COMANDAMENTO"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "genre",
+   "statement": "The Ottoman command printed here answers the French ambassador's request: it lets French clergy, other than the expelled Jesuits, serve the church of Saint Benedict in Galata.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6839,
+     "words": "notum, quod Legatus Franciæ"
+    },
+    {
+     "line": 6862,
+     "words": "Religione, che"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "On Cyril's condemnation by later synods, Smith says enemies loudly claim it, but he doubts that fair judges will accept it as canonical.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 659,
+     "words": "Synodis, altera sub Cyrillo Berrhæensi mense"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This is from Smith's 1707 collection, read from a machine scan of a microfilm; Greek is mostly lost and many lines are damaged.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1707"
+    },
+    {
+     "line": 4520,
+     "words": "Fiepo S. drawyurnnds"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "audience",
+   "statement": "The narrative of the quarrel is written as a letter to an unnamed 'M. D.', who had asked for it. The writer hopes to correct opinions already formed against the facts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5436,
+     "words": "Dominum M. D."
+    },
+    {
+     "line": 5466,
+     "words": "Quare nihil tibi præstare non maluerim"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Smith says the fragment of Cyril's life reached him from Pierre Allix in November 1687; Hottinger had earlier printed a shortened version of Leger's account.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1039,
+     "words": "menfe Nouembre A. 1687"
+    },
+    {
+     "line": 1043,
+     "words": "D. Petrus Allixius"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "A letter printed in Poland under Cyril's name, dated 1601, is disputed. The fragment reports his protest that it was forged by the archbishop of Lviv or the Jesuits.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5251,
+     "words": "est mihi fictam & commentitiam esse"
+    },
+    {
+     "line": 5253,
+     "words": "fœtum suppositum Leopoliensis Archiepiscopi"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Cyril's note on the Bible he gave King Charles reports a tradition that an Egyptian lady named Thecla wrote it. Smith finds that tradition uncertain.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4579,
+     "words": "serigtus manu_Thecle"
+    },
+    {
+     "line": 4591,
+     "words": "incerta esse, & omnino Vacillare mihi"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "readers for the appendix as a whole: Smith's preface, lines 640-1100, and the opening of the appendix, lines 4405-4420"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "the preface, lines 640-1100, for why the appendix papers were gathered, beyond the new edition"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Smith on Cyril's learning, friends and gifts",
+   "ref": "Appendix, Smith's supplement",
+   "lines": [
+    4405,
+    4700
+   ],
+   "anchor": {
+    "line": 4467,
+    "words": "ab ipsa juventute tyrannidem Papalem"
+   },
+   "speaker": "Thomas Smith",
+   "questions": [
+    "C5.S6"
+   ],
+   "establishes": "Smith describes Cyril's learning, his ties with archbishops Abbot and Laud, and the manuscript Bible he gave King Charles I. He says Cyril had the New Testament put into everyday Greek to instruct the people.",
+   "limit": "An English admirer writing decades after Cyril's death. His verdicts are partisan and the scan is damaged."
+  },
+  {
+   "id": "p2",
+   "label": "The patriarch answers the French ambassador",
+   "ref": "Letter of Haga",
+   "lines": [
+    4845,
+    5128
+   ],
+   "anchor": {
+    "line": 4882,
+    "words": "plus de cing cens ans"
+   },
+   "speaker": "Cornelius Haga, Dutch ambassador, reporting Cyril's words",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Haga reports that Cyril acknowledged the confession as his, asked to be shown his error from God's word, and said he owed the Pope no account.",
+   "limit": "An ally's report of one interview. The French letter is badly scanned."
+  },
+  {
+   "id": "p3",
+   "label": "Cyril's early life",
+   "ref": "Leger's fragment of Cyril's life",
+   "lines": [
+    5131,
+    5405
+   ],
+   "anchor": {
+    "line": 5395,
+    "words": "tur ex Cyrillt narrantis ore"
+   },
+   "speaker": "Antoine Leger, from Cyril's own telling",
+   "questions": [],
+   "establishes": "Born in Crete, Cyril studied in Venice and Padua, served in Poland and Lithuania against Jesuit pressure, led the see of Alexandria and then Constantinople, and was exiled and restored.",
+   "limit": "Cyril's account of himself, written down by a friendly minister."
+  },
+  {
+   "id": "p4",
+   "label": "The first removal of Cyril",
+   "ref": "Narrative of the quarrel",
+   "lines": [
+    5420,
+    5760
+   ],
+   "anchor": {
+    "line": 5477,
+    "words": "Decem ab hinc menses"
+   },
+   "speaker": "An unnamed writer at Galata",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "The writer says the Jesuits, backed by the French ambassador, had Cyril sent to Rhodes; the archbishop of Adrianople paid for the seat; Cyril's return left the Greeks deep in debt.",
+   "limit": "A hostile account of the Jesuits by one party's friend. It is not a neutral record."
+  },
+  {
+   "id": "p5",
+   "label": "Rome's instructions to Canachio Rossi",
+   "ref": "Narrative, inserted instruction",
+   "lines": [
+    5796,
+    6085
+   ],
+   "anchor": {
+    "line": 5963,
+    "words": "Eum accepimus negare Invocationem"
+   },
+   "speaker": "An instruction from Rome, quoted by the narrator",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "It lists what Rome had heard Cyril deny, including saint invocation and free will, and asks for a confession of faith accepting the Council of Florence.",
+   "limit": "The charges are reports as Rome received them, printed by an opponent of the mission."
+  },
+  {
+   "id": "p6",
+   "label": "The raid on the Greek press and the Mufti's ruling",
+   "ref": "Narrative, 1627-28",
+   "lines": [
+    6183,
+    6460
+   ],
+   "anchor": {
+    "line": 6446,
+    "words": "Judicio ad Mufti delato"
+   },
+   "speaker": "The narrator",
+   "questions": [],
+   "establishes": "Janissaries raided Metaxa's Greek press after charges of sedition reached the Vizier; the Mufti ruled that printing Christian doctrine against Islam was not in itself blasphemy.",
+   "limit": "The narrator's report of the ruling, not the ruling's own text."
+  },
+  {
+   "id": "p7",
+   "label": "The Ottoman command on the church in Galata",
+   "ref": "Comandamento",
+   "lines": [
+    6797,
+    6996
+   ],
+   "anchor": {
+    "line": 6839,
+    "words": "notum, quod Legatus Franciæ"
+   },
+   "speaker": "The Sultan's command, with the narrator's comment",
+   "questions": [],
+   "establishes": "The command allows other French clergy to serve Saint Benedict's after the Jesuits' expulsion; the narrator argues this did not restore the Jesuits as an order.",
+   "limit": "The order as printed by the narrator; the comment after it is his, not the Sultan's."
+  }
+ ]
+}

@@ -1,0 +1,453 @@
+{
+ "schema_version": 1,
+ "work_key": "hus-sebrane-spisy-ceske-v02-ces-erben1866/mistra-jana-husi-sebran-spisy-esk-vol-2-hus-s-czech-postilla",
+ "file": "hus_sebrane-spisy-ceske-v02-ces_erben1866.txt",
+ "title": "Jan Hus, Collected Czech Works, volume 2: the Czech Postilla, sermons on the Sunday gospels (Erben, 1866)",
+ "row_ids": [
+  "hus_sebrane-spisy-ceske-v02-ces_erben1866--mistra-jana-husi-sebrane-spisy-ceske-vol-2-hus-s-czech"
+ ],
+ "work_lines": [
+  21,
+  19556
+ ],
+ "in_brief": "Hus's Czech sermons on the Sunday gospels, finished in 1413 and edited by Erben from a manuscript of 1414. Hus writes for faithful Czechs who generally lack written gospel readings, and speaks from within his struggle with the pope and other opponents. The held text is an uncorrected scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "edition",
+   "statement": "This is volume two of Karel Jaromir Erben's edition of Hus's Czech writings, printed at Prague in 1866, containing the Postilla from a manuscript of 1414.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48,
+     "words": "V  PRAZE,  1866."
+    },
+    {
+     "line": 64,
+     "words": "Z  rukopisu  ua  papíře  ve  fol.  z  roku  1414"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "transmission",
+   "statement": "Erben says the Museum manuscript was finished before Saint Catherine's day 1414 by Zikmund of Domazlice, and that a missing leaf was supplied from another manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14044,
+     "words": "v  Postille  po  listé  11  schází  list  jeden",
+     "file": "hus_sebrane-spisy-ceske-v03-ces_erben1868.txt"
+    },
+    {
+     "line": 14049,
+     "words": "čtyrstého  čtrnadctého  skrze  ruku  Zigmundovu  z  Domažlic",
+     "file": "hus_sebrane-spisy-ceske-v03-ces_erben1868.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Erben gives the work as Hus's, saying Hus himself reports at its end when he finished it. The preacher defends his own preaching at Bethlehem chapel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14276,
+     "words": "Hus  sám  na  konci  Postilly  oznamuje",
+     "file": "hus_sebrane-spisy-ceske-v03-ces_erben1868.txt"
+    },
+    {
+     "line": 5114,
+     "words": "Totoť  sem  psal  potomním  na  výstrahu"
+    },
+    {
+     "line": 5072,
+     "words": "a  že  každý  den  u  Betlémě  bludy  a  kacieřstvie  káži"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The closing note dates the completion to 1413, on the fast day of Saints Simon and Jude, at Kozi castle; Erben lists it as 28 October.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18809,
+     "words": "stého  a  třinadctého,  v  den  postný  svatých  apoštolóv  Simona"
+    },
+    {
+     "line": 14924,
+     "words": "28  Října  na  hradě  Kozím",
+     "file": "hus_sebrane-spisy-ceske-v03-ces_erben1868.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The author says he took up the work so as not to neglect his priestly office, for faithful Czechs who wish to know and do God's will.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "kněžského  úřadu  neopustil"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It explains the Sunday gospels briefly: each reading is set first, then expounded, though the author says not in the same manner as he preaches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 121,
+     "words": "protož  chci  vždy  prvé  čtenie"
+    },
+    {
+     "line": 131,
+     "words": "ač  ne  ovšem  týmž  obyčejem,  jako  káži"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "He writes for readers and hearers, since people generally lack written Czech gospel readings, and asks them to pray for him as a sinner.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "A  že  nemají  obecně  čtení  česky  psaných"
+    },
+    {
+     "line": 118,
+     "words": "za  mě  hřiešného  pána  boha  poprosili"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "It is in Czech. A closing note says the author wrote as he usually speaks, that regions differ, and asks copyists not to change his forms.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19542,
+     "words": "Aby,  ktož  budeš  čísti,  rozuměl  mé  české  řeči"
+    },
+    {
+     "line": 19550,
+     "words": "Protož  prosím  každého,  ktož  bude  psáti"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "This is Hus's side of a live conflict: he sets out why he did not go to Rome and says enemies, both Czechs and Germans, seek his death.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4986,
+     "words": "papežem :  prvé  proto,  že  sem  své  poručníky"
+    },
+    {
+     "line": 5054,
+     "words": "neb  všudy  nepřátel  jest  plno"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "He says Stepan Palec, once his faithful friend, and Stanislav led against his side because it would not accept the pope's crusade bull.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2658,
+     "words": "byl  jest  póvod  Štěpán"
+    },
+    {
+     "line": 2660,
+     "words": "milý  přietel,  a  druhý  Stanislav"
+    },
+    {
+     "line": 2661,
+     "words": "nechtěli  přivoliti  k  bule  papežové"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The author refers readers to his own writings on the commandments and on the holy church for fuller treatment of marriage's sacred sign.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1757,
+     "words": "O  tom  psal  sem  v  knihách"
+    },
+    {
+     "line": 1758,
+     "words": "v  knížkách  o  cierkvi  svaté"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "After the closing note Erben prints a further sermon on reading 46, taken from the Postil printed at Nuremberg in 1563, not from the 1414 manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18815,
+     "words": "Jiné  kázaní  na  čteni  46"
+    },
+    {
+     "line": 18818,
+     "words": "Dle  Postilly  vytištěné  v  Norimberce  léta  1563"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "One sermon on Matthew 8 glosses those cast into outer darkness for ingratitude as Jews, contrasting unbelieving Jews with grateful gentiles.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2110,
+     "words": "potupil  jest  nevěřície  židy  nevděčné"
+    },
+    {
+     "line": 2115,
+     "words": "ale  synové  pokolenie"
+    },
+    {
+     "line": 2116,
+     "words": "Kristova,  to  věz  židé,  pro  nevděčnost"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Hus treats as fact the story that a woman was pope for two years and three months, using it to deny that popes cannot err.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1386,
+     "words": "že  jedna  žena  byla  jest  papežem"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The held text is a scan with garbled letters and damaged headings; check any Czech wording against the page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 21,
+     "words": "fflSTEA  JMA  husí"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Erben warns that the 1563 Nuremberg collection put many foreign pieces under Hus's name and altered some places in the Postilla itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13771,
+     "words": "dostalo  se  pod  jménem  Husovým",
+     "file": "hus_sebrane-spisy-ceske-v03-ces_erben1868.txt"
+    },
+    {
+     "line": 13772,
+     "words": "ano  že  i  Postilla",
+     "file": "hus_sebrane-spisy-ceske-v03-ces_erben1868.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why each gospel reading comes before its explanation",
+   "ref": "Preface to the Postilla",
+   "lines": [
+    68,
+    132
+   ],
+   "anchor": {
+    "line": 120,
+    "words": "A  že  nemají  obecně  čtení  česky  psaných"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C5.S6b"
+   ],
+   "establishes": "Hus puts each gospel text first so that the Saviour's word sounds loudest, because people generally have no written Czech gospel readings.",
+   "limit": "Hus's own reason for his method; it does not measure how many could read or owned books."
+  },
+  {
+   "id": "p2",
+   "label": "Why Hus did not go to Rome, and the Bethlehem chapel",
+   "ref": "Reading 18, fourth Sunday in Lent",
+   "lines": [
+    4981,
+    5130
+   ],
+   "anchor": {
+    "line": 4999,
+    "words": "od  boha  pojčené,  ale  od  dábla  vymyšlené"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Hus gives seven reasons for not appearing before the pope, attacks the bull banning chapel preaching, and recounts an armed German raid on Bethlehem.",
+   "limit": "One side of a legal and political struggle, told by the accused; the accusations and opponents' motives reach us only through him."
+  },
+  {
+   "id": "p3",
+   "label": "Preaching in fields and woods, and appealing to Christ",
+   "ref": "Reading 38, fifth Sunday after Trinity",
+   "lines": [
+    12301,
+    12346
+   ],
+   "anchor": {
+    "line": 12334,
+    "words": "odvolal  sem  sé  ku  pánu  bohu"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C7.S4",
+    "C6.S2"
+   ],
+   "establishes": "Hus says he appealed against the bull on chapel preaching to Alexander V, then John XXIII, then Christ, and preaches in towns, at castles, in fields and woods.",
+   "limit": "His own account of his appeals and of why preaching must be free; it is not a court record."
+  },
+  {
+   "id": "p4",
+   "label": "Three men beheaded after opposing the indulgence",
+   "ref": "Reading on the wheat and the tares",
+   "lines": [
+    2632,
+    2690
+   ],
+   "anchor": {
+    "line": 2677,
+    "words": "Martin,  Jan  a  Stašek  sú  stěti"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C4.S7",
+    "C9.S5"
+   ],
+   "establishes": "Hus records that Martin, Jan and Stasek were beheaded and laid in Bethlehem for calling out against indulgence preachers, and others imprisoned and tortured.",
+   "limit": "Written, he says, as a faithful chronicle for posterity, by a partisan of the protesters."
+  },
+  {
+   "id": "p5",
+   "label": "The pope's splendour against Christ on a donkey",
+   "ref": "Reading 20, Palm Sunday",
+   "lines": [
+    5622,
+    5700
+   ],
+   "anchor": {
+    "line": 5654,
+    "words": "jakož  sem  já  mněl,  dokud  sem"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C6.S2",
+    "C6.S8"
+   ],
+   "establishes": "Hus contrasts a pope on a richly dressed horse with Christ weeping on a donkey, calls it antichristian, and says he once thought it proper.",
+   "limit": "Polemical picture of papal processions; not an eyewitness report of one particular pope."
+  },
+  {
+   "id": "p6",
+   "label": "Should a preacher flee? Hus doubts his own leaving",
+   "ref": "Reading on the good shepherd and hireling",
+   "lines": [
+    7576,
+    7700
+   ],
+   "anchor": {
+    "line": 7663,
+    "words": "opět  sem  ustúpil"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "After Augustine on flight, Hus says he withdrew when his life was sought and when interdicts burdened people, and does not know if he did right.",
+   "limit": "A personal self-examination about his own case, not a rule for every persecution."
+  },
+  {
+   "id": "p7",
+   "label": "What marriage is, and how spouses come together",
+   "ref": "Reading 7, third Sunday after Christmas",
+   "lines": [
+    1680,
+    1868
+   ],
+   "anchor": {
+    "line": 1760,
+    "words": "Ješté  věz,  že  manželstvie  jest  řádné"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C8.S4",
+    "C8.S5"
+   ],
+   "establishes": "Marriage is a free, lawful, lasting consent of man and woman; consent makes it; union for children or against fornication is without mortal sin, union from great lust is not.",
+   "limit": "A preacher's teaching, with some coarse remarks on lust; it shows ideals, not how couples lived."
+  },
+  {
+   "id": "p8",
+   "label": "Where the rich man went, and three deaths",
+   "ref": "Reading 34, the rich man and Lazarus",
+   "lines": [
+    10786,
+    10835
+   ],
+   "anchor": {
+    "line": 10800,
+    "words": "Umřel  jest  bohatec.  Která  smrtí"
+   },
+   "speaker": "Jan Hus",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "The rich man died bodily, in soul through bodily pleasure, and finally in separation from eternal joy; Hus says some rich people think there is no hell.",
+   "limit": "A sermon on one parable; the three deaths are a preaching pattern, not a full doctrine of the afterlife."
+  }
+ ]
+}

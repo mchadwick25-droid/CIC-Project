@@ -10,7 +10,7 @@
   641,
   7951
  ],
- "in_brief": "Gregory, later patriarch of Constantinople, answers Mark of Ephesus's confession of faith section by section, defending the union made at Florence. It is in Greek with the editor's Latin. Mark's words are quoted inside it, so check who is speaking.",
+ "in_brief": "Gregory, patriarch of Constantinople, answers Mark of Ephesus's confession of faith section by section, defending the union made at Florence. It is in Greek with the editor's Latin. Mark's words are quoted inside it, so check who is speaking.",
  "claims": [
   {
    "id": "c1",
@@ -134,7 +134,7 @@
   {
    "id": "c8",
    "field": "edition",
-   "statement": "This printing calls itself the first edition of the Apology, prepared by J. Hergenroether, professor of theology at Wurzburg, and reprinted in Migne's volume 160.",
+   "statement": "This printing calls itself the first edition of the Apology, prepared by J. Hergenroether, professor of theology at Wurzburg, and printed in Migne's volume 160.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -245,6 +245,23 @@
      "words": "cessarium est jis, quibus ea ad manus venit, scrutari"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "The editor says Gregory was patriarch only five years, amid growing hostility to the union. He then went to Rome, either driven out or resigning by choice, and died there.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 424,
+     "words": "Hinc quinquennio tantum Gregorius"
+    },
+    {
+     "line": 426,
+     "words": "Romam confugit"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -346,8 +363,7 @@
    },
    "speaker": "Mark (quoted), then Gregory",
    "questions": [
-    "C2.S5",
-    "C6.S2"
+    "C2.S5"
    ],
    "establishes": "Mark refuses a union he calls a pretended peace. Gregory denies it is feigned, defends unleavened bread and Rome's primacy briefly, and pleads for peace while the faith is being squeezed by the godless.",
    "limit": "The closing words of a controversy. Gregory only names his authorities on primacy and unleavened bread here and refers to separate treatments."

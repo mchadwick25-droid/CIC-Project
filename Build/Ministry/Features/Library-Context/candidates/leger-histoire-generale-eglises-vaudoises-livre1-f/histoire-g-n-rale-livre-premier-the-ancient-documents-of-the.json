@@ -45,7 +45,7 @@
    "id": "c2",
    "field": "occasion",
    "statement": "Léger gathers these pieces to show what the Waldensians taught in their own words, as evidence for the antiquity of their doctrine.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -61,23 +61,14 @@
   {
    "id": "c3",
    "field": "transmission",
-   "statement": "Léger says he draws the pieces faithfully from originals deposited at Cambridge and Geneva.",
-   "basis": "text",
+   "statement": "Léger says he draws the pieces faithfully from originals deposited at Cambridge and Geneva, recovered with great difficulty from neighbouring valleys after his own collection was carried off in 1655.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 4464,
      "words": "tirée des Originaux nus en dépolt"
-    }
-   ]
-  },
-  {
-   "id": "c4",
-   "field": "transmission",
-   "statement": "He says his own collection was carried off in 1655, and that he recovered these remains with great difficulty from neighbouring valleys.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
+    },
     {
      "line": 4471,
      "words": "les Antiquités Vaudoifes"
@@ -92,7 +83,7 @@
    "id": "c5",
    "field": "language",
    "statement": "Léger says he prints the most important pieces in the Waldensian language without changing a syllable, beside his French version. Some others appear only in French translation.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -142,7 +133,7 @@
   {
    "id": "c8",
    "field": "date",
-   "statement": "Léger dates the Noble Lesson and the catechism to 1100, and the confession of faith he prints first to 1120.",
+   "statement": "Léger dates the Noble Lesson and the catechism to 1100, and the confession he prints first to 1120. Montet reports that he dates the treatises on Antichrist, purgatory and saints to 1120 too.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -157,13 +148,18 @@
     {
      "line": 14662,
      "words": "celle de l.an 1 1 20"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9412,
+     "words": "aux traités de « l'Antéchrist, » du «Purgatoire »"
     }
    ]
   },
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "Montet reports that the two oldest Cambridge copies of the Noble Lesson say 1400, one with the figure 4 scratched, and dates the poem to the fifteenth century.",
+   "statement": "Montet reports that the two oldest copies of the Noble Lesson, both at Cambridge, say 1400, one with the figure 4 scratched, and dates the poem to the fifteenth century.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -239,7 +235,7 @@
    "id": "c12",
    "field": "dependency",
    "statement": "Part of Léger's catalogue quotes the historian Perrin's list of books that the valleys' synod had sent him for his history.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -256,7 +252,7 @@
    "id": "c15",
    "field": "perspective",
    "statement": "Léger, repeating words of Perrin's, says the old books agree with Reformed teaching, and that the doctrine upheld in his own day is no novelty.",
-   "basis": "text",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
@@ -293,6 +289,30 @@
     {
      "line": 8,
      "words": "the OCR text follows unchanged"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "field": "dependency",
+   "statement": "Montet finds that the purgatory treatise is mostly a translation from the Taborite confession of 1431 and cites Jan Hus, and that the Antichrist treatise is also of Hussite origin.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 8625,
+     "words": "manifeste de l'origine hussite de notre traité"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 8636,
+     "words": "de 1 1 20 à un ouvrage où l'on cite"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 8790,
+     "words": "d'origine hussite"
     }
    ]
   }
@@ -381,11 +401,10 @@
    },
    "speaker": "The treatise writer",
    "questions": [
-    "C3.S8",
-    "C6.S4"
+    "C3.S8"
    ],
    "establishes": "Antichrist is defined not as one particular person but as falsehood opposing truth under cover of church names, offices, scriptures and sacraments. It began in the apostles' time, has already come, and is now weakening.",
-   "limit": "A polemic with a disputed date. Montet says its author cites Lorenzo Valla, so Léger's early date should not be assumed."
+   "limit": "A polemic with a disputed date. Montet says its author cites Lorenzo Valla and that the work is of Hussite origin, so an early date should not be assumed."
   },
   {
    "id": "p5",
@@ -404,7 +423,7 @@
     "C3.S5"
    ],
    "establishes": "The writer rejects purgatory as taught with masses and alms for the dead. Scripture, he says, shows only two places after death; the saved are purged in this life, as by faith and repentance.",
-   "limit": "Polemic of disputed date. It reports its opponents' teaching in its own terms."
+   "limit": "Polemic of disputed date: Montet traces most of it to a Taborite confession of 1431. It reports its opponents' teaching in its own terms."
   },
   {
    "id": "p6",
@@ -420,9 +439,10 @@
    },
    "speaker": "The treatise writer",
    "questions": [
-    "C13.S5"
+    "C13.S5",
+    "C7.S7"
    ],
-   "establishes": "The writer says calling on saints leads people to trust them above God, and that the saints themselves confess they are saved only through Christ.",
+   "establishes": "The writer says calling on saints leads people to trust a saint above God, that saints were left us to imitate, not worship, and that they themselves confess being saved only through Christ.",
    "limit": "Polemic of disputed date; one side of the quarrel."
   },
   {

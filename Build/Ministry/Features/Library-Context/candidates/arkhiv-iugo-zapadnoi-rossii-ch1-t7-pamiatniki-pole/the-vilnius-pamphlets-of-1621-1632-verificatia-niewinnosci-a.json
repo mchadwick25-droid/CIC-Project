@@ -1,0 +1,461 @@
+{
+ "schema_version": 1,
+ "work_key": "arkhiv-iugo-zapadnoi-rossii-ch1-t7-pamiatniki-pole/the-vilnius-pamphlets-of-1621-1632-verificatia-niewinnosci-a",
+ "file": "arkhiv-iugo-zapadnoi-rossii_ch1-t7-pamiatniki-polemiki-vyshensky-mogila-rus_1887.txt",
+ "title": "Orthodox and Uniate polemic from Lithuania and Ruthenia: the Vilnius pamphlets of 1621-1632 and earlier pieces",
+ "row_ids": [
+  "arkhiv-iugo-zapadnoi-rossii_ch1-t7-pamiatniki-polemiki-vyshensky-mogila-rus_1887--the-vilnius-pamphlets-of-1621-1632-verificatia-niewinnosci",
+  "arkhiv-iugo-zapadnoi-rossii_ch1-t7-pamiatniki-polemiki-vyshensky-mogila-rus_1887--the-vilnius-pamphlets-of-1621-1632-verificatia-niewinnosci-2"
+ ],
+ "work_lines": [
+  8543,
+  27708
+ ],
+ "in_brief": "Pieces from the quarrel over the church union with Rome, printed at Kyiv in 1887: Orthodox works, mostly, with Uniate ones beside them. They defend or attack papal headship and the restored Orthodox bishops. The Polish pamphlets are badly garbled in the scan.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Items V to XIII of the 1887 volume: church polemic and pleas, namely a 1476 letter to the pope, pamphlets, a reply letter, and submissions for king and diets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34940,
+     "words": "Грамота шовскаіо митрополита Мисагма къ папѣ"
+    },
+    {
+     "line": 34973,
+     "words": "8ирр1ешепіит 8упорзІ8, — сочиненіе, изданное"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editor's headings give Verificatia, its Obrona, the Synopsis and the Supplementum to the Orthodox brotherhood of Vilnius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34951,
+     "words": "сочиненіе,, изданное Ви"
+    },
+    {
+     "line": 34955,
+     "words": "сочиненіе, изданное Вилен"
+    },
+    {
+     "line": 34968,
+     "words": "изданное Виленскимъ братствомъ ко"
+    },
+    {
+     "line": 34973,
+     "words": "изданное Виленскимъ православнымъ братствомъ ко времени"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Not all are the brotherhood's. Sowita wina is a Uniate work, Justificatio is a petition by Orthodox bishops, and Potii, a Uniate, published the 1476 letter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34957,
+     "words": "сочиненіе, изданное латино-уніатами"
+    },
+    {
+     "line": 34961,
+     "words": "западно-русскими православ"
+    },
+    {
+     "line": 34942,
+     "words": "обнародованная йпатіемъ Но"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The editor assigns the Key of the Kingdom of Heaven (1587) to Herasym Smotrytsky, citing a 1631 book's hint. He notes Malyshevsky apparently treats it as anonymous.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 548,
+     "words": "6) Ключъ царства небеснаго, 1587 г Герасима Данило"
+    },
+    {
+     "line": 557,
+     "words": "признается произведеніемъ неизвѣстнаго автора"
+    },
+    {
+     "line": 567,
+     "words": "легко узнаетъ тотъ, кто умѣетъ читать по арабски"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "The 1616 reply's heading names a presbyter Andrei of Slutsk. The letter speaks as a mother to her son Jan, and one archive copy ends with a woman's name, Pelagia.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11516,
+     "words": "Отписъ на листъ унитовъ Виленскихъ"
+    },
+    {
+     "line": 11529,
+     "words": "Сынови моему Яну отъ Господа Бога"
+    },
+    {
+     "line": 12035,
+     "words": "тобѣ матка Пелагія Киприяповна"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The volume dates the pieces 1476 (published 1605), 1587, 1616, 1621, 1622 and 1632.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34942,
+     "words": "1476 г., обнародованная"
+    },
+    {
+     "line": 34947,
+     "words": "полемическое сочиненіе^ 1587 г."
+    },
+    {
+     "line": 34949,
+     "words": "Отжисъ на листъ виленокихъ унитовъ, 1616 г"
+    },
+    {
+     "line": 34965,
+     "words": "Ѳеофана, 1622 г."
+    },
+    {
+     "line": 34971,
+     "words": "короля Сигизмунда- III, 1632 г."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "uncertainty",
+   "statement": "The editor strongly doubts that the 1476 letter to Pope Sixtus IV is genuine, though Makarii and Malyshevsky accept it. He treats it as polemical writing.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 544,
+     "words": "Мы въ этомъ сильно сомнѣваемся"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Potii's 1605 front matter says the letter was found in a very old book in the Kreva church and shown to the Vilnius town officials, who signed the book.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8617,
+     "words": "знашлися книжки баръзо старые въ церъкви кревъ"
+    },
+    {
+     "line": 8669,
+     "words": "оказалъ естъ книгу знайденую въ церък"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The editor links many pieces to Patriarch Theophanes' restoring of the Orthodox hierarchy, and others to Orthodox claims in the interregnum after Sigismund III's death.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 372,
+     "words": "Ѳефаномъ южно - русской іерархіи"
+    },
+    {
+     "line": 395,
+     "words": "когда наступившее междуцарствіе"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "audience",
+   "statement": "Justificatio is addressed to King Sigismund III; the Synopsis and Supplementum were issued for the diets after his death. The Key opens by addressing the Ruthenian peoples.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34960,
+     "words": "прошеніе, поданное ко"
+    },
+    {
+     "line": 34969,
+     "words": "времени конвокаціонннаго сейма"
+    },
+    {
+     "line": 34975,
+     "words": "избирательнаго сейма по смерти"
+    },
+    {
+     "line": 10212,
+     "words": "До народовъ рускихъ, короткая а пилная пред"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Sowita wina answers the brotherhood's Verificatia. The editor notes that the Orthodox Obrona, printed just before it, was written to refute Sowita wina.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19004,
+     "words": "пагшапу ^ѴегійсаііаШетпповсі"
+    },
+    {
+     "line": 19028,
+     "words": "Предшествующее сочинеиіе ОЬгопа Уегійсаііеу написало было право"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Both sides speak here, mostly the Orthodox. The editors are not neutral: their preface counts resistance to Catholicism and the Union as the western Russian people's chief merit.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "въ особенности же католицизмомъ и его излюблен"
+    },
+    {
+     "line": 56,
+     "words": "заключается главная заслуга западно-русскаго народа"
+    },
+    {
+     "line": 34957,
+     "words": "сочиненіе, изданное латино-уніатами"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "language",
+   "statement": "The 1476 letter was printed in western Russian and in Polish; the Key, the 1616 reply and that letter read here in Cyrillic. The Vilnius pamphlets are Polish.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 534,
+     "words": "въ текстѣ западно"
+    },
+    {
+     "line": 9,
+     "words": "for the Vilnius pamphlets"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "Kyiv Commission printing of 1887, from named library copies and manuscripts. Justificatio comes from the only known copy, and Verificatia from the first edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 620,
+     "words": "8) Уегі/ісаііа піегоіппоёсі, изд. 1-е"
+    },
+    {
+     "line": 632,
+     "words": "Печатается по един"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In the Polish pamphlets the scan reads Latin type as Cyrillic look-alikes, so the words are badly garbled. Check any wording against a page image.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 12045,
+     "words": "ѴегШсаШ іщішіош:"
+    },
+    {
+     "line": 19002,
+     "words": "Зотоііа шпа, іо іезі осіріз па зсгірі"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's preface and contents, lines 35-720 and 34856-34986; places of printing were not collected for every piece"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Potii presents the old letter",
+   "ref": "The 1476 letter: address to the reader and town record",
+   "lines": [
+    8543,
+    8704
+   ],
+   "anchor": {
+    "line": 8549,
+    "words": "Нетъ ничого чителнику милый"
+   },
+   "speaker": "The 1605 publisher, and then the Vilnius town officials",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "The publisher argues that Ruthenian forebears already honoured the pope and held to the union of Florence, and describes finding the old book; the town record certifies it was shown.",
+   "limit": "A Uniate argument for the union. The certificate attests a book shown in 1605, not that the 1476 letter is genuine; the 1887 editor doubts it.",
+   "read_with": "c7"
+  },
+  {
+   "id": "p2",
+   "label": "A call to answer Rome",
+   "ref": "Key of the Kingdom, preface to the Ruthenian peoples",
+   "lines": [
+    10212,
+    10508
+   ],
+   "anchor": {
+    "line": 10218,
+    "words": "Учителеве костела римъского"
+   },
+   "speaker": "The Orthodox author",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "The author urges Ruthenians to answer a Roman teacher's book, defends the Greek church against charges of heresy, and argues that popes too can err and fall.",
+   "limit": "One Orthodox polemicist in a fierce dispute. His charges against the popes and the Roman church are accusations, not established history.",
+   "read_with": "c4"
+  },
+  {
+   "id": "p3",
+   "label": "Binding and loosing given to all",
+   "ref": "Key of the Kingdom, opening argument",
+   "lines": [
+    10509,
+    10790
+   ],
+   "anchor": {
+    "line": 10513,
+    "words": "За правды поведаю вам$"
+   },
+   "speaker": "The Orthodox author",
+   "questions": [
+    "C6.S2",
+    "C6.S1"
+   ],
+   "establishes": "From Christ's words on binding and loosing and on two or three gathered, the author argues that the apostles were equal brothers with no single head, against the pope's claims.",
+   "limit": "One side's reading of Matthew 18 in a polemic. The passage goes on to attack papal ceremony in sharp terms.",
+   "read_with": "c4"
+  },
+  {
+   "id": "p4",
+   "label": "Against the new calendar",
+   "ref": "Key of the Kingdom, on Gregory XIII",
+   "lines": [
+    10895,
+    11095
+   ],
+   "anchor": {
+    "line": 10905,
+    "words": "Такъ тежъ подобно насвятший онъ третийнадесятъ"
+   },
+   "speaker": "The Orthodox author",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "He attacks Pope Gregory XIII's calendar: it disturbs Easter, fasts and feasts, burdens working people, and divides households where husband and wife keep different rites.",
+   "limit": "A contemporary Orthodox complaint. His astronomical and church-law arguments are polemic; the harm he describes is as he reports it."
+  },
+  {
+   "id": "p5",
+   "label": "A mother calls her son back",
+   "ref": "Reply to the Vilnius Uniates, 1616: opening",
+   "lines": [
+    11513,
+    11613
+   ],
+   "anchor": {
+    "line": 11529,
+    "words": "Сынови моему Яну отъ Господа Бога"
+   },
+   "speaker": "A mother addressing her son Jan",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "The writer says Jan has fallen from the old Greek faith to Rome, rejects his claim that Uniate and Orthodox baptism agree, and says he has left the Church.",
+   "limit": "A polemical letter; whether the mother is a real person or a voice for the Church is not settled by the print.",
+   "read_with": "c5"
+  },
+  {
+   "id": "p6",
+   "label": "The creed, the councils and the filioque",
+   "ref": "Reply to the Vilnius Uniates, 1616",
+   "lines": [
+    11614,
+    11741
+   ],
+   "anchor": {
+    "line": 11617,
+    "words": "Православная Каѳолическая вѣра Духомъ Святымъ"
+   },
+   "speaker": "The same writer",
+   "questions": [
+    "C2.S5",
+    "C6.S3"
+   ],
+   "establishes": "Argues that Nicaea and Constantinople fixed the creed with the Spirit proceeding from the Father, that Florence and later popes broke it, citing Pope Leo's refusal to add the Son.",
+   "limit": "An Orthodox case against the Union, with quotations the writer selects. It is not a neutral account of the councils."
+  },
+  {
+   "id": "p7",
+   "label": "Is Rome head of all?",
+   "ref": "Reply to the Vilnius Uniates, 1616",
+   "lines": [
+    11742,
+    11830
+   ],
+   "anchor": {
+    "line": 11742,
+    "words": "Герстъ манѣи мовитъ: все у васъ добре"
+   },
+   "speaker": "The same writer, answering the Uniate claim",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Answering the claim that Greek fathers fled to Rome as head, the writer says they fled heresy, and that Nicaea's sixth canon gave Alexandria power equal to Rome's.",
+   "limit": "The Uniate view is quoted to be refuted. The reading of the canon is the writer's own."
+  }
+ ]
+}

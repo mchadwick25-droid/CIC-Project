@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Gilles signed the dedication at La Tour on 27 June 1643, aged 72; the reprinted title page is dated 1644. The medieval events he tells are centuries older.",
+   "statement": "Gilles signed the dedication at La Tour on 27 June 1643, in the 72nd year of his age; the reprinted title page is dated 1644. The medieval events he tells are centuries older.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -194,6 +194,40 @@
      "words": "tient que le susdit Pierre Valdo"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Gilles calls the medieval valley churches \"Reformed\" and equates what an opponent called their heresies with \"the true doctrine\". The label is his, from the 1640s.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 662,
+     "words": "formèrent ensemble les Eglises"
+    },
+    {
+     "line": 715,
+     "words": "c'est à dire la vraye doctrine"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Dates in the printed text need checking. One sentence puts first news of the Swiss and German Reformers about the year 1600; the next chapter has a barbe back from Germany in 1526.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1831,
+     "words": "jusqu'à l'année mil six cens ou environ"
+    },
+    {
+     "line": 1860,
+     "words": "Val Luserne en retourna l'an 1526"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -266,7 +300,7 @@
    "ref": "ch. IV",
    "lines": [
     1552,
-    1712
+    1707
    ],
    "anchor": {
     "line": 1552,
@@ -285,8 +319,8 @@
    "label": "The duke's hearing, then outward conformity and going to Mass",
    "ref": "ch. IV",
    "lines": [
-    1706,
-    1773
+    1709,
+    1772
    ],
    "anchor": {
     "line": 1755,

@@ -88,8 +88,8 @@
      "words": "of thy desire, Sister Margaret, coveting"
     },
     {
-     "line": 3067,
-     "words": "lettered men simplest and in living unthriftiest, have taken this"
+     "line": 3066,
+     "words": "and more, that understand not curiosity"
     },
     {
      "line": 10385,
@@ -258,12 +258,33 @@
      "words": "the fact that the Latin MSS. of these works of Rolle have not"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "dependency",
+   "statement": "Underhill reports a common view that The Fire of Love imitates the Stimulus Amoris once credited to Bonaventura. She rejects it, saying the two books have hardly anything in common.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 763,
+     "words": "sonal and unconventional of works"
+    },
+    {
+     "line": 774,
+     "words": "to compare them"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
    "looked_in": "Misyn's and Rolle's prologues, Book I chapter 15, the two explicits and the editor's preface, for the place where Rolle wrote these works"
+  },
+  {
+   "field": "date",
+   "looked_in": "Underhill's introduction, the editor's preface, Rolle's prologue, Book I chapter 15 and the two explicits, for when Rolle wrote these works"
   }
  ],
  "passages": [
@@ -356,7 +377,7 @@
     "C7.S4"
    ],
    "establishes": "Rolle says outward singing and organ music broke his inward song, so he kept apart from singers in church and sought quiet.",
-   "limit": "His defence of a personal gift that others reproved; he does not here tell all Christians to give up sung worship.",
+   "limit": "His defence of a personal gift that others reproved, argued from his own case rather than as a rule for all worship.",
    "read_with": "Book II, ch. 1"
   },
   {

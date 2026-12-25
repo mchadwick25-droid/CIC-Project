@@ -241,7 +241,7 @@
    "id": "c14",
    "field": "transmission",
    "statement": "The 1902 preface says Sfondrati had an excellent memory and set out to write down each sermon as soon as she had heard it, so the text rests on her recall.",
-   "basis": "editor",
+   "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {

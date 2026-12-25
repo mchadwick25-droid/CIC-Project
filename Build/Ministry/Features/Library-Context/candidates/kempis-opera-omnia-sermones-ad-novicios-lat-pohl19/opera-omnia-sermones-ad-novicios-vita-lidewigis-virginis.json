@@ -45,7 +45,7 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "An 1846 note that Pohl prints says the manuscript nowhere gives Thomas's name, yet nobody doubts he wrote the sermons and the Life.",
+   "statement": "An 1846 note that Pohl prints says the manuscript nowhere gives Thomas's name, yet nobody doubts he wrote both works. Pohl cites other early copies and a chronicler who do name him.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -56,19 +56,31 @@
     {
      "line": 18522,
      "words": "Or personne ne doute que"
+    },
+    {
+     "line": 19700,
+     "words": "paterfraterthomas kempis"
+    },
+    {
+     "line": 19811,
+     "words": "descripsit Wfraterthomas \\\\ dekempis"
     }
    ]
   },
   {
    "id": "c4",
    "field": "transmission",
-   "statement": "Pohl prints from the author's own manuscript, held by the university library at Louvain, which he labels A1.",
+   "statement": "Pohl says he reproduces the author's own manuscript, which he labels A1, as faithfully as he can. In 1905 it was in the university library at Louvain.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 18419,
      "words": "autographum bibliothecae universitatis"
+    },
+    {
+     "line": 20217,
+     "words": "ut autographum exceptis eis"
     }
    ]
   },
@@ -173,7 +185,7 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "Pohl holds that Thomas worked from the earlier Life in the Acta Sanctorum. The 1912 translator says he merely edited an existing biography, keeping much of its wording.",
+   "statement": "Pohl holds that Thomas worked from the earlier Life in the Acta Sanctorum. The 1912 translator says he kept nearly all its wording, and that it was largely John Gerlac's German put into Latin.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -187,8 +199,13 @@
     },
     {
      "file": "kempis_st-lydwine-of-schiedam_scully1912.txt",
-     "line": 120,
-     "words": "Author contented himself with merely"
+     "line": 129,
+     "words": "throughout a Kempis has retained even"
+    },
+    {
+     "file": "kempis_st-lydwine-of-schiedam_scully1912.txt",
+     "line": 318,
+     "words": "edited by a Kempis, is little more than"
     }
    ]
   },
@@ -225,13 +242,21 @@
   {
    "id": "c14",
    "field": "date",
-   "statement": "The Life closes with three miracles dated 1448, so that closing narrative was written no earlier than that year.",
-   "basis": "inference",
+   "statement": "Pohl says the sermons were not composed in one stretch, and that the collection cannot have been finished before 1425. The Life cannot predate 1448, the year given for its closing miracles.",
+   "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 18382,
      "words": "vante signa in diebus nostris."
+    },
+    {
+     "line": 19662,
+     "words": "tam esse non posse"
+    },
+    {
+     "line": 19668,
+     "words": "esse certe non potest"
     }
    ]
   },
@@ -265,7 +290,7 @@
  "gaps": [
   {
    "field": "date",
-   "looked_in": "a date for the sermons: both title pages, the sermon prologue (lines 243-285) and the opening of Pohl's description of the manuscript (lines 18411-18640)"
+   "looked_in": "an exact year for either work: the sermon prologue (lines 243-285), the close of the Life (lines 18370-18388) and Pohl's section on their age (lines 19593-19668)"
   },
   {
    "field": "place",
@@ -337,7 +362,7 @@
    "ref": "Sermon 20",
    "lines": [
     7353,
-    8243
+    7929
    ],
    "anchor": {
     "line": 7427,
@@ -406,7 +431,7 @@
    "questions": [
     "C3.S5"
    ],
-   "establishes": "Lidwina is said to see souls, her friends among them, punished in purgatorial places, afflicting herself afterwards to relieve them.",
+   "establishes": "Lidwina is said to see souls, her friends among them, punished in purgatorial places, and to afflict herself afterwards to relieve them. She is then shown heaven's joys, and Mary gives her a garland.",
    "limit": "A vision told in a saint's life; it shows what was told and believed in this circle."
   },
   {
@@ -426,7 +451,7 @@
     "C13.S5",
     "C13.S3"
    ],
-   "establishes": "Visitors to her tomb said they were cured, a chapel was built in 1434, and three healings are told on a physician's witness.",
+   "establishes": "Many who visited her tomb said they were cured, a chapel was built in 1434, and three healings are told on a physician's witness.",
    "limit": "Healings are reported claims in a hagiography; the physician's words reach us through this text."
   }
  ]

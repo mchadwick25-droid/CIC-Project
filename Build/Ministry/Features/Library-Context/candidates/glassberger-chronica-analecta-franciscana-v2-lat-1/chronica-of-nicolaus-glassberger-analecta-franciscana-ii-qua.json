@@ -208,13 +208,55 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The scan text often misreads digits, for example printing 4508 where 1508 is meant, so every year and number needs checking against the page image.",
+   "statement": "The scan text misreads digits in dates, for example 4508 where 1508 is meant and a string of signs for 1222, so years and numbers need checking against the page image.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 30866,
      "words": "dum ista scribo, 4508"
+    },
+    {
+     "line": 22343,
+     "words": "hoc est annum Domini 4508"
+    },
+    {
+     "line": 3140,
+     "words": "Anno Domini 1%%%"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The volume prints two appendices that the editors assign to other hands: a continuation of provincial chapter lists, and a description of the houses of upper Germany.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37738,
+     "words": "sunt adiuncta"
+    },
+    {
+     "line": 349,
+     "words": "ab alia manu praemittitur descriptio"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "date",
+   "statement": "The printed chronicle runs on to a provincial chapter of 1517, nine years after the year in which Glassberger says he was writing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 37647,
+     "words": "capitulariter electus anno Domini 1517"
+    },
+    {
+     "line": 30620,
+     "words": "usque nunc, annum videlicet Domini 1508"
     }
    ]
   }
@@ -238,7 +280,7 @@
     "C16.S4"
    ],
    "establishes": "Why the chronicle exists and how it was made: notes gathered from books, places and the author's own time, arranged on request, open to correction on clear proof.",
-   "limit": "The author's own account of method; he does not list each source here."
+   "limit": "The author's own account of method; he speaks here in general terms of various chronicles and other writings."
   },
   {
    "id": "p2",
@@ -246,7 +288,7 @@
    "ref": "opening, years 1206-1209",
    "lines": [
     1826,
-    1990
+    2017
    ],
    "anchor": {
     "line": 1826,
@@ -257,7 +299,7 @@
     "C6.S9",
     "C10.S1"
    ],
-   "establishes": "The Order's memory of its start: Francis's change of life, the Gospel texts opened for Bernard, goods given to the poor, the first twelve and the rule.",
+   "establishes": "The Order's memory of its start: Francis's change of life, the Gospel texts opened for Bernard, goods given to the poor, the first twelve, and the rule approved by Innocent III.",
    "limit": "A retelling some three centuries after the events, shaped by the Order's legends; not an eyewitness account."
   },
   {
@@ -301,8 +343,8 @@
    "label": "Observants defend living under their own vicars",
    "ref": "around Basel, from 1433",
    "lines": [
-    20672,
-    20800
+    20690,
+    20838
    ],
    "anchor": {
     "line": 20705,
@@ -312,8 +354,8 @@
    "questions": [
     "C6.S3"
    ],
-   "establishes": "Capistrano first opposed separate vicars and later accepted them; the Observants argue that those who keep the rule cannot be governed by those who do not.",
-   "limit": "One party's case in a dispute; the accusations against the Conventuals are not answered here."
+   "establishes": "Capistrano first opposed separate vicars and later regretted it; the Observants argue that those who keep the rule should not be governed by those who do not.",
+   "limit": "One party's case in a dispute; the Conventuals' charges are reported by an Observant, through the reply made to them."
   },
   {
    "id": "p6",
@@ -340,7 +382,7 @@
    "ref": "year 1479",
    "lines": [
     31591,
-    31690
+    31692
    ],
    "anchor": {
     "line": 31652,

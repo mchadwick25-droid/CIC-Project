@@ -255,7 +255,7 @@
    "field": "uncertainty",
    "statement": "The printer's verse is signed only J. T. J. S. The 1907 editors could not fully identify the printers; they suggest John Stroud may explain two of the four initials.",
    "basis": "editor",
-   "confidence": "Contested",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 8292,

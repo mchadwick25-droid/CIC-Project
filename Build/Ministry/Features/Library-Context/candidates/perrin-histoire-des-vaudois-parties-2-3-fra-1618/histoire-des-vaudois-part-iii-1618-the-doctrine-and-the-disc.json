@@ -1,0 +1,454 @@
+{
+ "schema_version": 1,
+ "work_key": "perrin-histoire-des-vaudois-parties-2-3-fra-1618/histoire-des-vaudois-part-iii-1618-the-doctrine-and-the-disc",
+ "file": "perrin_histoire-des-vaudois-parties-2-3-fra_1618.txt",
+ "title": "History of the Vaudois, Part III: their doctrine and discipline, with old Vaudois texts (1618)",
+ "row_ids": [
+  "perrin_histoire-des-vaudois-parties-2-3-fra_1618--histoire-des-vaudois-part-iii-1618-the-doctrine-and-the",
+  "perrin_histoire-des-vaudois-parties-2-3-fra_1618--histoire-des-vaudois-part-iii-1618-the-doctrine-and-the-2"
+ ],
+ "work_lines": [
+  7317,
+  19007
+ ],
+ "in_brief": "Vaudois teaching, rules and arguments against Rome, printed in Perrin's history, partly in the Vaudois tongue with French beside it and partly in French alone. Perrin treats the texts as old. Montet, in 1885, calls several of them Hussite in origin and charges Perrin with altering some. The scan is damaged.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Part III is headed as the third part of the History of the Vaudois and Albigensians. Perrin's 1619 title page names him and announces this part.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7329,
+     "words": "DE L'HISTOIRE DES"
+    },
+    {
+     "file": "perrin_histoire-des-vaudois-fra_1619.txt",
+     "line": 30,
+     "words": "La troifiefme eft touchant"
+    },
+    {
+     "file": "perrin_histoire-des-vaudois-fra_1619.txt",
+     "line": 35,
+     "words": "Par IEAN PavL PERRIN"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The scan's earlier title page shows Geneva and Matthieu Berjon, with no legible year. The library catalogue gives 1618.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 35,
+     "words": "4fc< * GENEVE"
+    },
+    {
+     "line": 37,
+     "words": "Pour Matthiev Ber"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "A collection in three books: a catechism and expositions on doctrine and sacraments, a discipline, and treatises refuting Roman Catholic teachings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7334,
+     "words": "Contenant U Doilrine"
+    },
+    {
+     "line": 11177,
+     "words": "LIVRE SECO.ND DE"
+    },
+    {
+     "line": 13127,
+     "words": "LIVRE TROIS1ESME"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "language",
+   "statement": "The catechism, discipline and treatises are printed in the Vaudois tongue with French beside them. Several doctrine chapters, such as those on confession and sacraments, give only opening words in Vaudois, then French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7342,
+     "words": "en leur langue propre"
+    },
+    {
+     "line": 11185,
+     "words": "De la Difciplina."
+    },
+    {
+     "line": 9072,
+     "words": "O Dio de li Rey"
+    },
+    {
+     "line": 9077,
+     "words": "Die v des Roys"
+    },
+    {
+     "line": 10602,
+     "words": "Sacrament fécond lo dire"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "Some headings name a Vaudois book as source. The chapter on visiting the sick says it is extracted from their book called the Spiritual Almanac.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10938,
+     "words": "Chapitre VIII"
+    },
+    {
+     "line": 10941,
+     "words": "Extraïft de leur"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The heading presents this doctrine and discipline as what the Vaudois and Albigensians held in common between them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7334,
+     "words": "Contenant U Doilrine"
+    },
+    {
+     "line": 7335,
+     "words": "ont eu commune entr eux"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Perrin's 1619 preface to the whole history answers those who ask where the church was before the Reformation.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "perrin_histoire-des-vaudois-fra_1619.txt",
+     "line": 224,
+     "words": "quelle a donc efté"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "Perrin's Part I lists old books handed to him, among them tracts titled on Antichrist and on Purgatory.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "perrin_histoire-des-vaudois-fra_1619.txt",
+     "line": 6023,
+     "words": "Item vn liure intitulé l’'Antechrift"
+    },
+    {
+     "file": "perrin_histoire-des-vaudois-fra_1619.txt",
+     "line": 6076,
+     "words": "Vatraitté intitulé Del Purgatori"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "uncertainty",
+   "statement": "Perrin dates the Antichrist book to 1120. Montet, writing in 1885, rejects this: he notes its author cites Laurent Valla, and calls the work Hussite in origin.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "perrin_histoire-des-vaudois-fra_1619.txt",
+     "line": 6029,
+     "words": "dafte de l’animillecent & vingt"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9402,
+     "words": "il n'hésite pas à déclarer que le traité"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 8788,
+     "words": "d'origine hussite"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "The chapter on pastors matches wording Part I prints beside a margin naming George Maurel's book. It may reflect practice of about 1530.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11354,
+     "words": "Nous leur fâifons"
+    },
+    {
+     "file": "perrin_histoire-des-vaudois-fra_1619.txt",
+     "line": 6671,
+     "words": "Maurel & receus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan mixes the two columns and reads long s as f. Quote only after checking page images, above all for the Vaudois text.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7347,
+     "words": "Lo Barba. Ceftà dire le Pafteur"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "edition",
+   "statement": "This scan holds Parts II and III of Perrin's work. Part III opens under its own heading, after Part II's account of the Albigensians.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13,
+     "words": "CHRESTIENS ALBIGEOIS"
+    },
+    {
+     "line": 7327,
+     "words": "TROISIEME PARTIE"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Montet calls the treatises on purgatory and on calling on the saints Hussite in origin. He says the first is mostly translated from the Taborite Confession of 1431.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 8593,
+     "words": "L'origine hussite de ce traité est de toute évidence"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 8624,
+     "words": "dus de la Confession taborite"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 8676,
+     "words": "aux opuscules d'origine hussite"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Montet, writing in 1885, charges Perrin with falsifying the catechism, the treatise on the sacraments and the one on the ten commandments.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9398,
+     "words": "ont été falsifiés par Perrin"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Part III headings, the catechism, discipline and treatise openings (lines 7317-13300)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The catechism: faith, hope, charity and the one foundation",
+   "ref": "Book I, ch. 1 (opening)",
+   "lines": [
+    7317,
+    7760
+   ],
+   "anchor": {
+    "line": 7402,
+    "words": "trois vertus"
+   },
+   "speaker": "A catechism in pastor and child dialogue",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "The child answers that salvation consists in faith, hope and charity, distinguishes living from dead faith, and names Christ as the foundation.",
+   "limit": "A catechism as Perrin prints it. Montet links it with Hussite writings and says Perrin falsified it.",
+   "read_with": "c14"
+  },
+  {
+   "id": "p2",
+   "label": "A general confession of sins",
+   "ref": "Book I, ch. 2",
+   "lines": [
+    9069,
+    9226
+   ],
+   "anchor": {
+    "line": 9077,
+    "words": "Die v des Roys"
+   },
+   "speaker": "The penitent, in a set prayer",
+   "questions": [
+    "C7.S5",
+    "C7.S3"
+   ],
+   "establishes": "A long personal prayer confessing sins to God, asking pardon, humility and repentance.",
+   "limit": "A form of prayer, not a rule about who must confess to whom. Only its opening words are given in Vaudois; the rest is French."
+  },
+  {
+   "id": "p3",
+   "label": "Praying: few words, a good life, the Lord's Prayer",
+   "ref": "Book I, ch. 5",
+   "lines": [
+    10125,
+    10312
+   ],
+   "anchor": {
+    "line": 10139,
+    "words": "parler beaucoup n'eft"
+   },
+   "speaker": "The Vaudois exposition as printed",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Much speaking is not prayer; good work is prayer; every acceptable prayer is contained in the one Christ taught.",
+   "limit": "The extract opens with teaching attributed to Augustine. Only opening words stand in Vaudois; the rest is Perrin's printed French."
+  },
+  {
+   "id": "p4",
+   "label": "Baptism and the Lord's Supper",
+   "ref": "Book I, ch. 6",
+   "lines": [
+    10596,
+    10878
+   ],
+   "anchor": {
+    "line": 10733,
+    "words": "la Sainde Cenc & la Sainde Communion"
+   },
+   "speaker": "The Vaudois teaching as printed",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Two sacraments. Exorcisms, salt and candles are called needless at baptism, and children are presented for it. The Supper's bread is called true bread; Christ's body is eaten spiritually and sacramentally, by faith.",
+   "limit": "The text as Perrin prints it, in French after a few Vaudois words. Montet says he falsified the treatise on the sacraments, so do not take it as early medieval teaching.",
+   "read_with": "c14"
+  },
+  {
+   "id": "p5",
+   "label": "How the barbes were received and supported",
+   "ref": "Book II, ch. 2",
+   "lines": [
+    11325,
+    11493
+   ],
+   "anchor": {
+    "line": 11354,
+    "words": "Nous leur fâifons"
+   },
+   "speaker": "The pastors, speaking in the first person",
+   "questions": [
+    "C6.S1",
+    "C6.S8"
+   ],
+   "establishes": "Candidates memorise Matthew, John and the letters, receive laying on of hands, defer to earlier pastors and live on the people's alms. A pastor who falls into sexual sin is expelled and barred from preaching.",
+   "limit": "The pastors' own account as Perrin prints it; see the dating caution.",
+   "read_with": "c10"
+  },
+  {
+   "id": "p6",
+   "label": "The treatise on Antichrist",
+   "ref": "Book III, ch. 1",
+   "lines": [
+    13224,
+    13565
+   ],
+   "anchor": {
+    "line": 13226,
+    "words": "Traitté des Vaudois"
+   },
+   "speaker": "The Vaudois and Albigensian treatise",
+   "questions": [
+    "C3.S8"
+   ],
+   "establishes": "Antichrist is no single person but falsehood dressed as Christ's truth: a congregation of the wicked with its ministers, also called Babylon, already conceived in the apostles' time.",
+   "limit": "A polemic, printed under a heading about refuting Roman teachings; it shows what its writers held. Its date is disputed.",
+   "read_with": "c9"
+  },
+  {
+   "id": "p7",
+   "label": "Against purgatory",
+   "ref": "Book III, ch. 2",
+   "lines": [
+    16149,
+    17076
+   ],
+   "anchor": {
+    "line": 16370,
+    "words": "Nous dirons en pre"
+   },
+   "speaker": "The treatise writers",
+   "questions": [
+    "C3.S5",
+    "C4.S7"
+   ],
+   "establishes": "The treatise attacks purgatory and gifts for the dead as inventions; souls to be saved are purged by faith, repentance and other means God gives.",
+   "limit": "Partisan argument; its claims about popes and clergy are the writers', not established history. Montet traces most of it to a Taborite confession of 1431.",
+   "read_with": "c13"
+  },
+  {
+   "id": "p8",
+   "label": "Against praying to the saints",
+   "ref": "Book III, ch. 3",
+   "lines": [
+    17083,
+    17420
+   ],
+   "anchor": {
+    "line": 17089,
+    "words": "IL faut parler main"
+   },
+   "speaker": "The treatise writers",
+   "questions": [
+    "C7.S7"
+   ],
+   "establishes": "The writers hold that Christ alone is mediator and that calling on saints leads ordinary people into idolatry.",
+   "limit": "One side's argument against a Catholic practice, as printed by a Reformed editor.",
+   "read_with": "c13"
+  }
+ ]
+}

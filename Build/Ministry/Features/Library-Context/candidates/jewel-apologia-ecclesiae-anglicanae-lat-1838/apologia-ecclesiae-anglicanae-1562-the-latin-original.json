@@ -1,0 +1,386 @@
+{
+ "schema_version": 1,
+ "work_key": "jewel-apologia-ecclesiae-anglicanae-lat-1838/apologia-ecclesiae-anglicanae-1562-the-latin-original",
+ "file": "jewel_apologia-ecclesiae-anglicanae-lat_1838.txt",
+ "title": "John Jewel's Apology of the Church of England (the Latin original, 1562)",
+ "row_ids": [
+  "jewel_apologia-ecclesiae-anglicanae-lat_1838--apologia-ecclesiae-anglicanae-1562-the-latin-original-2",
+  "jewel_apologia-ecclesiae-anglicanae-lat_1838--apologia-ecclesiae-anglicanae-1562-the-latin-original"
+ ],
+ "work_lines": [
+  236,
+  5554
+ ],
+ "in_brief": "Jewel's Latin defence of the English church, first published in 1562 and written for readers across Europe. It answers the charge of heresy, sets out the church's faith, and argues against Roman claims about Scripture, sacraments, ministry and the Pope.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A defence of the English church's faith, written so the world can see what it teaches and answer the charge of heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 640,
+     "words": "est nobis rationem"
+    },
+    {
+     "line": 647,
+     "words": "sint, quidque de Deo et Religione sentiant"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The title page of this edition names the author as John Jewel, formerly bishop of Salisbury.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 130,
+     "words": "JOANNE JUELLO,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Henry Morley, editor of an 1888 English edition, says the Apology was first published in 1562.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "jewel_apology-of-the-church-of-england_bacon-morley1888.txt",
+     "line": 82,
+     "words": "was first published in 1562"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Morley says Jewel wrote it in Latin so that it could be read across Europe, not only in England.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "jewel_apology-of-the-church-of-england_bacon-morley1888.txt",
+     "line": 81,
+     "words": "written in Latin because it"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The text says the Roman bishop had condemned them as heretics without hearing them or calling them to plead, and this moved them to answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 648,
+     "words": "Romanus Episcopus, antequam vocarentur ad"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It speaks as \"we\" for the English church against Rome, and argues that its teaching returns to the apostles and ancient Fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "causa et ab iatis discessisse"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The work is in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: lat"
+    },
+    {
+     "line": 245,
+     "words": "Vetus illa est querela"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "It argues from Scripture and repeatedly cites early Fathers such as Augustine, Cyprian and Jerome in support.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1102,
+     "words": "Recipimus et amplectimur omnes Canonicas"
+    },
+    {
+     "line": 912,
+     "words": "Cyprianus ait"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "The edition prints a letter from Peter Martyr to Jewel praising the Apology and reporting that Bullinger and others thought it wise and eloquent.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 172,
+     "words": "allatum est exemplum tuee Apologiae"
+    },
+    {
+     "line": 183,
+     "words": "BuUingero, ejusque filiis et generis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Morley says Lady Ann Bacon's English translation appeared in 1564, naming neither author nor translator on its title page, and that Archbishop Matthew Parker revised it.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "jewel_apology-of-the-church-of-england_bacon-morley1888.txt",
+     "line": 82,
+     "words": "translated into English by the mother of Francis Bacon"
+    },
+    {
+     "file": "jewel_apology-of-the-church-of-england_bacon-morley1888.txt",
+     "line": 87,
+     "words": "had the advantage of revision by the Queen's"
+    },
+    {
+     "file": "jewel_apology-of-the-church-of-england_bacon-morley1888.txt",
+     "line": 89,
+     "words": "It was published, with no"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is an 1838 Cambridge printing of the Latin, with Jewel's Letter to Scipio on the Council of Trent added after the Apology.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "EPISTOLA CELEBERRIMA"
+    },
+    {
+     "line": 146,
+     "words": "MDCCCXXXVIII."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The held copy is uncorrected scan text: accents are stray and the ligature ae is often misread, so quotations need checking against page images.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "SECOND WITNESS for exact wording"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "An edition footnote says Hosius, quoted here as belittling Scripture, wrote those words cunningly in another person's voice, though he affirms the same elsewhere, even plainly in the same book.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 3146,
+     "words": "Hxc Hosius in lib. de expresso verbo Dei, sed astute,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "They answer in writing, the text says, because they could not be heard at the council: at Trent only men sworn to the Pope could vote, and German envoys and theologians were shut out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 621,
+     "words": "in publico Concilio, in"
+    },
+    {
+     "line": 626,
+     "words": "cum Principum Germaniae"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and opening, lines 100-700; Morley's introduction, lines 60-145 of the 1888 English"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why they publish their faith and deny heresy",
+   "ref": "Apologia, Part I, on the charge of heresy",
+   "lines": [
+    619,
+    791
+   ],
+   "anchor": {
+    "line": 729,
+    "words": "Quare si nos sumus haeretici"
+   },
+   "speaker": "Jewel, speaking for the English church",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "They answer condemnation as heretics by asking to be tested from Scripture, and challenge opponents to show where they have left Christ, the apostles and Fathers.",
+   "limit": "A Protestant defence in controversy with Rome; the challenge and the account of opponents are one side's."
+  },
+  {
+   "id": "p2",
+   "label": "One universal Church, ordered ministry, no universal bishop, married clergy",
+   "ref": "Apologia, Part II, on the Church and ministry",
+   "lines": [
+    878,
+    1100
+   ],
+   "anchor": {
+    "line": 893,
+    "words": "proeuratio commissa sit; neminem tamen"
+   },
+   "speaker": "Jewel, speaking for the English church",
+   "questions": [
+    "C6.S2",
+    "C6.S1",
+    "C6.S6",
+    "C7.S5"
+   ],
+   "establishes": "Christ alone heads one catholic Church, served by deacons, priests and bishops. Rome's bishop has no more right than other patriarchs. Ministers' keys are preaching, not hearing secret confessions. Clergy may marry.",
+   "limit": "The English church's claims as Jewel states them, with Fathers cited in support; not a neutral account of early church government."
+  },
+  {
+   "id": "p3",
+   "label": "Scripture, the two sacraments, and the Lord's Supper",
+   "ref": "Apologia, Part II, on Scripture and sacraments",
+   "lines": [
+    1102,
+    1405
+   ],
+   "anchor": {
+    "line": 1247,
+    "words": "Panem et Vinum dic"
+   },
+   "speaker": "Jewel, speaking for the English church",
+   "questions": [
+    "C5.S1d",
+    "C7.S2",
+    "C7.S1"
+   ],
+   "establishes": "Scripture holds all needed for salvation. Only baptism, open to infants, and the Eucharist are properly sacraments. Christ is truly received by faith, in both kinds; bread and wine keep their nature.",
+   "limit": "A statement of one church's teaching against Roman practice, including claims about early custom that the passage argues rather than proves."
+  },
+  {
+   "id": "p4",
+   "label": "Purgatory, prayer through Christ alone, justification and good works",
+   "ref": "Apologia, Part II, on justification and prayer",
+   "lines": [
+    1406,
+    1562
+   ],
+   "anchor": {
+    "line": 1533,
+    "words": "Vera fides viva"
+   },
+   "speaker": "Jewel, speaking for the English church",
+   "questions": [
+    "C3.S5",
+    "C4.S1",
+    "C7.S7"
+   ],
+   "establishes": "Purgatory is called a foolish fable; only Christ mediates; no one is justified by his own strength, yet living faith is not idle and leads to good works.",
+   "limit": "The English church's position in dispute with Rome; its report of the other side's prayers to saints is polemical."
+  },
+  {
+   "id": "p5",
+   "label": "Christian princes and the calling of councils",
+   "ref": "Apologia, on civil magistrates in religion",
+   "lines": [
+    4538,
+    4838
+   ],
+   "anchor": {
+    "line": 4587,
+    "words": "nihil nostris Magistratibus"
+   },
+   "speaker": "Jewel, speaking for the English church",
+   "questions": [
+    "C6.S7",
+    "C6.S3"
+   ],
+   "establishes": "Magistrates have charge of religion as well as civil affairs; Old Testament kings and early emperors, who called and joined councils, are offered as examples.",
+   "limit": "An argument for Christian rulers' authority in church matters; its biblical and historical examples are chosen to serve it."
+  },
+  {
+   "id": "p6",
+   "label": "Why they left the Pope, and what succession requires",
+   "ref": "Apologia, on leaving Rome and succeeding Peter",
+   "lines": [
+    5159,
+    5368
+   ],
+   "anchor": {
+    "line": 5173,
+    "words": "Nam quod quidam tantopere"
+   },
+   "speaker": "Jewel, speaking for the English church",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "They say they could not reach Christ without leaving the Pope; God's grace is not tied to a chair or succession, and all bishops succeed the apostles.",
+   "limit": "A hostile picture of the papacy. What it says popes do, and did to English kings, is polemic, not evidence of practice."
+  },
+  {
+   "id": "p7",
+   "label": "Against calling Scripture a dead or pliable letter",
+   "ref": "Apologia, on reading Scripture",
+   "lines": [
+    3075,
+    3300
+   ],
+   "anchor": {
+    "line": 3088,
+    "words": "Itaque sacrosanctas Scripturas"
+   },
+   "speaker": "Jewel, speaking for the English church",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "They accuse opponents of calling Scripture cold and uncertain and turning to Church and councils; they say they themselves go to Scripture, and that nothing beyond the Gospel should be accepted in the Spirit's name.",
+   "limit": "It quotes opponents to answer them; an edition note warns that the quoted Hosius words come in another person's voice."
+  }
+ ]
+}

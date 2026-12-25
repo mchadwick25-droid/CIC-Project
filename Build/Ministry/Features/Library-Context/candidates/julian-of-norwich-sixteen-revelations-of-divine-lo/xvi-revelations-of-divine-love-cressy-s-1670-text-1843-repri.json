@@ -11,7 +11,7 @@
   120,
   8582
  ],
- "in_brief": "Julian of Norwich's long account of sixteen showings, as the Benedictine Serenus Cressy first printed it in 1670, reprinted in 1843 with a new preface. It keeps older wording. Both prefaces are later readers' views, one Catholic and one critical of the Roman church, and should not be quoted as hers.",
+ "in_brief": "Julian of Norwich's long account of sixteen showings, as the Benedictine Serenus Cressy first printed it in 1670, reprinted in 1843 with a new preface. Cressy says he kept the old style; Warrack calls his English seventeenth-century. Both prefaces are later readers' views, one Catholic and one critical of the Roman church, and should not be quoted as hers.",
  "claims": [
   {
    "id": "c1",
@@ -172,7 +172,7 @@
   {
    "id": "c10",
    "field": "perspective",
-   "statement": "Cressy, a convert who became a Benedictine, presents her revelations as like those of many ancient and modern saints and commends them as free of illusion at their highest.",
+   "statement": "Cressy, a convert who became a Benedictine, likens her revelations to those of many ancient and modern saints. The purely spiritual ones, he says, excluded all suspicion of illusion.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -183,19 +183,28 @@
     {
      "line": 171,
      "words": "made a public recantation at Rome"
+    },
+    {
+     "line": 465,
+     "words": "excluded all doubt or suspicion"
     }
    ]
   },
   {
    "id": "c11",
    "field": "language",
-   "statement": "Cressy kept the old style and did not put it into the modern language of 1670; he explained some older words in the margin.",
+   "statement": "Cressy says he did not change the old style into the modern language of 1670, only explaining some words in the margin. Warrack describes his version as seventeenth-century English with some archaic words.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 392,
      "words": "have changed the dress of it"
+    },
+    {
+     "file": "julian-of-norwich_revelations-of-divine-love_warrack1901.txt",
+     "line": 283,
+     "words": "is in Seventeenth Century English with some archaic words"
     }
    ]
   },
@@ -219,7 +228,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Parker's preface reads her from outside the Roman church: he expects readers to reject a few statements and leaves open how far the revelations came from a fevered imagination.",
+   "statement": "Parker's preface reads her from outside the Roman church: he expects readers to be unable to accept a few statements, and will not judge how far the revelations came from a fevered imagination.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -268,7 +277,7 @@
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "A shorter form survives in one manuscript, edited by Harford in 1911. He takes it for the first version and the long form as her later expansion; others, he notes, thought it an abridgement.",
+   "statement": "Harford's 1911 edition prints a much shorter form. He takes it for the first version and the long form as her later expansion; he notes a suggestion that the shorter was abridged from the longer.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -409,7 +418,7 @@
     "C11.S1"
    ],
    "establishes": "She states the teaching that many will be damned, cannot square it with the promise, and says she was taught to hold both.",
-   "limit": "Includes her statement that the Jews who killed Jesus were accursed unless converted. She does not teach here that all are saved.",
+   "limit": "Includes her statement that the Jews who killed Jesus were accursed unless converted. She affirms both teachings and leaves how they meet to a deed God keeps secret.",
    "read_with": "Chapter 31 before it."
   },
   {

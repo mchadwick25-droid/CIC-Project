@@ -8,7 +8,7 @@
  ],
  "work_lines": [
   67237,
-  78057
+  78130
  ],
  "in_brief": "Crespin's martyrology reproduces a narrative of a Geneva mission to Brazil, its quarrel with the governor Villegagnon over the sacraments, and the execution of three men. It prints their confession of faith. It speaks from the victims' side.",
  "claims": [
@@ -53,13 +53,17 @@
   {
    "id": "c3",
    "field": "uncertainty",
-   "statement": "Who wrote that book is open. The editor doubts Pierre Richer, and says Jean de Léry surely supplied at least the information, going less far than Gaffarel, who names Léry as author.",
+   "statement": "Who wrote that book is open. The editor doubts Pierre Richer. One note calls Jean de Léry evidently the trusted witness; another grants only that he supplied information, against Gaffarel, who names him author.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
     {
      "line": 67298,
      "words": "nous porte à croire que Richer n'est pas"
+    },
+    {
+     "line": 67414,
+     "words": "(i) Il s'agit évidemment de Jean de Léry,"
     },
     {
      "line": 76812,
@@ -121,7 +125,7 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "The narrator says those present at the events, and those who received the collection, share it to arm the reader against slanders about the enterprise and the revolt.",
+   "statement": "The narrator says those present at the events, and those who received this collection, share it to arm the reader against slanders about the enterprise and what followed.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -219,13 +223,17 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The editor's footnotes are printed among the old text, in two columns. Check whether a line is the sixteenth-century account or a modern note.",
+   "statement": "Other martyrs' accounts stand between the two Brazil sections. The editor's footnotes are printed among the old text, in two columns: check whether a line is sixteenth-century or a modern note.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 67414,
      "words": "(i) Il s'agit évidemment de Jean de Léry,"
+    },
+    {
+     "line": 76286,
+     "words": "récit est la suite de celui qui est inséré"
     }
    ]
   },
@@ -262,6 +270,23 @@
      "words": "laquelle il efl demeuré captif œuurant"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The text is not purely that of 1619. The editor has restored a passage on the trusted witness and the reasons for writing, which he says was dropped from 1570 onward.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 67373,
+     "words": "Le morceau qui suit entre astérisques"
+    },
+    {
+     "line": 67374,
+     "words": "a été supprimé a partir de 1570"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -288,7 +313,7 @@
   {
    "id": "p2",
    "label": "Arrival and the church's order",
-   "ref": "Brazil chapter, March 1556",
+   "ref": "Brazil chapter, arrival dated 7 March 1556 in the text",
    "lines": [
     68500,
     68593
@@ -302,8 +327,8 @@
     "C7.S4",
     "C6.S1"
    ],
-   "establishes": "Villegagnon asks for church discipline after the Geneva form and names a council of ten; the ministers preach daily and twice on Sunday while the artisans build the fort.",
-   "limit": "One small colony as the Geneva side remembered it, after the break. It is not a description of every Reformed church."
+   "establishes": "Villegagnon asks for church order after the Geneva form and names ten councillors to settle church and civil disputes; the ministers preach daily and twice on Sunday while the artisans build the fort.",
+   "limit": "One small colony as the Geneva side remembered it, after the break. The page margin near the chapter's opening gives 1557, not 1556."
   },
   {
    "id": "p3",
@@ -330,7 +355,7 @@
    "ref": "Brazil chapter",
    "lines": [
     68809,
-    68960
+    68985
    ],
    "anchor": {
     "line": 68905,
@@ -341,7 +366,7 @@
     "C7.S1",
     "C7.S2"
    ],
-   "establishes": "Cointac and Villegagnon list articles, among them oil, salt and spittle at baptism. Richer preaches against these; Villegagnon gives him the lie before the company and stops attending.",
+   "establishes": "Cointac and Villegagnon list articles, among them oil, salt and spittle at baptism. Richer preaches against these; Villegagnon gives him the lie before the company and declares he will attend no more.",
    "limit": "A partisan report of the dispute. The margin notes and footnotes come from the editions, not from the disputants."
   },
   {
@@ -396,7 +421,7 @@
    "label": "Du Bordel is examined and drowned",
    "ref": "Martyrdom account, 1558",
    "lines": [
-    77378,
+    77336,
     77719
    ],
    "anchor": {
@@ -409,7 +434,7 @@
     "C9.S1"
    ],
    "establishes": "Du Bordel, Vermeil and La Fon are brought to the island and put in irons; Bourdon, ill, stays ashore. Villegagnon strikes Du Bordel over Augustine's meaning, and has him thrown into the sea after prayer.",
-   "limit": "A martyr narrative from the victims' side. Speeches and inner thoughts are the narrator's telling."
+   "limit": "A martyr narrative from the victims' side; speeches and inner thoughts are the narrator's telling. It dates the summons Friday 9 February 1558, then calls the next morning Friday too."
   },
   {
    "id": "p8",
@@ -417,7 +442,7 @@
    "ref": "Martyrdom account, 1558",
    "lines": [
     77721,
-    78028
+    78029
    ],
    "anchor": {
     "line": 77755,
@@ -429,7 +454,7 @@
     "C9.S1"
    ],
    "establishes": "Vermeil pleads that Villegagnon had lately confessed the same articles and dies; La Fon is spared after yielding; Bourdon, very ill, is strangled and thrown into the sea.",
-   "limit": "Told from the victims' side. La Fon's yielding was pressed on him by two pages at the place of death, as the account tells it.",
+   "limit": "Told from the victims' side. La Fon at first refused; his yielding was pressed on him at the place of death by a page and a companion, as the account tells it.",
    "read_with": "p7"
   }
  ]

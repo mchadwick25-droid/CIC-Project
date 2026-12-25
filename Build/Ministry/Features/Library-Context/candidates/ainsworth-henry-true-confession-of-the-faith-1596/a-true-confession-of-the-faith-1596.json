@@ -10,36 +10,74 @@
   12,
   2406
  ],
- "in_brief": "English Separatists who reject the name Brownists set out their faith in numbered articles, with a preface. They call the Church of England false and counterfeit, while denying that a true church may be left for its faults. The scan is very poor.",
+ "in_brief": "English Separatists who reject the name Brownists set out their faith in forty-five articles, with a preface. They call the Church of England false and counterfeit, while denying that a true church may be left for its faults. No author is named. This scan is very poor; Walker's 1893 reprint is held and clearer.",
  "claims": [
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "The title speaks in the plural, for Her Majesty's subjects who are, in their words, falsely called Brownists.",
+   "statement": "The title names no author. It speaks for Her Majesty's subjects who are, in their words, falsely called Brownists.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 717,
-     "words": "hir Maie\u017fties Subjefts, fal\u017fely called"
+     "words": "hir Maieſties Subjefts, falſely called"
     }
    ]
   },
   {
    "id": "c2",
-   "field": "date",
-   "statement": "The title page's year is damaged in the scan; read as 1596, with doubt.",
-   "basis": "inference",
+   "field": "authorship",
+   "statement": "Walker, in 1893, says the London-Amsterdam church issued it as a body. Who wrote it cannot be surely affirmed; he conjectures that Henry Ainsworth did much of the work.",
+   "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 85,
-     "words": "M. D. XCYb"
+     "file": "walker-williston_creeds-and-platforms-of-congregationalism_1893.txt",
+     "line": 2691,
+     "words": "Who of the church were instru"
+    },
+    {
+     "file": "walker-williston_creeds-and-platforms-of-congregationalism_1893.txt",
+     "line": 2735,
+     "words": "But whether many or few of the London-Amsterdam"
     }
    ]
   },
   {
    "id": "c3",
+   "field": "date",
+   "statement": "Walker, in 1893, says the confession came out sometime in 1596. The title page's year is damaged in this scan but fits that date.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 85,
+     "words": "M. D. XCYb"
+    },
+    {
+     "file": "walker-williston_creeds-and-platforms-of-congregationalism_1893.txt",
+     "line": 2685,
+     "words": "London-Amsterdam church put forth a new creed sometime in 1596"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "place",
+   "statement": "Walker says the 1596 printing names no place, but was almost certainly made at Amsterdam.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "walker-williston_creeds-and-platforms-of-congregationalism_1893.txt",
+     "line": 2557,
+     "words": "No place of publication given, but almost"
+    }
+   ]
+  },
+  {
+   "id": "c5",
    "field": "audience",
    "statement": "The preface is addressed to all who desire to fear, love and obey the Lord Jesus Christ.",
    "basis": "text",
@@ -52,7 +90,7 @@
    ]
   },
   {
-   "id": "c4",
+   "id": "c6",
    "field": "occasion",
    "statement": "The title says it was published to clear them of charges of heresy, schism, pride, obstinacy, disloyalty and sedition spread by their adversaries.",
    "basis": "text",
@@ -60,33 +98,58 @@
    "anchors": [
     {
      "line": 730,
-     "words": "publi\u017fhed for the cleering of our felues"
+     "words": "publiſhed for the cleering of our felues"
     },
     {
      "line": 733,
-     "words": "ers of herehte,ichiime, price, ob\u017fttnacie, di\u017fioyaltie"
+     "words": "ers of herehte,ichiime, price, obſttnacie, diſioyaltie"
     }
    ]
   },
   {
-   "id": "c5",
-   "field": "genre",
-   "statement": "It is a confession of faith set out in numbered articles, with Scripture references in the margins, after a preface to the reader.",
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The preface says twenty-four of them had died in London prisons, and that Henry Barrow, John Greenwood and John Penry were hanged. The writers call themselves exiles.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 95,
-     "words": "To all that defirg to feare"
+     "file": "walker-williston_creeds-and-platforms-of-congregationalism_1893.txt",
+     "line": 3121,
+     "words": "24. soules have perished in their prisons"
     },
     {
-     "line": 727,
-     "words": "eafie vnder\u017ftanding of tho\u017fe that \u017fhall read"
+     "file": "walker-williston_creeds-and-platforms-of-congregationalism_1893.txt",
+     "line": 3127,
+     "words": "condemned and hanged as felons"
+    },
+    {
+     "file": "walker-williston_creeds-and-platforms-of-congregationalism_1893.txt",
+     "line": 3197,
+     "words": "though wee bee exiled hir Dominions"
     }
    ]
   },
   {
-   "id": "c6",
+   "id": "c8",
+   "field": "genre",
+   "statement": "It is a confession of faith in forty-five numbered articles, with Scripture references in the margins, after a preface to the reader.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 727,
+     "words": "eafie vnderſtanding of thoſe that ſhall read"
+    },
+    {
+     "file": "walker-williston_creeds-and-platforms-of-congregationalism_1893.txt",
+     "line": 2766,
+     "words": "The creed itself consists of forty-five articles"
+    }
+   ]
+  },
+  {
+   "id": "c9",
    "field": "language",
    "statement": "The confession and its preface are written in English.",
    "basis": "text",
@@ -99,7 +162,7 @@
    ]
   },
   {
-   "id": "c7",
+   "id": "c10",
    "field": "perspective",
    "statement": "The preface calls the Church of England false and counterfeit, and says its writers had shown this by word and writing.",
    "basis": "text",
@@ -111,12 +174,12 @@
     },
     {
      "line": 200,
-     "words": "ved it vnto them to bee fal\u017fe and counterfeit"
+     "words": "ved it vnto them to bee falſe and counterfeit"
     }
    ]
   },
   {
-   "id": "c8",
+   "id": "c11",
    "field": "perspective",
    "statement": "The writers say separating from a true church for faults or errors is not lawful, unless obstinate sin has made it cease to be a visible church.",
    "basis": "text",
@@ -124,16 +187,16 @@
    "anchors": [
     {
      "line": 195,
-     "words": "nepthecr our \u017feives doo/nepther accompt it lavwfull"
+     "words": "nepthecr our ſeives doo/nepther accompt it lavwfull"
     },
     {
      "line": 196,
-     "words": "fro anie true church of Czi\u017ft/foz infrmities"
+     "words": "fro anie true church of Cziſt/foz infrmities"
     }
    ]
   },
   {
-   "id": "c9",
+   "id": "c12",
    "field": "relationship",
    "statement": "The preface says they hold the grounds of Christian religion with the ancient churches and with reformed churches, naming Germany, France, Scotland, the Low Countries and Bohemia.",
    "basis": "text",
@@ -150,7 +213,7 @@
    ]
   },
   {
-   "id": "c10",
+   "id": "c13",
    "field": "caution",
    "statement": "The preface admits quarrels among them, with some turning apostate or falling into heresy or schism, and says this had brought reproach from adversaries.",
    "basis": "text",
@@ -158,18 +221,37 @@
    "anchors": [
     {
      "line": 603,
-     "words": "\u017fetting variance emong bacthaen"
+     "words": "ſetting variance emong bacthaen"
     },
     {
      "line": 605,
-     "words": "d2pven into herelie v2 \u017fchi\u017fme"
+     "words": "d2pven into herelie v2 ſchiſme"
     }
    ]
   },
   {
-   "id": "c11",
+   "id": "c14",
+   "field": "transmission",
+   "statement": "Walker lists later forms: a Latin translation of 1598, with a new preface and a few articles slightly changed, then further English, Latin and Dutch printings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "walker-williston_creeds-and-platforms-of-congregationalism_1893.txt",
+     "line": 2560,
+     "words": "Confessio Fidci Anglorvm"
+    },
+    {
+     "file": "walker-williston_creeds-and-platforms-of-congregationalism_1893.txt",
+     "line": 2925,
+     "words": "The following articles were slightly revised"
+    }
+   ]
+  },
+  {
+   "id": "c15",
    "field": "edition",
-   "statement": "The scan's title page appears twice, and a different work, Broughton's Epistle on translating the Bible, is bound after the confession.",
+   "statement": "The text runs from line 12, with some opening pages scanned twice. A different work, Hugh Broughton's Epistle on translating the Bible, follows the confession in the same file.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -188,33 +270,29 @@
    ]
   },
   {
-   "id": "c12",
+   "id": "c16",
    "field": "caution",
-   "statement": "The preface, margins and several articles are badly garbled. Treat wording as needing a check against a page image.",
+   "statement": "The preface, margins and several articles are badly garbled here. Walker's 1893 volume, also held, reprints the whole 1596 text, preface included, and is far easier to read.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 253,
-     "words": "jozric rage andetr\u017fe"
+     "words": "jozric rage andetrſe"
     },
     {
      "line": 2016,
-     "words": "ter their are con\u017fecrate"
+     "words": "ter their are conſecrate"
+    },
+    {
+     "file": "walker-williston_creeds-and-platforms-of-congregationalism_1893.txt",
+     "line": 2949,
+     "words": "To all that desire to feare"
     }
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "authorship",
-   "looked_in": "the name of any individual writer: title page, lines 12-95 and 712-749, the preface's address and argument, lines 160-700, and the close, lines 2338-2406, all badly scanned"
-  },
-  {
-   "field": "place",
-   "looked_in": "place of printing: title page, lines 12-95 and 712-749"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -226,14 +304,15 @@
    ],
    "anchor": {
     "line": 193,
-    "words": "ear heare our cau\u017fe"
+    "words": "ear heare our cauſe"
    },
    "speaker": "The writers of the confession",
    "questions": [
     "C6.S4"
    ],
    "establishes": "They publish to draw their countrymen to the same faith, deny they separate from any true church for its faults, and declare the Church of England a false church.",
-   "limit": "A separatist self-defence against named charges. The judgment on the Church of England is theirs alone here."
+   "limit": "A separatist self-defence against named charges, and one side's judgment on the Church of England.",
+   "read_with": "Clearer text in walker-williston_creeds-and-platforms-of-congregationalism_1893.txt, lines 3024-3070."
   },
   {
    "id": "p2",
@@ -253,7 +332,8 @@
     "C4.S2"
    ],
    "establishes": "God decreed all things and ordained some to life and others to condemnation through their own corruption; all are dead in sin through Adam; the elect are saved wholly by grace through faith, not works.",
-   "limit": "A doctrinal statement, broken by scan damage and marginal references."
+   "limit": "A doctrinal statement; in this scan the lines are out of order and mixed with marginal references.",
+   "read_with": "Clearer text in walker-williston_creeds-and-platforms-of-congregationalism_1893.txt, lines 3594-3658."
   },
   {
    "id": "p3",
@@ -265,39 +345,61 @@
    ],
    "anchor": {
     "line": 1546,
-    "words": "Thatasevery chri\u017ftian Congregation"
+    "words": "Thatasevery chriſtian Congregation"
    },
    "speaker": "The writers of the confession",
    "questions": [
     "C6.S1"
    ],
    "establishes": "Each congregation has power to elect its ministers and, for serious fault, to depose and even excommunicate them; receiving or cutting off members belongs to the whole body.",
-   "limit": "A rule as professed. It does not show how any congregation used it."
+   "limit": "A rule as professed. It does not show how any congregation used it.",
+   "read_with": "Clearer text in walker-williston_creeds-and-platforms-of-congregationalism_1893.txt, lines 3937-3971."
   },
   {
    "id": "p4",
+   "label": "Why the Church of England must be left",
+   "ref": "Arts. 29-32",
+   "lines": [
+    1666,
+    1816
+   ],
+   "anchor": {
+    "line": 1714,
+    "words": "That'by Gods Commandementall that will bee faued"
+   },
+   "speaker": "The writers of the confession",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "They call England's bishops, priests and other church officers antichristian, deny that its assemblies are true churches, and say all who will be saved must leave, resign such offices and stop paying for them.",
+   "limit": "One separatist body's judgment on the church it left. The scan mixes lines from different articles.",
+   "read_with": "Clearer text in walker-williston_creeds-and-platforms-of-congregationalism_1893.txt, lines 4024-4103."
+  },
+  {
+   "id": "p5",
    "label": "No transubstantiation; no separating for every fault",
-   "ref": "On the Supper and church life",
+   "ref": "Arts. 35-36",
    "lines": [
     2013,
     2090
    ],
    "anchor": {
     "line": 2016,
-    "words": "there is neyther tran\u017fub\u017ftantiation"
+    "words": "there is neyther tranſubſtantiation"
    },
    "speaker": "The writers of the confession",
    "questions": [
     "C7.S2",
-    "C14.S5"
+    "C14.S7"
    ],
    "establishes": "The Supper involves neither transubstantiation nor consubstantiation, and Christ is offered to all who receive but given only to true believers; members are not to leave a rightly gathered church for faults, but seek redress.",
-   "limit": "Heavily garbled lines; article numbers and parts of sentences cannot be read."
+   "limit": "A rule for a church they hold rightly gathered; they judge the Church of England otherwise. These lines are heavily garbled and out of order here.",
+   "read_with": "Clearer text in walker-williston_creeds-and-platforms-of-congregationalism_1893.txt, lines 4157-4196."
   },
   {
-   "id": "p5",
+   "id": "p6",
    "label": "The duty of princes",
-   "ref": "Art. on magistrates",
+   "ref": "Art. 39",
    "lines": [
     2177,
     2262
@@ -312,10 +414,11 @@
     "C9.S5"
    ],
    "establishes": "Magistrates ought to suppress false ministries and worship, remove images and altars and take their revenues, and to establish and protect true religion, compelling subjects to their duties.",
-   "limit": "What one dissenting body asked of rulers; they held no such power."
+   "limit": "What one dissenting body asked of rulers; they held no such power.",
+   "read_with": "Clearer text in walker-williston_creeds-and-platforms-of-congregationalism_1893.txt, lines 4232-4258."
   },
   {
-   "id": "p6",
+   "id": "p7",
    "label": "Going on without the magistrate's leave",
    "ref": "Arts. 41-42",
    "lines": [
@@ -324,33 +427,35 @@
    ],
    "anchor": {
     "line": 2303,
-    "words": "Thatif God vvithold the Magi\u017ftrates allovvance"
+    "words": "Thatif God vvithold the Magiſtrates allovvance"
    },
    "speaker": "The writers of the confession",
    "questions": [
     "C12.S6"
    ],
    "establishes": "A ruler's protection is a blessing, but if it is withheld they will still walk together in Christ through affliction, not counting goods, families or lives dear.",
-   "limit": "A statement of resolve, not a record of what members suffered."
+   "limit": "A statement of resolve, not a record of what members suffered.",
+   "read_with": "Clearer text in walker-williston_creeds-and-platforms-of-congregationalism_1893.txt, lines 4283-4310."
   },
   {
-   "id": "p7",
+   "id": "p8",
    "label": "The Lord's Prayer and set words",
-   "ref": "Last article",
+   "ref": "Art. 45",
    "lines": [
     2377,
     2402
    ],
    "anchor": {
     "line": 2391,
-    "words": "not that vvee \u017fhould beetyed"
+    "words": "not that vvee ſhould beetyed"
    },
    "speaker": "The writers of the confession",
    "questions": [
     "C7.S3"
    ],
    "establishes": "They deny rejecting the Lord's Prayer: it is a most excellent form and pattern for requests and thanksgiving, but Christians are not tied to those very words.",
-   "limit": "Given to answer a slander; it speaks of this one prayer."
+   "limit": "Given to answer a slander; it speaks of this one prayer.",
+   "read_with": "Clearer text in walker-williston_creeds-and-platforms-of-congregationalism_1893.txt, lines 4343-4361."
   }
  ]
 }

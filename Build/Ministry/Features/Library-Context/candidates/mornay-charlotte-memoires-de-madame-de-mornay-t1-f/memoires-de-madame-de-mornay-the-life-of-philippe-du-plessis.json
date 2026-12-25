@@ -1,0 +1,406 @@
+{
+ "schema_version": 1,
+ "work_key": "mornay-charlotte-memoires-de-madame-de-mornay-t1-f/memoires-de-madame-de-mornay-the-life-of-philippe-du-plessis",
+ "file": "mornay-charlotte_memoires-de-madame-de-mornay-t1-fra_de-witt1868.txt",
+ "title": "Memoirs of Madame de Mornay, volume one: the life of Philippe du Plessis-Mornay, written for their son",
+ "row_ids": [
+  "mornay-charlotte_memoires-de-madame-de-mornay-t1-fra_de-witt1868--memoires-de-madame-de-mornay-tome-premier"
+ ],
+ "work_lines": [
+  488,
+  15364
+ ],
+ "in_brief": "A Huguenot woman's French memoir of her husband Philippe du Plessis-Mornay and their life together, addressed to their son. This first volume runs to 1600. It is admiring family testimony from a committed Protestant.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A family memoir: a continuous account of Philippe du Plessis-Mornay's life and the couple's life together, written by his wife.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 590,
+     "words": "escrit en mémoyre de moy"
+    },
+    {
+     "line": 592,
+     "words": "ce que j'ai commencé à escrire"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The dedication is signed Charlotte Arbaleste, who speaks as 'I' and as the mother of Philippe de Mornay.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 614,
+     "words": "Escrit à Saumur, ce 25 apvril 1595."
+    },
+    {
+     "line": 618,
+     "words": "Charlotte Arbaleste."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to her son Philippe, as he was about to set out to see the world.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "Mon Filz, Dieu m'est tesmoing que"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "She gives him his father's example as a guide, says she is in poor health, and asks him to finish what she has begun if she cannot.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 587,
+     "words": "de le servir de tout votre cœur. Je suis maladive"
+    },
+    {
+     "line": 592,
+     "words": "ce que j'ai commencé à escrire"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The dedication is dated at Saumur, 25 April 1595.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 614,
+     "words": "Escrit à Saumur, ce 25 apvril 1595."
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "She says she began this writing when her husband and his brother divided their inheritance, which her account places shortly before the Duke of Alençon's death (June 1584 in the editor's note).",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6055,
+     "words": "je commençay cest escrit"
+    },
+    {
+     "line": 6099,
+     "words": "Le  10  juin  1584"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "edition",
+   "statement": "This first volume runs to events of 1600. Crump, the 1926 translator, says in one place that the memoirs cover his life to 1600 and in another that the memoir ends in 1606.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 15315,
+     "words": "d'Aoust 1 600, ma fille de la Verrie"
+    },
+    {
+     "file": "mornay-charlotte_huguenot-family-in-the-xvi-century_crump1926.txt",
+     "line": 3512,
+     "words": "between 1592 and 1606, when the"
+    },
+    {
+     "file": "mornay-charlotte_huguenot-family-in-the-xvi-century_crump1926.txt",
+     "line": 286,
+     "words": "His  memoirs  cover  the  time"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "A Reformed Protestant view: she tells her son to be thankful he was born in God's Church, away from what she calls the tyranny of antichrist.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 525,
+     "words": "l'antechrist qui nous avoit enveloppez"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "As wife writing for their son, she presents her husband's life as full of God's graces and deliverances; we should read it as admiring family testimony.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 773,
+     "words": "nommément sur la personne de monsieur du Plessis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The memoir is in sixteenth-century French; the notes and summaries are nineteenth-century French.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 492,
+     "words": "Mon Filz, Dieu m'est tesmoing que"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Madame de Witt edited this 1868 volume for the Société de l'histoire de France, revised against manuscripts; its opening year-by-year summaries are editorial.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 53,
+     "words": "EDITION REVUE SUR LES MANUSCRITS"
+    },
+    {
+     "line": 134,
+     "words": "Dédicace de Mme de Mornay à Philippe"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editor compares a Sorbonne manuscript, an Imperial Library manuscript and Auguis's printed edition. Most family details added in the Sorbonne manuscript's margins are missing from the other two.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6552,
+     "words": "Cette note, en marge du manuscrit de la Sorbonne"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "dependency",
+   "statement": "For events she did not see, she sometimes says she had them from her husband, as with his thoughts during the 1572 massacre.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2143,
+     "words": "teray qu'il m'a souvent dit qu'à ce propre moment"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Crump says Charlotte's quarrel with the Montauban pastors over her hair survives in a separate paper, which she did not think fit for these memoirs.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mornay-charlotte_huguenot-family-in-the-xvi-century_crump1926.txt",
+     "line": 2910,
+     "words": "One episode has happily been preserved in a separate"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Crump's English version (1926), made from this edition, is also held. She says it is complete to 1590; after that she translated only what concerns the Mornay family.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "mornay-charlotte_huguenot-family-in-the-xvi-century_crump1926.txt",
+     "line": 208,
+     "words": "my  translation  has  been  made  from  this"
+    },
+    {
+     "file": "mornay-charlotte_huguenot-family-in-the-xvi-century_crump1926.txt",
+     "line": 211,
+     "words": "Up  to  the  year  1590  nothing  has  been"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A mother's charge to her son",
+   "ref": "Dedication to Philippe de Mornay",
+   "lines": [
+    488,
+    619
+   ],
+   "anchor": {
+    "line": 499,
+    "words": "faict succer avec le laict"
+   },
+   "speaker": "Charlotte Arbaleste",
+   "questions": [
+    "C8.S1",
+    "C8.S7"
+   ],
+   "establishes": "A Protestant mother tells how they raised their son in the fear of God and in learning, and urges him to serve the Church.",
+   "limit": "One noble household's hopes for one son; not a picture of how ordinary children were raised."
+  },
+  {
+   "id": "p2",
+   "label": "Providence in exile, loss and danger",
+   "ref": "Opening reflections",
+   "lines": [
+    630,
+    792
+   ],
+   "anchor": {
+    "line": 630,
+    "words": "Ceux entre les anciens qui ont esté tenus"
+   },
+   "speaker": "Charlotte Arbaleste",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "She reads exiles, losses and dangers as God's fatherly care that brought good, and says children's election rests on God while parents must teach them.",
+   "limit": "A believer's reflection on her own family; it does not argue the problem of suffering in general."
+  },
+  {
+   "id": "p3",
+   "label": "Her husband escapes the massacre of St Bartholomew",
+   "ref": "Narrative of August 1572",
+   "lines": [
+    1855,
+    2150
+   ],
+   "anchor": {
+    "line": 2122,
+    "words": "ouvertz pour sortir du massacre"
+   },
+   "speaker": "Charlotte Arbaleste",
+   "questions": [
+    "C9.S1"
+   ],
+   "establishes": "Tells how du Plessis hid, slipped out of Paris, was seized and questioned near Saint-Denis, and reached England.",
+   "limit": "Her account, partly from what he told her; it shows one man's escape, not the numbers killed."
+  },
+  {
+   "id": "p4",
+   "label": "Her own escape, refusing the Mass",
+   "ref": "Narrative of 1572",
+   "lines": [
+    2640,
+    3095
+   ],
+   "anchor": {
+    "line": 2867,
+    "words": "massacre, sur les onze heures du matin"
+   },
+   "speaker": "Charlotte Arbaleste",
+   "questions": [
+    "C9.S1",
+    "C8.S1"
+   ],
+   "establishes": "Hidden in house after house, urged to attend Mass while kin gave way, she refused, fled Paris in disguise and reached Sedan.",
+   "limit": "Her own memory written later; it shows what some around her did under threat, not how common that was."
+  },
+  {
+   "id": "p5",
+   "label": "The king turns to the Roman church",
+   "ref": "Events of 1593",
+   "lines": [
+    10275,
+    10560
+   ],
+   "anchor": {
+    "line": 10351,
+    "words": "Aucuns creurent qu'on les mandoit"
+   },
+   "speaker": "Charlotte Arbaleste",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "She judges Henry IV's change a political choice, and reports her husband's objections and his case that papal power blocked religious reunion.",
+   "limit": "A disappointed Huguenot's account of the king's motives; the king's side is heard only through it."
+  },
+  {
+   "id": "p6",
+   "label": "Pay for ministers and an unbaptised prince",
+   "ref": "Du Plessis's efforts for the Reformed",
+   "lines": [
+    8680,
+    8740
+   ],
+   "anchor": {
+    "line": 8686,
+    "words": "France sur les deniers de l'espargne"
+   },
+   "speaker": "Charlotte Arbaleste",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Reports that Bouillon and du Plessis won royal treasury payment for Reformed ministers, and that du Plessis urged a young prince's quiet baptism.",
+   "limit": "Records what was granted and agreed; it does not show how much was actually paid."
+  },
+  {
+   "id": "p7",
+   "label": "A weeping Madonna at Spoleto",
+   "ref": "Du Plessis's travels in Italy",
+   "lines": [
+    1605,
+    1660
+   ],
+   "anchor": {
+    "line": 1630,
+    "words": "qu'on disoit faire miracles et avoir pleuré"
+   },
+   "speaker": "Charlotte Arbaleste",
+   "questions": [
+    "C13.S5",
+    "C13.S3"
+   ],
+   "establishes": "She tells how he avoided what she calls idolatry, sought in vain for anyone healed by a Madonna said to weep, and was helped by a papal edict barring pilgrimage until the miracles were proved.",
+   "limit": "A Protestant retelling of a journey she did not share; polemical about Catholic devotion."
+  },
+  {
+   "id": "p8",
+   "label": "Prayer before the battle of Ivry",
+   "ref": "Events of March 1590",
+   "lines": [
+    7561,
+    7660
+   ],
+   "anchor": {
+    "line": 7609,
+    "words": "prier Dieu à la teste de sa trouppe"
+   },
+   "speaker": "Charlotte Arbaleste, quoting her husband's letter",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Quotes du Plessis writing that God is for them and that they are stronger in God, nature and right, and tells how he had a minister pray before the charge.",
+   "limit": "One Huguenot soldier's confidence in his cause during a civil war; no general teaching on war."
+  }
+ ]
+}

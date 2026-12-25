@@ -1,0 +1,381 @@
+{
+ "schema_version": 1,
+ "work_key": "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/questions-and-answers-of-an-orthodox-to-a-papist-manuscript",
+ "file": "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882.txt",
+ "title": "Questions and answers of an Orthodox to a papist (1603)",
+ "row_ids": [
+  "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882--questions-and-answers-of-an-orthodox-to-a-papist-1603",
+  "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t7-rus_giltebrandt1882--questions-and-answers-of-an-orthodox-to-a-papist-1603-2"
+ ],
+ "work_lines": [
+  1511,
+  7432
+ ],
+ "in_brief": "A question-and-answer dialogue headed 1603, in which an Orthodox speaker answers a papist. It argues one side and was first printed in 1882 from a manuscript. The held machine-read copy needs checking against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1882 editors present the work as written by an Orthodox. Their preface gives him no name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "Это сочинене написано православнымь"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The work is headed 1603. In the text, the Orthodox speaker calls the current year 603, meaning 1603, when discussing the date of Easter.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1512,
+     "words": "ПРАВОСЛАВНОМУ ЗЪ ПАПЕЖНИКОМЪ 1603 годл"
+    },
+    {
+     "line": 6351,
+     "words": "А то и теперъ року того 603"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a dialogue in questions and answers. A speaker called the papist puts questions or objections, and an Orthodox speaker answers, often at length.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1511,
+     "words": "ВОПРОСЫ И ОТВБЪТЫ"
+    },
+    {
+     "line": 1713,
+     "words": "Православный: Если о"
+    },
+    {
+     "line": 1678,
+     "words": "Напродъ—папьжникъ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The editors call it a popular work meant to circulate among the West Russian Orthodox of that time, as a defence against Latin attraction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 120,
+     "words": "сочиненшя, предназначеннаго для обращешя въ тогдашней Западно-Русекой"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The editors say the work does not set out to answer any known Roman Catholic book.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "Сочинене это не им"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It argues one side. The Orthodox speaker defends the Eastern church and rejects papal headship; the papist's questions are part of the Orthodox author's own composition.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 114,
+     "words": "Это сочинене написано православнымь"
+    },
+    {
+     "line": 1823,
+     "words": "ся, ани естъ. Слушне-жь теды и мы,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "It is printed in Cyrillic in the Ruthenian and Church Slavonic mix of the western Rus lands, with Latin quoted here and there.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2073,
+     "words": "Православный: Поневажь теды"
+    },
+    {
+     "line": 2347,
+     "words": "«Ош сипсие уш® еззе зализ»"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Printed for the first time in 1882, at the head of volume 7 of the Russian Historical Library, edited under Petr Hiltebrandt of the Archaeographic Commission.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 112,
+     "words": "Во тлавв помфщена рукопись, относящаяся къ 1603 тоду и въ"
+    },
+    {
+     "line": 233,
+     "words": "подъ редакщею Члена Коммисси, Петрл ГИЛЬТЕБРАНДТА"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The editors printed it from a manuscript of the Moscow Synodal Library, number 271 in the Gorsky and Nevostruev description.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7435,
+     "words": "Печатано по рукописи Московской Синодальной Бибмотеки"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "The text quotes Catholic writers by name and date, Piotr Skarga's book of 1577 and Benedykt Herbest's of 1586, to argue that the popes added 'and from the Son' to the creed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2410,
+     "words": "Зъ-межи которыхъ одинъ, наймя Петръ"
+    },
+    {
+     "line": 2416,
+     "words": "А друмй Бенедиктъ Гербестъ"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The editors note that some passages agree almost word for word with the 1588 work of the Ostroh priest Vasyl, printed later in the same volume.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "стоящей книги, предетавляеть нЪкоторыя буквально-сходныя"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The opening list of chapter titles is faulty. The editors say one title is wrongly repeated, which left the fiftieth place without its name.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1689,
+     "words": "37-я глава посвящена, какъ и 86-я"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held copy is uncorrected machine-read text. Latin and Polish words are garbled, and near the end two columns run together, so wording needs checking against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2347,
+     "words": "«Ош сипсие уш® еззе зализ»"
+    },
+    {
+     "line": 7083,
+     "words": "ного послушенства отводятъ овечки, мо-| Папежникъ"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editors' preface, lines 100-230; opening, lines 1511-1700; closing note, lines 7432-7450"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The added words 'and from the Son' in the creed",
+   "ref": "Question 13",
+   "lines": [
+    2342,
+    2578
+   ],
+   "anchor": {
+    "line": 2351,
+    "words": "Православный: Яко-живъ"
+   },
+   "speaker": "The Orthodox speaker, answering the papist",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "An Orthodox answer that Athanasius did not teach the Spirit's procession from the Son, and that popes added the words against the councils' ban on changing the creed.",
+   "limit": "A polemical case from one side around 1603; its history of Athanasius and of who added the words is the author's argument. Quoted authorities need checking."
+  },
+  {
+   "id": "p2",
+   "label": "Peter, the rock and the bishop of Rome",
+   "ref": "Question 14",
+   "lines": [
+    2583,
+    2872
+   ],
+   "anchor": {
+    "line": 2613,
+    "words": "Православный: Признаваю же одина есть"
+   },
+   "speaker": "The Orthodox speaker, after the papist's case from Matthew 16",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "The reply: there is one universal church with Christ as head; the rock is Peter's confession; the other apostles and bishops received the same power; no local church, Rome included, owns that unity.",
+   "limit": "Orthodox polemic. The papist's argument is stated only to be answered. Its citations of the fathers are the author's readings."
+  },
+  {
+   "id": "p3",
+   "label": "Patriarchs who pay the Turks for their seats",
+   "ref": "Question 16",
+   "lines": [
+    2964,
+    3120
+   ],
+   "anchor": {
+    "line": 2974,
+    "words": "Православный: Якомъ вынишей повз"
+   },
+   "speaker": "The Orthodox speaker, answering a charge of simony",
+   "questions": [
+    "C6.S1",
+    "C10.S6"
+   ],
+   "establishes": "The author grants that money is sometimes paid to the Turk at a patriarch's entry, says it comes from common church funds for the church's peace, and calls Roman patronage far worse.",
+   "limit": "A defence by an involved party, not a neutral account of how patriarchs were chosen or what was paid."
+  },
+  {
+   "id": "p4",
+   "label": "Purgatory and prayer for the dead",
+   "ref": "Questions 26 to 29 (some numbers damaged in the scan)",
+   "lines": [
+    4427,
+    4815
+   ],
+   "anchor": {
+    "line": 4454,
+    "words": "Православный: НигдЪ во святыхь"
+   },
+   "speaker": "The Orthodox speaker, answering the papist",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "The author rejects a purgatorial fire and repentance after death, traces the idea to Origen, yet defends prayers and alms for the dead, offered to move the Judge before the final sentence.",
+   "limit": "One Ruthenian Orthodox writer's argument against Rome. It is not a statement of all Eastern teaching."
+  },
+  {
+   "id": "p5",
+   "label": "Married parish priests",
+   "ref": "Question 41 (number damaged in the scan)",
+   "lines": [
+    6051,
+    6260
+   ],
+   "anchor": {
+    "line": 6090,
+    "words": "Православный: Правда, ижъ подъ часъ"
+   },
+   "speaker": "The Orthodox speaker, after the papist's charge that wives keep priests unlearned",
+   "questions": [
+    "C6.S6"
+   ],
+   "establishes": "The author defends one marriage for priests from 1 Timothy, Titus and church canons, denies that priests may remarry, and says Rome took wives from its clergy.",
+   "limit": "A polemical account. Its history of popes and dates for clerical celibacy in the West is the author's claim."
+  },
+  {
+   "id": "p6",
+   "label": "The new calendar and the date of Easter",
+   "ref": "Question 42",
+   "lines": [
+    6265,
+    6433
+   ],
+   "anchor": {
+    "line": 6285,
+    "words": "Православный: То розумЪю, же тоть"
+   },
+   "speaker": "The Orthodox speaker, answering on the Gregorian calendar",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "The author rejects the calendar of Gregory XIII, appealing to the Council of Nicaea, Antioch's canon and the apostolic canon against keeping Pascha with the Jews.",
+   "limit": "An Orthodox view from 1603. The astronomy and arithmetic are the author's and were disputed by the other side."
+  },
+  {
+   "id": "p7",
+   "label": "Bishops who joined Rome",
+   "ref": "Question on the metropolitan and bishops who submitted to the pope",
+   "lines": [
+    6860,
+    7081
+   ],
+   "anchor": {
+    "line": 6871,
+    "words": "Православный: Признаваю и розумЪю"
+   },
+   "speaker": "The Orthodox speaker, answering the papist",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "The author says the bishops who went over to Rome broke their oath and the canons, bought their seats, were never true pastors, and need not be obeyed.",
+   "limit": "A hostile party's verdict on these bishops soon after the union; it does not give the bishops' own reasons. The scan's columns are mixed at the end."
+  },
+  {
+   "id": "p8",
+   "label": "Sending children to Catholic schools",
+   "ref": "Question 49 to the end",
+   "lines": [
+    7083,
+    7432
+   ],
+   "anchor": {
+    "line": 7127,
+    "words": "Православный: Ачколвекъ нашего"
+   },
+   "speaker": "The Orthodox speaker, then the papist, then the Orthodox speaker to the close",
+   "questions": [
+    "C8.S7",
+    "C12.S3"
+   ],
+   "establishes": "Some Orthodox, the author admits, send children to Latin schools under pressure of courts and assemblies; he does not praise it, and asks that children first learn faith and the fear of God.",
+   "limit": "One writer's concern and ideal. It does not show how many sent children or what Orthodox schools taught. Some lines near the start are column-mixed."
+  }
+ ]
+}

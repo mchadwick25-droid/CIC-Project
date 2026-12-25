@@ -221,7 +221,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "Framing comments, footnotes and end matter are not Joel's. The Translator breaks into the storm story in square brackets, and speaks in his own voice from line 3383. Keep these apart from Joel's words.",
+   "statement": "Footnotes and most end matter are not Joel's, though he helped write the farewell letter printed there. The Translator breaks into the storm story in square brackets, and speaks for himself from line 3383.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -236,6 +236,10 @@
     {
      "line": 3385,
      "words": "the translator, to add a few"
+    },
+    {
+     "line": 3475,
+     "words": "by Joel himself, or rather by him in conjunction"
     }
    ]
   },
@@ -334,7 +338,7 @@
   {
    "id": "c16",
    "field": "perspective",
-   "statement": "The introduction is mission advocacy. It offers Joel as proof that missions succeed when converts become preachers themselves, and calls the people such men came from a \"cannibal nation\".",
+   "statement": "The introduction is mission advocacy. It counts missions most successful when converts themselves become preachers, offers Joel as an example, and says such men were raised up out of a \"cannibal nation\".",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

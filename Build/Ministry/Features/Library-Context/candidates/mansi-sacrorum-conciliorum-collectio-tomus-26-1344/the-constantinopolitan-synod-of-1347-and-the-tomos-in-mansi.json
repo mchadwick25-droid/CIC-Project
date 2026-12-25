@@ -8,7 +8,7 @@
  ],
  "work_lines": [
   10181,
-  20070
+  20232
  ],
  "in_brief": "Two Constantinople church synods as printed in a Latin collection: a 1347 removal of a patriarch, told by editors and an emperor, and a later tome backing Gregory Palamas. They show how emperors, bishops and monks acted. The editors are hostile.",
  "claims": [
@@ -92,8 +92,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 10326,
-     "words": "fingendum eft. Tertia hec eft fynodus CPtana"
+     "line": 10329,
+     "words": "in Barlaami &.Acindyni partes inclinare"
     },
     {
      "line": 12565,
@@ -228,6 +228,23 @@
      "words": "cui indicendz caufam prebuit Johannes Caleca"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "occasion",
+   "statement": "The first 1347 notice says Patriarch John was deposed for embracing Barlaam's teachings, under Empress Anna and her son. Isidore replaced him, with Emperor Cantacuzenus also agreeing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10194,
+     "words": "archa, eo quod Barlaami dogmata complexus"
+    },
+    {
+     "line": 10205,
+     "words": "cha throno deturbatur, & Ifidorus annuente"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -347,7 +364,7 @@
     "C6.S7"
    ],
    "establishes": "He accepts the tome without examining it further, anathematises what it anathematises, pledges to act by word and deed against opponents and to favour adherents, calling himself the Church's defender.",
-   "limit": "One ruler's declared intention, added after the synod. It does not show what he later did."
+   "limit": "One ruler's declared intention, dated only to February of a seventh indiction and added after the synod. It does not show what he later did."
   }
  ]
 }

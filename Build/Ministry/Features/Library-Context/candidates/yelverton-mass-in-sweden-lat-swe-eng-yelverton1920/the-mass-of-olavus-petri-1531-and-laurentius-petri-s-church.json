@@ -1,0 +1,432 @@
+{
+ "schema_version": 1,
+ "work_key": "yelverton-mass-in-sweden-lat-swe-eng-yelverton1920/the-mass-of-olavus-petri-1531-and-laurentius-petri-s-church",
+ "file": "yelverton_mass-in-sweden-lat-swe-eng_yelverton1920.txt",
+ "title": "The Swedish mass of Olavus Petri (1531) and the 1571 Church Order of Laurentius Petri, in Yelverton's edition",
+ "row_ids": [
+  "yelverton_mass-in-sweden-lat-swe-eng_yelverton1920--mass-of-olavus-petri-and-laurentius-petri"
+ ],
+ "work_lines": [
+  1602,
+  4545
+ ],
+ "in_brief": "Olavus Petri's Swedish mass of 1531 and extracts from Archbishop Laurentius Petri's Church Order of 1571, printed with Yelverton's English and introductions. They give an evangelical Swedish order of service and a church rule on the sacrament that sets aside masses for the dead.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The first text is the Swedish mass of Olavus Petri. Yelverton calls the invitation, confession and exhortation Olavus's own compositions, and the Preface probably his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1762,
+     "words": "compositions  include  the  Invitation"
+    },
+    {
+     "line": 1616,
+     "words": "THE  MASS  OF  OLAVUS  PETRI."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The second set of texts is from Archbishop Laurentius Petri's Church Order of 1571. Yelverton calls it the final result of his work on the liturgy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3842,
+     "words": "final  result  of  his  liturgical  studies"
+    },
+    {
+     "line": 3857,
+     "words": "1571,  came  his  most  important  work"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Olavus's mass bears the date 1531 and was printed at Stockholm. Yelverton thinks a Swedish mass had been in use in Olavus's church for some years before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1673,
+     "words": "which  bears  the  date  1531"
+    },
+    {
+     "line": 1674,
+     "words": "vernacular  mass  had  been  in  use  for  some  years"
+    },
+    {
+     "line": 310,
+     "words": "Stockholm,  MDXXXL"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Yelverton says it is probably never to be settled whether the 1531 office is the mass sung at Olavus's wedding in 1525, unless more evidence appears.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1685,
+     "words": "the  point  will  probably  never  be  settled"
+    },
+    {
+     "line": 1678,
+     "words": "mass  used  at  Olavus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Yelverton reports that Olavus's introduction to the 1531 mass attacks two things in the Latin mass: the use of Latin and the Roman conception of the canon.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1687,
+     "words": "combats  some  of  the  conceptions  underlying"
+    },
+    {
+     "line": 1693,
+     "words": "Roman  conception  of  the  Canon  Missae"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "dependency",
+   "statement": "Yelverton says Olavus based his office on the medieval Latin mass, guided by German models that supplied many details of his plan.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1730,
+     "words": "as  a  basis  for  his  Swedish  office  the  medieval  Latin  mass"
+    },
+    {
+     "line": 1731,
+     "words": "guided  by  reference  to  German"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Compared with the medieval mass, Yelverton says, Olavus left out the Offertory and cut the canon to the story of the Institution.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1750,
+     "words": "the  Offertory,  to  which"
+    },
+    {
+     "line": 1752,
+     "words": "limited  to  the  bare  narration  of  the  Institution"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "Olavus's mass is a service text for priest and people, with rubrics saying what is said, sung or read. The Church Order extracts are rules about the sacrament and the mass, not a full service.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2007,
+     "words": "when  the  priest  and  people  are"
+    },
+    {
+     "line": 4155,
+     "words": "Therefore  also  all  masses  in"
+    },
+    {
+     "line": 4279,
+     "words": "mass  he  is  to  follow  the  manner"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "Olavus's rubrics direct the celebrating priest, and the service addresses the assembled people in Swedish as brothers and sisters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1998,
+     "words": "Forst  thd  presten  och  folket"
+    },
+    {
+     "line": 2043,
+     "words": "Dear  friends,  brothers  and"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Both texts are printed in the original Swedish with Yelverton's English beside it. The Church Order extracts allow some parts to be said or sung in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2004,
+     "words": "An  Evangelical  mass  is  celebrated  in  Swedish"
+    },
+    {
+     "line": 3945,
+     "words": "Om  Herrans  Natward"
+    },
+    {
+     "line": 4270,
+     "words": "privately  with  the  Latin  Confiteor"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Yelverton's English is, in his words, a close translation in modern English without much regard to literary effect. His volume was issued by the Henry Bradshaw Society and printed in 1920.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 188,
+     "words": "advisable  to  give  a  close  translation"
+    },
+    {
+     "line": 83,
+     "words": "ERIC  ESSKILDSEN  YELVERTON,  M.A.,  B.D.,"
+    },
+    {
+     "line": 37,
+     "words": "HENRY    BRADSH/"
+    },
+    {
+     "line": 50,
+     "words": "ISSUED  TO  MEMBERS  FOR  THE  YEAR  1919"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The section headings in angle brackets, such as Preparation and Lections, are the editor's own divisions and are not in the original texts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "of  course  the  headings  do  not  appear  in  the  originals"
+    },
+    {
+     "line": 167,
+     "words": "divisions  being  distinguished  by  angular  brackets"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Only extracts from two chapters of the 1571 Church Order are printed here, one on the Lord's Supper and one on the ordering of the mass.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3936,
+     "words": "I.  Extracts  from  the  Chapter"
+    },
+    {
+     "line": 3939,
+     "words": "IT.  Extracts  from  the  Chapter"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The Church Order writes against past abuse of the sacrament, teaches that Christ's true body and blood are received with bread and wine, and sets aside masses for the dead.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3990,
+     "words": "there  hath  been  very  considerable  abuse"
+    },
+    {
+     "line": 4008,
+     "words": "very  Body  and  Blood  of  our"
+    },
+    {
+     "line": 4170,
+     "words": "Masses  shall  not  be  celebrated  for  the  dead"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Yelverton says Olavus's mass was revised five times before the 1571 Church Order, and that Laurentius seems to have had a hand in most of these revisions. The text printed here is the 1531 one.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3545,
+     "words": "mass  was  revised  five  times  in  all  before  Laurentius"
+    },
+    {
+     "line": 1673,
+     "words": "which  bears  the  date  1531"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "occasion",
+   "statement": "Yelverton says that when Calvinism reached Sweden Laurentius declared for Lutheranism in 1567. The Church Order's introduction argues against Papists on one side, and Anabaptists, Zwinglians and Calvinists on the other.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3852,
+     "words": "of  Calvinism  caused  him  to  make  a  declaration"
+    },
+    {
+     "line": 3881,
+     "words": "the  one  hand  against  Papists"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Invitation, confession and forgiveness",
+   "ref": "Olavus, 1531: Preparation",
+   "lines": [
+    1995,
+    2200
+   ],
+   "anchor": {
+    "line": 2046,
+    "words": "celebrate  the  supper  of  our  lord"
+   },
+   "speaker": "The priest and people, in Olavus Petri's service",
+   "questions": [
+    "C7.S5",
+    "C4.S1"
+   ],
+   "establishes": "The service opens with an invitation to the supper, a confession of sin said by each person, and a prayer asking God's forgiveness.",
+   "limit": "Words set for use in the service. They show what was to be said, not how any congregation received it."
+  },
+  {
+   "id": "p2",
+   "label": "Preface with the words of Institution",
+   "ref": "Olavus, 1531: Preface and Canon",
+   "lines": [
+    2466,
+    2645
+   ],
+   "anchor": {
+    "line": 2521,
+    "words": "Verily  it  is  meet  right  and"
+   },
+   "speaker": "The priest",
+   "questions": [
+    "C7.S2",
+    "C1.S3"
+   ],
+   "establishes": "Thanksgiving for Christ's death in the place of sinners runs directly into the narrative of the supper, with the bread and cup lifted up.",
+   "limit": "A liturgical prayer. It states the church's thanksgiving, not an argued doctrine of the sacrament."
+  },
+  {
+   "id": "p3",
+   "label": "Exhortation before communion",
+   "ref": "Olavus, 1531: Communion",
+   "lines": [
+    2760,
+    2945
+   ],
+   "anchor": {
+    "line": 2818,
+    "words": "we  should  (each  in  his"
+   },
+   "speaker": "The priest",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The priest may urge self-examination, remembrance of Christ's death and firm trust, promising forgiveness and eternal life, before giving bread and cup.",
+   "limit": "Its use is left to the priest's judgment and the time available."
+  },
+  {
+   "id": "p4",
+   "label": "What the supper is and how to use it",
+   "ref": "Church Order 1571: Concerning the Lord's Supper, 1-2",
+   "lines": [
+    3989,
+    4118
+   ],
+   "anchor": {
+    "line": 4008,
+    "words": "very  Body  and  Blood  of  our"
+   },
+   "speaker": "The Church Order (Laurentius Petri)",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The right understanding is that the true body and blood are received with bread and wine; the right use is eating and drinking, not only hearing and seeing.",
+   "limit": "Rules in a Swedish church order of 1571. It calls hearing and seeing good too. Its complaint that people were slow to commune shows the practice it wanted to change."
+  },
+  {
+   "id": "p5",
+   "label": "Private masses, masses for the dead and mass without communicants",
+   "ref": "Church Order 1571: Concerning the Lord's Supper, 3-5",
+   "lines": [
+    4119,
+    4187
+   ],
+   "anchor": {
+    "line": 4170,
+    "words": "Masses  shall  not  be  celebrated  for  the  dead"
+   },
+   "speaker": "The Church Order (Laurentius Petri)",
+   "questions": [
+    "C3.S5",
+    "C7.S2"
+   ],
+   "establishes": "It sets aside private, votive and requiem masses, and forbids celebrating unless someone is there to receive the sacrament.",
+   "limit": "A rule stating what should be done. It does not show how fully it was kept."
+  },
+  {
+   "id": "p6",
+   "label": "Ceremonies kept as free matters",
+   "ref": "Church Order 1571: Ordering of the Mass, 4",
+   "lines": [
+    4440,
+    4473
+   ],
+   "anchor": {
+    "line": 4464,
+    "words": "may  we  freely"
+   },
+   "speaker": "The Church Order (Laurentius Petri)",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Elevation, vestments, altars, altar cloths and lights may be freely kept as optional things, though other countries have set them aside, and may be changed if circumstances require.",
+   "limit": "The position of this Swedish church order in 1571, on what it treats as optional."
+  }
+ ]
+}

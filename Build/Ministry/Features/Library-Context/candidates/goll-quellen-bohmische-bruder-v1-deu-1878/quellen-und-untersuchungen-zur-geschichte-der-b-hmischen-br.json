@@ -33,7 +33,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "Printed in Prague in 1878. Its oldest document on the first priests is a letter of the Brethren to Rokycana dated 1468 by Goll.",
+   "statement": "Printed in Prague in 1878. Goll calls the Brethren's fourth letter to Rokycana, of 1468, the first report of the 1467 election synod.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -44,6 +44,10 @@
     {
      "line": 4764,
      "words": "IV. Schreiben der Brüder an Rokycana (1468)"
+    },
+    {
+     "line": 1188,
+     "words": "Bericht über die Wahlsynode des Jahres 1467"
     }
    ]
   },
@@ -125,6 +129,10 @@
     {
      "line": 60,
      "words": "Druck und Verlag von J. Otto."
+    },
+    {
+     "line": 9,
+     "words": "readable, with scattered letter errors"
     }
    ]
   },
@@ -156,7 +164,7 @@
   },
   {
    "id": "c10",
-   "field": "dependency",
+   "field": "uncertainty",
    "statement": "Goll concludes that the first confirmation by an old Waldensian priest was not enough, so Michael was sent to the Waldensian bishop Stephen.",
    "basis": "editor",
    "confidence": "Contested",
@@ -187,13 +195,47 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "In the Brethren's public apology, Goll notes, the words saying the old Waldensian priest himself gave confirmation are dropped, unlike their letter to Rokycana.",
+   "statement": "In the Brethren's public apology, Goll notes, the words saying the old Waldensian priest himself gave confirmation are dropped, unlike their fourth letter to Rokycana.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1343,
      "words": "denser Priester, die Bestätigung zu Theil geworden, so entfällt hier"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Goll reports that the scholar Gotthard Lechler held the whole story of ordination taken over from the Waldensians to be \"critically very doubtful\".",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 502,
+     "words": "Ein bedeutender Forscher, Prof. Gotthard"
+    },
+    {
+     "line": 504,
+     "words": "kritisch sehr zweifelhaft"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "A fire at Leitomischl in 1546 damaged the Brethren's library. Goll says surviving copies were used to rebuild the archive, so its early letters come through sixteenth-century transcription.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 653,
+     "words": "aber die grosse"
+    },
+    {
+     "line": 656,
+     "words": "Abschriften der zu Grunde ge"
     }
    ]
   }
@@ -207,7 +249,7 @@
  "passages": [
   {
    "id": "p1",
-   "label": "Choosing the first three priests by lot, then confirmation",
+   "label": "Choosing the first three priests, then confirmation",
    "ref": "Appendix A, fourth letter, 1468",
    "lines": [
     4764,
@@ -223,8 +265,8 @@
     "C6.S4",
     "C6.S9"
    ],
-   "establishes": "The Brethren's account: prayer and fasting, nine chosen, three marked by lot, then hands laid on them by an old Waldensian with their Roman-ordained priest involved.",
-   "limit": "Their own defence to Rokycana, in Goll's German; the confirmation passage is compressed, and later accounts differ."
+   "establishes": "The Brethren's account: prayer and fasting, nine chosen, the choice falling on three, then hands laid on them by an old Waldensian. A priest of Roman ordination was also taken for the confirmation.",
+   "limit": "Their own defence to Rokycana, in Goll's German. Goll says the lot is hinted at rather than described, the Roman priest's part is unclear, and later accounts differ."
   },
   {
    "id": "p2",
@@ -232,7 +274,7 @@
    "ref": "Appendix E, letter to Lord Albrecht",
    "lines": [
     5433,
-    5459
+    5478
    ],
    "anchor": {
     "line": 5437,
@@ -243,7 +285,7 @@
     "C6.S9",
     "C6.S4"
    ],
-   "establishes": "They reject the Waldensian label: two Waldensians joined them, an old priest and Stephen, who was burned at Vienna before the matter was completed.",
+   "establishes": "They say they did not join the Waldensians; rather some joined them: an old priest, and a second, Stephen, who was willing but was burned at Vienna.",
    "limit": "Written to ward off condemnation as heretics, so the denial serves a defence; Goll dates it to Rokycana's lifetime."
   },
   {
@@ -252,7 +294,7 @@
    "ref": "Appendix F, tract on the Roman church",
    "lines": [
     5483,
-    5610
+    5622
    ],
    "anchor": {
     "line": 5483,
@@ -264,7 +306,7 @@
     "C6.S9",
     "C9.S1"
    ],
-   "establishes": "Why they left Roman and Utraquist priests, looked to India, Greeks and others, met Waldensians, and did not join them, faulting their priests' hoarded wealth and accommodation.",
+   "establishes": "Why they left the priests around them, looked to India, the Greeks and others, and did not find apostolic origin among the Waldensians: some admitted falling away, and their priests stored wealth.",
    "limit": "Goll doubts Gregor wrote it and dates it about 1471 to 1473; it is the Brethren's view of the Waldensians."
   },
   {
@@ -284,8 +326,8 @@
     "C6.S1",
     "C6.S9"
    ],
-   "establishes": "Fifty or so met at Lhotka, drew slips, and by acclamation gave the priest Michael power to ordain; rank among bishops was then set by lot.",
-   "limit": "Written some sixty years later by a Brethren leader; this account names Michael, not a Waldensian, as ordainer."
+   "establishes": "Some fifty met at Lhotka, drew slips for three men, and by all rising gave the priest Michael power to confirm them; precedence was then set by lot.",
+   "limit": "Written some sixty years later by a Brethren leader and printed here with omissions. Michael is the ordainer; Goll notes that Lukas here grants the Waldensians no share."
   },
   {
    "id": "p5",
@@ -293,19 +335,19 @@
    "ref": "Appendix L, Summa of 1556",
    "lines": [
     6665,
-    6785
+    6779
    ],
    "anchor": {
     "line": 6665,
     "words": "Relatum est tandem nostratibus"
    },
-   "speaker": "A Brethren historical summary",
+   "speaker": "A Brethren summary, which Goll attributes to Blahoslav",
    "questions": [
     "C6.S4",
     "C10.S6"
    ],
    "establishes": "Brethren envoys were welcomed by Waldensian bishops, then faulted them for attending Roman churches and hoarding money; union failed after Waldensians told priests, and persecution followed.",
-   "limit": "Composed about ninety years on, from the Brethren side; the Waldensians' replies are as this Latin summary reports them."
+   "limit": "Composed about ninety years on, from the Brethren side. Goll finds its matter in an older tract and doubts it counts as a source in its own right here."
   },
   {
    "id": "p6",
@@ -323,7 +365,7 @@
    "questions": [
     "C6.S4"
    ],
-   "establishes": "Brethren said they chose by lot, sent to the Waldensian bishop, who made Michael a bishop, and that Michael then laid down his Roman priesthood.",
+   "establishes": "Brethren said they chose by lot, sent to the Waldensian bishop, who made Michael a bishop, and that Michael then laid down his Roman priesthood and was ordained anew.",
    "limit": "Recorded by a hostile questioner, though Goll judges it objective and credible; the wording reaches us through German translation."
   }
  ]

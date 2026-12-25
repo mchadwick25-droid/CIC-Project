@@ -296,7 +296,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "The 1347 tome is damaged. The editors report eleven lines erased and one cut out where it turns against the patriarch, and two leaves missing at the end.",
+   "statement": "The manuscript of the 1347 tome is damaged. The editors report eleven lines erased and one cut out where it turns against the patriarch, and two leaves cut out among the closing signatures.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -476,7 +476,7 @@
     "line": 19146,
     "words": "μητροπολίτης Σίδης"
    },
-   "speaker": "A patriarch and his synod; the previous patriarch had condemned Cyril",
+   "speaker": "A patriarch and his synod; Cyril had been condemned under the previous patriarch",
    "questions": [
     "C6.S5"
    ],

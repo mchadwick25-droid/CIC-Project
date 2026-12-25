@@ -277,7 +277,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "A note after each letter names its source. Some come from manuscripts, others from the old printed Latin correspondence. The end of one letter is restored from a Latin translation.",
+   "statement": "Notes after the letters name their sources. Some come from manuscripts, others from the old printed Latin correspondence. The end of one letter is restored from a Latin translation.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

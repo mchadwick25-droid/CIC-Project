@@ -1,0 +1,461 @@
+{
+ "schema_version": 1,
+ "work_key": "perrin-history-ancient-christians-valleys-alps-184/history-of-the-old-waldenses-anterior-to-the-reformation-and",
+ "file": "perrin_history-ancient-christians-valleys-alps_1847.txt",
+ "title": "Histories of the Old Waldenses and Albigenses, with their doctrine and discipline (Perrin, in English)",
+ "row_ids": [
+  "perrin_history-ancient-christians-valleys-alps_1847--perrin-history-of-the-old-waldenses-and-albigenses-english"
+ ],
+ "work_lines": [
+  1122,
+  16680
+ ],
+ "in_brief": "Jean Paul Perrin's Protestant history of the Waldenses and Albigenses, dedicated in 1618, in English in an 1847 Philadelphia printing. It defends them as the church before the Reformation and prints confessions, a catechism and rules. Some documents' dates and wording are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Jean Paul Perrin, of Lyon, wrote the histories of the Waldenses and Albigenses printed here. His dedication is signed at Nyons in Dauphiny.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1204,
+     "words": "John  Paul  Perrin."
+    },
+    {
+     "line": 1206,
+     "words": "Nyons  in  Dauphiny,"
+    },
+    {
+     "line": 795,
+     "words": "This  celebrated  history  by  Jean  Paul  Perrin,  of  Lyons"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The dedication is dated 1 January 1618. The volume in hand is a Philadelphia printing of 1847.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1207,
+     "words": "January  1,  1618"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1847"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Perrin dedicates the book to Duke Francis de Bonne, marshal and constable of France, saying the most populous Waldensian churches lie within his government.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1133,
+     "words": "DUKE    FRANCIS    DE    BONNE"
+    },
+    {
+     "line": 1139,
+     "words": "This  History  of  right  belongs  to  you"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Perrin's preface takes up opponents who ask where the true church was before the Reformation, and offers this history as the answer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1237,
+     "words": "This  History  of  the  Christians,  called  Albigenses  and"
+    },
+    {
+     "line": 1285,
+     "words": "Without  reason  then  is  it  demanded"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A defending history: narrative of origins and persecutions, with confessions of faith, a catechism and rules of discipline, drawn partly from inquisitors' records and Waldensian writings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1266,
+     "words": "The  writings  of  the  Waldemes  and  AUngenses"
+    },
+    {
+     "line": 3500,
+     "words": "Confenions  of  the  Faith  of  the  Waldense"
+    },
+    {
+     "line": 14528,
+     "words": "The ditcipline under which the Waldeiite"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Perrin writes as a Protestant advocate. He holds that these Christians professed a religion conformable to scripture and to the doctrine of the Reformed churches.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1248,
+     "words": "altogether  conformable  to  the  word  of  God"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "An editor's preface by Dr. Bray says Perrin wrote the history in French. The text here is English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 795,
+     "words": "This  celebrated  history  by  Jean  Paul  Perrin,  of  Lyons,  was  written  in"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "Bray says an older English translation was outdated, so the history is \"here rendered anew\". The repository's file header instead calls it the translation of 1624.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 797,
+     "words": "is  here  rendered  anew"
+    },
+    {
+     "line": 2,
+     "words": "in the English translation first printed in London in 1624"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The 1847 publishers say they kept Bray's work entire and added modern material in appendices. Its history of the Vaudois is not Perrin's but comes from Boyer and others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 695,
+     "words": "it  was  determined  to  issue  tlie  work  by  Dr.  Bray  entire"
+    },
+    {
+     "line": 17072,
+     "words": "given  the  account  just  as  I  found  it  in  Boyer"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "dependency",
+   "statement": "Perrin says inquisitors' records long kept by the archbishops of Embrun, saved when that city was taken, reached him through Vulcon, a counsellor at Grenoble.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1152,
+     "words": "The  Archbishops  of  Uiat"
+    },
+    {
+     "line": 1166,
+     "words": "recovered  those  documents  and  delivered  them  into  our"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Perrin also used old Waldensian books and memoirs gathered by Vignaux, who says he preached among the valley churches for nearly forty years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2959,
+     "words": "having  been  sent  amon"
+    },
+    {
+     "line": 2972,
+     "words": "memoirs,  whicl^  he  wrote  concerning  the  Waldenses"
+    },
+    {
+     "line": 2987,
+     "words": "remitted  to  me,  to  furnish"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Footnotes by other hands sit inside the text. One signed Bray corrects Perrin: it says the valley churches existed long before Waldo and were not founded by him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1709,
+     "words": "But  Waldo  was  not  the  founder  of  the  Churches  of  the  Valleys"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Montet, writing in 1885 on Perrin's French history, charges him with altering Waldensian documents, among them the papers of the pastor Morel.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9308,
+     "words": "Mais ces falsifications ne suffisent point"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9399,
+     "words": "ont été falsifiés par Perrin"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The volume says its confession of faith comes from manuscripts dated 1120. Montet says it is drawn from much later documents, including Morel's, and was only later given that date.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 12961,
+     "words": "copied  out  of  inannecripu,  bearing  date"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9343,
+     "words": "qui est tirée de documents"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9414,
+     "words": "assigne cette dernière date à la confession de foi"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Perrin dates the Angrogne assembly to 12 September 1535. Montet dates the synod of Angrogne to 12 September 1532, and says Perrin altered the text of its decisions.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 5265,
+     "words": "on  September  12,  in  the  year  1535"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9126,
+     "words": "synode d'Angrogne décidait"
+    },
+    {
+     "file": "montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885.txt",
+     "line": 9406,
+     "words": "texte des décisions du synode d'Angrogne"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages, publishers' and Bray's introductions, dedication and preface, lines 60-1370; found where the dedication was signed, not where the history was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Where was the church before the Reformation?",
+   "ref": "Perrin's preface",
+   "lines": [
+    1210,
+    1293
+   ],
+   "anchor": {
+    "line": 1285,
+    "words": "Without  reason  then  is  it  demanded"
+   },
+   "speaker": "Perrin",
+   "questions": [
+    "C6.S4"
+   ],
+   "establishes": "Perrin argues that people persecuted by the popes, holding the creeds, scripture, two sacraments and a discipline, were the church in the ages before the Reformation.",
+   "limit": "A statement of Perrin's thesis, made to answer Roman opponents. It announces the argument; it is not itself evidence for it."
+  },
+  {
+   "id": "p2",
+   "label": "Two confessions of faith",
+   "ref": "Part I, Book I, ch. 12",
+   "lines": [
+    3498,
+    3704
+   ],
+   "anchor": {
+    "line": 3507,
+    "words": "We  believe  and  do  firmly  hold  all  that  which  is  contained"
+   },
+   "speaker": "The confessions, printed by Perrin",
+   "questions": [
+    "C5.S1",
+    "C3.S5",
+    "C7.S2",
+    "C2.S3"
+   ],
+   "establishes": "Two confessions affirm the Apostles' Creed and the Trinity, name Christ the only mediator, and hold two sacraments. The first lists canonical and apocryphal books and denies purgatory.",
+   "limit": "Presented as old. Footnotes name printed sources and Morel's memorials; Montet says a confession with these points rests on Reformation-period papers.",
+   "read_with": "c14"
+  },
+  {
+   "id": "p3",
+   "label": "Life and teaching of children in Dauphiny",
+   "ref": "Part I, Book II, ch. 3",
+   "lines": [
+    4183,
+    4241
+   ],
+   "anchor": {
+    "line": 4212,
+    "words": "their  children  are  no  sooner  weaned"
+   },
+   "speaker": "Perrin",
+   "questions": [
+    "C7.S3",
+    "C8.S7"
+   ],
+   "establishes": "Perrin describes the Pragela valley: children taught the faith from weaning, pastors visiting remote pastures, prayer at night and morning, discipline and schools.",
+   "limit": "Praise by a defender, partly resting on Vignaux, a pastor there. It mixes Perrin's own time with claims about ancestors."
+  },
+  {
+   "id": "p4",
+   "label": "The Angrogne articles",
+   "ref": "Part I, Book II, ch. 4",
+   "lines": [
+    5228,
+    5420
+   ],
+   "anchor": {
+    "line": 5267,
+    "words": "had  sent  George  Morel  and  Peter  Mascon"
+   },
+   "speaker": "Perrin, reporting the assembly",
+   "questions": [
+    "C4.S3",
+    "C4.S4",
+    "C7.S5"
+   ],
+   "establishes": "After hearing what Oecolampadius and Bucer told their envoys, family heads and pastors swore to articles on election, free will, confession, fasting, marriage and two sacraments.",
+   "limit": "The position after contact with the Reformers. Perrin calls it agreeable to inherited teaching; the date and wording are disputed.",
+   "read_with": "c15"
+  },
+  {
+   "id": "p5",
+   "label": "The Calabrian Waldenses destroyed",
+   "ref": "Part I, Book II, ch. 7",
+   "lines": [
+    6182,
+    6450
+   ],
+   "anchor": {
+    "line": 6190,
+    "words": "certain  wild  and  uncultivated  lands"
+   },
+   "speaker": "Perrin",
+   "questions": [
+    "C9.S1",
+    "C9.S2"
+   ],
+   "establishes": "Perrin tells of settlers from Dauphiny in Calabria, their years under protecting lords, then torture, killings and burnings after 1560; some yielded, others refused.",
+   "limit": "A Protestant martyr narrative. The figures and torture details are Perrin's; this passage gives little sign of where he got them."
+  },
+  {
+   "id": "p6",
+   "label": "Who the Albigenses were, and what they held",
+   "ref": "Albigenses, Book I, ch. 1",
+   "lines": [
+    8031,
+    8173
+   ],
+   "anchor": {
+    "line": 8047,
+    "words": "did  not  differ  from"
+   },
+   "speaker": "Perrin",
+   "questions": [
+    "C3.S5",
+    "C7.S2",
+    "C6.S2"
+   ],
+   "establishes": "Perrin says the Albigenses shared the Waldensian faith, and lists their rejection of Rome's claims, the mass, prayers for the dead, purgatory, saints' invocation and transubstantiation.",
+   "limit": "The identity with the Waldenses is Perrin's claim, made for a Protestant line of witnesses. It is not the Albigenses' own account."
+  },
+  {
+   "id": "p7",
+   "label": "The catechism for the young",
+   "ref": "Doctrine and discipline, Book III, ch. 2",
+   "lines": [
+    13080,
+    13438
+   ],
+   "anchor": {
+    "line": 13086,
+    "words": "Why  has  God  created  you?"
+   },
+   "speaker": "Catechism, minister and child",
+   "questions": [
+    "C4.S1",
+    "C2.S3",
+    "C6.S4",
+    "C7.S3"
+   ],
+   "establishes": "Questions and answers on faith, hope and charity, the commandments, the Trinity, worship and the Lord's Prayer, the church, two sacraments and Christ as sole giver of grace.",
+   "limit": "Printed as ancient. Montet calls this catechism Hussite-Waldensian and says Perrin falsified it, so check its age and wording."
+  },
+  {
+   "id": "p8",
+   "label": "Rules for pastors, youth, alms and conduct",
+   "ref": "Doctrine and discipline, Book III, ch. 7",
+   "lines": [
+    14525,
+    14835
+   ],
+   "anchor": {
+    "line": 14532,
+    "words": "Concerning  Discipline."
+   },
+   "speaker": "The discipline, in the pastors' voice",
+   "questions": [
+    "C6.S1",
+    "C8.S7",
+    "C8.S4"
+   ],
+   "establishes": "Rules for training and receiving pastors by laying on of hands, instructing children, choosing elders, holding alms in common, correcting and excommunicating, marriage, and taverns and dancing.",
+   "limit": "Rules, not a record of how people behaved. The heading says they come from manuscripts centuries older than Luther; no date is shown."
+  }
+ ]
+}

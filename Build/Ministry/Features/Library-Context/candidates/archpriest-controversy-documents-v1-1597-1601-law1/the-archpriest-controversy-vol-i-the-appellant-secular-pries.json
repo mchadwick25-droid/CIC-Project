@@ -289,7 +289,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "Law thinks most of these papers were probably first collected or copied for Richard Bancroft, bishop of London, who followed the quarrel closely. How they reached Petyt's collection is not known.",
+   "statement": "Law thinks it not improbable that most of these papers were first collected or copied for Richard Bancroft, bishop of London, who followed the quarrel closely. How they reached Petyt's collection is not known.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -306,7 +306,7 @@
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "Law reports two papal briefs. That of August 1601 reproved both sides and refused the appeal; that of October 1602 silenced both, but forbade Blackwell to consult the Jesuits.",
+   "statement": "Law says a papal brief signed in August 1601 reproved both sides and refused the appeal. Another, of October 1602, silenced both, but forbade Blackwell to consult the Jesuits.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [

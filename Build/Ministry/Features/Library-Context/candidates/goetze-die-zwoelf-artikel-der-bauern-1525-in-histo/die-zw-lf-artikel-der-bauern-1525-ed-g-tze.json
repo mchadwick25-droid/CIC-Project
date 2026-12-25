@@ -1,0 +1,432 @@
+{
+ "schema_version": 1,
+ "work_key": "goetze-die-zwoelf-artikel-der-bauern-1525-in-histo/die-zw-lf-artikel-der-bauern-1525-ed-g-tze",
+ "file": "goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902.txt",
+ "title": "The Twelve Articles of the Peasants, 1525 (critical text edited by Alfred Götze)",
+ "row_ids": [
+  "goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902--die-zwolf-artikel-der-bauern-1525-ed-gotze"
+ ],
+ "work_lines": [
+  554,
+  2582
+ ],
+ "in_brief": "The peasants' demands of 1525, in German, edited by Götze in 1902 from the many printings. They argue as Christians and offer to drop any demand proved to be against Scripture. Who drafted them, and who printed the text Götze puts first, are disputed.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Götze's 1902 critical edition: an introduction on the printings of 1525, the text of the Twelve Articles from one print, and lists of variant readings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 555,
+     "words": "Kritisch herausgegeben"
+    },
+    {
+     "line": 942,
+     "words": "M. Panzer 2708."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The Articles themselves are a preface to the reader, then numbered demands set out as the main grievances of the peasants and subjects of spiritual and secular lords.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 945,
+     "words": "Dye Grundtlichen Vnd rechten haupt"
+    },
+    {
+     "line": 1031,
+     "words": "Hye nachuolgent die Artickel"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The preface answers those who, because of the gathered peasantry, slander the gospel as a cause of disobedience and revolt.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 974,
+     "words": "uangelion zu schmehn vrsach nemen"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "Who drafted the Articles is disputed. Baumann (1896) argues that Sebastian Lotzer, field secretary of the Baltringen peasants, gave them final form, and reports that people of the time had named Hubmaier or Schappeler.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt",
+     "line": 5412,
+     "words": "iiUebertäufer  ^altl)afar  x^ubmaicr"
+    },
+    {
+     "file": "baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt",
+     "line": 5554,
+     "words": "bie  l^iemmingcr  tiingabc"
+    },
+    {
+     "file": "baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt",
+     "line": 5638,
+     "words": "5U)ölf  9lrtite(  ermeifen  ihn,  ben  ^elbfdjreiber  beo  ^öaltringer  ^laufcuö,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "An editor of Luther's works (1931) says the authorship problem will probably never be solved, noting suggestions of Schappeler, Lotzer, and Hubmaier or a disciple.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "luther_works-v4-selected_various1931.txt",
+     "line": 9724,
+     "words": "Their authorship presents a"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Götze reports the Articles on sale in Ulm on 19 March 1525, and their sale forbidden in Munich by Duke Wilhelm on 24 March.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 597,
+     "words": "Am 19. März wurden die zwölf"
+    },
+    {
+     "line": 598,
+     "words": "Am 24. März"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Götze argues the manuscript was finished by the second week of February, since a late-February Memmingen petition used it (the scan's '1523' cannot fit). The 1931 Luther editor says January or February 1525.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 581,
+     "words": "Wenn wir die Memminger Eingabe"
+    },
+    {
+     "file": "luther_works-v4-selected_various1931.txt",
+     "line": 9721,
+     "words": "date from January or February"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "place",
+   "statement": "Götze holds it certain that the Articles arose in Upper Swabia, and very probably in Memmingen.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 574,
+     "words": "ist ja sicher, dass die zwölf Artikel in Oberschwaben"
+    },
+    {
+     "file": "luther_works-v4-selected_various1931.txt",
+     "line": 9720,
+     "words": "They were adopted originally by the peasants"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The preface is addressed to the Christian reader and asks him to read the articles carefully and then judge.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 970,
+     "words": "Dem Christlichen leeser Fryd"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The Articles speak as 'we' for the peasants, claim the gospel teaches peace and unity, and promise to drop any demand shown to be against Scripture.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1033,
+     "words": "Vin ersten ist unser diemuttig bytt"
+    },
+    {
+     "line": 1425,
+     "words": "vns mit grundt der schrifft erxlert"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "language",
+   "statement": "The Articles are in early sixteenth-century German, with Bible references printed in the margins; Götze's introduction and apparatus are in modern German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 945,
+     "words": "Dye Grundtlichen Vnd rechten haupt"
+    },
+    {
+     "line": 1043,
+     "words": "Deutro. 10 ten, vnns den selben"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Götze counts at least twenty-three printings in 1525, plus seven manuscript copies, some incomplete. Boehmer (1910) raises the printings to at least twenty-five.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 558,
+     "words": "dreiundzwanzig Drucke erschienen"
+    },
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 184,
+     "words": "mindestens  25"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Götze reprints print M as the direct or indirect source of all known texts, and from its type gives it to Renatus Beck of Strasbourg. Boehmer (1910) gives M to Melchior Ramminger of Augsburg.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 568,
+     "words": "stammt dieser Druck von Renatus Beck"
+    },
+    {
+     "line": 1455,
+     "words": "Der Abdruck ist buchstaben- und"
+    },
+    {
+     "line": 937,
+     "words": "Damit ist M, dessen Abdruck"
+    },
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 190,
+     "words": "druckes  von  Melchior  Ramminger"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "Boehmer (1910) notes another version in two prints and leaves undecided which is older. Götze treats one of those two prints as a reworking of M.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 200,
+     "words": "welche  der  beiden  fassungen"
+    },
+    {
+     "line": 867,
+     "words": "eine Bearbeitung von M"
+    },
+    {
+     "line": 2530,
+     "words": "Vorhanden in Freiburg St."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Boehmer cites written opinions by Luther, Melanchthon and Brenz as judges of divine law chosen by the peasants; Baumann reports a longer list of proposed judges.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "boehmer_urkunden-bauernkrieg-wiedertaeufer-deu_1910.txt",
+     "line": 225,
+     "words": "gutachten  der  drei  von  den  bauem"
+    },
+    {
+     "file": "baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt",
+     "line": 5658,
+     "words": "Vutber,  ^JJieland)tbon"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "In this scan, margin references and line numbers sit inside the lines of the Articles. Check wording against page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1038,
+     "words": "um. 3 den selbigen wider"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The printings and which text comes first",
+   "ref": "Götze's introduction",
+   "lines": [
+    554,
+    640
+   ],
+   "anchor": {
+    "line": 558,
+    "words": "dreiundzwanzig Drucke erschienen"
+   },
+   "speaker": "Alfred Götze, the editor",
+   "questions": [
+    "C16.S4"
+   ],
+   "establishes": "Explains how many printings and copies survive, why a critical text was needed, and when and where Götze thinks the Articles arose.",
+   "limit": "A 1902 scholar's argument; other held studies weigh the date, printing and authorship differently."
+  },
+  {
+   "id": "p2",
+   "label": "The gospel is no cause of revolt",
+   "ref": "Preface to the reader",
+   "lines": [
+    970,
+    1030
+   ],
+   "anchor": {
+    "line": 1002,
+    "words": "teüfel der schedlichst feynd"
+   },
+   "speaker": "The Articles' preface, on behalf of the peasants",
+   "questions": [],
+   "establishes": "Answers critics: the gospel teaches love, peace and unity; the peasants ask to hear and live by it, and they trust God will rescue them as he did Israel.",
+   "limit": "The peasant side's own defence; it does not show what rulers or preachers concluded."
+  },
+  {
+   "id": "p3",
+   "label": "A congregation chooses its own pastor",
+   "ref": "First Article",
+   "lines": [
+    1031,
+    1052
+   ],
+   "anchor": {
+    "line": 1036,
+    "words": "ain gantze gemain sol ain"
+   },
+   "speaker": "The peasants, as 'we'",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Demands that the whole congregation elect and may remove its pastor, who should preach the gospel plainly without human additions.",
+   "limit": "A demand made in 1525; it does not show that any parish received this right."
+  },
+  {
+   "id": "p4",
+   "label": "Which tithe to pay, and for whom",
+   "ref": "Second Article",
+   "lines": [
+    1053,
+    1125
+   ],
+   "anchor": {
+    "line": 1062,
+    "words": "gehat gern gebe"
+   },
+   "speaker": "The peasants, as 'we'",
+   "questions": [
+    "C10.S2",
+    "C10.S6"
+   ],
+   "establishes": "Accepts the grain tithe for an elected pastor and the poor, under community officers; refuses the small tithe on livestock as a human invention.",
+   "limit": "A programme of the peasants' side, not a description of how tithes were then spent."
+  },
+  {
+   "id": "p5",
+   "label": "Christ redeemed all, so we should be free",
+   "ref": "Third Article",
+   "lines": [
+    1126,
+    1221
+   ],
+   "anchor": {
+    "line": 1129,
+    "words": "Christus all mitt seynem kost"
+   },
+   "speaker": "The peasants, as 'we'",
+   "questions": [
+    "C8.S3"
+   ],
+   "establishes": "Rejects being held as lords' own property because Christ redeemed all, while still accepting elected and appointed rulers in fitting Christian matters.",
+   "limit": "Concerns lords' claim to own their peasants in 1525 Germany; it does not reject rulers."
+  },
+  {
+   "id": "p6",
+   "label": "Game, wood, services, rents, penalties and common land",
+   "ref": "Fourth to Tenth Articles",
+   "lines": [
+    1222,
+    1399
+   ],
+   "anchor": {
+    "line": 1224,
+    "words": "er man nit gewalt gehabt hatt"
+   },
+   "speaker": "The peasants, as 'we'",
+   "questions": [],
+   "establishes": "Lists economic grievances: hunting and fishing, forests, growing labour services, excessive rents, new penalties and seized commons, each with a proposed remedy.",
+   "limit": "One side's account of its burdens; offers to settle some cases by agreement."
+  },
+  {
+   "id": "p7",
+   "label": "The death due, and the offer to be corrected",
+   "ref": "Eleventh and Twelfth Articles",
+   "lines": [
+    1400,
+    1448
+   ],
+   "anchor": {
+    "line": 1419,
+    "words": "Die weyl wort Gotes nit gemeß"
+   },
+   "speaker": "The peasants, as 'we'",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "Rejects the death due taken from widows and orphans, and offers to withdraw any article shown from Scripture to be wrong, or add others.",
+   "limit": "Shows the Articles' appeal to Scripture as their test; it does not treat every question of authority."
+  }
+ ]
+}

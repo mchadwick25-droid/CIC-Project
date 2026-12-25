@@ -12,7 +12,7 @@
   274,
   2365
  ],
- "in_brief": "A short confession in the name of Cyril, patriarch of Constantinople, followed by four questions and answers. It presents itself as the faith of the Eastern Church; two later synodal censures printed with it reject that. This printing is Latin in practice, from a rough scan.",
+ "in_brief": "A short confession in the name of Cyril, patriarch of Constantinople, followed by four questions and answers. It presents itself as the faith of the Eastern Church; two later synodal censures printed with it reject that. Whether Cyril wrote it is disputed among the held texts. The Greek pages of this scan cannot be read.",
  "claims": [
   {
    "id": "c1",
@@ -34,7 +34,7 @@
   {
    "id": "c2",
    "field": "uncertainty",
-   "statement": "The 1645 editor says some first suspected a fraud, since only a Latin text with Cyril's name had appeared, but that doubt ended when it was reprinted in Greek and Latin.",
+   "statement": "The 1645 editor says some first suspected a fraud, since only a Latin text with Cyril's name had appeared, but after a fuller Greek and Latin printing no one denied it was his.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -49,7 +49,50 @@
    ]
   },
   {
-   "id": "c14",
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "The Synod of Jerusalem in 1672 says the Eastern Church never admitted the chapters to be Cyril's work, that he repudiated them on oath, and that his sermons teach the contrary.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+     "line": 809,
+     "words": "That the Eastern Church never"
+    },
+    {
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+     "line": 833,
+     "words": "chapters, that though Cyril had repudiated"
+    },
+    {
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+     "line": 905,
+     "words": "Orthodoxy of Cyril, and who never heard him"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "uncertainty",
+   "statement": "Thomas Smith answers that Cyril, when questioned, owned the confession as his. He cites a letter of the Dutch ambassador Haga about a meeting with the French ambassador.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "smith-thomas_collectanea-de-cyrillo-lucario-lat_1707.txt",
+     "line": 3560,
+     "words": "Suum esse, interrogatus agnovit"
+    },
+    {
+     "file": "smith-thomas_collectanea-de-cyrillo-lucario-lat_1707.txt",
+     "line": 3616,
+     "words": "rillus, fassus est se fuisse Authorem"
+    }
+   ]
+  },
+  {
+   "id": "c5",
    "field": "uncertainty",
    "statement": "The 1645 editor says two synodal censures, of 1639 and 1642, long since showed that it was not the confession of the Greek or Eastern churches.",
    "basis": "editor",
@@ -66,33 +109,53 @@
    ]
   },
   {
-   "id": "c3",
+   "id": "c6",
    "field": "date",
-   "statement": "The 1645 editor says it first appeared some sixteen years earlier.",
+   "statement": "The 1645 editor says it first appeared some sixteen years earlier. Thomas Smith gives 1629 in his 1707 book, but Geneva, about the end of 1630, in his 1680 one.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 44,
      "words": "em, Vm primum ante fexdecim aut"
+    },
+    {
+     "file": "smith-thomas_collectanea-de-cyrillo-lucario-lat_1707.txt",
+     "line": 3524,
+     "words": "Edita erat A. C. 1629"
+    },
+    {
+     "file": "smith-thomas_account-of-the-greek-church_1680.txt",
+     "line": 14091,
+     "words": "was firſt printed at Geneva"
     }
    ]
   },
   {
-   "id": "c4",
+   "id": "c7",
    "field": "date",
-   "statement": "The added answers are dated at Constantinople in January, with a year the scan prints badly, apparently 1631.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "The added answers are dated at Constantinople in January 1631. This scan prints the year badly, but Robertson's English version and Smith both give it.",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 2328,
-     "words": "Datum Conflantinopols menf\u00e8 Ianuario"
+     "words": "Datum Conflantinopols menfè Ianuario"
+    },
+    {
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+     "line": 8101,
+     "words": "Given at Constantinople"
+    },
+    {
+     "file": "smith-thomas_collectanea-de-cyrillo-lucario-lat_1707.txt",
+     "line": 3554,
+     "words": "interesse putavit Januario 1631"
     }
    ]
   },
   {
-   "id": "c5",
+   "id": "c8",
    "field": "audience",
    "statement": "It answers people asking about the religion of the Eastern, or Greek, Church, and speaks in the name of all Christians in common.",
    "basis": "text",
@@ -109,7 +172,7 @@
    ]
   },
   {
-   "id": "c6",
+   "id": "c9",
    "field": "occasion",
    "statement": "The four added questions are said to come from certain Orthodox who asked what the writer held on particular articles.",
    "basis": "text",
@@ -126,7 +189,7 @@
    ]
   },
   {
-   "id": "c7",
+   "id": "c10",
    "field": "language",
    "statement": "The writer says he first wrote the confession in Latin and has now put it word for word into his own language.",
    "basis": "text",
@@ -134,7 +197,7 @@
    "anchors": [
     {
      "line": 1785,
-     "words": "Superiorem confeflionem \u00e0 nobis"
+     "words": "Superiorem confeflionem à nobis"
     },
     {
      "line": 1787,
@@ -143,7 +206,7 @@
    ]
   },
   {
-   "id": "c8",
+   "id": "c11",
    "field": "genre",
    "statement": "It is a confession of faith in numbered chapters, each backed by Scripture references, followed by questions with answers.",
    "basis": "text",
@@ -160,7 +223,7 @@
    ]
   },
   {
-   "id": "c9",
+   "id": "c12",
    "field": "perspective",
    "statement": "The 1645 editor says it agrees so closely with Calvin's chief teachings that it seems drawn from Calvin's Institutes, and Western Christians were surprised.",
    "basis": "editor",
@@ -177,7 +240,7 @@
    ]
   },
   {
-   "id": "c10",
+   "id": "c13",
    "field": "relationship",
    "statement": "The censure under Cyril of Berrhoea, Lucaris's successor, anathematises Lucaris for claiming that the whole Eastern Church agreed with Calvin.",
    "basis": "other_source",
@@ -198,7 +261,7 @@
    ]
   },
   {
-   "id": "c11",
+   "id": "c14",
    "field": "transmission",
    "statement": "A preface by those who first printed it says Cornelius Haga, the Dutch ambassador at the Porte, gave them the Latin text and asked them to publish it.",
    "basis": "text",
@@ -215,7 +278,7 @@
    ]
   },
   {
-   "id": "c12",
+   "id": "c15",
    "field": "edition",
    "statement": "The 1645 editor says he follows the Geneva printing of 1633, giving only the Scripture references instead of the passages in full, and adds the two censures.",
    "basis": "editor",
@@ -232,9 +295,9 @@
    ]
   },
   {
-   "id": "c13",
+   "id": "c16",
    "field": "caution",
-   "statement": "The scan reads long s as f and damages page heads; the Greek columns come through as unreadable strings. Check any wording against a page image.",
+   "statement": "This scan reads long s as f and leaves the Greek pages as nonsense. A held English version of the whole confession, in Robertson's 1899 volume, helps in checking the sense.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -245,6 +308,11 @@
     {
      "line": 995,
      "words": "EV TRIG |LEQALOUG"
+    },
+    {
+     "file": "dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt",
+     "line": 6845,
+     "words": "THE CONFESSION OF CYRIL"
     }
    ]
   }
@@ -273,7 +341,8 @@
     "C5.S1d"
    ],
    "establishes": "Scripture is God-given and infallible, and its authority is higher than the Church's, since a human being can err and Scripture cannot.",
-   "limit": "The confession's own position, which a censure in the same volume attacks. Greek columns between the lines are unreadable."
+   "limit": "The confession's own position, which a censure in the same volume attacks. Greek columns between the lines are unreadable.",
+   "read_with": "English version in dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt, lines 6918-6974."
   },
   {
    "id": "p2",
@@ -291,8 +360,9 @@
    "questions": [
     "C4.S3"
    ],
-   "establishes": "God chose the elect to glory before the world, without regard to their works, and passed over others; the cause is his will and mercy, and his justice.",
-   "limit": "One patriarch's statement under his name; the Eastern censures in this volume reject the confession."
+   "establishes": "God chose the elect to glory before the world, without regard to their works, from his good pleasure and mercy. He likewise rejected others, by his will or, seen in his ordered law, his justice.",
+   "limit": "Stated under one patriarch's name; the Eastern censures in this volume reject the confession.",
+   "read_with": "English version in dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt, lines 6975-7030."
   },
   {
    "id": "p3",
@@ -312,7 +382,8 @@
     "C6.S4"
    ],
    "establishes": "Christ alone is head of the whole Church; a particular church's first person is its head only improperly; the Church on its way can err and needs the Spirit's light.",
-   "limit": "Doctrine as stated here, not how the patriarchate was governed."
+   "limit": "Doctrine as stated here, not how any church was governed. It speaks of any mortal head in general; applying it to the pope is the reader's step.",
+   "read_with": "English version in dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt, lines 7229-7428."
   },
   {
    "id": "p4",
@@ -332,7 +403,8 @@
     "C4.S3"
    ],
    "establishes": "A person is justified by faith, not works, though works are necessary as witness; in the unregenerate the free will is dead, and in the reborn grace goes before it.",
-   "limit": "Same voice and standing as the rest of the confession. A few lines of chapter XIII are lost at a damaged page foot."
+   "limit": "Same disputed authorship and standing as the rest of the confession. Greek pages, unreadable in this scan, break into the sentences.",
+   "read_with": "English version in dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt, lines 7429-7572."
   },
   {
    "id": "p5",
@@ -351,7 +423,8 @@
     "C7.S2"
    ],
    "establishes": "Christ is truly and really present as faith offers him, not by transubstantiation; believers eat spiritually, not with the teeth; the command about the cup is not to be cut down.",
-   "limit": "The confession's view, set against a named rival teaching. It is not evidence of what ordinary Greek worshippers believed."
+   "limit": "The confession's view, set against a named rival teaching. It is not evidence of what ordinary Greek worshippers believed.",
+   "read_with": "English version in dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt, lines 7660-7750."
   },
   {
    "id": "p6",
@@ -370,7 +443,8 @@
     "C3.S5"
    ],
    "establishes": "Souls go at once to bliss or condemnation; there is no repentance after this life; purgatory is to be rejected.",
-   "limit": "The confession's own statement; it does not discuss prayer for the dead in these lines."
+   "limit": "The confession's own statement, rejected with the rest by the censures in this volume.",
+   "read_with": "English version in dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt, lines 7751-7877."
   },
   {
    "id": "p7",
@@ -390,7 +464,8 @@
     "C5.S2a"
    ],
    "establishes": "Every faithful Christian should know what is needful, by reading or hearing; no one is to be kept from it; Scripture has hard places, but its doctrines are plain to the reborn.",
-   "limit": "An answer about what should be, not about who in fact owned or could read a Bible."
+   "limit": "An answer about what should be, not about who in fact owned or could read a Bible.",
+   "read_with": "English version in dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt, lines 7878-7980."
   },
   {
    "id": "p8",
@@ -410,7 +485,8 @@
     "C2.S8"
    ],
    "establishes": "The canon is that of the Synod of Laodicea, with Revelation; Apocrypha lack the same authority; pictures of Christ and saints may be had, but not worshipped or served.",
-   "limit": "One confession's position. The scan is damaged just before the images answer ends."
+   "limit": "One confession's position. Broken scraps of a page edge interrupt the images answer, which runs on after them.",
+   "read_with": "English version in dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt, lines 7981-8109."
   }
  ]
 }

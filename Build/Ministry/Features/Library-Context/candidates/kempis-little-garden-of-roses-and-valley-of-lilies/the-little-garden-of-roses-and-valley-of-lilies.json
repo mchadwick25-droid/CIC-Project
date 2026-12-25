@@ -247,6 +247,34 @@
      "words": "extent codices, modo vidimus, et argu"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Pohl says he could trace no manuscript of the Valley of Lilies that was not copied from the old printed editions, apart from one that gave him chapter 15.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_opera-omnia-vallis-liliorum-epistulae-lat_pohl1918.txt",
+     "line": 25498,
+     "words": "tamen ne unum quidem eius codicem ex"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "authorship",
+   "statement": "Pohl cites an anonymous list of Thomas's books, which he dates to 1488, that includes the Little Garden of Roses.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_opera-omnia-vallis-liliorum-epistulae-lat_pohl1918.txt",
+     "line": 28640,
+     "words": "ris Tabulae librorum et tractatuum fratris"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -375,7 +403,7 @@
    "questions": [
     "C3.S5"
    ],
-   "establishes": "Warns a brother fond of idle jests of punishment in purgatory for trifling words and thoughts; then, more gravely, of hell without end. Urges penance and solitude now.",
+   "establishes": "Warns a brother fond of idle jests of punishment in purgatory for trifling acts, idle words and evil thoughts; then, more gravely, of hell without end. Urges penance and solitude now.",
    "limit": "A warning in passing, in vivid terms; it is not a full account of purgatory."
   },
   {

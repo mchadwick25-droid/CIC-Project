@@ -274,7 +274,7 @@
     "C13.S3",
     "C11.S1"
    ],
-   "establishes": "Tells how the patriarch drank poison unharmed after Jews challenged the Christian faith, and records his letter seeking help and the tsar's gifts for him and Sinai.",
+   "establishes": "Tells how the patriarch drank poison unharmed after Jews challenged the Christian faith, and how his accuser burst on drinking water; then his letter seeking help and the tsar's gifts.",
    "limit": "A miracle report told as fact, hostile to Jews. It shows what was received at Moscow, not what happened in Alexandria. The editors corrected the text here."
   },
   {
@@ -310,10 +310,9 @@
    },
    "speaker": "The chronicler",
    "questions": [
-    "C6.S1",
-    "C6.S7"
+    "C6.S1"
    ],
-   "establishes": "Metropolitan and clergy praise the tsar for cleansing churches. With their counsel the tsar makes Polotsk an archbishopric and urges a retired bishop, Trifon, to take it.",
+   "establishes": "Metropolitan and clergy praise the tsar for cleansing churches. With their counsel the tsar makes Polotsk an archbishopric and presses a retired bishop, Trifon, to take it.",
    "limit": "One appointment as the court chronicle tells it. It shows how ruler and metropolitan are described acting together, not a general rule."
   },
   {
@@ -351,8 +350,7 @@
    },
    "speaker": "The chronicler; a decree in the tsar's name; speeches by tsar and metropolitan",
    "questions": [
-    "C6.S1",
-    "C6.S7"
+    "C6.S1"
    ],
    "establishes": "Tsar and bishops grant the metropolitan a white cowl and red seals; then they choose Afanasii, once the tsar's confessor, and the tsar hands him the staff.",
    "limit": "Official ceremony as the court records it. It shows the forms of choosing and installing, not any debate behind them."
@@ -362,7 +360,7 @@
    "label": "Clergy and people beg the tsar to return; the oprichnina",
    "ref": "December 1564 to January 1565",
    "lines": [
-    5239,
+    5215,
     5440
    ],
    "anchor": {
@@ -371,11 +369,10 @@
    },
    "speaker": "The chronicler, reporting the tsar's messages and the petitions",
    "questions": [
-    "C9.S6",
-    "C6.S8"
+    "C9.S6"
    ],
    "establishes": "The tsar leaves, accusing boyars and clergy of shielding wrongdoers. Bishops intercede; he returns on condition of a free hand to punish and a separate domain.",
-   "limit": "The court's version of a political crisis. The accusations are the tsar's; the chronicle gives no answer from those accused."
+   "limit": "The court's version of a political crisis. The accusations are the tsar's; those accused appear only as weeping petitioners who own their guilt."
   },
   {
    "id": "p7",
@@ -394,7 +391,7 @@
     "C6.S1"
    ],
    "establishes": "Tsar, his son and the bishops choose abbot Filipp; he is brought to the metropolitan's court and installed the next day, noting that an ailing, absent bishop agreed.",
-   "limit": "A bare record of election and installation. It says nothing in these lines about what followed."
+   "limit": "A bare official record of election and installation. It shows the form of the choice, not any debate or pressure behind it."
   },
   {
    "id": "p8",
@@ -413,7 +410,7 @@
     "C12.S4"
    ],
    "establishes": "Plague strikes Novgorod, Polotsk, Smolensk and other towns; in places priests die, none can bury the dead and churches go without services.",
-   "limit": "Brief annal notices with guards and dates, not personal testimony. The scan is rough; check names and figures."
+   "limit": "Brief official notices from several towns, not personal testimony. The scan is rough, so check names and figures."
   }
  ]
 }

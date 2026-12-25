@@ -65,7 +65,7 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "The translator, Benham, rejects Thomas a Kempis as author, saying he only copied the work, and favours John Gersen, an abbot of Vercelli.",
+   "statement": "The translator, Benham, rejects Thomas a Kempis as author, saying he only copied the work. He favours John Gersen, an abbot of Vercelli, but admits the ground beyond that is uncertain.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -80,6 +80,10 @@
     {
      "line": 628,
      "words": "there  seems  strong  reason  for  accepting  the  belief  that  the"
+    },
+    {
+     "line": 632,
+     "words": "becomes  somewhat  uncertain"
     }
    ]
   },
@@ -105,7 +109,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "Benham holds the book already existed in the thirteenth century, on the strength of a family diary and manuscripts. Ingram instead works from Thomas's autograph of 1441.",
+   "statement": "Benham holds the book already existed in the thirteenth century, on the strength of a family diary and manuscripts. Ingram, who credits Thomas, cites Thomas's autograph of 1441.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [

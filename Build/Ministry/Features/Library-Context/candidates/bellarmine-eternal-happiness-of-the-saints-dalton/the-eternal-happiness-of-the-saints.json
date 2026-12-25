@@ -1,0 +1,387 @@
+{
+ "schema_version": 1,
+ "work_key": "bellarmine-eternal-happiness-of-the-saints-dalton/the-eternal-happiness-of-the-saints",
+ "file": "bellarmine_eternal-happiness-of-the-saints_dalton.txt",
+ "title": "The Eternal Happiness of the Saints (Bellarmine, translated by John Dalton)",
+ "row_ids": [
+  "bellarmine_eternal-happiness-of-the-saints_dalton--the-eternal-happiness-of-the-saints"
+ ],
+ "work_lines": [
+  68,
+  10309
+ ],
+ "in_brief": "Cardinal Bellarmine's old-age meditations on heaven as kingdom, city, house and paradise, then on parables of the reward. John Dalton put it into English. Along the way it calls on the Fathers for purgatory's fire and attacks the heretics of his time.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives this as Cardinal Bellarmine's work, translated from the Latin by the Reverend John Dalton.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 51,
+     "words": "VEN.  CARDINAL  BELLARMINE,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The preface says Bellarmine wrote it in old age, the year after composing his book on the mind's ascent to God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "LAST  year,  for  my  own  spiritual  benefit"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "A preface printed with a 1925 English version of the Ascent dates this book on the saints' happiness to 1616.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 212,
+     "words": "De aeterna felicitate Sanctorum (Of the eternal happiness",
+     "file": "bellarmine_minds-ascent-to-god_1925.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Bellarmine says God had prolonged his old age, so he wished to meditate on the heavenly country and write the meditations down lest they perish.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "Now,  since  it  hath  pleased  God"
+    },
+    {
+     "line": 103,
+     "words": "desire  to  write,  lest  they  perish"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a book of meditations on Scripture's names for heaven, kingdom, city, house and paradise, followed in Book V by parables and images of the reward.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 191,
+     "words": "concerning  this  most"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The book often speaks to the Christian soul, and Book V closes praying for Bellarmine's brethren, especially those in high office, church or secular.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 487,
+     "words": "Wherefore,  Christian  soul,  rejoice,  and"
+    },
+    {
+     "line": 10293,
+     "words": "especially  for  those  placed  by"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Bellarmine writes as a Catholic controversialist too: he attacks heretics of his time for teaching faith alone and dropping confession, penance and vows.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5117,
+     "words": "But  the  heretics  of  our  own  time  have"
+    },
+    {
+     "line": 5139,
+     "words": "make  the  gate  narrow,  the  heretics  have"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The work was written in Latin. This volume prints the opening of the preface in Latin, then the whole preface and the body in English.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 45,
+     "words": "^Translate**  from  tfje  3Latm"
+    },
+    {
+     "line": 70,
+     "words": "ANNO  superiore,  ad  meam"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Dalton's translation was printed by Richardson and Son of London, Dublin and Derby. The file records no year and places it in the nineteenth century.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 61,
+     "words": "THOMAS   RICHARDSON   AND    SON,"
+    },
+    {
+     "line": 3,
+     "words": "Publisher: London, n.d. (19th c.)"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Some footnotes come from a later hand. One cites Saint Teresa on purgatory from an English translation printed in 1669, after Bellarmine's death in 1621.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4040,
+     "words": "St.  Teresa  mentions  in  her"
+    },
+    {
+     "line": 4052,
+     "words": "the  pious  Mr.  Woodhead"
+    },
+    {
+     "line": 2,
+     "words": "Robert Bellarmine (1542-1621)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Bellarmine refers to his earlier Ascent of the mind to God, and says he also defended just wars in his Controversies.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "LAST  year,  for  my  own  spiritual  benefit"
+    },
+    {
+     "line": 519,
+     "words": "Controversies"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "It argues from Scripture and calls on earlier writers, for instance Augustine, Gregory, Bernard and Anselm on the fire of purgatory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4005,
+     "words": "Hear  St.  Augustine's  Expia"
+    },
+    {
+     "line": 4026,
+     "words": "hear  St.  Bernard  in  his"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The text is a raw scan: page headings run into sentences, some chapter numbers are garbled and words are sometimes misread. Check the page before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2534,
+     "words": "CHAPTER  TIL"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages and preface, lines 30-205"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "War, and the far greater kingdom offered",
+   "ref": "Book I, ch. 1",
+   "lines": [
+    396,
+    552
+   ],
+   "anchor": {
+    "line": 511,
+    "words": "I  know  that  just  wars  are  allowed"
+   },
+   "speaker": "Bellarmine",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "He holds just war in defence of cities lawful for Christians, yet urges the more perfect way of settling disputes without war or lawsuit.",
+   "limit": "Counsel within a meditation on heaven, from one cardinal. The full case on war is referred to his Controversies."
+  },
+  {
+   "id": "p2",
+   "label": "Suffering polishes the living stones",
+   "ref": "Book II, ch. 11",
+   "lines": [
+    3770,
+    4061
+   ],
+   "anchor": {
+    "line": 3990,
+    "words": "either  that  thou  suffer  in  this  life"
+   },
+   "speaker": "Bellarmine, citing Augustine, Gregory, Bernard and Anselm",
+   "questions": [
+    "C3.S5",
+    "C14.S1"
+   ],
+   "establishes": "He argues that all who reach heaven are shaped by suffering, here or in purgatory, and that purgatory's fire is worse than any pain of this life.",
+   "limit": "A Catholic teaching argued from chosen authorities. The long footnote on Saint Teresa is not Bellarmine's own text."
+  },
+  {
+   "id": "p3",
+   "label": "The narrow gate of faith",
+   "ref": "Book III, ch. 6",
+   "lines": [
+    4988,
+    5180
+   ],
+   "anchor": {
+    "line": 5173,
+    "words": "If  they  are  few  who  are"
+   },
+   "speaker": "Bellarmine",
+   "questions": [
+    "C3.S7",
+    "C4.S1",
+    "C11.S4"
+   ],
+   "establishes": "He teaches that few are saved, that heretics and Muslims widen the gate by dropping hard doctrines, and that Catholics who live badly also miss it.",
+   "limit": "A polemic summary of what Muslims and the heretics of his time teach, in his own words. Check it against what they actually taught."
+  },
+  {
+   "id": "p4",
+   "label": "The joy of loving and being with the blessed",
+   "ref": "Book IV, ch. 3",
+   "lines": [
+    6527,
+    6657
+   ],
+   "anchor": {
+    "line": 6563,
+    "words": "great  will  be  the  joy  of  the  saints,  to  con"
+   },
+   "speaker": "Bellarmine",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "He says the saints will rejoice to converse with God and all the blessed, whom they love and will never lose, with full contentment.",
+   "limit": "Devotional reflection on the blessed as a whole. Parents and children come in only as a comparison for love.",
+   "read_with": "The preface, lines 162-183, on the blessed knowing one another"
+  },
+  {
+   "id": "p5",
+   "label": "Grace, merit and unequal reward",
+   "ref": "Book V, ch. 3",
+   "lines": [
+    8216,
+    8515
+   ],
+   "anchor": {
+    "line": 8320,
+    "words": "venting  grace  of  God,  no  one  can  do  good"
+   },
+   "speaker": "Bellarmine, citing Augustine",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "He reads the labourers in the vineyard to mean that without prior grace none can merit eternal life, that the idle are not paid, and that all the saints share it in differing degrees.",
+   "limit": "His reading of one parable, from a Catholic standpoint on grace and merit."
+  },
+  {
+   "id": "p6",
+   "label": "The crown, the fight and no easy certainty",
+   "ref": "Book V, ch. 8",
+   "lines": [
+    10028,
+    10309
+   ],
+   "anchor": {
+    "line": 10238,
+    "words": "But  who  does  not  f3ar  and  tremble"
+   },
+   "speaker": "Bellarmine",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "From Paul's fear of being cast away he warns that none should live as if promised salvation, but should repent and subdue the flesh.",
+   "limit": "A closing exhortation by one author. It argues against presumption and ends in prayer for grace."
+  },
+  {
+   "id": "p7",
+   "label": "The blessed know one another as friends",
+   "ref": "Preface",
+   "lines": [
+    92,
+    200
+   ],
+   "anchor": {
+    "line": 166,
+    "words": "certain  that  all  the  blessed  behold  each"
+   },
+   "speaker": "Bellarmine",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "He explains Scripture's four names for heaven, and says it is certain that all the blessed see and know each other and talk together as friends and relations.",
+   "limit": "His reasoning from the names kingdom, city, house and paradise. It speaks of the blessed only."
+  },
+  {
+   "id": "p8",
+   "label": "The just see the punishment of the wicked",
+   "ref": "Book IV, ch. 2",
+   "lines": [
+    6449,
+    6524
+   ],
+   "anchor": {
+    "line": 6474,
+    "words": "We  shall  also  see  with  feelings"
+   },
+   "speaker": "Bellarmine",
+   "questions": [
+    "C3.S6",
+    "C3.S1"
+   ],
+   "establishes": "He says the blessed will see angels, saints and all created things clearly, and will also see with pleasure the crimes and torments of the damned, because God's justice will shine there.",
+   "limit": "One cardinal's meditation, resting on a psalm's image of washing hands in the blood of the wicked, which he reads as a contrast of good and evil works."
+  }
+ ]
+}

@@ -8,7 +8,7 @@
  ],
  "work_lines": [
   11642,
-  32960
+  32935
  ],
  "in_brief": "Forty-one Greek homilies of Gregory Palamas, archbishop of Thessalonica, printed at Jerusalem in 1857 from a manuscript. They cover feasts, fasting, giving, peace, sudden death and the Transfiguration light. The editor is a strong admirer.",
  "claims": [
@@ -135,6 +135,10 @@
      "words": "Press of the Holy Sepulchre"
     },
     {
+     "line": 109,
+     "words": "TOY ΜΑΚΑΡΙΩΤΑΤΟΥ KAI ΘΕΙΟΤΑΤΟΥ ΠΑΤΡΙΑΡΧΟΥ"
+    },
+    {
      "line": 1146,
      "words": "Κυρίλλος οὗτος ὁ τὸν Δοσιθέου"
     },
@@ -147,7 +151,7 @@
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "The editor says these homilies now first appear from a manuscript in the Holy Sepulchre's library at Constantinople, copied by a hieromonk Nikodemos.",
+   "statement": "The editor says these homilies now first appear, from a manuscript in the Holy Sepulchre's library at Constantinople. A hieromonk Nikodemos, of a monastery near Thessalonica, copied it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -162,32 +166,65 @@
     {
      "line": 1198,
      "words": "Τὸ χειρόγραφον τοῦτο ἐπὶ χάρτου"
+    },
+    {
+     "line": 1233,
+     "words": "Μονῆς τῆς ἁγίας ἀναςασίας"
     }
    ]
   },
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "The copyist's note, quoted by the editor, dates the manuscript to year 7071 from creation, in the sixth indiction.",
+   "statement": "The copyist's note, quoted by the editor, dates the manuscript to year 7071 (reckoned from creation), sixth indiction. The editor's own year from Christ is damaged in this scan.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1267,
      "words": "πταχισχιλιοστῷ ἑδδομηχοστῷ πρώτῳ ἔτει ἐγράφη"
+    },
+    {
+     "line": 1234,
+     "words": "1068 ἀπὸ Χριστοῦ Σωτῆρος"
     }
    ]
   },
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The prolegomena list ten homilies of Palamas printed in Moscow in 1776 by Matthaei, so check before calling any single homily first printed here.",
+   "statement": "Not every homily is first printed here. The prolegomena list earlier printings of the two Transfiguration homilies in this book, and of ten homilies at Moscow in 1776.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
+     "line": 1077,
+     "words": "δύο λόγοι (οἵ καὶ"
+    },
+    {
      "line": 1132,
      "words": "δέκα δμιλίαι ἐν Μόσχα 1776"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "The editor puts Palamas's death six years before 1368; the held file's header puts it in 1359. The homilies are earlier than his death, whichever is right.",
+   "basis": "inference",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 513,
+     "words": "ἐν ἔτει σωτηρίῳ"
+    },
+    {
+     "line": 514,
+     "words": "τῆς τιμίας αὐτοῦ ἀναλύσεως"
+    },
+    {
+     "line": 2,
+     "words": "Gregory Palamas (c. 1296-1359)"
     }
    ]
   }
@@ -195,7 +232,7 @@
  "gaps": [
   {
    "field": "date",
-   "looked_in": "homily headings and the prolegomena, lines 137-1375 and the sampled homilies"
+   "looked_in": "dates for single homilies: the prolegomena, lines 137-1268, and the headings and text of homilies 1, 8, 13, 34, 38 and 39"
   }
  ],
  "passages": [
@@ -215,8 +252,8 @@
    "questions": [
     "C6.S8"
    ],
-   "establishes": "He describes neighbours attacking and plundering one another, blames shared sin for driving out love, and urges forgiveness and refusal to return evil for evil.",
-   "limit": "A preacher's picture of one city's strife, without naming the factions. It does not tell who was at fault or how it ended."
+   "establishes": "He describes citizens attacking and plundering one another, the better sort brought low and the worse ruling badly. He blames shared sin and urges forgiveness, not evil for evil.",
+   "limit": "A new archbishop's picture of one city's strife, given in general terms and from his own standpoint. The opposing side is not heard."
   },
   {
    "id": "p2",
@@ -224,7 +261,7 @@
    "ref": "Homily 8",
    "lines": [
     15088,
-    15520
+    15444
    ],
    "anchor": {
     "line": 15388,
@@ -243,7 +280,7 @@
    "ref": "Homily 13, fifth Sunday of the Fast",
    "lines": [
     17712,
-    18108
+    18125
    ],
    "anchor": {
     "line": 17977,
@@ -317,6 +354,25 @@
    ],
    "establishes": "He calls the deaths God's just discipline for unrepented sin, compares excess of blood in the body with greed in the soul, and calls for repentance like Nineveh's.",
    "limit": "One preacher's religious reading of sudden mass death. His remark about excess blood does not by itself identify the disease."
+  },
+  {
+   "id": "p7",
+   "label": "Jews, the nations and the open door",
+   "ref": "Homily 38, first resurrection gospel",
+   "lines": [
+    30719,
+    30858
+   ],
+   "anchor": {
+    "line": 30839,
+    "words": "οὐχ ἀπεστράφη δὲ τελέως"
+   },
+   "speaker": "Palamas preaching",
+   "questions": [
+    "C11.S1"
+   ],
+   "establishes": "He says the Jews gave Christ to death and were justly cast off, and mercy came to the nations. Yet God did not wholly turn away, and the church gladly receives those who come.",
+   "limit": "A Christian preacher's reading of Paul and Matthew, speaking about Jews and not with them. It does not show how Jews in Thessalonica were treated."
   }
  ]
 }

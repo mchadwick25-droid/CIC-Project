@@ -260,7 +260,7 @@
   {
    "id": "c16",
    "field": "perspective",
-   "statement": "He is hostile to the religion of those outside his church. He speaks of 'Pagan Superstitions' and says the governor helped him, at his request, to stop their progress.",
+   "statement": "He is hostile to the island's non-Christian worship. He calls it 'Pagan Superstitions' and says Governor Pavilioen of Jaffna did all he could, at his request, to help stop its progress.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -299,7 +299,7 @@
     "C2.S3"
    ],
    "establishes": "At Telipole he counts communicants, pupils and hearers. Asked how Christ could be baptised in his own name, he answers that Christ was baptised as divine and human, one in essence with Father and Spirit.",
-   "limit": "One minister's answer to one question, with his own figures for attendance. He alone reports that the questioner was satisfied."
+   "limit": "One minister's answer to one question, with his own figures for attendance. That the questioner was satisfied is Baldaeus's own report."
   },
   {
    "id": "p2",

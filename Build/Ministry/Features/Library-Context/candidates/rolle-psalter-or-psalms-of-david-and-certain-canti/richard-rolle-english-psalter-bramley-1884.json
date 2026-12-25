@@ -1,0 +1,357 @@
+{
+ "schema_version": 1,
+ "work_key": "rolle-psalter-or-psalms-of-david-and-certain-canti/richard-rolle-english-psalter-bramley-1884",
+ "file": "rolle_psalter-or-psalms-of-david-and-certain-canticles-enm-lat_bramley1884.txt",
+ "title": "Richard Rolle's English Psalter and canticles (ed. Bramley, 1884)",
+ "row_ids": [
+  "rolle_psalter-or-psalms-of-david-and-certain-canticles-enm-lat_bramley1884--richard-rolle-english-psalter-bramley-1884"
+ ],
+ "work_lines": [
+  1634,
+  28018
+ ],
+ "in_brief": "Richard Rolle's Psalter and canticles, giving each Latin verse with a close English rendering and a Christ-centred commentary. Bramley's 1884 text rests mainly on one northern manuscript, with gaps filled from others, whose spelling differs. The scan misreads many letters and punctuation marks.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "A verse preface in one manuscript, not by Rolle, says Richard Hampole put the psalter into English; Bramley's text is published under his name.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1563,
+     "words": "Closed t/ie sa.\\xter that sues her^"
+    },
+    {
+     "line": 1564,
+     "words": "At a worthy recluse prayer"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "The same verse preface says Rolle made it at the request of a recluse, Dame Margaret Kirkby, and that his own copy lay chained at the Hampole nunnery.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1564,
+     "words": "cald dame Merget kyrkby"
+    },
+    {
+     "line": 1568,
+     "words": "That he wrote wtth his hondes"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Bramley conjectures the commentary was finished between Bishop Stapledon's murder in October 1326 and King Edward II's in September 1327, partly from silence about the king.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 705,
+     "words": "that the completion of this commentary is to be assigned to the"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Bramley says the day of Rolle's death seems clearly fixed to 29 September 1349.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 111,
+     "words": "The day of his death seems to be clearly fixed to September"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The work gives each Latin verse of the psalms, and of some biblical canticles, followed by an English version and an exposition of its sense.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1743,
+     "words": "BEATUS vir qui non abijt in consilio impiorum"
+    },
+    {
+     "line": 1723,
+     "words": "In Mis werk<? .i. seke na straunge ynglis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Rolle says he uses plain, common English close to the Latin and follows its words as far as he can, so those without Latin may reach many Latin words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1723,
+     "words": "In Mis werk<? .i. seke na straunge ynglis"
+    },
+    {
+     "line": 1726,
+     "words": "In the translaczbuw .i. folow the letters"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The prologue speaks of readers who know no Latin and may come to many Latin words through the English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1724,
+     "words": "swa that tha.! that knawes noght latyn"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "The prologue says the book's matter is Christ and his spouse, meaning holy church or each righteous soul, and its aim is to conform people to Christ.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1714,
+     "words": "The maters of Mis boke is"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "Rolle says that in explaining he follows the holy doctors. Bramley notes few are named, among them Augustine, the gloss, Cassiodorus and Remigius.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1735,
+     "words": "expounyng^. i. foJogh haly doctours"
+    },
+    {
+     "line": 708,
+     "words": "The Commentary does not profess to be original"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Bramley's text is based on a University College, Oxford, manuscript in north Yorkshire dialect, with gaps filled from a Bodleian one and others compared.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 730,
+     "words": "The text of this edition is based on a MS. (U)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Bramley reports the base manuscript lacks Psalms 24:21 to 26:7 and 135:11 to 138:5, so that text there comes from elsewhere; some lost leaves were resupplied by an Elizabethan hand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 765,
+     "words": "(Ps. xxiv. 21 — xxvi. 7, and cxxxv. 11 — cxxxviii. 5)"
+    },
+    {
+     "line": 734,
+     "words": "all, five of which, distinguished as U^, have been supplied"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The verse preface says Lollards copied this psalter, grafted heresy into it and passed it off as Rolle's own; it calls Rolle's text free of error.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1606,
+     "words": "Copyed has />^is Saut<?r ben i of yuel men of lollardry"
+    },
+    {
+     "line": 1599,
+     "words": "Errour in hit is ther non"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Bramley says reports that Rolle here argues for Scripture in the common tongue do not match the genuine text, which he says touches the subject only twice.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 603,
+     "words": "But no such passage is to be"
+    },
+    {
+     "line": 597,
+     "words": "Wharton, in his Appendix to Cave's Historia Literaria"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Bramley also cites a separate Latin commentary on the psalms by Rolle, and notes one place where the English departs from its sense. The two works should not be confused.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 148,
+     "words": "in his Latin Commentary on"
+    },
+    {
+     "line": 717,
+     "words": "Hampole's Latin Commentary"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Bramley's introduction (lines 104-770), the verse preface and Rolle's prologue, for where the commentary was written"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rolle's prologue: the psalms, their subject and his way of translating",
+   "ref": "Prologue",
+   "lines": [
+    1634,
+    1739
+   ],
+   "anchor": {
+    "line": 1723,
+    "words": "In Mis werk<? .i. seke na straunge ynglis"
+   },
+   "speaker": "Rolle",
+   "questions": [
+    "C5.S2c",
+    "C5.S6"
+   ],
+   "establishes": "Rolle praises the psalms, reads them as about Christ and the church or righteous soul, and explains his close, plain English and reliance on the doctors.",
+   "limit": "His own statement of method for his work on this one book; a medieval devotional reading."
+  },
+  {
+   "id": "p2",
+   "label": "Who rises and who is judged at the last day",
+   "ref": "Psalm 1, verses 6-7",
+   "lines": [
+    1861,
+    1899
+   ],
+   "anchor": {
+    "line": 1877,
+    "words": "dome sail be four^ ordirs"
+   },
+   "speaker": "Rolle, commenting",
+   "questions": [
+    "C3.S1"
+   ],
+   "establishes": "Rolle describes four groups at the judgment: judges not judged; heathen, neither judging nor judged because already counted damned; good people judged and saved; and false Christians judged and damned.",
+   "limit": "A short comment on a psalm verse; it gives Rolle's scheme, not an account of the church's settled teaching."
+  },
+  {
+   "id": "p3",
+   "label": "Born in sin: baptism and what remains",
+   "ref": "Psalm 50 (51), verses 6-12",
+   "lines": [
+    10672,
+    10739
+   ],
+   "anchor": {
+    "line": 10679,
+    "words": "bot that he takis wickidnes of adam"
+   },
+   "speaker": "Rolle, voicing the psalmist",
+   "questions": [
+    "C4.S2"
+   ],
+   "establishes": "Rolle says we carry the filth of original sin from Adam, which baptism purges though death remains; he does not blame the psalmist's married parents.",
+   "limit": "A verse comment; he also calls desire in conception sin unless excused by marriage."
+  },
+  {
+   "id": "p4",
+   "label": "Riches, wrongful gain and the set heart",
+   "ref": "Psalm 61 (62), verses 10-11",
+   "lines": [
+    12277,
+    12305
+   ],
+   "anchor": {
+    "line": 12288,
+    "words": "he dames not me« that haves"
+   },
+   "speaker": "Rolle's commentary, from a later-hand leaf",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Wrongly gained goods must be restored, the poor must not covet plunder, and riches are not condemned but setting the heart on them is.",
+   "limit": "Bramley takes this stretch from an Elizabethan supply leaf, so its wording is later and differs in dialect."
+  },
+  {
+   "id": "p5",
+   "label": "The vows paid and Christ's body",
+   "ref": "Psalm 21 (22), verses 26-27",
+   "lines": [
+    5524,
+    5552
+   ],
+   "anchor": {
+    "line": 5530,
+    "words": "sail 5eld in syght of dredand"
+   },
+   "speaker": "Rolle, voicing Christ",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Rolle reads the vows as the sacrifice of Christ's flesh and blood, which he will give so that they understand it is his very body and are saved.",
+   "limit": "A brief reading within a psalm Rolle takes as Christ's voice in his passion; it is not a full doctrine of the sacrament."
+  },
+  {
+   "id": "p6",
+   "label": "Dashing the little ones against the rock",
+   "ref": "Psalm 136 (137), verses 9-12",
+   "lines": [
+    24624,
+    24737
+   ],
+   "anchor": {
+    "line": 24727,
+    "words": "Thes smale er ill stirynges in man"
+   },
+   "speaker": "Rolle, commenting",
+   "questions": [
+    "C5.S7b"
+   ],
+   "establishes": "Rolle reads Babylon's little ones as early sinful stirrings of pride, covetousness and lust, to be held and struck against Christ before they grow.",
+   "limit": "One medieval spiritual reading; Bramley says his base manuscript lacks this psalm, so the wording comes from another copy."
+  }
+ ]
+}

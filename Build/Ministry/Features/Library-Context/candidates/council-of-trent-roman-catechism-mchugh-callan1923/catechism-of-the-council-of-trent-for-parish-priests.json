@@ -1,0 +1,408 @@
+{
+ "schema_version": 1,
+ "work_key": "council-of-trent-roman-catechism-mchugh-callan1923/catechism-of-the-council-of-trent-for-parish-priests",
+ "file": "council-of-trent_roman-catechism_mchugh-callan1923.txt",
+ "title": "Catechism of the Council of Trent for Parish Priests (the Roman Catechism)",
+ "row_ids": [
+  "council-of-trent_roman-catechism_mchugh-callan1923--catechism-of-the-council-of-trent-for-parish-priests",
+  "council-of-trent_roman-catechism_mchugh-callan1923--roman-catechism-borromean-milan"
+ ],
+ "work_lines": [
+  2747,
+  32580
+ ],
+ "in_brief": "The official teaching handbook for parish priests, ordered by the Council of Trent and issued under Pius V in 1566. It covers the Creed, the Sacraments, the Ten Commandments and the Lord's Prayer. This is a modern English translation with the translators' own headings and notes.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A summary of doctrine for parish priests to teach from, arranged under four heads: the Creed, the Sacraments, the Ten Commandments and the Lord's Prayer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3148,
+     "words": "all the doctrines of salvation to these four heads"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "It addresses pastors and others with a duty to teach, not the faithful directly. It tells them to suit instruction to each hearer's age and capacity.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2904,
+     "words": "pastors and all others on whom the duty of imparting"
+    },
+    {
+     "line": 2895,
+     "words": "instruction of the faithful in the very rudiments of faith"
+    },
+    {
+     "line": 3060,
+     "words": "Age, capacity, manners and condition must be borne in mind"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The preface says the Council of Trent wanted a remedy for the spread of heresy, including small books whose errors looked like piety.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2891,
+     "words": "The Fathers, therefore, of the General Council of Trent"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "The translators say a committee drafted it, with Charles Borromeo presiding after Cardinal Seripandi died, and Latin stylists polished the text.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1127,
+     "words": "named a committee before the end of that year"
+    },
+    {
+     "line": 1180,
+     "words": "Cardinal Seripandi died"
+    },
+    {
+     "line": 1196,
+     "words": "In order that the literary style"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "By the translators' account, Trent decided on a fuller work for priests in 1563, Pius V had it revised in 1566, and it appeared at that year's end.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1162,
+     "words": "on September 11, 1563"
+    },
+    {
+     "line": 1217,
+     "words": "July of that year the work on the Catechism was finished"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It speaks for Catholic teaching against what it calls the heresies of its times, spread by false prophets. The translators' note takes these to be the Protestants.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2832,
+     "words": "For false prophets"
+    },
+    {
+     "line": 2894,
+     "words": "Catholic doctrine against the heresies of"
+    },
+    {
+     "line": 2866,
+     "words": "The Protestant Rebellion may be dated from 1520"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The translators say they made a new English version from the original Latin, using the Manutian text as reproduced in later editions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1502,
+     "words": "we have undertaken to give an entirely new English version"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Translated by McHugh and Callan, with church approval dated 1923. The scanned title pages show a second revised edition, sixth printing of 1937, with a 1934 copyright line.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72,
+     "words": "SECOND REVISED EDITION"
+    },
+    {
+     "line": 110,
+     "words": "Copyricut, 1934, by Josrpu F. Wacner"
+    },
+    {
+     "line": 107,
+     "words": "DIE 3 JANUARII, 1923"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The headings and divisions are the translators' own. They number the original footnotes and letter their own notes, so lettered notes are not Trent's teaching.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1521,
+     "words": "new. As said above, divisions and headings formed no part"
+    },
+    {
+     "line": 1540,
+     "words": "footnotes that belong to the original from the explanations"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The translators say the original manuscript does not survive, and the earliest Latin edition was printed by Manutius at Rome in 1566.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1258,
+     "words": "The original manuscript of the Catechism is not extant"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The preface says all the doctrine to be taught is contained in the Word of God, which is found in Scripture and tradition.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3120,
+     "words": "contained in the Word of God, which is found in Scripture"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The translators' introduction argues against Protestant accounts of the Middle Ages and the Reformation. Read its history as an early twentieth-century Catholic defence.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 520,
+     "words": "It has been commonly asserted by non-Catholic writers"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The volume ends with appendices of later Church decisions, beginning with the 1854 definition of the Immaculate Conception. These are not part of the 1566 Catechism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1569,
+     "words": "in the end of this volume will be found several"
+    },
+    {
+     "line": 32584,
+     "words": "Definition of the Immaculate Conception of the Blessed Virgin"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "By the translators' account, the book was unfinished when the Council was about to close in November 1563, and the Pope was asked to have it completed and published.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1172,
+     "words": "As the Council was about to close"
+    },
+    {
+     "line": 1176,
+     "words": "as the work was not finished the Holy Father was requested"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why an official catechism, and how pastors are to use it",
+   "ref": "Preface",
+   "lines": [
+    2747,
+    3206
+   ],
+   "anchor": {
+    "line": 2891,
+    "words": "The Fathers, therefore, of the General Council of Trent"
+   },
+   "speaker": "The Catechism itself",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "Its aim against heresy, its manner of teaching suited to each hearer, its sources in Scripture and tradition, and its four parts.",
+   "limit": "The Church's official account of its own purpose. It does not show how priests in any parish used the book."
+  },
+  {
+   "id": "p2",
+   "label": "Baptism's necessity, including for infants",
+   "ref": "Part II, Baptism",
+   "lines": [
+    11387,
+    11558
+   ],
+   "anchor": {
+    "line": 11417,
+    "words": "That this law extends not only to adults but also to infants"
+   },
+   "speaker": "The Catechism, instructing pastors",
+   "questions": [
+    "C4.S5",
+    "C4.S2",
+    "C7.S1",
+    "C3.S7"
+   ],
+   "establishes": "All must be reborn by Baptism; infants, who inherit original sin, have no other means of salvation. Adults prevented by accident are brought to grace by intention and repentance.",
+   "limit": "Official teaching. It treats unbaptised infants and adults who meant to be baptised differently; it is not evidence of what ordinary parishioners believed."
+  },
+  {
+   "id": "p3",
+   "label": "Christ's descent into hell and the abodes of the dead",
+   "ref": "Part I, Article V",
+   "lines": [
+    5716,
+    5905
+   ],
+   "anchor": {
+    "line": 5792,
+    "words": "Among them is also the fire of purgatory"
+   },
+   "speaker": "The Catechism, instructing pastors",
+   "questions": [
+    "C3.S5",
+    "C3.S2"
+   ],
+   "establishes": "Hell names several abodes: the damned's prison of eternal fire, the purgatorial fire for the just, and where the just waited until Christ freed them.",
+   "limit": "Catholic teaching as set out for preaching; purgatory is asserted here with appeal to councils, Scripture and tradition, not argued at length."
+  },
+  {
+   "id": "p4",
+   "label": "One visible head of the Church, the Pope",
+   "ref": "Part I, Article IX",
+   "lines": [
+    7674,
+    7793
+   ],
+   "anchor": {
+    "line": 7699,
+    "words": "as legitimate successor of Peter"
+   },
+   "speaker": "The Catechism, instructing pastors",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Unity is a mark of the Church, with Christ its invisible ruler and the Pope, as Peter's successor, its visible head, supported from the Fathers.",
+   "limit": "A Catholic claim, argued with selected quotations from the Fathers, not evidence of what they meant in their own time. A translators' note says the Ambrose quotation was supplied from the 1761 edition."
+  },
+  {
+   "id": "p5",
+   "label": "Transubstantiation in the Eucharist",
+   "ref": "Part II, the Eucharist",
+   "lines": [
+    14468,
+    14700
+   ],
+   "anchor": {
+    "line": 14621,
+    "words": "TRANSUBSTANTIATION A TOTAL CONVERSION"
+   },
+   "speaker": "The Catechism, instructing pastors",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The whole substance of bread and wine becomes Christ's body and blood; pastors should warn against curious inquiry into how.",
+   "limit": "Doctrinal definition for teachers, citing Trent's decree and the Fathers as it reads them."
+  },
+  {
+   "id": "p6",
+   "label": "Why confession to a priest is needed",
+   "ref": "Part II, Penance",
+   "lines": [
+    16859,
+    17116
+   ],
+   "anchor": {
+    "line": 16881,
+    "words": "NECESSITY OF CONFESSION"
+   },
+   "speaker": "The Catechism, instructing pastors",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Contrition strong enough by itself is rare, so sorrow with resolve to amend, confessed to a priest, is forgiven through the keys; Christ instituted confession.",
+   "limit": "The official rule and its reasons, including its social benefit. It does not report how often people confessed."
+  },
+  {
+   "id": "p7",
+   "label": "Honouring saints and using images",
+   "ref": "Part III, First Commandment",
+   "lines": [
+    21415,
+    21720
+   ],
+   "anchor": {
+    "line": 21547,
+    "words": "THE ABOVE WORDS DO NOT FORBID ALL IMAGES"
+   },
+   "speaker": "The Catechism, instructing pastors",
+   "questions": [
+    "C13.S5",
+    "C2.S8",
+    "C7.S7"
+   ],
+   "establishes": "Saints may be honoured and invoked and relics venerated. Images of Christ and the saints, and of God in forms Scripture describes, are allowed; worshipping images, or trying to portray God's invisible nature, is forbidden.",
+   "limit": "A defence against objectors, answering them in the Church's terms. It also tells pastors to correct abuses in the use of images."
+  },
+  {
+   "id": "p8",
+   "label": "Usury counted as robbery",
+   "ref": "Part III, Seventh Commandment",
+   "lines": [
+    25215,
+    25265
+   ],
+   "anchor": {
+    "line": 25221,
+    "words": "To this class also belong usurers"
+   },
+   "speaker": "The Catechism, instructing pastors",
+   "questions": [
+    "C10.S5"
+   ],
+   "establishes": "Anything taken above the principal is usury, condemned from Ezekiel and Luke and grouped with robbery.",
+   "limit": "Official teaching, not evidence of what lenders did. The lettered footnote allowing reasonable interest on capital is the modern translators' comment, not part of the sixteenth-century text."
+  }
+ ]
+}

@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "audience",
-   "statement": "The book is dedicated to François de Bonne, Duke of Lesdiguières, whose government, Perrin says, holds the most populous Vaudois churches.",
+   "statement": "The book is dedicated to François de Bonne, Duke of Lesdiguières, whose government, Perrin says, holds the most populous Vaudois churches. The preface offers it to all who can read it without passion.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -64,6 +64,10 @@
     {
      "line": 63,
      "words": "BONNE, Duc, Pair"
+    },
+    {
+     "line": 239,
+     "words": "V'andois &> Albigeois fatisfera à ceux"
     }
    ]
   },
@@ -186,8 +190,8 @@
    "confidence": "Contested",
    "anchors": [
     {
-     "line": 6398,
-     "words": "mille cent foixante"
+     "line": 6394,
+     "words": "les peuples lefquels de fon nom"
     },
     {
      "line": 1246,
@@ -203,7 +207,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "This print dates the Angrogne assembly that swore to the seventeen articles to 12 September 1535, although the repository's catalogue calls them the 1532 articles.",
+   "statement": "This print dates the Angrogne assembly that swore the seventeen articles to 12 September 1535. The repository's header calls them the 1532 articles; Perrin gives 1532 for the resolve to worship openly.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -218,6 +222,10 @@
     {
      "line": 9,
      "words": "articles agreed by the Waldensian ministers in 1532"
+    },
+    {
+     "line": 11956,
+     "words": "a duré jufqu'à l'antiee"
     }
    ]
   },
@@ -254,6 +262,27 @@
      "words": "à deuant , ilconfte qte les Chre-"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Perrin reports an old Vaudois book on Antichrist dated 1120, some forty years before the year he gives for Valdo's first teaching. That date rests on his report.",
+   "basis": "text",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6023,
+     "words": "Item vn liure intitulé l’'Antechrift"
+    },
+    {
+     "line": 6029,
+     "words": "dafte de l’animillecent & vingt"
+    },
+    {
+     "line": 6396,
+     "words": "nce de noftre Seigneur Jefus"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -288,7 +317,7 @@
    "ref": "Book I, ch. 4",
    "lines": [
     1792,
-    2030
+    1928
    ],
    "anchor": {
     "line": 1857,
@@ -299,7 +328,7 @@
     "C9.S1"
    ],
    "establishes": "The quoted apology says accusers claim the Vaudois meet in caves for incest, denies it, and states that lechery among them has been punished.",
-   "limit": "The Vaudois defending themselves, as Perrin transcribes them. The charge is known here through their answer."
+   "limit": "The accused defending themselves, as Perrin transcribes them. He leaves open whether these Bohemian Vaudois descended from Valdo's followers or only shared their belief."
   },
   {
    "id": "p3",
@@ -315,9 +344,10 @@
    },
    "speaker": "Perrin, quoting or reporting opponents and royal commissioners",
    "questions": [
-    "C9.S1"
+    "C9.S1",
+    "C5.S6b"
    ],
-   "establishes": "Perrin gathers favourable testimony from critics and royal envoys on Vaudois learning, morals and Sunday keeping, including inquiries ordered by Louis XII and Francis I.",
+   "establishes": "Perrin gathers favourable testimony from critics and royal envoys on Vaudois morals, Sunday keeping and scripture learning, even by a peasant and children, including inquiries ordered by Louis XII and Francis I.",
    "limit": "Selected to vindicate the Vaudois. Perrin's report of hostile writers needs checking against those writers."
   },
   {
@@ -338,13 +368,13 @@
     "C10.S6",
     "C6.S8"
    ],
-   "establishes": "Candidates memorised Gospels and Epistles, were received by laying on of hands, met yearly, lived on gifts, and lost the preaching office for sexual sin.",
-   "limit": "The pastors' own description as Perrin prints it, from around Morel's time. It does not by itself show medieval practice."
+   "establishes": "Candidates memorised Matthew, John and the canonical epistles, were received by laying on of hands, met yearly, lived on the people's gifts, and lost the preaching office for sexual sin.",
+   "limit": "The pastors' own description as Perrin prints it, credited in his margin to George Morel's book. It does not by itself show earlier medieval practice."
   },
   {
    "id": "p5",
    "label": "The seventeen articles sworn at Angrogne",
-   "ref": "Book II, on Piedmont",
+   "ref": "Book II, ch. 4",
    "lines": [
     11955,
     12160
@@ -358,10 +388,11 @@
     "C4.S3",
     "C7.S5",
     "C7.S2",
-    "C9.S4"
+    "C9.S4",
+    "C6.S6"
    ],
-   "establishes": "The articles affirm election, reject free will and compulsory auricular confession, allow oaths and magistracy, permit clergy marriage and keep two sacraments.",
-   "limit": "Perrin's printing of one assembly's decision after contact with the Reformers. It is not evidence for earlier Vaudois belief."
+   "establishes": "The articles affirm election, reject free will, say private confession to a priest is not commanded by God, allow oaths and magistracy, forbid marriage to no one and keep two sacraments.",
+   "limit": "Perrin's printing of one assembly's decision, taken after letters from Oecolampadius and Bucer were read. That it matched their forefathers' teaching is the assembly's claim, not proof of earlier belief."
   },
   {
    "id": "p6",

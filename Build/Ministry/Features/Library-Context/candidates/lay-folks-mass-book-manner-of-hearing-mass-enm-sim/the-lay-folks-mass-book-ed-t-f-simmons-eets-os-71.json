@@ -87,13 +87,17 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "Simmons places the French original near the middle of the twelfth century.",
+   "statement": "Simmons places the French original near the middle of the twelfth century, by a Norman or someone writing with the liturgy of Rouen in view.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 1894,
      "words": "Third — That  he  wrote  towards  the  middle"
+    },
+    {
+     "line": 1888,
+     "words": "Second — That  the  author  was  a Norman"
     }
    ]
   },
@@ -117,7 +121,7 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "Simmons judges it was first meant for people hearing Mass in the chapels of the great, and later adapted for general or monastic use.",
+   "statement": "Simmons judges it was first written for an educated class hearing Mass in the chapels of the great, to be read rather than heard, and later adapted for general or monastic use.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -128,6 +132,10 @@
     {
      "line": 1593,
      "words": "oratories  of  the  great"
+    },
+    {
+     "line": 1596,
+     "words": "be  read  rather  than  heard"
     }
    ]
   },
@@ -185,10 +193,14 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "The appendices add other pieces, among them the York order of Mass, statements on the Eucharist including Oldcastle's trial, and a Vernon manuscript treatise on hearing Mass.",
+   "statement": "The volume also prints York bidding prayers, the York order of Mass, statements on the Eucharist including Oldcastle's trial, and a Vernon manuscript treatise on hearing Mass.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 219,
+     "words": "BIDDING  PRAYERS"
+    },
     {
      "line": 269,
      "words": "APPENDIX  I.— YORK  ORDER  OF  MASS"
@@ -249,7 +261,7 @@
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "Text C is not a parish copy. Simmons says it was written for the Cistercian abbey of Rievaulx and altered for use in the monastery.",
+   "statement": "Simmons says text C was written for the Cistercian abbey of Rievaulx and altered for use in the monastery.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -260,6 +272,23 @@
     {
      "line": 4366,
      "words": "The  ritual  changes  that  were  made  in  this  manuscript"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Simmons points out that the book passes over the people's communion, and takes this as proof of how far hearing Mass had been separated from lay communion.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1606,
+     "words": "Nothing  is  said  of  the  houselling"
+    },
+    {
+     "line": 1608,
+     "words": "how  completely  the  celebration  of  the  mass"
     }
    ]
   }
@@ -287,7 +316,7 @@
    "questions": [
     "C7.S4"
    ],
-   "establishes": "The layperson is to worship the sacrament cleanly, avoid chatter at Mass, listen when the priest says or sings aloud, and pray when the priest prays privately.",
+   "establishes": "The layperson is to worship the sacrament in cleanness and with good intent, avoid chatter at Mass, listen when the priest says or sings aloud, and pray when the priest prays privately.",
    "limit": "A prescription in a devotional book; it shows what was asked of hearers, not what they did. Versions are printed side by side."
   },
   {
@@ -307,7 +336,7 @@
     "C7.S4",
     "C5.S6a"
    ],
-   "establishes": "Kneel with Our Fathers, then stand, sign oneself, keep silent and pray while the gospel is read. The verses say clerks and unlearned people hear differently.",
+   "establishes": "Kneel with Our Fathers, then stand, sign oneself, keep silent and pray while the gospel is read. Clerks and unlearned people, the verses say, hear differently; text C has non-readers repeat Our Fathers.",
    "limit": "Instruction for one kind of hearer at this point of the Mass. Wording differs between versions; the scan is rough."
   },
   {
@@ -316,7 +345,7 @@
    "ref": "The offertory",
    "lines": [
     6625,
-    6830
+    6861
    ],
    "anchor": {
     "line": 6744,
@@ -327,7 +356,7 @@
     "C10.S2",
     "C7.S3"
    ],
-   "establishes": "The hearer may offer or not as they wish. While standing they pray that God accept offerings and prayers as he accepted the gifts of the three kings.",
+   "establishes": "The hearer may offer or not as they wish. While standing they pray that Jesus accept offerings and prayers as he accepted the gifts of the three kings.",
    "limit": "Shows this book's guidance only; it does not show what any parish expected or collected."
   },
   {
@@ -357,7 +386,7 @@
    "ref": "Close of the Mass",
    "lines": [
     10031,
-    10135
+    10160
    ],
    "anchor": {
     "line": 10083,

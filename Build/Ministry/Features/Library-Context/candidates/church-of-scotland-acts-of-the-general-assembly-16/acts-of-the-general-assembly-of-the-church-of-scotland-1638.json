@@ -207,7 +207,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The Assembly's letter to the King says his Commissioner left the 1638 meeting and forbade it to continue. It sat on, so later Glasgow acts were made against that order.",
+   "statement": "The Assembly's letter to the King says his Commissioner left the 1638 meeting and forbade it to continue. It says it chose to go on, claiming this agreed better with the King's own declared will.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -218,6 +218,10 @@
     {
      "line": 6665,
      "words": "prohibited our further meeting by"
+    },
+    {
+     "line": 6682,
+     "words": "of that course which was most agreeable to your Majestie’s will"
     }
    ]
   }

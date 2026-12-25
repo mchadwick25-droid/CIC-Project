@@ -1,0 +1,333 @@
+{
+ "schema_version": 1,
+ "work_key": "tauler-ausgewaehlte-predigten-gmh-naumann1914/johannes-tauler-selected-sermons-in-the-original-german-naum",
+ "file": "tauler_ausgewaehlte-predigten-gmh_naumann1914.txt",
+ "title": "Johannes Tauler, selected sermons in medieval German (Naumann, 1914)",
+ "row_ids": [
+  "tauler_ausgewaehlte-predigten-gmh_naumann1914--johannes-tauler-selected-sermons-in-the-original-german-naumann-1914"
+ ],
+ "work_lines": [
+  299,
+  3890
+ ],
+ "in_brief": "Eight sermons attributed to the fourteenth-century preacher Tauler, in medieval German from several manuscripts and an early print, selected in 1914. They treat communion, the Holy Spirit, trials and the longing for God. The last two follow later, expanded wording, so check which witness a passage comes from.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Naumann says Tauler's surviving work is chiefly sermons, and that the old story of his conversion by a layman has nothing to do with him, as Denifle showed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 196,
+     "words": "meisters der heiligen schrift durch einen erleuchteten laien"
+    },
+    {
+     "line": 197,
+     "words": "nichts mit Tauler zu tun hatte"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "uncertainty",
+   "statement": "Naumann takes the sermons in Vetter's edition as Tauler's, but warns that not everything may withstand study, naming the first Christmas sermon as probably not his.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 231,
+     "words": "darin der forschung standhalten wird"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "The eight sermons come from different manuscripts and from the 1498 Leipzig print, chosen to show how the text changed as it was handed down.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 236,
+     "words": "wurde für die vorliegende ausgabe eine reihe von predigten"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "transmission",
+   "statement": "Naumann says the last two sermons differ from the earliest tradition, adding words to ease hard places and piling up adjectives, which sometimes creates new misunderstandings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 274,
+     "words": "bei den letzten beiden predigten verbot sich"
+    },
+    {
+     "line": 278,
+     "words": "häufung von beiwörtern zu erweitern"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "The texts are medieval German in more than one dialect: two sermons are given in the Low German of a Hildesheim manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 252,
+     "words": "niederdeutsche überlieferung ist in zwei zusammenhängenden predigten"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "A note after two sermons, one on myrrh, says Brother Johannes Tauler gave this sermon in what, though damaged, reads as 1346; which sermon is meant is unclear.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2582,
+     "words": "Hinter ihnen steht der zusatz"
+    },
+    {
+     "line": 2583,
+     "words": "geschriben predig haut geton brüder johanes tauweler"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "Sermons on Gospel and other Bible texts, several tied to feasts, with a preacher addressing his hearers as \"children\".",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 622,
+     "words": "Caro mea vere est cibus"
+    },
+    {
+     "line": 1161,
+     "words": "Gisteren seide"
+    },
+    {
+     "line": 2927,
+     "words": "Lieben kinder, ditz ist der"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "At least the Pentecost sermon speaks to hearers who serve \"the sisters\" with singing, reading and love's work, so women religious seem to be among them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2027,
+     "words": "singen (44a) vnd lesen vnd dienst den swesteren"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "The preacher speaks as a man under religious superiors: prior, subprior, provincial, master, pope and bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 490,
+     "words": "ich han einen"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "place",
+   "statement": "A note with the 1435 manuscript, quoted by the editor, says Tauler preached in a house at Cologne, later went to Strasbourg and died there.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1607,
+     "words": "jm kloster zu S. Gertruten"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Leopold Naumann's selection, Bonn 1914, checks readings against Vetter's 1910 edition and in places the 1498 print, without a full list of variants.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 269,
+     "words": "wurde für die lesarten ausgiebig benutzt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan mixes footnote variants and page heads into the sermon text, so quotations must be checked against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 264,
+     "words": "Genauer bezeichnet sind die einzelnen handschriften"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "occasion",
+   "looked_in": "Naumann's introduction, lines 190-300, and the headings of the eight sermons"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Joseph's dream: submit to superiors, even harsh ones",
+   "ref": "Sermon 1, on Matthew 2:20",
+   "lines": [
+    455,
+    510
+   ],
+   "anchor": {
+    "line": 490,
+    "words": "ich han einen"
+   },
+   "speaker": "Tauler as preacher, in the manuscript named for the sermon",
+   "questions": [
+    "C6.S8"
+   ],
+   "establishes": "Superiors should guard the young in the spiritual life. The preacher says that if his own turned wolves and bit him, he would lie down under them and bear it.",
+   "limit": "A friar's counsel on obedience within religious life, in an image from Joseph. It does not address wrongdoing against others."
+  },
+  {
+   "id": "p2",
+   "label": "The sacrament as food that changes the eater",
+   "ref": "Sermon 2, on John 6:55",
+   "lines": [
+    805,
+    935
+   ],
+   "anchor": {
+    "line": 920,
+    "words": "Dit nemen dwase lude valschliken"
+   },
+   "speaker": "Tauler as preacher, in the manuscript named for the sermon",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "In the sacrament God gives himself and draws the spirit into union, as fire turns wood to fire. Fools, he warns, take this to mean becoming God's own nature.",
+   "limit": "Mystical teaching from a Low German manuscript. It speaks of a purified spirit and is not a full doctrine of the eucharist."
+  },
+  {
+   "id": "p3",
+   "label": "Four ways of receiving communion",
+   "ref": "Sermon 3, on the sacrament",
+   "lines": [
+    1185,
+    1250
+   ],
+   "anchor": {
+    "line": 1193,
+    "words": "wert seer vngelijck vntfangen"
+   },
+   "speaker": "Tauler as preacher, in the manuscript named for the sermon",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Some receive in mortal sin, some with little fruit, some with much, and some only spiritually by longing, even when sick; sacramentally no one more than once a day.",
+   "limit": "One preacher's scheme. He calls Cologne's readiness to receive a good custom, while saying people receive very unequally."
+  },
+  {
+   "id": "p4",
+   "label": "Not the quarrels about God, but virtue",
+   "ref": "Sermon 4, Pentecost",
+   "lines": [
+    1960,
+    2045
+   ],
+   "anchor": {
+    "line": 1974,
+    "words": "disputieren von der"
+   },
+   "speaker": "Tauler as preacher, in the manuscript named for the sermon",
+   "questions": [
+    "C2.S4"
+   ],
+   "establishes": "Speaking with new tongues means praising God and talking of virtue, not disputing about the Godhead. Services such as singing and helping the sisters need not hinder the Holy Spirit.",
+   "limit": "Pastoral advice to people in religious life. It is not a rejection of theology as such."
+  },
+  {
+   "id": "p5",
+   "label": "Stay with the dryness and wait",
+   "ref": "Sermon 5, on Luke 5",
+   "lines": [
+    2195,
+    2265
+   ],
+   "anchor": {
+    "line": 2241,
+    "words": "noch der vinsternisse hoffe ich"
+   },
+   "speaker": "Tauler as preacher, in the manuscript named for the sermon",
+   "questions": [
+    "C14.S2"
+   ],
+   "establishes": "When old temptations return and comfort is gone, he tells the hearer not to run for distraction or new advice, but to endure, since light follows darkness and birth is near.",
+   "limit": "Counsel for those further along the inward way. It is not advice about illness or about every kind of grief."
+  },
+  {
+   "id": "p6",
+   "label": "Bitter myrrh: suffering sent by God",
+   "ref": "Sermon 6, on the Magi's gifts",
+   "lines": [
+    2645,
+    2800
+   ],
+   "anchor": {
+    "line": 2645,
+    "words": "Noch jst ain andro"
+   },
+   "speaker": "Tauler; an imagined sufferer's replies are included",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "All suffering, inward or outward, down to a lost hair, is weighed and given by God's love and can serve a person if accepted; self-chosen burdens gain little.",
+   "limit": "A preacher's consolation addressed to devout hearers. It does not answer why particular harms happen."
+  },
+  {
+   "id": "p7",
+   "label": "The hunted deer and the thirst for God",
+   "ref": "Sermon 8, on John 7:37",
+   "lines": [
+    3396,
+    3640
+   ],
+   "anchor": {
+    "line": 3404,
+    "words": "Der heilig dauid in dem psalter"
+   },
+   "speaker": "The 1498 print's version of Tauler",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Temptations chase the beginner like hounds after a deer; God gives sweetness, joy and crying or laughing, then withdraws it, so that the person learns their own weakness.",
+   "limit": "Text taken from the 1498 print, which the editor says expands earlier wording. It should not be quoted as Tauler's exact words."
+  }
+ ]
+}

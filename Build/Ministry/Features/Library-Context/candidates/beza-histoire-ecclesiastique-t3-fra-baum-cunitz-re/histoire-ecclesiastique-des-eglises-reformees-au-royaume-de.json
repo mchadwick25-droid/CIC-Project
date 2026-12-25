@@ -276,7 +276,7 @@
    "field": "dependency",
    "statement": "Many passages here match the Histoire des Martyrs begun by Jean Crespin. Reuss thinks that, for volumes two and three, the martyr book's later editor may have borrowed from this work or its sources.",
    "basis": "editor",
-   "confidence": "Contested",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 2844,

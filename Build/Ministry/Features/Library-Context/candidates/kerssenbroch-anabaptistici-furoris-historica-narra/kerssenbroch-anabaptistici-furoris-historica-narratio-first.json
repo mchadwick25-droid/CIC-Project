@@ -1,0 +1,457 @@
+{
+ "schema_version": 1,
+ "work_key": "kerssenbroch-anabaptistici-furoris-historica-narra/kerssenbroch-anabaptistici-furoris-historica-narratio-first",
+ "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt",
+ "title": "Kerssenbroch's history of the Anabaptist upheaval in Münster, first half (edited by Detmer, 1900)",
+ "row_ids": [
+  "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900--kerssenbroch-anabaptistici-furoris-historica-narratio-first"
+ ],
+ "work_lines": [
+  23315,
+  42564
+ ],
+ "in_brief": "A Catholic schoolmaster's Latin history of Münster, written decades after he saw some events as a boy. This first half covers the city and the religious quarrels up to early 1533, quoting many documents. It is hostile to Protestants and Anabaptists.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Hermann von Kerssenbroch wrote this Latin history of the Anabaptist upheaval in Münster; he names himself in the preface to readers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23316,
+     "words": "historiea narratio suscepta est"
+    },
+    {
+     "line": 23317,
+     "words": "a Kerssenbroick, artium M."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Detmer says Kerssenbroch headed the cathedral school in Münster from 1550 to 1575.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 337,
+     "words": "Rektorat in Münster (1550—1575)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "dependency",
+   "statement": "He says he saw much of it in the city as a boy, took more from writings, and the rest from participants whose reports he trusted.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23330,
+     "words": "ipse puer in urbe perpetrata vidi"
+    },
+    {
+     "line": 23331,
+     "words": "ab iis, qui huic negotio interfuerunt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "Detmer says Kerssenbroch shows himself an eyewitness, still a boy, for 28 January to 21 February 1534, and was not one for the Anabaptist reign. This first half stops in 1533.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 23345,
+     "words": "Als Augenzeugen der Vorgänge in der Stadt"
+    },
+    {
+     "line": 15005,
+     "words": "Für die wichtigste Epoche ist er also nicht Augenzeuge"
+    },
+    {
+     "line": 42548,
+     "words": "nostris, verum etiam posteritatis nostrae per anabaptismum"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "dependency",
+   "statement": "Detmer counts over 300 documents and records used in the whole work, some 90 of them known only through Kerssenbroch.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "300 Urkunden und Akten"
+    },
+    {
+     "line": 225,
+     "words": "einige 90, von denen wir nur durch Kerssenbroch"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Detmer dates the writing to the years 1566 to 1573, more than thirty years after the events.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 5015,
+     "words": "Sie ist innerhalb der Jahre 1566 und 1573 entstanden"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "He says he writes to serve homeland and posterity, to keep alive Bishop Franz's deeds against the heresy, and to warn people and magistrates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23362,
+     "words": "ne reverendissimi in Christo"
+    },
+    {
+     "line": 23370,
+     "words": "deinde ut immanitatem et"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The preface addresses candid readers, who he says urged him to write, and looks to later generations and to civil and church rulers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23315,
+     "words": "Candidis lectoribus, quorum impulsu haec"
+    },
+    {
+     "line": 23373,
+     "words": "hinc ut magistratus tam civilis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Detmer says he wrote as a strict Catholic, in line with and supported by the Catholic restoration party under Bishop Johann von Hoya.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 14849,
+     "words": "Abweichung von der alten Kirche und ihren Satzungen"
+    },
+    {
+     "line": 14852,
+     "words": "Unterstützung der unter Johann von Hoya"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "He blames Anabaptism's rise on the freer life of the Evangelicals, and says that once its king was removed, it had restored the Catholic faith to the city.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42534,
+     "words": "nisi anabaptismus ex liberioris"
+    },
+    {
+     "line": 42537,
+     "words": "hic civitati fidem"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "It is a historical narrative: chapters describing the city, then events told year by year, with letters, confessions and other documents quoted at length.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23498,
+     "words": "Respublicas propter flagitias a Deo everti"
+    },
+    {
+     "line": 32242,
+     "words": "Confessionis doctrinae Bernhardi Rothmanni Stadlonensis"
+    },
+    {
+     "line": 40087,
+     "words": "Scribit quoque Martinus Luterus ad magistratum"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Detmer reports that the city council forbade printing and seized the writer's copies, that he had to retract in 1575, and that no original has been found.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 361,
+     "words": "Der Rat verbietet den Druck des Werkes"
+    },
+    {
+     "line": 374,
+     "words": "Kerss.'s Widerruf (7. Febr. 1575)"
+    },
+    {
+     "line": 22161,
+     "words": "Ein Original der Wiedertäufergeschichte ist bis heute nicht"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Detmer's Münster edition of 1900 is the first unshortened printing, made from the oldest dated copy; he judges the 1771 German translation unreliable.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 184,
+     "words": "scheint hier zum erstenmal in unverkürzter Form"
+    },
+    {
+     "line": 186,
+     "words": "Grund einer genau datierten"
+    },
+    {
+     "line": 22459,
+     "words": "Ausgabe, die zuerst 1771 in Münster erschien"
+    },
+    {
+     "line": 196,
+     "words": "Uebersetzung durch ihre Unkorrektheit"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "language",
+   "statement": "The history is in Latin; Detmer's long introduction and footnotes are in German, and footnotes break into the Latin pages of the scan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23320,
+     "words": "Quamvis viri doctissimi tam ligata"
+    },
+    {
+     "line": 185,
+     "words": "da ein Original sich bis jetzt nicht"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This first half runs from the city's description to the settlement of February 1533. The reign of the Anabaptist king is not narrated here.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 23544,
+     "words": "Monasteriensis urbis initia"
+    },
+    {
+     "line": 42525,
+     "words": "His ita compositis captivi 18. Februarii"
+    },
+    {
+     "line": 42533,
+     "words": "perpetuo servitutis iugo totum Monasteriensem"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Check his order of events and his copies. Detmer calls the chronology of Rothmann's troubles after November 1531 wholly confused, and finds a wrong name put into Luther's letter.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 31823,
+     "words": "Hier und im Folgenden herrscht bei Kerss. vollständige chrono"
+    },
+    {
+     "line": 40150,
+     "words": "nicht nur ein Lesefehler, sondern gedankenlose"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where he wrote it: preface, lines 23315-23487, and Detmer's account of the composition and trial, lines 4995-5320"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Kerssenbroch states his sources and aims",
+   "ref": "Preface to readers",
+   "lines": [
+    23315,
+    23487
+   ],
+   "anchor": {
+    "line": 23330,
+    "words": "ipse puer in urbe perpetrata vidi"
+   },
+   "speaker": "Kerssenbroch",
+   "questions": [],
+   "establishes": "He claims boyhood sight, writings and trusted participants, admits some things will seem invented, and says he names wrongdoers to make the account believed.",
+   "limit": "The author's own claims for his reliability, in a defensive preface. Footnotes by Detmer are interleaved."
+  },
+  {
+   "id": "p2",
+   "label": "Evangelicals and omens: his account of the causes",
+   "ref": "Chapters VIII end and IX",
+   "lines": [
+    28946,
+    29104
+   ],
+   "anchor": {
+    "line": 28957,
+    "words": "guerit, irrepsit praeter spem factio"
+   },
+   "speaker": "Kerssenbroch",
+   "questions": [],
+   "establishes": "He says discord entered with those who falsely called themselves Evangelicals, condemning good works and old ceremonies, and that God warned cities with prodigies.",
+   "limit": "A Catholic's explanation by providence and heresy. It is interpretation, not a record of events."
+  },
+  {
+   "id": "p3",
+   "label": "Rothmann brings in Evangelical changes",
+   "ref": "Annals, 1531",
+   "lines": [
+    31579,
+    31664
+   ],
+   "anchor": {
+    "line": 31579,
+    "words": "Reversus e superiori Germania"
+   },
+   "speaker": "Kerssenbroch, on the preacher Bernhard Rothmann",
+   "questions": [],
+   "establishes": "He says Rothmann returned, slowly introduced Wittenberg and Strasbourg practices, rejected Catholic ceremonies, stirred people against the clergy, and was forbidden to preach.",
+   "limit": "A hostile portrait of an opponent; motives and effects given are Kerssenbroch's judgement."
+  },
+  {
+   "id": "p4",
+   "label": "Rothmann's plea to the bishop",
+   "ref": "Letter of 1 November 1531",
+   "lines": [
+    31661,
+    31830
+   ],
+   "anchor": {
+    "line": 31665,
+    "words": "Gemens ac supplex ad genua tua provolvor"
+   },
+   "speaker": "Bernhard Rothmann to Bishop Frederick, quoted by Kerssenbroch",
+   "questions": [],
+   "establishes": "He protests that he is silenced without a hearing, asks to defend himself and to preach, and says he obeys with a troubled conscience.",
+   "limit": "Rothmann's own case, as copied into a hostile history. Detmer says the letter survives only through Kerssenbroch, whose order of events from here on is confused."
+  },
+  {
+   "id": "p5",
+   "label": "Rothmann's confession of 1532",
+   "ref": "Summary of doctrine, January 1532",
+   "lines": [
+    32242,
+    32890
+   ],
+   "anchor": {
+    "line": 32340,
+    "words": "De sacris literis"
+   },
+   "speaker": "Bernhard Rothmann, inserted by Kerssenbroch",
+   "questions": [
+    "C4.S1",
+    "C5.S1d",
+    "C7.S2",
+    "C3.S5"
+   ],
+   "establishes": "Rothmann's articles put Scripture alone first, teach justification by faith alone, two signs, both kinds in the Supper, and reject purgatory and the mass as sacrifice.",
+   "limit": "His teaching before he turned Anabaptist, as Kerssenbroch stresses. It does not show later Münster Anabaptist belief."
+  },
+  {
+   "id": "p6",
+   "label": "Rothmann's way of holding the Supper",
+   "ref": "Annals, December 1532",
+   "lines": [
+    39973,
+    40018
+   ],
+   "anchor": {
+    "line": 39974,
+    "words": "nomini suo satisfacturus factionem"
+   },
+   "speaker": "Kerssenbroch",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He says Rothmann gave communion in the evening with pieces of wheat bread, gained a mocking nickname, and that reverence for the sacrament then sank.",
+   "limit": "Scornful report by an opponent, partly following another writer according to Detmer. Treat the lurid details as his claim."
+  },
+  {
+   "id": "p7",
+   "label": "Melanchthon and Luther warn Münster",
+   "ref": "Letters quoted under 1532",
+   "lines": [
+    40019,
+    40195
+   ],
+   "anchor": {
+    "line": 40087,
+    "words": "Scribit quoque Martinus Luterus ad magistratum"
+   },
+   "speaker": "Melanchthon to Rothmann and Luther to the council, as quoted",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Melanchthon urges Rothmann not to abolish infant baptism; Luther warns the city against what he calls the false sacrament teaching of Zwinglians and others.",
+   "limit": "Copies in a hostile history. Detmer says Melanchthon's baptism letter cannot be from this time, and queries the letters' dating."
+  },
+  {
+   "id": "p8",
+   "label": "The settlement of 1533 and the writer's verdict",
+   "ref": "Annals, February 1533",
+   "lines": [
+    42492,
+    42564
+   ],
+   "anchor": {
+    "line": 42532,
+    "words": "Haec pacis foedera publice quidem utilia visa sunt"
+   },
+   "speaker": "Kerssenbroch",
+   "questions": [],
+   "establishes": "He reports the captives released and judges that the peace would have held the clergy in servitude, had Anabaptism not later broken it.",
+   "limit": "A Catholic verdict written decades later; it looks ahead to events the half itself does not narrate."
+  }
+ ]
+}

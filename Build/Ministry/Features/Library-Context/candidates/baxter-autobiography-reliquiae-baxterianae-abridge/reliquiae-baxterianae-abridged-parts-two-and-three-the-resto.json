@@ -245,7 +245,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "Sylvester, the first editor, admitted that some loose papers could not be found when needed. Lloyd Thomas says he failed to bring the materials into good order.",
+   "statement": "Sylvester, the first editor, admitted that several loose papers could not easily be found when needed. Lloyd Thomas says he failed to bring the materials into good order.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -417,7 +417,7 @@
     "C9.S5"
    ],
    "establishes": "Officers seize him, though a doctor's oath keeps him from jail, and sell his goods and books. He describes constant pain, his New Testament paraphrase, and being bound over though told of no fault.",
-   "limit": "His own account of what was done to him, from one side. It breaks off while he is still under bond."
+   "limit": "His own account of what was done to him, from one side. He says he had shown that the goods and books were legally not his. It breaks off while he is still under bond."
   }
  ]
 }

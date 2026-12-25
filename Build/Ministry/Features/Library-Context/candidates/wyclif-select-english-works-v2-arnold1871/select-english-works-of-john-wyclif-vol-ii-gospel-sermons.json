@@ -1,0 +1,351 @@
+{
+ "schema_version": 1,
+ "work_key": "wyclif-select-english-works-v2-arnold1871/select-english-works-of-john-wyclif-vol-ii-gospel-sermons",
+ "file": "wyclif_select-english-works-v2_arnold1871.txt",
+ "title": "Wyclif's English sermons and two polemical tracts (Arnold's Select English Works, volume II)",
+ "row_ids": [
+  "wyclif_select-english-works-v2_arnold1871--select-english-works-of-john-wyclif-vol-ii-gospel-sermons"
+ ],
+ "work_lines": [
+  139,
+  27955
+ ],
+ "in_brief": "Middle English sermons on weekday gospels and Sunday epistles, followed by two tracts against friars, prelates and pope. Thomas Arnold's 1871 edition gives them to Wyclif. Besides Gospel teaching, they attack paid prayers, indulgences and papal claims in sharp terms.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume holds sermons on the weekday gospels and on the Sunday epistles, then two polemical tracts, Vae Octuplex and Of Mynystris in the Chirche.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 213,
+     "words": "The present volume contains the remaining two sections of the"
+    },
+    {
+     "line": 215,
+     "words": "To these are subjoined two polemical tracts"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Arnold holds Wyclif's authorship of the whole sermon collection highly probable, citing two references by Thomas Walden, an opponent who died in 1430, and the best and oldest manuscripts.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 170,
+     "words": "Since the Introduction to the first volume was written, evidence,"
+    },
+    {
+     "line": 208,
+     "words": "But as the entire collection is found in the best and"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Arnold places all the writing in these three volumes within the last six or seven years of Wyclif's life.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 236,
+     "words": "the evidence points with singular uniformity to the last six or seven",
+     "file": "wyclif_select-english-works-v3_arnold1871.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "A footnote dates the tract Of Mynystris to Pope Urban's time, 1378 to 1389, because it speaks of one pope at Avignon and another at Rome.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 26590,
+     "words": "This passage proves the treatise to have been written"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Arnold thinks, from passages early in volume I, that Wyclif wrote the sermons more as drafts which a preacher might fill out than as complete discourses.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 717,
+     "words": "Wyclif composed these homilies more as drafts, or skeleton sermons,",
+     "file": "wyclif_select-english-works-v1_arnold1869.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The sermons follow readings appointed in the Sarum use: Arnold says nearly all the weekday gospels come from its missal, and the epistles follow its yearly order.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1487,
+     "words": "All the sermons which follow, except the last five, are on gospels taken"
+    },
+    {
+     "line": 14839,
+     "words": "Throughout the series the writer follows the Sarum use."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The writing is openly partisan. It calls the newer religious orders, above all the friars, false prophets, and applies Christ's woes on the Pharisees to friars and prelates.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25212,
+     "words": "Ceist biddij? us be ware wi]? ]>ese false prophetis"
+    },
+    {
+     "line": 25214,
+     "words": "speciali men of ]?es newe ordris, and moost Jjese freris })at last"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Of Mynystris supposes that Antichrist is the pope of Rome and that the new orders, especially friars, are Christ's false prophets.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25986,
+     "words": "many shulen contynue herafter. And we supposen"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The sermons are in Middle English. One says that Christ spoke more fully in Paul, and that this moves some men to tell Paul's epistles in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14860,
+     "words": "sutilli. And j}is movej> sum men to telle in Englishe Poulis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is Thomas Arnold's edition from the manuscripts, printed at the Clarendon Press, Oxford, in 1871.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 134,
+     "words": "EDITED FROM ORIGINAL MSS."
+    },
+    {
+     "line": 155,
+     "words": "AT THE clarendon PRESS"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "This is raw scan text. Arnold's side-notes and footnotes are mixed into Wyclif's words, and the old letters thorn and yogh appear as stray signs. Check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1545,
+     "words": "The paramount"
+    },
+    {
+     "line": 1509,
+     "words": "As men shulden trowe in 6rist Jjat he is"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Arnold notes that words the tract quotes as Jerome's, and likewise those given as Augustine's, do not appear to be in their genuine works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 25695,
+     "words": "quo Salvatoris Corpus ostenditur"
+    },
+    {
+     "line": 25696,
+     "words": "but the exact words given in the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "volume II notice and tract headnotes; volume I introduction lines 610-700, which gives Lutterworth as part of an argument about authorship"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ's words above the pope's decrees",
+   "ref": "Sermon CXXIV (first Wednesday in Advent)",
+   "lines": [
+    1505,
+    1579
+   ],
+   "anchor": {
+    "line": 1525,
+    "words": "as no word of Goddis lawe ha]? ony strengjje"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "No word of God's law has force except as Christ speaks it, and human law should be loved only so; he curses anyone who would make gospels and epistles into papal decretals.",
+   "limit": "One preacher's argument at the start of a sermon; it states the standing of Christ's words and does not list which books count as scripture."
+  },
+  {
+   "id": "p2",
+   "label": "A new papal prayer with indulgence, against the Lord's Prayer",
+   "ref": "Epistle sermon XXVIII (after Ascension)",
+   "lines": [
+    20153,
+    20251
+   ],
+   "anchor": {
+    "line": 20164,
+    "words": "Noster, made speciali of ]>e holy Trinite. And to conferme J>is"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C4.S7",
+    "C7.S3"
+   ],
+   "establishes": "He rejects pardon granted for a pope's new prayer above the Our Father, says deeds pray better than moving lips, and allows that spoken prayer is good in measure.",
+   "limit": "A hostile account of one indulgence. Arnold's footnote takes the pope to be Clement, the Avignon claimant, and says he found no explicit mention of this grant elsewhere."
+  },
+  {
+   "id": "p3",
+   "label": "Wills, bought prayers and costly tombs",
+   "ref": "Sermon CCXXXVII (mass for the dead)",
+   "lines": [
+    14522,
+    14618
+   ],
+   "anchor": {
+    "line": 14530,
+    "words": "not in Goddis. A greet disseit in ]?is mater stondi]? in trist of"
+   },
+   "speaker": "The preacher",
+   "questions": [
+    "C3.S5",
+    "C10.S6"
+   ],
+   "establishes": "Prayer cannot save the damned; good life in the church may help one in purgatory. A ploughman's good life is worth much to a soul; chantries and costly tombs do not profit it.",
+   "limit": "A sermon against paid intercession. It keeps purgatory and allows that a friar's prayer may profit somewhat."
+  },
+  {
+   "id": "p4",
+   "label": "Vows and absolution sold for money",
+   "ref": "Vae Octuplex, fourth woe",
+   "lines": [
+    25359,
+    25456
+   ],
+   "anchor": {
+    "line": 25365,
+    "words": "and on j?is condicioun wolen J?ei wele assoile men. But who"
+   },
+   "speaker": "The tract's author",
+   "questions": [
+    "C4.S7",
+    "C7.S5",
+    "C10.S6"
+   ],
+   "establishes": "He charges prelates and friars with releasing vows such as pilgrimage for money, calls it simony, and says it is enough to be absolved by God.",
+   "limit": "A polemical charge against whole groups, without named cases. It shows the complaint, not how often the practice happened."
+  },
+  {
+   "id": "p5",
+   "label": "The consecrated host, against the friars' teaching",
+   "ref": "Vae Octuplex, after the eighth woe",
+   "lines": [
+    25669,
+    25735
+   ],
+   "anchor": {
+    "line": 25671,
+    "words": "may see opinly of J^e sacrid oost"
+   },
+   "speaker": "The tract's author",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "He holds that the consecrated white host is God's body in the form of bread, truly bread, and attacks the friars' teaching that it is an accident without a subject.",
+   "limit": "One side of a live dispute, reporting opponents in its own words. Arnold doubts the quotations given as Jerome's and Augustine's."
+  },
+  {
+   "id": "p6",
+   "label": "The creed as test, and what God keeps hidden",
+   "ref": "Vae Octuplex, ending",
+   "lines": [
+    25737,
+    25854
+   ],
+   "anchor": {
+    "line": 25824,
+    "words": "As God wole have hid fro J?ee whe]?er ]?ou shalt be saved or"
+   },
+   "speaker": "The tract's author",
+   "questions": [
+    "C4.S4",
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "A claim not grounded in an article of the creed should not be taken as faith, whatever a pope determines; God hides from each person whether they will be saved or damned.",
+   "limit": "A rule argued against papal and friar claims. Running heads, footnote verse and side-notes interrupt the scanned text."
+  },
+  {
+   "id": "p7",
+   "label": "Testing the pope by Peter's poverty and meekness",
+   "ref": "Of Mynystris in the Chirche, opening",
+   "lines": [
+    25870,
+    26121
+   ],
+   "anchor": {
+    "line": 26001,
+    "words": "It is knowun of bileve, ])at Petir, wi]) his successouris, shulde"
+   },
+   "speaker": "The tract's author",
+   "questions": [
+    "C6.S2",
+    "C6.S8"
+   ],
+   "establishes": "Peter's successors should be poor, meek in spirit and of profit to the church; the pope is judged to fail all three and is called an open Antichrist.",
+   "limit": "Fierce polemic from the time of the two rival popes. The tract calls its reading of Matthew 24 a supposition open to correction."
+  }
+ ]
+}

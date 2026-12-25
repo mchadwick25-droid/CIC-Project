@@ -1,0 +1,441 @@
+{
+ "schema_version": 1,
+ "work_key": "hus-de-ecclesia-the-church-schaff1915/de-ecclesia-the-church",
+ "file": "hus_de-ecclesia-the-church_schaff1915.txt",
+ "title": "The Church (De Ecclesia)",
+ "row_ids": [
+  "hus_de-ecclesia-the-church_schaff1915--de-ecclesia-the-church"
+ ],
+ "work_lines": [
+  2546,
+  15080
+ ],
+ "in_brief": "Jan Hus's Latin treatise on the church, in David Schaff's 1915 English translation. It answers eight Prague theologians. Hus argues that the church is all whom God has predestined, with Christ as its head, and defends his own resistance to papal bulls.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Schaff's edition presents this as John Huss's Treatise on the Church, and Schaff calls it the most important of his writings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 500,
+     "words": "Of the writings of John Huss of Bohemia"
+    },
+    {
+     "line": 501,
+     "words": "an the Church is the most important"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "occasion",
+   "statement": "Schaff says the immediate occasion was a document signed by eight doctors of Prague's theological faculty, dated 6 February 1413, demanding submission to the pope and condemning Wyclif's articles.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 651,
+     "words": "Treatise on the Church was a document signed by eight"
+    },
+    {
+     "line": 653,
+     "words": "dated February 6, 1413"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Near its end the treatise speaks of three men then claiming the papacy: John XXIII in Rome, Gregory XII in Rimini and Benedict in Aragon.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14855,
+     "words": "three so-called papal heads"
+    },
+    {
+     "line": 14858,
+     "words": "For now Balthazar, called John XXUI, is in Rome"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "genre",
+   "statement": "It is a reply that takes up the eight doctors' positions, quoting them and answering with Scripture, church fathers and canon law.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 7686,
+     "words": "Further, the aforesaid doctors lay down in their"
+    },
+    {
+     "line": 9606,
+     "words": "This good Gospel the doctors did not turn to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Hus defines the holy universal church as all the predestined, past, present and future, with Christ as its head.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2648,
+     "words": "But the holy catholic"
+    },
+    {
+     "line": 2986,
+     "words": "catholic church is the number of all the predestinate"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He argues from his own side in a live quarrel, denying that his party seeks to draw the people away from real obedience.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10202,
+     "words": "not the purpose of our side to seduce the"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "Schaff says Huss took paragraph after paragraph from Wyclif, often with little change, citing Loserth's side-by-side comparison, while denying that he was a servile imitator.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1514,
+     "words": "Huss appropriated paragraph after paragraph from his"
+    },
+    {
+     "line": 1517,
+     "words": "ingly shown by Loserth"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Schaff says the treatise was written in Latin, and that his is the first English translation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 504,
+     "words": "It was written in Latin"
+    },
+    {
+     "line": 505,
+     "words": "here offered, is the first that"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Schaff translated from the 1715 Frankfurt edition of Huss's works, compared it with the 1558 one, and says he could not examine manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2227,
+     "words": "Eistoria et Monumenta J. Hus, published in two volumes"
+    },
+    {
+     "line": 2244,
+     "words": "It was found impossible to"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Schaff says Hussites sent a copy to Luther, and that Ulrich von Hutten's edition was printed at Mainz in 1520.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1801,
+     "words": "a live power. As for his treatise"
+    },
+    {
+     "line": 1804,
+     "words": "Mainz by Ulrich von Hutten"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Schaff says the charges on which Huss was condemned at Constance, and burned on 6 July 1415, were drawn from this treatise.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 501,
+     "words": "From its pages the"
+    },
+    {
+     "line": 504,
+     "words": "July 6, 141 5, burned at the stake"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "In the treatise Hus says he withstood Alexander V's bull of 1409, which limited preaching to certain churches, and later the indulgence bulls of John XXIII.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11097,
+     "words": "withstood the bull of Alexander V"
+    },
+    {
+     "line": 11177,
+     "words": "Besides, I withstood in the matter of the indulgences"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Schaff's footnotes run through the text, and Hus quotes opponents and older writers at length. Separate the editor's words, the doctors' words and Hus's own before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 11110,
+     "words": "1 Alexander Vs bull, dated Dec. 20, 1409"
+    },
+    {
+     "line": 7686,
+     "words": "Further, the aforesaid doctors lay down in their"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "Schaff endorses Bishop Hefele's verdict that Huss was out of accord with the Catholic church and a true precursor of the Reformation. That framing is the translator's, not the treatise's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1237,
+     "words": "Catholic church and a true precursor of the Reformation"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "Schaff lists thirteen manuscripts: seven in Vienna, one in Munich, one in Magdeburg dated 1414, and four in Prague. He worked from a list, not from the manuscripts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2254,
+     "words": "The list of manuscripts, which includes exact descriptions, gives seven"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Some of Hus's proofs are not sound history. Schaff notes that he quotes spurious decretals accepted in his age, and a now discredited story of a female pope, Agnes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2177,
+     "words": "he quoted the spurious decretals of pseudo-Isidore"
+    },
+    {
+     "line": 7792,
+     "words": "now discredited"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Schaff's introduction, lines 500-760, opening of chapter I, lines 2550-2650, and the closing pages, lines 14900-15080"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The church is all the predestined",
+   "ref": "Ch. 1",
+   "lines": [
+    2643,
+    2745
+   ],
+   "anchor": {
+    "line": 2648,
+    "words": "But the holy catholic"
+   },
+   "speaker": "Hus, quoting Augustine",
+   "questions": [
+    "C4.S3",
+    "C6.S4"
+   ],
+   "establishes": "The universal church is the totality of the predestined from the first righteous person to the last to be saved; Augustine is quoted on one church running from Abel onward.",
+   "limit": "Hus's definition, built on Augustine. It separates belonging to the church from outward membership, a point he develops in chapter 3."
+  },
+  {
+   "id": "p2",
+   "label": "The church on earth, in purgatory and in heaven",
+   "ref": "Ch. 2",
+   "lines": [
+    3017,
+    3085
+   ],
+   "anchor": {
+    "line": 3030,
+    "words": "The church militant is the number of the predestinate"
+   },
+   "speaker": "Hus",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Hus divides the church into those still on pilgrimage, those suffering in purgatory, and the blessed in heaven, and says those in purgatory depend on the prayers of the living.",
+   "limit": "Hus's own teaching in this treatise. It should not be assumed that later Hussite or Taborite writers agreed."
+  },
+  {
+   "id": "p3",
+   "label": "Christ, not Peter, is the rock",
+   "ref": "Ch. 9",
+   "lines": [
+    5510,
+    5610
+   ],
+   "anchor": {
+    "line": 5525,
+    "words": "Christ is therefore the foundation by whom"
+   },
+   "speaker": "Hus, citing Augustine",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "On Matthew 16:18 he argues that Christ is the foundation by whom and on whom the church is built, and that neither Peter nor Paul is its chief foundation or head.",
+   "limit": "An argument against papal use of the text. Later in the chapter Hus still grants that Peter was captain and first among the apostles."
+  },
+  {
+   "id": "p4",
+   "label": "Only God first binds and looses",
+   "ref": "Ch. 10",
+   "lines": [
+    6751,
+    6825
+   ],
+   "anchor": {
+    "line": 6751,
+    "words": "But God's act of binding or loosing is absolutely"
+   },
+   "speaker": "Hus",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "A priest cannot absolve or bind unless God has done so first; priests together cannot absolve someone who means to go on sinning, nor bind a humbled, contrite person.",
+   "limit": "Hus does not abolish confession here; he limits what the priest's act can do."
+  },
+  {
+   "id": "p5",
+   "label": "The church can be ruled without pope and cardinals",
+   "ref": "Ch. 15",
+   "lines": [
+    8593,
+    8720
+   ],
+   "anchor": {
+    "line": 8598,
+    "words": "opportunities — on the side of God"
+   },
+   "speaker": "Hus, answering the eight doctors",
+   "questions": [
+    "C6.S1",
+    "C6.S2"
+   ],
+   "establishes": "He denies that cardinals are necessary, saying holy priests governed the church for three hundred years and more, and that pope and cardinals who fail to follow Christ fall away from that office.",
+   "limit": "Hus's historical argument, as he gives it. He still allows that a pope who does the apostles' work holds Peter's office. The pages that follow lean on a decretal Schaff calls spurious."
+  },
+  {
+   "id": "p6",
+   "label": "Against putting the disobedient to death",
+   "ref": "Ch. 16",
+   "lines": [
+    9553,
+    9646
+   ],
+   "anchor": {
+    "line": 9606,
+    "words": "This good Gospel the doctors did not turn to"
+   },
+   "speaker": "Hus, answering the eight doctors",
+   "questions": [
+    "C6.S5",
+    "C9.S5"
+   ],
+   "establishes": "Christ neither gave civil judgments nor condemned the disobedient to bodily death; Hus calls the doctors' proposal to hand dissenting clergy to the secular court a sanguinary corollary.",
+   "limit": "Argued from the Gospels in his own quarrel with the doctors. Schaff reports that Huss later modified the point before the commission at Constance, and finds his exact meaning there unclear."
+  },
+  {
+   "id": "p7",
+   "label": "Why Hus kept preaching and appealed to Christ",
+   "ref": "Ch. 18",
+   "lines": [
+    11080,
+    11175
+   ],
+   "anchor": {
+    "line": 11097,
+    "words": "withstood the bull of Alexander V"
+   },
+   "speaker": "Hus, in the first person",
+   "questions": [
+    "C6.S2",
+    "C6.S3"
+   ],
+   "establishes": "A pope's command against Christ's must be resisted, he says. He resisted the bull limiting preaching, appealed to two popes in turn without a hearing, and finally appealed to Christ, the church's head.",
+   "limit": "His own account of the proceedings, written while the dispute was live. The other side's account is not given here."
+  },
+  {
+   "id": "p8",
+   "label": "Test a prelate's life and commands",
+   "ref": "Ch. 19",
+   "lines": [
+    11979,
+    12052
+   ],
+   "anchor": {
+    "line": 11979,
+    "words": "Therefore, subjects living piously in Christ ought to pay"
+   },
+   "speaker": "Hus",
+   "questions": [
+    "C6.S8",
+    "C14.S6"
+   ],
+   "establishes": "Ordinary believers should look at superiors' works and commands, compare them with Scripture, and may disbelieve what runs against Christ's counsel; laypeople may answer curates who object.",
+   "limit": "A rule for testing commands, set within his wider account of obedience, which also requires obeying superiors who teach Christ's commands."
+  }
+ ]
+}

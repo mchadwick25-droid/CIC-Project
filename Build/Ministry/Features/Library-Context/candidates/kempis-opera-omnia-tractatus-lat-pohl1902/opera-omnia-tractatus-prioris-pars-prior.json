@@ -99,7 +99,7 @@
   {
    "id": "c5",
    "field": "relationship",
-   "statement": "Thomas's community chronicle says the thought of the Lord's passion filled his heart with love. It does not name this work there.",
+   "statement": "Thomas's community chronicle says the thought of the Lord's passion filled his heart with love. Pohl cites that line as agreeing with this book.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -107,6 +107,10 @@
      "line": 3432,
      "words": "thought of the Lord's passion filled his heart with love",
      "file": "kempis_chronicle-of-mount-st-agnes_arthur1906.txt"
+    },
+    {
+     "line": 17741,
+     "words": "narrat: „Fuit etiam multum amorosus in"
     }
    ]
   },
@@ -128,7 +132,7 @@
    "field": "transmission",
    "statement": "Pohl holds these were first two separate treatises, the oldest editions and some manuscripts giving only the first. He thinks it certain they were joined by the end of the fifteenth century.",
    "basis": "editor",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 17468,
@@ -245,6 +249,20 @@
      "line": 18032,
      "words": "manu scriptis: ANNO DNI. M.CCCC.LVI",
      "file": "kempis_opera-omnia-v3-meditatio-incarnatione-sermones-lat_pohl1904.txt"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Duthoit's 1904 English translation, made from Pohl's text, is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_prayers-and-meditations-on-the-life-of-christ_duthoit1904.txt",
+     "line": 9,
+     "words": "Duthoit's English of Kempis's prayers and meditations"
     }
    ]
   }

@@ -143,12 +143,8 @@
      "words": "Зрите  убо,  братіе"
     },
     {
-     "line": 3096,
-     "words": "унита  бо  не  хощемъ"
-    },
-    {
-     "line": 4726,
-     "words": "лендару  латинскому  вкупѣ"
+     "line": 2982,
+     "words": "въ  плъзу  правовѣрныхъ"
     }
    ]
   },
@@ -156,20 +152,24 @@
    "id": "c9",
    "field": "perspective",
    "statement": "The tales argue for Orthodoxy against Latins and Uniates. Signs and punishments in them vindicate Orthodox relics, clergy, calendar and teaching.",
-   "basis": "inference",
-   "confidence": "Widely Accepted",
+   "basis": "text",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 2556,
      "words": "истинный  твои  угодници  и  святый  суть"
     },
     {
-     "line": 4857,
-     "words": "якъ  не  насъ  ради,  но  васъ  дѣля  схизматиковъ"
+     "line": 4725,
+     "words": "по  новорастлѣнному  ихъ  ка"
     },
     {
-     "line": 2982,
-     "words": "въ  плъзу  правовѣрныхъ"
+     "line": 4897,
+     "words": "басней  человѣческихъ  о  чистителномъ  огни"
+    },
+    {
+     "line": 3096,
+     "words": "унита  бо  не  хощемъ"
     }
    ]
   },
@@ -201,7 +201,7 @@
   {
    "id": "c11",
    "field": "language",
-   "statement": "The repository's header gives Mohyla's notes as Ruthenian and Church Slavonic. The book lists name titles in Latin.",
+   "statement": "The repository's header gives Mohyla's notes as Ruthenian and Church Slavonic. Some household notes are in Polish and the book lists name titles in Latin, both garbled by the scan.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -212,6 +212,10 @@
     {
      "line": 8447,
      "words": "Мопоіеззагоп  Еѵап^еіісит"
+    },
+    {
+     "line": 8243,
+     "words": "Коки  1633,  тіезі^са  аргііа"
     }
    ]
   },
@@ -357,8 +361,7 @@
    },
    "speaker": "The reflections in Mohyla's notes",
    "questions": [
-    "C10.S1",
-    "C10.S3"
+    "C10.S1"
    ],
    "establishes": "Monastic life is called the perfection of Christian life; voluntary poverty is its foundation, and a monk who keeps possessions is God's enemy.",
    "limit": "A rule for monks, not lay Christians. Some bracketed lines are not in Mohyla's hand."
@@ -380,8 +383,8 @@
     "C7.S5",
     "C4.S4"
    ],
-   "establishes": "A sinner is forgiven only as a penitent; unconfessed mortal sin is already hell, while confession, penance and worthy communion raise a person to heaven.",
-   "limit": "A brief monastic reflection. The wording about hell and toll-houses is figurative here."
+   "establishes": "A sinner is forgiven only as a penitent. One who stays in unconfessed mortal sin is already in hell while alive; confession, penance and worthy communion raise a person to heaven.",
+   "limit": "Brief reflections, mixed with counsel for monks. They compare a guilty conscience to hell and doing penance to the toll-houses of the air; they do not set out a full teaching on either."
   },
   {
    "id": "p7",
@@ -399,7 +402,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "The canon rejects a presence in, with or under the bread and wine, affirms their change into Christ's body and blood, and calls the offering a bloodless sacrifice.",
+   "establishes": "The canon denies that the body and blood are in, with or under bread and wine; it says the bread and wine change into them, their appearance remaining. It calls the offering bloodless.",
    "limit": "One devotional canon; its heading is not in the manuscript. It is prayer, not a church's formal definition."
   },
   {
@@ -418,7 +421,7 @@
    "questions": [
     "C10.S6"
    ],
-   "establishes": "Townsmen, nobles, burgomasters and clergy pledged barrels of lime or money to restore St Sophia and the Tithe church.",
+   "establishes": "Townsmen, nobles, burgomasters and clergy pledged or gave: lime or money for St Sophia, and money to restore the Tithe church.",
    "limit": "Working lists with pledges and payments mixed; they do not show totals or what was finally received."
   }
  ]

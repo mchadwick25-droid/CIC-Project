@@ -10,7 +10,7 @@
   3733,
   20165
  ],
- "in_brief": "Teresa of Avila's own account, written under her confessors' orders, of the Carmelite houses she founded, with counsel to her nuns on prayer, obedience, melancholy and government. It is read here in David Lewis's English, with an editor's introduction and notes.",
+ "in_brief": "Teresa of Avila's own account, written under orders she names, of the Carmelite houses founded after Saint Joseph's in Avila, with counsel to her nuns on prayer, obedience, melancholy and government. It is read here in David Lewis's English, with an editor's introduction and notes.",
  "claims": [
   {
    "id": "c1",
@@ -70,13 +70,17 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The editor's introduction says the book was written at different times: begun 24 August 1573, taken up again by order to reach chapter 27, the rest probably written as each foundation was made.",
+   "statement": "The editor's introduction says the book was written at different times: begun 24 August 1573, continued in Toledo at Fray Jerome Gratian's command to chapter 27, the rest probably written as each foundation was made.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 2551,
      "words": "The Book of the Foundations was written at different"
+    },
+    {
+     "line": 2558,
+     "words": "Fray Jerome of the Mother of God to continue her"
     },
     {
      "line": 2562,
@@ -210,7 +214,7 @@
   {
    "id": "c12",
    "field": "dependency",
-   "statement": "The story of the first foundation is not told here in full. Teresa refers to an earlier book, which the editor identifies as chapters 32 to 36 of her Life.",
+   "statement": "For the first foundation, Saint Joseph's in Avila, Teresa refers to an earlier book of hers. The editor points to chapters 32 to 36 of her Life.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -257,6 +261,36 @@
      "words": "for learned men to explain to them wherein obedience"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "A note says Teresa first wrote the well story with herself as the speaker, then corrected it to the prioress. The editor takes this to mean the remark was her own.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9595,
+     "words": "As S. Teresa wrote first"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Teresa admits a weak memory. The editor thinks her \"seventeen years, more or less\" under the bishop's jurisdiction at Saint Joseph's in Avila is two years out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3880,
+     "words": "because of the weakness of my memory"
+    },
+    {
+     "line": 20082,
+     "words": "memory was not good. In this instance she is probably in error"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -277,7 +311,7 @@
    "questions": [
     "C16.S1"
    ],
-   "establishes": "Teresa gives the orders under which she wrote, her promise to tell events truly, the weakness of her memory, and her intended readers.",
+   "establishes": "Teresa gives the order under which she began to write, her promise to tell events truly, the weakness of her memory, and her intended readers.",
    "limit": "Her own statement about her work. A promise of truthfulness and an admitted weak memory, not outside confirmation."
   },
   {
@@ -305,7 +339,7 @@
    "ref": "Chapter 5, 2-8",
    "lines": [
     5466,
-    5690
+    5666
    ],
    "anchor": {
     "line": 5498,
@@ -315,7 +349,7 @@
    "questions": [
     "C7.S3"
    ],
-   "establishes": "The soul's good lies in loving much rather than thinking much; obedience and charity may rightly take time from solitary prayer, and the Lord is found in the kitchen too.",
+   "establishes": "The soul's good lies in loving much rather than thinking much; when obedience or a neighbour's good calls, solitary prayer must give way, and the Lord is found in the kitchen too.",
    "limit": "Counsel to her own nuns, who live under vows of obedience. One clause in brackets is marked as Gratian's addition."
   },
   {
@@ -353,16 +387,16 @@
    "questions": [
     "C8.S1"
    ],
-   "establishes": "Prioresses must not command what is very hard, must keep to rule and constitutions rather than their own taste, and must lead each nun by degrees.",
-   "limit": "Advice from the founder to her prioresses. It shows what she wanted and the excesses she had seen, not how every house was run."
+   "establishes": "Prioresses must not command what seems very hard to themselves, must keep to rule and constitutions rather than their own taste, must never command a sin, and must lead each nun by degrees.",
+   "limit": "Advice from the founder to her prioresses, drawn from excesses she had seen, not a report of every house. She ends by saying obedience carried to an extreme delights her."
   },
   {
    "id": "p6",
-   "label": "Despair at Medina del Campo",
+   "label": "Anguish at Medina del Campo",
    "ref": "Chapter 3, 9-11",
    "lines": [
     4882,
-    4975
+    4987
    ],
    "anchor": {
     "line": 4925,

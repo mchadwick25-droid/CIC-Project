@@ -1,0 +1,344 @@
+{
+ "schema_version": 1,
+ "work_key": "wyclif-de-officio-regis-lat-pollard-sayle1887/wyclif-tractatus-de-officio-regis-pollard-and-sayle-s-editio",
+ "file": "wyclif_de-officio-regis-lat_pollard-sayle1887.txt",
+ "title": "John Wyclif, On the Office of the King (Latin, Pollard and Sayle's edition)",
+ "row_ids": [
+  "wyclif_de-officio-regis-lat_pollard-sayle1887--wyclif-tractatus-de-officio-regis-pollard-and-sayle-s"
+ ],
+ "work_lines": [
+  1222,
+  20120
+ ],
+ "in_brief": "Wyclif's Latin treatise on the king's office and its relation to priestly power. Its editors read it as giving the king jurisdiction over the church's officers and endowments, and incline to date it to 1379. Its closing summary asks for a humbler, poorer clergy.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The work is edited as John Wyclif's treatise On the Office of the King, first printed from Vienna manuscripts by Alfred Pollard and Charles Sayle.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 73,
+     "words": "IOHANNIS WYCLIF"
+    },
+    {
+     "line": 95,
+     "words": "ALFRED W. POLLARD, M.A."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The editors argue that it followed Wyclif's book On the Church at once, and incline to date it to 1379.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1096,
+     "words": "to our treatise having follovved immediatcly upon"
+    },
+    {
+     "line": 1126,
+     "words": "monizes with the date 1379 which"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "genre",
+   "statement": "It is a scholastic Latin treatise in chapters; the editors call it the eighth book of Wyclif's great Summa.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 161,
+     "words": "De Ecclesia as the eighth book of Wyclif"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Its opening says that after the clerical order it now turns to the military order, to set out the king's office and its relation to priestly power.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1222,
+     "words": "Consequenter ad ordinem clericalem restat de militari"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "The closing summary says the clergy, above all the pope, should be humbler, readier to serve and poorer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20074,
+     "words": "quod clerus, et specialiter caput cleri, debet esse humilior,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The editors read its keynote as the king's jurisdiction over whatever matters to the nation's welfare, including the church's officers and endowments.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1067,
+     "words": "and Henry VIII himself could have asked no more."
+    },
+    {
+     "line": 1082,
+     "words": "excommunication. Of the King's absolute right to"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "The editors report that it twice alludes to the Westminster sanctuary dispute and several times to the papal schism.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1098,
+     "words": "of the Sanctuary of Westminster"
+    },
+    {
+     "line": 1102,
+     "words": "schism in the papacy is several times mentioned"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "relationship",
+   "statement": "The editors say that in chapter six Wyclif attacks positions put forward by an abbot of Chertsey against royal jurisdiction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 572,
+     "words": "tions advanccd by the Abbot of Chertsey"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The treatise is in Latin; this edition adds an English introduction and English marginal summaries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1222,
+     "words": "Consequenter ad ordinem clericalem restat de militari"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the Wyclif Society edition with a title page of 1887; a note in the scan says it was issued in May 1889.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118,
+     "words": "M DCCC LXXXVII"
+    },
+    {
+     "line": 69,
+     "words": "in May, 1889.)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The editors knew three manuscripts. Their text rests on Vienna 4514, freely corrected from Vienna 3933, which they judge probably earlier and better.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1140,
+     "words": "The De Officio Regis is at present extant in three"
+    },
+    {
+     "line": 1196,
+     "words": "will be seen that MS. 3933 is probably the earlier of the"
+    },
+    {
+     "line": 1198,
+     "words": "It has therefore been freely used to correct the mistakes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan is raw: English side-notes and footnotes run into the Latin and some words are garbled, so quotations need checking against the page.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "Nothing was corrected, re-spaced or retyped"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "editors' introduction, lines 150-1210; the Latin opening and closing pages, lines 1222-1470 and 20030-20120"
+  },
+  {
+   "field": "place",
+   "looked_in": "title page and editors' introduction, lines 60-1210"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The royal power is warranted by Scripture and the doctors",
+   "ref": "ch. 1, opening",
+   "lines": [
+    1222,
+    1300
+   ],
+   "anchor": {
+    "line": 1248,
+    "words": "didragma Cesari Matth. xvii, et precepit"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Grounds the power of kings and knights in Christ's paying tribute, his command to render to Caesar, and Peter's call to submit.",
+   "limit": "The opening of an argument for royal authority; one scholar's reading of these texts, not evidence of how others read them."
+  },
+  {
+   "id": "p2",
+   "label": "When to suffer a superior's wrong and when to resist",
+   "ref": "ch. 1",
+   "lines": [
+    1640,
+    1700
+   ],
+   "anchor": {
+    "line": 1691,
+    "words": "paciencia est opiima medicina. Si pure in causa dei"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Wrongs against oneself are best borne patiently; where the cause is purely God's, one should, after gospel admonition, resist the superior confidently and obediently, to death if need be.",
+   "limit": "A theological rule, set beside a condemnation of rebellion for temporal gain; it is not a call to armed revolt."
+  },
+  {
+   "id": "p3",
+   "label": "Patrons cannot bind their heirs to leave endowments uncorrected",
+   "ref": "ch. 3",
+   "lines": [
+    5864,
+    5958
+   ],
+   "anchor": {
+    "line": 5920,
+    "words": "heredes suos ad servandum oppositum"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "Argues that king and realm may correct a mistaken distribution of goods to clergy, whatever donors intended, and that clergy must not hold civil lordship.",
+   "limit": "A case for the crown's power over church property; it answers objections and shows no confiscation actually carried out."
+  },
+  {
+   "id": "p4",
+   "label": "The realm needs theologians to judge what heresy is",
+   "ref": "ch. 4",
+   "lines": [
+    6430,
+    6530
+   ],
+   "anchor": {
+    "line": 6452,
+    "words": "sciunt quod solum illi sunt heretici qui"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C6.S5"
+   ],
+   "establishes": "Says only those contrary to Scripture are heretics, that rulers need theologians to judge this, and that anyone, even a layman, able to teach is one.",
+   "limit": "Said of counsel to the king; it does not show lay people actually teaching or judging heresy."
+  },
+  {
+   "id": "p5",
+   "label": "A proposed law: learned curates resident in every parish",
+   "ref": "ch. 7",
+   "lines": [
+    12698,
+    12760
+   ],
+   "anchor": {
+    "line": 12710,
+    "words": "unde redderetur regno slabilitas"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [],
+   "establishes": "Proposes that the king, through bishops, require learned and pastoral curates to live in every parish church, and not allow absence without acceptable cause.",
+   "limit": "A reform Wyclif proposes; it shows what he wanted, not what English parishes were like."
+  },
+  {
+   "id": "p6",
+   "label": "War is lawful only out of love of God and neighbour",
+   "ref": "ch. 12",
+   "lines": [
+    18940,
+    19140
+   ],
+   "anchor": {
+    "line": 18946,
+    "words": "et proximum eciam debellandum, et aliter non"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C9.S4"
+   ],
+   "establishes": "Allows war only from love of God and neighbour, warns lords against clergy urging war, and argues at length against war among Christians.",
+   "limit": "Wyclif's argument in one chapter; it holds some war lawful, but denies that warring for temporal goods is justified by revelation, Scripture or law."
+  },
+  {
+   "id": "p7",
+   "label": "Summing up: the clergy should be humbler, poorer and out of civil rule",
+   "ref": "ch. 12, end",
+   "lines": [
+    20071,
+    20120
+   ],
+   "anchor": {
+    "line": 20074,
+    "words": "quod clerus, et specialiter caput cleri, debet esse humilior,"
+   },
+   "speaker": "Wyclif, in his own voice",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "States that the whole dispute turns on whether clergy and pope should be humble and poor, or splendid rulers who manage temporal goods as lords.",
+   "limit": "Wyclif's own summary, framed as a quarrel with an unnamed opponent; read with the chapters it summarises."
+  }
+ ]
+}

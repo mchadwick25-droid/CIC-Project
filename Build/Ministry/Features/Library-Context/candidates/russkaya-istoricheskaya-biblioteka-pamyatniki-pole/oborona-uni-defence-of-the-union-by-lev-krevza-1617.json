@@ -1,0 +1,432 @@
+{
+ "schema_version": 1,
+ "work_key": "russkaya-istoricheskaya-biblioteka-pamyatniki-pole/oborona-uni-defence-of-the-union-by-lev-krevza-1617",
+ "file": "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t4-rus_giltebrandt1878.txt",
+ "title": "Defence of the Union, by Lev Krevza (Obrona iedności, Vilnius, 1617)",
+ "row_ids": [
+  "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t4-rus_giltebrandt1878--oborona-uni-defence-of-the-union-by-lev-krevza-1617-2",
+  "russkaya-istoricheskaya-biblioteka_pamyatniki-polemicheskoi-literatury-zapadnoi-rusi-t4-rus_giltebrandt1878--oborona-uni-defence-of-the-union-by-lev-krevza-1617"
+ ],
+ "work_lines": [
+  10899,
+  20552
+ ],
+ "in_brief": "Archimandrite Lev Krevza of Vilnius argues that the Greek Church should be united with the Latin. The preface gives the Uniate account of a meeting in Vilnius behind the book. This 1878 reprint has a readable Russian translation of the preface, but the scan badly damages the Polish treatise.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page says these proofs that the Greek Church should be united with the Latin were composed by archimandrite Lev Krevza of Vilnius and printed by order of Joseph Velamin Rutsky, metropolitan.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10957,
+     "words": "ская ЦЕРКОВЬ ДОЛЖНА БЫТЬ СОЕДИНЕНА СЪ"
+    },
+    {
+     "line": 10960,
+     "words": "Вильн® ВИЛлЕНСКИМЪЬ АРХИМАНЛРИТОМЪ"
+    },
+    {
+     "line": 10963,
+     "words": "ТосифА Вельяминл РУТСКАГО"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page dates the printing to 1617, at the press of Leo Mamonich.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10965,
+     "words": "1617, ВЪ ПЕЧАТНЪ"
+    },
+    {
+     "line": 10966,
+     "words": "ЛьвА Млмонича"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The preface says some worthy people asked for brotherly talks between Uniates and Orthodox. Both agreed, but the talks did not happen, through no fault of the Uniates, it says.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11085,
+     "words": "пользу. И хотя мы [ушаты] и другая."
+    },
+    {
+     "line": 11090,
+     "words": "братской бесЪды, (не. по’ нашей °) вин)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The Uniates then invited people of both sides in Vilnius to a meeting, the preface says. Prominent people asked for the arguments to be printed, because not everyone could attend or take them in.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11106,
+     "words": "Госпола Бога, — назначили извзетный"
+    },
+    {
+     "line": 11128,
+     "words": "народа,.— то мномя знатныя особы"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "The treatise is a set of proofs for four points: Peter's chief pastorship, the popes as his heirs, Rus' baptism during Greek-Roman unity, and the considered, not careless, renewal of union two centuries before.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11135,
+     "words": "1. Что наивыспий Пастырь налиъ"
+    },
+    {
+     "line": 11241,
+     "words": "3. Что наша Русь приняла святое"
+    },
+    {
+     "line": 11250,
+     "words": "4. Что, лЬтъ двфети назадъ,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It speaks for the Uniate side. Its preface says that those who oppose the renewed union are not on the way of salvation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11265,
+     "words": "ВЪ КОТОромъ й теперь ихъ наслЪдники"
+    },
+    {
+     "line": 11268,
+     "words": "справедливо преб ываютъ; противя штеея"
+    },
+    {
+     "line": 11271,
+     "words": "же этому не суть на пути ко спасено."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The preface addresses the reader and says the book comes out first in Polish, as those of the Rus' faith wished, and will later be issued in Rus' too.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11350,
+     "words": "отъ чего, Боже, насъ сохрани! Эта"
+    },
+    {
+     "line": 11353,
+     "words": "принадлежать къ нашему Русскому"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The first printing is in Polish. The preface says Slavonic passages translated into Polish will also be printed in the original Slavonic.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11351,
+     "words": "книжка сперва выходитъ по-Польски,"
+    },
+    {
+     "line": 11364,
+     "words": "по-Славянски, лля того, чтобы любяцший"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "dependency",
+   "statement": "The preface says the proofs come from old Slavonic books that the other side also holds or can find. Latin and Greek books were set aside at the meeting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11118,
+     "words": "чатныя; изъ этихъ-то книгъ мы"
+    },
+    {
+     "line": 11275,
+     "words": "що Божею, приводимъ изъ Олавянскихъ"
+    },
+    {
+     "line": 11278,
+     "words": "себя, или можетъ имфть, если поищеть"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "This is the 1878 St Petersburg reprint, volume 4 of the Russian Historical Library, edited by Giltebrandt. The work fills columns up to 312, with the preface also given in Russian.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 335,
+     "words": "4) Оборона уни. Сочинене Виленскаго"
+    },
+    {
+     "line": 11095,
+     "words": "Но такъ какъ уже дЪло было двинуто, то"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1878"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan reads the Polish text of the treatise largely as nonsense mixed from Cyrillic and Latin letters. Check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11415,
+     "words": "Р1егузие, плеузсе и Мабеизра"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "An 1878 footnote says the contents list and catchwords show that the propositions on the procession of the Holy Spirit were inserted after the book had been printed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19946,
+     "words": "27) Изъ оглавленля и кустодныхъ знаковъ"
+    },
+    {
+     "line": 19948,
+     "words": "видно, что «Ргоро71с1е» вставлены уже по"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The 1878 preface says the Orthodox reply was Zakhariia Kopystensky's Palinodiia of 1621-1622, which answers not Krevza alone but other opponents too, beginning with Skarga.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 249,
+     "words": "-5) «Палинодя или книга обороны каеолической»"
+    },
+    {
+     "line": 254,
+     "words": "служить отвфтомь не одному только КревзЪ"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The 1878 notes show places where Krevza, rendering a West Russian document, left matter out or mistranslated. In one they say two wrongly rendered verbs somewhat disturb the sense.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18561,
+     "words": "3) Эти два глагола, неправильно"
+    },
+    {
+     "line": 18564,
+     "words": "денные Кревзою въ дфепричастной форм"
+    },
+    {
+     "line": 18701,
+     "words": "24) Эти весьма важные «артикулы»"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "An 1878 note warns that the list of metropolitans in both Krevza and Kopystensky is not accurate.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 118331,
+     "words": "каталогь митрополитовъ какъ у Кревзы"
+    },
+    {
+     "line": 118332,
+     "words": "точностью, о чемъ мы и предупреждаемъ читателя"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "uncertainty",
+   "statement": "Krevza prints a letter of Patriarch Niphon of Constantinople. The 1878 note reports Koyalovich finding it less distorted than another disputed document, while Kopystensky argued it was forged.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 118361,
+     "words": "доводъ для ушатекихъь писателей—письмо Нифонта"
+    },
+    {
+     "line": 118364,
+     "words": "признаетъ что это письмо менфе искажено"
+    },
+    {
+     "line": 118368,
+     "words": "скаго) и Тосифомъ Солтаномъ, доказываетъ"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page and preface, lines 10899-11378: the title page names Vilnius as where the proofs were composed; the place of the press is not stated in the lines read"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "To the reader: the meeting in Vilnius and four theses",
+   "ref": "Preface, columns 159-164",
+   "lines": [
+    10970,
+    11377
+   ],
+   "anchor": {
+    "line": 11085,
+    "words": "пользу. И хотя мы [ушаты] и другая."
+   },
+   "speaker": "The preface, in the first person plural for the Uniate side",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "The Uniates' account of why the book was printed, the four points it sets out to prove, its Slavonic sources, and its warning to those who reject union.",
+   "limit": "One side's account of the meeting. The Russian wording is the 1878 translation; the Polish beside it is badly scanned."
+  },
+  {
+   "id": "p2",
+   "label": "Peter's place as chief pastor",
+   "ref": "Part 1, about columns 163-172",
+   "lines": [
+    11378,
+    11890
+   ],
+   "anchor": {
+    "line": 11415,
+    "words": "Р1егузие, плеузсе и Мабеизра"
+   },
+   "speaker": "Krevza",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Where Krevza argues for Peter's primacy, starting from Matthew 16 and John 21 and going on to church writers and service books.",
+   "limit": "The Polish scan is severely damaged. Use it only to locate the argument, and read it from page images."
+  },
+  {
+   "id": "p3",
+   "label": "Rus' after its baptism: the list of metropolitans",
+   "ref": "Part 3, chapter 2",
+   "lines": [
+    15346,
+    16234
+   ],
+   "anchor": {
+    "line": 15348,
+    "words": "Во7р7тАТ ИП."
+   },
+   "speaker": "Krevza",
+   "questions": [],
+   "establishes": "Krevza's run through the metropolitans of Rus' one by one, with dates, to show their dealings with Constantinople and Rome.",
+   "limit": "A partisan reconstruction in a badly damaged scan. The 1878 editors warn that the list is not accurate."
+  },
+  {
+   "id": "p4",
+   "label": "Defence of the bishops' recent submission to Rome",
+   "ref": "Part 4, from about column 265",
+   "lines": [
+    17862,
+    19890
+   ],
+   "anchor": {
+    "line": 17864,
+    "words": "О РОЗТЕРКО МЕРАММО"
+   },
+   "speaker": "Krevza",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Krevza's defence of the recent act by which the Rus' church leaders accepted obedience to the pope, taking up objections chapter by chapter.",
+   "limit": "A Uniate apologist on his own side's act. The Polish is badly scanned; read page images before quoting."
+  },
+  {
+   "id": "p5",
+   "label": "Propositions on the procession of the Holy Spirit",
+   "ref": "Columns 299-308",
+   "lines": [
+    19895,
+    20440
+   ],
+   "anchor": {
+    "line": 19899,
+    "words": "РВОРО7ТСЕ О РОСНОРИЕХЦУ БОСНА ЗУТЕТЕСО"
+   },
+   "speaker": "Appended propositions, in Polish and then Latin",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Arguments that the Spirit proceeds from the Son as well as the Father, stated as numbered propositions.",
+   "limit": "Inserted after printing, according to the 1878 editors. The scan is badly damaged, and this record does not settle who wrote the propositions."
+  },
+  {
+   "id": "p6",
+   "label": "Krevza's table of contents",
+   "ref": "End of the work, columns 309-312",
+   "lines": [
+    20441,
+    20552
+   ],
+   "anchor": {
+    "line": 20453,
+    "words": "О О о а 4 [168]"
+   },
+   "speaker": "The 1617 book's own contents list",
+   "questions": [],
+   "establishes": "A chapter-by-chapter guide to the treatise, with column numbers in this edition given in square brackets.",
+   "limit": "The Polish headings are badly scanned, and some column numbers are misread."
+  }
+ ]
+}

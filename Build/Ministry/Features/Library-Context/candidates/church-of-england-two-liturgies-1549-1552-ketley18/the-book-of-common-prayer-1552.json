@@ -1,0 +1,459 @@
+{
+ "schema_version": 1,
+ "work_key": "church-of-england-two-liturgies-1549-1552-ketley18/the-book-of-common-prayer-1552",
+ "file": "church-of-england_two-liturgies-1549-1552_ketley1844.txt",
+ "title": "The Book of Common Prayer (1552)",
+ "row_ids": [
+  "church-of-england_two-liturgies-1549-1552_ketley1844--the-book-of-common-prayer-1552"
+ ],
+ "work_lines": [
+  10760,
+  20345
+ ],
+ "in_brief": "The Church of England's service book of 1552, in English, set out by the authority of King and Parliament. It orders daily prayer, communion, baptism, other services and the making of ministers. This 1844 reprint modernises the spelling and prints Psalms, Gospels and Epistles by reference only.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The Act of Uniformity printed with the book says the King, with Parliament's assent, caused the earlier order of service to be reviewed, explained and made fully perfect.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13416,
+     "words": "common prayer, to be faithfully and godly perused,"
+    },
+    {
+     "line": 13417,
+     "words": "plained, and made fully perfect"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "The title page followed by this reprint is dated 1552 and names Edward Whitchurch of London as printer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10806,
+     "words": "mentfum Solum. Anno. 1552."
+    },
+    {
+     "line": 10803,
+     "words": "vvardi Whytchurche."
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The Act says doubts had arisen over how the earlier service was ministered, for no worthy cause. So it was explained, and in places made fitter to stir people to honour God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13399,
+     "words": "forth, divers doubts for the fashion"
+    },
+    {
+     "line": 13401,
+     "words": "and mistakers, than of any other worthy cause"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The preface, carried over from the 1549 book, complains that legends and responds had broken up scripture reading, and that the service was read in Latin, which the people did not understand.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11044,
+     "words": "planting in uncertain stories"
+    },
+    {
+     "line": 11073,
+     "words": "(these many years) hath been read in Latin to the people,"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is for the whole realm: clergy, who are to say daily prayer, and parishioners. The preface says all the realm shall now have one use in place of several local ones.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11130,
+     "words": "henceforth, all the whole realm shall have but one use."
+    },
+    {
+     "line": 11161,
+     "words": "And all Priests and Deacons shall be bound to say"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a service book with its contents listed: preface, calendar, daily prayer, litany, communion, baptism, confirmation with a catechism, marriage, sickness, burial, commination and ordination.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10962,
+     "words": "THE CONTENTS OF THIS BOOK."
+    },
+    {
+     "line": 11008,
+     "words": "20. A Commination against sinners"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It speaks for the established church under Edward VI. Its litany asks deliverance from the tyranny of the Bishop of Rome, and from false doctrine and heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14388,
+     "words": "From all sedition and privy conspiracy, from the"
+    },
+    {
+     "line": 14389,
+     "words": "of the Bishop of Rome, and all his detestable"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The services are in English. The preface allows private morning and evening prayer in any language the person understands.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11154,
+     "words": "that all things shall be read and sung in the Church"
+    },
+    {
+     "line": 11158,
+     "words": "they may say the same in any language"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Ketley's 1844 Parker Society reprint follows a British Museum copy of Whitchurch's second 1552 edition, compared with three other copies, and notes their differences.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 466,
+     "words": "IV. The Book of Common Prayer, &c. 1552. The"
+    },
+    {
+     "line": 469,
+     "words": "collated with three other copies"
+    },
+    {
+     "line": 10811,
+     "words": "the second edition of Whitchurch, which has been"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The editor says the Psalms, Gospels and Epistles are not printed in full here, only their references.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 566,
+     "words": "reprint the Psalms, Gospels, and Epistles at length"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Ketley says the declaration on kneeling at communion was added after first printing, and several copies lack it. Clay's 1847 edition says the privy council ordered it, in October 1552.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16993,
+     "words": "[* This paragraph is fourth in order in Grafton, 2."
+    },
+    {
+     "line": 16997,
+     "words": "tures, was added afterwards."
+    },
+    {
+     "file": "church-of-england_liturgical-services-elizabeth-1559_clay1847.txt",
+     "line": 446,
+     "words": "in October, 1552, to be placed at the end of the"
+    },
+    {
+     "file": "church-of-england_liturgical-services-elizabeth-1559_clay1847.txt",
+     "line": 449,
+     "words": "introduced by an express order of the privy council"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "The book revises the earlier order of 1549: the Act calls it the same book, explained and perfected, now joined with a form for making archbishops, bishops, priests and deacons.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13418,
+     "words": "hath annexed and joined it, so explained and"
+    },
+    {
+     "line": 13420,
+     "words": "of making and consecrating of Archbishops"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The preface claims its order of scripture reading agrees much with the purpose of the old fathers, and leaves out things untrue, uncertain or superstitious.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11101,
+     "words": "the reading of holy scripture) much agreeable to the mind"
+    },
+    {
+     "line": 11105,
+     "words": "whereof some be untrue, some uncertain"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The services are printed here in modern spelling; only the copied title pages and end matter keep the old. Do not quote this file for 1552 spelling.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 20342,
+     "words": "of the Sunne oner agaynfte the conduite by Edwarde"
+    },
+    {
+     "line": 13416,
+     "words": "common prayer, to be faithfully and godly perused,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "dependency",
+   "statement": "The preface and the essay on ceremonies also stand, nearly word for word, in the 1549 book. Their complaints about the older services were first made there, not in 1552.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1599,
+     "words": "There was never any thing by the wit of man so well"
+    },
+    {
+     "line": 11023,
+     "words": "There was never any thing by the wit of man so well"
+    },
+    {
+     "line": 9229,
+     "words": "Of such ceremonies as be used in the Church"
+    },
+    {
+     "line": 11186,
+     "words": "Of such ceremonies as be used in the church"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "authorship",
+   "looked_in": "editor's preface lines 257-800 and the book's preface and Act, lines 11020-11180 and 13320-13480, for who drafted the revision"
+  },
+  {
+   "field": "place",
+   "looked_in": "title pages and colophon notes, lines 10760-10960: London is named as the place of printing only"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The preface: reading all scripture in the people's tongue",
+   "ref": "Preface",
+   "lines": [
+    11020,
+    11180
+   ],
+   "anchor": {
+    "line": 11073,
+    "words": "(these many years) hath been read in Latin to the people,"
+   },
+   "speaker": "The book's preface, unsigned",
+   "questions": [
+    "C5.S6a",
+    "C5.S6b"
+   ],
+   "establishes": "Why the services were rearranged: continuous reading of scripture, in English, with one use for the whole realm and fewer books to buy.",
+   "limit": "The reformers' own account of the older services, written to justify the change. It was first printed in the 1549 book and is about hearing scripture in church, not owning a Bible."
+  },
+  {
+   "id": "p2",
+   "label": "Why some ceremonies are abolished and others kept",
+   "ref": "Of Ceremonies",
+   "lines": [
+    11181,
+    11312
+   ],
+   "anchor": {
+    "line": 11301,
+    "words": "in these our doings we condemn no other nations"
+   },
+   "speaker": "The book, speaking as 'we'",
+   "questions": [
+    "C7.S8"
+   ],
+   "establishes": "It says some ceremonies were devised by men. Some are removed as abused or too many, others kept for order and edification, against both lovers of old custom and seekers of novelty.",
+   "limit": "A defence of this church's own choices, repeated from the 1549 book. It says it prescribes only for its own people."
+  },
+  {
+   "id": "p3",
+   "label": "The Act requiring attendance and forbidding other forms",
+   "ref": "Act of Uniformity, 1552",
+   "lines": [
+    13320,
+    13480
+   ],
+   "anchor": {
+    "line": 13454,
+    "words": "shall for the first offence suffer imprisonment, for six months,"
+   },
+   "speaker": "King and Parliament",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "Parish attendance was required on Sundays and holy days, and joining another form of service could bring imprisonment, for life on the third offence.",
+   "limit": "A statute's demands and penalties. It does not show how often they were enforced."
+  },
+  {
+   "id": "p4",
+   "label": "Morning prayer: confession and absolution",
+   "ref": "Order for Morning Prayer",
+   "lines": [
+    13481,
+    13660
+   ],
+   "anchor": {
+    "line": 13577,
+    "words": "well for the body as the soul. Wherefore I pray and"
+   },
+   "speaker": "The minister, then the congregation",
+   "questions": [
+    "C7.S3",
+    "C7.S5"
+   ],
+   "establishes": "Daily prayer opens with scripture sentences, a call to confess, a general confession said kneeling, and the minister's declaration of forgiveness.",
+   "limit": "A prescribed form of words; it does not show how worshippers received it."
+  },
+  {
+   "id": "p5",
+   "label": "The communion prayer and the words of giving",
+   "ref": "Holy Communion",
+   "lines": [
+    16730,
+    16900
+   ],
+   "anchor": {
+    "line": 16785,
+    "words": "Take and eat this, in remembrance that Christ died for"
+   },
+   "speaker": "The priest",
+   "questions": [
+    "C7.S2",
+    "C1.S3"
+   ],
+   "establishes": "Christ's one offering on the cross as full satisfaction, a memory of his death, prayer to be partakers of his body and blood, and bread given to kneeling people to feed on him by faith.",
+   "limit": "Liturgical wording of 1552 only; read it beside the declaration on kneeling."
+  },
+  {
+   "id": "p6",
+   "label": "The declaration on kneeling and Christ's presence",
+   "ref": "After the communion rubrics",
+   "lines": [
+    16969,
+    16999
+   ],
+   "anchor": {
+    "line": 16984,
+    "words": "bodily received, or to any real and essential presence there being"
+   },
+   "speaker": "An added declaration speaking as 'we'; Clay (1847) says the privy council ordered it",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Kneeling is not adoration of the bread and wine; they remain in their natural substances, and Christ's natural body is in heaven.",
+   "limit": "An official explanation, added after first printing according to the 1844 editor, and missing from several copies.",
+   "read_with": "p5"
+  },
+  {
+   "id": "p7",
+   "label": "Public baptism of children",
+   "ref": "Baptism in the church",
+   "lines": [
+    17003,
+    17334
+   ],
+   "anchor": {
+    "line": 17265,
+    "words": "be regenerate and grafted into the body of Christ's"
+   },
+   "speaker": "The priest, with godparents answering",
+   "questions": [
+    "C7.S1",
+    "C4.S5"
+   ],
+   "establishes": "Infants are dipped, or water poured on a weak child, marked with the cross, and then declared regenerate and grafted into Christ's congregation.",
+   "limit": "The rite's own wording for infants, set for priests to say; a prescribed form, not an argued doctrine of baptism."
+  },
+  {
+   "id": "p8",
+   "label": "The burial service",
+   "ref": "Order for the Burial of the Dead",
+   "lines": [
+    18624,
+    18748
+   ],
+   "anchor": {
+    "line": 18682,
+    "words": "earth to earth, ashes to ashes, dust to dust, in sure and"
+   },
+   "speaker": "The priest, sometimes with clerks singing",
+   "questions": [
+    "C12.S5",
+    "C3.S6"
+   ],
+   "establishes": "The words at the grave: hope of resurrection, thanks that the dead person is delivered from this world, and prayer for the perfecting of all the faithful.",
+   "limit": "A fixed form for the church's burials, not a record of mourners' feelings or local customs."
+  }
+ ]
+}

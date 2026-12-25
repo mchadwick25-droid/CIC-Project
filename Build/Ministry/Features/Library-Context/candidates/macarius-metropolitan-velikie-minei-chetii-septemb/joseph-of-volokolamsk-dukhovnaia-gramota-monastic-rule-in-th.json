@@ -212,7 +212,7 @@
   {
    "id": "c10",
    "field": "date",
-   "statement": "The Life printed before it places the writing of this rule after Joseph's dispute with the archbishop ended. No year is taken from that account.",
+   "statement": "The Life printed before it places the writing of this rule after Joseph's dispute with the archbishop ended. That is a disciple's ordering of events, not a stated year.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -426,7 +426,7 @@
     "C10.S3",
     "C12.S2"
    ],
-   "establishes": "Clothes are to be plain and few, nothing taken without blessing and nothing held as private. Three levels are set out, from one worn garment of each kind to a few spares.",
+   "establishes": "Clothes are to be plain and few, nothing taken without blessing and nothing held as private. Three levels are set out, from one worn garment of most kinds to a few spares.",
    "limit": "An ideal for monks who have renounced the world, not a teaching that lay believers must own nothing."
   },
   {
@@ -442,11 +442,9 @@
     "words": "Не подобаетъ же в’ монастыр жити"
    },
    "speaker": "Joseph, quoting fathers",
-   "questions": [
-    "C8.S7"
-   ],
+   "questions": [],
    "establishes": "Women and boys are kept out as dangers to monks' chastity; boys who come are fed outside the walls, and business with them is done there.",
-   "limit": "Harsh language quoted from older writers about women. It shows a monastic fear of temptation; its view of women and children is bound to that setting."
+   "limit": "It leans on older writers' harsh words about women, though Joseph says the ban is not from disgust at their nature. It shows a monastic fear of temptation and is bound to that setting."
   },
   {
    "id": "p6",
@@ -465,7 +463,7 @@
     "C6.S8",
     "C6.S1"
    ],
-   "establishes": "He defends written rules, praises Sergius and Kirill, and tells how elders at Kirill's monastery opposed later abbots who neglected the founder's customs, even under blows.",
+   "establishes": "He defends written rules, praises Sergius and Kirill, and tells how elders at Kirill's monastery resisted three later abbots who neglected his customs, even under blows. A prince had the third removed.",
    "limit": "Told to prove his own case for strict order. The abbots criticised have no voice here."
   },
   {

@@ -281,8 +281,8 @@
   },
   {
    "id": "c16",
-   "field": "uncertainty",
-   "statement": "He writes as a bishop whose position is in question. He says he knows of no breach of church law in publishing, and will bear the consequences if judged otherwise.",
+   "field": "perspective",
+   "statement": "He says he knows of no breach of church law in publishing, and will bear the consequences if that proves wrong. He rejects the view that clergy who doubt such points must resign.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -293,6 +293,10 @@
     {
      "line": 1265,
      "words": "bear the consequences of my act"
+    },
+    {
+     "line": 1285,
+     "words": "end, or, at least, to resign our sacred office"
     }
    ]
   }

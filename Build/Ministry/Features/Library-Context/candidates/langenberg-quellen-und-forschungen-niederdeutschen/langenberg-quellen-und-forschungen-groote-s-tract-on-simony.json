@@ -282,6 +282,23 @@
      "words": "5. Eine Laienregel des XV. Jahrhunderts"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Langenberg says the tract is not a unified work. Its first chapter closes as if finished, and the second and third take the subjects up again. He argues that one author wrote all three.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2278,
+     "words": "Der Traktat zerfällt in 3 Kapittel"
+    },
+    {
+     "line": 2294,
+     "words": "eine persönliche Bemerkung bezeugt deutlich die Identität"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -315,7 +332,7 @@
    "label": "The beguine way of life is spiritual before God",
    "ref": "Simony tract, first chapter",
    "lines": [
-    566,
+    568,
     661
    ],
    "anchor": {
@@ -355,8 +372,8 @@
    "label": "Religious life inside and outside cloisters",
    "ref": "Simony tract, third chapter",
    "lines": [
-    1640,
-    1789
+    1639,
+    1806
    ],
    "anchor": {
     "line": 1739,
@@ -390,7 +407,7 @@
   {
    "id": "p6",
    "label": "How a lay person should pray",
-   "ref": "Lay rule, chapter 7 and following",
+   "ref": "Lay rule, the chapter on prayer and the seven hours (numbered VII in the print)",
    "lines": [
     4527,
     4708

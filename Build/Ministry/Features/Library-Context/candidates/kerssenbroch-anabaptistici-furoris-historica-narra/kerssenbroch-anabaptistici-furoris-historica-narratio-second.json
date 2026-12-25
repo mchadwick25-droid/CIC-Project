@@ -1,0 +1,413 @@
+{
+ "schema_version": 1,
+ "work_key": "kerssenbroch-anabaptistici-furoris-historica-narra/kerssenbroch-anabaptistici-furoris-historica-narratio-second",
+ "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v2-lat_detmer1899.txt",
+ "title": "Kerssenbroch's history of the Anabaptist fury at Münster, second half (Detmer's edition)",
+ "row_ids": [
+  "kerssenbroch_anabaptistici-furoris-historica-narratio-v2-lat_detmer1899--kerssenbroch-anabaptistici-furoris-historica-narratio-second"
+ ],
+ "work_lines": [
+  49,
+  31340
+ ],
+ "in_brief": "A Latin history of Münster from 1533 to 1553, centred on Anabaptist rule in the city. Its author saw part of it as a boy and wrote decades later. The editor judges him blindly partisan against whatever opposed the Catholic side, yet richer in good sources than rival accounts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This is the second half of Hermann von Kerssenbroch's Latin history of the Anabaptists at Münster, edited by Heinrich Detmer.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 49,
+     "words": "HERWANNl A KERSSENBROCH"
+    },
+    {
+     "line": 51,
+     "words": "ANABAPTISTICI FURORIS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "Kerssenbroch writes partly as a witness: he says he was a boy in the city, and tells how he hid during the fighting with the rebaptised.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5902,
+     "words": "Ego autem adhnc puer"
+    },
+    {
+     "line": 642,
+     "words": "magnam partem ipse puer in urbe",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "The 1900 editor judges the work blindly partisan: it condemns whatever stood against the Catholic government and religion in Münster during those years.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9024,
+     "words": "die blinde Parteilichkeit",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The editor holds the history in its present form could not have been begun before late 1566 and was surely finished by early 1573, decades after the events.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14690,
+     "words": "kann aber vor Ende 1566",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    },
+    {
+     "line": 14697,
+     "words": "Vollendet war das Werk",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "transmission",
+   "statement": "In 1573 the Münster council forced Kerssenbroch to hand over his best copy; the editor reports that no original has been found.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22161,
+     "words": "Ein Original der Wiedertäufergeschichte",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    },
+    {
+     "line": 22165,
+     "words": "September 1573 zwangsweise",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "The first full edition follows the oldest securely dated copy, which the editor places in 1574, corrects its few slips and marks them in footnotes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 186,
+     "words": "Grund einer genau datierten",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    },
+    {
+     "line": 22295,
+     "words": "allein mufste sie die Grundlage",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    },
+    {
+     "line": 22298,
+     "words": "In unserem Abdrucke wurden sie",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "dependency",
+   "statement": "The editor counts over 300 documents and records used in the whole work, some 90 of them known only through Kerssenbroch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 222,
+     "words": "300 Urkunden und Akten",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    },
+    {
+     "line": 225,
+     "words": "einige 90, von denen wir nur durch",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "Some speeches are not his own witness: the editor notes that Dusentschuer's address proclaiming the king is translated from H. Dorp.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 13793,
+     "words": "ist aus 11. Dorp übersetzt"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "It is a narrative history, set out year by year from 1533 to 1553 in this half, that mixes eyewitness memory, documents and reported speeches.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "HISTOBICA NAßRATIO"
+    },
+    {
+     "line": 225,
+     "words": "einige 90, von denen wir nur durch",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    },
+    {
+     "line": 5902,
+     "words": "Ego autem adhnc puer"
+    },
+    {
+     "line": 184,
+     "words": "Anno  1533  acta"
+    },
+    {
+     "line": 31164,
+     "words": "Anno  1553  acta"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The history is in Latin. The editor's footnotes, many quoting other witnesses, are in German and older dialects.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5902,
+     "words": "Ego autem adhnc puer"
+    },
+    {
+     "line": 13793,
+     "words": "Die Anrede Duaentächuer's ist"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "audience",
+   "statement": "The author came to intend the work for print; the editor thinks copies were welcome in circles favouring a strict Catholic restoration.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5116,
+     "words": "Absicht, das Werk ungedruckt zu lassen",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    },
+    {
+     "line": 22312,
+     "words": "Restauration des strengen Katholizismus",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "occasion",
+   "statement": "The editor reports the author planned a fuller prose history by 1564, building on verses he had written in youth.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14669,
+     "words": "Der Plan, eine Geschichte",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held file is a machine-read scan in which Latin, page headings and German notes run together with many misreadings. Check page images before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 5902,
+     "words": "crabrexiiim snsuno"
+    },
+    {
+     "line": 13793,
+     "words": "Die Anrede Duaentächuer's ist"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "perspective",
+   "statement": "The editor adds that rival early accounts share this religious bias, and that none matches Kerssenbroch's particular merits in tracing the movement's stages from good original records.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22130,
+     "words": "Weil es Kerss. móglich war",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    },
+    {
+     "line": 22156,
+     "words": "Aber es ist doch nicht zu verkennen",
+     "file": "kerssenbroch_anabaptistici-furoris-historica-narratio-v1-lat_detmer1900.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "where Kerssenbroch wrote this history: the editor's introduction on composition, volume one lines 14676-14730"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Those who refused rebaptism are driven out",
+   "ref": "27 February 1534",
+   "lines": [
+    8196,
+    8469
+   ],
+   "anchor": {
+    "line": 8198,
+    "words": "Die sequenti, quae fuit 27"
+   },
+   "speaker": "Kerssenbroch, one of those driven out, quoting the prophet Matthisson's call",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "In foul winter weather armed Anabaptists force those who will not be rebaptised out of the city, sparing neither age nor sex, the sick or pregnant.",
+   "limit": "An eyewitness who left that day with the expelled, but hostile and writing decades later in heightened rhetoric. The editor's notes set other witnesses beside him."
+  },
+  {
+   "id": "p2",
+   "label": "A rising against polygamy is crushed",
+   "ref": "Mollenhecke's rising, summer 1534",
+   "lines": [
+    12949,
+    13184
+   ],
+   "anchor": {
+    "line": 12950,
+    "words": "HenricQs Mollenhecke"
+   },
+   "speaker": "Kerssenbroch",
+   "questions": [
+    "C9.S5",
+    "C8.S4"
+   ],
+   "establishes": "Citizens under Henry Mollenhecke seize John of Leiden and the preachers rather than accept polygamy; the other side prevails, and prisoners are shot or beheaded.",
+   "limit": "One hostile account of motives and numbers. The editor finds his count of the dead higher than most others give, and notes other reported motives, such as recovering money."
+  },
+  {
+   "id": "p3",
+   "label": "John of Leiden proclaimed king",
+   "ref": "Anointing and first royal speech, 1534",
+   "lines": [
+    13693,
+    13935
+   ],
+   "anchor": {
+    "line": 13865,
+    "words": "Deo iiibente rex in Israliei"
+   },
+   "speaker": "Dusentschuer and John of Leiden, as Kerssenbroch reports them",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "A prophet hands John the sword and anoints him; John compares himself to David, claims power over all nations, and meets murmurs with threats.",
+   "limit": "Speeches set down by an opponent; the editor traces the prophet's address to Dorp and corrects the date to September 1534. It shows how the claim was told, not exact words."
+  },
+  {
+   "id": "p4",
+   "label": "Elisabeth Wantscherer and the king",
+   "ref": "Dated 12 June 1535 by Kerssenbroch",
+   "lines": [
+    24306,
+    24417
+   ],
+   "anchor": {
+    "line": 24306,
+    "words": "Elizabeth Wantsclierers a crebra"
+   },
+   "speaker": "Kerssenbroch",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "A woman granted a divorce becomes one of the king's wives. Troubled by his excess and the people's hunger, she returns his gifts and asks to leave; he beheads her in public.",
+   "limit": "The editor says only Kerssenbroch gives her earlier life, that other writers report the killing with differences, and that it happened in late May, not on 12 June."
+  },
+  {
+   "id": "p5",
+   "label": "Famine inside the besieged city",
+   "ref": "Spring 1535",
+   "lines": [
+    22898,
+    23450
+   ],
+   "anchor": {
+    "line": 22898,
+    "words": "Haec pennria et fames urbis"
+   },
+   "speaker": "Kerssenbroch",
+   "questions": [],
+   "establishes": "He describes people eating horses, dogs and worse, bodies wasting, and laments of the starving, comparing Münster with besieged Jerusalem.",
+   "limit": "Rhetorical writing by one who had left the city in February 1534. On eating human flesh, the editor finds writers' reports but nothing in letters and files of the time; the captured king denied knowledge."
+  },
+  {
+   "id": "p6",
+   "label": "The trial and execution of the leaders",
+   "ref": "January 1536",
+   "lines": [
+    27112,
+    27285
+   ],
+   "anchor": {
+    "line": 27181,
+    "words": "Continno camifices regem"
+   },
+   "speaker": "Kerssenbroch",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "John, Knipperdolling and Krechting are condemned, torn with red-hot tongs and stabbed, and their bodies hung in iron cages on St Lambert's tower.",
+   "limit": "A hostile account that treats the punishment as a warning. The editor says the sources show the three killed one after another, not together as told here."
+  },
+  {
+   "id": "p7",
+   "label": "A boy in the fighting",
+   "ref": "February 1534",
+   "lines": [
+    5856,
+    5907
+   ],
+   "anchor": {
+    "line": 5902,
+    "words": "Ego autem adhnc puer"
+   },
+   "speaker": "Kerssenbroch, speaking of himself",
+   "questions": [],
+   "establishes": "He followed two armed opponents of the Anabaptists, carrying shot for them. When fighting broke out he, still a boy, hid in St Giles's churchyard until it passed.",
+   "limit": "A personal memory written down decades later; it marks where he saw events, not that he saw all he reports."
+  }
+ ]
+}

@@ -11,12 +11,12 @@
   75,
   31315
  ],
- "in_brief": "Seventy-six documents from the Lincoln bishops' registers, mostly wills, with leases, widows' vows, court cases and Henry VIII's church orders. The English is often the parties' own wording. The Lollard beliefs come from the court that tried them. Clark's notes are editorial. The scan is rough.",
+ "in_brief": "Seventy-six documents from the Lincoln bishops' registers, mostly wills, with leases, widows' vows, court cases and Henry VIII's church orders. Clark thinks parsons and attorneys drafted many of them. The Lollard beliefs come from the court that tried them. Clark's notes are editorial. The scan is rough.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "The volume prints seventy-six pre-Reformation documents kept in Lincoln bishops' registers, the greater part of them wills with records of probate.",
+   "statement": "The volume prints seventy-six pre-Reformation documents kept in Lincoln bishops' registers, the greater part wills with records of probate, beside leases, vows of celibacy and court proceedings.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -27,6 +27,14 @@
     {
      "line": 227,
      "words": "Wills. The greater part of this volume"
+    },
+    {
+     "line": 6525,
+     "words": "Vow of celibacy, 1456"
+    },
+    {
+     "line": 17811,
+     "words": "Lease, 1543, of pasture-land"
     }
    ]
   },
@@ -114,13 +122,17 @@
   {
    "id": "c7",
    "field": "audience",
-   "statement": "The wills were meant to be carried out by executors and others, many of whom would need them in English.",
+   "statement": "The wills were meant to be carried out by people who spoke English, above all the executors, whom the bishop's court had to admit.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 237,
      "words": "ment to be carried into effect by"
+    },
+    {
+     "line": 229,
+     "words": "Ecclesiastical Court claimed jurisdiction over all Executors"
     }
    ]
   },
@@ -168,13 +180,17 @@
     {
      "line": 234,
      "words": "has been abbreviated by the transcriber"
+    },
+    {
+     "line": 11553,
+     "words": "Abbreviated English Text of Will"
     }
    ]
   },
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "Several documents apply Henry VIII's church legislation, including a 1535 order to teach the royal supremacy and remove the word pope from church books.",
+   "statement": "Several documents apply Henry VIII's church measures: a 1535 order to teach the royal supremacy and remove the word pope from church books, and his decree abolishing several feast days.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -185,6 +201,10 @@
     {
      "line": 14215,
      "words": "erased from all"
+    },
+    {
+     "line": 15852,
+     "words": "abolishing several"
     }
    ]
   },
@@ -259,8 +279,8 @@
    "label": "A knight's will: burial, mortuary, debts and wrongs",
    "ref": "No. II, will of Sir Thomas Cumberworth, 1451",
    "lines": [
-    2890,
-    3000
+    2892,
+    3008
    ],
    "anchor": {
     "line": 2910,
@@ -271,7 +291,7 @@
     "C12.S5",
     "C10.S6"
    ],
-   "establishes": "He asks to lie uncovered for a day, to be buried plainly without keeping the coffin, gives his best horse as mortuary, and wants debts paid and wrongs amended.",
+   "establishes": "He asks to lie uncovered for a day, to be buried plainly without keeping the coffin, gives his best horse as mortuary, wants debts paid and wrongs amended, and forgives and asks forgiveness.",
    "limit": "One wealthy knight's wishes. It does not show ordinary people's burials."
   },
   {
@@ -297,7 +317,7 @@
   },
   {
    "id": "p4",
-   "label": "A villager's obits, dole and prayers for souls",
+   "label": "A Buckinghamshire landholder's obits, dole and prayers for souls",
    "ref": "No. XXXII, will and codicil of Ralph Wooton, 1533",
    "lines": [
     11547,
@@ -313,7 +333,7 @@
     "C10.S2",
     "C10.S4"
    ],
-   "establishes": "He provides yearly and monthly remembrances, masses, bread and herrings for poor folk in Lent, money for road repair and a priest to sing for souls.",
+   "establishes": "He provides yearly and monthly remembrances, masses, bread and herrings for poor folk in Lent, stone and money for town repairs, and a priest to sing for souls.",
    "limit": "One man's will, some gifts conditional on the law allowing them or on heirs failing."
   },
   {
@@ -333,10 +353,11 @@
     "C7.S2",
     "C7.S5",
     "C13.S5",
-    "C6.S5"
+    "C6.S5",
+    "C7.S1"
    ],
-   "establishes": "The list rejects image veneration, pilgrimage, consecrated burial and transubstantiation, prefers confession to a fellow believer over a priest, and calls the pope Antichrist.",
-   "limit": "A prosecutor's record of admitted tenets of two men. Clark's English is a modern rendering of the Latin."
+   "establishes": "The list rejects image veneration, pilgrimage, consecrated burial, transubstantiation and baptism for children of baptised parents, prefers confession to a fellow believer over a priest, and calls the pope Antichrist.",
+   "limit": "The court's record of tenets two men admitted. Clark's English is a modern rendering of the Latin."
   },
   {
    "id": "p6",
@@ -362,7 +383,7 @@
    "label": "Reading out the King's supremacy in church",
    "ref": "No. XLVI, 1535",
    "lines": [
-    14105,
+    14050,
     14303
    ],
    "anchor": {

@@ -10,12 +10,12 @@
   49854,
   50700
  ],
- "in_brief": "A confession of faith of the three Bohemian estates that received communion in both kinds, put into Latin from Bohemian. Its title says it was offered to Maximilian II in 1575 and Rudolf II in 1608. The scan is rough, and seems to lack every other page, including what held the first four articles.",
+ "in_brief": "A confession of faith by the three Bohemian estates that received communion in both kinds, put into Latin from Bohemian. Its title says it was offered to Maximilian II in 1575 and Rudolf II in 1608. This scan is rough and lacks many pages, including the first four articles; another held scan of the same book has them.",
  "claims": [
   {
    "id": "c1",
-   "field": "authorship",
-   "statement": "The title calls it the confession of all three estates of the kingdom of Bohemia who receive Christ's body and blood in the Supper under both kinds.",
+   "field": "genre",
+   "statement": "A confession of faith by Bohemia's three estates who receive communion in both kinds: twenty-five articles, with a dedication, a preface to the emperor and added statements on union with the Brethren.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -24,25 +24,13 @@
      "words": "FIDEI, OMNIUM TRIUM ORDINUM"
     },
     {
-     "line": 49863,
-     "words": "sti in Coena snb ntraqoe specie aeeipientiom"
-    }
-   ]
-  },
-  {
-   "id": "c15",
-   "field": "authorship",
-   "statement": "The contents list says the dedication of the printed confession to the three estates was made by Michael Spanovsky, chief notary of the kingdom of Bohemia.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 49887,
-     "words": "sub ulraqoe commuuicantibos facta a Dn. Michaele"
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 59797,
+     "words": "Articuli Confessionis , quorum numero sunt viginti"
     },
     {
-     "line": 49888,
-     "words": "soprcmo Notario Regoi Bohemiae"
+     "line": 50568,
+     "words": "PARAGRAFHUS Dfi UNIONE"
     }
    ]
   },
@@ -65,8 +53,22 @@
   },
   {
    "id": "c3",
+   "field": "authorship",
+   "statement": "The Brethren's statement says some of their own forebears were among the men chosen to write the 1575 confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 61774,
+     "words": "elegerunt, inter quos et ex nostris aliquot"
+    }
+   ]
+  },
+  {
+   "id": "c4",
    "field": "date",
-   "statement": "The title says it was offered to Emperor Maximilian II in 1575 and to Rudolf II in 1608, and was granted and confirmed by them.",
+   "statement": "The title says it was offered to Maximilian II in 1575 and to Rudolf II in 1608. The preface to Maximilian is dated from the diet of 1575.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -75,13 +77,33 @@
      "words": "D. MAXlMlLUm 11. Anno 1575"
     },
     {
-     "line": 49867,
-     "words": "humiHme oblata, et ab ffsdem pubHeis"
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 60125,
+     "words": "die Martis post Festum"
     }
    ]
   },
   {
-   "id": "c4",
+   "id": "c5",
+   "field": "uncertainty",
+   "statement": "The title says both emperors granted it by public decrees. The dedication says Maximilian gave his assurance by word of mouth.",
+   "basis": "text",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 59763,
+     "words": "ab jjsdem publicis"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 59893,
+     "words": "nemo turbaret et impediret, oretenus"
+    }
+   ]
+  },
+  {
+   "id": "c6",
    "field": "audience",
    "statement": "The estates' preface addresses the emperor, asks him to protect them, and asks for the free practice of their religion.",
    "basis": "text",
@@ -98,9 +120,9 @@
    ]
   },
   {
-   "id": "c5",
+   "id": "c7",
    "field": "occasion",
-   "statement": "The preface was presented at the Prague diet of 1575. It says the estates sought good order back in their churches, after departures from the old faith caused scandal.",
+   "statement": "The preface was presented during the 1575 diet. It says the estates sought good order back in their churches, after departures from the old faith, above all by certain priests, caused scandal.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -119,9 +141,9 @@
    ]
   },
   {
-   "id": "c6",
+   "id": "c8",
    "field": "occasion",
-   "statement": "The dedicatory letter's writer says he had it printed because few priests, and fewer public bodies in the kingdom, had a proper copy of the confession.",
+   "statement": "In the dedication Michael Spanovsky, the kingdom's chief notary, says he had it printed because few priests, and fewer public bodies, had a trustworthy copy.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -132,11 +154,40 @@
     {
      "line": 49958,
      "words": "noslram Confessionem poblicis typis exeoodeodam"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 59939,
+     "words": "Michael Spanovvsky de Lisa in Patzovv"
     }
    ]
   },
   {
-   "id": "c7",
+   "id": "c9",
+   "field": "transmission",
+   "statement": "The Brethren say copies had almost run out, so in 1608 they reprinted the text Spanovsky had published, in the same words, with Scripture references added in the margins.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 61730,
+     "words": "praedictae Confessionis fidei exemplaria"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 61753,
+     "words": "Spanovvsky de Lisa, supremo Notario"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 61604,
+     "words": "nis Bohemieae, Anno 1608"
+    }
+   ]
+  },
+  {
+   "id": "c10",
    "field": "perspective",
    "statement": "The estates say they hold the faith set out in the articles presented to Charles V at Augsburg in 1530.",
    "basis": "text",
@@ -153,7 +204,7 @@
    ]
   },
   {
-   "id": "c8",
+   "id": "c11",
    "field": "relationship",
    "statement": "The estates say the Brethren of the Unity had earlier given their own confession, agreed in all the chief articles, and that they did not wish to trouble them in their religion.",
    "basis": "text",
@@ -170,28 +221,7 @@
    ]
   },
   {
-   "id": "c9",
-   "field": "genre",
-   "statement": "It is a confession of faith in numbered articles, with a contents list, a dedicatory letter, the estates' preface to the emperor and added statements on union with the Brethren.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 49886,
-     "words": "I. Dedicatio Coofessioois"
-    },
-    {
-     "line": 49894,
-     "words": "Articuli Coofessioois"
-    },
-    {
-     "line": 50568,
-     "words": "PARAGRAFHUS Dfi UNIONE"
-    }
-   ]
-  },
-  {
-   "id": "c10",
+   "id": "c12",
    "field": "language",
    "statement": "The title says it was turned from the Bohemian language into Latin and published then for the first time.",
    "basis": "text",
@@ -204,7 +234,7 @@
    ]
   },
   {
-   "id": "c11",
+   "id": "c13",
    "field": "edition",
    "statement": "The title page gives Frankfurt, Christophorus Vetter, 1619. Niemeyer says he had a Latin copy at hand and used it for his edition of 1840.",
    "basis": "editor",
@@ -225,9 +255,9 @@
    ]
   },
   {
-   "id": "c12",
+   "id": "c14",
    "field": "relationship",
-   "statement": "Niemeyer treats this as a confession apart from the Brethren's one of 1535. He says it is called, above others, the Bohemian Confession.",
+   "statement": "Niemeyer treats this as separate from the Bohemian confession of 1535, which he also prints. Quoting Walch, he says this one is called the Bohemian Confession above the others.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -242,33 +272,12 @@
    ]
   },
   {
-   "id": "c13",
-   "field": "transmission",
-   "statement": "An added paragraph says it is drawn from the settlement written in 1609 and entered in the album of the new Prague consistory.",
-   "basis": "text",
-   "confidence": "Documented",
-   "anchors": [
-    {
-     "line": 50572,
-     "words": "ex articnlis trattHictionis iHoromy"
-    },
-    {
-     "line": 50574,
-     "words": "1609. die Wenceslai eonscriptis"
-    }
-   ]
-  },
-  {
-   "id": "c14",
+   "id": "c15",
    "field": "caution",
-   "statement": "The scan misreads letters. Page heads keep only odd numbers and sentences break between them, so every other page seems missing. The first four articles are absent. Check against page images.",
+   "statement": "This scan misreads letters and lacks every other page or more, including articles I to IV. The other held scan of Niemeyer's 1840 volume has the whole work, from line 59744.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
-    {
-     "line": 49905,
-     "words": "Dedicatoria. . 821"
-    },
     {
      "line": 49963,
      "words": "Praefiiitio. 823"
@@ -278,8 +287,38 @@
      "words": "Articalus V."
     },
     {
-     "line": 50437,
-     "words": "De ritibiis eedeBiastieis."
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 60154,
+     "words": "Articulus I."
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 61436,
+     "words": "DE VITA AETERNA"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "Articles missing here but whole in the other scan include infant baptism (XIV), marriage for priests without the gift of continence (XXI), and a refusal to invoke the saints (XXII).",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 61074,
+     "words": "Confitemur etiam, quod infantes"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 61299,
+     "words": "propterea iuxta tenorem"
+    },
+    {
+     "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
+     "line": 61320,
+     "words": "Invocare autem sanctos non debemus"
     }
    ]
   }
@@ -287,7 +326,7 @@
  "gaps": [
   {
    "field": "date",
-   "looked_in": "when the Latin translation was made and by whom: title page, lines 49854-49880, dedicatory letter, lines 49905-49962, and Niemeyer's note, lines 4161-4174"
+   "looked_in": "when the Latin translation was made and by whom: title page, lines 49854-49880, dedication, lines 49905-49962, Niemeyer's note, lines 4161-4174, and the same parts of the other scan, lines 59744-59941"
   }
  ],
  "passages": [
@@ -308,7 +347,8 @@
     "C6.S7"
    ],
    "establishes": "The estates ask Maximilian to protect their confession, clergy and worship, submit a form of consistory, and want no defender of it under God but him and those chosen with his consent.",
-   "limit": "A petition in deferential language; it does not show what the emperor granted. Its opening and at least one inner page are missing."
+   "limit": "A petition in deferential language; it does not show what the emperor granted. Its opening and at least one inner page are missing.",
+   "read_with": "Whole in the other held scan of Niemeyer 1840 (niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt), lines 59944-60134."
   },
   {
    "id": "p2",
@@ -328,12 +368,13 @@
     "C2.S7"
    ],
    "establishes": "People are free in outward civil conduct but cannot reach spiritual righteousness without the Spirit; God is not the cause of sin, which comes from the will of the devil and the ungodly.",
-   "limit": "A doctrinal statement, in a damaged scan. It does not treat predestination in these lines."
+   "limit": "A doctrinal statement in a damaged scan. It sets out human ability and the source of sin; election is touched on elsewhere in the confession.",
+   "read_with": "Whole in the other held scan of Niemeyer 1840 (niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt), lines 60318-60354."
   },
   {
    "id": "p3",
    "label": "Why the justified do good works",
-   "ref": "On good works",
+   "ref": "Article X",
    "lines": [
     50137,
     50196
@@ -346,8 +387,9 @@
    "questions": [
     "C4.S1"
    ],
-   "establishes": "Forgiveness and justification are by grace alone through faith; the reborn cannot fully keep the law; good works are still owed, because of the new birth, God's command and a good conscience.",
-   "limit": "The article's heading and opening are not in these lines; the page head reads as on good works."
+   "establishes": "Forgiveness and justification are by grace alone through faith; the reborn cannot fully keep the law; good works are still owed, first because of redemption and new birth, God's command and a good conscience.",
+   "limit": "This scan starts partway into the article and gives three of its six reasons for good works. The others include avoiding punishment and a reward promised by grace.",
+   "read_with": "Whole in the other held scan of Niemeyer 1840 (niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt), lines 60527-60711."
   },
   {
    "id": "p4",
@@ -364,15 +406,37 @@
    "speaker": "The confession",
    "questions": [
     "C6.S4",
+    "C6.S8",
     "C14.S5"
    ],
-   "establishes": "The visible church includes hypocrites; where word and sacraments are given as Christ set them up, part of the church is there, even under hypocrite ministers; open offenders may be removed.",
-   "limit": "What the estates profess, not how discipline was practised. A page is missing in the middle of these lines, and another may follow them."
+   "establishes": "The visible church includes hypocrites; where word and sacraments are rightly given, part of the church is there, even under hypocrite ministers; openly scandalous, unrepentant people should be removed from its ministry.",
+   "limit": "What the estates profess, not how discipline was practised. This scan lacks the page in the middle that lists the marks of the true church.",
+   "read_with": "Whole in the other held scan of Niemeyer 1840 (niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt), lines 60714-60871."
   },
   {
    "id": "p5",
+   "label": "What the church may not add to Scripture",
+   "ref": "End of Article XII",
+   "lines": [
+    50293,
+    50345
+   ],
+   "anchor": {
+    "line": 50328,
+    "words": "contra verbum Dei, vel proponendi aliqnid"
+   },
+   "speaker": "The confession",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "Church authority is spiritual, with no political power. The church may not set rites against God's word, nor require belief beyond the plain word as if salvation depended on it.",
+   "limit": "The confession's own rule. A page is missing in the middle of these lines, and Article XIX adds that lawful church rites should not be lightly broken.",
+   "read_with": "Whole in the other held scan of Niemeyer 1840 (niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt), lines 60874-60992."
+  },
+  {
+   "id": "p6",
    "label": "What is received in the Supper",
-   "ref": "On the Lord's Supper",
+   "ref": "Article XV",
    "lines": [
     50379,
     50433
@@ -386,12 +450,13 @@
     "C7.S2"
    ],
    "establishes": "The bread is Christ's true body and the wine his true blood, received spiritually and substantially, by faith and also by mouth; the meal strengthens faith, gives thanks and binds members in love.",
-   "limit": "One confession's statement, issued by estates of more than one church body. The article's heading is not in these lines, and the pages on either side are missing."
+   "limit": "One confession's statement, which the Brethren also say they accept. The article's first words are on a page missing from this scan.",
+   "read_with": "Whole in the other held scan of Niemeyer 1840 (niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt), lines 61083-61146."
   },
   {
-   "id": "p6",
+   "id": "p7",
    "label": "Public and private fasting",
-   "ref": "On fasting",
+   "ref": "Article XXIII",
    "lines": [
     50493,
     50540
@@ -405,15 +470,16 @@
     "C7.S5"
    ],
    "establishes": "Fasting is private or public; a public fast is called in common danger; true fasting is more than choosing foods, and worship does not lie in fasting alone without true piety.",
-   "limit": "The article's opening and number fall on a page missing from the scan."
+   "limit": "A rule as professed, not a record of practice. The article's opening, on why fasting is good, is on a page missing from this scan.",
+   "read_with": "Whole in the other held scan of Niemeyer 1840 (niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt), lines 61330-61407."
   },
   {
-   "id": "p7",
+   "id": "p8",
    "label": "Union between the estates and the Brethren",
    "ref": "Added paragraph on union and the Brethren's statement",
    "lines": [
     50556,
-    50703
+    50700
    ],
    "anchor": {
     "line": 50563,
@@ -422,7 +488,8 @@
    "speaker": "First the estates under both kinds, later the Brethren's ministers, who sign at the end",
    "questions": [],
    "establishes": "The estates and the Brethren describe the union begun at the 1575 diet; the Brethren say they approve this confession as agreeing with their own in all chief articles.",
-   "limit": "An account written some thirty years after 1575 by the parties to the union. Pages are missing, including where one voice gives way to the other."
+   "limit": "Written by the parties to the union in 1608 and 1609, looking back to 1575. Pages are missing here, including the one where the Brethren begin to speak.",
+   "read_with": "Whole in the other held scan of Niemeyer 1840 (niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt), lines 61497-61823."
   }
  ]
 }

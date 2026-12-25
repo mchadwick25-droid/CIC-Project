@@ -64,20 +64,24 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Barlow says Paul III's bull against Henry was drawn up and ready, but its execution was held back for three years.",
+   "statement": "Barlow says Paul III's bull against Henry was drawn up and ready, held back for three years, and then published. His contents page dates it 17 December 1538.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 3463,
      "words": "Bull, though fram’d and ready to be publith’d"
+    },
+    {
+     "line": 30439,
+     "words": "Pope Paul the Third,Decemb. 17. Anno 15 38"
     }
    ]
   },
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Barlow writes with a recent plot against the King's life in view, which he blames mainly on the Jesuits; a margin note dates it 1678 and 1679.",
+   "statement": "Barlow writes of a recent plot against the King's life, which he blames mainly on the Jesuits; a margin note dates it 1678 and 1679. He sets it beside earlier attempts on Elizabeth.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -88,6 +92,10 @@
     {
      "line": 26375,
      "words": "(q) Ana.1678, & 1679"
+    },
+    {
+     "line": 26343,
+     "words": "Rome, to deftroy Queen Elizabeth"
     }
    ]
   },
@@ -158,13 +166,17 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "The title page calls this the second edition, printed in London for Robert Clavel; the year in the scan is garbled.",
+   "statement": "The title page calls this the second edition, printed in London for Robert Clavel. Its year is garbled in the scan; the library's file header gives 1681.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 183,
      "words": "The Second Edition"
+    },
+    {
+     "line": 7,
+     "words": "Publisher: London, 1681"
     }
    ]
   },
@@ -193,12 +205,33 @@
      "words": "D.PAnt.Diezo-° Dat Rei ait"
     }
    ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Barlow's margin notes say both bulls stand in the Roman Bullarium, a printed collection of papal bulls. For Paul III's bull he cites a Rome edition of 1638.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2933,
+     "words": "Extat hzc Bulla in"
+    },
+    {
+     "line": 3388,
+     "words": "Bullario Romano"
+    },
+    {
+     "line": 28627,
+     "words": "In Bullario Romano"
+    }
+   ]
   }
  ],
  "gaps": [
   {
-   "field": "transmission",
-   "looked_in": "title page, preface lines 200-2232 and the bulls' closing lines 2868-2910 and 29956-30030"
+   "field": "place",
+   "looked_in": "where Barlow wrote: title page and preface, lines 140-2232"
   }
  ],
  "passages": [
@@ -214,10 +247,11 @@
     "line": 2789,
     "words": "dodeclare Her to be"
    },
-   "speaker": "Pope Pius V, in the English beside his Latin",
+   "speaker": "Pope Pius V, Latin with an English version",
    "questions": [
     "C6.S2",
-    "C6.S5"
+    "C6.S5",
+    "C9.S6"
    ],
    "establishes": "The claim of rule over kingdoms from Peter; charges against Elizabeth; her excommunication, deposition, and release of subjects from oaths and obedience.",
    "limit": "A papal act as reprinted by an opponent. Barlow's margin and columns interleave in the scan; check the Latin."
@@ -238,7 +272,7 @@
    "questions": [
     "C6.S2"
    ],
-   "establishes": "Gives in English the bull's penalties on Henry and his followers, and says it was held back for three years and had no effect.",
+   "establishes": "Gives in English the bull's penalties on Henry and his followers. Barlow says it was held back for three years, and that all it did was increase their contempt for its author.",
    "limit": "Barlow's hostile summary and judgement, not the bull's wording. Check it against the Latin printed at the end.",
    "read_with": "p6"
   },
@@ -275,9 +309,10 @@
    },
    "speaker": "Barlow",
    "questions": [
-    "C6.S5"
+    "C6.S2",
+    "C9.S6"
    ],
-   "establishes": "Barlow says Catholics were cursed if they obeyed the Queen; he reports a 1580 request to Gregory XIII to limit the bull, citing Camden.",
+   "establishes": "Barlow says Catholics were cursed if they obeyed the Queen. He reports, citing Camden, a 1580 request that Gregory XIII declare the bull not binding on Catholics as matters stood.",
    "limit": "A polemicist's account of others' dilemma; his claim about what most Catholics chose is his own charge."
   },
   {
@@ -295,7 +330,7 @@
    "speaker": "Barlow",
    "questions": [],
    "establishes": "He argues that on papal principles a deposed queen is a private person, so killing her would not be treason.",
-   "limit": "Barlow's inference from the bull. The lines do not show the bull commanding any killing."
+   "limit": "Barlow's own inference from the bull's deposing clause, presented as what follows from it."
   },
   {
    "id": "p6",
@@ -311,10 +346,11 @@
    },
    "speaker": "Pope Paul III",
    "questions": [
-    "C6.S2"
+    "C6.S2",
+    "C9.S6"
    ],
-   "establishes": "The annexed text of the papal condemnation of Henry VIII and his supporters, in Latin.",
-   "limit": "Latin only, in a damaged scan; the closing date is garbled. Do not quote without a page image.",
+   "establishes": "Paul III charges Henry with leaving Catherine, claiming headship of the English church and executing a cardinal. He sets a deadline, on pain of excommunication, loss of the kingdom, and release of subjects from obedience.",
+   "limit": "The pope's charges, not Henry's answer. Latin only, in a damaged scan; the closing date is garbled. Do not quote without a page image.",
    "read_with": "p2"
   }
  ]

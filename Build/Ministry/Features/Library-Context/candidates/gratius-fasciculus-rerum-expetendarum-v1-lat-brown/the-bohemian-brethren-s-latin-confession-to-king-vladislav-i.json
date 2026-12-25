@@ -2,7 +2,7 @@
  "schema_version": 1,
  "work_key": "gratius-fasciculus-rerum-expetendarum-v1-lat-brown/the-bohemian-brethren-s-latin-confession-to-king-vladislav-i",
  "file": "gratius_fasciculus-rerum-expetendarum-v1-lat_brown1690.txt",
- "title": "The Brethren's Latin defence and profession of faith to King Vladislav",
+ "title": "The Bohemian Brethren's Latin defence and confession to King Vladislav",
  "row_ids": [
   "gratius_fasciculus-rerum-expetendarum-v1-lat_brown1690--the-bohemian-brethren-s-latin-confession-to-king-vladislav"
  ],
@@ -10,12 +10,12 @@
   17295,
   18146
  ],
- "in_brief": "A Latin defence sent to King Vladislav by a group its headings call Waldensian Brethren, living in Bohemia. It sets out their faith, answers charges of heresy and asks not to be forced or expelled. The scan is poor.",
+ "in_brief": "Two Latin pieces sent to King Vladislav by a group the headings call Waldensian Brethren. An 1863 scholar treats them as translations of the Bohemian Brethren's confessions of 1503 and 1504. They profess the group's faith and answer charges of heresy. The scan is poor.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "The item is a defence addressed to King Vladislav: a covering address, a profession of faith in headed articles, and a further letter headed as the Brethren's confession.",
+   "statement": "There are two pieces to King Vladislav: a defence with a profession of faith in headed articles, and a further letter headed as the Brethren's confession.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -28,8 +28,8 @@
      "words": "PROFESSIO FIDEI TRINITATIS BENEDICTiE."
     },
     {
-     "line": 17797,
-     "words": "HUmilem noftram fubjeaionem cum fupplici obfecratione"
+     "line": 17793,
+     "words": "FRATRUM WALDENSIUM"
     }
    ]
   },
@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "caution",
-   "statement": "The headings call the authors Waldensian Brethren, and a note to the reader ties that name to Peter Waldo. The letter itself places them in the kingdom of Bohemia.",
+   "statement": "The headings call the authors Waldensian Brethren, and a note to the reader ties that name to Peter Waldo. The second piece says the king's letters about them went to the kingdom of Bohemia.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -87,7 +87,7 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "The letter says the king's letters ordered them to appear in Prague on the feast of Saint John the Apostle, to give up their views or be expelled as heretics.",
+   "statement": "The second piece says that the king, as they had heard, ordered their lords to bring them before authorities in Prague, to give up their views and join another party or be expelled as heretics.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -98,6 +98,10 @@
     {
      "line": 17810,
      "words": "latrones, ac pertinaces ha?rericos regno pellere"
+    },
+    {
+     "line": 17812,
+     "words": "folo hominum rumore"
     }
    ]
   },
@@ -138,7 +142,7 @@
   {
    "id": "c8",
    "field": "relationship",
-   "statement": "The volume prints next a second reply of the Brethren, against two letters of a doctor Augustine to the king.",
+   "statement": "The volume prints next a further reply of the Brethren, against two letters of a doctor Augustine to the king. It says they had already written to the king twice.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -149,32 +153,50 @@
     {
      "line": 18150,
      "words": "contra binas lireras do&oris Auguftini, datas ad Regem."
+    },
+    {
+     "line": 18152,
+     "words": "ad Regiam Majeftatem binas literas"
     }
    ]
   },
   {
    "id": "c9",
    "field": "transmission",
-   "statement": "It is held in Brown's 1690 London volume, where the index lists it as a profession of faith of the Brethren sent to King Vladislav.",
-   "basis": "text",
+   "statement": "The pieces stand in Edward Brown's 1690 London edition of a collection that Ortwin Gratius published at Cologne in 1535. The index lists them as a profession of faith sent to King Vladislav.",
+   "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 3627,
      "words": "Profeffto ftdei fratrnm Waldenfinm Regi"
+    },
+    {
+     "line": 20,
+     "words": "reprints the 1535 Cologne collection of Ortwin Gratius"
     }
    ]
   },
   {
    "id": "c10",
    "field": "language",
-   "statement": "The held text of the address, profession and closing letter is in Latin.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "The held text is Latin. Zezschwitz, writing in 1863, identifies both pieces as translations of confessions first written in Bohemian.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 17373,
      "words": "Eodem fidei fonte ftabiliter quoad fpiramus"
+    },
+    {
+     "line": 4945,
+     "words": "ist Uebersetzung der Höhmischen Confession von 1503",
+     "file": "zezschwitz_katechismen-der-waldenser-und-boehmischen-brueder-deu_1863.txt"
+    },
+    {
+     "line": 4948,
+     "words": "setzung der Böhmischen Confession von 1504",
+     "file": "zezschwitz_katechismen-der-waldenser-und-boehmischen-brueder-deu_1863.txt"
     }
    ]
   },
@@ -194,13 +216,70 @@
      "words": "ptizan tcnemr m nomine Patris"
     }
    ]
+  },
+  {
+   "id": "c12",
+   "field": "date",
+   "statement": "In 1863 Zezschwitz dated the Bohemian original of the first piece to 1503 and of the second to 1504. He says writers since Köcher had usually given 1504 and 1507, both too late.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4945,
+     "words": "ist Uebersetzung der Höhmischen Confession von 1503",
+     "file": "zezschwitz_katechismen-der-waldenser-und-boehmischen-brueder-deu_1863.txt"
+    },
+    {
+     "line": 4948,
+     "words": "setzung der Böhmischen Confession von 1504",
+     "file": "zezschwitz_katechismen-der-waldenser-und-boehmischen-brueder-deu_1863.txt"
+    },
+    {
+     "line": 4966,
+     "words": "Köcher setzte man IV ins Jahr 1504",
+     "file": "zezschwitz_katechismen-der-waldenser-und-boehmischen-brueder-deu_1863.txt"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "Zezschwitz counts both pieces among the confessions of the Bohemian Brethren. The library's file header likewise names the Brethren of the Unity as their makers.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4917,
+     "words": "für König Wladislav aus den Jahren von 1503 und 1504",
+     "file": "zezschwitz_katechismen-der-waldenser-und-boehmischen-brueder-deu_1863.txt"
+    },
+    {
+     "line": 3,
+     "words": "Brethren of the Unity (the Confession to King Vladislav)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The titles of the two pieces have been swapped in some other printings. Zezschwitz says the first is rightly the defence and the second the confession, as they are headed here.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4949,
+     "words": "sind verwechselt, wie schon Köcher",
+     "file": "zezschwitz_katechismen-der-waldenser-und-boehmischen-brueder-deu_1863.txt"
+    },
+    {
+     "line": 4953,
+     "words": "gehört Nro. IV der Titel",
+     "file": "zezschwitz_katechismen-der-waldenser-und-boehmischen-brueder-deu_1863.txt"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "date",
-   "looked_in": "the item, lines 17295-18146, and the index entry, lines 3627-3640"
-  },
   {
    "field": "place",
    "looked_in": "the item, lines 17295-18146, for where it was written"
@@ -209,11 +288,11 @@
  "passages": [
   {
    "id": "p1",
-   "label": "The Trinity and Christ",
-   "ref": "Profession, articles on the Trinity and the incarnate Word",
+   "label": "The Trinity, Christ and the Spirit",
+   "ref": "Profession, articles on the Trinity, the incarnate Word and the Holy Spirit",
    "lines": [
     17371,
-    17440
+    17439
    ],
    "anchor": {
     "line": 17377,
@@ -223,9 +302,9 @@
    "questions": [
     "C2.S3",
     "C1.S2",
-    "C1.S3"
+    "C2.S4"
    ],
-   "establishes": "The Brethren confess one God in three persons and Christ as true God, born of the Virgin, crucified, risen, ascended and interceding.",
+   "establishes": "The Brethren confess one God in three persons; Christ as true God, born of the Virgin, crucified, risen, ascended and interceding; and the Spirit as one true God with Father and Son.",
    "limit": "A statement made to a ruler to show their faith is catholic. It is their own self-description, in a damaged scan."
   },
   {
@@ -234,7 +313,7 @@
    "ref": "Profession, article on baptism",
    "lines": [
     17498,
-    17525
+    17511
    ],
    "anchor": {
     "line": 17508,
@@ -245,7 +324,7 @@
     "C7.S1",
     "C4.S5"
    ],
-   "establishes": "Those of mature age who hear the word and receive faith are to be baptised, and the profession extends this to children, appealing to an apostolic decree and godparents.",
+   "establishes": "Someone of mature age who hears the word and gains faith is to be baptised, as a sign of inner cleansing already gained. This extends to children, appealing to an apostolic decree and godparents.",
    "limit": "The article's text is badly garbled in the scan; its details need the page image."
   },
   {
@@ -264,7 +343,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "They confess that when a worthy priest speaks Christ's words the bread is his body and the wine his blood, to be received under both kinds in memory of his death.",
+   "establishes": "They confess that when a worthy priest speaks Christ's words the bread is his body and the wine his blood, to be received under both kinds, and that the unrepentant are shut out.",
    "limit": "Their own article, stated under accusation. Read it with their later refusal to adore the sacrament."
   },
   {
@@ -273,10 +352,10 @@
    "ref": "Profession, article on penance of the lapsed",
    "lines": [
     17643,
-    17659
+    17658
    ],
    "anchor": {
-    "line": 17645,
+    "line": 17647,
     "words": "Peccatori lapfo, Deus fi cor contritum"
    },
    "speaker": "The Brethren, to King Vladislav",
@@ -292,7 +371,7 @@
    "ref": "End of the profession",
    "lines": [
     17725,
-    17795
+    17790
    ],
    "anchor": {
     "line": 17759,
@@ -301,18 +380,18 @@
    "speaker": "The Brethren, to King Vladislav",
    "questions": [
     "C9.S5",
-    "C9.S2"
+    "C9.S3"
    ],
-   "establishes": "They ask not to be compelled, saying no one should be forced to faith, say they have no weapons but prayer, and plead for imprisoned members and leave to move away.",
+   "establishes": "They ask not to be compelled, saying no one should be forced to faith. They pray for persecutors, obey those in power, have no weapons but prayer, and plead for prisoners and leave to move.",
    "limit": "A petition from the threatened side. It does not show what the king decided."
   },
   {
    "id": "p6",
    "label": "Why they left the Roman church",
-   "ref": "Closing letter",
+   "ref": "Second piece, headed Confession",
    "lines": [
-    17879,
-    17960
+    17877,
+    17943
    ],
    "anchor": {
     "line": 17879,
@@ -320,18 +399,19 @@
    },
    "speaker": "The Brethren, to King Vladislav",
    "questions": [
-    "C6.S4"
+    "C6.S9",
+    "C6.S8"
    ],
    "establishes": "They say the quarrels and mutual denunciations of church leaders, followed by war in the kingdom, drove them and their forebears from the Roman communion.",
-   "limit": "The Brethren's own account of their origins, polemical toward both sides."
+   "limit": "The Brethren's own account of their origins, hostile to the church leaders it describes."
   },
   {
    "id": "p7",
    "label": "They have their own priests and do not adore the sacrament",
-   "ref": "Closing letter, on the Eucharist",
+   "ref": "Second piece, on the Eucharist",
    "lines": [
-    17970,
-    18060
+    17974,
+    18063
    ],
    "anchor": {
     "line": 18006,
@@ -347,10 +427,10 @@
   {
    "id": "p8",
    "label": "Mary and the saints",
-   "ref": "Closing letter, on the Virgin and the saints",
+   "ref": "Second piece, on the Virgin and the saints",
    "lines": [
-    18064,
-    18117
+    18063,
+    18107
    ],
    "anchor": {
     "line": 18064,

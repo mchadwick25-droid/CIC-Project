@@ -1,0 +1,427 @@
+{
+ "schema_version": 1,
+ "work_key": "hilton-scale-or-ladder-of-perfection-dalgairns1908/the-scale-or-ladder-of-perfection-dalgairns-printing-of-the",
+ "file": "hilton_scale-or-ladder-of-perfection_dalgairns1908.txt",
+ "title": "Walter Hilton, The Scale (or Ladder) of Perfection, 1908 printing of Cressy's text",
+ "row_ids": [
+  "hilton_scale-or-ladder-of-perfection_dalgairns1908--the-scale-or-ladder-of-perfection-dalgairns-printing-of-the-seventeenth-century-text-2",
+  "hilton_scale-or-ladder-of-perfection_dalgairns1908--the-scale-or-ladder-of-perfection-dalgairns-printing-of-the-seventeenth-century-text"
+ ],
+ "work_lines": [
+  3254,
+  19795
+ ],
+ "in_brief": "Hilton's guide to the contemplative life in the seventeenth-century English of Cressy's 1659 edition, reprinted in 1908 with Dalgairns's essay. Its wording differs from Underhill's manuscript-based edition, so a quotation should say which edition it comes from.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page gives the book to Walter Hilton. The publishers' note calls him a canon of Thurgarton in Nottinghamshire.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "OF PERFECTION* Written by"
+    },
+    {
+     "line": 178,
+     "words": "Hilton was a"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Dalgairns says the precise time of writing is unknown, but before 1395, when its author died. Underhill gives his death as 24 March 1395-6.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 180,
+     "words": "died in 1395. His"
+    },
+    {
+     "line": 2819,
+     "words": "The precise time when it was actually"
+    },
+    {
+     "line": 2841,
+     "words": "Scale of Perfection \" must have been written"
+    },
+    {
+     "line": 137,
+     "words": "March  24th,  1395-6",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "Book I opens by addressing a “Ghostly Sister in Christ Jesus” whose body has been enclosed in a house.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3276,
+     "words": "Ghostly Sister in Christ Jesus, I pray thee that"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The end of Book I says it was written to stir the writer's own negligence, and the reader and others in contemplative life, to greater effort.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10318,
+     "words": "first stir up my own negligence"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "Dalgairns calls it more mystical than ascetical: a treatise laying down principles, with few rules and no rule of life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3225,
+     "words": "a lesson to us. Rather mystical than ascetical"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "Dalgairns, a Catholic priest writing against “Protestant morals”, commends the book as a specimen of the old Catholic spiritual life in England.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3217,
+     "words": "valuable as a specimen of the old traditional"
+    },
+    {
+     "line": 3232,
+     "words": "Now that we are threatened by a great"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "It was written in English; the writer speaks of possible lack of English. This printing gives it in a later, seventeenth-century wording.",
+   "basis": "inference",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 10350,
+     "words": "for lack of English or lack of reason"
+    },
+    {
+     "line": 214,
+     "words": "Cressy's text has again been used"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "This 1908 printing uses the text Serenus Cressy published in 1659, whose title page claims some antiquated words were changed. Dalgairns had called the earlier reprint's aim spiritual, not critical.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 192,
+     "words": "Serenus Cressy, O.S.B., published an edition"
+    },
+    {
+     "line": 194,
+     "words": "by the changing of some antiquated words"
+    },
+    {
+     "line": 214,
+     "words": "Cressy's text has again been used"
+    },
+    {
+     "line": 1096,
+     "words": "the text of this book if the edition of 1659"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "relationship",
+   "statement": "Underhill, editing from manuscripts, says the 1659 version replaced many of Hilton's characteristic expressions. Quote by edition.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1841,
+     "words": "In  1659  a new  version  appeared",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    },
+    {
+     "line": 1843,
+     "words": "including  many  of  Hilton’s  most  characteristic",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Division varies within this volume. Its contents list two books, the second in three parts; its text heads that third part “The Third Book”. Underhill says the 1659 edition had three books.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 466,
+     "words": "THE SECOND BOOK"
+    },
+    {
+     "line": 645,
+     "words": "L la what Sense this Manner of Speaking of Re"
+    },
+    {
+     "line": 15738,
+     "words": "THE THIRD BOOK"
+    },
+    {
+     "line": 1846,
+     "words": "rearranged  in  three  instead  of  two  books",
+     "file": "hilton_scale-of-perfection_underhill1923.txt"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "The publishers say Wynkyn de Worde printed it at least three times; Dalgairns says a Carmelite translated it into Latin early in the fifteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 182,
+     "words": "Wynkyn de Worde printed it at"
+    },
+    {
+     "line": 2859,
+     "words": "bear witness to its popularity. It was translated"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "Dalgairns warns readers to expect inaccuracies, and names the author's views on the sins of heathens and on the sacrament of penance.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1122,
+     "words": "fourteenth century, and the reader must expect inaccuracies"
+    },
+    {
+     "line": 1124,
+     "words": "mention the author's views about the sins of heathens"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The volume goes on to another treatise by the same author, to a devout man of secular estate. It is a separate work from the Scale.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 19799,
+     "words": "ANOTHER TREATISE OF"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "In this scan the printed side-notes run into the main text. Do not quote a side-note as Hilton's sentence.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5778,
+     "words": "The Medita- But this manner of meditation a man hath"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "dependency",
+   "statement": "The text argues from Scripture and cites Church teachers by name, among them Gregory, Bernard and Augustine.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3340,
+     "words": "holy Church two manner of lives (as saith St"
+    },
+    {
+     "line": 5503,
+     "words": "bidden us so, to the intent, as St Bernard saith"
+    },
+    {
+     "line": 8937,
+     "words": "St Austin saith thus to our Lord"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "Dalgairns says it was written in a small house of Augustinian Canons in Nottinghamshire, which he names as Thurgarton.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 2902,
+     "words": "spiritual life, originally written by an obscure"
+    },
+    {
+     "line": 3221,
+     "words": "same ; and this book, written so long ago in the"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "a closer date than before 1395: the publishers' note, lines 173-216, and Dalgairns's essay, lines 1085-1200 and 2815-2930"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Praying when the mind will not be still",
+   "ref": "Book I, part II, ch. 1, section II",
+   "lines": [
+    5454,
+    5581
+   ],
+   "anchor": {
+    "line": 5478,
+    "words": "Thou sayest that thou canst not pray thus"
+   },
+   "speaker": "Hilton, answering the woman's imagined complaint",
+   "questions": [
+    "C7.S3",
+    "C14.S8"
+   ],
+   "establishes": "He admits he speaks above his own practice, tells her to begin with a firm purpose, bear distraction patiently, trust God's mercy and stop straining.",
+   "limit": "One director's counsel to a person vowed to prayer. It is not a report of how others prayed."
+  },
+  {
+   "id": "p2",
+   "label": "Meditating on the passion: a gift, sometimes withdrawn",
+   "ref": "Book I, part II, ch. 2, section I",
+   "lines": [
+    5582,
+    5829
+   ],
+   "anchor": {
+    "line": 5587,
+    "words": "tain rule can be set"
+   },
+   "speaker": "Hilton, with Bernard cited",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "He says no fixed rule suits everyone, describes compunction and then vivid meditation on Christ's suffering, and says God may give or withdraw it.",
+   "limit": "A teacher's account of inner experience, in Cressy's wording. It does not describe public worship."
+  },
+  {
+   "id": "p3",
+   "label": "Eating, drinking and where sin begins",
+   "ref": "Book I, part III, ch. 8",
+   "lines": [
+    8880,
+    9409
+   ],
+   "anchor": {
+    "line": 8937,
+    "words": "St Austin saith thus to our Lord"
+   },
+   "speaker": "Hilton",
+   "questions": [
+    "C7.S5",
+    "C12.S1"
+   ],
+   "establishes": "He says eating from need is no sin, pride and envy are worse than bodily faults, and too much fasting usually hinders contemplation.",
+   "limit": "Moral advice addressed to a contemplative. It shows a teacher's ideal of moderation, not common diet or fasting practice."
+  },
+  {
+   "id": "p4",
+   "label": "Baptism, original sin and the unchristened child",
+   "ref": "Book II, ch. 4",
+   "lines": [
+    10939,
+    10995
+   ],
+   "anchor": {
+    "line": 10957,
+    "words": "of a child that is born, as is not christened"
+   },
+   "speaker": "Hilton",
+   "questions": [
+    "C4.S2",
+    "C4.S5",
+    "C3.S7"
+   ],
+   "establishes": "He calls an unchristened child an image of the fiend and brand of hell, restored at once by baptism; a Jew or Turk who accepts baptism likewise.",
+   "limit": "Stark teaching from one medieval writer, in this later wording. Underhill's introduction calls his view of baptism purely magical, her judgment."
+  },
+  {
+   "id": "p5",
+   "label": "Reformed in faith, or in faith and feeling",
+   "ref": "Book II, chs. 2-3",
+   "lines": [
+    10737,
+    10938
+   ],
+   "anchor": {
+    "line": 10893,
+    "words": "is in Faith only, another is in Faith and in"
+   },
+   "speaker": "Hilton, answering the reader's doubt",
+   "questions": [
+    "C4.S4"
+   ],
+   "establishes": "Full renewal waits for heaven; in this life renewal in faith suffices for salvation even while sinful stirrings are felt, and renewal in feeling goes further.",
+   "limit": "His own scheme for two levels of Christian life. The higher is tied to contemplatives."
+  },
+  {
+   "id": "p6",
+   "label": "Telling false spiritual light from true",
+   "ref": "Book II, part II, ch. 7",
+   "lines": [
+    14259,
+    14513
+   ],
+   "anchor": {
+    "line": 14266,
+    "words": "But now beware of the midday fiend"
+   },
+   "speaker": "Hilton, using the sun and clouds as an example",
+   "questions": [
+    "C13.S1"
+   ],
+   "establishes": "He says knowledge or fervour that comes with pride and scorn of neighbours is not from the Holy Ghost, and shows itself in disobedience and discord.",
+   "limit": "A warning against self-appointed preachers, from one side of a quarrel. Underhill's introduction reads it as a portrait of Wycliffite preachers."
+  }
+ ]
+}

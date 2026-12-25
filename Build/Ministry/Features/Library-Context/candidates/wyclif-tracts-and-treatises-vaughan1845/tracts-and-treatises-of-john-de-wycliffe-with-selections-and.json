@@ -1,0 +1,423 @@
+{
+ "schema_version": 1,
+ "work_key": "wyclif-tracts-and-treatises-vaughan1845/tracts-and-treatises-of-john-de-wycliffe-with-selections-and",
+ "file": "wyclif_tracts-and-treatises_vaughan1845.txt",
+ "title": "Tracts and Treatises of John de Wycliffe (Robert Vaughan's 1845 selection)",
+ "row_ids": [
+  "wyclif_tracts-and-treatises_vaughan1845--tracts-and-treatises-of-john-de-wycliffe-with-selections-and"
+ ],
+ "work_lines": [
+  40,
+  22746
+ ],
+ "in_brief": "Robert Vaughan's 1845 volume joins his life of Wyclif, his account of manuscript writings with extracts, selected Trialogus chapters in English, and tracts reprinted from earlier printings. The extracts are lightly altered and the translation is selective. The digital text has scanning errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume has three parts: a life of Wyclif, a critical account of manuscript writings with extracts and Trialogus chapters, and tracts already printed earlier.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 96,
+     "words": "the  first  is  biographical,  containing  facts"
+    },
+    {
+     "line": 106,
+     "words": "the  third  part  may  be  called  bibliothecal"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Robert Vaughan wrote the life and descriptions and edited the volume. Much of the Wyclif material sits inside his commentary, so check which voice is speaking.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "requested  the  Kev.  Robert  Vaughan,  D.D.,  to  undertake  the"
+    },
+    {
+     "line": 4853,
+     "words": "In  this  section  the  attention  of  tlie  reader  will  be  directed"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "The committee of the Wycliffe Society chose Wyclif's tracts and treatises for its first volume and asked Vaughan to prepare it. It is dated 1845.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 83,
+     "words": "When  it  devolved  on  the  Committee  of  the  Wyclifle  Society"
+    },
+    {
+     "line": 201,
+     "words": "February,  1845."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "In the manuscript extracts Vaughan did not keep every obsolete word and sometimes left out an illegible or obscure sentence. Do not quote them as exact manuscript wording.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "In  the  extracts  presented  in  the  first  section"
+    },
+    {
+     "line": 118,
+     "words": "I  have  not  retained  every  obsolete  word"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The Trialogus part gives chosen chapters of Book IV in Vaughan's English. He says some chapters and parts were omitted and claims only general accuracy, especially for scholastic argument.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 154,
+     "words": "satisfied  that  the  reader  may  confide"
+    },
+    {
+     "line": 157,
+     "words": "Some  chapters  and  parts  of  chapters"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "transmission",
+   "statement": "The friars tract and the Complaint are reprinted from James's Oxford edition of 1608. The Wyckett and the other pieces come from older printed books.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 164,
+     "words": "were  printed  in  Oxford  in  1608,  and  edited  by  Dr."
+    },
+    {
+     "line": 166,
+     "words": "is  printed  from  the  Norembergh  edition"
+    },
+    {
+     "line": 167,
+     "words": "and  the  tract,  \"  Why  Poor  Priests  have  no  Benefices,\""
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The manuscript pieces treated first are English writings, addressed to clergy, wealthy laity and people at large. The Trialogus is a Latin work, here translated.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4854,
+     "words": "place  to  the  pieces  written  by  WyclrfFe  in  English"
+    },
+    {
+     "line": 100,
+     "words": "with  a  translation  from  the  original"
+    },
+    {
+     "line": 4855,
+     "words": "most  part,  were  addressed  alike  to  the  clergy"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The Complaint is addressed to King Richard, the Duke of Lancaster and other lords and churchmen gathered in parliament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17330,
+     "words": "Please  it  to  our  most  noble,  and  most  worthy  King  Richard."
+    },
+    {
+     "line": 17332,
+     "words": "to  other  great  men  of  the  realm"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "date",
+   "statement": "The pieces come from different times. One confession is headed as delivered at Oxford in 1382, and the Wyckett's title places it in Richard II's days.",
+   "basis": "editor",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 19027,
+     "words": "CONFESSION    ON    THE    EUCHARIST,"
+    },
+    {
+     "line": 17879,
+     "words": "WHICH   HE   MADE   IN   KING  EICHARD'S   DAYS"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Vaughan writes as an admirer and presents Wyclif as a Reformer crying out against abuses. His judgments on Wyclif and his opponents are his own.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 4813,
+     "words": "satisfied  to  think  of  him  as  of  a  voice  crying  in  the  wilderness"
+    },
+    {
+     "line": 11679,
+     "words": "mental  contrast  between  the  Reformer  and  his  antagonist"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "genre",
+   "statement": "In the Trialogus three speakers talk: Alithia (Truth), Pseudis (Falsehood) and Phronesis (Wisdom). Vaughan says Wyclif speaks as Phronesis.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10494,
+     "words": "speakers.  The  names  of  these  speakers  are  Alithia,  Pseudis"
+    },
+    {
+     "line": 10498,
+     "words": "Phronesis,  Wycliffe  himself  speaks"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "Vaughan says no catalogue of Wyclif's writings can fully separate works certainly his from works only probably his.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 131,
+     "words": "because  no  man  acquainted  with  the  subject  can  expect"
+    },
+    {
+     "line": 134,
+     "words": "works  certainly  written  by  the  Reformer,  and  those  attributed"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The digital text is a machine reading with visible scanning errors, checked only in samples. Verify wording against page images before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14,
+     "words": "Provenance note: Body text unaltered including its own OCR errors"
+    },
+    {
+     "line": 577,
+     "words": "The  place  of  his  nativity  still  TieaB"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "The advertisement says the Wyckett is printed from a 1545 Nuremberg edition, but the note after the text speaks of the edition of 1546.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 166,
+     "words": "is  printed  from  the  Norembergh  edition"
+    },
+    {
+     "line": 18445,
+     "words": "[Note.]  The  Roman  numerals  in  the  margin"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The bread remains bread and is Christ's body",
+   "ref": "Trialogus IV, ch. I",
+   "lines": [
+    11644,
+    11820
+   ],
+   "anchor": {
+    "line": 11764,
+    "words": "this  sacrament  is  the  body"
+   },
+   "speaker": "Phronesis (Wyclif, per Vaughan), answering Alithia; Vaughan's translation",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Argues from Scripture that the consecrated sacrament is Christ's body in the form of bread, and attacks calling it an accident without a subject.",
+   "limit": "Wyclif's polemic in a scholastic dialogue, translated selectively in 1845. It reports opponents' views only to reject them."
+  },
+  {
+   "id": "p2",
+   "label": "Baptism, and infants who die unbaptised",
+   "ref": "Trialogus IV, chs. X-XI",
+   "lines": [
+    12828,
+    13043
+   ],
+   "anchor": {
+    "line": 12976,
+    "words": "the  church  hath  a  threefold  baptism"
+   },
+   "speaker": "Phronesis, answering Alithia's objections",
+   "questions": [
+    "C3.S7",
+    "C4.S5",
+    "C7.S1"
+   ],
+   "establishes": "Accepts dipping or pouring, holds Spirit baptism absolutely necessary, and will not decide whether a believer's unbaptised infant is saved or lost.",
+   "limit": "One theologian's cautious position in Vaughan's translation; he labels part of it supposition rather than assertion."
+  },
+  {
+   "id": "p3",
+   "label": "Presbyter and bishop were once the same",
+   "ref": "Trialogus IV, ch. XIII",
+   "lines": [
+    13199,
+    13251
+   ],
+   "anchor": {
+    "line": 13241,
+    "words": "presbyter  and  bishop  were"
+   },
+   "speaker": "Phronesis, answering Alithia",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Says that in Paul's time priests and deacons were enough, and that presbyter and bishop were the same.",
+   "limit": "Wyclif's reading of the early church, a polemical claim by him, not independent evidence about that church."
+  },
+  {
+   "id": "p4",
+   "label": "The Wyckett: against making and worshipping the host",
+   "ref": "The Wyckett",
+   "lines": [
+    17877,
+    18443
+   ],
+   "anchor": {
+    "line": 17993,
+    "words": "Ye  shall  not  think  that"
+   },
+   "speaker": "The tract's writer, printed as Wyclif",
+   "questions": [
+    "C7.S2",
+    "C5.S6b"
+   ],
+   "establishes": "Argues that Christ spoke figuratively at the supper, rejects worship of the host, and protests that English Scripture is called heresy.",
+   "limit": "Polemic printed from a sixteenth-century edition; the attribution and wording rest on that printing as Vaughan reports it."
+  },
+  {
+   "id": "p5",
+   "label": "When tithes and offerings may be withheld",
+   "ref": "Complaint, third article",
+   "lines": [
+    17666,
+    17813
+   ],
+   "anchor": {
+    "line": 17669,
+    "words": "The  third  article  is  this,  that  both  tithes"
+   },
+   "speaker": "The writer of the Complaint, printed as Wyclif's",
+   "questions": [
+    "C10.S2",
+    "C10.S6",
+    "C6.S8"
+   ],
+   "establishes": "Argues that tithes should be given freely and may be withdrawn from priests who sin openly or neglect preaching, and given to the poor.",
+   "limit": "A petition's argument for reform, not a record of what parishioners did or what law then allowed."
+  },
+  {
+   "id": "p6",
+   "label": "Why some poor priests refuse benefices",
+   "ref": "Why Poor Priests have no Benefices",
+   "lines": [
+    18450,
+    18823
+   ],
+   "anchor": {
+    "line": 18458,
+    "words": "Some  causes  menen"
+   },
+   "speaker": "A writer defending the poor priests, printed as Wyclif",
+   "questions": [
+    "C6.S8",
+    "C10.S6"
+   ],
+   "establishes": "Gives fear of simony, of misspending poor men's goods and of losing better work as reasons for refusing benefices.",
+   "limit": "Partisan defence with harsh charges against prelates and lords; it says it does not condemn curates who do their office well."
+  },
+  {
+   "id": "p7",
+   "label": "May England keep its treasure from the pope?",
+   "ref": "Answer to Richard II",
+   "lines": [
+    18828,
+    18933
+   ],
+   "anchor": {
+    "line": 18845,
+    "words": "Setting  apart  the  minds  of  learned  men"
+   },
+   "speaker": "Wyclif's answer as given by Foxe; Vaughan adds the manuscript is longer",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Argues from self-preservation, the law of charity and Bernard that the realm may keep its treasure and that popes are forbidden lordship.",
+   "limit": "An excerpt through Foxe; Vaughan's note says the answer goes on well beyond what is printed."
+  },
+  {
+   "id": "p8",
+   "label": "Letter to Pope Urban VI on poverty and the pope",
+   "ref": "Letter to Urban VI",
+   "lines": [
+    18936,
+    18996
+   ],
+   "anchor": {
+    "line": 18950,
+    "words": "For  the  pope  is  highest  vicar"
+   },
+   "speaker": "Wyclif, in the letter Vaughan prints",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Calls the pope Christ's highest vicar on earth, bound most to the Gospel, and counsels him to give up worldly lordship.",
+   "limit": "Conditional praise within a letter excusing himself; it also says an unreasonable summons would make the pope an open Antichrist."
+  }
+ ]
+}

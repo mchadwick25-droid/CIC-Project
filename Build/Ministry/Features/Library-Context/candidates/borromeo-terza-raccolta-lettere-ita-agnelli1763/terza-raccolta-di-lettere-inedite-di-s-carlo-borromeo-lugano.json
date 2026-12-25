@@ -215,9 +215,9 @@
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "The printer reports that the Jesuit Berthier in Paris asked whether the letters already published were authentic and matched the manuscripts. The printer himself vouches for this third collection.",
+   "statement": "The printer reports that the Jesuit Berthier in Paris asked whether the letters already published were authentic and matched the manuscripts. He calls their authenticity beyond question and vouches for this third collection too.",
    "basis": "editor",
-   "confidence": "Contested",
+   "confidence": "Documented",
    "anchors": [
     {
      "line": 426,

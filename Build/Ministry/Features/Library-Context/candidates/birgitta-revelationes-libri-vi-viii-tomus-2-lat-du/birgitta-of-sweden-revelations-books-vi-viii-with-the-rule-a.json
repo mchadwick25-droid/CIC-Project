@@ -224,7 +224,7 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "Duranti says Alfonso, who wrote the prologue to the additional revelations, also divided these revelations and set them out in several books.",
+   "statement": "Duranti says Alfonso, who issued the prologue to the additional revelations, also divided these revelations and set them out in several books.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -387,7 +387,7 @@
    "ref": "Rule of the Saviour, chs. 12-15",
    "lines": [
     39450,
-    39680
+    39651
    ],
    "anchor": {
     "line": 39601,
@@ -398,7 +398,7 @@
     "C8.S1",
     "C8.S2"
    ],
-   "establishes": "The Rule fixes sixty sisters, with thirteen priests, four deacons and eight lay brothers housed separately. The abbess, elected by the community, is head in the Virgin's place; a chosen priest confesses and corrects.",
+   "establishes": "The Rule fixes sixty sisters, with thirteen priests, four deacons and eight lay brothers housed separately. The abbess, elected by the community, is head in the Virgin's place. A chosen priest hears confessions and corrects.",
    "limit": "A rule's prescription for Birgitta's order; it does not show how any house actually lived."
   },
   {

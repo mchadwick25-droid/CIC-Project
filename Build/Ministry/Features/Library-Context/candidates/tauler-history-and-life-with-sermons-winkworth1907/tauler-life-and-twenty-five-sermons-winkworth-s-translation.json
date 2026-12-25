@@ -1,0 +1,456 @@
+{
+ "schema_version": 1,
+ "work_key": "tauler-history-and-life-with-sermons-winkworth1907/tauler-life-and-twenty-five-sermons-winkworth-s-translation",
+ "file": "tauler_history-and-life-with-sermons_winkworth1907.txt",
+ "title": "John Tauler's life and selected sermons (Susanna Winkworth's translation)",
+ "row_ids": [
+  "tauler_history-and-life-with-sermons_winkworth1907--tauler-life-and-twenty-five-sermons-winkworth-s-translation"
+ ],
+ "work_lines": [
+  57,
+  18566
+ ],
+ "in_brief": "A nineteenth-century English book on John Tauler, a Dominican preacher of Strasbourg: an old account of his conversion through a layman, Susanna Winkworth's life of him, and her selection of his sermons. The title says twenty-five sermons, but the numbering runs to twenty-seven.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Winkworth says Tauler did not write down his sermons himself; they were compiled from hearers' notes. She thinks it highly probable the eighty-four in the Strasbourg manuscripts had his corrections.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 907,
+     "words": "Tauler did not himself write down his discourses,"
+    },
+    {
+     "line": 915,
+     "words": "the eighty-four sermons contained in the Strasburg"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "caution",
+   "statement": "Some sermons in the selection may not be his: the translator reports that one is marked as Eckart's and another is probably by a disciple of Eckart.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 967,
+     "words": "The sermon No. 2, is marked as Eckart"
+    },
+    {
+     "line": 968,
+     "words": "the Frankfort Edition, and No. 4 as most probably"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Winkworth accepts Professor Schmidt's case that the History was written by the layman in it, whom Schmidt identifies as Nicolas of Basle. She notes many had doubted it was genuine.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5383,
+     "words": "sermons, and many have doubted of its genuineness."
+    },
+    {
+     "line": 5391,
+     "words": "evidence, that this Tractate is a perfectly genuine"
+    },
+    {
+     "line": 5397,
+     "words": "and the latter again, with a certain Nicolas of Basle,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "Winkworth says Tauler was born at Strasbourg in 1290 and died on 16 June 1361. The digital file's header, following its host's catalogue, gives about 1300 for his birth.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 4116,
+     "words": "in the year 1290."
+    },
+    {
+     "line": 7171,
+     "words": "yielded up his spirit to God, on the 16th of June"
+    },
+    {
+     "line": 2,
+     "words": "Johannes Tauler (c. 1300-1361, as the host catalogues him)"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Winkworth quotes Schmidt: most surviving sermons address first the brothers or sisters of convent chapels where Tauler preached, with lay people also present in great numbers.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7055,
+     "words": "speak so much Latin in his sermons. The greater part"
+    },
+    {
+     "line": 7058,
+     "words": "reference to the laity, who usually assembled"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "Winkworth quotes Schmidt's argument that Tauler preached these sermons in German. Her English follows a Frankfurt edition of 1826, corrected for some sermons from a copy of the oldest Strasbourg manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7048,
+     "words": "I transcribe Professor Schmidt"
+    },
+    {
+     "line": 812,
+     "words": "used for my Translation is that published at"
+    },
+    {
+     "line": 945,
+     "words": "has placed at my disposal a transcript made"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "The translator says the Frankfurt edition holds 153 sermons, but only eighty-four are in surviving manuscripts, and later printed additions include some by Eckart, Suso and Ruysbroek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 820,
+     "words": "and contains one hundred and fifty-three sermons"
+    },
+    {
+     "line": 858,
+     "words": "There can be no doubt that several of these are"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Winkworth says she first meant to compile sermons for Sundays and holy days that a head of household could read aloud, or a district visitor among the poor.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 673,
+     "words": "The present work was undertaken, in the first"
+    },
+    {
+     "line": 682,
+     "words": "for the Sundays and Holydays of the year, such as"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "genre",
+   "statement": "The volume joins the old History of Tauler's conversion, Winkworth's notice of his life and times, and sermons for Sundays and feasts. Its title says twenty-five; the numbering reaches XXVII.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 356,
+     "words": "The History and Life of the Reverend Doctor"
+    },
+    {
+     "line": 68,
+     "words": "TWENTY-FIVE OF HIS SERMONS"
+    },
+    {
+     "line": 630,
+     "words": "XXVII. Sermon on a Martyr"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Winkworth writes as a Protestant. She left out sermons on the Mass and the Virgin Mary and a few others for Catholic doctrine, but kept each chosen sermon whole.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 756,
+     "words": "So, too, the sermons on the Mass and on the Virgin"
+    },
+    {
+     "line": 709,
+     "words": "tion, but giving all the sermons included in it in"
+    },
+    {
+     "line": 801,
+     "words": "portion have been omitted on account of their"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is the 1907 New York and Cincinnati reprint of Winkworth's book, with Charles Kingsley's preface, which reads Tauler for English churchmen of his day.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "EATON & MAINS: New York"
+    },
+    {
+     "line": 1025,
+     "words": "I T is with great diffidence that I have"
+    },
+    {
+     "line": 1061,
+     "words": "and uninteresting. The English churchman of"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Winkworth says Tauler bears traces of Master Eckart's influence but was more practical and never held identical views.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4578,
+     "words": "cast of thought and language, Tauler bears traces"
+    },
+    {
+     "line": 4579,
+     "words": "influence, his views do not appear at any"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "Winkworth reports that Tauler sided with the Emperor against the Pope and kept ministering at Strasbourg under the interdict, when his Dominican brethren left the city.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5125,
+     "words": "Order, sided with the Emperor in his whole contest"
+    },
+    {
+     "line": 5130,
+     "words": "quitted the town, and left their convent deserted"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The History is an edifying narrative: it ends with Tauler's voice speaking from beyond death. Read its scenes as the tract's own telling, not as checked biography.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 3909,
+     "words": "appeared to his dear friend the layman, and showed"
+    },
+    {
+     "line": 4034,
+     "words": "voice said, “ Fear not, dear son, it is I, the Master."
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "This scan is uncorrected. Footnotes and running heads break into the text, and some words are misread, so check quotations against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 16295,
+     "words": "The letter ldlleth 9 but the spirit giveth life."
+    },
+    {
+     "line": 8965,
+     "words": "Tbit Sermon is bettered to be by Master Eckart"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A layman tells a learned preacher he is in darkness",
+   "ref": "History, ch. 3",
+   "lines": [
+    2109,
+    2319
+   ],
+   "anchor": {
+    "line": 2201,
+    "words": "Quoth the Master: “Dear son, what dost thou"
+   },
+   "speaker": "The narrator, reporting the layman and the Master",
+   "questions": [
+    "C14.S5"
+   ],
+   "establishes": "In this story a layman tells a famous preacher that learning and self-seeking are killing him, and the preacher accepts the rebuke and asks to be guided.",
+   "limit": "An edifying tract's account. These lines call him the Master; Winkworth's book presents him as Tauler."
+  },
+  {
+   "id": "p2",
+   "label": "The Master's death and his return",
+   "ref": "History, ch. 14",
+   "lines": [
+    3905,
+    4099
+   ],
+   "anchor": {
+    "line": 4043,
+    "words": "that will I tell thee. Thou must know that our"
+   },
+   "speaker": "The narrator, reporting the Master and the layman",
+   "questions": [
+    "C3.S5",
+    "C13.S7"
+   ],
+   "establishes": "The tract says the Master's hard death served as his purgatory, and that his voice then told his friend he would wait five days before joy.",
+   "limit": "A story told to edify, from the tract, not a sermon of Tauler's or a church definition."
+  },
+  {
+   "id": "p3",
+   "label": "Every trade is a gift of the Spirit",
+   "ref": "Sermon XXI",
+   "lines": [
+    15972,
+    16276
+   ],
+   "anchor": {
+    "line": 16055,
+    "words": "Spirit of God. If I were not a priest, but were living"
+   },
+   "speaker": "Tauler's sermon, as taken down and translated",
+   "questions": [
+    "C12.S3",
+    "C10.S7"
+   ],
+   "establishes": "Spinning, shoemaking and farming are gifts of God's Spirit; unrest comes from wrong aim, not work. Each should also keep a time for devotion.",
+   "limit": "One preacher's counsel to a mixed hearing; the priest's office of teaching is kept distinct from common Christians."
+  },
+  {
+   "id": "p4",
+   "label": "Sorrows as God's appointed gift",
+   "ref": "Sermon V, on Epiphany",
+   "lines": [
+    9988,
+    10245
+   ],
+   "anchor": {
+    "line": 10076,
+    "words": "His unspeakable love ; and such great love were"
+   },
+   "speaker": "Tauler's sermon, as taken down and translated",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Every pain, small or great, is foreseen and appointed by God to prepare a person; one should accept it, and not invent hardships of one's own.",
+   "limit": "A strong teaching of one preacher about accepting suffering. It does not address whether to seek help or remedy."
+  },
+  {
+   "id": "p5",
+   "label": "Waiting when no help or sacrament comforts",
+   "ref": "Sermon XXII",
+   "lines": [
+    16286,
+    16520
+   ],
+   "anchor": {
+    "line": 16471,
+    "words": "and do not take upon thyself to adopt any singular"
+   },
+   "speaker": "Tauler's sermon, as taken down and translated",
+   "questions": [
+    "C14.S2",
+    "C7.S5"
+   ],
+   "establishes": "Learn to do without sacraments, felt presence and outside help; confess inwardly, keep the commandments and creed, and wait for God, who comes in his time.",
+   "limit": "Counsel to those seeking a deeper life; it still calls for confessing mortal sin and making satisfaction."
+  },
+  {
+   "id": "p6",
+   "label": "Anxiety, covetousness and why good people go poor",
+   "ref": "Sermon XXIV",
+   "lines": [
+    16776,
+    17070
+   ],
+   "anchor": {
+    "line": 17050,
+    "words": "Now some may ask, how we can say that God"
+   },
+   "speaker": "Tauler's sermon, as taken down and translated",
+   "questions": [
+    "C10.S1",
+    "C14.S1"
+   ],
+   "establishes": "Anxious care hides covetousness, though prudence over needs is a duty. God lets good people go poor to try them, shorten later purification, or judge those who could help and do not.",
+   "limit": "One sermon on Matthew 6, citing Bishop Albert for the three causes; not a general rule on wealth."
+  },
+  {
+   "id": "p7",
+   "label": "How those in authority should rebuke",
+   "ref": "Sermon XXVI",
+   "lines": [
+    17827,
+    18075
+   ],
+   "anchor": {
+    "line": 17971,
+    "words": "But I beseech you examine yourselves, whethe"
+   },
+   "speaker": "Tauler's sermon, as taken down and translated",
+   "questions": [
+    "C14.S5",
+    "C6.S8"
+   ],
+   "establishes": "Private persons should judge themselves, not others. Office-holders must rebuke gently; many of them now act from arrogance and self-interest and only breed anger.",
+   "limit": "One preacher's judgment of rulers and pastors of his time, not a record of particular cases."
+  },
+  {
+   "id": "p8",
+   "label": "The Black Death and Tauler's ministry under interdict",
+   "ref": "Life and times",
+   "lines": [
+    6327,
+    6470
+   ],
+   "anchor": {
+    "line": 6432,
+    "words": "When the Black Death came to Strasburg, he devoted"
+   },
+   "speaker": "Susanna Winkworth, narrating",
+   "questions": [
+    "C12.S4",
+    "C11.S1"
+   ],
+   "establishes": "Winkworth reports plague in 1348, flagellants, the burning of thousands of Jews blamed for it, and Tauler giving sacraments to the dying despite the interdict.",
+   "limit": "A nineteenth-century biographer's account, not a document of the time; check its figures and claims elsewhere."
+  }
+ ]
+}

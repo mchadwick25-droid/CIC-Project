@@ -1,0 +1,385 @@
+{
+ "schema_version": 1,
+ "work_key": "syropoulos-vera-historia-unionis-non-verae-grc-lat/sylvester-syropoulos-vera-historia-unionis-non-verae-memoir",
+ "file": "syropoulos_vera-historia-unionis-non-verae-grc-lat_creyghton1660.txt",
+ "title": "Sylvester Syropoulos, memoir of the Council of Ferrara-Florence (Creyghton's Greek and Latin, 1660)",
+ "row_ids": [
+  "syropoulos_vera-historia-unionis-non-verae-grc-lat_creyghton1660--sylvester-syropoulos-vera-historia-unionis-non-verae-memoir"
+ ],
+ "work_lines": [
+  3380,
+  55875
+ ],
+ "in_brief": "A Greek church officer's account of the Council of Ferrara-Florence, printed in 1660 with a Latin translation. He signed the union and later rejected it, so he writes as a participant with a case to make. The first section is lost. Creyghton's Latin and notes carry the editor's own anti-papal outlook.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Creyghton says his manuscript had no name at start or end. He takes the author to be the Great Ecclesiarch Sylvester, who signs the union definition as Syropoulos.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1001,
+     "words": "cum Manufcripti Codicis principio"
+    },
+    {
+     "line": 1016,
+     "words": "Magnum Ecclefiarcham profiteatur"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "perspective",
+   "statement": "The author says he will set out in order what was done with himself and his colleagues, adding and removing nothing and putting nothing before bare truth.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 46780,
+     "words": "deme vero, meifque collegisquid"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "perspective",
+   "statement": "He is an insider who signed and regrets it: \"we\" subscribed with tears, and he later reports saying they had been forced by a powerful command.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47646,
+     "words": "quos infrà nos miferi,qua volentes,qua nolentes"
+    },
+    {
+     "line": 54165,
+     "words": "imperio coactos fubícripfille"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "He argues that those who did not confirm the union cannot be blamed for overturning an ecumenical council, so the book seems meant partly to defend them.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 50237,
+     "words": "Ob ea igitur fingula que enarravi"
+    },
+    {
+     "line": 50240,
+     "words": "fubvertiffent quando in totá Synodo"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The book records a patriarch's death on 1 August in the year 6951 from creation, so it was finished no earlier than that, 1443 by our reckoning.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 55718,
+     "words": "Reformationem antevertens"
+    },
+    {
+     "line": 55724,
+     "words": "expiravit; cum Patriarchatum"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A participant's narrative of the Council of Florence and what surrounded it, told largely in the first person plural. The 1660 title page calls it a most exact account.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 104,
+     "words": "EXACTISSIMA SARRATIO"
+    },
+    {
+     "line": 116,
+     "words": "Qui Concilio interfuit"
+    },
+    {
+     "line": 46780,
+     "words": "deme vero, meifque collegisquid"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "Written in Greek; this edition prints the Greek with a Latin translation by Robert Creyghton.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 105,
+     "words": "Grace fcripta per"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Creyghton, a chaplain of Charles II, published it at The Hague with Adriaan Vlacq in 1660, saying it now saw light for the first time from a manuscript.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 132,
+     "words": "nunc primum in lucem prodiens"
+    },
+    {
+     "line": 127,
+     "words": "Sacellanus domcefticus feu ordinarius"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Creyghton says Claude Sarrau copied the text in August 1643 from a manuscript in the French king's library and gave it to Isaac Vossius, who let it be published.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3310,
+     "words": "Nobiliffimus atque Eruditiflimus Claudius Serra"
+    },
+    {
+     "line": 3348,
+     "words": "Defcribebam menfe JAuguflo , 1643"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The first section is entirely lost, and Creyghton's note says at least five or six leaves are missing at the start, with many gaps in the next chapters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3301,
+     "words": "quz tota nunc deeft"
+    },
+    {
+     "line": 55919,
+     "words": "defui in principio, quinque vel fex folia"
+    },
+    {
+     "line": 55922,
+     "words": "duo Cápita plurimis fcatent lacunis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The editor writes as a Reformed churchman and his preface and notes turn the book against papal claims; keep his comments apart from the author's account.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 55975,
+     "words": "Quod nos Reformati fenfimus"
+    },
+    {
+     "line": 3185,
+     "words": "univerfale dominidm in ovile"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan's Greek is badly garbled and the Latin has OCR errors. Quotations need checking against page images, and the Latin is Creyghton's translation, not the author's words.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 46780,
+     "words": "deme vero, meifque collegisquid"
+    },
+    {
+     "line": 105,
+     "words": "Grace fcripta per"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "Creyghton's preface and the openings and closings of the sections sampled, lines 850-3400, 46760-46800 and 55840-55875"
+  },
+  {
+   "field": "place",
+   "looked_in": "Creyghton's preface and the end of the narrative, lines 850-3400 and 55700-55875"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The patriarch refuses to kiss the pope's foot",
+   "ref": "Section IV, arrival at Ferrara",
+   "lines": [
+    17556,
+    18028
+   ],
+   "anchor": {
+    "line": 17623,
+    "words": "in T'erram provolutos veftigiis"
+   },
+   "speaker": "Syropoulos narrating; the Patriarch, bishops and papal envoys speak",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Papal envoys ask the patriarch to kiss the pope's foot. He refuses, wanting a brotherly embrace; the pope gives way and offers a smaller private reception.",
+   "limit": "A participant's account of one ceremonial quarrel, shaped by hindsight. It does not settle what either church taught about the papacy."
+  },
+  {
+   "id": "p2",
+   "label": "Greeks and Latins open the question of purgatory",
+   "ref": "Section V",
+   "lines": [
+    23023,
+    23340
+   ],
+   "anchor": {
+    "line": 23059,
+    "words": "nobis cepit Julianus opinionern de Purgatoro"
+   },
+   "speaker": "Syropoulos; speeches of the emperor, Julian, Mark of Ephesus and others",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "Julian presents Rome's purgatory as apostolic. Mark of Ephesus first says the gap may be small, later answers from scripture and teachers, and written statements are demanded.",
+   "limit": "A summary by one Greek participant; he sends readers to separate writings for the full arguments."
+  },
+  {
+   "id": "p3",
+   "label": "Starving guards turned against Mark of Ephesus",
+   "ref": "Section VIII, Florence",
+   "lines": [
+    37453,
+    37665
+   ],
+   "anchor": {
+    "line": 37600,
+    "words": "Quibusauditis, Janizarij ad Ephefij"
+   },
+   "speaker": "Syropoulos; speeches of the men, the Primicerius and others",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "Unpaid for months, the emperor's Janizaries sell their clothes. The Primicerius blames their hardship on opponents of union, and they go after Mark of Ephesus and the Great Sacellarius.",
+   "limit": "The author's charge against a pro-union official. It shows the pressure he remembered, not proof of who planned it."
+  },
+  {
+   "id": "p4",
+   "label": "Signing the definition of union",
+   "ref": "Section X",
+   "lines": [
+    47625,
+    47682
+   ],
+   "anchor": {
+    "line": 47646,
+    "words": "quos infrà nos miferi,qua volentes"
+   },
+   "speaker": "Syropoulos, speaking as \"we\"",
+   "questions": [
+    "C6.S3",
+    "C6.S7"
+   ],
+   "establishes": "The Greeks gather and sign in order, Latin bishops watching closely. The author says many, himself included, signed with groans and tears, though pay was still owed and no money was mentioned.",
+   "limit": "His own memory of his signing, written after he turned against it. Others' reasons for signing may have differed."
+  },
+  {
+   "id": "p5",
+   "label": "Bessarion on what consecrates the bread and wine",
+   "ref": "Section X",
+   "lines": [
+    47771,
+    47880
+   ],
+   "anchor": {
+    "line": 47794,
+    "words": "Romana Ecclefia in arti coníecrandi"
+   },
+   "speaker": "Syropoulos, reporting the Metropolitan of Nicaea",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Nicaea tells the pope that the Greeks agree Christ's words consecrate the elements. The author says this was not agreed by the Greeks, and the emperor kept it out of the definition.",
+   "limit": "A hostile witness to the speaker. It reports what was said and how he judged it, not Greek eucharistic teaching as a whole."
+  },
+  {
+   "id": "p6",
+   "label": "A definition drawn up by a few in private",
+   "ref": "Section X, end",
+   "lines": [
+    50100,
+    50265
+   ],
+   "anchor": {
+    "line": 50163,
+    "words": "quemadmodum in antris"
+   },
+   "speaker": "Syropoulos in his own voice",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "He says the text was put together by a few in private meetings, unlike an ecumenical council, and many signed without knowing what it contained.",
+   "limit": "His argument against the council's authority. It is polemic as well as report."
+  },
+  {
+   "id": "p7",
+   "label": "A priest's flock stays away after he watches the patriarch installed",
+   "ref": "Section XII, after the return",
+   "lines": [
+    53855,
+    53935
+   ],
+   "anchor": {
+    "line": 53875,
+    "words": "Quidam facerdos, nomine"
+   },
+   "speaker": "Syropoulos; the priest and parishioners speak",
+   "questions": [
+    "C6.S3"
+   ],
+   "establishes": "People turn their faces from the new patriarch as tainted by Latinism. A priest who merely watched the installation finds no one bringing offerings, and swears never to approach the patriarch again.",
+   "limit": "An anecdote chosen to show popular feeling. It comes from an opponent of the union and concerns one congregation."
+  },
+  {
+   "id": "p8",
+   "label": "The author gives up his office over the union",
+   "ref": "Section XII",
+   "lines": [
+    54096,
+    54225
+   ],
+   "anchor": {
+    "line": 54174,
+    "words": "abrenuniavimus Magis"
+   },
+   "speaker": "Syropoulos, speaking as \"we\", to the emperor's envoy",
+   "questions": [
+    "C6.S7"
+   ],
+   "establishes": "He recounts that they signed under the emperor's command, felt their consciences wounded, and give up office, honour and income, ready to bear punishment.",
+   "limit": "His own justification, reported by himself. The emperor's envoy argues against it, and no independent witness is given here."
+  }
+ ]
+}

@@ -175,7 +175,7 @@
   {
    "id": "c9",
    "field": "relationship",
-   "statement": "Thomas's community chronicle says he wrote little books to build up the young, plain in style and strong in effect. The passage does not name them.",
+   "statement": "Thomas's community chronicle says he composed little books to build up the young, plain in style and strong in effect.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -308,6 +308,25 @@
      "words": "D. Martini Louanij perlustro"
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "Benham's 1886 English of the four books of the Imitation is also held, as is an early English version of the first three, edited in 1893.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_imitation-of-christ_benham1886.txt",
+     "line": 1,
+     "words": "The Imitation of Christ: Four Books"
+    },
+    {
+     "file": "kempis_earliest-english-translation-de-imitatione-christi-enm_ingram1893.txt",
+     "line": 1,
+     "words": "The Earliest English Translation of the First Three Books"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -361,7 +380,7 @@
    "label": "Faith, not probing, at the sacrament",
    "ref": "Imitation, Book IV, ch. 18 (Pohl's third tract)",
    "lines": [
-    5901,
+    5904,
     5983
    ],
    "anchor": {
@@ -391,7 +410,7 @@
    "questions": [
     "C4.S3"
    ],
-   "establishes": "Do not dispute why one is left and another given great grace. Christ says he chose and called the saints beforehand, without prior merits of their own.",
+   "establishes": "Do not dispute why one is left and another given great grace. Christ says he foreknew and chose the saints before they chose him, and predestined them without prior merits of their own.",
    "limit": "A devotional dialogue that forbids prying rather than working out a doctrine of predestination. The same passage ties entry to the kingdom to humility."
   },
   {

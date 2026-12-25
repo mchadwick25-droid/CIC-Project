@@ -1,0 +1,417 @@
+{
+ "schema_version": 1,
+ "work_key": "somerset-parishes-churchwardens-accounts-1349-1560/church-wardens-accounts-of-croscombe-pilton-patton-tintinhul",
+ "file": "somerset-parishes_churchwardens-accounts-1349-1560-enm_hobhouse1890.txt",
+ "title": "Churchwardens' accounts of Croscombe, Pilton, Yatton, Tintinhull, Morebath and St Michael's, Bath, 1349-1560",
+ "row_ids": [
+  "somerset-parishes_churchwardens-accounts-1349-1560-enm_hobhouse1890--church-wardens-accounts-of-croscombe-pilton-patton-tintinhull-morebath-and-st-michael-s-bath-1349-1560-ed-bish"
+ ],
+ "work_lines": [
+  25,
+  29021
+ ],
+ "in_brief": "Selections from six parishes' yearly accounts, edited in 1890 by Bishop Hobhouse with a long preface. The accounts record receipts, outlay and church goods. Only the short Bath sample reaches back to 1349. The preface is the editor's own reading. Check early English wording against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The accounts are parish records; Bishop Hobhouse edited them with a preface dated at Wells in June 1890, with help from others in transcribing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1792,
+     "words": "Wells ^ June ^ 1890"
+    },
+    {
+     "line": 842,
+     "words": "extracts from the Yatton, Croscombe, Tintinhull, and Morebath"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "These are selections, not complete books: fuller extracts with the rest summarized, because space did not allow the whole. For Bath only a sample of the oldest roll is printed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 854,
+     "words": "he judged to be the normal or more instructive portions"
+    },
+    {
+     "line": 857,
+     "words": "I have to regret that our space"
+    },
+    {
+     "line": 22573,
+     "words": "not  here  reprinted  beyond  a  sample  of  the  oldest  Roll"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "Hobhouse had not seen the manuscripts for St Michael's, Bath, or for Morebath, and says he cannot answer for those transcriptions.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 836,
+     "words": "I have not seen these two MSS."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The date range misleads if read of every parish. Only Bath reaches 1349; the extracts from Tintinhull begin in 1433-4 and Croscombe's regular audits in 1475, while Morebath's vicar came in 1520.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 18621,
+     "words": "A.D.  1433-4"
+    },
+    {
+     "line": 1890,
+     "words": "The  audits  run  on  from  1475"
+    },
+    {
+     "line": 22579,
+     "words": "being  the  earliest  Warden's  Account  known"
+    },
+    {
+     "line": 21296,
+     "words": "compiled as they were, by one person"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The title gives 1349 to 1560. Hobhouse calls the Bath account of 1349 the earliest churchwardens' account known to him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22579,
+     "words": "being the earliest Warden's Account known"
+    },
+    {
+     "line": 1,
+     "words": "ranging from A.D. 1349 to 1560"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Croscombe's two wardens were chosen yearly and held an audit, where bills and gifts were set out and church goods passed to the new wardens.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1805,
+     "words": "The two wardens were chosen yearly"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "Audit sheets were passed before the parishioners, though Hobhouse says the average warden could not read them and relied on a hired writer.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1615,
+     "words": "The Wardens regularly charge for the writing"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "genre",
+   "statement": "These are wardens' accounts of receipts and outlay. At Croscombe each contributor is written as coming into the church to present an offering, so the account follows the audit itself.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 819,
+     "words": "entries  of  Wardens'  receipts  and  outlay"
+    },
+    {
+     "line": 1848,
+     "words": "The form of the wardens' account is descriptive"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "The accounts mix English and Latin. Yatton kept a Latin heading until 1481-2; Morebath's are English with Latin notes; at Bath 67 of 77 rolls are in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9653,
+     "words": "it is a medley of English and Latin"
+    },
+    {
+     "line": 21378,
+     "words": "throughout is English with Latin sentences"
+    },
+    {
+     "line": 22583,
+     "words": "67  in  Latin"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "Hobhouse says he writes history, not theology: his silence on practices later forbidden in the reformed Church of England is not approval.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1780,
+     "words": "I am set to find out and put forth"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "His picture of a united parish, where church fellowship softened the lines between servile and free, is his own reading of the church accounts set beside manor court rolls.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1453,
+     "words": "The religious conditions of the community stood in strong contrast"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The records say nothing Hobhouse could find about confirmation, preaching or confession. He warns against concluding from this that preaching never happened.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1727,
+     "words": "absence of which I cannot account for"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "Morebath's entries were compiled by one person, its vicar Sir Christopher Trychay, who Hobhouse says was instituted in 1520 and lived until 1574.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21296,
+     "words": "compiled as they were, by one person"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Hobhouse prints only extracts from Morebath, because its vicar, Mr Binney, was transcribing the whole. Binney's edition of 1904 is also held.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21303,
+     "words": "is now engaged in transcribing the whole document"
+    },
+    {
+     "file": "morebath-parish_churchwardens-accounts-1520-1573_binney1904.txt",
+     "line": 2,
+     "words": "J. Erskine Binney, Transcriber"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "The preface reads well, but the accounts carry misread letters in the early English, and the file's title line has Patton for Yatton. Check any quotation against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "the accounts themselves, in early English with abbreviations"
+    },
+    {
+     "line": 1,
+     "words": "Croscombe, Pilton, Patton, Tintinhull"
+    },
+    {
+     "line": 842,
+     "words": "extracts from the Yatton, Croscombe"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The parishes are in Somerset except upland Morebath, which lies within Devon; St Michael's was a city parish in Bath with a trading population.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 21285,
+     "words": "lying within the borders of"
+    },
+    {
+     "line": 22589,
+     "words": "in a city parish with a trading"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The parish as a self-governing church community",
+   "ref": "Editor's Preface, The Parish",
+   "lines": [
+    909,
+    1000
+   ],
+   "anchor": {
+    "line": 936,
+    "words": "The whole adult population were accounted"
+   },
+   "speaker": "Bishop Hobhouse",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "He describes the parish as a church-defined community with elected wardens, an equal voice for adults, a meeting that audited accounts, and a shared duty to maintain the church, under inspection by church authorities.",
+   "limit": "An 1890 editor's synthesis from these and other documents, not a parishioner's account."
+  },
+  {
+   "id": "p2",
+   "label": "How parishes raised money",
+   "ref": "Editor's Preface, Ways and Means",
+   "lines": [
+    996,
+    1135
+   ],
+   "anchor": {
+    "line": 1042,
+    "words": "The Church Ale was, by the end of the"
+   },
+   "speaker": "Bishop Hobhouse",
+   "questions": [
+    "C10.S6",
+    "C10.S2"
+   ],
+   "establishes": "Voluntary gifts, church ales, guilds, a bede-roll of benefactors to be prayed for, live stock, plays and the church-house filled the wardens' coffer; compulsory rates were rare.",
+   "limit": "The editor's summary; he reports one clear case of a forced rate, at Bridgwater."
+  },
+  {
+   "id": "p3",
+   "label": "What these accounts show about the poor",
+   "ref": "Editor's Preface, What it lacked",
+   "lines": [
+    1636,
+    1722
+   ],
+   "anchor": {
+    "line": 1662,
+    "words": "The audit sheet does not show a single"
+   },
+   "speaker": "Bishop Hobhouse",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "No alms item appears in the audits; poor relief enters late, under orders from outside. He supposes neighbours and guild members helped the needy, and argues that monastery doles reached too few places.",
+   "limit": "His explanation is a supposition from silence; he admits the records, parish and manor alike, do not show it."
+  },
+  {
+   "id": "p4",
+   "label": "A Croscombe audit of January 1476-7",
+   "ref": "Croscombe accounts, 1476-7 for 1475-6",
+   "lines": [
+    1986,
+    2078
+   ],
+   "anchor": {
+    "line": 1994,
+    "words": "Comes Thomas Blower and John Hille and presents"
+   },
+   "speaker": "The wardens' written account",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Robin Hood's reckonings, the font taper, weavers, hogglers, young men, maidens and others bring in money and gifts; the wardens' costs are paid and wardens chosen by the parish.",
+   "limit": "Money entries in abbreviated early English; they record receipts and payments, not what people felt or believed."
+  },
+  {
+   "id": "p5",
+   "label": "Morebath's gifts to be prayed for",
+   "ref": "Morebath, The Bede-roll",
+   "lines": [
+    21419,
+    21541
+   ],
+   "anchor": {
+    "line": 21424,
+    "words": "how this churche was prevaylyd by the dethe"
+   },
+   "speaker": "The Morebath vicar's record",
+   "questions": [
+    "C3.S5",
+    "C10.S6"
+   ],
+   "establishes": "From 1520 the roll names givers, chiefly the dead, and what they gave: coins, sheep, altar cloths, fees for knells, and some gifts made in order to be prayed for.",
+   "limit": "One parish's list of benefactors; the heading asks prayer for them, but it shows little of individual belief."
+  },
+  {
+   "id": "p6",
+   "label": "A Morebath quarrel over paying the clerk",
+   "ref": "Morebath, The Clerkship, 1536",
+   "lines": [
+    22413,
+    22522
+   ],
+   "anchor": {
+    "line": 22441,
+    "words": "there was no clerk at evensong"
+   },
+   "speaker": "The Morebath account, narrating in the first person plural",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "A few parishioners refused the clerk's customary pay; there was no clerk at evensong, a child's Mass needed improvised help, and after meetings an award fixed what each household owes.",
+   "limit": "A participant's narration, printed here largely in modern spelling; the editor says the vicar compiled Morebath's entries. One parish, one dispute."
+  },
+  {
+   "id": "p7",
+   "label": "Morebath's vestments dispersed and handed over",
+   "ref": "Morebath, Vestments and copes, 1549 and 1552",
+   "lines": [
+    22525,
+    22562
+   ],
+   "anchor": {
+    "line": 22546,
+    "words": "That, in anno predicto, John at Court"
+   },
+   "speaker": "The wardens' memoranda",
+   "questions": [],
+   "establishes": "In 1549 named parishioners held vestments and banners; in 1552 four men delivered copes, tunicles and silver to Mr. Gawyn Carew and others at Exeter.",
+   "limit": "A bare list; an editor's note points to a royal commission, and the entry itself gives no reason."
+  }
+ ]
+}

@@ -1,0 +1,440 @@
+{
+ "schema_version": 1,
+ "work_key": "hus-tractatus-responsivus-lat-eng-thomson1927/tractatus-responsivus-latin-first-edition-by-s-h-thomson",
+ "file": "hus_tractatus-responsivus-lat-eng_thomson1927.txt",
+ "title": "Tractatus responsivus, a reply to condemned articles, attributed to Jan Hus (Thomson, 1927)",
+ "row_ids": [
+  "hus_tractatus-responsivus-lat-eng_thomson1927--tractatus-responsivus-latin-first-edition-by-s-h-thomson"
+ ],
+ "work_lines": [
+  241,
+  12282
+ ],
+ "in_brief": "A Latin reply to condemned articles sent to parishes to be read out, first edited by Thomson in 1927 from one manuscript. No manuscript directly names Hus as author; the editor argues he wrote it around autumn 1412. Much of it reuses other reformers' texts, and it is unfinished.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Thomson says there is no direct manuscript evidence for assigning the tract to Hus; the title naming him is in a later hand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 591,
+     "words": "tatus Responsivus is in a later hand. Thus we have no"
+    },
+    {
+     "line": 592,
+     "words": "direct Ms. evidence for assigning the tract to Hus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Thomson, in 1927, argues Hus wrote it, from its tone, its use of Wyclif, parallels with other works and a reference in Hus's De Ecclesia; he credits Flajshans with first attributing it.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 356,
+     "words": "who was the first to attribute this tractate to Hus"
+    },
+    {
+     "line": 746,
+     "words": "sum up our reasons for regarding Hus"
+    },
+    {
+     "line": 757,
+     "words": "The phrase in the latter work"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Thomson places it between early September and early October 1412; he reports that Flajshans dated it early 1413 and Sedlak late 1412.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 796,
+     "words": "restricted to the months of September and"
+    },
+    {
+     "line": 946,
+     "words": "from the first week in September"
+    },
+    {
+     "line": 1610,
+     "words": "the time that it should be dated early in 1413"
+    },
+    {
+     "line": 1617,
+     "words": "should be dated late in 1412"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The tract says condemned articles went to parish priests, from doctors it is thought, to be read out; sixteen reached the writer from Rokycany monastery.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1762,
+     "words": "ad parrochiarum rectores"
+    },
+    {
+     "line": 1766,
+     "words": "Sedecim autem articuli sunt mihi oblati"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It answers condemned articles one by one. Thomson calls it unfinished: seven of the sixteen are discussed.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1599,
+     "words": "The first notice of this unfinished tractate"
+    },
+    {
+     "line": 781,
+     "words": "Beyond the seven articles discussed here"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "The writer says he adds Epinge's treatment of excommunication especially for readers who cannot get many books to gather such judgements.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 8555,
+     "words": "specialiter illis, qui copiam librorum multorum"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "It is a partisan defence: the writer speaks of adversaries who spread the articles and accuse him and his side from pulpits of teaching them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3073,
+     "words": "adversarii nostri, dirigentes"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The tract is in Latin; the editor's introduction and notes are in English.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1762,
+     "words": "liter temerarie condempnati, ad parrochiarum"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "This 1927 Princeton volume is the first edition, from a single manuscript in the Prague Metropolitan Chapter Library; Thomson keeps its spellings and errors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 351,
+     "words": "The tractate exists, so far as we know, in a unique manu"
+    },
+    {
+     "line": 1653,
+     "words": "Editing a unique manuscript of any work"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "Thomson is unsure whether the manuscript is the original, taken down from dictation, or a copy of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 481,
+     "words": "this is the original, taken from dict"
+    },
+    {
+     "line": 496,
+     "words": "that this is a copy of the original"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "Thomson says it takes in Jakoubek of Stribro's and Frederick Epinge's defences of Wyclif articles, and draws heavily on Wyclif and Matthew of Janov.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 552,
+     "words": "The author has incorporated into his tractate"
+    },
+    {
+     "line": 560,
+     "words": "differences have been noted. The entire"
+    },
+    {
+     "line": 605,
+     "words": "several very considerable sections taken from Wyclif"
+    },
+    {
+     "line": 1537,
+     "words": "treatment of excommunication"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "Thomson and Sedlak suggest Hus worked with Jakoubek on the adapted text; Epinge is introduced in the tract by name as a humble man, now dead.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 636,
+     "words": "joint authorship"
+    },
+    {
+     "line": 8558,
+     "words": "Baccalaurii iuris canonici, iam defuncti"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Quote it as the tract Thomson attributes to Hus, not as certainly Hus's words; large stretches are other writers' text.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 592,
+     "words": "direct Ms. evidence for assigning the tract to Hus"
+    },
+    {
+     "line": 581,
+     "words": "is really three separate tractates"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan is OCR with footnotes and page heads mixed into the Latin; check the page image before quoting.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1757,
+     "words": "JOHANNIS HUSSII TRACTATUS"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Thomson's reconstruction: after the 1412 debates on Wyclif's condemned articles, Hus's enemies ascribed these sixteen further statements to him. Only the seven answered here were known to Thomson.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 805,
+     "words": "My reconstruction of the"
+    },
+    {
+     "line": 811,
+     "words": "which they ascribed to Hus"
+    },
+    {
+     "line": 781,
+     "words": "we do not know as yet what these 16"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "editor's introduction on date and circumstances, lines 776-960, and the tract's opening, lines 1757-1780"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Christ as the true supreme pontiff",
+   "ref": "Article 1, on the pope's fullness of power",
+   "lines": [
+    1757,
+    1969
+   ],
+   "anchor": {
+    "line": 1775,
+    "words": "quod est unus summus pontifex"
+   },
+   "speaker": "The tract's writer, taken by the editor to be Hus",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "Christ is supreme pontiff over the whole church, Rome included; Peter had power to build up by preaching and holy life, as had Paul and all apostles.",
+   "limit": "One side of a controversy over condemned articles; it reinterprets the title rather than describing what popes claimed."
+  },
+  {
+   "id": "p2",
+   "label": "Can a priest in mortal sin absolve?",
+   "ref": "Article 2",
+   "lines": [
+    3069,
+    3358
+   ],
+   "anchor": {
+    "line": 3187,
+    "words": "potest absolvere, quia talis potestas"
+   },
+   "speaker": "The tract's writer, taken by the editor to be Hus",
+   "questions": [
+    "C7.S5",
+    "C4.S7"
+   ],
+   "establishes": "A sinful priest cannot absolve meritoriously, though he may be given power to recognise and declare God's pardon; bulls sent without knowing consciences cannot.",
+   "limit": "The writer says he does not remember publicly teaching even the sense he accepts; the argument turns on scholastic distinctions."
+  },
+  {
+   "id": "p3",
+   "label": "A good priest without the local priest's leave",
+   "ref": "Article 3",
+   "lines": [
+    3359,
+    3609
+   ],
+   "anchor": {
+    "line": 3395,
+    "words": "licencia absolvendi solum divina"
+   },
+   "speaker": "The tract's writer, taken by the editor to be Hus",
+   "questions": [
+    "C7.S5",
+    "C6.S8"
+   ],
+   "establishes": "Permission to absolve may be human only, human and divine, or divine only; priests forbidden by simoniac prelates should still preach, obeying God rather than men.",
+   "limit": "Argued for the reform party's preachers; accused prelates are not heard."
+  },
+  {
+   "id": "p4",
+   "label": "Four states of the clergy and their property",
+   "ref": "End of article 4",
+   "lines": [
+    5263,
+    5348
+   ],
+   "anchor": {
+    "line": 5268,
+    "words": "status est, quem Christus instituit"
+   },
+   "speaker": "The tract's writer, taken by the editor to be Hus",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Christ's clergy lived on alms for spiritual service; tithes and gifts followed, then lavish wealth; today's claimed lordship over the poor's goods is called the abomination of desolation.",
+   "limit": "A reformer's scheme of church history, not a measured account of clerical wealth."
+  },
+  {
+   "id": "p5",
+   "label": "What an indulgence can and cannot be",
+   "ref": "Article 5",
+   "lines": [
+    5349,
+    5500
+   ],
+   "anchor": {
+    "line": 5354,
+    "words": "indulgencia est actus indulgentis"
+   },
+   "speaker": "The tract's writer, taken by the editor to be Hus",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "Indulgence properly belongs to God; priests share it only as servants by preaching that draws people from sin, which covetous prelates do not do.",
+   "limit": "Only the opening of a longer argument; it answers one condemned article."
+  },
+  {
+   "id": "p6",
+   "label": "Hus's excommunication, and what excommunication is for",
+   "ref": "Article 6, opening",
+   "lines": [
+    6519,
+    6648
+   ],
+   "anchor": {
+    "line": 6524,
+    "words": "illa excommunicacio sit frivola aut subrepticia"
+   },
+   "speaker": "The tract's writer, taken by the editor to be Hus",
+   "questions": [],
+   "establishes": "The writer calls Hus's excommunication for preaching frivolous and surreptitious, and distinguishes private binding from public exclusion after three calls to amend.",
+   "limit": "Speaks of Hus in the third person; the following long treatment largely reproduces other writers."
+  },
+  {
+   "id": "p7",
+   "label": "Who may be called pope, and whether election makes one",
+   "ref": "Article 7, opening",
+   "lines": [
+    10597,
+    10720
+   ],
+   "anchor": {
+    "line": 10620,
+    "words": "Ad quem sensum Ihesus noster est summus papa"
+   },
+   "speaker": "The tract's writer, taken by the editor to be Hus",
+   "questions": [
+    "C6.S2",
+    "C6.S4"
+   ],
+   "establishes": "Holy bishops of old were all called pope; succession by human election does not make a Roman bishop a true vicar of Christ as Peter was.",
+   "limit": "Argued against doctors defending papal power, at a time when several men claimed the office."
+  },
+  {
+   "id": "p8",
+   "label": "Priests judge without force; lords may coerce",
+   "ref": "Close of the tract",
+   "lines": [
+    12155,
+    12282
+   ],
+   "anchor": {
+    "line": 12262,
+    "words": "Seculares vero domini"
+   },
+   "speaker": "The tract's writer, taken by the editor to be Hus",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Clergy judge sins by discernment without coercion; secular lords should then compel the obstinate, remove excess wealth and redirect tithes to faithful preachers.",
+   "limit": "A programme proposed, not a record of anything lords did."
+  }
+ ]
+}

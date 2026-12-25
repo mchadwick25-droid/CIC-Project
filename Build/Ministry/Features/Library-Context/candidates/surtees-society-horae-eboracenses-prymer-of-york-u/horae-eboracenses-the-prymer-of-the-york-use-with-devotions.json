@@ -1,0 +1,392 @@
+{
+ "schema_version": 1,
+ "work_key": "surtees-society-horae-eboracenses-prymer-of-york-u/horae-eboracenses-the-prymer-of-the-york-use-with-devotions",
+ "file": "surtees-society_horae-eboracenses-prymer-of-york-use-lat-enm_wordsworth1920.txt",
+ "title": "Horae Eboracenses: the Prymer of the York Use, with lay devotions",
+ "row_ids": [
+  "surtees-society_horae-eboracenses-prymer-of-york-use-lat-enm_wordsworth1920--horae-eboracenses-the-prymer-of-the-york-use-with-devotions-of-the-lay-folk-ed-canon-wordsworth-surtees-societ"
+ ],
+ "work_lines": [
+  1,
+  22698
+ ],
+ "in_brief": "A lay prayer book of the northern English church, mainly in Latin with some English, printed from the York Hours of 1536 with other devotions. Canon Wordsworth edited it in 1920. It shows the set prayers, litany, confession guidance and prayers for the dead offered to literate lay people. The scan is noisy.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A Book of Hours or prymer: the Hours of the Virgin Mary with other devotions used by lay people, such as the litany, psalms and prayers for the dead.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 429,
+     "words": "concerned the devotions"
+    },
+    {
+     "line": 67,
+     "words": "WITH OTHER DEVOTIONS"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "No single author: the editor describes a daily course of devotions to which devout people, as time went on, attached further offices and prayers.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 506,
+     "words": "time went on attached as a sort of pendant"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "The editor says books like this were used by lay people who were not entirely illiterate, where the York rite prevailed, under Henry VIII.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 512,
+     "words": "such as was used by not entirely illiterate"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The editor says the prymer served the devotions of lay men and women even more than it helped clergy with part of their religious duties.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 429,
+     "words": "a book which concerned the devotions"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "edition",
+   "statement": "The volume prints the York Hours of 1536, inserting surviving fragments of editions of about 1510 and 1516. Canon Wordsworth edited it for the Surtees Society, 1920.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 232,
+     "words": "The book contains the text of the York Horae of 1536"
+    },
+    {
+     "line": 87,
+     "words": "Canon WORDSWORTH, M.A.,"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "The editor says this small volume is a considerable portion of a larger edition he had prepared, which the Society chose to issue in restricted form.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 191,
+     "words": "represents a considerable portion"
+    },
+    {
+     "line": 210,
+     "words": "in a restricted form"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Of the 1536 edition the editor knew only one surviving copy, then owned by the Dean and Chapter of Lincoln; some pages are torn or missing.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 521,
+     "words": "of which only a single copy"
+    },
+    {
+     "line": 1626,
+     "words": "torn out of the unique copy"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "The 1536 book's calendar runs from Easter 1535 to Easter 1552; the editor says its last page was not printed until 1536.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 527,
+     "words": "reckoned from Easter Day"
+    },
+    {
+     "line": 643,
+     "words": "The last page was not printed until 1536"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "place",
+   "statement": "The editor says the 1536 book was printed at Rouen by Nicolas le Roux for Jehan Marchant. It then reached the northern province of York.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 757,
+     "words": "printed  at  Rouen  by  Nicolas  le  Roux"
+    },
+    {
+     "line": 644,
+     "words": "After  it  reached  the  northern  province"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The offices are mainly in Latin. The editor says comparatively little was composed in English; some prayers and the confession instructions are English.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "little which was composed in the"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The Office of the Cross draws on a poem, Patris Sapientia, which the editor thinks probably by Giles of Bourges; he notes other attributions.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 996,
+     "words": "Patris  Sapientia,"
+    },
+    {
+     "line": 1007,
+     "words": "Another MS. attributes"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "The editor says the text shows no sign of the coming changes in church and state, though the word for pope has been inked out in the calendar.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 642,
+     "words": "bears no symptom of the coming changes"
+    },
+    {
+     "line": 654,
+     "words": "word papa has been"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The held text is a noisy scan of Latin and early English, with footnotes of variant readings mixed in. Check wording against page images before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 10974,
+     "words": "all &  :  perhaps a misprint"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The editor writes \"with diffidence\" about the editions of 1555 and about 1556, because war had closed the main libraries and he could hardly travel.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 242,
+     "words": "the  principal  libraries  were  closed"
+    },
+    {
+     "line": 246,
+     "words": "with  diffidence  about  the  Marian"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The one surviving copy, its owners and their erasures",
+   "ref": "Introduction, on the 1536 book",
+   "lines": [
+    521,
+    672
+   ],
+   "anchor": {
+    "line": 521,
+    "words": "of which only a single copy"
+   },
+   "speaker": "Canon Wordsworth, the editor",
+   "questions": [
+    "C6.S7",
+    "C6.S2"
+   ],
+   "establishes": "The editor describes owners' notes and shows that orders against the pope and Thomas Becket were only partly carried out in this copy.",
+   "limit": "One copy and its owners; the reading of the erasures is the editor's. It does not show how northern lay people generally responded."
+  },
+  {
+   "id": "p2",
+   "label": "The prymer as a lay household's best book and reading primer",
+   "ref": "Introduction, on the word prymer",
+   "lines": [
+    2128,
+    2185
+   ],
+   "anchor": {
+    "line": 2138,
+    "words": "Horae was the best book"
+   },
+   "speaker": "Canon Wordsworth, the editor",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "The editor argues the prymer was the best book a lay person could own and that children often learned their letters from it.",
+   "limit": "A 1920 editor's general account of such books, not limited to York. It is not a text from the period."
+  },
+  {
+   "id": "p3",
+   "label": "English prayers to Jesus for confession and a good death",
+   "ref": "Four devout prayers in English, the first two",
+   "lines": [
+    10937,
+    11030
+   ],
+   "anchor": {
+    "line": 10940,
+    "words": "glorious Jesu, o mekest Jesu"
+   },
+   "speaker": "The praying reader, in the words of the book",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "The first asks for true confession before death, to receive Christ's body, and to die in the church's faith and in love with fellow Christians. The second declares love for Jesus and asks forgiveness.",
+   "limit": "Set prayers printed for use. They do not show who prayed them or how often. The bracketed headings are supplied by the editor from the book's own table and another York edition."
+  },
+  {
+   "id": "p4",
+   "label": "How to prepare before going to confession",
+   "ref": "The form of confession, preparation",
+   "lines": [
+    15575,
+    15642
+   ],
+   "anchor": {
+    "line": 15579,
+    "words": "wyllynge to be confessed"
+   },
+   "speaker": "Instructions in the book to a penitent",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "The reader is told to reflect privately on where, how, how often and with whom they sinned, to tell the harm a lie caused, then go reverently to the priest.",
+   "limit": "Instruction for a penitent as printed. It shows what was advised, not how people actually confessed."
+  },
+  {
+   "id": "p5",
+   "label": "What sin is, and the kinds of sin",
+   "ref": "Questions on sin, before the form of confession",
+   "lines": [
+    15640,
+    15720
+   ],
+   "anchor": {
+    "line": 15645,
+    "words": "What is synne"
+   },
+   "speaker": "The book's question-and-answer instruction",
+   "questions": [
+    "C4.S2",
+    "C7.S5"
+   ],
+   "establishes": "It defines sin, says original sin is put away by baptism, and says mortal sin without confession and penance leads to everlasting death, while venial sin is always ready to be forgiven.",
+   "limit": "A short popular instruction in one York book. It gives lists, not arguments; it names sins against the Holy Ghost without explaining here whether they can be forgiven."
+  },
+  {
+   "id": "p6",
+   "label": "The litany calling on Mary and the saints",
+   "ref": "The Litany",
+   "lines": [
+    11340,
+    11420
+   ],
+   "anchor": {
+    "line": 11341,
+    "words": "Sequitur letania"
+   },
+   "speaker": "The praying reader, in the words of the litany",
+   "questions": [
+    "C7.S7",
+    "C13.S5"
+   ],
+   "establishes": "The litany asks God for mercy, then asks Mary, angels, the Baptist, patriarchs, prophets and apostles to pray for the worshipper.",
+   "limit": "A liturgical text in Latin. It shows the form of the prayer, not what each user understood by it."
+  },
+  {
+   "id": "p7",
+   "label": "Indulgence promised for prayers before the image of Pity",
+   "ref": "Rubric after the fifteenth prayer",
+   "lines": [
+    10578,
+    10640
+   ],
+   "anchor": {
+    "line": 10579,
+    "words": "Quicunque in statu gratie existens"
+   },
+   "speaker": "The book's rubric and the editor's footnote",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "The rubric promises 57,000 years of indulgence to someone in a state of grace who devoutly says seven prayers, with Our Fathers and Hail Marys, before the image of Pity.",
+   "limit": "The page is torn and figures are partly supplied by the editor, who says grants in such books differ widely."
+  },
+  {
+   "id": "p8",
+   "label": "Prayer for living and dead before the Vigils of the Dead",
+   "ref": "Prayers and start of the Vigils of the Dead",
+   "lines": [
+    11996,
+    12035
+   ],
+   "anchor": {
+    "line": 12000,
+    "words": "Omnium   sanctorum    tuorum"
+   },
+   "speaker": "The praying reader, in a set collect",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "A collect asks mercy for Christians living and dead, defence for the living and remission of sins for the dead, before the office for the dead.",
+   "limit": "A liturgical prayer in Latin. It does not explain what happens to the dead."
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "schema_version": 1,
+ "work_key": "wyclif-select-english-works-v3-arnold1871/select-english-works-of-john-wyclif-vol-iii-miscellaneous-wo",
+ "file": "wyclif_select-english-works-v3_arnold1871.txt",
+ "title": "Miscellaneous English works ascribed to Wyclif (Arnold's Select English Works, volume III)",
+ "row_ids": [
+  "wyclif_select-english-works-v3_arnold1871--select-english-works-of-john-wyclif-vol-iii-miscellaneous-wo"
+ ],
+ "work_lines": [
+  99,
+  30960
+ ],
+ "in_brief": "Thomas Arnold's 1871 selection of English tracts, expositions, letters and a petition ascribed to Wyclif. Authorship and date are firm for some pieces and doubtful for others, so each piece needs checking. The controversial tracts attack friars, pope and clerical wealth.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "The volume has three parts: exegetical and teaching treatises, controversial tracts, and a few letters and documents.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 107,
+     "words": "On  the  whole,  it  seemed  best  to  divide  them"
+    },
+    {
+     "line": 112,
+     "words": "the  second  consisting  of  Controversial  Tracts,"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "edition",
+   "statement": "Arnold's 1871 volume holds thirty-three pieces chosen from the English writings ascribed to Wyclif; he says only eight had been printed before.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 101,
+     "words": "pieces  which  the  volume  contains,"
+    },
+    {
+     "line": 122,
+     "words": "The  present  edition  contains  thirty-two  of  these,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "Arnold left some catalogued works out as certainly not Wyclif's, and others, he judged, more probably by a Lollard writing after Wyclif's death.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 134,
+     "words": "is  certainly"
+    },
+    {
+     "line": 172,
+     "words": "it  was  more  probable  that  they"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "authorship",
+   "statement": "For Of Weddid Men and Wifis, Arnold says the only reason for ascribing it to Wyclif is its place in a volume Archbishop Parker believed to be all Wyclif's.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 11820,
+     "words": "the  only  reason  for  ascribing  it  to  Wyclif"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "authorship",
+   "statement": "Arnold thinks Fifty Heresies and Errors of Friars could be Wyclif's, but is perhaps equally probably by a disciple, possibly a former friar.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 22612,
+     "words": "of  the  year  1384"
+    },
+    {
+     "line": 22614,
+     "words": "but  it  is  perhaps  equally  probable  that  it  was"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "Arnold places the writing in these volumes within the last six or seven years of Wyclif's life, while saying many single pieces cannot be dated firmly.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 236,
+     "words": "the  evidence  points  with  singular  uniformity"
+    },
+    {
+     "line": 105,
+     "words": "order  of  composition  was  impossible,"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "Arnold dates the tract on the two popes to late 1382, when southern and eastern England was preparing Bishop Spencer's indulgenced expedition to Flanders.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 14883,
+     "words": "The  date  of  composition  may  be  fixed  in"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The pieces address different readers, among them a friend who asked about the love of God, people who maintain priests, and King and Parliament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11610,
+     "words": "A  SPECIAL  frend  in  God  axi}"
+    },
+    {
+     "line": 12644,
+     "words": "pENKi]?  wisly,  5e  men"
+    },
+    {
+     "line": 30920,
+     "words": "the  King  and"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Arnold calls the spirit vehement: toward friars it amounts, he says, to hatred, and he doubts that the portrait of opponents is entirely fair.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 262,
+     "words": "will  at  once  perceive  that  they  exhibit"
+    },
+    {
+     "line": 276,
+     "words": "draws  of  his  adversaries  is  an  entirely  fair"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The texts are Middle English. The answer on love says these questions are hard to treat truly in English, yet charity drives men to try.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 11617,
+     "words": "Alle  jjes  questiouns  ben  hard"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Arnold holds that the English letter to Pope Urban is an enlarged form of a Latin original, probably prepared by Wyclif's followers for readers at home.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 30715,
+     "words": "The  English  version,"
+    },
+    {
+     "line": 30717,
+     "words": "is  a  heightened  and  amplified  composition;"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The petition to King and Parliament rests for authorship on Bale's catalogue alone, though Arnold thinks it highly probable that Wyclif did address one in 1382.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 30885,
+     "words": "For  the  authorship  we  have  no  other  authority"
+    },
+    {
+     "line": 30899,
+     "words": "probable  therefore  that  Wyclif  did  address"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "Arnold reports that a scribe swapped the petition's ending with another tract's, so that one manuscript's text there makes nonsense.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 30928,
+     "words": "the  fact  is  certain,"
+    },
+    {
+     "line": 30930,
+     "words": "contemplatif  lyf,"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This is raw scan text: side-notes and footnotes break into the English, and old letters appear as stray signs. Check quotations against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 6692,
+     "words": "SYppE  Jje  Pater  Noster"
+    },
+    {
+     "line": 30575,
+     "words": "It  is  tBie  worst"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "volume III introduction, lines 96-330, and the prefatory notices to the pieces cited here"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why the gospel may be written in English",
+   "ref": "Pater Noster (second exposition), opening",
+   "lines": [
+    6692,
+    6731
+   ],
+   "anchor": {
+    "line": 6700,
+    "words": "and  Crist  bad  it  be  preched  to  ]>e  peple,"
+   },
+   "speaker": "The writer of the exposition",
+   "questions": [
+    "C5.S6b",
+    "C7.S3"
+   ],
+   "establishes": "If the gospel may be preached in English it may be written in English; those who hinder ordinary people from learning it are condemned as acting against Christ.",
+   "limit": "Arnold ascribes it to Wyclif mainly from style and its place with his sermons. One side of a quarrel; opponents' reasons are not given in their own words."
+  },
+  {
+   "id": "p2",
+   "label": "What \"holy writ\" means if books are burned",
+   "ref": "On the Sufficiency of Holy Scripture",
+   "lines": [
+    11745,
+    11790
+   ],
+   "anchor": {
+    "line": 11757,
+    "words": "The  fend  seki]?  many  weyes  to  marre  men"
+   },
+   "speaker": "The writer of the leaf",
+   "questions": [
+    "C5.S1d"
+   ],
+   "establishes": "Holy writ means first Christ, then the truths in Bibles, then the parchment books; books may be burned or thrown in the sea, but the truths cannot fail.",
+   "limit": "A single short leaf, known to Arnold in one copy. It defends scripture's standing; it does not list the canon."
+  },
+  {
+   "id": "p3",
+   "label": "What people should ask of the priests they maintain",
+   "ref": "How Men Should Find Priests",
+   "lines": [
+    12642,
+    12716
+   ],
+   "anchor": {
+    "line": 12655,
+    "words": "o]?ere  men  ]?e  gospel,  to  save  here  soulis"
+   },
+   "speaker": "The tract's author",
+   "questions": [
+    "C10.S6",
+    "C7.S4"
+   ],
+   "establishes": "Those who maintain priests should have them learn and preach God's law rather than sing services, keep them from sin, and share guilt if they do not.",
+   "limit": "Advice to patrons with a reforming aim. Arnold says he has little doubt it is Wyclif's."
+  },
+  {
+   "id": "p4",
+   "label": "Two popes fighting for worldly honour",
+   "ref": "On the Schism of the Roman Pontiffs, Cap. I",
+   "lines": [
+    14892,
+    14940
+   ],
+   "anchor": {
+    "line": 14892,
+    "words": "For  J?is  unkouj^e  discencioun  ]?at  is  bitwixe"
+   },
+   "speaker": "The tract's author",
+   "questions": [
+    "C6.S2",
+    "C4.S7"
+   ],
+   "establishes": "The split between popes is traced to greed for honour and gain; rulers should strip the office of worldly lordship, and papal promises of pardon for fighting need not be believed.",
+   "limit": "Polemic from within the schism, dated by Arnold to late 1382. It gives the writer's reading, not either pope's case."
+  },
+  {
+   "id": "p5",
+   "label": "The church as all who will be saved",
+   "ref": "The Church and her Members, Cap. I",
+   "lines": [
+    20994,
+    21085
+   ],
+   "anchor": {
+    "line": 21010,
+    "words": "Chirche  is  modir  to  ech  man  ]?at  shal  be  saaf"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C4.S4",
+    "C6.S4"
+   ],
+   "establishes": "The church has its parts in heaven, purgatory and earth and holds only the saved; no one living, not even a pope, knows for certain whether they belong.",
+   "limit": "One writer's doctrine, which Arnold sees little reason to doubt is Wyclif's. Side-notes and running heads interrupt the scan."
+  },
+  {
+   "id": "p6",
+   "label": "A profession of belief on the consecrated bread",
+   "ref": "Concerning the Eucharist, No. II",
+   "lines": [
+    30585,
+    30661
+   ],
+   "anchor": {
+    "line": 30603,
+    "words": "Bot  ]?o  moste  heresye  ])at  God  suifred"
+   },
+   "speaker": "Wyclif, as the manuscript heading and Arnold give it",
+   "questions": [
+    "C7.S2",
+    "C6.S5"
+   ],
+   "establishes": "The sacrament is both true God's body and true bread; calling it an accident without a subject is named the greatest heresy; the king is urged to question the clergy.",
+   "limit": "Arnold dates it between June 1382 and 1384. His note reads it as broadly asserting consubstantiation; that label is his."
+  },
+  {
+   "id": "p7",
+   "label": "A letter on the pope's duty to follow Christ's poverty",
+   "ref": "Letter to Pope Urban",
+   "lines": [
+    30734,
+    30855
+   ],
+   "anchor": {
+    "line": 30780,
+    "words": "OfF^  fis  I  take  as"
+   },
+   "speaker": "Wyclif, in an English version probably enlarged by followers",
+   "questions": [
+    "C6.S2"
+   ],
+   "establishes": "The writer counts the pope chief vicar of Christ on earth, to be followed only as he follows Christ, advises him to give up worldly lordship, and excuses not coming.",
+   "limit": "The English is fuller than the Latin; footnotes mark sentences absent from it. Do not quote the added parts as Wyclif's own."
+  },
+  {
+   "id": "p8",
+   "label": "Who should receive alms",
+   "ref": "Seven Works of Bodily Mercy, Cap. II",
+   "lines": [
+    10799,
+    10890
+   ],
+   "anchor": {
+    "line": 10880,
+    "words": "But  Crist  haj?  lymytid  in  hys  lawe  who"
+   },
+   "speaker": "The tract's author",
+   "questions": [
+    "C10.S4"
+   ],
+   "establishes": "Alms should be given with judgement, not to strong begging friars or those living against God's law, but to the poor, blind, lame and feeble.",
+   "limit": "A rule argued against the friars. Arnold thinks the tract likely authentic and written not long after May 1382."
+  }
+ ]
+}

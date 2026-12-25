@@ -1,0 +1,388 @@
+{
+ "schema_version": 1,
+ "work_key": "rolle-fire-of-love-and-mending-of-life-enm-harvey1/the-fire-of-love-and-the-mending-of-life-richard-misyn-s-mid",
+ "file": "rolle_fire-of-love-and-mending-of-life-enm_harvey1896.txt",
+ "title": "The Fire of Love and The Mending of Life by Richard Rolle, in Richard Misyn's Middle English (ed. Harvey, 1896)",
+ "row_ids": [
+  "rolle_fire-of-love-and-mending-of-life-enm_harvey1896--the-fire-of-love-and-the-mending-of-life-richard-misyn-s-middle-english-ed-ralph-harvey-eets-os-106"
+ ],
+ "work_lines": [
+  1770,
+  11838
+ ],
+ "in_brief": "Richard Misyn's Middle English of two Latin works by the hermit Richard Rolle, dated 1435 and 1434. Harvey prints one Oxford manuscript, which he judges a scribe's copy. The scan garbles many letters and mixes margin notes into the text, so check page images before quoting.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The closing note of The Fire of Love says it is Rolle of Hampole's book, turned from Latin into English by Richard Misyn, a Carmelite and then Prior of Lincoln.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9744,
+     "words": "Explicit libev de Incendio Amoris"
+    },
+    {
+     "line": 9746,
+     "words": "ratrem i?Aardu??z Misyn"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Harvey found no certain record of Misyn beyond these manuscript notes, and says only that he was possibly the Richard Mysyn named at York in 1461-2.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1719,
+     "words": "record of him exists at Lincoln"
+    },
+    {
+     "line": 1720,
+     "words": "to say that he was possibly the Eicardus Mysyn"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The manuscript's notes date the translation of The Fire of Love to 1435 and of The Mending of Life to 1434.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1405,
+     "words": "104 are dated 1435 a.d., the colophon on p. 131 is dated 1434"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Misyn addresses Sister Margaret, who asked for the work, and others who do not understand Latin; the closing note names Margarete Heslyngton, a recluse, as urging it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1782,
+     "words": "Syster Alargarete"
+    },
+    {
+     "line": 9745,
+     "words": "instancijs domine Margarete Heslgngton"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Rolle's prologue offers The Fire of Love not to philosophers, worldly wise men or great theologians but to the simple and untaught who want to learn to love God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1925,
+     "words": "bot vnto boystus ^ vntaghd"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "Rolle says he names the book for its purpose, since he is stirring all kinds of people to love.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1982,
+     "words": "lufe styriis aH: mane?* of folk"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The Mending of Life presents itself as a book on amending one's life, or a rule of living, divided into twelve chapters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9768,
+     "words": "jhis boke is of mendyuge of lyfe"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "Rolle speaks as a solitary from his own experience: to show how his life changed, he says, he must preach the solitary life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4186,
+     "words": "pe jtroces treiily if I wiH"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "language",
+   "statement": "Misyn translated from Latin into English and says he means to change neither the meaning nor the substance, writing it out according to his own understanding.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1785,
+     "words": "takyn to translaciofi of lattyn to"
+    },
+    {
+     "line": 1797,
+     "words": "sentence ne substance I junlC to chaiinge"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "Harvey prints the Corpus Christi College, Oxford, manuscript 236. Horstmann copied it with a few Latin comparisons; Harvey says he did the editing not done by others.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1351,
+     "words": "MSS.  of  Corpus  Christ!  College"
+    },
+    {
+     "line": 1361,
+     "words": "dated dialectal MS, and sent it to press with a few Latin collations"
+    },
+    {
+     "line": 1363,
+     "words": "the first 48 pages of the text ; and I have done the rest"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "transmission",
+   "statement": "Harvey argues this manuscript is not in Misyn's own hand but a scribe's copy with mistakes, possibly made by someone from Ely or Peterborough.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1396,
+     "words": "IT IS NOT MISYN’S AUTOGRAPH"
+    },
+    {
+     "line": 1507,
+     "words": "present MS. as copied from Misyii’s translation by a scribe"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The printed side notes are the editors' summaries, and the scan runs them into the lines of the text. Many letters are misread, so wording needs checking against page images.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1362,
+     "words": "Dr. Furnivall side-noted"
+    },
+    {
+     "line": 1785,
+     "words": "lattyn to i iiave"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Comper wrote in 1913 that a second manuscript of Misyn's translation had since come to light, British Museum Additional 37790. She found few important differences, mostly in spelling.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "rolle_fire-of-love-and-mending-of-life_comper1914.txt",
+     "line": 1098,
+     "words": "time it was the only MS. known of Misyn"
+    },
+    {
+     "file": "rolle_fire-of-love-and-mending-of-life_comper1914.txt",
+     "line": 1104,
+     "words": "They are very few and are mostly confined to spelling"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "Harvey warns that the manuscript is not a consistent dialect text: he thinks the copyist mixed his own spellings with Misyn's.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 1417,
+     "words": "IT  IS  NOT  A  CONSISTENT  TEXT"
+    },
+    {
+     "line": 1475,
+     "words": "introduced  his  own  spelling"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Harvey's introduction (lines 1348-1760), Rolle's prologue, the chapter on his coming to solitary life and the closing notes, for where Rolle wrote"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "Harvey's introduction, lines 1348-1760, for a statement of Rolle's sources"
+  },
+  {
+   "field": "date",
+   "looked_in": "Harvey's introduction (lines 1348-1760), Rolle's prologue, the chapter on his coming to solitary life and the closing notes, for when Rolle wrote the Latin works"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Rolle's prologue: the felt fire and whom the book is for",
+   "ref": "Prologue",
+   "lines": [
+    1858,
+    1988
+   ],
+   "anchor": {
+    "line": 1925,
+    "words": "bot vnto boystus ^ vntaghd"
+   },
+   "speaker": "Rolle, in Misyn's English",
+   "questions": [],
+   "establishes": "Rolle describes a warmth felt in his heart as real fire, says idleness and worldly mirth chill it, and offers the book to untaught people.",
+   "limit": "One hermit's account of his own experience; the Middle English scan is noisy."
+  },
+  {
+   "id": "p2",
+   "label": "How he came to solitary life and heard song",
+   "ref": "Book I, cap. 16",
+   "lines": [
+    4175,
+    4384
+   ],
+   "anchor": {
+    "line": 4278,
+    "words": "IT I satte forsotb in a"
+   },
+   "speaker": "Rolle, in the first person",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Rolle tells of leaving fleshly company, enduring backbiters, an opened heavenly door, heat felt in a chapel and song received within.",
+   "limit": "A personal experience; he says such a gift is given freely, not earned."
+  },
+  {
+   "id": "p3",
+   "label": "God's hidden judgments and those who heap up possessions",
+   "ref": "Book I, cap. 31",
+   "lines": [
+    6813,
+    6933
+   ],
+   "anchor": {
+    "line": 6839,
+    "words": "byand' with lityH mony"
+   },
+   "speaker": "Rolle",
+   "questions": [
+    "C10.S1"
+   ],
+   "establishes": "Rolle warns against judging those who fall back, then condemns people who spend their strength getting possessions by right and wrong and keep them.",
+   "limit": "A moral warning aimed at greed and wrongful gain, in a devotional book, not a rule about all property."
+  },
+  {
+   "id": "p4",
+   "label": "Why he kept away from singers and organ",
+   "ref": "Book II, cap. 3",
+   "lines": [
+    7262,
+    7416
+   ],
+   "anchor": {
+    "line": 7289,
+    "words": "qivhy ptt I fled' syngars in kyrkw"
+   },
+   "speaker": "Rolle, defending himself",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Rolle says outward song does not agree with his inward song, and that singers and organ players in church hindered it.",
+   "limit": "His defence of a gift he calls special, argued from his own case rather than as a rule for all worship.",
+   "read_with": "Book II, cap. 1"
+  },
+  {
+   "id": "p5",
+   "label": "Friendship, women and men, and women's dress",
+   "ref": "Book II, cap. 9",
+   "lines": [
+    8672,
+    9062
+   ],
+   "anchor": {
+    "line": 8843,
+    "words": "resun is less qwhyk"
+   },
+   "speaker": "Rolle",
+   "questions": [
+    "C8.S2"
+   ],
+   "establishes": "Rolle praises true friendship, calls friendship between men and women perilous but lawful for God's sake, says women reason less quickly, and condemns men who mislead them.",
+   "limit": "A male hermit's opinion of women; in the same chapter he also wants them well taught and not despised, and attacks their fashions."
+  },
+  {
+   "id": "p6",
+   "label": "Turning to God without delay",
+   "ref": "The Mending of Life, cap. 1",
+   "lines": [
+    9784,
+    9976
+   ],
+   "anchor": {
+    "line": 9786,
+    "words": "Tary ])OU not to oiire lorde to be tiirnyct"
+   },
+   "speaker": "Rolle, urging the reader",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Rolle urges turning to God now, warns against trusting mercy while still sinning, and describes turning as leaving the world, sin and the fiend.",
+   "limit": "An exhortation to conversion, not a treatise on how grace and works relate."
+  },
+  {
+   "id": "p7",
+   "label": "Prayer when the heart wanders",
+   "ref": "The Mending of Life, cap. 7",
+   "lines": [
+    10826,
+    10874
+   ],
+   "anchor": {
+    "line": 10850,
+    "words": "IT Truly pen pray AA’e weiR qwhen"
+   },
+   "speaker": "Rolle, advising the reader",
+   "questions": [
+    "C7.S3"
+   ],
+   "establishes": "Rolle counsels prayer in temptation, frequent prayer and psalm singing to steady the heart, and reading or other good work when fervour stops.",
+   "limit": "A hermit's advice; part of it speaks of people who have left worldly occupations."
+  }
+ ]
+}

@@ -220,7 +220,7 @@
   {
    "id": "c14",
    "field": "uncertainty",
-   "statement": "The two sides accuse each other of falsehood over documents. Mejer charged the instigator with falsifying Urban VIII's decree; the plea says it is genuine and that Mejer's 1749 declaration is the forgery.",
+   "statement": "By the plea's account, Mejer charged the instigator with falsifying Urban VIII's decree. The plea says the decree is genuine and that the 1749 declaration Mejer relies on is spurious.",
    "basis": "text",
    "confidence": "Contested",
    "anchors": [
@@ -290,7 +290,7 @@
    "ref": "section XVIII, the de Lamarsch instruction",
    "lines": [
     1543,
-    1727
+    1728
    ],
    "anchor": {
     "words": "Fezuickiego Ge-\nnerala do Polki",

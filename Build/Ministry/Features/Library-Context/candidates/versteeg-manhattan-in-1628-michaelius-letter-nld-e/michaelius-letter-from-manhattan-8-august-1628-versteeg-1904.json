@@ -1,0 +1,376 @@
+{
+ "schema_version": 1,
+ "work_key": "versteeg-manhattan-in-1628-michaelius-letter-nld-e/michaelius-letter-from-manhattan-8-august-1628-versteeg-1904",
+ "file": "versteeg_manhattan-in-1628-michaelius-letter-nld-eng_1904.txt",
+ "title": "Jonas Michaelius's letter from Manhattan, 8 August 1628",
+ "row_ids": [
+  "versteeg_manhattan-in-1628-michaelius-letter-nld-eng_1904--michaelius-letter-1628"
+ ],
+ "work_lines": [
+  1684,
+  2876
+ ],
+ "in_brief": "A Dutch minister writes from Manhattan in August 1628 to Joannes Foreest at Hoorn. He tells of the voyage, his wife's death, scarce food, the settlement's needs, hostile views of Native neighbours and a new congregation. Versteeg published the Dutch with an English translation in 1904. The translation drops or softens some details.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The letter is signed Jonas Michaelius. Versteeg, who published it in 1904, calls him the first minister of the Gospel in those parts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2876,
+     "words": "Jonas Michaelius"
+    },
+    {
+     "line": 327,
+     "words": "first minister of the Gospel in these parts"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "It is dated from the Island of the Manhates in New Netherland, 8 August 1628.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2870,
+     "words": "From the Island of the Manhates in New"
+    },
+    {
+     "line": 2871,
+     "words": "this 8th of August, anno 1628"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "audience",
+   "statement": "It is addressed to Joannes Foreest, secretary to the Executive Council of the States of North Holland and West Friesland, residing at Hoorn.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2296,
+     "words": "yoannes Foreest"
+    },
+    {
+     "line": 2297,
+     "words": "Secretary to the Hon. Lords of the Rxecutive"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "Michaelius says he had a good opportunity to write to others, had promised to write to Foreest, and owed him this.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2320,
+     "words": "Having a good opportunity to write to"
+    },
+    {
+     "line": 2322,
+     "words": "I had promised to"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a personal letter to a patron and friend: family news, reports on the settlement, a recommendation for its bearer, errands, a gift and greetings.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2317,
+     "words": "very prudent Sir, kind friend"
+    },
+    {
+     "line": 2719,
+     "words": "And may it please your"
+    },
+    {
+     "line": 2783,
+     "words": "with the request that you be pleased to ac"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "He writes as a newly arrived minister, lately widowed, who is unsure whether he will stay beyond three years.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2371,
+     "words": "with intense longing and in great happiness"
+    },
+    {
+     "line": 2408,
+     "words": "whether or not I shall remain here any"
+    },
+    {
+     "line": 2744,
+     "words": "only recently arrived I have been very busy"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "He writes of Native peoples with hostility and argues there is cause to confiscate land. In the English, the bracketed word Indian in blind, perverse nation was supplied.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2492,
+     "words": "such as the manifold wickedness"
+    },
+    {
+     "line": 2502,
+     "words": "confiscation, on account of much treachery"
+    },
+    {
+     "line": 2658,
+     "words": "this blind, perverse"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "caution",
+   "statement": "The Dutch says summer is very hot and winter very long and severe. The English translation printed with it lacks that sentence.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1925,
+     "words": "De somer is gansch heet de win"
+    },
+    {
+     "line": 2542,
+     "words": "The air here is very healthful"
+    },
+    {
+     "line": 2544,
+     "words": "days in summer are somewhat shorter"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The Dutch says the small bones sent as a gift come from the male organ of beavers. The English says only that they are taken from beavers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2166,
+     "words": "de mannelycke gelederen van Beverc"
+    },
+    {
+     "line": 2755,
+     "words": "These small bones are taken from beavers"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The letter is in Dutch. The 1904 book prints a Dutch transcript and then an English translation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1706,
+     "words": "De goede gelegentheyt hebbende om an"
+    },
+    {
+     "line": 2312,
+     "words": "Translation of the Letter"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Versteeg's book, published by Dodd, Mead in 1904, says the letter is now first published, with his review of it and a sketch of New Netherland.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38,
+     "words": "now first published"
+    },
+    {
+     "line": 41,
+     "words": "With a Review of the Letter and an"
+    },
+    {
+     "line": 49,
+     "words": "Dodd Mead and Company"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "Versteeg reports that the letter lay hidden among Foreest family papers for almost three centuries and surfaced at an Amsterdam manuscript sale in late 1902.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 270,
+     "words": "In the latter part of 1902 there took place"
+    },
+    {
+     "line": 330,
+     "words": "After lying hidden among the Foreest family"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The letter points to other letters: to his brother, about an alleged Native plot, and to Goedhals and Theodorus Christiani, about the new congregation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2489,
+     "words": "have written to my brother"
+    },
+    {
+     "line": 2646,
+     "words": "which I have written more particularly to D."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "uncertainty",
+   "statement": "In 1904 Versteeg wrote that nothing had yet been discovered to show how long Michaelius ministered to the Manhattan congregation.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 828,
+     "words": "Nothing has as yet been discovered to show how"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "edition",
+   "looked_in": "who made the English translation: title page (lines 30-50), contents (lines 71-80) and the head of the translation (lines 2292-2312)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "His wife's death and his trust in God",
+   "ref": "English translation, pp. 61-64",
+   "lines": [
+    2320,
+    2407
+   ],
+   "anchor": {
+    "line": 2395,
+    "words": "Now what shall I say? The Lord has"
+   },
+   "speaker": "Jonas Michaelius",
+   "questions": [
+    "C14.S1",
+    "C12.S4",
+    "C12.S5"
+   ],
+   "establishes": "How one Reformed minister spoke of his wife's death: he accepts it as the Lord's doing, leans on God's promise, and admits his feelings refuse comfort.",
+   "limit": "His own account to a friend, some weeks after the loss. It shows one man's words in grief, not a church teaching on suffering."
+  },
+  {
+   "id": "p2",
+   "label": "Food, cattle and farmers",
+   "ref": "English translation, pp. 64-66",
+   "lines": [
+    2413,
+    2472
+   ],
+   "anchor": {
+    "line": 2434,
+    "words": "We need nothing so much as horses"
+   },
+   "speaker": "Jonas Michaelius",
+   "questions": [
+    "C12.S1"
+   ],
+   "establishes": "Scarce and dear food in the settlement's first years, dependence on supply from home, and the call for farmers and livestock.",
+   "limit": "One newcomer's report, written partly so that the Company's directors might send help."
+  },
+  {
+   "id": "p3",
+   "label": "Mohicans, Mohawks and a case for taking land",
+   "ref": "English translation, pp. 66-68",
+   "lines": [
+    2472,
+    2541
+   ],
+   "anchor": {
+    "line": 2499,
+    "words": "and besides there are"
+   },
+   "speaker": "Jonas Michaelius",
+   "questions": [
+    "C9.S6"
+   ],
+   "establishes": "A minister recommending that land be bought and also arguing that alleged offences give grounds to confiscate it, to the Company's advantage.",
+   "limit": "Only the colonists' side. The charges of treachery are his report and are not tested here. It does not show that land was confiscated."
+  },
+  {
+   "id": "p4",
+   "label": "A hard living and complaints about management",
+   "ref": "English translation, pp. 69-71",
+   "lines": [
+    2557,
+    2643
+   ],
+   "anchor": {
+    "line": 2602,
+    "words": "we lead a hard and sober existence"
+   },
+   "speaker": "Jonas Michaelius",
+   "questions": [
+    "C10.S6",
+    "C12.S2"
+   ],
+   "establishes": "New houses replacing hovels and holes, a promised land grant for his support that he calls worth nothing, and complaints about some directors and idle settlers.",
+   "limit": "His judgement as an interested party. The people he blames do not answer here."
+  },
+  {
+   "id": "p5",
+   "label": "A congregation begun, and doubts about mission",
+   "ref": "English translation, pp. 71-72",
+   "lines": [
+    2644,
+    2660
+   ],
+   "anchor": {
+    "line": 2644,
+    "words": "Through the Lord's mercy we have begun"
+   },
+   "speaker": "Jonas Michaelius",
+   "questions": [
+    "C11.S6"
+   ],
+   "establishes": "He reports a Christian congregation begun, and sees little possibility of leading the Native people to knowledge of God through Christ.",
+   "limit": "Brief; he says he wrote more fully to others. It records his outlook after a few months, not the outcome of any mission."
+  }
+ ]
+}

@@ -1,0 +1,385 @@
+{
+ "schema_version": 1,
+ "work_key": "leitner-geschichte-der-englischen-fraeulein-deu-ma/urban-viii-pastoralis-romani-pontificis-1631-in-leitner-s-ap",
+ "file": "leitner_geschichte-der-englischen-fraeulein-deu_manz1869.txt",
+ "title": "Urban VIII's bull suppressing the 'Jesuitesses' (Pastoralis Romani Pontificis, in Leitner's appendix)",
+ "row_ids": [
+  "leitner_geschichte-der-englischen-fraeulein-deu_manz1869--urban-viii-pastoralis-romani-pontificis-1631-in-leitner-s"
+ ],
+ "work_lines": [
+  41921,
+  42215
+ ],
+ "in_brief": "A Latin bull of Pope Urban VIII suppressing a congregation of women called Jesuitesses, reprinted by Leitner in his history of Mary Ward's Institute. It states the charges, abolishes the body and orders its members to disperse. The held sources differ on its year.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "This is a papal bull that declares a women's congregation, called Jesuitesses, null and suppresses it. Leitner's appendix heads it as the annulling and suppression of that so-called congregation.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42000,
+     "words": "sarum nuncupatarum illarumque Sectam et statum ab ortus"
+    },
+    {
+     "line": 42005,
+     "words": "eadem auctoritate penitus et omnino supprimimus ei"
+    },
+    {
+     "line": 41924,
+     "words": "Anullirung und Supprefflon ber anmaßlich fogenannten Eongregation"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The bull is issued in the name of Pope Urban VIII, after he had consulted the cardinals appointed as inquisitors general against heresy.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41928,
+     "words": "Urbanus Papa VIIL"
+    },
+    {
+     "line": 41994,
+     "words": "Habitaque itaque cum Venerabilibus Fratribus nostris"
+    },
+    {
+     "line": 41996,
+     "words": "tem generalibus Inquisitoribus ab eadem Sede speväaliter"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The bull's own clause reads 1630, Ides of January, eighth year. Leitner gives 13 January 1630; he reports that Benedict XIV gives 1631. An 1885 English life prints the year as 1630 (1631).",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42199,
+     "words": "nis Dominicae Millesimo sexcentesimo trigesimo, Idus Januar."
+    },
+    {
+     "line": 10595,
+     "words": "miren. (Pastoralis Romani Pontificis vom 13. Yäner 1630"
+    },
+    {
+     "line": 10596,
+     "words": "Papft Benedilt XIV. datirt fie Dagegen"
+    },
+    {
+     "file": "chambers-mary-catharine-elizabeth_life-of-mary-ward-v2_coleridge1885.txt",
+     "line": 15889,
+     "words": "January 13, 1630 (1631), Pope Urban signed"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The bull was posted in Rome in May 1631. The note printed after it reads the tenth day of May; Leitner's narrative says it was published on 21 May 1631.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 42202,
+     "words": "sexcentesimo trigesimoprimo, die vero decima mensis Maj"
+    },
+    {
+     "line": 4758,
+     "words": "1630, veröffentliht am 21. Mat 1631"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "place",
+   "statement": "The bull is dated at Saint Peter's in Rome.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42198,
+     "words": "Datum Romae apud Sanctum Petrum anno"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "audience",
+   "statement": "It orders nuncios, patriarchs, archbishops, bishops and other local ordinaries to publish it and carry it out, calling on the secular arm if needed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42143,
+     "words": "nostris, et Apostolicae Sedis Nunciis, nec non Patriarchis"
+    },
+    {
+     "line": 42163,
+     "words": "compescendo,, invocato etiam ad hoc, si opus fuerit, auxilo"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "occasion",
+   "statement": "The bull says the pope had told his nuncio in lower Germany and some local ordinaries to warn the women off; they did not obey.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41978,
+     "words": "Episc. Iricaricens. nostro et Apostolicae Sedis in partibus"
+    },
+    {
+     "line": 41987,
+     "words": "salutaribus monitionibus nostris nedum non paruerunt"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "occasion",
+   "statement": "Leitner writes that after the Cologne nuncio's report, and pressure from Cardinal Khlesl, Urban referred the matter to the Holy Office, which advised confirming earlier suppression decrees by bull.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10591,
+     "words": "und anch Kardinal Khlefl immer mehr auf firenge Entſcheidung drang"
+    },
+    {
+     "line": 10592,
+     "words": "Urban die Angelegenheit vor die Songregation des heiligen Offiziums"
+    },
+    {
+     "line": 10594,
+     "words": "Inſtitutes früher erlaffenen Defrete durch eine apoſtoliſche Bulle zu confir:"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "This is the suppressing authority's account. It calls the women's conduct rash and arrogantly stubborn; its picture of their aims and works is the charge against them, not their own account.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 41987,
+     "words": "salutaribus monitionibus nostris nedum non paruerunt"
+    },
+    {
+     "line": 41986,
+     "words": "norum omnium offensionem arrogantı contumacia paternis"
+    },
+    {
+     "line": 41991,
+     "words": "$. 4. Nos tantam temeritatem acriori Censura"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "caution",
+   "statement": "Leitner notes that the bull nowhere names Mary Ward's institutes. He argues that it must nevertheless apply to them, and chiefly to them.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 10601,
+     "words": "9, In diefer Unterdrildungsbulle find die Fuflitute der Maria Ward zwar"
+    },
+    {
+     "line": 10602,
+     "words": "nirgends namentlich bezeichnet"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "dependency",
+   "statement": "The bull rests on the ban on new religious orders by the Lateran and Lyons general councils, and on rulings of Clement V and John XXII against privately formed gatherings of women.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41939,
+     "words": "Licet autem Orthodoxis Lateranensis et"
+    },
+    {
+     "line": 41943,
+     "words": "Joannis XXII. virorum et piae memor. Clementis V."
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The bull is in Latin, printed in a German book under a German heading.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41932,
+     "words": "Pastoralis Romani Pontificis, cui cura vinese Domini"
+    },
+    {
+     "line": 41924,
+     "words": "Anullirung und Supprefflon ber anmaßlich fogenannten Eongregation"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Leitner took the text from Cherubini's Bullarium. He says another writer had sought the bull in the Reichsarchiv (state archive) and found neither original nor copy.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 318,
+     "words": "von demſelben im Reichsarchive gejuchte und weder im"
+    },
+    {
+     "line": 321,
+     "words": "aus dem Bullarium von Eherubini, wo fie auf Seite 180"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "edition",
+   "statement": "The held copy is machine-read text of Leitner's book, dated 1869 by the host record and marked as fair quality. The Latin has misread letters; check the page image before quoting.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9,
+     "words": "OCR fair (Fraktur)"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1869"
+    },
+    {
+     "line": 41932,
+     "words": "Pastoralis Romani Pontificis, cui cura vinese Domini"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "The appendix also prints Mary Ward's petition of 28 November 1630, in which she says she will obey if told to stop, and a letter she wrote from prison.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 42265,
+     "words": "mancarò d’ubidire"
+    },
+    {
+     "line": 42268,
+     "words": "alli 28. di Novembre 1630"
+    },
+    {
+     "line": 42303,
+     "words": "Our Mo’ her order to us out of her prison"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "caution",
+   "statement": "The introduction to an 1885 English life of Mary Ward says her companions never took the name Jesuitesses. It reads the bull's use of it as a sign of their enemies' influence.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "chambers-mary-catharine-elizabeth_life-of-mary-ward-v2_coleridge1885.txt",
+     "line": 631,
+     "words": "Another proof of the same influence is the use of"
+    },
+    {
+     "file": "chambers-mary-catharine-elizabeth_life-of-mary-ward-v2_coleridge1885.txt",
+     "line": 633,
+     "words": "sion, a name which the ladies in question never"
+    },
+    {
+     "line": 41951,
+     "words": "nomine assumpto"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "The charges against the Jesuitesses",
+   "ref": "Preamble and sections 1-3",
+   "lines": [
+    41928,
+    41989
+   ],
+   "anchor": {
+    "line": 41962,
+    "words": "promovendae, aliaque opera permulta sexus et ingenit"
+   },
+   "speaker": "Urban VIII, in the bull",
+   "questions": [
+    "C8.S2",
+    "C8.S1"
+   ],
+   "establishes": "The bull says these women formed houses, took vows to a general superior, went about without enclosure and undertook works it judged unfit for their sex and modesty.",
+   "limit": "The accusing authority's description, used to justify suppression. It is one pope's bull about one congregation, not the women's own account."
+  },
+  {
+   "id": "p2",
+   "label": "The congregation declared null and suppressed",
+   "ref": "Section 4",
+   "lines": [
+    41991,
+    42029
+   ],
+   "anchor": {
+    "line": 42005,
+    "words": "eadem auctoritate penitus et omnino supprimimus ei"
+   },
+   "speaker": "Urban VIII, in the bull",
+   "questions": [
+    "C8.S1"
+   ],
+   "establishes": "The pope declares the congregation void from its start, abolishes it, removes its superiors from office and releases members from obedience and promises made within it.",
+   "limit": "A legal decree. It shows what was ordered, not how or how fully it was carried out."
+  },
+  {
+   "id": "p3",
+   "label": "What the women must and may now do",
+   "ref": "Section 5",
+   "lines": [
+    42031,
+    42088
+   ],
+   "anchor": {
+    "line": 42071,
+    "words": "statum transire voluerint, eis permittimus, ut ımatrimonium"
+   },
+   "speaker": "Urban VIII, in the bull",
+   "questions": [
+    "C8.S1",
+    "C8.S5"
+   ],
+   "establishes": "Under pain of excommunication they must live apart and drop the habit. Vows made only in hope of papal approval are void. Others may live chastely under the ordinary, marry, or enter approved orders.",
+   "limit": "One decree for one group. The machine-read Latin has errors, so the conditions on vows and goods need checking on the page image."
+  }
+ ]
+}

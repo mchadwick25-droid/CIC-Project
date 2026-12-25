@@ -1,0 +1,372 @@
+{
+ "schema_version": 1,
+ "work_key": "marnix-bijenkorf-der-h-roomsche-kerke-nld-1858/de-bijenkorf-der-h-roomsche-kerke-1569-1858-edition-with-int",
+ "file": "marnix_bijenkorf-der-h-roomsche-kerke-nld_1858.txt",
+ "title": "The Beehive of the Holy Roman Church (Marnix's satire, 1858 Dutch edition)",
+ "row_ids": [
+  "marnix_bijenkorf-der-h-roomsche-kerke-nld_1858--de-bijenkorf-der-h-roomsche-kerke"
+ ],
+ "work_lines": [
+  188,
+  23721
+ ],
+ "in_brief": "A Dutch satire of 1569 in which a pretended Catholic defends Rome so eagerly that the defence turns into attack. The 1858 editor gives it to Marnix. Every statement needs reading as irony. The edition marks later additions in brackets and adds other texts.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A satire posing as a Catholic defence: it claims to expound Gentian Hervet's letter and prove Rome right, while exposing what it praises to ridicule.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 411,
+     "words": "Terwijl hij den schijn aan"
+    },
+    {
+     "line": 412,
+     "words": "neemt den roomschen godsdienst te verdedigen"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The title gives a pen name, Isaac Rabbotenu of Louvain, licentiate in papal law. The 1858 editor treats the book as Philips van Marnix's.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 720,
+     "words": "Ghemaeckt en de by een ghetoghen van Isaac Rabbo"
+    },
+    {
+     "line": 488,
+     "words": "De eerste dragen den pseudoniem Isaac Rabboienu"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The editor says the first edition appeared in 1569; the mock dedication to Bishop Sonnius is dated 5 January 1569.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1175,
+     "words": "Datum in onse Muscbo, den vijfden Januarij"
+    },
+    {
+     "line": 506,
+     "words": "De eerste Bijenkorf verscheen in het jaar 1569"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "occasion",
+   "statement": "The narrator says he wrote after seeing Hervet's letter to those strayed from the faith on sale at Antwerp in French and Dutch.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1052,
+     "words": "ende gemerket, datter een boecxken veyl was int Walsch"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "It is dedicated, in mockery, to Franciscus Sonnius, bishop of 's-Hertogenbosch. The editor says it was aimed at the common people, unlike Marnix's later, fuller work.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 890,
+     "words": "ende Magister noster,Heer Franciscus Sonnius"
+    },
+    {
+     "line": 392,
+     "words": "Hel een is lot het volk, het ander tot de meer beschaafde"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "It is a Reformed attack on the Roman church and on repression in the Netherlands, spoken in the voice of an eager Catholic who means the opposite.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 397,
+     "words": "Een fransch theologant, Gentiaan Hervet"
+    },
+    {
+     "line": 922,
+     "words": "clagers der Ketteren ende Hugenoosen"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "caution",
+   "statement": "Praise, insults and calls for burning are ironic. A line quoted on its own would give the reverse of the author's view.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 1198,
+     "words": "Ketters zijn, ende moeten verbrant worden"
+    },
+    {
+     "line": 411,
+     "words": "Terwijl hij den schijn aan"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "Written in sixteenth-century Dutch, with Latin phrases and many marginal citations of Scripture, church law and Catholic writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6,
+     "words": "Language: nld"
+    },
+    {
+     "line": 1089,
+     "words": "hande bloemkens by een geraept is, so hebbe ick het selve"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The 1858 Brussels edition follows the 1597 printing, marks Marnix's later additions with square brackets and gives variants in notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 582,
+     "words": "In onzen herdruk hebben wij de uitgave van 1597 gevolgd"
+    },
+    {
+     "line": 603,
+     "words": "in den tekst duidt de bijvoegsels aan"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "A printer's note says Marnix revised and enlarged his copy so much that it seemed a new work, close to his French Tableau.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 734,
+     "words": "hy met sijn eygen hant deurgaens oversien, ende alsoo verrijckt ende verbe"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The 1858 introduction, signed A. W., praises Marnix as one of the great men of his century. It is an admirer's view.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 264,
+     "words": "Marnix was een der grootste mannen dier xvie"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "relationship",
+   "statement": "The volume also prints a short question-and-answer summary of the Christian religion, said to be found among Marnix's papers, and patriotic songs.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 22005,
+     "words": "Dit Boecxken is ghevonden onder de Schriften van wijlen de Heer van"
+    },
+    {
+     "line": 23068,
+     "words": "Wilhelmus van Nassouwe,"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a stated place of writing: the introduction, lines 188-677, and the front matter and dedication, lines 689-1180"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Dedication to Sonnius: what the reformers wanted and how they were met",
+   "ref": "Dedication, pages 9-13",
+   "lines": [
+    894,
+    1048
+   ],
+   "anchor": {
+    "line": 982,
+    "words": "men wilde anders"
+   },
+   "speaker": "The mock-Catholic narrator, Rabbotenu",
+   "questions": [
+    "C9.S5",
+    "C5.S1d"
+   ],
+   "establishes": "Ironically thanking the bishop, it lists the reform demands (Bible, Christ alone, two sacraments) and credits inquisition, banishment and gallows with saving Rome.",
+   "limit": "A hostile satirist's summary of both sides. The list shows what he wanted readers to see as the issue, not a neutral record."
+  },
+  {
+   "id": "p2",
+   "label": "Why heretics must be burned",
+   "ref": "Part 1, chapter I, pages 17-20",
+   "lines": [
+    1195,
+    1312
+   ],
+   "anchor": {
+    "line": 1198,
+    "words": "Ketters zijn, ende moeten verbrant worden"
+   },
+   "speaker": "The mock-Catholic narrator, Rabbotenu",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "The narrator condemns Protestants who say the church is those made holy by faith in Christ, and argues from the burned vine branches of John's Gospel that they must be burned.",
+   "limit": "Irony throughout: the argument is set up to look absurd. It is not a Catholic author's own statement."
+  },
+  {
+   "id": "p3",
+   "label": "Those who opposed Rome before, and what happened to them",
+   "ref": "Part 1, chapter I, pages 25-27",
+   "lines": [
+    1472,
+    1600
+   ],
+   "anchor": {
+    "line": 1540,
+    "words": "sijn leere met Schriften te verdedighen"
+   },
+   "speaker": "The mock-Catholic narrator, Rabbotenu",
+   "questions": [
+    "C9.S5",
+    "C6.S4"
+   ],
+   "establishes": "It runs through Wyclif, Hus, the Albigensians and others as heretics rightly burned or hunted, thereby offering the Reformed a line of forerunners.",
+   "limit": "A polemical genealogy, partly in later bracketed additions. Its dates and numbers are not checked history."
+  },
+  {
+   "id": "p4",
+   "label": "The church may add to and take from Scripture",
+   "ref": "Part 1, chapter II, pages 30-33",
+   "lines": [
+    1692,
+    1830
+   ],
+   "anchor": {
+    "line": 1703,
+    "words": "de authoriteyt der Kercken souden willen sluy"
+   },
+   "speaker": "The mock-Catholic narrator, Rabbotenu",
+   "questions": [
+    "C5.S1d",
+    "C6.S4"
+   ],
+   "establishes": "Mocking the claim that the church's authority exceeds Scripture, it cites the altered numbering of the commandments and the cup withheld from lay people.",
+   "limit": "A Protestant satirist's account of Catholic teaching. It is not how Catholic theologians stated their own case."
+  },
+  {
+   "id": "p5",
+   "label": "Catholic doctors quarrel over 'this is my body'",
+   "ref": "Part 2, chapter V, pages 168-170",
+   "lines": [
+    6993,
+    7110
+   ],
+   "anchor": {
+    "line": 7009,
+    "words": "sy selve onder malcanderen hier over kijven"
+   },
+   "speaker": "The mock-Catholic narrator, Rabbotenu",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "It shows Catholic teachers disagreeing about when and how the words of the meal take effect, while all holding transubstantiation.",
+   "limit": "Chosen to embarrass. The quoted hymn and authors need checking before being used as Catholic statements."
+  },
+  {
+   "id": "p6",
+   "label": "Purgatory proved from Scripture",
+   "ref": "Part 2, chapter VIII, pages 224-226",
+   "lines": [
+    9213,
+    9325
+   ],
+   "anchor": {
+    "line": 9215,
+    "words": "Het Vaghevyer dan heeft oocksijnen grondt"
+   },
+   "speaker": "The mock-Catholic narrator, Rabbotenu",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "A mock proof from 1 Corinthians 3: it is enough that Rome read Paul this way, even if the heretics and old Fathers read him otherwise.",
+   "limit": "Satire of the argument from church authority; not a fair statement of the doctrine."
+  },
+  {
+   "id": "p7",
+   "label": "Proofs for worshipping images",
+   "ref": "Part 2, chapter XIII, pages 278-281",
+   "lines": [
+    11385,
+    11475
+   ],
+   "anchor": {
+    "line": 11385,
+    "words": "Nu willen wy vao de aenbiddinghe der beelden"
+   },
+   "speaker": "The mock-Catholic narrator, Rabbotenu",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "It offers texts said to come from the Second Council of Nicaea, such as Jacob's staff and the cherubim, and makes their use for images look ridiculous.",
+   "limit": "The council's arguments are reported through an opponent, selected and coloured. Do not quote them as the council's words."
+  },
+  {
+   "id": "p8",
+   "label": "Rome's fees for sins, set against Geneva",
+   "ref": "Reply to the letter's sixth point, chapter VI",
+   "lines": [
+    19436,
+    19523
+   ],
+   "anchor": {
+    "line": 19480,
+    "words": "behoudelijck altijdt, dat men de taxatie"
+   },
+   "speaker": "The mock-Catholic narrator, Rabbotenu",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "It says Rome welcomes anyone who pays the penitentiary's fees and lists prices for grave sins, and hints that Geneva punishes Roman vices with death.",
+   "limit": "A polemic using a fee list it cites from a jurist. It does not show how penance was actually given."
+  }
+ ]
+}

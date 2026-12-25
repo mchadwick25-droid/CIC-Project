@@ -227,7 +227,7 @@
    "id": "c12",
    "field": "relationship",
    "statement": "Scully's 1907 English of the Meditation, sermons and the Dutch piece, made from Pohl's edition, is also held.",
-   "basis": "editor",
+   "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
     {
@@ -289,7 +289,7 @@
    "ref": "Meditation on the Incarnation, opening",
    "lines": [
     539,
-    640
+    648
    ],
    "anchor": {
     "line": 544,
@@ -359,7 +359,7 @@
     "C6.S8"
    ],
    "establishes": "The early church's unity is held up, helped by giving up private property and obedience, commended especially to religious and prelates; murmuring and imperfect members should not scandalize the weak.",
-   "limit": "A sermon's idealized picture drawn from Acts, applied to the writer's own world. It also says suffering lessens purgatorial penalty."
+   "limit": "A sermon's idealized picture drawn from Acts, applied to the writer's own world. It also says earthly miseries borne patiently lessen purgatorial penalty."
   },
   {
    "id": "p5",

@@ -1,0 +1,465 @@
+{
+ "schema_version": 1,
+ "work_key": "theologia-germanica-theologia-germanica-winkworth1/theologia-germanica-winkworth-s-translation",
+ "file": "theologia-germanica_theologia-germanica_winkworth1893.txt",
+ "title": "Theologia Germanica (Susanna Winkworth's English translation)",
+ "row_ids": [
+  "theologia-germanica_theologia-germanica_winkworth1893--theologia-germanica-english-of-the-treatise-luther-printed",
+  "theologia-germanica_theologia-germanica_winkworth1893--theologia-germanica-winkworth-s-translation"
+ ],
+ "work_lines": [
+  60,
+  8800
+ ],
+ "in_brief": "An anonymous German treatise on giving up self-will and living Christ's life, in Susanna Winkworth's English from Pfeiffer's manuscript edition. Its old preface credits a priest of the Teutonic Order in Frankfurt. This 1893 printing carries nineteenth-century prefaces that give their own readings of it.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "Winkworth quotes the old preface, which says the writer was of the Teutonic Order, a priest and warden in the Order's house in Frankfurt.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1364,
+     "words": "writer “was of the Teutonic order, a"
+    },
+    {
+     "line": 1365,
+     "words": "priest and a warden in the house of the"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Winkworth says the author is unknown and efforts to discover him have failed. Some, disregarding the preface, have ascribed the book to Tauler.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 567,
+     "words": "As has been stated, the author of"
+    },
+    {
+     "line": 534,
+     "words": "Wious endeavours to discover ^ him"
+    },
+    {
+     "line": 1374,
+     "words": "some, disregarding its authority, have"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Winkworth reasons that it was probably written after Tauler was already well known; her year is damaged in the scan. Pfeiffer, in the German edition, puts it at the century's end.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1347,
+     "words": "T he book befora.. us was probably"
+    },
+    {
+     "line": 1349,
+     "words": "r efers to Ta uler. as already well known"
+    },
+    {
+     "file": "theologia-germanica_theologia-deutsch-gmh_pfeiffer1851.txt",
+     "line": 508,
+     "words": "Schluß dieſes Jahrhunderts geſetzt werden."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "The old preface, read here in the German edition, says the book teaches how to tell true friends of God from false free spirits who harm the holy church.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "theologia-germanica_theologia-deutsch-gmh_pfeiffer1851.txt",
+     "line": 625,
+     "words": "wie und wa mit man erkennen muge die warhaf⸗"
+    },
+    {
+     "file": "theologia-germanica_theologia-deutsch-gmh_pfeiffer1851.txt",
+     "line": 627,
+     "words": "ungerechten valſchen frien geiſte, die"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "perspective",
+   "statement": "Winkworth places the author among the Friends of God, who taught self-surrender and the rejection of religion built on fear or reward, while keeping the church's precepts.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 571,
+     "words": "attached to the Wurtzburg"
+    },
+    {
+     "line": 1175,
+     "words": "chief seats. Their distinguishing doctrines"
+    },
+    {
+     "line": 1161,
+     "words": "the contrary, they carefully observed all"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a devotional treatise in headed chapters on what is perfect and partial, sin as self-claiming, obedience, and union with God through Christ's life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2229,
+     "words": "Of that M is perfect and that which is in part"
+    },
+    {
+     "line": 2386,
+     "words": "Of what Bin is, and how we must not take unto"
+    },
+    {
+     "line": 8637,
+     "words": "wit, by Christ, into Eternal Life."
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "language",
+   "statement": "The original is German. Luther, in the preface Winkworth quotes, warns readers not to take offence at its bad German and uncouth words.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 437,
+     "words": "one warned who readeth this little book"
+    },
+    {
+     "line": 439,
+     "words": "own hurt, at its bad German, or its"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "edition",
+   "statement": "Winkworth translated from Pfeiffer's print of a Würzburg manuscript, correcting one or two places from Luther's text. Passages missing from Luther's editions stand in brackets.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 549,
+     "words": "the translator indisputably superior to"
+    },
+    {
+     "line": 560,
+     "words": "merely correcting from the former, one"
+    },
+    {
+     "line": 563,
+     "words": "The passages not"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Winkworth says Luther was the only authority for the text until about 1850, when Professor Reuss found a manuscript at Würzburg that holds passages Luther's editions lack.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 537,
+     "words": "last few years, Luther was our sole"
+    },
+    {
+     "line": 539,
+     "words": "about 1850, a manuscript of it was"
+    },
+    {
+     "line": 546,
+     "words": "Luther’s time, and it also contains some"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "Luther's preface says that next to the Bible and St. Augustine no book he had met had taught him more about God, Christ, man and all things.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 453,
+     "words": "that next to the Bible and"
+    },
+    {
+     "line": 454,
+     "words": "St. Augustine, no book hath ever come"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "occasion",
+   "statement": "Bunsen's letter recalls that Winkworth said their conversations of 1851 led her to study Tauler and this book. That concerns the English version, not the original.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1434,
+     "words": "time, that you had been led to study"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "perspective",
+   "statement": "Kingsley's preface reads the book for Victorian English readers, commends its view of sin and righteousness, and says he does not agree with all of it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 254,
+     "words": "Not that I agree with all which is to"
+    },
+    {
+     "line": 255,
+     "words": "be found in tWs book. It is for its noble"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "Bunsen's letter says the Friends of God prepared for the Reformation by teaching justification by faith alone. Pfeiffer, in the German edition, finds nothing reforming in the book.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1585,
+     "words": "By teaching that man is justified by"
+    },
+    {
+     "line": 1588,
+     "words": "eformation ; by teaching that this faith"
+    },
+    {
+     "file": "theologia-germanica_theologia-deutsch-gmh_pfeiffer1851.txt",
+     "line": 586,
+     "words": "nichts reformatoriſches oder mit der katholiſchen Lehre im Widerſpruch"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "This scan is uncorrected: the old preface before chapter I is badly garbled, page heads interrupt sentences and some dates are lost. Check quotations against page images.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2195,
+     "words": "iittle 93 oo& t|)e am dBtemal"
+    },
+    {
+     "line": 544,
+     "words": "This Manuscript dates from"
+    },
+    {
+     "line": 1347,
+     "words": "T he book befora.. us was probably"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "transmission",
+   "statement": "For chapter 13 Winkworth's note says Luther's edition has a different, shorter passage in place of the rest of the chapter.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3598,
+     "words": "Here Luther’s Edition has the following passage instead"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "audience",
+   "looked_in": "the old preface (lines 2191-2207), chapters 1-13, the last three chapters and Winkworth's introduction (lines 412-1400)"
+  },
+  {
+   "field": "occasion",
+   "looked_in": "for the original treatise: the old preface, the opening and closing chapters and Winkworth's introduction (lines 412-1400)"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A foretaste of eternal life in this body",
+   "ref": "ch. 7-8",
+   "lines": [
+    2774,
+    2966
+   ],
+   "anchor": {
+    "line": 2878,
+    "words": "possU)Ie for the soul, while it isl"
+   },
+   "speaker": "The treatise's author, citing Dionysius and an unnamed master",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The soul's two eyes cannot work at once. A soul freed from images and creatures may glimpse eternity and taste union with God in this life.",
+   "limit": "One contemplative treatise's teaching; it grants that many deny this is possible."
+  },
+  {
+   "id": "p2",
+   "label": "Blessedness must be known within oneself",
+   "ref": "ch. 9",
+   "lines": [
+    2974,
+    3105
+   ],
+   "anchor": {
+    "line": 3022,
+    "words": "make use of us. . [For, of a truth,"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Learning what holy people did is good, but knowing oneself and what God is doing within is far better; God's works outside me cannot make me blessed.",
+   "limit": "Devotional teaching on inward experience; it still calls learning about holy people profitable."
+  },
+  {
+   "id": "p3",
+   "label": "Sin as claiming for oneself, and how it heals",
+   "ref": "ch. 2-3",
+   "lines": [
+    2384,
+    2505
+   ],
+   "anchor": {
+    "line": 2439,
+    "words": "apple that he was lost, or fell. I say,"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C4.S1",
+    "C4.S3"
+   ],
+   "establishes": "Adam fell by claiming something as his own, not by the apple. Healing needs God made man in me; I can only yield, and self-will hinders him.",
+   "limit": "One author's account of fall and restoration, not a church definition; it says nothing here about inherited guilt."
+  },
+  {
+   "id": "p4",
+   "label": "Brought into hell and taken to heaven",
+   "ref": "ch. 11",
+   "lines": [
+    3214,
+    3431
+   ],
+   "anchor": {
+    "line": 3298,
+    "words": "This is what is meant by true"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "A person who sees their own sin feels justly damned and cannot be comforted; God does not forsake them. Such hell and heaven alternate in this life.",
+   "limit": "Language for inner states in repentance, not teaching on hell after death. It is not advice on mental illness."
+  },
+  {
+   "id": "p5",
+   "label": "The peace Christ left is inward",
+   "ref": "ch. 12",
+   "lines": [
+    3434,
+    3548
+   ],
+   "anchor": {
+    "line": 3468,
+    "words": "these words Christ did not mean a bodily"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C14.S8"
+   ],
+   "establishes": "Christ did not promise outward ease, since his disciples suffered. No one lives without trouble; yield to it and seek the heart's peace.",
+   "limit": "Devotional counsel on bearing trouble; it does not explain why God allows suffering."
+  },
+  {
+   "id": "p6",
+   "label": "Loving Christ's life without seeking reward",
+   "ref": "ch. 38-39",
+   "lines": [
+    6130,
+    6349
+   ],
+   "anchor": {
+    "line": 6171,
+    "words": "in order to serve any end, or to get"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "Christ's life is taken up from love, not reward. The enlightened keep order and law gladly, knowing their salvation does not hang on them.",
+   "limit": "The author sorts people into four kinds; the constrained, the hirelings and the free spirits appear only as he sees them."
+  },
+  {
+   "id": "p7",
+   "label": "Humility, and why law and order are kept",
+   "ref": "ch. 26",
+   "lines": [
+    4819,
+    4941
+   ],
+   "anchor": {
+    "line": 4926,
+    "words": "So order, laws, precepts and the like"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C4.S1"
+   ],
+   "establishes": "The poor in spirit claim no rights and do not despise law and holy customs; the perfect keep them alongside those who know nothing better.",
+   "limit": "One author's answer to talk of freedom from law; the passage also says the perfect are under no law."
+  },
+  {
+   "id": "p8",
+   "label": "Christ's life, and receiving Christ in the sacrament",
+   "ref": "ch. 45",
+   "lines": [
+    7441,
+    7503
+   ],
+   "anchor": {
+    "line": 7496,
+    "words": "received this life in the Holy Sacrament,"
+   },
+   "speaker": "The treatise's author",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Where Christ's life is, Christ dwells; whoever has received this life in the sacrament has truly received Christ, in the measure of that life.",
+   "limit": "A passing sentence on the sacrament in a chapter about Christ's life, not a full teaching on the eucharist."
+  }
+ ]
+}

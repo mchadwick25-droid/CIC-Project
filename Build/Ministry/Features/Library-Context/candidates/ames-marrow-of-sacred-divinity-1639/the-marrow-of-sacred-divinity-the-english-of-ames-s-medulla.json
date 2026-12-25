@@ -1,0 +1,391 @@
+{
+ "schema_version": 1,
+ "work_key": "ames-marrow-of-sacred-divinity-1639/the-marrow-of-sacred-divinity-the-english-of-ames-s-medulla",
+ "file": "ames_marrow-of-sacred-divinity_1639.txt",
+ "title": "William Ames, The Marrow of Sacred Divinity (English, London 1639)",
+ "row_ids": [
+  "ames_marrow-of-sacred-divinity_1639--the-marrow-of-sacred-divinity-the-english-of-ames-s-medulla-2",
+  "ames_marrow-of-sacred-divinity_1639--the-marrow-of-sacred-divinity-the-english-of-ames-s-medulla"
+ ],
+ "work_lines": [
+  61,
+  19416
+ ],
+ "in_brief": "A short, ordered system of theology by William Ames, sometime professor at Franeker, put from Latin into English. It treats faith, then obedience, in numbered points with Scripture references. It argues for covenanted congregations, infant baptism and the Lord's Day. The scan is rough and needs checking against page images.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title page names William Ames, sometime doctor and professor of divinity at the university of Franeker in Friesland. The scan garbles the letters.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 66,
+     "words": "William  Am  e  s"
+    },
+    {
+     "line": 68,
+     "words": "profciTor  of  Divinity  in  the  famous"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "language",
+   "statement": "The title page says the book was translated out of the Latin for readers not acquainted with foreign languages.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 72,
+     "words": "Tranflated  out  of  the  l^tine"
+    },
+    {
+     "line": 73,
+     "words": "are  not  acquairttgd  with  ftrange  Tongues"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The year on the title page is unreadable in this scan; the library's catalogue details give 1639.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 94,
+     "words": "LONDON,    7^3^"
+    },
+    {
+     "line": 4,
+     "words": "Publication Date: 1639 (host catalogue"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "London printing by Edward Griffin for Henry Overton, stated on the title page to be published by order of the House of Commons, with summary tables and a table of hard words.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 92,
+     "words": "order  ftom  thf  Honorable"
+    },
+    {
+     "line": 95,
+     "words": "EdwardGrijfiH  ior  Henry  Overton"
+    },
+    {
+     "line": 75,
+     "words": "eertaine  Tables  reprelentiiig"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a compact body of divinity set out in method as numbered points with Scripture proofs, in two books: faith, then observance towards God.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 357,
+     "words": "two  parts  of  Divinity"
+    },
+    {
+     "line": 9845,
+     "words": "Tbffs  much  sfthefirji  fart"
+    },
+    {
+     "line": 119,
+     "words": "the  fum  of"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "In his preface the author defends writing a short, ordered compend: some want large volumes, but not all readers have the leisure for them, and method helps understanding and memory.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "diflikc  this  whole  manner  of  writing"
+    },
+    {
+     "line": 123,
+     "words": "all  have  not  fo  great  leafure"
+    },
+    {
+     "line": 149,
+     "words": "they  remove  the  art  of"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "audience",
+   "statement": "The author hopes at least a few readers will find here something to instruct and stir them to piety; he expects some unskilled readers to call it obscure.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 177,
+     "words": "who  may  here  find  fomething"
+    },
+    {
+     "line": 183,
+     "words": "1  cannot  but  cxped  to  be  blamed"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "perspective",
+   "statement": "It defines divinity as the teaching of living to God, holds its principles come by revelation, and calls it practical rather than speculative.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 247,
+     "words": "Ivinity  h  the  doSrine  of  living"
+    },
+    {
+     "line": 257,
+     "words": "Natnreand  humane  invention"
+    },
+    {
+     "line": 326,
+     "words": "is  prafticall^and  not  a  (peculacive"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "It speaks for a congregational church order: ordinary ministers are elders of one congregation, and diocesan and higher bishops are merely human creations.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 9305,
+     "words": "arc  not  OccumcnicallsNationall"
+    },
+    {
+     "line": 9310,
+     "words": "Thofi  tranfcendent  members"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "relationship",
+   "statement": "The author says he hopes, God permitting, to treat practical questions of conscience more fully in a separate treatise.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 221,
+     "words": "fhall  indeavour  to  fatisfie  them  hereafter"
+    },
+    {
+     "line": 224,
+     "words": "God  give  leave)  in  a  particular  Trcatile"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "caution",
+   "statement": "The scan reads long s as f, breaks and merges words, and mixes margin references into lines. Check every quotation against page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 72,
+     "words": "Tranflated  out  of  the  l^tine"
+    },
+    {
+     "line": 247,
+     "words": "Ivinity  h  the  doSrine"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "date",
+   "looked_in": "when the Latin was written or first printed: title page and preface, lines 61-236"
+  },
+  {
+   "field": "authorship",
+   "looked_in": "the English translator's name: title page and preface, lines 61-236"
+  },
+  {
+   "field": "place",
+   "looked_in": "where Ames wrote it: title page and preface, lines 61-236"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Theology is living to God",
+   "ref": "Book I, chs. 1-2",
+   "lines": [
+    239,
+    409
+   ],
+   "anchor": {
+    "line": 247,
+    "words": "Ivinity  h  the  doSrine  of  living"
+   },
+   "speaker": "Ames, in the unnamed translator's English",
+   "questions": [
+    "C5.S1e"
+   ],
+   "establishes": "Divinity is taught by revelation, is about living according to God's will to his glory, has its seat in the will, and divides into faith and observance.",
+   "limit": "A definition at the head of one school system, not a report of how ordinary believers lived."
+  },
+  {
+   "id": "p2",
+   "label": "Predestination, election and reprobation",
+   "ref": "Book I, ch. 25",
+   "lines": [
+    5406,
+    5719
+   ],
+   "anchor": {
+    "line": 5553,
+    "words": "Eleftion  is  the  predeftination"
+   },
+   "speaker": "Ames, in the unnamed translator's English",
+   "questions": [
+    "C4.S3"
+   ],
+   "establishes": "God predestines some people to show his grace and others to show his justice, by his will alone. Election causes salvation; reprobation, he says, is not properly the cause of damnation or sin.",
+   "limit": "One Reformed theologian's account. Page headers and margin figures interrupt sentences."
+  },
+  {
+   "id": "p3",
+   "label": "The church as a covenanted congregation",
+   "ref": "Book I, ch. 32",
+   "lines": [
+    7209,
+    7419
+   ],
+   "anchor": {
+    "line": 7308,
+    "words": "This  bond  is  a  covenant"
+   },
+   "speaker": "Ames, in the unnamed translator's English",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "A particular church is believers joined by a covenant, explicit or implied. None is rightly admitted without confessing faith and promising obedience; believers' children count as members, though not such perfect ones.",
+   "limit": "A theory of what a church is; it does not describe any particular congregation."
+  },
+  {
+   "id": "p4",
+   "label": "Scripture: inspiration, apocrypha, translation",
+   "ref": "Book I, ch. 34",
+   "lines": [
+    7662,
+    7963
+   ],
+   "anchor": {
+    "line": 7949,
+    "words": "doc  not  pertaine  to  the  divine  CaBoa"
+   },
+   "speaker": "Ames, in the unnamed translator's English",
+   "questions": [
+    "C5.S1a",
+    "C5.S1d",
+    "C5.S3a",
+    "C5.S6b"
+   ],
+   "establishes": "Scripture is wholly inspired and a complete rule without tradition; the apocrypha are outside the canon; it should be translated, though no version is free from error.",
+   "limit": "A polemical Protestant position; its historical claims about the apocrypha are Ames's arguments."
+  },
+  {
+   "id": "p5",
+   "label": "How a minister should preach",
+   "ref": "Book I, ch. 35",
+   "lines": [
+    7969,
+    8408
+   ],
+   "anchor": {
+    "line": 8081,
+    "words": "That  the  Will  of  God  may  be  propounded"
+   },
+   "speaker": "Ames, in the unnamed translator's English",
+   "questions": [
+    "C7.S4"
+   ],
+   "establishes": "Preaching opens the text, draws doctrine and applies it to hearers' consciences, without show of learning, rarely quoting human authorities and using no Latin, Greek or Hebrew the people cannot understand.",
+   "limit": "Rules for preachers, showing an ideal; not evidence of how sermons were actually preached."
+  },
+  {
+   "id": "p6",
+   "label": "Elders of one congregation, not diocesan bishops",
+   "ref": "Book I, ch. 39",
+   "lines": [
+    9253,
+    9371
+   ],
+   "anchor": {
+    "line": 9305,
+    "words": "arc  not  OccumcnicallsNationall"
+   },
+   "speaker": "Ames, in the unnamed translator's English",
+   "questions": [
+    "C6.S1"
+   ],
+   "establishes": "Bishops over many churches are a human invention. Synods may help but cannot take away a congregation's liberty; the church elects its minister, who may not be put out without just cause.",
+   "limit": "Argument against hierarchy by one side of a church dispute, not an account of how churches were in fact governed."
+  },
+  {
+   "id": "p7",
+   "label": "Why infants of the faithful are baptised",
+   "ref": "Book I, ch. 40",
+   "lines": [
+    9380,
+    9505
+   ],
+   "anchor": {
+    "line": 9459,
+    "words": "inftnts  of  the  faithfull  arenot"
+   },
+   "speaker": "Ames, in the unnamed translator's English",
+   "questions": [
+    "C7.S1"
+   ],
+   "establishes": "Infants of believers share the covenant made with Abraham, baptism succeeds circumcision, and water may be applied by dipping or sprinkling.",
+   "limit": "Doctrine and argument, not a record of practice. The scan's chapter number is damaged."
+  },
+  {
+   "id": "p8",
+   "label": "The Lord's Day as a lasting divine command",
+   "ref": "Book II, ch. 15",
+   "lines": [
+    14552,
+    15055
+   ],
+   "anchor": {
+    "line": 14966,
+    "words": "firft  day,  this  was  not  done  by  humane"
+   },
+   "speaker": "Ames, in the unnamed translator's English",
+   "questions": [
+    "C7.S6"
+   ],
+   "establishes": "Keeping one day in seven is an unchangeable duty, grounded in creation and the Decalogue; the change to the first day rests on divine authority, probably Christ's own.",
+   "limit": "A contested position argued against several opposing views; it shows the teaching, not how the day was kept."
+  }
+ ]
+}

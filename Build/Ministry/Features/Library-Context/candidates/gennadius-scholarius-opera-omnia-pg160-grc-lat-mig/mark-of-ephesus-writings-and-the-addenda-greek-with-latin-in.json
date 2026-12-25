@@ -95,7 +95,7 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "A notice quoted before the writings reports a manuscript note that the dialogue on the addition to the creed was written in April 1442.",
+   "statement": "A notice quoted before the writings reports a manuscript note dating the dialogue on the addition to the creed to April of the year 6951, which it reckons as 1442.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -133,7 +133,7 @@
   {
    "id": "c7",
    "field": "language",
-   "statement": "The pieces read here are printed in Greek with a Latin version alongside.",
+   "statement": "The pieces are in Greek. Most have a Latin version alongside, but the letter to Isidore on life's appointed term is given here in Greek alone.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -144,6 +144,10 @@
     {
      "line": 99689,
      "words": "Honoratissime in hieromonachis"
+    },
+    {
+     "line": 110760,
+     "words": "Τὸ μὲν οὖν ζητούμενον"
     }
    ]
   },
@@ -175,7 +179,7 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The volume's index places a confession of faith and a letter to all Orthodox at column 1091. That column is out of sequence or lacking where expected, and the dialogue begins mid-sentence.",
+   "statement": "The index places a confession and a letter to all Orthodox at column 1091, and a dying defence at 1099. Those columns were not found in sequence here, and the dialogue opens mid-sentence.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -186,6 +190,10 @@
     {
      "line": 112469,
      "words": "Epistola ad ompes orthodoxos. 1091"
+    },
+    {
+     "line": 112479,
+     "words": "Marci metropolita Ephesii A pología"
     },
     {
      "line": 99910,
@@ -277,6 +285,27 @@
      "words": "Gennadius quinque libellos de divina providentia"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Mark's dying words to Scholarius, and a deathbed speech refusing communion with the unionist patriarch even at his own funeral, are printed earlier in the volume, among Scholarius's works.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47271,
+     "words": "VERBA MARCI EPHESII] MORIENTIS"
+    },
+    {
+     "line": 47644,
+     "words": "Dicta ex tempore instante"
+    },
+    {
+     "line": 47663,
+     "words": "ipsius communionem. Ne vero"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -291,7 +320,7 @@
    "label": "What consecrates the Eucharist",
    "ref": "On consecration",
    "lines": [
-    98575,
+    98584,
     98982
    ],
    "anchor": {
@@ -302,7 +331,7 @@
    "questions": [
     "C7.S2"
    ],
-   "establishes": "Mark argues from liturgies and Fathers that the Lord's words are recalled, but the priest's following prayer and blessing, with the Spirit's power, change the gifts into Christ's body and blood.",
+   "establishes": "Mark argues from liturgies and Fathers that the Lord's words are recalled and lend their power, but the priest's following prayer and blessing, with the Spirit's power, change the gifts into Christ's body and blood.",
    "limit": "One side of a Greek and Latin dispute. His ascription of liturgies to Clement and James is evidence of what he held, not proof of their age."
   },
   {
@@ -415,11 +444,10 @@
    },
    "speaker": "Mark, answering the priest-monk Isidore",
    "questions": [
-    "C4.S3",
-    "C12.S4"
+    "C4.S3"
    ],
    "establishes": "Mark weighs both sides. He concludes that not every life has a fixed term or every death is predestined, though the death of the righteous, God's friends, is.",
-   "limit": "One bishop's theological answer to one inquirer, arguing from Basil and others. It is not a rule of his church."
+   "limit": "One bishop's answer to one inquirer. He sides with Anastasius of Sinai and explains Basil's words on fixed terms as meant only of the best believers. The text here is Greek only."
   }
  ]
 }

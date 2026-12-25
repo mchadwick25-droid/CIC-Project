@@ -1,0 +1,376 @@
+{
+ "schema_version": 1,
+ "work_key": "wright-political-poems-and-songs-v2-1861/jack-upland-friar-daw-topias-s-reply-with-jack-upland-s-rejo",
+ "file": "wright_political-poems-and-songs-v2_1861.txt",
+ "title": "Jack Upland, Friar Daw Topias's Reply with Jack Upland's Rejoinder, and verses On the Lollards (Wright, 1861)",
+ "row_ids": [
+  "wright_political-poems-and-songs-v2_1861--jack-upland-friar-daw-topias-s-reply-with-jack-upland-s"
+ ],
+ "work_lines": [
+  4507,
+  11991
+ ],
+ "in_brief": "A Wycliffite challenge to the friars, a friar's answer and a Wycliffite comeback, all in Middle English, with a short Latin exchange of verses for and against the Lollards. The editor, Wright, dates the English pieces to 1401. Names used by the speakers do not settle who wrote them.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "Jack Upland is a string of questions put to a friar. A reply under the name Friar Daw Topias and a rejoinder answer it, point by point.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4680,
+     "words": "in reason and holy writ"
+    },
+    {
+     "line": 11179,
+     "words": "Johannern Walssinghaon"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The first piece speaks as Jack Upland and the reply as Friar Daw. A closing Latin note to the reply connects Daw with a John Walsingham; authorship is otherwise unsettled.",
+   "basis": "text",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 4513,
+     "words": "make my mone to very"
+    },
+    {
+     "line": 11178,
+     "words": "Explicit dictamen fratris Daw Topias"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "Wright dates all three English pieces to 1401, because the rejoinder speaks of the recent hanging of traitor friars by Henry IV.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 821,
+     "words": "alludes to an event as then recent"
+    },
+    {
+     "line": 4563,
+     "words": "certain traitorous friars"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "Jack Upland addresses God and all true people in Christ, then challenges a friar directly. Wright judges the poem was meant to circulate among the common people.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4513,
+     "words": "make my mone to very"
+    },
+    {
+     "line": 807,
+     "words": "to be circulated among the populace"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "Jack Upland sets out to question the friars because they claim to be the church's greatest clerks and next to Christ in living.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4663,
+     "words": "And for that freers challenge"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "perspective",
+   "statement": "The pieces are partisan on both sides: Jack attacks the friars as Antichrist's disciples, and Daw calls the Lollards heretics. Neither is a neutral account.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4515,
+     "words": "that Antichrist and his disciples"
+    },
+    {
+     "line": 9730,
+     "words": "but thou and thi secte"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "transmission",
+   "statement": "Wright knew no manuscript of Jack Upland. He prints it from early black-letter editions of Chaucer, where the old editor had altered the wording and lost much of the verse.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 824,
+     "words": "no manuscript appears now to be"
+    },
+    {
+     "line": 4544,
+     "words": "I give it verbatim"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The reply and rejoinder survive in a Bodleian manuscript: the friar's poem fills the page and the Lollard answer is written smaller in the margins.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 831,
+     "words": "preserved in a contemporary manuscript"
+    },
+    {
+     "line": 834,
+     "words": "written in a smaller hand"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "Wright's Rolls Series text of 1861 divides Jack Upland into verse lines on his own reading of the rhythm. The held scan is uncorrected and often misreads letters.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4544,
+     "words": "I give it verbatim"
+    },
+    {
+     "line": 9,
+     "words": "Nothing was corrected, re-spaced or retyped"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The three main pieces are in Middle English. The verses on the Lollards are in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4513,
+     "words": "make my mone to very"
+    },
+    {
+     "line": 11978,
+     "words": "Gens Lollardorum gens est"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "The reply calls Wyclif the master of Jack's side and a fallen star; the rejoinder defends him. Daw also charges Jack with holding Wyclif's teaching on the sacrament.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6995,
+     "words": "was Wiclif, tour maister"
+    },
+    {
+     "line": 10705,
+     "words": "with Wiclyf tour maistir"
+    },
+    {
+     "line": 7072,
+     "words": "a vertuouse man"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "In the reply-and-rejoinder pages the two speakers' lines are printed one after another, with scan marks where the speaker changes. Check who is speaking before quoting.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 9587,
+     "words": "Daw, here thou blaberist togedir"
+    },
+    {
+     "line": 9558,
+     "words": "thei ben bastard braunches"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The Latin verses on the Lollards are placed by Wright in the reign of Henry V, with some caution.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 11985,
+     "words": "to the reign of Ilenn- V"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "Wright's introduction, lines 755-1100, and the notes to the pieces, lines 4525-4600 and 6130-6170"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Jack Upland's challenge to the friars",
+   "ref": "Jack Upland, opening and first questions",
+   "lines": [
+    4513,
+    4800
+   ],
+   "anchor": {
+    "line": 4663,
+    "words": "And for that freers challenge"
+   },
+   "speaker": "Jack Upland",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "Jack calls the friars the worst of Antichrist's sects, says they claim power to sell heaven and hell, and demands answers grounded in reason and holy writ.",
+   "limit": "A polemic from one side. It shows what a critic charged, not what friars held. The text is from a much altered printing."
+  },
+  {
+   "id": "p2",
+   "label": "Children drawn into orders, and the poor passed over",
+   "ref": "Jack Upland, questions 14-17",
+   "lines": [
+    4960,
+    5075
+   ],
+   "anchor": {
+    "line": 4960,
+    "words": "Why steal ye mens children"
+   },
+   "speaker": "Jack Upland",
+   "questions": [
+    "C10.S6",
+    "C14.S6"
+   ],
+   "establishes": "Jack accuses friars of taking children into their orders, imprisoning brothers who follow God's law, and seeking the confessions and burials of the rich over the poor.",
+   "limit": "Charges put as questions by an opponent. Wright says the taking of children is well attested elsewhere; the other charges are Jack's."
+  },
+  {
+   "id": "p3",
+   "label": "Against letters of fraternity",
+   "ref": "Jack Upland, questions 28-29",
+   "lines": [
+    5481,
+    5546
+   ],
+   "anchor": {
+    "line": 5481,
+    "words": "28. Why be ye so hardie"
+   },
+   "speaker": "Jack Upland",
+   "questions": [
+    "C4.S7"
+   ],
+   "establishes": "Friars cannot promise others a share in their merits: they cannot know who will be saved, and God gives each what he is worthy of without their say.",
+   "limit": "One Wycliffite argument against one practice. It does not set out a whole teaching on merit or salvation."
+  },
+  {
+   "id": "p4",
+   "label": "Fine friaries and homeless people",
+   "ref": "Reply and rejoinder, on costly houses",
+   "lines": [
+    8631,
+    8780
+   ],
+   "anchor": {
+    "line": 8631,
+    "words": "Fforthermore thou spekest"
+   },
+   "speaker": "Friar Daw first, then Jack Upland in reply",
+   "questions": [
+    "C10.S6"
+   ],
+   "establishes": "Daw asks why Jack houses his sheep and horse but not the poor. Jack answers that he grudges no modest building, but friars built their great houses by begging and robbery.",
+   "limit": "A quarrel with insults on both sides. It does not show what either group actually gave to the poor."
+  },
+  {
+   "id": "p5",
+   "label": "A friar and a Lollard on punishing heretics",
+   "ref": "Reply and rejoinder, on heresy",
+   "lines": [
+    9540,
+    9735
+   ],
+   "anchor": {
+    "line": 9574,
+    "words": "for to pursue an heretike"
+   },
+   "speaker": "Friar Daw, then Jack Upland in reply",
+   "questions": [
+    "C9.S5",
+    "C6.S5"
+   ],
+   "establishes": "Daw holds it better to pursue a heretic to prison or fire than to hallow a church. Jack rejects the church Daw means and likens friars to the Pharisees who pursued Christ.",
+   "limit": "Written while burning heretics was law, as Wright describes it. Each side speaks for itself; Daw's definitions of heresy are a friar's."
+  },
+  {
+   "id": "p6",
+   "label": "Is the host Christ's body?",
+   "ref": "Reply and rejoinder, on the sacrament",
+   "lines": [
+    10670,
+    11060
+   ],
+   "anchor": {
+    "line": 10692,
+    "words": "Thou berist us on honde that we seien"
+   },
+   "speaker": "Friar Daw, then Jack Upland in reply",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Daw accuses Wyclif and his followers of making the bread only a figure. Jack answers that the sacred host, white and round, is truly Christ's body, which friars will not grant.",
+   "limit": "This is one rejoinder's statement, not proof of what all Lollards or Wyclif taught. The printed speakers' turns need care."
+  },
+  {
+   "id": "p7",
+   "label": "Latin verses for and against the Lollards",
+   "ref": "On the Lollards",
+   "lines": [
+    11964,
+    11991
+   ],
+   "anchor": {
+    "line": 11978,
+    "words": "Gens Lollardorum gens est"
+   },
+   "speaker": "A Lollard's verses, then a churchman's parody in reply",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "The Lollard lines call lords to act with the sword against corrupt prelates; the reply urges prelates to condemn the Lollards and speaks of fire.",
+   "limit": "A few lines of verse on each side, in a rough scan. They show bitterness, not actual measures taken."
+  }
+ ]
+}

@@ -1,0 +1,410 @@
+{
+ "schema_version": 1,
+ "work_key": "molina-cristobal-de-relacion-de-las-fabulas-y-rito/molina-relaci-n-de-las-f-bulas-y-ritos-de-los-incas-lima-191",
+ "file": "molina-cristobal-de_relacion-de-las-fabulas-y-ritos-de-los-incas-spa_urteaga1916.txt",
+ "title": "Account of the fables and rites of the Incas, by Cristóbal de Molina (Lima edition, 1916)",
+ "row_ids": [
+  "molina-cristobal-de_relacion-de-las-fabulas-y-ritos-de-los-incas-spa_urteaga1916--relacion-de-las-fabulas-y-ritos-de-los-incas"
+ ],
+ "work_lines": [
+  1385,
+  6453
+ ],
+ "in_brief": "A Catholic priest in Cuzco reports Inca stories, ceremonies and prayers for his bishop, using old eyewitnesses. He also describes the Andean movement called Taki Onqoy. He writes to help end what he calls idolatry. This is the Spanish text in the 1916 Lima edition.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The title names Cristóbal de Molina, priest of the parish of Our Lady of Remedies in the hospital for native people in Cuzco.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1398,
+     "words": "DE LAS FABULAS Y RITOS DE LOS INGAS HECHA POR"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "He addresses it to Bishop Sebastián de Lartaún of Cuzco.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1402,
+     "words": "AL REUERENDISSIMO SEÑOR OBISPO DON SEBASTIAN"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Molina says he took the trouble mainly because the bishop ordered him to, so that the bishop might see these people's ceremonies, cults and idolatries.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1437,
+     "words": "ciome ahora principalmente por mandarmelo V. S. Ra."
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "He gathered old people who had seen and performed the ceremonies under earlier Inca rulers, and some teachers and priests of that time.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1440,
+     "words": "Para lo qual hize juntar cantidad de algunos viejos"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "It is a report on Inca stories, ceremonies and worship, following an earlier account of the Incas' origin and government that Molina says he had given the bishop.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1406,
+     "words": "Por QUE LA RELACION que a V. 5. lima. di del trato"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "date",
+   "statement": "The 1916 volume's biographer says the date cannot be fixed exactly but lies after 1572, since the close alludes to the Inca's death and Vilcabamba.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 842,
+     "words": "En cuate á la fecha en que Molina escribió su"
+    },
+    {
+     "line": 6351,
+     "words": "con ver al Ynga muerto y a Uilcabamba"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Molina writes as a Catholic priest against what he records: he calls it idolatry and the devil's work, and says knowing the cults helps root them out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6437,
+     "words": "menos cosa conuiniente sauer los cultos y gerimonias"
+    },
+    {
+     "line": 6171,
+     "words": "ula ynuentiua que el domonio teuo para derivar a"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "language",
+   "statement": "The account is in sixteenth-century Spanish, with prayers and many terms in the Andean language, followed where prayers occur by Spanish renderings.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3624,
+     "words": "Aticsi uiracochan caylla uiracocha tocapo"
+    },
+    {
+     "line": 3655,
+     "words": "DECLARACION DESTA ORACION"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "edition",
+   "statement": "The 1916 Lima edition, annotated by Urteaga, says it used a manuscript in Lima's National Library, apparently copied from one kept in Madrid. The scan of that passage is rough.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 982,
+     "words": "La que nosotros ulbiqamos para dará loz en este"
+    },
+    {
+     "line": 988,
+     "words": "lix Cipriano Coronel"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "transmission",
+   "statement": "The editors say Markham first published it, in English, in London in 1873; a Spanish text appeared in Chile in 1913, which they judge gravely defective.",
+   "basis": "editor",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 938,
+     "words": "La Relación del Padre Molina"
+    },
+    {
+     "line": 966,
+     "words": "El año de 1913 aparece impresa por prime a vez en"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Molina had written two other accounts for the bishop, on the Incas and on the huacas. The 1916 editors say the first survives only in Cabello Balboa's use of it, the second not at all.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5976,
+     "words": "de poner aqni, seria mucha prolijilad"
+    },
+    {
+     "line": 994,
+     "words": "de que hace frecuente mención en la que abora"
+    },
+    {
+     "line": 1013,
+     "words": "que aprovectió Miguel Cabello Balboa"
+    },
+    {
+     "line": 1032,
+     "words": "hay irazas ni huella que sepamos"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "uncertainty",
+   "statement": "The 1916 volume argues there were two men named Cristóbal de Molina; it notes that the Chilean scholar Thayer Ojeda had suspected this and rejected it.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 468,
+     "words": "nombre: las dos lueron clérigos y se llamaron Cristóbal"
+    },
+    {
+     "line": 497,
+     "words": "ro que tuvo sospechas de la existoncia de dos Cristóbal"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "uncertainty",
+   "statement": "The biographer guesses Molina was of Spanish and native birth, but says nothing could be learned of his parents or birth date.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 579,
+     "words": "Nada hemos podido averiguar sobre el origen del"
+    },
+    {
+     "line": 581,
+     "words": "ra nosotros, fué un mestizo"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The account ends abruptly. The scan also has gaps and many errors in notes and names, so quotations need checking against a page image.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 6445,
+     "words": "Esto acabo aqui assi yndegisamente"
+    },
+    {
+     "line": 6452,
+     "words": "se cierra, exabrupto, la interesante"
+    },
+    {
+     "line": 9,
+     "words": "proper names carry many errors"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "relationship",
+   "statement": "Markham's English translation of 1873 is also held and can be set beside this Spanish text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 3172,
+     "words": "They had a kind of song called taqui uncu",
+     "file": "molina-cristobal-de_narratives-of-the-rites-and-laws-of-the-yncas_markham1873.txt"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "a stated place of writing: title and opening, lines 1385-1453, and the close, lines 6425-6453"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Molina wrote and whom he asked",
+   "ref": "Opening, to the bishop",
+   "lines": [
+    1406,
+    1453
+   ],
+   "anchor": {
+    "line": 1440,
+    "words": "Para lo qual hize juntar cantidad de algunos viejos"
+   },
+   "speaker": "Molina, to Bishop Lartaún",
+   "questions": [],
+   "establishes": "Molina names the bishop's order, his earlier account, and old eyewitnesses and priests as sources, and says these people had no writing but painted histories.",
+   "limit": "His own statement of method. It does not show how the old men's words were questioned or put into Spanish. Editor's notes break into the lines."
+  },
+  {
+   "id": "p2",
+   "label": "The Creator forms the nations at Tiahuanaco",
+   "ref": "Creation and flood stories",
+   "lines": [
+    1453,
+    1645
+   ],
+   "anchor": {
+    "line": 1546,
+    "words": "mas o menos, y que el Hagedor de todas las cosas les"
+   },
+   "speaker": "Molina, reporting what his informants said",
+   "questions": [],
+   "establishes": "It tells of a flood, a Creator shaping each people from clay with its own dress and language, and the Sun naming the Incas as sons.",
+   "limit": "Andean stories as retold by a Catholic priest, who calls some of them follies. Urteaga's footnotes are mixed into the lines."
+  },
+  {
+   "id": "p3",
+   "label": "Confession to the keepers of the huacas",
+   "ref": "On diviners and confessors",
+   "lines": [
+    2388,
+    2447
+   ],
+   "anchor": {
+    "line": 2402,
+    "words": "Acussauanse cn sus confisiones de no auer"
+   },
+   "speaker": "Molina, reporting Andean practice",
+   "questions": [],
+   "establishes": "He reports that people confessed to ritual specialists, who tested them by lots; the Incas confessed secretly, naming failures of reverence, killing, theft, slander, and sex that broke the Inca's command.",
+   "limit": "A priest's description in Christian confessional words; the likeness to Catholic confession may be partly his framing. The passage is also interrupted by notes."
+  },
+  {
+   "id": "p4",
+   "label": "The Citua: driving out sickness in August",
+   "ref": "Month of August",
+   "lines": [
+    3067,
+    3332
+   ],
+   "anchor": {
+    "line": 3163,
+    "words": "Las enfermedades, desastres y desdichas"
+   },
+   "speaker": "Molina, reporting the Inca rite",
+   "questions": [],
+   "establishes": "With the first rains, armed companies carried shouts of expulsion out from Cuzco in four directions, after outsiders and those with bodily defects were removed.",
+   "limit": "An Inca state rite told in the past tense from what old informants recalled. Lines include many editor's notes, and the scan is rough."
+  },
+  {
+   "id": "p5",
+   "label": "Prayers to the Creator",
+   "ref": "Prayers of the Citua",
+   "lines": [
+    3619,
+    3699
+   ],
+   "anchor": {
+    "line": 3624,
+    "words": "Aticsi uiracochan caylla uiracocha tocapo"
+   },
+   "speaker": "Priests' prayers as Molina records them",
+   "questions": [],
+   "establishes": "Recorded prayers ask the Creator to keep people safe, at peace and multiplying, each given in the Andean language and then in Spanish.",
+   "limit": "Set down by a Christian priest from memory of others; the wording, and the Spanish renderings, may carry his vocabulary. The scan damages the Andean words."
+  },
+  {
+   "id": "p6",
+   "label": "The capacocha offerings, including children",
+   "ref": "On the sacrifice called capacocha",
+   "lines": [
+    5750,
+    5985
+   ],
+   "anchor": {
+    "line": 5750,
+    "words": "La cepacocha (245) ynuento tambien Pachacuti"
+   },
+   "speaker": "Molina, reporting what was done under the Incas",
+   "questions": [],
+   "establishes": "He says children and goods were brought to Cuzco, shared among the four quarters and offered at shrines, the children killed, with prayers for the ruler.",
+   "limit": "A report of pre-conquest rites from informants, by a writer opposed to them. Its figures and names need checking against a page image."
+  },
+  {
+   "id": "p7",
+   "label": "Taki Onqoy: preachers of the returning huacas",
+   "ref": "The apostasy reported by Luis de Olivera",
+   "lines": [
+    6112,
+    6355
+   ],
+   "anchor": {
+    "line": 6116,
+    "words": "de Oliuera, clevigo presbitero que a la sagon hora cura del"
+   },
+   "speaker": "Molina, drawing on the priest Luis de Olivera's finding",
+   "questions": [
+    "C9.S5",
+    "C14.S7",
+    "C11.S2"
+   ],
+   "establishes": "He says preachers announced revived huacas warring against God and winning, demanded rejection of Christian things and names, and possessed people spoke; Olivera punished, and the movement waned.",
+   "limit": "A hostile Catholic account, with no voice of the movement's own preachers apart from what Molina reports. He blames the devil and suspects Vilcabamba."
+  },
+  {
+   "id": "p8",
+   "label": "Molina's aim: to uproot the old cults",
+   "ref": "Closing of the account",
+   "lines": [
+    6355,
+    6445
+   ],
+   "anchor": {
+    "line": 6432,
+    "words": "Ka esta tierra ay diferentes naciones y provincias"
+   },
+   "speaker": "Molina, to Bishop Lartaún",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He says a few healers still practised, many Indians denounced them to priests, exemplary punishment would end it, and knowing local cults helps destroy them.",
+   "limit": "One priest's judgement about one region and time, and his claims about how many Indians rejected the old ways cannot be tested from this text."
+  }
+ ]
+}

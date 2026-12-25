@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "genre",
-   "statement": "A source collection in four parts: Hus's letters, accusations with his answers, Petr of Mladoňovice's account of the Constance case, and documents on Bohemian religious disputes.",
+   "statement": "A source collection in four parts: Hus's letters, accusations with his answers, Petr of Mladoňovice's account of the Constance case, and documents on Bohemian religious disputes. Shorter additions follow.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -34,6 +34,10 @@
     {
      "line": 17446,
      "words": "DO CUMENTA CONTROVERSIAS DE RELIGIONE"
+    },
+    {
+     "line": 37178,
+     "words": "Additamenta."
     }
    ]
   },
@@ -74,7 +78,7 @@
   {
    "id": "c4",
    "field": "perspective",
-   "statement": "The account of Hus's death ends with its writer saying he set down what he saw and heard, to keep alive the memory of the steadfast Master Hus.",
+   "statement": "The account of Hus's death ends with its writer saying he tells what he learned from things seen and heard, to keep alive the memory of the steadfast Master Hus.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -180,13 +184,17 @@
   {
    "id": "c10",
    "field": "transmission",
-   "statement": "Palacký reports the whole account of Mladoňovice survives in only one manuscript, apparently of 1417, by a careless scribe who sometimes left out words and whole sentences.",
+   "statement": "Palacký reports that the fullest text of Mladoňovice's account, still not quite whole, is one manuscript apparently of 1417. Its careless scribe sometimes left out words and whole sentences.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 462,
      "words": "qui anno 1417 scriptus esse videtur"
+    },
+    {
+     "line": 469,
+     "words": "prorsus integrum ad nostram aetatem pervenit"
     },
     {
      "line": 471,
@@ -217,21 +225,25 @@
   },
   {
    "id": "c12",
-   "field": "caution",
-   "statement": "The held file is uncorrected scan text. Its header warns that Czech diacritics are dropped or misplaced, so each quotation needs checking against the page image.",
+   "field": "uncertainty",
+   "statement": "Palacký suspects letter 92, advice to a priest found in no manuscript, is invented or altered: it urges the cup for communicants, a cause he thinks Hus had not taken up before 1415.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 18,
-     "words": "Provenance note: Body unaltered, including its own OCR errors"
+     "line": 8614,
+     "words": "Haec epistola, carens nota temporis"
+    },
+    {
+     "line": 8618,
+     "words": "aut omnino confictam, aut certe interpoletam esse"
     }
    ]
   },
   {
    "id": "c13",
    "field": "uncertainty",
-   "statement": "Palacký says no letter survives from Hus's time at Gottlieben, from 24 March to the end of May 1415, and that the collection of letters may be incomplete.",
+   "statement": "Palacký says no letter survives from Hus's time at Gottlieben, 24 March to the end of May 1415. Letters from his first Constance prison he had only from early printed books.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -240,15 +252,28 @@
      "words": "ne unam quidem epistolam superesse"
     },
     {
-     "line": 663,
-     "words": "fortasse plures etiam inveniri posse"
+     "line": 686,
+     "words": "exemplaria exstant"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Palacký says Hus's followers in Bohemia kept the yearly day of his death as a feast, and a summary of Mladoňovice's account used to be read in their churches.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 399,
+     "words": "in ecclesiis eorum ad memoriam sancti Joannis"
     }
    ]
   },
   {
    "id": "c15",
    "field": "edition",
-   "statement": "This is Palacký's Prague edition of 1869, with Latin prefaces, summaries and notes of his own around the documents.",
+   "statement": "This is Palacký's Prague edition of 1869, with his own Latin prefaces, summaries and notes. The held file is uncorrected scan text, errors included.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -259,19 +284,27 @@
     {
      "line": 12,
      "words": "with Palacký's Latin prefaces and"
+    },
+    {
+     "line": 18,
+     "words": "Provenance note: Body unaltered, including its own OCR errors"
     }
    ]
   },
   {
-   "id": "c14",
-   "field": "relationship",
-   "statement": "Palacký says a summary of Mladoňovice's account used to be read in churches on the yearly feast of Hus's death in Bohemia.",
+   "id": "c16",
+   "field": "authorship",
+   "statement": "The additions include a Czech catechism with no author named in the manuscript. Palacký attributes it to Hus from its style and its definition of the church.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 399,
-     "words": "in ecclesiis eorum ad memoriam sancti Joannis"
+     "line": 616,
+     "words": "quamquam ejus auctor non nominatur"
+    },
+    {
+     "line": 617,
+     "words": "quin ab ipso M. Joanne Hus sit"
     }
    ]
   }
@@ -323,7 +356,7 @@
   },
   {
    "id": "p3",
-   "label": "Hus describes the public hearing of 7 June",
+   "label": "Hus describes being shouted down before the council",
    "ref": "Part I, letter 65",
    "lines": [
     6310,
@@ -339,7 +372,7 @@
     "C6.S3"
    ],
    "establishes": "Hus says he offered to accept correction if shown wrong, was shouted down, and was told to revoke the extracted articles and abjure what witnesses had alleged.",
-   "limit": "Hus's own account of his hearing, written to clear his name. It is not the council's record."
+   "limit": "Hus's own account of his hearings, written to clear his name. It is not the council's record. The date 7 June 1415 is the editor's."
   },
   {
    "id": "p4",

@@ -234,7 +234,7 @@
   {
    "id": "c14",
    "field": "date",
-   "statement": "The editors' note signed by Pastells says Chirino left the islands in July 1602 and wrote the Relacion in 1603.",
+   "statement": "A note signed by Pablo Pastells says Chirino left the islands in July 1602 and wrote the Relacion in 1603.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -406,7 +406,7 @@
     "C9.S6"
    ],
    "establishes": "Benavides reports that Quiapo's Indians say the Jesuits took their lands and houses, and want them back. He calls them descendants and relatives of the former king, Raja Soliman, and urges Philip to act.",
-   "limit": "His side of a contested claim; the Jesuits' answer is not given. He is repeating complaints, and what he says of the procurator, Father Chirinos, is hearsay."
+   "limit": "His side of a contested claim, repeating complaints; what he says of the procurator, Father Chirinos, is hearsay. The transcript reads \"Theatins\"; the editors correct it to Jesuits."
   }
  ]
 }

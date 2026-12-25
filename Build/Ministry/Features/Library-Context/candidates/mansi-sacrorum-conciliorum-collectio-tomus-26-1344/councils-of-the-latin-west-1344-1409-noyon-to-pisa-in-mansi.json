@@ -193,7 +193,7 @@
   {
    "id": "c11",
    "field": "relationship",
-   "statement": "Ernest of Prague says his statutes draw together Mainz provincial canons and constitutions once observed in his province, with earlier synod statutes.",
+   "statement": "Ernest of Prague says his statutes draw together Mainz provincial canons and constitutions once observed in his province, with synod statutes issued by him and his predecessors.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -217,6 +217,23 @@
     {
      "line": 74882,
      "words": "Remierement fera recité que le {chifme"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Manuscripts place Archbishop Arundel's constitutions sometimes at Oxford, sometimes at London. An editor's note explains that they were made at Oxford in 1408 and published at London in 1409.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 100255,
+     "words": "quia ig variis manufcriptis nunc"
+    },
+    {
+     "line": 100265,
+     "words": "brate, anno Dom. MCCCCVIII. & publicate in ecclefia"
     }
    ]
   }
@@ -305,7 +322,7 @@
   {
    "id": "p5",
    "label": "Oxford rules on preaching, books and English Scripture",
-   "ref": "Arundel's Oxford constitutions, 1408, chapters I to VII",
+   "ref": "Arundel's Oxford constitutions, 1408 (published 1409), chapters I to VII",
    "lines": [
     99113,
     99469

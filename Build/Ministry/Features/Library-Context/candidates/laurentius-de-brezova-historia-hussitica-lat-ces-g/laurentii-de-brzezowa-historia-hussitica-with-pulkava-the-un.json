@@ -155,10 +155,14 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "Goll warns that the account is sometimes incomplete, follows the Prague army one-sidedly in campaigns and is patchy on Žižka, though its dates are mostly right.",
+   "statement": "Goll says no source equals it from King Václav's death to 1421, but finds it sometimes incomplete, one-sided towards the Prague army in campaigns and patchy on Žižka. Its dates are mostly right.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 2172,
+     "words": "nemáme  žádného  pramenei  který  by  se  kronice"
+    },
     {
      "line": 2176,
      "words": "Často jednostranué pozornost vénuje vojsku pražskému"
@@ -321,7 +325,7 @@
     "C7.S2"
    ],
    "establishes": "Jacobellus of Mies and others began giving the people bread and wine in Prague churches; it spread despite threats from king, archbishop and others.",
-   "limit": "The chronicler's account, from a supporter of the chalice. Czech lines of the parallel translation are interleaved."
+   "limit": "The chronicler's account, from a supporter of the chalice. The Wrocław manuscript opens the entry differently, saying the truth was first revealed to Peter of Dresden. Czech lines of the parallel translation are interleaved."
   },
   {
    "id": "p2",
@@ -329,7 +333,7 @@
    "ref": "Year 1419",
    "lines": [
     37083,
-    37200
+    37174
    ],
    "anchor": {
     "line": 37158,
@@ -367,7 +371,7 @@
    "label": "The Four Articles of Prague",
    "ref": "Year 1420, the Praguers' declaration",
    "lines": [
-    41950,
+    41959,
     42429
    ],
    "anchor": {
@@ -380,15 +384,15 @@
     "C10.S6"
    ],
    "establishes": "The city declares for free preaching, communion in both kinds, an end to clergy rule over wealth, and punishment of public mortal sins, with proofs from scripture and authorities.",
-   "limit": "A public manifesto of the Prague party: demands, not what was achieved. The manuscripts date it 1421, and Goll thinks it is not in the form first proclaimed in 1420."
+   "limit": "A manifesto of the Prague party: demands, not what was achieved. The copies date it after 1420 (apparently 1421, but the scan is unclear), so Goll thinks this is not its first form."
   },
   {
    "id": "p5",
    "label": "Sisters who refused the sacrament from vested priests",
    "ref": "Year 1420, quarrels over Mass",
    "lines": [
-    43681,
-    43725
+    43578,
+    43784
    ],
    "anchor": {
     "line": 43711,
@@ -407,8 +411,8 @@
    "label": "Destroying books, vessels and altars",
    "ref": "Year 1420",
    "lines": [
-    43781,
-    43830
+    43785,
+    43827
    ],
    "anchor": {
     "line": 43792,
@@ -419,7 +423,7 @@
     "C9.S5"
    ],
    "establishes": "He reports Táborite priests urging the destruction of church ornaments, people cutting or burning service books, selling silver, throwing relics aside and breaking churches and altars.",
-   "limit": "A hostile witness to Tábor describing its conduct. It shows what he charged, and does not give the Táborites' defence in their words."
+   "limit": "A hostile witness to Tábor describing its conduct. He reports their reason, that churches and altars had been consecrated for money and in honour of saints, but only in his own telling."
   },
   {
    "id": "p7",

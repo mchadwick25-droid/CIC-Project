@@ -222,7 +222,7 @@
   {
    "id": "c12",
    "field": "caution",
-   "statement": "The same number's editorial is openly hostile to Soviet rule and calls most of its leaders \"Renegade Jews\". Those are the journal's words, not the Patriarch's.",
+   "statement": "The same number's editorial is openly hostile to Soviet rule and calls the Soviet leaders it is discussing, \"for the most part\", \"Renegade Jews\". Those are the journal's words, not the Patriarch's.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -290,7 +290,7 @@
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "An account of his life in the same number says he openly condemned Bolshevik decrees and terror, and recalls another epistle of his, ending with an anathema on the Bolsheviks.",
+   "statement": "An account of his life in the same number says he openly condemned Bolshevik decrees and terror, and recalls an epistle of his ending with an anathema on the Bolsheviks.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [

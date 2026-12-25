@@ -164,6 +164,10 @@
     {
      "line": 231,
      "words": "of which no English translation has yet appeared"
+    },
+    {
+     "line": 239,
+     "words": "The last nine pages of the Latin text"
     }
    ]
   },
@@ -232,6 +236,23 @@
     {
      "line": 272,
      "words": "Further accounts of the lives"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The house stood outside Zwolle, on its eastern side, at a place once called Mount Nemel, which Thomas says could be reached from the town in an hour.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 329,
+     "words": "The House of Mount St. Agnes, which lieth outside the walls"
+    },
+    {
+     "line": 333,
+     "words": "The place used to be called in the vulgar tongue Mount Nemel"
     }
    ]
   }
@@ -320,8 +341,8 @@
     "C12.S4",
     "C12.S5"
    ],
-   "establishes": "The plague of 1421: who died, how the brothers prayed beside the dying, and where they were buried.",
-   "limit": "A list of one community's dead with praise of their lives; of the towns it says only that many people died."
+   "establishes": "The plague of 1421: members of the house who died, how the brothers prayed beside the dying, and where they were buried.",
+   "limit": "One community's dead, with praise of their lives. The last two deaths come after he says the plague had stopped; for the towns he gives only a general report."
   },
   {
    "id": "p5",
@@ -359,7 +380,8 @@
     "C6.S1"
    ],
    "establishes": "How this house elected a prior by separate votes with outside confirmation, and then chose Thomas sub-prior at sixty-seven.",
-   "limit": "Procedure in one house of canons regular in 1448."
+   "limit": "Procedure in one house of canons regular in 1448.",
+   "read_with": "Chapter 25, where the previous prior asks to lay down his office."
   },
   {
    "id": "p7",

@@ -233,10 +233,14 @@
   {
    "id": "c12",
    "field": "language",
-   "statement": "The versions are in late Middle and early Tudor English. The old version often turns Latin words straight into English; Atkynson and Lady Margaret read nearer to modern English.",
+   "statement": "The volume's title calls all three Middle English. The old version often turns Latin words straight into English; Ingram finds Atkynson's and Lady Margaret's language a good deal nearer to modern English.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 38,
+     "words": "Middle  English  Translations"
+    },
     {
      "line": 915,
      "words": "If  we  observe  that  each  of  these  words"
@@ -271,7 +275,7 @@
   {
    "id": "c14",
    "field": "caution",
-   "statement": "The held file is an uncorrected scan of a later reprint. Old letters are often misread and margin notes break into sentences.",
+   "statement": "The held file is an uncorrected scan of a later reprint, with old letters often misread. Its header credits Atkynson and Lady Margaret; the anonymous version printed first is the older one.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -282,6 +286,14 @@
     {
      "line": 53,
      "words": "KRAUS  REPRINT  CO."
+    },
+    {
+     "line": 2,
+     "words": "English translation by William Atkinson (died 1509)"
+    },
+    {
+     "line": 166,
+     "words": "The  first,  which  will  be  generally"
     }
    ]
   },
@@ -351,10 +363,10 @@
    },
    "speaker": "The treatise, addressing its reader",
    "questions": [
-    "C13.S5"
+    "C3.S5"
    ],
    "establishes": "The reader is told to live as about to die, not to rely on others to help the soul afterwards, and to make friends of the saints now.",
-   "limit": "Urgent exhortation in one devotional book. It touches the saints only briefly, and is not a teaching on the state after death."
+   "limit": "Urgent exhortation in one devotional book. It warns against counting on others' help after death; it is not a teaching on the state after death."
   },
   {
    "id": "p3",

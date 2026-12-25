@@ -1,0 +1,328 @@
+{
+ "schema_version": 1,
+ "work_key": "foerstemann-urkundenbuch-reichstag-zu-augsburg-153/forstemann-urkundenbuch-of-the-diet-of-augsburg-1530-volume",
+ "file": "foerstemann_urkundenbuch-reichstag-zu-augsburg-1530-bd-2-deu-lat_1835.txt",
+ "title": "Förstemann's document book for the Diet of Augsburg 1530, volume 2",
+ "row_ids": [
+  "foerstemann_urkundenbuch-reichstag-zu-augsburg-1530-bd-2-deu-lat_1835--forstemann-urkundenbuch-of-the-diet-of-augsburg-1530-volume-2"
+ ],
+ "work_lines": [
+  22,
+  45951
+ ],
+ "in_brief": "An 1835 printing of German and Latin papers from the Diet of Augsburg, from the handing over of the Augsburg Confession to the close. It holds letters, opinions, imperial recesses and reports by many hands, each with the editor's note on its source. The scan text needs checking.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A collection of documents on the history of the Diet of Augsburg, edited from originals and contemporary manuscripts.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 34,
+     "words": "Originalen und nac) gleichzeitigen Handfchriften"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "Karl Eduard Förstemann edited the volume; the documents themselves are by many different writers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41,
+     "words": "Karl Eduard Foͤrſtemann."
+    },
+    {
+     "line": 4143,
+     "words": "Luther's Bedenken auf die Frage"
+    },
+    {
+     "line": 7103,
+     "words": "Die Rathmannen und |nnungsmeifter der Stadt Magde"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "edition",
+   "statement": "This is the second volume, printed at Halle. It runs from the handing over of the Augsburg Confession to the close of the Diet.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 47,
+     "words": "Bon der Webergabe der Augsburgifchen Confeffion bis zu"
+    },
+    {
+     "line": 54,
+     "words": "Halle, Verlag der"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "edition",
+   "statement": "The file's description gives the publication year as 1835, read on the title-page image; the scan text misreads it as 1839.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1835 (title page, read on the page image"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "date",
+   "statement": "The contents list divides the volume into dated sections; the first runs from 25 June to 3 August 1530.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "Vierter Abſchnitt."
+    },
+    {
+     "line": 79,
+     "words": "Von der Uebergabe der Augsburg. Confeſſion bis zur Verleſung"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The documents are in German and Latin; the contents list, for instance, gives variant readings for both texts of the Tetrapolitan Confession.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 124,
+     "words": "Barianten zu dem deutfchen Terte der Confessio"
+    },
+    {
+     "line": 126,
+     "words": "Varianten zu dem lat, Terte"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "Many documents are printed from the joint archive at Weimar and from Brandenburg records, so those collections shape what the volume shows.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 883,
+     "words": "im gemeinfchaftlichen Archive zu Weimar"
+    },
+    {
+     "line": 7190,
+     "words": "Aus den Markgraͤflich Brandenbursifhen Acten zu Nuͤrn"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "transmission",
+   "statement": "The editor heads documents with the manuscript they come from and often earlier printings such as those of Chytraeus and Walch.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 883,
+     "words": "Aus der Abfchrift. im gemeinfchaftlichen Archive zu Weimar"
+    },
+    {
+     "line": 884,
+     "words": "Bei Chytraeus Blatt 93."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "audience",
+   "statement": "The documents had their own addressees. One, for example, is a letter from the Magdeburg council to Elector John of Saxony.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7103,
+     "words": "Die Rathmannen und |nnungsmeifter der Stadt Magde"
+    },
+    {
+     "line": 7104,
+     "words": "an den Kurfürften Johann von Sachien."
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "occasion",
+   "statement": "The recess of 22 September says the emperor called the Diet for 8 April to deal, among other things, with the split over the faith.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 23745,
+     "words": "verfamblung vff den Achten tag des Monats Aprillig"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "uncertainty",
+   "statement": "The editor prints Luther's opinion on monasteries and the Mass under 13 July but says he does not know whether that date is right.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4155,
+     "words": "Wir geben es wie dort unterdem 13. Jul"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The note-taker of the extract of the Catholic Confutation warns that it may not be fully reliable and gives only the general sum.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7629,
+     "words": "Deshalb man nit eben vf dife verzeichnus ganng vertrauen foll"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "In No. 305, a report of the recess of 19 November, the editor leaves out the account of its contents as well enough known.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 41437,
+     "words": "Wir laflen diefen Bericht hier aus"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title page, lines 25-58"
+  },
+  {
+   "field": "dependency",
+   "looked_in": "title page and contents list, lines 25-850"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Luther on whether princes could abolish monasteries and the Mass",
+   "ref": "No. 117",
+   "lines": [
+    4141,
+    4374
+   ],
+   "anchor": {
+    "line": 4261,
+    "words": "Zum Glauben oder vunfer lere foll man nyemand zwingen"
+   },
+   "speaker": "Martin Luther, as headed by the editor",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Luther argues that princes sure of the gospel had to stop these practices, that no one should be forced to believe, yet blasphemy against the teaching may be prevented.",
+   "limit": "One reformer's opinion defending his own side's princes; the editor is unsure of its date."
+  },
+  {
+   "id": "p2",
+   "label": "The Catholic reply to the Augsburg Confession, in extract",
+   "ref": "No. 135",
+   "lines": [
+    7183,
+    7636
+   ],
+   "anchor": {
+    "line": 7205,
+    "words": "Ungeuerlicher bebalt, was keye tIit. Inn fchrifftenn den"
+   },
+   "speaker": "An unnamed note-taker summarising the answer given in the emperor's name",
+   "questions": [
+    "C4.S1",
+    "C4.S3",
+    "C7.S2",
+    "C13.S5"
+   ],
+   "establishes": "Summarises article by article what was accepted or rejected, including justification by faith alone, free will, invocation of saints and communion in one kind.",
+   "limit": "A hurried summary, not the full Latin or German text; the writer himself says not to rely on it wholly."
+  },
+  {
+   "id": "p3",
+   "label": "The first recess on the faith, 22 September",
+   "ref": "No. 206",
+   "lines": [
+    23726,
+    23925
+   ],
+   "anchor": {
+    "line": 23745,
+    "words": "verfamblung vff den Achten tag des Monats Aprillig"
+   },
+   "speaker": "The emperor's recess",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Declares the Protestant confession refuted, gives its signers until 15 April to consider the open articles, restricts new printing and change meanwhile, and promises a council.",
+   "limit": "The imperial side's statement of terms; it does not show how the Protestants answered."
+  },
+  {
+   "id": "p4",
+   "label": "The recess sent to the obedient cities, 13 October",
+   "ref": "No. 249",
+   "lines": [
+    35329,
+    35825
+   ],
+   "anchor": {
+    "line": 35344,
+    "words": "Reichsfterten, So fur gehorfam geacht werben"
+   },
+   "speaker": "The emperor's recess",
+   "questions": [
+    "C6.S7",
+    "C9.S5"
+   ],
+   "establishes": "Condemns a list of religious changes, such as in the Mass, infant baptism and convents, and orders the old teaching and usages kept throughout the empire.",
+   "limit": "An imperial decree from one side; an order is not evidence of what towns then did. The heading's date is damaged."
+  },
+  {
+   "id": "p5",
+   "label": "Magdeburg asks the Elector whether to expect peace",
+   "ref": "No. 134",
+   "lines": [
+    7100,
+    7182
+   ],
+   "anchor": {
+    "line": 7103,
+    "words": "Die Rathmannen und |nnungsmeifter der Stadt Magde"
+   },
+   "speaker": "The council and guild masters of Magdeburg",
+   "questions": [],
+   "establishes": "A town's leaders wish the Elector strength, resolve to stay with God's word whatever comes, and ask whether to expect peace or trouble.",
+   "limit": "One city's letter; the editor says the reply no longer survives."
+  }
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "schema_version": 1,
+ "work_key": "symeon-thessalonica-opera-omnia-pg155-grc-lat-mign/symeon-of-thessalonica-dialogue-against-heresies-and-treatis",
+ "file": "symeon-thessalonica_opera-omnia-pg155-grc-lat_migne1866.txt",
+ "title": "Symeon of Thessalonica, Dialogue against heresies and other works (Migne, PG 155)",
+ "row_ids": [
+  "symeon-thessalonica_opera-omnia-pg155-grc-lat_migne1866--symeon-of-thessalonica-dialogue-against-heresies-and"
+ ],
+ "work_lines": [
+  1310,
+  67445
+ ],
+ "in_brief": "Questions and answers and treatises by an archbishop of Thessalonica on doctrine, heresies, sacraments, church rites, prayer, marriage and burial. He defends Orthodox practice, often against the Latins. The volume prints Greek with a Latin translation.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The volume ascribes these works to Symeon, archbishop of Thessalonica.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 205,
+     "words": "THESSALONICENSIS ARCHIEPISCOPI"
+    },
+    {
+     "line": 1316,
+     "words": "APXIEIIIEKOIIOY GEXXAAONIKHEX"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Notices reprinted here say Symeon died about six months before the Turks under Murad took Thessalonica in 1430; an eyewitness account they quote agrees.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 571,
+     "words": "Vixit itaque Symeon aute captam"
+    },
+    {
+     "line": 573,
+     "words": "Capta autem est Thessalonica ab Amurate"
+    },
+    {
+     "line": 721,
+     "words": "μῆνας γὰρ εἶχεν ἕξ γενόμενος"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "uncertainty",
+   "statement": "A reprinted bibliography reports that writers disagreed on when Symeon became prominent: one gave 1410, another 1418.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 801,
+     "words": "prior autem scripsit, Sim. Thessal. claruisse a. 1410"
+    },
+    {
+     "line": 802,
+     "words": "posterior autem prodit, eum elaruisse"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The Dialogue is cast as a cleric's questions and the bishop's answers, offered to the clergy and other brothers who had asked.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1383,
+     "words": "Primum quidem eum qui"
+    },
+    {
+     "line": 1385,
+     "words": "percontatus est, el responsi causam"
+    },
+    {
+     "line": 1352,
+     "words": "Respondens ad singulos pro temjore interrogantes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Dositheus, in his preface to the 1683 edition, calls it a summary of scripture and the Fathers for the unlearned, the studious and the learned alike.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1302,
+     "words": "ineruditi facile discere"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "occasion",
+   "statement": "The exposition of the church building and its rites was sent to devout Cretans who had asked for it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 48154,
+     "words": "Transmissa viris piis Cretensibus qui eam dari sibi petierunt"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "genre",
+   "statement": "The volume holds the Dialogue against heresies, treatises on sacraments, church building, prayer and burial, expositions of the creed, answers to Gabriel of Pentapolis, and a work on priesthood.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 268,
+     "words": "Symeonis Dialogus coptra omnes hereses"
+    },
+    {
+     "line": 306,
+     "words": "Responsiones ad Gabrielem Penlapolitanum"
+    },
+    {
+     "line": 308,
+     "words": "De sacerdotio ad pium monachum quemdam"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The Dialogue's heading says its author added nothing of his own but gathered everything from scripture and the Fathers.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1349,
+     "words": "Cujus auctor nihil de suo addidit"
+    },
+    {
+     "line": 1351,
+     "words": "omnia e sacris Scripturis et Patribus"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "Allatius, quoted here, says that in all his writings Symeon attacks the Latins and compares their rites unfavourably with the Greek ones.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 389,
+     "words": "In omnibus suis scriptis in Latinos ipjurius est"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "perspective",
+   "statement": "The Dialogue writes against groups it calls heretical, among them the Bogomils and the followers of Barlaam and Akindynos.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 5258,
+     "words": "Bogomylos, imaginum cultui repu"
+    },
+    {
+     "line": 9052,
+     "words": "Contra Barlaamum et Acindyuum horumque similes"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Allatius says Symeon opposed handing the city to Murad and expelling the Latins, moved by neither rewards nor threats, and was blamed for it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 582,
+     "words": "Fuit Symeon animo virili"
+    },
+    {
+     "line": 583,
+     "words": "ut Graeci ejectis Latinis in"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "language",
+   "statement": "The works are Greek; the Migne title page says the Latin beside them was published there for the first time.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 209,
+     "words": "JASSII IN MOLDAVIA, ANNO 1683"
+    },
+    {
+     "line": 209,
+     "words": "LATINE VERO NUNC PRIMUM"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "edition",
+   "statement": "Migne's 1866 volume reprints the 1683 Jassy Greek edition but moves Mark of Ephesus's work on the liturgy, printed there with it, to volume 160.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 310,
+     "words": "Sequebatur in editione Iassensi Marci Eugenici"
+    },
+    {
+     "line": 311,
+     "words": "wobis edita in tomo CLX"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The 1683 printing carries a dedication by Dositheus to the ruler John Ducas, praising his care in bringing out Symeon's works.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1151,
+     "words": "DOSITHEI NUNCUPATORIA"
+    },
+    {
+     "line": 1155,
+     "words": "Laudat ejus curam ac benignitatem in promovenda Symeonis editione"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "In this scan Greek and Latin columns run into each other and letters are often misread; check any quotation against the page image.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 16022,
+     "words": "quidam, in lioc etian nova molientes"
+    },
+    {
+     "line": 16026,
+     "words": "vc] quare linis unguento ?"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "title pages, the Latin notices and the Dialogue's opening, lines 185-1450"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Defending holy images",
+   "ref": "Dialogue, ch. 18",
+   "lines": [
+    5255,
+    5837
+   ],
+   "anchor": {
+    "line": 5258,
+    "words": "Contra impios"
+   },
+   "speaker": "the bishop in the Dialogue (Symeon's voice)",
+   "questions": [
+    "C2.S8"
+   ],
+   "establishes": "God is invisible, but the prophets saw him in forms; what they saw may be painted on panels, walls and cloth and venerated.",
+   "limit": "A fifteenth-century Byzantine defence aimed at Bogomils; it includes hostile description of opponents."
+  },
+  {
+   "id": "p2",
+   "label": "Against the Latins: the Spirit from the Father alone",
+   "ref": "Dialogue, ch. 32",
+   "lines": [
+    10164,
+    10240
+   ],
+   "anchor": {
+    "line": 10165,
+    "words": "Contra Latinos, quod ex solo Patre Spiritus proce"
+   },
+   "speaker": "the bishop in the Dialogue",
+   "questions": [
+    "C2.S5"
+   ],
+   "establishes": "Argues that the Spirit proceeds from the Father alone, as the Son is begotten by the Father alone.",
+   "limit": "One side of the East-West dispute, stated against the Latins; it does not give their case in their words."
+  },
+  {
+   "id": "p3",
+   "label": "Infants should receive communion",
+   "ref": "Dialogue, ch. 69",
+   "lines": [
+    16005,
+    16058
+   ],
+   "anchor": {
+    "line": 16008,
+    "words": "Contra Latinos, quod. infantes communione arcere"
+   },
+   "speaker": "the bishop in the Dialogue",
+   "questions": [
+    "C7.S1",
+    "C7.S2"
+   ],
+   "establishes": "Infants, once baptised and anointed through a sponsor's faith, should also receive communion, which is eternal life; he rejects keeping them away.",
+   "limit": "A polemic against Latin practice; his report of what the Latins do is an opponent's report."
+  },
+  {
+   "id": "p4",
+   "label": "Everyone needs repentance",
+   "ref": "ch. 252",
+   "lines": [
+    32420,
+    32658
+   ],
+   "anchor": {
+    "line": 32421,
+    "words": "Opus esse omnibus peenitentia"
+   },
+   "speaker": "the bishop instructing a cleric",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "Laity, monks, clergy, priests and bishops all need confession and repentance, since all have sinned; no one is exempt.",
+   "limit": "One bishop's teaching on the duty to repent; read the surrounding chapters for how penance was administered."
+  },
+  {
+   "id": "p5",
+   "label": "Christian marriage and its limits",
+   "ref": "treatise on marriage",
+   "lines": [
+    34940,
+    35260
+   ],
+   "anchor": {
+    "line": 34946,
+    "words": "Et jam loquimur de matrimonio quale"
+   },
+   "speaker": "the bishop instructing a cleric",
+   "questions": [
+    "C8.S4"
+   ],
+   "establishes": "Marriage is allowed and blessed for those living in the world, for children; the Orthodox should not marry one of other belief, and virginity is ranked higher.",
+   "limit": "Teaching and liturgical explanation from a Byzantine bishop; it shows the ideal and the rite, not how households lived."
+  },
+  {
+   "id": "p6",
+   "label": "Come often to communion",
+   "ref": "ch. 360",
+   "lines": [
+    46160,
+    46250
+   ],
+   "anchor": {
+    "line": 46163,
+    "words": "De eo quod tremendis n:ysteriis communicare assidue"
+   },
+   "speaker": "the bishop",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "The faithful should not let forty days pass without communion, and may come each Sunday if able, especially the old and sick, even near death.",
+   "limit": "An exhortation: it shows what Symeon urged, not how often people in fact received communion."
+  },
+  {
+   "id": "p7",
+   "label": "Praying and offering for the dead",
+   "ref": "treatise on burial, chs. 369-372",
+   "lines": [
+    47360,
+    47700
+   ],
+   "anchor": {
+    "line": 47672,
+    "words": "Quare tertia, nona et quadragesima die defuncti me"
+   },
+   "speaker": "the bishop",
+   "questions": [
+    "C3.S5",
+    "C12.S5"
+   ],
+   "establishes": "Describes prayers and offerings for the dead, the eucharist offered for them, grain brought as a sign of resurrection, and third, ninth and fortieth day memorials.",
+   "limit": "A bishop's explanation of Byzantine custom; some reasons he gives are his own symbolic readings."
+  },
+  {
+   "id": "p8",
+   "label": "The Jesus prayer",
+   "ref": "chs. 295-296",
+   "lines": [
+    37673,
+    37800
+   ],
+   "anchor": {
+    "line": 37732,
+    "words": "miserere mei, oratio est et. votum"
+   },
+   "speaker": "the bishop",
+   "questions": [
+    "C7.S3",
+    "C2.S6"
+   ],
+   "establishes": "Praises Callistus and Ignatius Xanthopoulos and their teaching, and explains the prayer 'Lord Jesus Christ, Son of God, have mercy on me' and its effects.",
+   "limit": "Reflects the monastic prayer tradition Symeon favours; the scan of these pages is badly mixed with Greek."
+  }
+ ]
+}

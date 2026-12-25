@@ -8,7 +8,7 @@
  ],
  "work_lines": [
   10181,
-  20070
+  20232
  ],
  "in_brief": "A notice of the 1347 Constantinople synod, then a later synod's long decree supporting Gregory Palamas against Barlaam, Akindynos and their followers. The Latin editors are openly hostile. Read the Latin column; the scan garbles the Greek.",
  "claims": [
@@ -217,6 +217,10 @@
     {
      "line": 13401,
      "words": "exhiberi prelegique"
+    },
+    {
+     "line": 13444,
+     "words": "etiam fententia ex Adtis eft"
     }
    ]
   },
@@ -309,7 +313,7 @@
    "questions": [
     "C2.S3"
    ],
-   "establishes": "Palamas denies teaching two or more deities. God's operations, he says, are eternal and natural to God, not creatures. The synod rules out counting deities but keeps essence and operation distinct.",
+   "establishes": "Palamas professes one deity in three persons and denies teaching more. God's operations, he says, are eternal and natural to God. The synod rules out counting deities but keeps essence and operation distinct.",
    "limit": "A reported defence, in a Latin version, within the document that vindicates him. Objectors' own words come only as the tome gives them."
   },
   {

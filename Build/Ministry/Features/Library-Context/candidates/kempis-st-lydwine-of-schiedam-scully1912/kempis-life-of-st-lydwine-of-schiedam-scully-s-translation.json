@@ -134,14 +134,25 @@
   },
   {
    "id": "c9",
-   "field": "relationship",
-   "statement": "Scully notes that Thomas was Lydwine's contemporary, born in the same year, 1380, and that he follows Gerlac and Brugman closely.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "field": "uncertainty",
+   "statement": "Whether Brugman wrote the first Life was questioned: Hirsche denied it. Pohl argues against Hirsche, and says nobody doubts that Thomas used that Life.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 249,
-     "words": "was a contemporary of the maiden"
+     "file": "kempis_opera-omnia-sermones-ad-novicios-lat_pohl1905.txt",
+     "line": 20122,
+     "words": "Atque quin Thomas in sua Vita Lidewigis"
+    },
+    {
+     "file": "kempis_opera-omnia-sermones-ad-novicios-lat_pohl1905.txt",
+     "line": 20127,
+     "words": "Neque praeter Hirschium"
+    },
+    {
+     "file": "kempis_opera-omnia-sermones-ad-novicios-lat_pohl1905.txt",
+     "line": 20132,
+     "words": "opinatus Brugmannum illam scripsisse"
     }
    ]
   },
@@ -182,6 +193,10 @@
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 3,
+     "words": "London: Burns & Oates"
+    },
     {
      "line": 1317,
      "words": "edited from the autograph of a Kempis"
@@ -236,6 +251,30 @@
     {
      "line": 235,
      "words": "herself is our sole authority"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "A note in the Louvain autograph, which Pohl thinks sixteenth-century, says it is in the author's own hand and shortened from the main legend, leaving out what seemed faulty and superstitious.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "kempis_opera-omnia-sermones-ad-novicios-lat_pohl1905.txt",
+     "line": 18555,
+     "words": "manu saeculi, ut videtur, sexti decimi"
+    },
+    {
+     "file": "kempis_opera-omnia-sermones-ad-novicios-lat_pohl1905.txt",
+     "line": 18558,
+     "words": "prototypus est manu authoris scriptus"
+    },
+    {
+     "file": "kempis_opera-omnia-sermones-ad-novicios-lat_pohl1905.txt",
+     "line": 18560,
+     "words": "relictis lis quae mendosa et superstitiosa"
     }
    ]
   }
@@ -339,8 +378,8 @@
    },
    "speaker": "The writer, quoting Lydwine's replies",
    "questions": [],
-   "establishes": "Asked about a rumour that she had declared Duke William saved, she gave an answer that rejected it, though she sometimes affirmed that certain departed religious were saved.",
-   "limit": "The writer offers it as a warning about visions of the dead; her reply about the Duke is indirect."
+   "establishes": "Asked about a rumour that she had declared the dead Duke William saved, she gave a guarded reply that left the messenger more uncertain, though she sometimes said that certain departed religious were saved.",
+   "limit": "The writer offers it as a warning about visions of the dead. Her reply about the Duke is indirect, though its wording points against the rumour."
   },
   {
    "id": "p6",
@@ -377,7 +416,7 @@
    "questions": [
     "C10.S4"
    ],
-   "establishes": "After her mother's death Lydwine sold her goods, passed on alms and sent food and drink to the poor through her attendants.",
+   "establishes": "After her mother's death Lydwine sold the silver ornaments and household goods left to her, passed on alms, and sent food and drink to the poor through her attendants.",
    "limit": "An example in a saint's life of one woman's charity."
   },
   {

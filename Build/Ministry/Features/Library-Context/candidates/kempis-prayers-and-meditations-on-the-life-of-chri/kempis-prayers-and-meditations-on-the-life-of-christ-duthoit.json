@@ -102,6 +102,10 @@
     {
      "line": 4663,
      "words": "receive discipline in memory of the Passion"
+    },
+    {
+     "line": 6411,
+     "words": "false to the vow made at thy Profession"
     }
    ]
   },
@@ -172,8 +176,12 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1,
+     "line": 46,
      "words": "TRANSLATED FROM THE TEXT OF THE EDITION"
+    },
+    {
+     "line": 921,
+     "words": "in four Parts, etc. Written originally in Latin by"
     },
     {
      "line": 1120,
@@ -184,10 +192,14 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "Duthoit signs his introduction October 1903. He judges Miles Pinkney's 1664 version the only earlier English one that truly gives the book; two later Protestant versions cut, altered or enlarged it.",
+   "statement": "This version came out in London in 1904. Duthoit judges Miles Pinkney's 1664 version the only earlier English one that truly gives the book; two later Protestant versions cut, altered or enlarged it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 3,
+     "words": "London: Kegan Paul, Trench, Trubner"
+    },
     {
      "line": 1129,
      "words": "October, 1903"
@@ -256,7 +268,7 @@
    "field": "transmission",
    "statement": "Pohl says the work was first two separate treatises, which had been joined into one by the end of the fifteenth century.",
    "basis": "other_source",
-   "confidence": "Dominant Modern Reconstruction",
+   "confidence": "Documented",
    "anchors": [
     {
      "file": "kempis_opera-omnia-tractatus-lat_pohl1902.txt",
@@ -269,12 +281,36 @@
      "words": "monio constat; sed eosdem iam exeunte"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "Pohl reports that others had given the work to Denis the Carthusian, whose own editors listed it as doubtful, and that Bonaventure and Ludolph of Saxony had also been named.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "kempis_opera-omnia-tractatus-lat_pohl1902.txt",
+     "line": 17866,
+     "words": "institutos dicit hos tractatus a s."
+    },
+    {
+     "file": "kempis_opera-omnia-tractatus-lat_pohl1902.txt",
+     "line": 17872,
+     "words": "Ab aliis Dionysius Rickelius"
+    },
+    {
+     "file": "kempis_opera-omnia-tractatus-lat_pohl1902.txt",
+     "line": 17907,
+     "words": "Ipsi opus in"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "date",
-   "looked_in": "introduction, lines 506-1131, and title page; a date of composition was not found there"
+   "looked_in": "Duthoit's introduction, lines 506-1131, and title page; Pohl's 1902 Latin volume, on the work's title, parts and author, lines 17425-18060"
   },
   {
    "field": "place",
@@ -388,7 +424,7 @@
     "line": 11330,
     "words": "they make prayer fruitful"
    },
-   "speaker": "The author, in ch. 10 praying to Mary, Mary Magdalene and John",
+   "speaker": "The author, in ch. 10 praying to Jesus, Mary, Mary Magdalene and John",
    "questions": [
     "C7.S7"
    ],

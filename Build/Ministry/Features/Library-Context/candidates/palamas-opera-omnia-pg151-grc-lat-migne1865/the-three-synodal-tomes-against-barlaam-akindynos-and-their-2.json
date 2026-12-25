@@ -1,0 +1,393 @@
+{
+ "schema_version": 1,
+ "work_key": "palamas-opera-omnia-pg151-grc-lat-migne1865/the-three-synodal-tomes-against-barlaam-akindynos-and-their-2",
+ "file": "palamas_opera-omnia-pg151-grc-lat_migne1865.txt",
+ "title": "Synodal tomes on the Palamite dispute, with their theology (Greek, Migne 151)",
+ "row_ids": [
+  "palamas_opera-omnia-pg151-grc-lat_migne1865--the-three-synodal-tomes-against-barlaam-akindynos-and-their"
+ ],
+ "work_lines": [
+  14261,
+  15896
+ ],
+ "in_brief": "Official synod documents that uphold Palamas and the monks: God's essence and energy are distinct, and the light of Thabor is uncreated. They quote opponents in order to condemn them. Migne prints them in Greek only. The held scan appears to have lost pages, and I did not find the confession it lists.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "These are acts of church synods at Constantinople, closed with signatures of patriarchs, bishops and church officials.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14768,
+     "words": "Ἰωάννης ἐλέῳ Θεοῦ"
+    },
+    {
+     "line": 15323,
+     "words": "Φιλόθεος ἐλέῳ Θεοῦ"
+    },
+    {
+     "line": 15382,
+     "words": "Νήφων ἐλέῳ Θεοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "genre",
+   "statement": "The contents list names three synodal tomes: against Barlaam and Akindynos; against Prochoros Kydones; and against the followers of Barlaam and Akindynos.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 297,
+     "words": "Tomus contra Barlaam"
+    },
+    {
+     "line": 299,
+     "words": "coutra Prochorum Cydomum"
+    },
+    {
+     "line": 301,
+     "words": "contra Darlaamitas et Acindyníanos"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "date",
+   "statement": "The first tome closes dated August, ninth indiction, under the hand of John, patriarch of Constantinople. No year stands in that closing.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14766,
+     "words": "Αὔγουστον τῆς ἐννάτης"
+    },
+    {
+     "line": 14768,
+     "words": "Ἰωάννης ἐλέῳ Θεοῦ"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "date",
+   "statement": "The Prochoros tome is dated April, sixth indiction, year 6876, under Patriarch Philotheos; by the Byzantine count from creation that is 1368.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 15316,
+     "words": "νάμου, τοῦ μεγάλου Θεοῦ καὶ Σωτῆρος"
+    },
+    {
+     "line": 15320,
+     "words": "xavà μῆνα ᾿Απρίλλιον"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "caution",
+   "statement": "The printed order need not be the order in time. The second tome, on Prochoros, says it agrees with synodal tomes before it, and two patriarchs recall signing one against Barlaam and Akindynos.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 299,
+     "words": "coutra Prochorum Cydomum"
+    },
+    {
+     "line": 15307,
+     "words": "τοῖς πρὸ αὐτοῦ συνοδιχοῖς τόμοις"
+    },
+    {
+     "line": 15372,
+     "words": "ἡμεῖς ὑπεγράψαμεν πρότερον"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "relationship",
+   "statement": "The third tome looks back to an earlier one, issued when Patriarch John was deposed. Thirty bishops signed it, and the patriarch of Jerusalem later added his name.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15498,
+     "words": "Τόμος ἱερὸς ἐχτίθετα"
+    },
+    {
+     "line": 15504,
+     "words": "ὑπογραφαῖς ἀρχιερέων τριάχοντα"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "These are official verdicts of the synods that upheld Palamas and the monks. Words of Barlaam, Akindynos and Prochoros are quoted or reported in order to be condemned.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14748,
+     "words": "'Anoxfipuxtoz"
+    },
+    {
+     "line": 15376,
+     "words": "αἱρετιχὸν τὸν μονα"
+    },
+    {
+     "line": 15474,
+     "words": "οὐκ ἀνωτέρους"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The first ruling speaks to the whole church, forbidding anyone to argue doctrine further on these matters, in writing or otherwise.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14753,
+     "words": "μηκέτι δογματίζειν"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "The first tome says Barlaam of Calabria accused monks who lived in stillness, then brought charges to the church, above all against the priest-monk Gregory Palamas.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14350,
+     "words": "στὰ; ἀποτρόπαιον ἐγγράφως"
+    },
+    {
+     "line": 14368,
+     "words": "τοῦ τιμιωτάτου ἐν ἱερομουάχοις"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Migne prints these documents in Greek only, on the ground that they are not part of what he counts as orthodox tradition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 12793,
+     "words": "Ea tamen Greece tantum exhibemus"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "This is Migne's Patrologia Graeca, volume 151, printed in 1865. Its editor, who calls the Palamite teaching a heresy, says he first meant to leave such documents out.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 4,
+     "words": "Publication Date: 1865"
+    },
+    {
+     "line": 12782,
+     "words": "Sequentia monumenta (1), que ad Gregorii Palame"
+    },
+    {
+     "line": 12785,
+     "words": "tarum heresis, jam inde"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The tomes are taken from Patriarch Dositheos's Tomos Agapes, printed at Jassy in 1698, whose note excuses errors by a printer who did not know Greek.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 14276,
+     "words": "τυπωθεὶς παρὰ Δοσιθέου"
+    },
+    {
+     "line": 14295,
+     "words": "γράμματα * καὶ λοιπὸν ἔστω συγγνώμη"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "The second and third tomes appear to begin partway through, and pages seem to be lost after the third, judging by the numbering and broken text.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 14850,
+     "words": "τὸ ῥητὸν ἱξιγούύμενος"
+    },
+    {
+     "line": 15418,
+     "words": "TOMUS SYNODICUS ΠῚ"
+    },
+    {
+     "line": 15891,
+     "words": "Nugæ, una illa distinctione"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The contents list names Palamas's confession, a report to Anna and an imperial rescript; I did not find their texts in the scan.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 304,
+     "words": "Gregorii Palame confessio"
+    },
+    {
+     "line": 306,
+     "words": "Relatio pontificum ad Annam"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Latin footnotes under the Greek, ascribed to Combefis, argue against the text's theology. They are not part of the synods' acts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15879,
+     "words": "Fr. Combef(isii note"
+    },
+    {
+     "line": 15891,
+     "words": "Nugæ, una illa distinctione"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "perspective",
+   "statement": "The tomes teach that the light on Thabor is uncreated, and that God's energy is uncreated too, inseparable from his essence yet distinct from it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 15783,
+     "words": "Συναπεδείχθη δὲ xai τοῦτο"
+    },
+    {
+     "line": 14785,
+     "words": "᾿Ανεφάνη οὖν"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the tome headings and closings, lines 14261-14330, 14740-14870, 15290-15420"
+  },
+  {
+   "field": "date",
+   "looked_in": "a date for the third tome: its pages, lines 15418-15891, and the contents list, lines 290-312"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How Barlaam's charges against the monks reached the church",
+   "ref": "First tome, opening",
+   "lines": [
+    14334,
+    14395
+   ],
+   "anchor": {
+    "line": 14362,
+    "words": "οὗ τὴν οὐσίαν, ἀλλὰ"
+   },
+   "speaker": "The synod narrating, reporting Barlaam and the monks",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "The monks say purified hearts receive divine light, not God's essence but the uncreated, deifying grace of the Spirit; Barlaam charges them with two gods.",
+   "limit": "The synod's own account, written to condemn Barlaam; his case appears only as reported."
+  },
+  {
+   "id": "p2",
+   "label": "Older writers cited for the uncreated light",
+   "ref": "First tome",
+   "lines": [
+    14396,
+    14578
+   ],
+   "anchor": {
+    "line": 14482,
+    "words": "Μήτηρ γὰρ προσευχῆς"
+   },
+   "speaker": "The synod, setting out the quotations the monks put forward",
+   "questions": [
+    "C2.S6",
+    "C7.S3"
+   ],
+   "establishes": "To answer Barlaam, the synod sets out passages the monks used from John of Damascus and others, on the Transfiguration light, stillness as mother of prayer, and deification.",
+   "limit": "A dossier chosen to prove a case; each quotation needs checking in its own author."
+  },
+  {
+   "id": "p3",
+   "label": "Prochoros's argument set out and answered",
+   "ref": "Second tome",
+   "lines": [
+    14850,
+    14995
+   ],
+   "anchor": {
+    "line": 14874,
+    "words": "Περὶ ὃὲ τοῦ λάμψαντος ἀπὸ τοῦ"
+   },
+   "speaker": "The synod, quoting Prochoros",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Prochoros is quoted arguing by syllogisms that the Thabor light was created; the synod says this contradicts the saints and the earlier synodal tome.",
+   "limit": "His words come as extracts chosen by the judges. The tome's opening is apparently missing."
+  },
+  {
+   "id": "p4",
+   "label": "Essence and energy: what the synod says was proven",
+   "ref": "Third tome",
+   "lines": [
+    15766,
+    15896
+   ],
+   "anchor": {
+    "line": 15783,
+    "words": "Συναπεδείχθη δὲ xai τοῦτο"
+   },
+   "speaker": "The synod",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "God's energy is uncreated and can be shared in, while the essence cannot; the two are distinct but inseparable. Calling the energy created would make God created and repeat the one-will error about Christ.",
+   "limit": "The synod's conclusion in technical terms. Footnotes under the text dispute it and are not the synod's."
+  }
+ ]
+}

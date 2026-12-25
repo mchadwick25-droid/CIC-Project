@@ -8,9 +8,9 @@
  ],
  "work_lines": [
   176,
-  4848
+  4849
  ],
- "in_brief": "Jaroslav Goll's 1882 German study of Peter Chelčický, a Bohemian critic of war, state power and church privilege, with source appendices and extracts from Chelčický in German. The file header and front contents list do not match this book.",
+ "in_brief": "Jaroslav Goll's 1882 German study of Peter Chelčický, with source appendices and extracts from Chelčický in German. Goll finds his most distinctive point in denying any relation between church and state. The file header and the front contents list do not match this book.",
  "claims": [
   {
    "id": "c1",
@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "caution",
-   "statement": "The contents list at the front of the file, with its Brethren's archive chapters, does not belong to the Chelčický study. Its headings match chapters found in the held part I volume.",
+   "statement": "The contents list at the front, with its Brethren's archive chapters, does not belong to the Chelčický study. Its headings match the held part I volume; this book's own list stands at the end.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -74,19 +74,27 @@
      "line": 3572,
      "words": "XII. Joachim Camerarius",
      "file": "goll_quellen-bohmische-bruder-v1-deu_1878.txt"
+    },
+    {
+     "line": 4854,
+     "words": "Peter Chelčický und seine Lehre 5—43"
     }
    ]
   },
   {
    "id": "c4",
    "field": "authorship",
-   "statement": "Jaroslav Goll is the editor and writer of the study. Its title page is dated 1882, and it was published in Prague by J. Otto.",
+   "statement": "Jaroslav Goll wrote the study and edited the sources with it. The title page names J. Otto of Prague as publisher and gives the year 1882.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 17,
-     "words": "Quellen und Untersuchungen"
+     "line": 18,
+     "words": "Göll, Jaroslav, 1846-1929"
+    },
+    {
+     "line": 172,
+     "words": "Herausgegeben"
     },
     {
      "line": 186,
@@ -214,6 +222,10 @@
     {
      "line": 2137,
      "words": "beweisen keinen direkten"
+    },
+    {
+     "line": 2167,
+     "words": "keinen unmittelbaren Verkehr Chelčickýs mit Waldensern"
     }
    ]
   },
@@ -225,7 +237,7 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 1750,
+     "line": 1756,
      "words": "An ihn lehnt sich Chelčický an in seiner"
     },
     {
@@ -244,6 +256,40 @@
     {
      "line": 9,
      "words": "the OCR text follows unchanged apart from this header"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Goll says the first Bohemian Brethren recorded that they had spoken with Chelčický, read his writings and felt their strong effect, but that they told nothing of his person.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 204,
+     "words": "haben nur aufgezeichnet, dass sie mit ihm gesprochen"
+    },
+    {
+     "line": 207,
+     "words": "nur von seinen Schriften sprechen sie, nicht von seiner Person"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "caution",
+   "statement": "Unfavourable stories of Chelčický's vengefulness and fear come from Lukas of Prague, writing in 1524. Goll notes that Lukas says he only repeats what he heard, neither asserting nor denying it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 240,
+     "words": "einiges aufbewahrt, was ungünstig"
+    },
+    {
+     "line": 250,
+     "words": "er wiederhole nur, was er gehört"
     }
    ]
   }
@@ -275,15 +321,15 @@
    "questions": [
     "C9.S4"
    ],
-   "establishes": "Goll reports that Chelčický called all fighting unchristian, read the command against killing to forbid execution and war, and told the Prague master Jakoubek the masters were wrong.",
-   "limit": "Goll's summary of Chelčický, not Chelčický's full text. Parts are marked by Goll as only seeming to be so."
+   "establishes": "Goll reports that Chelčický called all fighting unchristian, read the command against killing to forbid execution and war without exception, and told the Prague master Jakobell that the masters were wrong.",
+   "limit": "Goll's summary, not Chelčický's full text. The later charge that the masters shared guilt for the blood shed is something Goll says he seems to have made."
   },
   {
    "id": "p2",
    "label": "Constantine, the Christian state and coercion",
    "ref": "Study, printed pages 22-25",
    "lines": [
-    1092,
+    1093,
     1200
    ],
    "anchor": {
@@ -296,7 +342,7 @@
     "C9.S4",
     "C6.S7"
    ],
-   "establishes": "Goll's account of Chelčický: the church's decline began with its union with state power under Constantine and Sylvester; taxes may be paid, but war may not be joined.",
+   "establishes": "Goll's account of Chelčický: the church's decline began with its union with state power under Constantine and Sylvester. Christians should still pay taxes, but must not obey a call to war or force faith.",
    "limit": "One man's teaching as a nineteenth-century historian arranges it. It is not a statement of the later Brethren, and not evidence of what happened under Constantine."
   },
   {
@@ -345,7 +391,7 @@
    "ref": "Appendix V.B, Exposition of the Passion",
    "lines": [
     3591,
-    3688
+    3689
    ],
    "anchor": {
     "line": 3595,
@@ -356,7 +402,7 @@
     "C4.S1"
    ],
    "establishes": "Chelčický says the thief was saved by God's mercy without good works, yet warns that works must not be neglected by one who has time and strength.",
-   "limit": "Extracts with omissions, in an 1882 German translation of a Czech work. One sermon-like exposition."
+   "limit": "Extracts with omissions, in an 1882 German translation of one exposition of the Passion in John."
   },
   {
    "id": "p6",
@@ -364,7 +410,7 @@
    "ref": "Appendix V.C, On the Sacraments",
    "lines": [
     3691,
-    3785
+    3787
    ],
    "anchor": {
     "line": 3710,
@@ -373,9 +419,10 @@
    "speaker": "Peter Chelčický, in Goll's German, with Goll's bracketed summaries",
    "questions": [
     "C7.S1",
-    "C4.S2"
+    "C4.S2",
+    "C4.S5"
    ],
-   "establishes": "Chelčický says baptism belongs to those who know God and believe, allows it for their children, faults priests who baptise everyone, and teaches that it washes the guilt of original sin.",
+   "establishes": "Chelčický says baptism belongs to those who know God and believe, and should be given to their children. He faults priests who baptise everyone, and says original sin must be washed away in baptism.",
    "limit": "Bracketed stretches are Goll's summary, not Chelčický's words. One writer's view within Hussite Bohemia."
   },
   {
@@ -383,8 +430,8 @@
    "label": "Should the sacrament be given to everyone",
    "ref": "Appendix V.D, Reply to Rokycana, end",
    "lines": [
-    4762,
-    4848
+    4763,
+    4849
    ],
    "anchor": {
     "line": 4781,

@@ -257,7 +257,7 @@
   {
    "id": "c15",
    "field": "genre",
-   "statement": "The story runs from his birth in 1593 to 1636, taking in his Bangor ministry from 1623, a spreading work of conversion in Ulster, his deposition in 1634 and the voyage toward America.",
+   "statement": "The story runs from his birth in 1593 to 1636, taking in his Bangor ministry from 1623, a spreading work of conversion in Ulster, his depositions in 1632 and 1634, and the voyage toward America.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -268,6 +268,10 @@
     {
      "line": 4394,
      "words": "That blessed work of conversion was now spread"
+    },
+    {
+     "line": 4697,
+     "words": "proceeded to the sentence of deposition"
     },
     {
      "line": 5109,
@@ -305,7 +309,7 @@
     "C8.S7",
     "C7.S6"
    ],
-   "establishes": "Alone one Sunday, aged about six, he asks why he was made. Soon a sermon on drawing near to God gives him his answer. He then stops playing on Sundays, though his schoolmaster allowed it.",
+   "establishes": "Alone one Sunday, aged about six, he asks why he was made. A sermon on drawing near to God soon answers him. He then stops playing on Sundays, though his schoolmaster told pupils to play.",
    "limit": "An old man's memory of childhood, told as God's early teaching. M'Crie's footnotes on the page are not Blair's."
   },
   {

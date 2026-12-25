@@ -1,0 +1,335 @@
+{
+ "schema_version": 1,
+ "work_key": "borgia-sanctus-franciscus-borgia-v4-lat-1910/sanctus-franciscus-borgia-tomus-iv-1565-1568",
+ "file": "borgia_sanctus-franciscus-borgia-v4-lat_1910.txt",
+ "title": "Francis Borgia, letters and documents, volume IV (1565-1568)",
+ "row_ids": [
+  "borgia_sanctus-franciscus-borgia-v4-lat_1910--sanctus-franciscus-borgia-tomus-iv-1565-1568"
+ ],
+ "work_lines": [
+  57,
+  45383
+ ],
+ "in_brief": "Letters by and to Francis Borgia from 1565 to 1568, mostly from his time as head of the Society of Jesus, printed by Jesuit editors at Madrid in 1910. Most of his side comes from register copies, which the editors warn are full of copyists' errors.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "genre",
+   "statement": "A volume of letters by and to Francis Borgia from 1565 to 1568, with related documents in notes and an appendix, gathered by editors.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 117,
+     "words": "Borgianas  litteras  ab"
+    },
+    {
+     "line": 151,
+     "words": "vel  epistolarum  fragmenta,  sive  in  annotationibus"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "The editors count over 370 letters: 258 written by Borgia or in his name, and 115 written to him.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 147,
+     "words": "hoc  volumine  ultra  tercentum  septuaginta  numerantur"
+    },
+    {
+     "line": 149,
+     "words": "centum  et  quindecim  ad"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "transmission",
+   "statement": "Of the 258 letters from Borgia's side, the editors say 227 are copied from the registers; only three are in his own hand.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 153,
+     "words": "a  Borgia  vel  ejus  nomine  scriptis,  tres"
+    },
+    {
+     "line": 154,
+     "words": "ducentae  viginti  et  septem"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "caution",
+   "statement": "The editors warn that hurried Italian copyists left many gross errors in the register copies. They corrected only those that obscure the sense.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 191,
+     "words": "multa  et  crassa  admodum  errata"
+    },
+    {
+     "line": 196,
+     "words": "viam  mediam  tenere  decrevimus"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "language",
+   "statement": "Letters appear in the languages written, much in Spanish and some in Italian; the editors' preface and notes are in Latin.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 193,
+     "words": "fere  sermone  a  Borgia"
+    },
+    {
+     "line": 12,
+     "words": "with Spanish, Italian and Portuguese documents"
+    },
+    {
+     "line": 33835,
+     "words": "Intendendo che la"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "edition",
+   "statement": "Printed at Madrid in 1910 in the Jesuit series Monumenta Historica Societatis Iesu, as the fourth Borgia volume.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 57,
+     "words": "MONUMENTA  HISTORICA  SOCIETATIS  JESU"
+    },
+    {
+     "line": 92,
+     "words": "TYPIS  GABRIELIS  LOPEZ  DEL  HORNO"
+    },
+    {
+     "line": 8,
+     "words": "Printed at Madrid in 1910"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "relationship",
+   "statement": "Borgia's 1566-1568 letters to Jerome Nadal are not here; the editors send readers to Nadal's letters, and to Salmeron's for Naples business.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 127,
+     "words": "annis  1566- 1568  Patri  Hieronymo  Natali"
+    },
+    {
+     "line": 131,
+     "words": "Epist.  Salmeronis  requirendae"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The editors describe letters on running provinces, colleges and missions, correcting and consoling Jesuits, and keeping princes' goodwill.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 163,
+     "words": "namque  de  provinciarum"
+    },
+    {
+     "line": 169,
+     "words": "principum  benevolentiam"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "occasion",
+   "statement": "Borgia was chosen head of the Society of Jesus in 1565. Most of the volume comes from his work in that office.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 113,
+     "words": "quo  praepositus  generalis"
+    },
+    {
+     "line": 115,
+     "words": "tum  nobis  adornanda  supererant"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "date",
+   "statement": "The numbered letters run from 21 January 1565, when Borgia was acting head before his election, to December 1568.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1380,
+     "words": "ROMA   21    JANUARII    I565"
+    },
+    {
+     "line": 34713,
+     "words": "ROMA  3o  DECEMBRIS  I568"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "perspective",
+   "statement": "The Jesuit editors write as admirers: they say all Borgia's letters show his outstanding holiness, prudence and courage.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 171,
+     "words": "eximiam  sanctimoniam"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "caution",
+   "statement": "The scan keeps its own reading errors, so wording and figures should be checked against the page image before quoting.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 17,
+     "words": "Body unaltered, including its own OCR errors"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Borgia on being made head of the Society",
+   "ref": "Letter 340, to Antonio de Cordoba, 31 July 1565",
+   "lines": [
+    2861,
+    2938
+   ],
+   "anchor": {
+    "line": 2875,
+    "words": "pero pues al Senor ha placido"
+   },
+   "speaker": "Borgia, to a fellow Jesuit",
+   "questions": [],
+   "establishes": "Borgia calls the office a cross laid on weak shoulders, against his own liking, to be borne because it pleased the Lord. He asks others to help carry it.",
+   "limit": "One man's account of his own election, written to a Jesuit who wanted to be excused from office himself. Register copy."
+  },
+  {
+   "id": "p2",
+   "label": "To the college rectors in India: patience, prayer and readiness to die",
+   "ref": "Letter 411, 20 December 1565",
+   "lines": [
+    8493,
+    8626
+   ],
+   "anchor": {
+    "line": 8574,
+    "words": "Especialmente  encomiendo  a  los  que  andan"
+   },
+   "speaker": "Borgia, in a circular to rectors in India",
+   "questions": [],
+   "establishes": "He asks those where suffering is frequent to be ready to give not only work but life, and likens their mission to the apostles'. He praises the converts in Japan.",
+   "limit": "A general's exhortation from Rome, sent with few changes to several rectors. It shows the ideal he set, not how the missionaries lived. The heading's year is misread in the scan."
+  },
+  {
+   "id": "p3",
+   "label": "Instructions for the Jesuits going to the Spanish Indies",
+   "ref": "Letter 548, to Portillo and companions, March 1567",
+   "lines": [
+    21516,
+    21617
+   ],
+   "anchor": {
+    "line": 21561,
+    "words": "Donde  quiera  que  los  nuestros"
+   },
+   "speaker": "Instruction issued to the departing Jesuits, printed among Borgia's letters",
+   "questions": [
+    "C7.S1",
+    "C11.S6",
+    "C9.S2"
+   ],
+   "establishes": "Care first for the baptised; baptise only as many as can be kept in faith. Draw the wiser by gentle words and example, not severity. Do not lightly risk life among unconquered peoples.",
+   "limit": "Orders for one mission, before the party sailed; not evidence of what was done. The pope's wish on baptism is reported by the writer. It assumes garrisons, governors and conquest."
+  },
+  {
+   "id": "p4",
+   "label": "Praise for Menendez: the word rather than the sword in Florida",
+   "ref": "Letter 622, to Pedro Menendez de Aviles, 7 March 1568",
+   "lines": [
+    29296,
+    29366
+   ],
+   "anchor": {
+    "line": 29334,
+    "words": "pudiendo  vsar  del  cuchillo  de  azero"
+   },
+   "speaker": "Borgia, to the governor of Florida",
+   "questions": [
+    "C9.S5"
+   ],
+   "establishes": "He praises Menendez for preferring the sword of God's word where he could use steel, hopes chiefs and their lordships will be won, and counts Jesuit blood shed there as well spent.",
+   "limit": "A courteous answer to a patron's letter. It shows what Borgia hoped and praised, not how Menendez actually treated the peoples of Florida.",
+   "read_with": "Letter 625 on how many Jesuits to send (file lines 29471-29547)"
+  },
+  {
+   "id": "p5",
+   "label": "To his sister, a nun, after their sisters' deaths",
+   "ref": "Letter 656, to Maria a Cruce, 15 July 1568",
+   "lines": [
+    31646,
+    31745
+   ],
+   "anchor": {
+    "line": 31659,
+    "words": "gran  cosa  es  partirse  de  la  casa  del  Senor"
+   },
+   "speaker": "Borgia, to his sister and her convent",
+   "questions": [
+    "C12.S5",
+    "C3.S6"
+   ],
+   "establishes": "Borgia calls it a great thing to pass from the Lord's house on earth to the heavenly one, and asks her to weep not over the dead but over the living.",
+   "limit": "Spiritual counsel inside a family and a convent. The editors name the two sisters' deaths and say the copy has many copyist's errors."
+  },
+  {
+   "id": "p6",
+   "label": "Whether Jesuits may hear the viceroy of Sicily's confession",
+   "ref": "Letter 680, to Paolo Achille, 9 November 1568",
+   "lines": [
+    33826,
+    33961
+   ],
+   "anchor": {
+    "line": 33857,
+    "words": "conueneua  obseruar  la  bolla  in  coena  Domini"
+   },
+   "speaker": "Borgia, reporting his talk with Pope Pius V",
+   "questions": [],
+   "establishes": "The pope held the bull In coena Domini must be observed unless a sufficient royal privilege is shown. Borgia says Jesuits must not hear the viceroy if he acts against it.",
+   "limit": "Borgia's report of the pope's words; at one point he says he may not recall them well. The editors' note prints the Spanish king's 1568 order to religious superiors to delay applying the bull."
+  }
+ ]
+}

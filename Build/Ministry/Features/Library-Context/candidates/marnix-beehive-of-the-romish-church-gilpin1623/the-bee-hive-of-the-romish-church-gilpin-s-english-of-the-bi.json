@@ -12,7 +12,7 @@
   10,
   40514
  ],
- "in_brief": "An English version, in a 1623 London printing, of a Dutch satire that pretends to defend the Roman church in order to mock it. It comments on a letter by Gentian Hervet and ends with an allegory of bees. The scan is rough, so check wording elsewhere.",
+ "in_brief": "An English version, in a 1623 London printing, of a Dutch satire that pretends to defend the Roman church in order to mock it. It comments on a letter by Gentian Hervet and ends with an allegory of bees. The scan is rough, so check wording against page images.",
  "claims": [
   {
    "id": "c1",
@@ -168,7 +168,7 @@
   {
    "id": "c9",
    "field": "occasion",
-   "statement": "Within the fiction, the speaker says Hervet's short letter, sold at Antwerp in French and Flemish and much valued, moved him to expound it at length with proofs.",
+   "statement": "Within the fiction, the speaker says Hervet's short letter, issued at Antwerp in French and Flemish and much valued, moved him to expound it at length with proofs.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -209,7 +209,7 @@
   },
   {
    "id": "c11",
-   "field": "relationship",
+   "field": "genre",
    "statement": "The speaker explains the title: as a bee gathers honey from many flowers, Rome picks from Scripture, councils and decrees whatever best serves her purpose.",
    "basis": "text",
    "confidence": "Documented",
@@ -266,16 +266,39 @@
      "words": "frequent letter substitutions in the black letter"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "occasion",
+   "statement": "The 1858 editor says Hervet's letter defended Catholic religion against the Reformed, and that Marnix saw in it the material for demolishing that religion.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "marnix_bijenkorf-der-h-roomsche-kerke-nld_1858.txt",
+     "line": 405,
+     "words": "tegen de aanvalleri der Hervormden verdedigde. Marnix ziet in"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "date",
+   "statement": "The file header reports that Gilpin's translation was first printed in 1579, and calls this 1623 book a reprint.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 8,
+     "words": "Gilpin's translation was first printed in 1579; this is the 1623 reprint"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
    "looked_in": "where the satire or the translation was written: title page, dedications and mock dedication, lines 10-950, and the last lines of the file"
-  },
-  {
-   "field": "date",
-   "looked_in": "the year the English translation was first made or printed: title page and Stell's two notes, lines 10-310"
   }
  ],
  "passages": [
@@ -293,7 +316,7 @@
    },
    "speaker": "John Stell",
    "questions": [],
-   "establishes": "Stell praises the unnamed author, says the book exposes Rome so that children may see it, and asks Sidney's protection; a second note warns readers not to misuse it.",
+   "establishes": "Stell praises the unnamed author, says the book lays Rome's secrets so open that even babes may see them, and asks Sidney's protection; a second note warns readers not to misuse it.",
    "limit": "A sponsor's recommendation, in earnest and not in the satire's voice. The scan is heavily damaged in the second note."
   },
   {
@@ -332,7 +355,7 @@
     "C6.S5",
     "C9.S5"
    ],
-   "establishes": "The heading grants that by Scripture they show themselves God's church, yet concludes they must burn, since they do not believe all Rome believes.",
+   "establishes": "The heading grants that by Scripture they show themselves God's church, yet says they must burn. The chapter argues from their not believing all Rome believes, and lists earlier opponents condemned.",
    "limit": "Irony throughout: the Catholic case is framed to discredit itself. Do not quote it as a Catholic author's argument."
   },
   {
@@ -341,7 +364,7 @@
    "ref": "First book, second chapter",
    "lines": [
     9134,
-    9470
+    9519
    ],
    "anchor": {
     "line": 9134,
@@ -361,7 +384,7 @@
    "ref": "On purgatory",
    "lines": [
     21743,
-    21935
+    21949
    ],
    "anchor": {
     "line": 21790,
@@ -392,7 +415,7 @@
     "C13.S5"
    ],
    "establishes": "States the charge that Catholics adore images as pagans did, then answers it absurdly, including a tale of a crucifix that spoke to Thomas Aquinas.",
-   "limit": "A Reformed satirist's picture of Catholic devotion. It is not evidence of what Catholics taught or did."
+   "limit": "A Reformed satirist's picture of Catholic devotion. It is no fair statement of what Catholics taught or did."
   },
   {
    "id": "p7",

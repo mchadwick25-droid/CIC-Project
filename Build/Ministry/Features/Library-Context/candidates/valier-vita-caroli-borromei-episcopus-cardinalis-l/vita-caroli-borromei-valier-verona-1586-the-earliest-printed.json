@@ -1,0 +1,427 @@
+{
+ "schema_version": 1,
+ "work_key": "valier-vita-caroli-borromei-episcopus-cardinalis-l/vita-caroli-borromei-valier-verona-1586-the-earliest-printed",
+ "file": "valier_vita-caroli-borromei-episcopus-cardinalis-lat_1586.txt",
+ "title": "The Life of Carlo Borromeo, by Agostino Valier (Verona, 1586)",
+ "row_ids": [
+  "valier_vita-caroli-borromei-episcopus-cardinalis-lat_1586--vita-caroli-borromei"
+ ],
+ "work_lines": [
+  157,
+  3038
+ ],
+ "in_brief": "Agostino Valier, bishop of Verona and Borromeo's friend, sets out in Latin the Milan archbishop's virtues for imitation, from what he saw and heard. It is admiring, and defends Borromeo against critics. Check quotations, as the scan is rough.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "This Life of Carlo Borromeo is by Agostino Valier, cardinal and bishop of Verona, who addresses it to Cardinal Antonio Carafa.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 428,
+     "words": "ANTONIO CARAFAE"
+    },
+    {
+     "line": 433,
+     "words": "tAVGVST INVS CA VERONA."
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "audience",
+   "statement": "Valier sends the Life to Carafa. He sets Borromeo's pastoral ways before himself and any bishops into whose hands the work may fall.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 511,
+     "words": "res ilimulos inijcercriLi . Tibi Antoni"
+    },
+    {
+     "line": 2158,
+     "words": "f a fi orales propono mihi, et Epificopis omnibus,"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Silvio Antoniano says Valier wrote to ease his grief and keep Borromeo's memory, and was reluctant at first to let it circulate widely.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 249,
+     "words": "Augufiwus Cardinalis doloris lenichdi, & illius memo"
+    },
+    {
+     "line": 251,
+     "words": "tancam hajcfCripfit , aut paucis interioribus amicis,"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "perspective",
+   "statement": "Valier says he writes what he saw, heard and learned through long association, and worries that his love and debts to Borromeo may lessen belief.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 467,
+     "words": "diu cogicaui,ne lingularis amor, quo"
+    },
+    {
+     "line": 504,
+     "words": "Scribam ipfe, qua: vidi, qute audiui , qua:"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "genre",
+   "statement": "A short Latin Life built to set out Borromeo's virtues for imitation. Valier says it is not a eulogy, though he allows himself to linger.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 506,
+     "words": "Laudarioncm certe non inftituo, fed interdum"
+    },
+    {
+     "line": 690,
+     "words": "ffaroli Cardinalis TSorromei 'vitam , et mores"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "language",
+   "statement": "The Life is written in Latin.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 676,
+     "words": "CAROLI CARDINALIS"
+    },
+    {
+     "line": 690,
+     "words": "ffaroli Cardinalis TSorromei 'vitam , et mores"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "Antoniano says Valier wrote it in Rome during summer days, the first, so far as Antoniano knew, to write Borromeo's Life.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 234,
+     "words": "interea hic Romae per aeftiuos dies"
+    },
+    {
+     "line": 236,
+     "words": "ronae Epifcopus , primus , quod fciam , confcripfit"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "date",
+   "statement": "Valier calls Sixtus V recently given as pope, so he seems to have written early in that pontificate, before the 1586 printing.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 530,
+     "words": "nuper nobis datum Pontificem"
+    },
+    {
+     "line": 55,
+     "words": "M D L X X X V X."
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "transmission",
+   "statement": "Valier says Cardinal Sirleto read the manuscript, added, cut and corrected some things, and returned it the day before he died.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2915,
+     "words": "tem , tradtderam : fufeeperat prompto animo"
+    },
+    {
+     "line": 2932,
+     "words": "ilitucrc . Addiderat quadam, nonnulla etiam"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "edition",
+   "statement": "The Verona printing adds Antoniano's letter to Cardinal Andrea Bathory and two short works by Valier, on the bishop and on the cardinal.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 90,
+     "words": "w tua apprime futurum vtilem. cui adimximus duo opufcula, Epifcopum"
+    },
+    {
+     "line": 157,
+     "words": "ANDREAE BATHOREO"
+    },
+    {
+     "line": 161,
+     "words": "Unius ^Antonianus S . D."
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "relationship",
+   "statement": "Valier had just become bishop of Verona when he met Borromeo, then travelling to Trent; he counts himself among the neighbouring bishops who admired him.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1071,
+     "words": "Verona eram fattus ; cum Pontificis iuffu f ri"
+    },
+    {
+     "line": 1887,
+     "words": "appellare quam plurimi non def nebant . Nos"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "dependency",
+   "statement": "For Borromeo's last days of meditation at Varallo, Valier cites what the Jesuit Francesco Adorno told and wrote.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2780,
+     "words": "Francifcum Adornum Societatis lefit"
+    },
+    {
+     "line": 2787,
+     "words": "narrauit , et fcripfit."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "caution",
+   "statement": "This is an admiring friend's portrait. It likens Borromeo to Ambrose and presents his survival of a shooting as God's protection.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1954,
+     "words": "percufiit . S ed fceleratorum hominum machi-'"
+    },
+    {
+     "line": 2727,
+     "words": "Jmitator hic egregius Ambrosij , qui nouus."
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "caution",
+   "statement": "The scan prints long s as f and breaks words with page heads and noise. Check any quotation against the page images.",
+   "basis": "inference",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 755,
+     "words": "C A R D. S. P R A X."
+    },
+    {
+     "line": 690,
+     "words": "ffaroli Cardinalis TSorromei"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "perspective",
+   "statement": "Valier reports that some disapproved of Borromeo's severity toward royal officials and of his fasting, and he answers them.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1501,
+     "words": "confilium ualde improbarent , quod nimis"
+    },
+    {
+     "line": 2450,
+     "words": "fti imitatore, laus . Et fuerunt, qui fandum"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "transmission",
+   "statement": "The Verona printer says Antoniano was reported to be preparing the book, but Verona's readers were eager and feared delay, so he hurried out this edition.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 77,
+     "words": "viri admodum erudiu parari diceretur"
+    },
+    {
+     "line": 87,
+     "words": "cupiditati fatis facerem , maturandam editionem"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "Why Valier writes, and from what knowledge",
+   "ref": "Dedication to Antonio Carafa",
+   "lines": [
+    428,
+    540
+   ],
+   "anchor": {
+    "line": 504,
+    "words": "Scribam ipfe, qua: vidi, qute audiui , qua:"
+   },
+   "speaker": "Valier",
+   "questions": [
+    "C16.S1"
+   ],
+   "establishes": "Valier weighs whether friendship disqualifies him, cites Church Fathers who praised their own, and says he writes what he saw and heard.",
+   "limit": "His own statement of method. It does not say which later details are eyewitness."
+  },
+  {
+   "id": "p2",
+   "label": "Schools of Christian doctrine and seminaries",
+   "ref": "The Life, on teaching",
+   "lines": [
+    1688,
+    1810
+   ],
+   "anchor": {
+    "line": 1696,
+    "words": "Scholas quam plurimas, quibus feparatim pue"
+   },
+   "speaker": "Valier",
+   "questions": [
+    "C8.S7"
+   ],
+   "establishes": "Borromeo set up many feast-day schools teaching boys and girls Christian doctrine separately, a seminary, and colleges, helped by lay men and women.",
+   "limit": "A friend's praise, and the figures are damaged in the scan. It shows foundations, not what children learned."
+  },
+  {
+   "id": "p3",
+   "label": "Excommunication and the king's officers",
+   "ref": "The Life, on church jurisdiction",
+   "lines": [
+    1483,
+    1575
+   ],
+   "anchor": {
+    "line": 1532,
+    "words": "ipfe natus Borr orneorum familia , rogauerunt"
+   },
+   "speaker": "Valier, reporting Borromeo's reply to his kinsmen",
+   "questions": [],
+   "establishes": "Borromeo used anathema to defend church jurisdiction; some disapproved, and he answered that he chose to obey God rather than men.",
+   "limit": "Valier takes Borromeo's side. The other party's case appears only through him."
+  },
+  {
+   "id": "p4",
+   "label": "The plague at Milan",
+   "ref": "The Life, on the sick and dying",
+   "lines": [
+    2160,
+    2212
+   ],
+   "anchor": {
+    "line": 2163,
+    "words": "flilenti a morbo infehi labor arent, quos nunqua"
+   },
+   "speaker": "Valier",
+   "questions": [
+    "C10.S4",
+    "C12.S4"
+   ],
+   "establishes": "During the plague Borromeo kept visiting and giving the sacrament, prayed barefoot with a rope round his neck, and preached. Some said he should not have risked his life; Valier defends him.",
+   "limit": "Admiring account by a friend. The death figure of three hundred a day is his report."
+  },
+  {
+   "id": "p5",
+   "label": "An attempt on his life",
+   "ref": "The Life, on the Humiliati",
+   "lines": [
+    1926,
+    1972
+   ],
+   "anchor": {
+    "line": 1929,
+    "words": "Congregationem Humiliatorum reformanda"
+   },
+   "speaker": "Valier",
+   "questions": [
+    "C13.S3"
+   ],
+   "establishes": "Some provosts of the Humiliati, angry at his reform, had him shot at prayer; Valier says God shielded him and a mark stayed on his back.",
+   "limit": "Valier presents the escape as a miracle. This is his interpretation of the event."
+  },
+  {
+   "id": "p6",
+   "label": "His fasting, and the case against it",
+   "ref": "The Life, on sobriety",
+   "lines": [
+    2441,
+    2527
+   ],
+   "anchor": {
+    "line": 2444,
+    "words": "fm in praflantiftma virtute fecit , vt tres"
+   },
+   "speaker": "Valier",
+   "questions": [
+    "C7.S5"
+   ],
+   "establishes": "For his last three years Borromeo often kept to bread and water; Valier answers those who objected, while allowing that gentler treatment could be argued.",
+   "limit": "One bishop's practice, praised by a friend. It is not a rule laid on others."
+  },
+  {
+   "id": "p7",
+   "label": "Mourning, and expectation that he would be made a saint",
+   "ref": "The Life, after his death",
+   "lines": [
+    2822,
+    2850
+   ],
+   "anchor": {
+    "line": 2836,
+    "words": "'vlla pompa conflit uer at , innumerabiles"
+   },
+   "speaker": "Valier",
+   "questions": [
+    "C13.S5"
+   ],
+   "establishes": "Crowds went to his tomb, and many, Valier says, were sure he was in heaven and expected the Church one day to number him among the saints.",
+   "limit": "Written before any such decree. It reports devotion as a friend saw and heard of it."
+  }
+ ]
+}

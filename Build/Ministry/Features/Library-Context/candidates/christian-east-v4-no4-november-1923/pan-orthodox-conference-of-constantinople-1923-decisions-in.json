@@ -241,7 +241,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The introduction says the conference did not advise adopting the Gregorian Calendar, as newspapers reported, though its new calendar would give fixed feasts the same dates as Rome.",
+   "statement": "The introduction says newspapers were mistaken in reporting that the conference advised adopting the Gregorian Calendar. The conference's new calendar would give fixed feasts the same dates as Rome.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -395,9 +395,7 @@
     "words": "the Orthodox Church is ready to concur in a fixed Easter"
    },
    "speaker": "The Pan-Orthodox Conference, in English translation",
-   "questions": [
-    "C7.S6"
-   ],
+   "questions": [],
    "establishes": "The conference would accept a new calendar, and a fixed Easter always on a Sunday, provided the Christian churches agreed.",
    "limit": "A conditional offer by one conference, not a change made. The printed footnotes that interrupt it are badly damaged in the scan."
   }

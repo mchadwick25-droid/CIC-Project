@@ -1,0 +1,404 @@
+{
+ "schema_version": 1,
+ "work_key": "stagel-leben-der-schwestern-zu-toess-gmh-vetter190/das-leben-der-schwestern-zu-t-ss-the-t-ss-sister-book-vetter",
+ "file": "stagel_leben-der-schwestern-zu-toess-gmh_vetter1906.txt",
+ "title": "Lives of the Sisters of Töss (the Töss sister-book, Vetter's edition)",
+ "row_ids": [
+  "stagel_leben-der-schwestern-zu-toess-gmh_vetter1906--das-leben-der-schwestern-zu-toess-the-toess-sister-book"
+ ],
+ "work_lines": [
+  1,
+  11245
+ ],
+ "in_brief": "Lives of the Dominican sisters of Töss near Winterthur, in Middle High German, attributed on the 1906 title page to Elsbet Stagel. A preface describes the founding and strict life; the lives recall prayer, penance, visions, illness and death. It is devotional memory from inside the house, partly built on what older sisters told.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1906 title page gives the book as written by Elsbet Stagel, with a preface by Johannes Meier and a Life of Princess Elisabeth of Hungary.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 115,
+     "words": "beschrieben von Eisbet Stagel"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "authorship",
+   "statement": "In one life a first-person writer says she was writing about good sisters' practices and revelations when Elisabeth Bechlin came to her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 7064,
+     "words": "schriben von gütten und"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "authorship",
+   "statement": "The last life says Elisabeth of Cellinkon asked Sister Elsbet Stagel, who wrote all this about her, to warn her. The editor sees traces of another hand or later revision.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7460,
+     "words": "Eisbeten Staglinum"
+    },
+    {
+     "line": 1124,
+     "words": "Spuren einer fremden"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "dependency",
+   "statement": "The preface speaks as \"we\": what is written came from hearing elder sisters tell it, partly from writing, and much worthwhile material was left out.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2660,
+     "words": "das ist als wir es"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "occasion",
+   "statement": "The preface says God showed himself often to the sisters in revelations, little of which had survived, so the writers record some for their own improvement.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2650,
+     "words": "sich unsren schwestren gar dik"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "A sister-book: a preface on the convent's founding and way of life, followed by lives of individual sisters, each under her name.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2361,
+     "words": "Vorrede Eisbet Stageis"
+    },
+    {
+     "line": 232,
+     "words": "Leben der Schwestern zu To"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "date",
+   "statement": "The editor says Stagel outlived by 23 years Princess Elisabeth, who died on 31 October 1336. This places Stagel's writing in the fourteenth century.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1108,
+     "words": "um 23 Jahre"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "audience",
+   "statement": "The preface addresses whoever hears the book read, asking them not to twist what is written and at least not to become worse from it.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2663,
+     "words": "Wer nun dis"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "perspective",
+   "statement": "This is a convent's devotional memory from inside: it praises the sisters' strictness, humility and graces, and is not a neutral record of their lives.",
+   "basis": "inference",
+   "confidence": "Widely Accepted",
+   "anchors": [
+    {
+     "line": 2504,
+     "words": "Ir hailige Übung was och"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "The sisters' lives are in an Alemannic form of Middle High German; the editor discusses its dialect features and spellings.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1409,
+     "words": "die nordostalam"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "Ferdinand Vetter's 1906 edition reproduces the St Gall manuscript with stated spelling changes, adds punctuation and paragraphs, and records variants in notes.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1313,
+     "words": "Unser Text des Schwesternbuches"
+    },
+    {
+     "line": 1544,
+     "words": "Da der Druck eigene Interpunktion"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The editor says the St Gall copy faithfully reproduces the Töss work, though an illuminator removed, altered or garbled nearly all references to Töss.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 988,
+     "words": "im dortigen Dominikaner"
+    },
+    {
+     "line": 991,
+     "words": "durch den Miniator fast"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "transmission",
+   "statement": "Johannes Meier's version of 1454, in a Nuremberg manuscript, adds a preface, a life of Stagel, a conclusion and headings, and reorders parts.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 837,
+     "words": "Unser Tößer Büchlein erscheint"
+    },
+    {
+     "line": 1006,
+     "words": "Zunächst ist die ganze Einleitung von N"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "field": "relationship",
+   "statement": "Meier, writing in 1454 and drawing largely on Suso's book, says Stagel came to know the Dominican Henry Suso and wrote down what he told her.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1859,
+     "words": "Nun lebte in derselben zeit"
+    },
+    {
+     "line": 1874,
+     "words": "also schreib sy alles an"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "field": "uncertainty",
+   "statement": "The editor no longer holds that Stagel wrote the Life of Elisabeth of Hungary; he thinks they probably had different writers.",
+   "basis": "editor",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 1116,
+     "words": "Nichts zwingt jedenfalls"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "field": "place",
+   "statement": "The convent was a house of Dominican nuns at Töss near Winterthur. The preface says it was begun in 1233, eighteen years after the order was confirmed.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 2439,
+     "words": "Hie nach ward dis kloster angefangen"
+    },
+    {
+     "line": 990,
+     "words": "des im Predigerinnenkloster"
+    },
+    {
+     "line": 941,
+     "words": "Das mystische Leben der Ordensschwestern"
+    }
+   ]
+  }
+ ],
+ "gaps": [],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "How the Töss sisters lived: poverty, silence, discipline",
+   "ref": "Stagel's preface",
+   "lines": [
+    2443,
+    2523
+   ],
+   "anchor": {
+    "line": 2492,
+    "words": "willige armüt und volkumne gehorsame"
+   },
+   "speaker": "The preface writer, speaking of the older sisters",
+   "questions": [
+    "C12.S1",
+    "C7.S5",
+    "C10.S3",
+    "C8.S1"
+   ],
+   "establishes": "The preface praises the older sisters for poverty, obedience and purity, gifts given to the community, hard penances, daytime silence, tearful work and humble tasks.",
+   "limit": "An admiring portrait of earlier sisters, meant as example. It is not an observed daily timetable."
+  },
+  {
+   "id": "p2",
+   "label": "Why and how the sisters' memories were written",
+   "ref": "Stagel's preface, end",
+   "lines": [
+    2647,
+    2670
+   ],
+   "anchor": {
+    "line": 2647,
+    "words": "Won nun der süss Got"
+   },
+   "speaker": "The preface writer, as \"we\"",
+   "questions": [
+    "C16.S1",
+    "C16.S3",
+    "C8.S1"
+   ],
+   "establishes": "Sisters were too taken up with their own graces to record one another's; these accounts rest on elders' telling and some writing, with much omitted.",
+   "limit": "The writers' own account of their method. It gives no list of informants and no date."
+  },
+  {
+   "id": "p3",
+   "label": "Sister Margret Finkin's prayer, rule and learning",
+   "ref": "Life VIII, Margret Finkin",
+   "lines": [
+    3690,
+    3800
+   ],
+   "anchor": {
+    "line": 3696,
+    "words": "Margret Finkin"
+   },
+   "speaker": "The sister-book narrator about Margret Finkin",
+   "questions": [
+    "C7.S3",
+    "C8.S1",
+    "C12.S1"
+   ],
+   "establishes": "Margret prayed Our Fathers before matins, watched after it, kept the fasts, worked readily, and gave herself to Latin, writing and prayer.",
+   "limit": "One sister held up as a model. Her habits are not shown to be those of every nun."
+  },
+  {
+   "id": "p4",
+   "label": "Jützi Schulthasin fears she will never see God",
+   "ref": "Life XXV, Jützi Schulthasin",
+   "lines": [
+    6076,
+    6105
+   ],
+   "anchor": {
+    "line": 6080,
+    "words": "verhängt Got ain grosse"
+   },
+   "speaker": "The narrator about Jützi",
+   "questions": [
+    "C14.S8",
+    "C4.S4"
+   ],
+   "establishes": "Jützi was convinced she would never behold God and did not dare look at heaven, yet never dropped her prayer and grew in love.",
+   "limit": "A single sister's trial told as a holy life. It is not advice or a general teaching about despair."
+  },
+  {
+   "id": "p5",
+   "label": "A voice tells Jützi to live by faith",
+   "ref": "Life XXV, Jützi Schulthasin, after her visions",
+   "lines": [
+    6325,
+    6362
+   ],
+   "anchor": {
+    "line": 6345,
+    "words": "In disem jamer hört sy"
+   },
+   "speaker": "Narrator, reporting her confessor, Brother Hugo, and a voice Jützi heard",
+   "questions": [
+    "C2.S6"
+   ],
+   "establishes": "Longing for lost visions, Jützi is told to leave God to give sweet or bitter; a voice says faith is surest, and she lives so for years.",
+   "limit": "The narrator's report of one woman's experience. The confessor's counsel and the voice are separate speakers."
+  },
+  {
+   "id": "p6",
+   "label": "The writer asks Elisabeth Bechlin about her graces",
+   "ref": "Life XXXII, Elisabeth Bechlin",
+   "lines": [
+    7061,
+    7170
+   ],
+   "anchor": {
+    "line": 7064,
+    "words": "schriben von gütten und"
+   },
+   "speaker": "The first-person writer, and Elisabeth Bechlin speaking to her",
+   "questions": [
+    "C16.S1",
+    "C2.S6",
+    "C8.S1"
+   ],
+   "establishes": "The writer drew Bechlin out; Bechlin asked for secrecy while she lived, and told of a childhood dream of Mary, illness and a time so out of her mind that she was guarded.",
+   "limit": "Spoken memory written down by the collector with a devotional purpose. She told one later experience as a dream."
+  },
+  {
+   "id": "p7",
+   "label": "Old age and death of Elisabeth of Cellinkon",
+   "ref": "Life XXXIII, Elisabeth of Cellinkon, later part",
+   "lines": [
+    7440,
+    7590
+   ],
+   "anchor": {
+    "line": 7460,
+    "words": "Eisbeten Staglinum"
+   },
+   "speaker": "The narrator, writing in the third person of the sister who wrote the life",
+   "questions": [
+    "C3.S6",
+    "C12.S4",
+    "C8.S1"
+   ],
+   "establishes": "In great age Elisabeth could barely speak yet responded to God's name. She died on Good Friday; her attendant is blamed for leaving her alone. A sister was shown her soul going straight to God.",
+   "limit": "One death in one convent, told devoutly. The text says the attendant did not know Elisabeth was sicker than usual; the editor reads this as the writer accusing herself."
+  }
+ ]
+}

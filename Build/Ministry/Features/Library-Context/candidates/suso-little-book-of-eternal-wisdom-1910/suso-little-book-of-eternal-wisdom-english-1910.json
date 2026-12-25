@@ -1,0 +1,421 @@
+{
+ "schema_version": 1,
+ "work_key": "suso-little-book-of-eternal-wisdom-1910/suso-little-book-of-eternal-wisdom-english-1910",
+ "file": "suso_little-book-of-eternal-wisdom_1910.txt",
+ "title": "Henry Suso, Little Book of Eternal Wisdom (English, 1910)",
+ "row_ids": [
+  "suso_little-book-of-eternal-wisdom_1910--suso-little-book-of-eternal-wisdom-english-1910"
+ ],
+ "work_lines": [
+  671,
+  6566
+ ],
+ "in_brief": "A devotional dialogue in which a Servant questions Eternal Wisdom about Christ's Passion, sin, suffering, death, hell, heaven and the sacrament, followed by a hundred short meditations. This 1910 English version was made from a modern editor's German text, by an unnamed translator.",
+ "claims": [
+  {
+   "id": "c1",
+   "field": "authorship",
+   "statement": "The 1910 foreword names the author as Blessed Henry Suso, a Dominican priest who died in the fourteenth century.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 274,
+     "words": "THE LITTLE BOOK OF ETERNAL WISDOM is"
+    },
+    {
+     "line": 276,
+     "words": "a priest of the Order of St. Dominic"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "field": "date",
+   "statement": "Bihlmeyer (1907) dates the hundred meditations 1327 or earlier, chapters 1-20 to March 1328, chapter 16 and the end that spring; Preger had allowed 1327-1335.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "line": 7150,
+     "words": "Betrachtungen sind 1327 oder schon",
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt"
+    },
+    {
+     "line": 7152,
+     "words": "bis März 1328",
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt"
+    },
+    {
+     "line": 7132,
+     "words": "1327 und 1335 entstanden",
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "field": "occasion",
+   "statement": "Suso's preface says a preacher, dry when meditating on the Passion, was inwardly told to make a hundred prostrations with meditations, and wrote them down to help others.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 697,
+     "words": "A PREACHER once stood, after matins"
+    },
+    {
+     "line": 706,
+     "words": "Thou shalt make a hundred venias"
+    },
+    {
+     "line": 736,
+     "words": "Now it was his request that if"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "field": "audience",
+   "statement": "The preface says the thoughts and words are simple and are meant for simple people who still have imperfections to cast aside.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 787,
+     "words": "are simple, the words simpler still"
+    },
+    {
+     "line": 788,
+     "words": "from a simple soul and are meant for simple men"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "field": "audience",
+   "statement": "Bihlmeyer reads the intended readers as chiefly members of religious houses, probably above all nuns, Suso's spiritual daughters.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
+   "anchors": [
+    {
+     "line": 7162,
+     "words": "Namentlich sind Klosterleute",
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt"
+    },
+    {
+     "line": 7163,
+     "words": "wohl in erster Linie Nonnen",
+     "file": "suso_deutsche-schriften-gmh_bihlmeyer1907.txt"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "field": "genre",
+   "statement": "It is a question-and-answer dialogue between a Servant and Eternal Wisdom; a third part gives a hundred short meditations and prayers for daily use.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 771,
+     "words": "doctrine by question and answer is that it may"
+    },
+    {
+     "line": 6160,
+     "words": "One hundred meditations and Prayers"
+    },
+    {
+     "line": 235,
+     "words": "Contains One Hundred Meditations and Prayers"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "field": "perspective",
+   "statement": "The preface says the author speaks for all people, by turns as a sinner, a love-sick soul and a servant, so the speeches need not be his own life.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 777,
+     "words": "every one what is suitable for himself"
+    },
+    {
+     "line": 779,
+     "words": "of all mankind : now he speaks in the person of a"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "field": "dependency",
+   "statement": "The preface says Wisdom's answers come from the Gospel or the highest doctors, or agree with scripture, and that the answer to Our Lady's complaint follows St Bernard.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 754,
+     "words": "taken either from the mouth of the Eternal Wis"
+    },
+    {
+     "line": 756,
+     "words": "else from the highest doctors"
+    },
+    {
+     "line": 764,
+     "words": "The answer touching our Blessed Lady's com"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "field": "caution",
+   "statement": "The preface says the answers came by meditating on scripture, not by bodily speech, and the visions that follow are not bodily but an interpreted likeness.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 751,
+     "words": "it took place solely by medi"
+    },
+    {
+     "line": 760,
+     "words": "did the visions which hereafter follow take place"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "field": "language",
+   "statement": "Suso's preface says he wrote his meditations in German.",
+   "basis": "text",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 742,
+     "words": "And, therefore, he wrote his meditations"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "field": "edition",
+   "statement": "The unsigned translator's note says this version is made from Cardinal Melchior Diepenbrock's German text, and calls it a very imperfect reproduction.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 674,
+     "words": "THIS edition of Blessed Henry Suso's Little Book"
+    },
+    {
+     "line": 679,
+     "words": "That it is a very imperfect reproduction of the"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "transmission",
+   "statement": "The foreword, signed by C. H. McKenna O.P., calls this a new edition of a work once translated for English Catholics and long out of print.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 268,
+     "words": "this new edition of a work"
+    },
+    {
+     "line": 318,
+     "words": "THE LITTLE BOOK OF ETERNAL WISDOM was"
+    },
+    {
+     "line": 359,
+     "words": "C. H. McKENNA, O.P."
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "relationship",
+   "statement": "The volume prints before Suso's book a Parable of the Pilgrim taken from Walter Hilton, which the foreword asks readers to read first.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 337,
+     "words": "To this preface it was deemed advisable to add"
+    },
+    {
+     "line": 344,
+     "words": "The devout reader is earnestly requested to read"
+    }
+   ]
+  }
+ ],
+ "gaps": [
+  {
+   "field": "place",
+   "looked_in": "the 1910 front matter, foreword, translator's note and Suso's preface, lines 13-874; Bihlmeyer's dating pages around line 7100-7170"
+  }
+ ],
+ "passages": [
+  {
+   "id": "p1",
+   "label": "A sinner's despair and Wisdom's pardon",
+   "ref": "Part I, ch. 5",
+   "lines": [
+    1350,
+    1596
+   ],
+   "anchor": {
+    "line": 1355,
+    "words": "Now then, cheer up thou soul of"
+   },
+   "speaker": "the Servant as a fallen soul, answered by Eternal Wisdom",
+   "questions": [
+    "C4.S4",
+    "C14.S8"
+   ],
+   "establishes": "The Servant laments having left God and asks whether to despair; Wisdom refuses despair and offers full pardon on return.",
+   "limit": "A devotional dialogue voicing a penitent in the first person; it is not a report of any one person's case or of church discipline."
+  },
+  {
+   "id": "p2",
+   "label": "How can God be both gracious and a terrible judge",
+   "ref": "Part I, ch. 8",
+   "lines": [
+    2200,
+    2268
+   ],
+   "anchor": {
+    "line": 2208,
+    "words": "Three things there are at which"
+   },
+   "speaker": "the Servant, then Eternal Wisdom",
+   "questions": [
+    "C2.S2"
+   ],
+   "establishes": "Wisdom answers that it stays the same and appears different to people with or without sin, and asks of friends both awe and confiding love.",
+   "limit": "Suso's answer in a devotional dialogue, short and not argued at length."
+  },
+  {
+   "id": "p3",
+   "label": "When God falls silent and withdraws",
+   "ref": "Part I, ch. 9",
+   "lines": [
+    2269,
+    2523
+   ],
+   "anchor": {
+    "line": 2276,
+    "words": "Lord, all has been explained to"
+   },
+   "speaker": "the Servant and Eternal Wisdom",
+   "questions": [
+    "C14.S2",
+    "C2.S6"
+   ],
+   "establishes": "The Servant describes dryness when God is silent; Wisdom points to scripture, says presence is learned through withdrawal, and counsels patience in good and bad days.",
+   "limit": "Counsel on inward prayer to a devout reader; it does not treat a particular unanswered request such as a sick child."
+  },
+  {
+   "id": "p4",
+   "label": "The everlasting pains of hell",
+   "ref": "Part I, ch. 11",
+   "lines": [
+    2600,
+    2727
+   ],
+   "anchor": {
+    "line": 2604,
+    "words": "now look from the very bottom of thy heart"
+   },
+   "speaker": "Eternal Wisdom showing the lost, who lament; then the Servant",
+   "questions": [
+    "C3.S1",
+    "C3.S2"
+   ],
+   "establishes": "Lost souls cry that their torment and separation never end; the Servant begs to be spared the separation and urges readers to turn to God.",
+   "limit": "The laments are a devotional picture meant to move the reader to conversion, not an argued doctrine of hell."
+  },
+  {
+   "id": "p5",
+   "label": "A picture of the joys of heaven",
+   "ref": "Part I, ch. 12",
+   "lines": [
+    2730,
+    3040
+   ],
+   "anchor": {
+    "line": 2734,
+    "words": "Now lift up thy eyes and see"
+   },
+   "speaker": "Eternal Wisdom, with the Servant's questions",
+   "questions": [
+    "C3.S6"
+   ],
+   "establishes": "Heaven is pictured as homeland: angels, Mary interceding, martyrs and virgins, a glorified body, and union with God as the chief reward.",
+   "limit": "Wisdom calls it a rough likeness. The footnote on union with God is an editorial note, not Suso's dialogue."
+  },
+  {
+   "id": "p6",
+   "label": "Why suffering is precious",
+   "ref": "Part I, ch. 13",
+   "lines": [
+    3046,
+    3322
+   ],
+   "anchor": {
+    "line": 3051,
+    "words": "Tell me now, tender Lord, what"
+   },
+   "speaker": "the Servant and Eternal Wisdom",
+   "questions": [
+    "C14.S1"
+   ],
+   "establishes": "Wisdom argues that suffering borne patiently purifies, humbles and joins the sufferer to Christ; the Servant protests that his own is beyond his strength.",
+   "limit": "A fourteenth-century devotional teaching in praise of suffering; it should not be read as advice about illness or abuse."
+  },
+  {
+   "id": "p7",
+   "label": "Learning to die: the unprepared man",
+   "ref": "Part II, ch. 21",
+   "lines": [
+    4463,
+    4909
+   ],
+   "anchor": {
+    "line": 4465,
+    "words": "HOW WE SHOULD LEARN TO DIE"
+   },
+   "speaker": "Eternal Wisdom, the Servant, and an imagined unprepared dying man",
+   "questions": [
+    "C3.S5"
+   ],
+   "establishes": "An imagined dying man regrets delay, pleads for help from the living and foresees purgatory; he urges confession and daily readiness for death.",
+   "limit": "The dying man is a figure shown to the Servant's inner sense, used to warn; his words are not a reported death."
+  },
+  {
+   "id": "p8",
+   "label": "Christ truly present in the sacrament",
+   "ref": "Part II, ch. 23",
+   "lines": [
+    5000,
+    5591
+   ],
+   "anchor": {
+    "line": 5057,
+    "words": "Oh, dearest Lord, and art Thou"
+   },
+   "speaker": "Eternal Wisdom and the Servant",
+   "questions": [
+    "C7.S2"
+   ],
+   "establishes": "Wisdom says Christ is as truly present in the sacrament as in his mother's arms; the Servant asks how, and is told how to receive worthily.",
+   "limit": "A Dominican's devotional teaching in dialogue form; it shows how one writer taught reverent reception, not how often people communicated."
+  }
+ ]
+}
