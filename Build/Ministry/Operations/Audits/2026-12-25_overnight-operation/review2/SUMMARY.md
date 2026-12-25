@@ -14,18 +14,20 @@ Proposed work for Mark. Nothing here is approved. Reviewed: W1c to `d538184f`, W
 | W4c era 7, major | 19 of 19 | 14 | 1 | 2 | 1 | 1 |
 | W4c eras 8 and 9, blocking | 5 of 5 | 3 | 0 | 2 | 0 | 0 |
 | W4c eras 8 and 9, major | 22 of 27 | 14 | 3 | 5 | 0 | 0 |
-| W4c eras 6 and 10, blocking | 3 of 3 | 0 | 1 | 2 | 0 | 0 |
+| W4c eras 6 and 10, blocking | 3 of 3 | 0 | 1 | 1 | 0 | 1 |
 | W4c eras 6 and 10, major | 14 of 14 | 11 | 3 | 0 | 0 | 0 |
 
 ## Church Family Tree stories: how many have a serious fault?
-| Era | Stories checked by W4c | It reported | I confirm | Not settled |
-|---|---|---|---|---|
-| 6 | 19 of 29 | 12 | 11 | 1 (rests on a W4 finding, which the other reviewer has) |
-| 7 | 30 of 55 | 17 | 14 | 1 (Servetus and Castellio: neither book is held) |
-| 8 | 30 of 68 | 7 | 4 | 0 |
-| 9 | 38 of 103 | 16 | 15 | 0 |
-| 10 | 11 of 85 | 2 | 2 | 0 |
-| **All** | **128 of 340** | **54** | **46** | **2** |
+| Era | Stories checked | W4c reported | I confirm | Named text opened | Another account only | Not settled |
+|---|---|---|---|---|---|---|
+| 6 | 19 of 29 | 12 | 10 | 10 of 17 | 0 of 2 | 2 (Etchmiadzin; one W4 finding that the other reviewer has) |
+| 7 | 30 of 55 | 17 | 14 | 14 of 29 | 0 of 1 | 1 (Servetus and Castellio: neither book is held) |
+| 8 | 30 of 68 | 7 | 4 | 4 of 24 | 0 of 6 | 0 |
+| 9 | 38 of 103 | 16 | 15 | 13 of 26 | 2 of 12 | 0 |
+| 10 | 11 of 85 | 2 | 2 | 2 of 10 | 0 of 1 | 0 |
+| **All** | **128 of 340** | **54** | **45** | **43 of 106** | **2 of 22** | **3** |
+
+**The rate I would stand behind is 43 of 106, about two in five, where the story's own named text was opened.** The other 22 were checked against a different account, which can miss an error. Their low count is not a sign that they are sounder.
 
 "Serious" means blocking or major. I looked at every story it called serious, except the one in era 6. After my era 7 review W4c lowered its own total to 51.
 
@@ -73,7 +75,8 @@ Mostly yes. Exceptions: Barnabas ch. 4 is barred (063). Chrysostom's Homilies VI
 - **Omission called falsehood (W1c).** This is why most of its blocking labels came down.
 - **One place read, not the whole source.** This caused both false alarms about real details.
 - **Unsourced words in replacements (W4c).** 136 says "historians think", and 131 cites a book nobody opened.
-- **Small overreach in replacements (W4c).** 047 drops one of two reasons for the prison; 105 describes a speech the acts do not print; 093 says "all" where one account was read.
+- **Replacement sentences still to mend at `2de8190d` (W4c).** 047 keeps one of two reasons for the prison. 093 says "All say" on one account. 104 should name Badger, a rival missionary, as the source. 105 describes a speech that the acts do not print. 130 should say "more than sixty". 131 and 136 are above. 137 leaves out the blind, lame, hungry and thirsty, whom the will names.
+- **Put right since:** 039 is withdrawn and 023 is corrected.
 - **One wrong author (W4c-023).** Its "later acceptance" by Afonso is a Portuguese official's letter.
 - **W2** is the most reliable. Its faults are one letter number, one conditional order told as done, and a few labels.
 
