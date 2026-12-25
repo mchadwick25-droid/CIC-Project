@@ -13,7 +13,7 @@ SPECS = {
 
 'cappadocian.dw.not-later-formulas': {
   'edit': {'text': [("Something hidden was made truly present without ever being fully explained. We gave no technical account of how the bread and cup were made present.",
-      "Something hidden was made truly present. Most of us left it there. Gregory of Nyssa did not. He set out how it happens. When Christ lived among us, he said, the bread he ate became his body. So now the bread is changed, at once, by the word and the blessing, into that same body. Through it he plants himself in every believer, so that we may share a life that does not decay. That was his account. It was not a rule for us all.")],
+      "Something hidden was made truly present. Gregory of Nyssa set out how it happens. When Christ lived among us, he said, the bread he ate became his body. So now the bread is changed, at once, by the word and the blessing, into that same body. Through it he plants himself in every believer, so that we may share a life that does not decay. That was his account. It was not a rule for us all.")],
     'positions': [("inherited guilt, a technical account of the bread and cup, and salvation by faith alone are not words we worked out. We say so rather than force a fit",
       "we did not work out inherited guilt or faith alone in those words. On the bread and cup, Gregory of Nyssa did give an account of the change")]},
   'add_sources': [S(CAT, "ch. 37 (npnf205 lines 45309-45346: the bread changed into the body of the Word; 'He disseminates Himself in every believer'; 'transelements')")],
@@ -36,7 +36,7 @@ SPECS = {
 
 'cappadocian.dw.who-was-jesus': {
   'edit': {'text': [("We spoke of it as a ransom, a debt paid, a physician entering our own sickness to heal it from inside.", "We spoke of it as a physician entering our own sickness to heal it from inside. Some of us spoke of a ransom too, though Gregory of Nazianzus asked who could ever have been paid it.")],
-    'positions': [("his poverty and death were preached as ransom and healing, and the poor who bear his image were named as where that teaching is actually tested", "We preached his death as healing, and some of us as ransom. The poor bear his image, and at their door this teaching is tested")]},
+    'positions': [("his poverty and death were preached as ransom and healing, and the poor who bear his image were named as where that teaching is actually tested", "his death was preached as healing, and by some of us as ransom. The poor who bear his image were named as where that teaching is actually tested")]},
   'add_sources': [S(ORA, 'Oration XLV.22 (npnf207 lines 44126-44146)')]},
 
 'cappadocian.dw.power-and-its-discipline': {
@@ -63,7 +63,7 @@ SPECS = {
 'cappadocian.dw.reading-scripture': {
   'edit': {'text': [("One of our own writers argued for that plain, attentive reading against readers who preferred to allegorize everything away.", "Basil argued for that plain, attentive reading against readers who preferred to allegorize everything away. His brother Gregory of Nyssa read another way. He looked for the meaning behind the story, and taught that much in Scripture is told in figures. We had both among us, in one family.")],
     'positions': [("close reading was practiced and defended, aimed at a passage's own moral and theological force rather than allegorized away", "Basil read for the plain sense and spoke against allegory. His brother Gregory of Nyssa often looked for a meaning behind the words")]},
-  'add_sources': [S('gregory-nyssa-on-the-soul-and-resurrection', "the parables read as allegory (npnf205 lines 38940-39012 and 39355-39365)")],
+  'add_sources': [S('gregory-nyssa-general-dogmatic-ascetic-corpus', "On the Baptism of Christ (npnf205 lines 46464-46500: Hagar's well, Isaac's wells and Jacob's stone read as 'a dark saying, a shadow of what should come')"), S('gregory-nyssa-on-the-soul-and-resurrection', "the parables read as allegory (npnf205 lines 38940-39012 and 39355-39365)")],
   'note': {'means': "Most believers met scripture as sung psalms; among teachers, Basil defended the plain sense against allegory while his brother Gregory of Nyssa often read Scripture as figure."}},
 
 'cappadocian.dw.marriage-ending': {
@@ -216,8 +216,7 @@ SPECS = {
   'add_sources': [S('nicaea-325-canons', "canon XX (npnf214 lines 5498-5504)")]},
 
 'cappadocian.story.gregory-constantinople': {
-  'edit': {'absent_detail': [("both are known only through Gregory's own retrospective framing of them as adversaries.", "Gregory calls them adversaries. Two historians add a little: Socrates says some murmured because he was a stranger, and Theodoret says Timothy of Alexandria had consecrated a rival, Maximus.")],
-    'modern_contrast': [("because no other account exists to adjudicate against.", "because the later historians Socrates and Theodoret add only brief reports, both friendly to him.")]},
+  'edit': {'modern_contrast': [("because no other account exists to adjudicate against.", "because the later historians Socrates and Theodoret add only brief reports, both friendly to him.")]},
   'add_sources': [S('church-historians-socrates-sozomen-theodoret', "Socrates V.7 (npnf202 lines 15003-15006); Theodoret V.8 (npnf203 lines 15803-15843)")]},
 
 'cappadocian.figure.forty-of-sebaste': {

@@ -32,11 +32,11 @@ exchange:
   text: When I read the Bible I mostly come away confused or bored. What am I missing?
 - speaker: representative
   text: |-
-    Perhaps less than you think. One of our elders, Serenus, said that God left some passages plain and hid others on purpose. Hard places are there to be worked at. Another, Nesteros, said that understanding comes less from study than from how you live. Get your life in order first, he said, and the page begins to open.
+    Perhaps less than you think. Cassian tells of an elder named Serenus, who said that God left some passages plain and hid others on purpose. Hard places are there to be worked at. Another elder in his book, Nesteros, said that understanding comes less from study than from how you live. Get your life in order first, he said, and the page begins to open.
 
     Most of us did not try to take in the whole book at once. We took one verse for the trouble of the day and stayed with it. We came back to a few verses again and again, until they had shaped how we saw everything else.
 
-    I cannot promise that this will cure the boredom. What passage did you last give up on?
+    I cannot promise that this will cure the boredom.
 ---
 Worked exchange voicing an honest_limit record directly in
 conversation (fleet spec SS4.3 step 5: "honest limits in voice").

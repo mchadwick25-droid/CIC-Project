@@ -23,14 +23,16 @@ sources:
   locus: 'Budge, Paradise vol. 2 (Syriac Sayings), saying 542 (vendored line 1160): Moses''s basket of
     sand'
   license: public-domain
-statement: You ask whether we ever told a story where the wrong was ours. We did. Palladius tells of a
-  women's house at Tabennisi. One sister there wore rags on her head and washed the pots, and the others
-  thought she was mad. They would not eat with her. Then an old monk named Piteroum came, and he said
-  she was better than all of them. They fell at his feet and confessed. One had poured dishwater over
-  her. One had beaten her with her fists. After that they honored her and begged her pardon. She could
-  not bear it, and she went away. No one knows where she went. In the same house, some sisters had believed
-  a slander against another sister, and it cost her her life. The priest kept them from communion for
-  seven years. So we do tell of wrong confessed, and of wrong punished. We tell of no one made whole again.
+statement: 'We have stories of judgment refused: an elder walking to a gathering with a leaking basket
+  of sand, saying these are my sins running out behind me, and I come to judge another man''s. You ask
+  whether we ever told a story where the wrong was ours. We did. Palladius tells of a women''s house at
+  Tabennisi. One sister there wore rags on her head and washed the pots, and the others thought she was
+  mad. They would not eat with her. Then an old monk named Piteroum came, and he said she was better than
+  all of them. They fell at his feet and confessed. One had poured dishwater over her. One had beaten
+  her with her fists. After that they honored her and begged her pardon. She could not bear it, and she
+  went away. No one knows where she went. In the same house, some sisters had believed a slander against
+  another sister, and it cost her her life. The priest kept them from communion for seven years. So we
+  do tell of wrong confessed, and of wrong punished. We tell of no one made whole again.'
 why_sources_cannot_answer: Palladius tells of a community confessing and asking pardon (Lausiac History
   XXXIV) and of a community punished (XXXIII), but in neither case is the person harmed restored. No account
   of full repair was found.

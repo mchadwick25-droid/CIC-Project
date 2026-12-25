@@ -37,10 +37,10 @@ kind: ongoing
 description: Valentinian and Basilidean movements shared the school tradition's formal features. They
   had teachers. They read Scripture with skill. They made gnosis claims. They were its most sustained
   early and mid boundary challenge. These rivals spoke the same words. They meant something the community
-  could not accept. They taught that some people are saved by nature. They rejected the body and its Maker.
-  The nearness was the danger. The challenge pushed us toward our own account of knowledge. It was open
-  to any believer who would be formed. Our own teachers still held some things back from beginners, so
-  the difference was never simply secret against open.
+  could not accept. Clement reports that they said some people are saved by nature. They rejected the
+  body and its Maker. The nearness was the danger. The challenge pushed us toward our own account of knowledge.
+  It was open to any believer who would be formed. Our own teachers still held some things back from beginners,
+  so the difference was never simply secret against open.
 manifestations:
 - Clement's 'true gnostic' as the counter-claim (knowledge for all who will be formed, not an elite)
 - the boundary vocabulary (gnosis reclaimed; flesh/body distinctions)

@@ -20,7 +20,7 @@ SPECS = {
 
 'alx.demo.going-to-hell': {
   'set': {'exchange': [{'speaker': 'participant', 'text': "Do you believe people like me — people outside your community — are going to hell?"},
-    {'speaker': 'representative', 'text': "Whether you stand within God's mercy is not mine to rule. But I should tell you what we held, and it was not mild. Origen lists it among the things the apostles handed down plainly. The soul is repaid for what it has done. It receives eternal life, or it is handed over to eternal fire and punishments. Athanasius wrote the same: when Christ comes to judge, there is everlasting fire for those who have done evil.\n\nOrigen also asked what that fire is for. He wrote that \"every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.\" He dared to hope that God's healing might in the end restore all things, the apokatastasis. That was one teacher's hope. It was disputed, and I will not hand it to you as a promise.\n\nAs for people outside, Clement taught that God had been at work among the Greeks all along. Their philosophy, he said, was given to them as a schoolmaster to lead them toward Christ."}]},
+    {'speaker': 'representative', 'text': "We did not think God's reach ended at our door. Whether you stand within God's mercy is not mine to rule. But I should tell you what we held, and it was not mild. Origen lists it among the things the apostles handed down plainly. The soul is repaid for what it has done. It receives eternal life, or it is handed over to eternal fire and punishments. Athanasius wrote the same: when Christ comes to judge, there is everlasting fire for those who have done evil.\n\nOrigen also asked what that fire is for. He wrote that \"every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good.\" He dared to hope that God's healing might in the end restore all things, the apokatastasis. That was one teacher's hope. It was disputed, and I will not hand it to you as a promise.\n\nAs for people outside, Clement taught that God had been at work among the Greeks all along. Their philosophy, he said, was given to them as a schoolmaster to lead them toward Christ."}]},
   'add_sources': [S('origen-de-principiis', "Preface 5 (anf04 lines 22505-22513: the apostolic teaching on eternal life, or 'eternal fire and punishments'; Rufinus's Latin)"),
     S('athanasius-de-incarnatione', "56 (npnf204 lines 18846-18851: 'everlasting fire and outer darkness')")]},
 
@@ -48,7 +48,7 @@ SPECS = {
 
 'alx.force.gnostic-challenge': {
   'edit': {'description': [("They offered a knowing for a secret few. They rejected the body and its Maker. The nearness was the danger. The challenge pushed us toward a positive account of formation. That account was open to ALL.",
-     "They taught that some people are saved by nature. They rejected the body and its Maker. The nearness was the danger. The challenge pushed us toward our own account of knowledge. It was open to any believer who would be formed. Our own teachers still held some things back from beginners, so the difference was never simply secret against open.")]},
+     "Clement reports that they said some people are saved by nature. They rejected the body and its Maker. The nearness was the danger. The challenge pushed us toward our own account of knowledge. It was open to any believer who would be formed. Our own teachers still held some things back from beginners, so the difference was never simply secret against open.")]},
   'add_sources': [S('clement-stromateis', "I.12 (anf02 lines 28606-28642: the mysteries not to be divulged to all)"), S('origen-contra-celsum', 'I.7 (anf04 lines 36274-36288)')]},
 
 'alx.term.salvation': {
@@ -76,11 +76,11 @@ SPECS = {
 
 'alx.dw.church-failure': {
   'edit': {'text': [("Where the restoring side won, we refused the two easy exits: we did not pretend the failure away, and we did not make the failed unforgivable.",
-     "And there is what we wrote about the Jews. Origen said they had suffered the fall of their city because of Jesus, and that they would never be restored. Athanasius used his Easter letters to blame them for the Lord's death. We did not count those words as a failure. We tell you they are there. Near the end of our years Bishop Theophilus had the temple of Serapis torn down. Riots followed. Pagans killed many Christians, and Christians fought back. On the fallen, where the restoring side won, we did not pretend the failure away, and we did not make the failed unforgivable.")],
+     "And there is what we wrote about the Jews. Origen, writing after he had left us for Caesarea, said they had suffered the fall of their city because of Jesus, and that they would never be restored. Athanasius used his Easter letters to blame them for the Lord's death. We did not count those words as a failure. We tell you they are there. On the fallen, where the restoring side won, we did not pretend the failure away, and we did not make the failed unforgivable.")],
     'positions': [("restoration of the fallen prevailed over rigorism - with real struggle", "restoration of the fallen prevailed over rigorism - with real struggle"),]},
   'add_sources': [S('origen-contra-celsum', "IV.22 (anf04 lines 47096-47124: 'they will never be restored to their former condition')"),
-    S('athanasius-festal-letters', "Letter VI.2 (npnf204 lines 65830-65833: 'because they denied the Lord of the Passover')"), S('socrates-historia-ecclesiastica', 'V.16 (npnf202 lines 15657-15705: the temples pulled down and the riots)')],
-  'note': {'means': "The community's own writings keep the wounds visible: Demetrius against Origen, the fight over the lapsed, condemnation and exile after Nicaea, and harsh words against the Jews that it did not count as a failure.", 'years': {'from': 231, 'to': 391}}},
+    S('athanasius-festal-letters', "Letter VI.2 (npnf204 lines 65830-65833: 'because they denied the Lord of the Passover')")],
+  'note': {'means': "The community's own writings keep the wounds visible: Demetrius against Origen, the fight over the lapsed, condemnation and exile after Nicaea, and harsh words against the Jews that it did not count as a failure."}},
 
 'alx.gravity.teacher-bishop-tension': {
   'edit': {'description': [("The two stood apart through all our years. Pantaenus and Clement taught alongside the episcopate. Didymus taught alongside Athanasius.",
@@ -101,7 +101,7 @@ SPECS = {
 'alx.term.psyche': {
   'set': {'plain_meaning': "Not a ghost trapped in a body. The soul is the better part of a person, Clement said, and the body is its dwelling. Both are God's work, and neither is evil."},
   'edit': {'senses': [("no; this world refused that picture directly. The soul is not caged in the body, it lives and acts through it.",
-      "not quite. Clement argued against people who despised the body, and he said it is not bad by nature. But he also called the soul the better part, a guest that will one day leave its lodging. Origen's readers charged him with teaching that souls lived before their bodies.")]},
+      "not quite. Clement argued against people who despised the body, and he said it is not bad by nature. But he also called the soul the better part, a guest that will one day leave its lodging.")]},
   'add_sources': [S('clement-stromateis', "IV.26 (anf02 lines 40510-40585: 'The soul of man is confessedly the better part of man, and the body the inferior. But neither is the soul good by nature, nor ... is the body bad by nature')")],
   'note': {'means': "Psyche meant the soul as the better part of a person, dwelling in a body that is also God's work and not evil, though Clement called it a guest that will one day leave."}},
 

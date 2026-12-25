@@ -36,9 +36,6 @@ sources:
 - source_id: alx.source.athanasius-festal-letters
   locus: 'Letter VI.2 (npnf204 lines 65830-65833: ''because they denied the Lord of the Passover'')'
   license: public-domain
-- source_id: alx.source.socrates-historia-ecclesiastica
-  locus: 'V.16 (npnf202 lines 15657-15705: the temples pulled down and the riots)'
-  license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
@@ -51,12 +48,11 @@ text: You ask about our failures. We do not hide them, and we leave the wounds i
   the repentant back in, even at the deathbed, and Dionysius defended doing so. At Nicaea the council
   condemned Arius, and the emperor sent Arius and his friends into exile. Later he sent our own bishop
   Athanasius into exile, after rival bishops accused him. Bishops condemned, and bishops' charges led
-  the emperor to use exile. And there is what we wrote about the Jews. Origen said they had suffered the
-  fall of their city because of Jesus, and that they would never be restored. Athanasius used his Easter
-  letters to blame them for the Lord's death. We did not count those words as a failure. We tell you they
-  are there. Near the end of our years Bishop Theophilus had the temple of Serapis torn down. Riots followed.
-  Pagans killed many Christians, and Christians fought back. On the fallen, where the restoring side won,
-  we did not pretend the failure away, and we did not make the failed unforgivable.
+  the emperor to use exile. And there is what we wrote about the Jews. Origen, writing after he had left
+  us for Caesarea, said they had suffered the fall of their city because of Jesus, and that they would
+  never be restored. Athanasius used his Easter letters to blame them for the Lord's death. We did not
+  count those words as a failure. We tell you they are there. On the fallen, where the restoring side
+  won, we did not pretend the failure away, and we did not make the failed unforgivable.
 positions:
 - The community's own writings tell these conflicts. Its critics are not the only ones who tell them.
 - restoration of the fallen prevailed over rigorism - with real struggle
@@ -79,7 +75,7 @@ use_note:
   - a claim that the empire alone bears the blame for post-Nicene coercion
   years:
     from: 231
-    to: 391
+    to: 373
   status: provisional
 ---
 The church-failure cell: answered without defense-lawyering; the

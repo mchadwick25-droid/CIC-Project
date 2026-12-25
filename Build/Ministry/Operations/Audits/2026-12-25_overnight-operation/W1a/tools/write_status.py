@@ -1,7 +1,7 @@
 """Write progress.json and the counts table from the output files. Run from the repo root."""
 import csv, datetime, glob, json, os, sys, collections
 OUT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); st = json.load(open(os.path.join(OUT, 'tools/state.json')))
-rows = list(csv.DictReader(open(os.path.join(OUT, 'screening.csv')))); F = [json.loads(l) for l in open(os.path.join(OUT, 'findings.jsonl'))]
+rows = list(csv.DictReader(open(os.path.join(OUT, 'screening.csv')))); F = [x for x in map(json.loads, open(os.path.join(OUT, 'findings.jsonl'))) if x['status'] != 'withdrawn']
 sys.path.insert(0, os.path.join(OUT, 'tools')); import coverage as cov
 C = [json.loads(l) for l in open(os.path.join(OUT, 'examined-correct.jsonl'))]
 tab = []

@@ -4,6 +4,7 @@ Run from the repo root: python3 <this file>"""
 import importlib.util, glob, os, re, sys, yaml
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(os.path.dirname(HERE), 'candidates')
 
+HOLD = {'syr.demo.someone-like-me', 'syr.dw.failures'}  # wait for the date of the Teaching of the Apostles
 class D(yaml.SafeDumper): pass
 def _s(d, v):
     return d.represent_scalar('tag:yaml.org,2002:str', v, style='|' if '\n' in v and not v.endswith(' ') else None)
@@ -47,7 +48,7 @@ def build(world, rid, spec):
         fm = setkey(fm, 'status', 'draft')
         if 'body' in spec: body = spec['body']
     yaml.safe_load(fm)
-    d = os.path.join(OUT, world); os.makedirs(d, exist_ok=True)
+    d = os.path.join(os.path.dirname(OUT), 'on-hold') if rid in HOLD else os.path.join(OUT, world); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, rid + '.md'), 'w', encoding='utf-8').write('---\n' + fm.rstrip('\n') + '\n---\n' + body)
 
 n = 0

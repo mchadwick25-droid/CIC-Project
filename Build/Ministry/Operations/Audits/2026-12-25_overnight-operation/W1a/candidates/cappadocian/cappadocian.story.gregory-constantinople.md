@@ -66,10 +66,7 @@ telling: |-
   Then the tide turned, and a new emperor, Theodosius, favored the Nicene faith. A council met at Constantinople in 381. Gregory was made bishop of the city and given the council's presiding chair.
 
   He did not hold the chair long. By his own account, some disputed whether his election was lawful under church rules. He says he was also worn out by the whole contest. He resigned before the council's work was done, and gave a farewell oration on his way out.
-absent_detail: 'We have no account of this episode from the Homoian establishment''s own side, or from
-  whoever specifically opposed Gregory''s election on canonical grounds; Gregory calls them adversaries.
-  Two historians add a little: Socrates says some murmured because he was a stranger, and Theodoret says
-  Timothy of Alexandria had consecrated a rival, Maximus.'
+absent_detail: "We have no account of this episode from the Homoian establishment's own side, or from whoever specifically opposed Gregory's election on canonical grounds; both are known only through Gregory's own retrospective framing of them as adversaries."
 modern_contrast: A modern reader might expect a resignation this dramatic to need an external villain
   or a single clear cause. This world's own record offers only Gregory's own account of his own reasons
   - procedural challenge to his election, personal exhaustion, disgust with the contest itself - and does

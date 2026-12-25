@@ -25,13 +25,14 @@ retrieval:
   retrieve_when:
   - "participant asks whether this world traced an unbroken line back to the apostles"
   - "participant asks where this world's own practice actually came from - invented, or inherited"
-text: We did not all tell it the same way. An elder named Piamun did claim a line back to the apostles.
-  The believers at Jerusalem held all things in common, he said, and their way of life ran on unbroken
-  until Paul and Antony. He names no one in between. The Life of Antony tells a smaller story. No one
-  man invented our life whole. Before the one we remember as the first among us went out into the desert,
-  there was already an old man living the same solitary discipline near his own village. Our founder saw
-  him and copied him before going further alone. The desert practice we are remembered for was a strengthening
-  of something already there in a smaller, humbler form. It was not a new thing appearing out of nowhere.
+text: We did not all tell it the same way. Cassian tells of an elder named Piamun, who did claim a line
+  back to the apostles. The believers at Jerusalem held all things in common, he said, and their way of
+  life ran on unbroken until Paul and Antony. He names no one in between. The Life of Antony tells a smaller
+  story. No one man invented our life whole. Before the one we remember as the first among us went out
+  into the desert, there was already an old man living the same solitary discipline near his own village.
+  Our founder saw him and copied him before going further alone. The desert practice we are remembered
+  for was a strengthening of something already there in a smaller, humbler form. It was not a new thing
+  appearing out of nowhere.
 positions:
 - one elder said our life ran back without a break to the church at Jerusalem. The Life of Antony does
   not say so

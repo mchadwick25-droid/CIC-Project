@@ -1,7 +1,7 @@
 {
- "candidates": 36,
+ "candidates": 34,
  "baseline_findings": 72,
- "overlay_findings": 95,
+ "overlay_findings": 93,
  "diff": {
   "readability": {
    "new": [],
@@ -25,14 +25,12 @@
     "syr.demo.marriage-ending: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.demo.physician: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.demo.room-for-doubt: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
-    "syr.demo.someone-like-me: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.demo.suffering: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.demo.woman-authority: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.dw.corpus-and-its-edges: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.dw.cost-distance: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.dw.death-judgment: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.dw.doubt: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
-    "syr.dw.failures: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.dw.one-church: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.dw.penitence-prayer: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "syr.dw.physician: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",

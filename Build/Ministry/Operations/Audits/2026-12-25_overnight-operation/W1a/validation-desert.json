@@ -1,7 +1,7 @@
 {
- "candidates": 35,
+ "candidates": 34,
  "baseline_findings": 77,
- "overlay_findings": 101,
+ "overlay_findings": 100,
  "diff": {
   "readability": {
    "new": [],
@@ -41,7 +41,6 @@
     "desert.limit.doubt-and-doctrine: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.limit.f2-scripture-detail: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.limit.original-sin-eucharist-faith: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
-    "desert.limit.outsiders-condemned: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.limit.tithe: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.story.kellia-day: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",
     "desert.story.virgin-who-hid-athanasius: status draft, but it compiles into the package; finish it and mark it ready, or mark it voice: analytic",

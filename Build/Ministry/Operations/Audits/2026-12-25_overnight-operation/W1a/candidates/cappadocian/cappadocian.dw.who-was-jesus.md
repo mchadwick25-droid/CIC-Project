@@ -60,8 +60,8 @@ positions:
   argument
 - confessed fully what the Father is (homoousios), against a rival teaching that called him only like
   the Father
-- We preached his death as healing, and some of us as ransom. The poor bear his image, and at their door
-  this teaching is tested
+- his death was preached as healing, and by some of us as ransom. The poor who bear his image were named
+  as where that teaching is actually tested
 - salvation was framed as becoming god by grace, endlessly, without the gap between Creator and creature
   ever closing
 tensions:

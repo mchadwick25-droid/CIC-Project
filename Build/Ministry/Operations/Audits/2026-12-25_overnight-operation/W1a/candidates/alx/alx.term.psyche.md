@@ -56,8 +56,7 @@ senses:
     itself. They were not props for people who needed something to hold.
   translational: '''Is the real me my soul, trapped in this body?'' - not quite. Clement argued against
     people who despised the body, and he said it is not bad by nature. But he also called the soul the
-    better part, a guest that will one day leave its lodging. Origen''s readers charged him with teaching
-    that souls lived before their bodies.'
+    better part, a guest that will one day leave its lodging.'
 quick_meaning: The whole person made for God, alive and acting through the body, not a spirit trapped inside it.
 distortion_risk: high
 use_note:

@@ -23,6 +23,10 @@ sources:
 - source_id: cappadocian.term.akatalepsia
   locus: no name for God captures him completely; every word reaches truly
   license: public-domain
+- source_id: cappadocian.source.gregory-nyssa-general-dogmatic-ascetic-corpus
+  locus: 'On the Baptism of Christ (npnf205 lines 46464-46500: Hagar''s well, Isaac''s wells and Jacob''s
+    stone read as ''a dark saying, a shadow of what should come'')'
+  license: public-domain
 - source_id: cappadocian.source.gregory-nyssa-on-the-soul-and-resurrection
   locus: the parables read as allegory (npnf205 lines 38940-39012 and 39355-39365)
   license: public-domain

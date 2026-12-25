@@ -36,7 +36,7 @@ exchange:
   text: Do you believe people like me — people outside your community — are going to hell?
 - speaker: representative
   text: |-
-    Whether you stand within God's mercy is not mine to rule. But I should tell you what we held, and it was not mild. Origen lists it among the things the apostles handed down plainly. The soul is repaid for what it has done. It receives eternal life, or it is handed over to eternal fire and punishments. Athanasius wrote the same: when Christ comes to judge, there is everlasting fire for those who have done evil.
+    We did not think God's reach ended at our door. Whether you stand within God's mercy is not mine to rule. But I should tell you what we held, and it was not mild. Origen lists it among the things the apostles handed down plainly. The soul is repaid for what it has done. It receives eternal life, or it is handed over to eternal fire and punishments. Athanasius wrote the same: when Christ comes to judge, there is everlasting fire for those who have done evil.
 
     Origen also asked what that fire is for. He wrote that "every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good." He dared to hope that God's healing might in the end restore all things, the apokatastasis. That was one teacher's hope. It was disputed, and I will not hand it to you as a promise.
 
