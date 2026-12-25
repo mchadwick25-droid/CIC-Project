@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "The pieces are given as Lactantius's by those who preserve them: Jerome and Rufinus name him, and the excerpt on the emotions is headed with his name.",
+   "statement": "Most pieces are given as Lactantius's by those who preserve them: Jerome and Rufinus name him, and a note in the manuscript's margin names him beside the excerpt on the emotions.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -51,6 +51,11 @@
     {
      "line": 11139,
      "words": "lactantius de motibus animi"
+    },
+    {
+     "file": "schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922.txt",
+     "line": 39901,
+     "words": "Rande die Bemerkung: Laclantius de"
     }
    ]
   },
@@ -159,7 +164,7 @@
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "Jerome cites an eighth book of letters to Demetrianus, though his own list gives two. Brandt's note records Vallarsi's suggestion to read \"second\".",
+   "statement": "Jerome cites an eighth book to Demetrianus, though his list gives two. Brandt records Vallarsi's suggestion to read \"second\"; Monceaux (1905) and a note in Migne's Jerome explain it by a collection of eight books.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -174,6 +179,16 @@
     {
      "line": 11223,
      "words": "nnm auditorem suum epistularum libros duos"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 25482,
+     "words": "constituèrent de bonne heure un grand recueil"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 59104,
+     "words": "lectionem omnium Firmiani Epistolarum octo libris"
     }
    ]
   },
@@ -296,18 +311,33 @@
      "words": "ist  nicht  datierbar"
     }
    ]
-  }
- ],
- "gaps": [
-  {
-   "field": "date",
-   "looked_in": "a date for the other pieces: Brandt's fragment pages, lines 11021-11167, and Schanz's account of the lost works, around lines 39900-40060"
   },
   {
-   "field": "place",
-   "looked_in": "Brandt's fragment pages, lines 11021-11167"
+   "id": "c17",
+   "field": "date",
+   "statement": "Monceaux (1905) thinks the letters to Probus were probably written at Nicomedia before Lactantius became a Christian, and those to Demetrianus after.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 25459,
+     "words": "Selon toute apparence, c’est aussi à Nicomédie, avant sa"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 25464,
+     "words": "Epistulae ad Probum, en quatre livres"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome3_1905.txt",
+     "line": 25469,
+     "words": "Lactance était déjà chrétien, quand il écrivit les deux livres de"
+    }
+   ]
   }
  ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -340,7 +370,7 @@
     "line": 11142,
     "words": "initio hominis existunt conditi et naturae humanae utiliter"
    },
-   "speaker": "An excerpt headed with Lactantius's name",
+   "speaker": "An excerpt; a note in the manuscript's margin names Lactantius",
    "questions": [],
    "establishes": "Fear, love, anger, pity and other movements of the mind were made by God with human nature, usefully, to be governed in order and by reason.",
    "limit": "A short excerpt of uncertain source, cut off mid-sentence in this scan."

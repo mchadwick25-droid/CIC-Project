@@ -117,7 +117,7 @@
   {
    "id": "c7",
    "field": "date",
-   "statement": "The editors hold that short expositions of the first thirty-two psalms were written well before 411, and perhaps even before 404.",
+   "statement": "The Maurist editors hold that short expositions of the first thirty-two psalms were written well before 411, perhaps before 404. Bardenhewer (1924) says they were dictated about 396.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -128,6 +128,11 @@
     {
      "line": 401,
      "words": "triginta duobus psalmis diu ante annum 411"
+    },
+    {
+     "line": 2733,
+     "words": "um  396,  diktiert  hat",
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band4-augustinus-slice-deu_1924.txt"
     }
    ]
   },
@@ -330,7 +335,7 @@
  "gaps": [
   {
    "field": "date",
-   "looked_in": "For dates of individual expositions beyond those cited: the Maurist preface (lines 130-420) and the headings and notes of the passages chosen; the other expositions were not checked."
+   "looked_in": "For dates of individual expositions beyond those cited: the Maurist preface (lines 130-420), Bardenhewer 1924, lines 2727-2751, and the headings and notes of the passages chosen; the other expositions were not checked."
   }
  ],
  "passages": [

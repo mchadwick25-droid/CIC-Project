@@ -32,9 +32,9 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "A note Oehler prints from Rigault says Tertullian, a presbyter of the church of Carthage growing old, wrote these two books to his wife as a kind of will.",
+   "statement": "A note Oehler prints from Rigault says Tertullian, an ageing presbyter of Carthage, wrote these books to his wife as a kind of will. Kaye reports doubts about whether, and where, he was a presbyter.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 61892,
@@ -47,15 +47,25 @@
     {
      "line": 61895,
      "words": "dam doos qoasi testamenti tabolas"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 639,
+     "words": "whether Tertullian was a presbyter"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 643,
+     "words": "respecting the place where Tertullian officiated"
     }
    ]
   },
   {
    "id": "c3",
    "field": "date",
-   "statement": "An Ante-Nicene editor gives about A.D. 207. Another volume of that series reports that Neander counts the books as pre-Montanist, and Kaye as probably so.",
+   "statement": "An Ante-Nicene editor gives about A.D. 207; some, he reports, say no earlier than about De Pallio. Another volume lists them as pre-Montanist for Neander, who counts De Pallio Montanist, and probably pre-Montanist for Kaye.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
@@ -63,9 +73,19 @@
      "words": "207.  Tertullian"
     },
     {
+     "file": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+     "line": 3816,
+     "words": "the time of his writing the De Pallio"
+    },
+    {
      "file": "anf03_tertullian.xml",
      "line": 1063,
      "words": "4. Ad Uxorem i."
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1086,
+     "words": "31. De Pallio."
     },
     {
      "file": "anf03_tertullian.xml",

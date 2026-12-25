@@ -183,14 +183,10 @@
   {
    "id": "c9",
    "field": "occasion",
-   "statement": "The acts' heading says the synod gathered at Constantinople under Photius for the church's union; an editor's note dates it to 879.",
-   "basis": "editor",
+   "statement": "The acts' heading says the synod gathered at Constantinople under Photius for the church's union.",
+   "basis": "text",
    "confidence": "Documented",
    "anchors": [
-    {
-     "line": 38742,
-     "words": "Anno Domini.) His temporibus hance"
-    },
     {
      "line": 39071,
      "words": "pro unione fanétz Dei & Apoftolicz"
@@ -234,10 +230,14 @@
   {
    "id": "c12",
    "field": "relationship",
-   "statement": "Binius reports that this synod cursed the councils held against Photius under Pope Hadrian, but denies that Pope John called it for that purpose. John, he says, meant only to restore Photius.",
+   "statement": "Baronius, quoted by Binius, says this synod cursed the councils held against Photius under Pope Hadrian. Binius denies that Pope John called it for that: John meant only to restore Photius.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 38449,
+     "words": "Baronius his verbis"
+    },
     {
      "line": 38062,
      "words": "ob Photii reftitutionem dumtaxat"
@@ -268,6 +268,27 @@
      "words": "cum e contra ferme omnes de"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "date",
+   "statement": "The editors' heading dates the Constantinople synod to 879. Baronius, quoted by Binius, puts its fifth session in January of the next year and its last in March.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 38170,
+     "words": "anno Domini pcccLxxrx."
+    },
+    {
+     "line": 38677,
+     "words": "quinta eft adtio celebrata, ponitur anno"
+    },
+    {
+     "line": 38734,
+     "words": "Poft triduum vero, nempe decimatertia Menfis Mar"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -283,7 +304,7 @@
    "ref": "John VIII, Letter XXI to Emperor Charles",
    "lines": [
     2354,
-    2462
+    2517
    ],
    "anchor": {
     "line": 2364,
@@ -294,11 +315,11 @@
     "C11.S4"
    ],
    "establishes": "He describes Christian blood shed, people carried off, towns emptied and bishops scattered to Rome, and urges the emperor to act without further delay.",
-   "limit": "A pope's urgent appeal for troops; its picture of the damage is his own."
+   "limit": "A pope's urgent appeal for troops; its picture of the damage is his own. The scan mixes the columns: sentences are out of order, and some run into the next letter."
   },
   {
    "id": "p2",
-   "label": "Christians urged to break pacts with Saracens",
+   "label": "Pulchar of Amalfi urged to get pacts with Saracens broken",
    "ref": "John VIII, Letter XXXIX to Pulchar of Amalfi",
    "lines": [
     4052,
@@ -312,7 +333,7 @@
    "questions": [
     "C11.S4"
    ],
-   "establishes": "He urges Pulchar to work to break Christian pacts with pagans, promising support if they do; if they refuse, Pulchar is to act on the plan he himself proposed.",
+   "establishes": "He urges Pulchar to work so that people break their pacts with pagans, promising support if they do; if they refuse, Pulchar is to act on the plan he himself proposed.",
    "limit": "One letter in one southern Italian dispute; the other side's reasons are not given here."
   },
   {
@@ -367,13 +388,14 @@
     "line": 38869,
     "words": "tentibus occidentalibus in hzc verba"
    },
-   "speaker": "Nilus, metropolitan of Rhodes, quoted by the editors; he quotes Pope John's letter",
+   "speaker": "Nilus, metropolitan of Rhodes, quoted by the editors; he quotes a letter under Pope John's name",
    "questions": [
     "C2.S5",
     "C6.S3"
    ],
-   "establishes": "He says the synod made peace with the West and anathematised changes to the creed, and quotes a letter of Pope John comparing those who add to it with Judas.",
-   "limit": "A later account that the editors call schismatic falsehood; the Latin and Greek columns are mixed."
+   "establishes": "He says the synod made peace with the West and anathematised changes to the creed. He quotes a letter, given as Pope John's, setting those who first dared to add to it with Judas.",
+   "limit": "A later account that the editors call schismatic falsehood. Binius says the letter was forged by Photius or someone else (lines 25090-25116 and 38098-38104). The Latin and Greek columns are mixed.",
+   "read_with": "The letter and Binius's note on it, lines 24914-25116"
   },
   {
    "id": "p6",
@@ -412,8 +434,8 @@
     "C6.S3"
    ],
    "establishes": "Italian clergy in Asia, Europe or Libya sentenced by Pope John stand sentenced under Photius too; clergy or laity sentenced by Photius, under John too. The Roman see's privileges stay unchanged.",
-   "limit": "One synod's rule, quoted at second hand. Binius, just before it, calls the canon a device of Photius to cut off appeals to Rome.",
-   "read_with": "Binius's objection, lines 38689-38711"
+   "limit": "One synod's rule, quoted at second hand. Baronius, quoted by Binius just before it, calls the canon a device of Photius to cut off appeals to Rome.",
+   "read_with": "Baronius's objection, quoted by Binius, lines 38689-38711"
   }
  ]
 }

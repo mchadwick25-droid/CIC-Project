@@ -150,7 +150,7 @@
   {
    "id": "c7",
    "field": "occasion",
-   "statement": "In the story, Theodore has heard many reports from Constantinople and asks the visiting bishop, with God as witness, for the truth.",
+   "statement": "In the story, Theodore has heard many reports about events in Constantinople and asks the visiting bishop, with God as witness, for the truth.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -368,7 +368,7 @@
     "C7.S6"
    ],
    "establishes": "Presbyters gather the people at a public bath to read scripture and baptise at Easter; soldiers break in, strike clergy, spill the sacramental elements and scatter the baptised.",
-   "limit": "A supporter's vivid account of one night; figures such as about three thousand newly baptised are his."
+   "limit": "A supporter's vivid account of one night and the following day; figures such as about three thousand newly baptised, seen by the emperor the next day, are his."
   },
   {
    "id": "p5",

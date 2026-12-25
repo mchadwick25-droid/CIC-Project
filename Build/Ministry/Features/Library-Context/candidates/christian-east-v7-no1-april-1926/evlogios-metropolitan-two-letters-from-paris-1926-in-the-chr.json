@@ -83,10 +83,14 @@
   {
    "id": "c5",
    "field": "occasion",
-   "statement": "Each letter goes with a gift of a pectoral cross like those worn by Russian priests, sent in gratitude for help to the Russian Church.",
+   "statement": "Each letter goes with a pectoral cross like those worn by Russian priests: Buxton's in gratitude for his love and care in 1925, Whittingham's in token of the help the Appeal provided.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 2920,
+     "words": "We shall never forget your love and care for us"
+    },
     {
      "line": 2924,
      "words": "In invoking the blessing of God upon you, I beg you to accept"
@@ -211,7 +215,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "The accounts of persecution, deaths and prison are the writer's own report from Paris, made while thanking donors whose gifts, he says, chiefly support his school.",
+   "statement": "The accounts of persecution, deaths and prison are the writer's own report from Paris, made while thanking donors whose gifts, he says, are his Paris school's chief source of support.",
    "basis": "inference",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -285,7 +289,7 @@
    "questions": [
     "C9.S1"
    ],
-   "establishes": "He reports clergy and laity suffering, deaths, prison and exile, the closing of Orthodox theological education, and the school he has opened in Paris with help from an English appeal.",
+   "establishes": "He reports persecution, deaths, prison and exile, the closing of Orthodox theological education, and the school he has opened in Paris, then supported chiefly by gifts from the 'Appeal for the Russian Clergy'.",
    "limit": "His report from abroad in a letter of thanks. A page break and scan debris split one sentence."
   }
  ]

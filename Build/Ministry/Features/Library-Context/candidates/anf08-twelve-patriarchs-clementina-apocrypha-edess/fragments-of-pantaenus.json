@@ -10,7 +10,7 @@
   72868,
   72953
  ],
- "in_brief": "Two short fragments linked with Pantaenus, the Alexandrian teacher of Clement. One gives his remark on how prophecy uses tenses. The other reports what his followers said about how God knows the world. Both reach us through other writers.",
+ "in_brief": "Two short fragments linked with Pantaenus, the Alexandrian teacher of Clement. One gives his remark on how prophecy uses tenses. The other reports an answer about how God knows the world, which this English gives to his followers. Both reach us through other writers.",
  "claims": [
   {
    "id": "c1",
@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "authorship",
-   "statement": "Only the sentence introduced by \"our Pantaenus said\" is given as his own words in the first fragment; the surrounding comment on the psalm is the collector's.",
+   "statement": "In the first fragment only the remark on tenses is credited to Pantaenus. The readings of the psalm before it are views the collector reports from others, Hermogenes among them.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -43,15 +43,19 @@
     {
      "line": 72909,
      "words": "affirm that the reference is to the Lord’s body"
+    },
+    {
+     "line": 72914,
+     "words": "Hermogenes, for instance"
     }
    ]
   },
   {
    "id": "c3",
    "field": "caution",
-   "statement": "The second fragment reports a reply by the followers of Pantaenus, not by Pantaenus himself, inside a later writer's comment.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "Pratten's English gives the second fragment's reply to \"the followers of Pantaenus\". Gale, quoted in Routh, translates the same Greek as Pantaenus himself.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 72926,
@@ -60,6 +64,16 @@
     {
      "line": 72937,
      "words": "they replied:"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+     "line": 21613,
+     "words": "magister Stromatei (verte, et Pantzenus"
+    },
+    {
+     "file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+     "line": 21616,
+     "words": "magni Stromatei, Gale"
     }
    ]
   },
@@ -184,7 +198,7 @@
   {
    "id": "c10",
    "field": "edition",
-   "statement": "B. P. Pratten's English translation from the Edinburgh series, reprinted in the Ante-Nicene Fathers. The American editor says the introductions and their bracketed dates are his own.",
+   "statement": "B. P. Pratten's English translation from the Edinburgh series, reprinted in the Ante-Nicene Fathers. The American editor says the introductions and their bracketed dates are his own, except the translator's opening notice.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -199,6 +213,10 @@
     {
      "line": 73691,
      "words": "All the introductions in these"
+    },
+    {
+     "line": 73692,
+     "words": "save the prefatory paragraphs of the translator"
     }
    ]
   },
@@ -245,8 +263,8 @@
    "questions": [
     "C5.S2a"
    ],
-   "establishes": "Pantaenus held that prophetic language is often indefinite, using present for future and present for past.",
-   "limit": "One remark on grammar, preserved inside a comment on Psalm 19; the other interpretations listed there are not his."
+   "establishes": "Pantaenus is reported as saying that prophetic language is for the most part indefinite, using the present for the future and for the past.",
+   "limit": "One remark on grammar, preserved inside a comment on Psalm 19. The other readings there are not his. The American editor calls the collection corrupt or forged, but allows that he may have said this."
   },
   {
    "id": "p2",
@@ -260,10 +278,10 @@
     "line": 72937,
     "words": "they replied:"
    },
-   "speaker": "Followers of Pantaenus, as reported by Maximus",
+   "speaker": "Followers of Pantaenus in this English, as reported by Maximus",
    "questions": [],
-   "establishes": "His followers answered that God knows existing things as products of his own will, not through senses or understanding as we do.",
-   "limit": "A later report of a school's teaching. It cannot be quoted as Pantaenus's own words."
+   "establishes": "In this English, his followers answered that God knows existing things as products of his own will, not by the senses or the understanding.",
+   "limit": "A later writer's report of an answer. Pratten gives it to the followers; Gale, in Routh, to Pantaenus himself."
   }
  ]
 }

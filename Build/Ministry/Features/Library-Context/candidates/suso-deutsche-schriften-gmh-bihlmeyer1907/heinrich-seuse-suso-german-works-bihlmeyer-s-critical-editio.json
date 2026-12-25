@@ -49,7 +49,7 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "Bihlmeyer holds that the idea and core of the Life go back to Elsbeth Stagel. Suso later revised and enlarged it, and in most cases his changes can no longer be told from her work.",
+   "statement": "Bihlmeyer holds that the idea and core of the Life go back to Elsbeth Stagel. He says Suso later revised and enlarged it, to an extent that can no longer be fixed in detail.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -62,8 +62,8 @@
      "words": "lange vor seinem Tode überarbeitete"
     },
     {
-     "line": 8799,
-     "words": "nicht mehr zu unterscheiden"
+     "line": 8794,
+     "words": "der Umfang der Bearbeitung und Ergänzung nicht mehr"
     }
    ]
   },
@@ -108,10 +108,26 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "Bihlmeyer dates the Little Book of Truth before the Little Book of Eternal Wisdom, which he places about 1327-28; Preger dates the latter 1327-1335.",
+   "statement": "Bihlmeyer dates the Little Book of Truth to 1326-27, before the Little Book of Eternal Wisdom (about 1327-28). He rejects Preger's view that it was written only after 1335.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 6429,
+     "words": "Li den Jahren 1326 und"
+    },
+    {
+     "line": 14011,
+     "words": "aber anfangs 1327 fertig"
+    },
+    {
+     "line": 6433,
+     "words": "endetem 40. Jahre"
+    },
+    {
+     "line": 6435,
+     "words": "ist nicht stichhaltig"
+    },
     {
      "line": 6474,
      "words": "dem letzteren"
@@ -119,10 +135,6 @@
     {
      "line": 7148,
      "words": "Damit haben wir 7iun ein Mittel"
-    },
-    {
-     "line": 7132,
-     "words": "1327 und 1335 entstanden"
     }
    ]
   },

@@ -117,7 +117,7 @@
   {
    "id": "c5",
    "field": "place",
-   "statement": "Patrick ties his family to the village Banavem Taberniae and later mentions relatives in Britain. Bury placed the village perhaps near the lower Severn; White thought the case against Dumbarton not proven.",
+   "statement": "Patrick ties his family to the village Banavem Taberniae and later mentions kin in Britain. Bury placed the village perhaps near the lower Severn, Duchesne at Daventry; White thought the case against Dumbarton not proven.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -138,6 +138,11 @@
      "line": 5781,
      "words": "perhaps in the",
      "file": "patrick_writings-and-life-with-muirchu-eng_white1920.txt"
+    },
+    {
+     "line": 22879,
+     "words": "ouest de Northampton",
+     "file": "duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910.txt"
     }
    ]
   },
@@ -474,7 +479,7 @@
    "speaker": "Patrick",
    "questions": [],
    "establishes": "After thirty years elders brought against him a sin from about age fifteen, confessed before he became deacon. A close friend, who had told him he would be made bishop, later shamed him publicly.",
-   "limit": "Only Patrick's side of the dispute, told briefly and allusively. White's suggestion that the friend was Germanus is a guess he himself hedges."
+   "limit": "Only Patrick's side of the dispute, told briefly and allusively. White's suggestion that the friend was Germanus is a guess he himself hedges. Sections 28-30 are badly scanned; read them with the English."
   },
   {
    "id": "p5",
@@ -533,7 +538,7 @@
     "C7.S5"
    ],
    "establishes": "Patrick denounces the soldiers who killed and seized his newly baptized people, and tells believers not to eat with them or accept their alms until they repent and free captives.",
-   "limit": "One bishop's ruling in one crisis. It shows what he demanded, not whether anyone obeyed. Section 3 is badly scanned; read it with the English."
+   "limit": "One bishop's ruling in one crisis. It shows what he demanded, not whether anyone obeyed. Sections 3-6 are badly scanned; read them with the English."
   },
   {
    "id": "p8",

@@ -53,7 +53,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "The author says about 160 years had passed since Paul wrote that the time was short. The translator thinks he meant a round number, and Kaye also doubted his figures were exact.",
+   "statement": "Tertullian says about 160 years had passed since Paul wrote that the time was short. The translator thinks this a round number; the American editor reports that Kaye thought his figures loose.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -220,10 +220,15 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "The English is by S. Thelwall in volume 4 of the Ante-Nicene Fathers, with notes and two elucidations added under A. Cleveland Coxe's editing.",
+   "statement": "The English is by S. Thelwall in volume 4 of the Ante-Nicene Fathers, edited by A. Cleveland Coxe, whose edition adds bracketed notes and two elucidations.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 597,
+     "words": "brackets are tokens in this edition"
+    },
     {
      "line": 507,
      "words": "Chronologically arranged, with brief notes and prefaces"
@@ -243,7 +248,7 @@
    "field": "transmission",
    "statement": "Thelwall's note counts two surviving manuscripts, but Oehler's 1853 preface lists the work in several copies of the fifteenth century, among them ones at Vienna, Leiden and Florence.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 6229,
@@ -385,7 +390,7 @@
     "C8.S4"
    ],
    "establishes": "He mocks a woman asking bishop, presbyters, deacons and widows, all bound to one marriage, to join her in a second.",
-   "limit": "Sarcasm aimed at his opponents. It implies that church ministers were asked to take part in marriages, but does not describe any rite."
+   "limit": "Sarcasm aimed at his opponents. It implies that ministers were asked to give and join couples in marriage, but it is mockery, so weak evidence for how a wedding was held."
   },
   {
    "id": "p5",

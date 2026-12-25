@@ -240,13 +240,17 @@
   {
    "id": "c14",
    "field": "perspective",
-   "statement": "She tells of British rule reaching the Ao Nagas in 1885 by a strong military force. She welcomes the officers' coming as preparing the way for the gospel.",
+   "statement": "She says the English government, backed by troops, assumed suzerainty over the Ao Nagas in 1885 and formally annexed them in April 1889. She welcomes the officers' coming as preparing the way for the gospel.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 4596,
      "words": "1885  the  English  government  assumed  suzerainty"
+    },
+    {
+     "line": 4837,
+     "words": "1889,  the  Ao  tribe  was  formally  annexed"
     },
     {
      "line": 4711,
@@ -259,7 +263,7 @@
  "passages": [
   {
    "id": "p1",
-   "label": "Godhula's first mission and the first nine baptisms",
+   "label": "Godhula's first mission and the nine baptisms that followed",
    "ref": "Ch. II",
    "lines": [
     697,
@@ -275,7 +279,7 @@
     "C7.S1"
    ],
    "establishes": "Her account of how an Assamese evangelist gained entry to Dekha Haimong village, and how nine Nagas told their faith at Sibsagor and were baptised in the river there.",
-   "limit": "A missionary wife's telling; Godhula's time in the village is secondhand. It shows one beginning, among one Ao village, not Naga Christianity as a whole."
+   "limit": "A missionary wife's telling; Godhula's time in the village is secondhand. It shows one beginning, among one Ao village, not Naga Christianity as a whole. She reports one earlier Ao baptism, in 1851 (line 510)."
   },
   {
    "id": "p2",

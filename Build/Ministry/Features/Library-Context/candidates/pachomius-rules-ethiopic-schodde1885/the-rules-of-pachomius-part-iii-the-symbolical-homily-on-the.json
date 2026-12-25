@@ -82,7 +82,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Schodde thinks Dillmann probably right that it is later, since its talk of false members suggests the institution had begun to degenerate. He also reports Mangold finding an ancient character in it.",
+   "statement": "Schodde thinks Dillmann probably right that it is later: its talk of false members shows, he says, that the institution had begun to degenerate. He also reports Mangold finding an ancient character in it.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -135,6 +135,14 @@
     {
      "line": 240,
      "words": "with love [for each other] like one soul"
+    },
+    {
+     "line": 242,
+     "words": "gentle as a dove"
+    },
+    {
+     "line": 246,
+     "words": "running like the deer without fatigue"
     }
    ]
   },
@@ -175,13 +183,17 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "The scan breaks some sentences: 'and', 'if' and 'any one does this' are split into separate paragraphs, and a stray stop falls in the line on praying for the dead.",
+   "statement": "The scan breaks one sentence across three paragraphs, leaving 'if' on a line by itself, and a stray stop falls in the line on praying for the dead.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 210,
      "words": "quarreling and clamor and crying aloud; and"
+    },
+    {
+     "line": 214,
+     "words": "any one does this, let his penance be"
     },
     {
      "line": 220,
@@ -205,16 +217,79 @@
      "words": "compared with a copy in the British Museum"
     }
    ]
+  },
+  {
+   "id": "c11",
+   "field": "date",
+   "statement": "Ladeuze (1898) quotes Basset, against Weingarten and Mangold, that this is the most recent of the three Ethiopic rules, not the oldest. Ladeuze sets it aside as evidence for Pachomian institutions.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14748,
+     "words": "cette troisième règle, loin d'être, comme l'ont cru"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14749,
+     "words": "Weingarten (i) et Mangold, la plus ancienne règle, est au contraire la"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14752,
+     "words": "Nous n'aurons donc point à nous servir de ce troisième"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "field": "place",
+   "statement": "Basset, quoted by Ladeuze in 1898, concluded that this part was composed in Ethiopia and added to a translation of the first two rules from the Greek.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14744,
+     "words": "dit M. Basset"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14750,
+     "words": "qu'elle a été composée en Ethiopie"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14751,
+     "words": "à la traduction faite sur un original grec"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "field": "authorship",
+   "statement": "Ladeuze (1898) notes that, unlike the other two rules, this third one is not formally attributed to Pachomius in the Ethiopic text.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14703,
+     "words": "cette troisième règle n'est point formellement"
+    },
+    {
+     "file": "ladeuze_etude-sur-le-cenobitisme-pakhomien-fra_1898.txt",
+     "line": 14740,
+     "words": "comme les deux autres, à Pakhôme, dans le texte éthiopien"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "occasion",
    "looked_in": "Schodde's introduction, lines 158-164, and Part III, lines 208-250, for a stated reason for composing it"
-  },
-  {
-   "field": "place",
-   "looked_in": "Schodde's introduction, lines 158-164, and Part III, lines 208-250, for where it was composed"
   }
  ],
  "passages": [
@@ -289,12 +364,12 @@
     "line": 242,
     "words": "those who revile and slander them, they love"
    },
-   "speaker": "The one who appeared, answering the first-person voice",
+   "speaker": "The one who appeared; from 'May it be very well' in line 250, the homily's closing voice",
    "questions": [
     "C7.S4",
     "C14.S5"
    ],
-   "establishes": "Sheep, doves, turtle-doves, bees and deer stand for monks who keep together, love their revilers, sing psalms humbly, collect righteous deeds from the saints' struggles, and serve tirelessly.",
+   "establishes": "Sheep, doves, turtle-doves, bees and deer stand for monks who keep together but guard themselves when a companion sins, love their revilers, sing psalms humbly, collect righteous deeds from the saints' struggles, and serve tirelessly.",
    "limit": "An ideal held up in a homily of disputed age, not a description of particular people."
   },
   {

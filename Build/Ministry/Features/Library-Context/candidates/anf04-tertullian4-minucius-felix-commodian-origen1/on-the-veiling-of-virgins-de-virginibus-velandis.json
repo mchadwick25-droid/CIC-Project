@@ -28,13 +28,23 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "A note in this 1885 edition says it was possibly written as early as A.D. 204.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "The date is disputed: this edition's note says possibly as early as A.D. 204, Harnack puts it before 207/8, and Monceaux between 208 and 211.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 2673,
      "words": "possibly, as early as a.d. 204."
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 14785,
+     "words": "Also  sind  diese  Traktate  vor  d.  J.  207/8  verfaßt"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 27725,
+     "words": "entre 208 et 211"
     }
    ]
   },
@@ -138,13 +148,28 @@
   {
    "id": "c9",
    "field": "language",
-   "statement": "Tertullian says at the start that he will show his case \"in Latin also\", which points to an earlier treatment in another language.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "Tertullian says he will show his case \"in Latin also\"; the introduction in volume 3 of this series, citing this chapter, says he also wrote a book on it in Greek.",
+   "basis": "other_source",
+   "confidence": "Widely Accepted",
    "anchors": [
     {
      "line": 2682,
      "words": "Having already undergone the trouble peculiar to my opinion, I will show in Latin also"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1318,
+     "words": "There were, moreover, three treatises at least"
+    },
+    {
+     "file": "anf03_tertullian.xml",
+     "line": 1324,
+     "words": "3. A Book on the Veiling of Virgins."
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome1_1901.txt",
+     "line": 27737,
+     "words": "car il y consacra deux traités : l'un en grec,"
     }
    ]
   },

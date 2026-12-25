@@ -10,12 +10,12 @@
   5901,
   7035
  ],
- "in_brief": "The Roman Canon of the Mass, which Luther put into German in 1525 in a pamphlet attacking it, with a Latin missal text beside it. The prayers are the old Mass's words, not Luther's teaching. This volume leaves out the rest of his pamphlet, but one hostile remark of his stands among the directions.",
+ "in_brief": "The Roman Canon of the Mass, which Luther put into German in a 1525 pamphlet attacking it. Here his German is put into English, and the editor prints a 1474 Latin missal text beside it. The prayers are the old Mass's words, not Luther's teaching. This volume leaves out the rest of his pamphlet, but one hostile remark of his stands among the directions.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "This is the Canon of the Mass, the fixed consecration prayer with its rubrics, taken from Luther's pamphlet on the Abomination of Low Mass.",
+   "statement": "This is the Canon of the Mass, the consecration prayer the editor calls invariable, with its directions. The text runs on through the priest's communion to a prayer after the blessing.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -26,6 +26,10 @@
     {
      "line": 6972,
      "words": "The invariable part of the Liturgy of the Mass"
+    },
+    {
+     "line": 6892,
+     "words": "When the Mass is completed"
     }
    ]
   },
@@ -265,7 +269,7 @@
    "speaker": "the Roman Canon, in Luther's German put into English; the hostile direction at lines 6150-6153 is Luther's",
    "questions": [
     "C13.S5",
-    "C7.S2"
+    "C7.S7"
    ],
    "establishes": "The Canon offers gifts as a sacrifice for the church, pope and the living, and asks protection through the merit and intercession of Mary, apostles, martyrs and all saints.",
    "limit": "The Roman prayer as Luther quotes it to reject it, not his own belief. The editor says Luther translated the directions exactly except one, where the words calling the prayer impious are his."
@@ -306,7 +310,7 @@
     "C3.S5"
    ],
    "establishes": "The Canon asks rest, light and peace for the faithful dead, and a share with apostles and martyrs for the sinners who pray, not by merit but by forgiveness.",
-   "limit": "The Roman prayer as quoted by Luther to attack the Canon; it shows the rite's words, not their effect or popular belief."
+   "limit": "The rite's words, quoted by Luther to attack them, not their effect or popular belief. The scan is damaged at line 6497, losing some saints' names; Latin interrupts the prayer at lines 6433-6488."
   }
  ]
 }

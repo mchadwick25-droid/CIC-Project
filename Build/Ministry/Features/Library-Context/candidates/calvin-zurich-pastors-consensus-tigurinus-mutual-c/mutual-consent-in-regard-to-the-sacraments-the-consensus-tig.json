@@ -65,9 +65,9 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "Calvin says in 1554 that he composed a fuller account of the shared confession. We take this to be the Exposition, which speaks for the Zurich and Geneva pastors.",
+   "statement": "Calvin says in 1554 that he composed a fuller account of the shared confession. We take this to be the Exposition. It speaks as \"we, the Pastors\"; Müller (1903) calls it Calvin's private treatise.",
    "basis": "inference",
-   "confidence": "Widely Accepted",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 619,
@@ -80,6 +80,11 @@
     {
      "line": 1013,
      "words": "we, the Pastors of the Churches of Zurich and Geneva"
+    },
+    {
+     "file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
+     "line": 1576,
+     "words": "eine  private  theologische  Abhandlung"
     }
    ]
   },
@@ -129,7 +134,7 @@
   {
    "id": "c6",
    "field": "date",
-   "statement": "Held texts disagree on when the articles were first printed. Niemeyer (1840) cites reports of 1549 and 1551; Bonnet's 1858 edition calls 1549 wrong and gives 1551. In 1554 Calvin says four years earlier.",
+   "statement": "Held texts disagree on the first printing. Niemeyer (1840) cites reports of 1549 and 1551. Bonnet (1858) and, for the Zurich edition, Müller (1903) reject 1549 for 1551. In 1554 Calvin says four years earlier.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -151,6 +156,11 @@
      "file": "calvin_letters-vol2_bonnet1858.txt",
      "line": 14302,
      "words": "Some have erroneously fixed on 1549 as the date of this publication"
+    },
+    {
+     "file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
+     "line": 1572,
+     "words": "gedruckt  wurde,  darf  als  festgestellt  gelten"
     }
    ]
   },
@@ -246,9 +256,9 @@
   {
    "id": "c12",
    "field": "dependency",
-   "statement": "Niemeyer (1840) says Calvin sent the pastors of Bern twenty articles on the sacraments in 1549, and prints them as the first outline of this agreement.",
+   "statement": "Niemeyer (1840) prints Calvin's twenty 1549 articles for Bern as the agreement's first outline. Müller (1903) finds its basis in other articles, divided by Bullinger into 24 points; he calls the twenty its nearest draft.",
    "basis": "other_source",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
@@ -259,6 +269,16 @@
      "file": "niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840.txt",
      "line": 2156,
      "words": "illi prima quasi consensus"
+    },
+    {
+     "file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
+     "line": 1544,
+     "words": "von  Bullinger  damals  in  24  Punkte  abgeteilt"
+    },
+    {
+     "file": "mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903.txt",
+     "line": 1552,
+     "words": "Es  ist  aber  die  nächste  Vorlage"
     }
    ]
   },
@@ -480,7 +500,7 @@
     "line": 1528,
     "words": "ministers as to whom it was at one"
    },
-   "speaker": "The Exposition, in the name of the agreeing pastors",
+   "speaker": "Calvin, writing the Exposition in the name of the pastors of Zurich and Geneva",
    "questions": [
     "C6.S8",
     "C7.S2"
@@ -500,13 +520,13 @@
     "line": 1677,
     "words": "When martyrs shut"
    },
-   "speaker": "The Exposition, in the name of the agreeing pastors",
+   "speaker": "Calvin, writing the Exposition in the name of the pastors of Zurich and Geneva",
    "questions": [
     "C4.S5",
     "C7.S1"
    ],
    "establishes": "Believers may receive what sacraments figure without them, yet must not despise the signs; baptism's fruit may appear long after and lasts a whole life.",
-   "limit": "Doctrinal argument with appeal to Augustine; it is the agreeing pastors' defence, not a record of practice."
+   "limit": "Doctrinal argument with appeal to Augustine; it is Calvin's defence, offered in the pastors' name, not a record of practice."
   },
   {
    "id": "p8",
@@ -520,12 +540,12 @@
     "line": 1756,
     "words": "Christ truly performs"
    },
-   "speaker": "The Exposition, in the name of the agreeing pastors",
+   "speaker": "Calvin, writing the Exposition in the name of the pastors of Zurich and Geneva",
    "questions": [
     "C7.S2"
    ],
    "establishes": "Christ truly feeds believers with his flesh and blood, spiritually and by the Spirit, without mixing of substance, while his body remains in heaven.",
-   "limit": "The signers' defence against critics who call it empty show; the opposing views appear only as they report them."
+   "limit": "Calvin's defence, offered in the pastors' name, against critics who call it empty show; the opposing views appear only as he reports them."
   }
  ]
 }

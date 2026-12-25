@@ -160,7 +160,7 @@
   {
    "id": "c10",
    "field": "caution",
-   "statement": "The scan is uncorrected: drop capitals are lost or moved, letters are misread, and the opening sentence stands after the Acts passage.",
+   "statement": "The scan is uncorrected: letters are misread, some line beginnings are cut off, and lines stand out of order in the opening and in the passages on doctrine, the virgin birth and the second coming.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -171,6 +171,22 @@
     {
      "line": 1381,
      "words": "face today a situation too similar"
+    },
+    {
+     "line": 1493,
+     "words": "This is a free country and anybody has a"
+    },
+    {
+     "line": 1589,
+     "words": "So far from thinking that they have given"
+    },
+    {
+     "line": 1735,
+     "words": "hanical and static theory of inspiration"
+    },
+    {
+     "line": 1795,
+     "words": "I never heard that teaching in my youth"
     }
    ]
   },

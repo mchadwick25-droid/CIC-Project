@@ -86,7 +86,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The Spanish acts date themselves by rulers' reigns and the Spanish era, as the Fourth and Seventeenth Councils of Toledo do. The scan garbles some figures.",
+   "statement": "Many of the Spanish acts date themselves by rulers' reigns and the Spanish era, as the Fourth and Seventeenth Councils of Toledo do. The scan garbles some figures.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -95,8 +95,16 @@
      "words": "ANNO TERTIO REGNANTE DOMINO NOSTRO GLORIOSISSIMO PRINCIPE SISENANDO"
     },
     {
+     "line": 38628,
+     "words": "ERA! DCLXXI."
+    },
+    {
      "line": 55432,
      "words": "RELIGIOSISSIMI AC SERENISSIMI DOMINI NOSTRI EGICANI REGIS SEPTIMO"
+    },
+    {
+     "line": 55438,
+     "words": "ERA DCCXXXII."
     }
    ]
   },
@@ -369,8 +377,8 @@
     "C9.S2",
     "C11.S2"
    ],
-   "establishes": "Christians may not go up to the Capitol to sacrifice; one killed breaking idols is not counted a martyr, since this is neither written in the Gospel nor found done under the apostles.",
-   "limit": "A local ruling on who counts as a martyr. It does not show how often idols were broken."
+   "establishes": "A Christian who goes up to the Capitol to sacrifice and watch bears equal guilt. One killed breaking idols is not counted a martyr: this is not in the Gospel or found under the apostles.",
+   "limit": "A local ruling. The ten years' penance for going up to the Capitol is set for the baptized. It does not show how often idols were broken."
   },
   {
    "id": "p4",
@@ -410,7 +418,7 @@
     "C10.S6",
     "C6.S8"
    ],
-   "establishes": "Bishops must rebuke oppressive judges and powerful men and report them to the king; bishops are accused of taking offerings given to local churches and are limited to a third.",
+   "establishes": "Bishops must first rebuke judges and powerful men who oppress the poor, reporting them to the king if they will not mend. Bishops are accused of taking local churches' offerings and limited to a third.",
    "limit": "The council states duties and complaints; it does not show how often either was acted on."
   },
   {
@@ -431,8 +439,9 @@
     "C9.S5",
     "C11.S6"
    ],
-   "establishes": "No Jew is to be forced to believe in future, yet those forced under Sisebut must remain Christian; children are to be removed from Jewish parents, and Jews barred from office.",
-   "limit": "Coercive law in the bishops' own words; no Jewish voice. The refusal of force must be read with the canons that follow it."
+   "establishes": "No Jew is to be forced to believe in future, but those forced under Sisebut must remain Christian. Canon LX, as printed, removes Jews' sons and daughters from their parents; Jews are barred from office.",
+   "limit": "Coercive law in the bishops' own words; no Jewish voice. Later canons qualify the refusal of force. Which children canon LX means is disputed: Hefele, citing several manuscripts, says only those already baptized.",
+   "read_with": "Hefele, History of the Councils, vol. 4, on canon 60 (hefele_history-of-the-councils-v4-451-680_clark1895.txt, lines 22387-22408)"
   },
   {
    "id": "p7",

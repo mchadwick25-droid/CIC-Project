@@ -82,10 +82,14 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "These are reports of revival addresses, mostly spoken without a script and often corrected in great haste, as she says herself.",
+   "statement": "These are reports of revival addresses. She calls the reports imperfect, the words mostly unscripted, and the corrections often made in great haste.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 147,
+     "words": "in  such  imperfect  reports  of"
+    },
     {
      "line": 148,
      "words": "extemporaneous  utterances,  often  most  hurriedly"

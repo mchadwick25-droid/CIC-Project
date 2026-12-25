@@ -36,7 +36,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The title page and copyright are dated 1886, and the preface November 1886, though the scan damages the month.",
+   "statement": "The title page is dated 1886 and the preface November 1886. The scan damages the month in the preface and the year in the copyright notice.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -47,6 +47,10 @@
     {
      "line": 353,
      "words": "NcvembeTy 1886,"
+    },
+    {
+     "line": 272,
+     "words": "COPYRIGHT t^B6,"
     }
    ]
   },
@@ -138,7 +142,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "He argues that Christ's ransom secures for everyone a full trial for everlasting life, not everlasting life itself. The church is tried now; the rest, the dead included, in the Millennium.",
+   "statement": "He argues that Christ's ransom secures everyone a trial for everlasting life, not that life itself. The church is tried now; the faithful before Christ were tried earlier; the world, dead included, in the Millennium.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -153,6 +157,10 @@
     {
      "line": 5880,
      "words": "only  these  few,  the  Church,  called  out  and  tried  beforehand"
+    },
+    {
+     "line": 5558,
+     "words": "the latter being composed of the faithful overcomers who preceded the Christian dispensation."
     }
    ]
   },
@@ -317,15 +325,15 @@
     "C4.S6"
    ],
    "establishes": "He rejects both election to hell and salvation by ignorance, holding faith in Christ the only way and expecting an opportunity for the dead.",
-   "limit": "His account of Calvinist and Arminian positions is an opponent's summary. The numbers of the dead are his estimate."
+   "limit": "His account of Calvinist and Arminian positions is an opponent's summary. The total of the dead is an estimate he reports without naming a source here."
   },
   {
    "id": "p3",
    "label": "The ransom and a second trial",
    "ref": "Chapter IX",
    "lines": [
-    5736,
-    5830
+    5733,
+    5844
    ],
    "anchor": {
     "line": 5783,
@@ -365,7 +373,7 @@
    "ref": "Chapter VIII",
    "lines": [
     5296,
-    5440
+    5457
    ],
    "anchor": {
     "line": 5296,
@@ -384,7 +392,7 @@
    "ref": "Chapter VI",
    "lines": [
     3749,
-    3920
+    3929
    ],
    "anchor": {
     "line": 3749,
@@ -402,8 +410,8 @@
    "label": "The church and present governments",
    "ref": "Chapter XIII",
    "lines": [
-    10085,
-    10190
+    10080,
+    10193
    ],
    "anchor": {
     "line": 10135,
