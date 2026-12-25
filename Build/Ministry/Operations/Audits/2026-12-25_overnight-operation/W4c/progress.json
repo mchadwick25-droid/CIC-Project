@@ -1,8 +1,8 @@
 {
  "workstream": "W4c",
- "updated_utc": "2026-12-25T06:45Z",
+ "updated_utc": "2026-12-25T06:47Z",
  "done": [
-  "129 stories checked against a primary text",
+  "128 stories checked against a primary text",
   "primary-text match for all 340 stories, eras 6 to 10"
  ],
  "in_progress": [
@@ -16,13 +16,15 @@
  "blockers": [],
  "counts": {
   "not_examined": 209,
-  "source_verified": 129,
-  "verified by W4": 2
+  "source_verified": 128,
+  "verified by W4": 2,
+  "not_judged": 1
  },
  "findings": {
-  "blocking": 15,
-  "major": 61,
-  "minor": 69
+  "blocking": 14,
+  "major": 59,
+  "minor": 72,
+  "withdrawn": 1
  },
  "by_era": {
   "6": {
@@ -38,10 +40,10 @@
   "7": {
    "stories": 55,
    "held": 32,
-   "checked": 31,
+   "checked": 30,
    "faulty": 20,
-   "serious": 17,
-   "correct": 11,
+   "serious": 14,
+   "correct": 10,
    "not_held": 19,
    "uncertain": 4
   },

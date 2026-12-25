@@ -30,7 +30,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Now: “He also describes Arundel saying, wearily, that he had been too soft with such men in the past.”
 - Replace with: “He also describes Arundel threatening to send him to the fire at Smithfield, where another Lollard priest had been burned six years before.”
 - Source: `cic/texts/pollard_fifteenth-century-prose-and-verse_1903.txt`, lines 6972-6998: “either thou quickly consent to mine ordinance … or, by Saint Thomas! thou shalt be disgraded, and follow thy fellow in Smithfield!”
-- Still uncertain: The text was searched and read in large part, not word for word.
+- Still uncertain: The whole Examination (lines 6572 to 9620) was searched for such words in several forms.
 - Confidence: Documented
 
 **W4c-119, minor** (text). Arundel offers grace if Thorpe submits. On preaching he says that no bishop will ever admit him to it. It is Thorpe who raises the licence, to say that it could be had only by an unlawful oath.
@@ -55,7 +55,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Now: “She went blind in old age, resigned, and was tended by the sisters she had trained.”
 - Replace with: “Old and weak, she was allowed to resign in 1446, asked to sit among the youngest sisters, and was tended by the sisters she had trained.”
 - Source: `cic/texts/diepenveen_het-klooster-van-diepenveen-dum_opzoomer1886.txt`, lines 1927-1945; 2036-2050; 2105-2125: “Mer hoer oeltheit ende cranckheit eyschedet … dat sie sat myt gevoelden handen ende myt beslaten ogen”
-- Still uncertain: Another manuscript, printed in 1904, is the edition the story names. It may differ.
+- Still uncertain: The whole of the held book was searched for blindness and none was found of her. Another manuscript, printed in 1904, is the edition the story names. It may differ.
 - Confidence: Documented
 
 **W4c-124, minor** (text). This anecdote was not found in the life of Salome in the held edition. It does say that she took in poor and rich alike, tested them first, and set them to the lowest tasks.
@@ -63,7 +63,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Now: “and once told a noblewoman who wished to enter that the convent had enough ladies and needed washerwomen”
 - Replace with: “and made newcomers, poor or rich, prove themselves at the lowest work before she let them in”
 - Source: `cic/texts/diepenveen_het-klooster-van-diepenveen-dum_opzoomer1886.txt`, lines 1270-1290: “sie weren arm of rijke, daer sie onsen lieven Heren in voelde te wesen, die nam sie in”
-- Still uncertain: Middle Dutch in an uneven scan; the other edition was not seen.
+- Still uncertain: The whole of the held book was searched for a washerwoman. Middle Dutch in an uneven scan; the other edition was not seen.
 - Confidence: Documented
 
 ### Alice Chester Pays for the Rood Loft
@@ -74,7 +74,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Now: “She had a new rood loft built across the chancel arch, with images of the Crucifixion, Mary and John, and twenty-two other figures, ‘carved and gilded’, at a cost the wardens record”
 - Replace with: “She had a new rood loft built, carved with twenty-two images, the chief of them a Trinity in the middle, Saint Christopher on the north side and Saint Michael on the south, ‘at her own proper cost’”
 - Source: `cic/texts/all-saints-bristol_pre-reformation-records-part1_burgess1995.txt`, lines 3434-3450: “of the which images, three are principal — a Trinity in the middle, a Christopher in the north side, and a Michael in the south side”
-- Still uncertain: The scan prints the number as “722”; the first figure is a mark for the abbreviation or an error for 22.
+- Still uncertain: The scan of part 1 prints the number as “722”. The editor’s introduction to part 3 (line 710) confirms “22 images”.
 - Confidence: Documented
 
 **W4c-126, major** (text). The crane was new, not rebuilt, and it was not the church’s. She had it set up where there had never been one, for the merchants, and its rent went to the town.
@@ -89,6 +89,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Now: “The book records that she did these things ‘in her lifetime, with her own hands’, so that the parish would see them done.”
 - Replace with: “The book records that she did these things while she lived, after taking advice from the leading people of the parish and from those who understood carving.”
 - Source: `cic/texts/all-saints-bristol_pre-reformation-records-part1_burgess1995.txt`, lines 3344-3482: “she, taking to her counsel the worshipful of this parish with others having best understanding”
+- Still uncertain: All three volumes were searched. The second, shorter list of her gifts (part 1, lines 4228 to 4256) does not have the words either.
 - Confidence: Documented
 
 ### The Brethren at Kunvald Elect Their Own Priests by Lot
@@ -145,7 +146,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Now: “Their letter survives in his chronicle.”
 - Replace with: “His chronicle reports what they taught and says that they sent letters about it across the kingdom.”
 - Source: `cic/texts/laurentius-de-brezova_historia-hussitica-lat-ces_goll1893.txt`, lines 38290-38325: “insuper et literas per regnum Bohemie materiam premissam continentes scribebant”
-- Still uncertain: The chronicle was searched for a February date and for Shrovetide; the scan is uneven. The caveat (“quotes the priests’ letter”) and the teaser’s dates need a source.
+- Still uncertain: The whole chronicle was searched for a date in February or at Shrovetide 1420; the scan is uneven. The caveat (“quotes the priests’ letter”) and the teaser’s dates need a source.
 - Confidence: Documented
 
 ### The Cave of the Val Louise
@@ -263,7 +264,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-001, blocking** (text). The court did investigate. Mush says the judge, John Clinch, refused to let her be killed if she was pregnant and had four women examine her. They reported that she was with child as far as they could tell. The Council’s men pressed on, and the judge gave way and left it to them. The sheriff, not his wife, raised it with the judge.
 
 - Now: “The sheriff’s wife brought news that she was thought to be pregnant, and the court did not investigate.”
-- Replace with: “Her friends told the court she was with child. The judge had four women examine her, and they thought she was. He said he would not agree to her death if so. But members of the Council pressed him, and in the end he left the decision to them.”
+- Replace with: “The judge had heard that she was with child. He had four women examine her, and they thought she was. He said he would not agree to her death if so. But members of the Council pressed him, and in the end he left the decision to them.”
 - Source: `cic/texts/morris-john_troubles-of-our-catholic-forefathers-ser3_1877.txt`, lines 19705-19752: ““call four honest women, which know her well, and let them try it.” The four women upon the Thursday came to the martyr, and returned answer to the judge, that she was with child as far as they could perceive”
 - Also: The older relation in the same volume says she herself answered that it was uncertain (lines 14722-14726).
 - Confidence: Documented
@@ -327,7 +328,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-016, blocking** (text). Giussano says otherwise at every point. There were three provosts, not four. Two of them, of noble birth, were beheaded. A fourth prisoner was sent to the galleys, not killed, and nobody is said to have died in prison.
 
 - Now: “he and the three surviving provosts were tried by a papal commission and hanged in 1570, the fourth having died in prison.”
-- Replace with: “he and the provosts were handed over for judgement in July 1570. Two provosts, being nobles, were beheaded, and Farina went to the gallows. The last prisoner was sent to the galleys; Borromeo pleaded for him, and he was moved to a monastery instead.”
+- Replace with: “he and the provosts were handed over for judgement in July 1570. Giussano says that two provosts, being nobles, were beheaded, and that Farina went to the gallows. The last prisoner was sent to the galleys; Borromeo pleaded for him, and he was moved to a monastery instead.”
 - Source: `cic/texts/giussano_life-of-st-charles-borromeo-v1_1884.txt`, lines 12605-12642: “The provosts of Vercelli and Caravaggio were beheaded, as being of noble descent. … The fourth prisoner was sentenced to the galleys”
 - Still uncertain: Giussano wrote to support the canonization. The trial records are not in the Library.
 - Confidence: Documented
@@ -350,10 +351,10 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 ### The Piedmontese Easter and Cromwell’s Envoy
 `the-waldensian-reformed-union#0`
 
-**W4c-022, blocking** (text). False. Léger says he searched for days, not knowing if his wife and children were alive, and then found them all. He found his wife and seven children in the Perosa valley, stripped of everything. His wife died years later, in 1661.
+**W4c-022, blocking** (text). False. Léger says that for two or three days he could not find out what had become of his family, and then found them all. His wife and seven children were in the Perosa valley, stripped of everything. His wife died years later, in 1661.
 
 - Now: “the pastor Jean Léger, who lost most of his family,”
-- Replace with: “the pastor Jean Léger, who lost everything he owned and searched for days before he found his wife and children alive,”
+- Replace with: “the pastor Jean Léger, who lost everything he owned and for two or three days could not learn whether his wife and children were alive,”
 - Source: `cic/texts/leger_histoire-generale-eglises-vaudoises-livre2-fra_1669.txt`, lines 10860-10864; 30192-30198; 29945-29951: “je les trouvay tous en la Valée de la Peroufe … n’ayans pas seulement entre tous une chemise”
 - Also: OCR spelling repaired in the passage.
 - Confidence: Documented
@@ -364,9 +365,9 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 **W4c-023, blocking** (text). The July letter does ask exactly that. Afonso says it is his will that there be no trade in slaves in his kingdoms and no outlet for them. In October he retreated to a system of inspection.
 
 - Now: “He did not ask for the trade to end; Kongo sold war captives, and Afonso’s own letters elsewhere accept it.”
-- Replace with: “In July he asked for the trade itself to end: ‘it is our will that in these kingdoms there should be no trade in slaves, nor any outlet for them.’ By October he had stepped back, and set up inspections instead. Later letters show him accepting the trade in captives.”
+- Replace with: “In July he asked for the trade itself to end: ‘it is our will that in these kingdoms there should be no trade in slaves, nor any outlet for them.’ By October he had stepped back, and set up inspections instead: captives who passed them could be shipped.”
 - Source: `cic/texts/paiva-manso_historia-do-congo-documentos-por_1877.txt`, lines 2408-2413; 2553-2566: “nossa vontade he que nestes Reynos nam aja trato de esprauos nem sayda pera elles”
-- Also: The later acceptance is in the same volume, lines 3039-3043.
+- Also: The October letter itself sets out the inspection. An earlier version of this entry cited a letter of 1536 as Afonso’s; it is by a Portuguese official, Manuel Pacheco, and has been dropped.
 - Confidence: Documented
 
 **W4c-024, major** (text). Neither letter limits the plea to Christians. He speaks of “our natives”, free people, nobles and relatives.
@@ -379,20 +380,20 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 ### The Emperor’s Confession of Faith
 `ethiopian-christianity-gragn-to-fasilides#1`
 
-**W4c-034, blocking** (text). The Confession says there is no law against any meat: some people avoid fish, some chicken, some mutton, and each does as he likes. The horse-meat comparison is not in it. It was a remark made a century later by an Ethiopian monk, Gregory, to the scholar Ludolf.
-
-- Now: “They abstain from pork not as Jews but as men who dislike it, as Christians elsewhere refuse horse-meat.”
-- Replace with: “As for pork, he writes that no law of Moses binds them. Some people like fish, some like chicken, some will not eat mutton, and each follows his own mind.”
-- Source: `cic/texts/ludolf_commentarius-ad-historiam-aethiopicam-lat_1691.txt`, lines 24400-24425; 24560-24590: “Sunt enim qui delectantur carne piscium; sunt qui amant edere carnem gallinarum … De esu vero carnis animalium terrestrium, nulla lex”
-- Also: Gregory’s remark: ludolf_new-history-of-ethiopia_jp1682.txt, lines 14458-14463. OCR spelling repaired.
-- Confidence: Documented
-
 **W4c-035, blocking** (text). The Confession does not end this way. It ends with the passage on food, one line saying he wrote so that the reader may know the truth of his religion, and the date.
 
 - Now: “He closed by naming the Latin missionaries' own churches as his witnesses that the Ethiopian faith was the faith of the apostles and the councils.”
 - Replace with: “He closed simply: he had written this so that the reader might know the truth of his religion.”
 - Source: `cic/texts/ludolf_commentarius-ad-historiam-aethiopicam-lat_1691.txt`, lines 24585-24600: “Atque istud est, quod scribere volui. Ut scias veritatem Religionis meae.”
 - Still uncertain: The scan is rough here and the last lines should be read in the page image. Ludolf’s Latin was used, not the Ge’ez.
+- Confidence: Documented
+
+**W4c-034, major** (text). The Confession says there is no law against any meat: some people avoid fish, some chicken, some mutton, and each does as he likes. The horse-meat comparison is not in it. It was a remark made a century later by an Ethiopian monk, Gregory, to the scholar Ludolf.
+
+- Now: “They abstain from pork not as Jews but as men who dislike it, as Christians elsewhere refuse horse-meat.”
+- Replace with: “As for pork, he writes that no law of Moses binds them. Some people like fish, some like chicken, some will not eat mutton, and each follows his own mind.”
+- Source: `cic/texts/ludolf_commentarius-ad-historiam-aethiopicam-lat_1691.txt`, lines 24400-24425; 24560-24590: “Sunt enim qui delectantur carne piscium; sunt qui amant edere carnem gallinarum … De esu vero carnis animalium terrestrium, nulla lex”
+- Also: Gregory’s remark: ludolf_new-history-of-ethiopia_jp1682.txt, lines 14458-14463. OCR spelling repaired.
 - Confidence: Documented
 
 **W4c-036, major** (text). The Confession says they honour the Sabbath with the sacrament and by feeding the poor and the widow, as the apostles commanded. The Lord’s day comes first. It does not give the memory of creation as the reason.
@@ -469,7 +470,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Now: “with a preface arguing that to kill a man is not to defend a doctrine but to kill a man, and that ‘if Christ himself came to Geneva he would be crucified’”
 - Replace with: “with a preface asking whether Christ would command such killings. In a reply to Calvin, written soon after but not printed until 1612, Castellio put it most sharply: to kill a man is not to defend a doctrine, it is to kill a man.”
 - Source: none opened; general knowledge only.
-- Still uncertain: Neither book is in the Library. This rests on general knowledge and must be checked in both texts first. The teaser needs the same change.
+- Still uncertain: Not judged. Neither book is in the Library and no source was opened, so this wording must not be used until both texts are read. The point rests on general knowledge.
 - Confidence: Widely Accepted
 
 **W4c-021, minor** (text). The held study of the case, by Rilliet, gives the stake, chains, book and flames, and says the further details of his last moments are apocryphal.
@@ -477,7 +478,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Now: “burned with green wood, so that he died slowly, crying out”
 - Replace with: “burned. Accounts of his last moments differ, and some of the details were added later. He is said to have cried out”
 - Source: `cic/texts/rilliet_calvin-and-servetus_tweedie1846.txt`, lines 8800-8834: “We regard as apocryphal the details which are sometimes given regarding the last moments of Servetus”
-- Still uncertain: Farel’s own letter, the source for the last words, was not found in the Library.
+- Still uncertain: The story as a whole is not judged, because the texts it depends on are not held. Farel’s own letter, the source for the last words, was not found.
 - Confidence: Contested
 
 ### The Bishop Who Never Arrived, and the Oath at the Bent Cross
@@ -549,17 +550,6 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Still uncertain: The source is David Lewis’s preface, a later summary of Spanish accounts, not a text of the 1570s.
 - Confidence: Widely Accepted
 
-### ‘Dimittimini, Exite!’
-`the-remonstrants-and-dort#0`
-
-**W4c-033, major** (text). The story gives this as Hales’s report. Hales’s letter has other words: “vos delegatorum et synodi nomine dimitto, exite”. “Dimittimini, exite” comes from other accounts.
-
-- Now: “and concluded, ‘Dimittimini, exite!’ — ‘You are dismissed, go!’”
-- Replace with: “and concluded, in Hales’s report, ‘In the name of the delegates and of the synod I dismiss you. Go!’”
-- Source: `cic/texts/hales_letters-from-the-synod-of-dort_1765.txt`, lines 4905-4918: “Quamobrem vos delegatorum et synodi nomine dimitto, exite”
-- Also: The title uses the other form. It can stay if the story says that it is how the scene was later remembered.
-- Confidence: Documented
-
 ### Letters Out of the Kremlin
 `russian-church-stoglav-to-nikon#0`
 
@@ -569,14 +559,6 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Replace with: “From then on, the chronicle says, he was starved”
 - Source: `cic/texts/polnoe-sobranie-russkikh-letopisei_t14-1-povest-o-tsare-feodore-i-novyi-letopisets-rus_1910.txt`, lines 7575-7590: “И оттолѣ начаша его морити гладомъ и умориша его гладною смертью”
 - Still uncertain: The sheaf of oats comes from another tradition, which should be named if it is kept.
-- Confidence: Documented
-
-**W4c-039, major** (text). At this point the chronicle gives him other words: a blessing on those who come to free Moscow, and a curse on the Moscow traitors who had asked him to write.
-
-- Now: “told them that if the Poles left Moscow he would bless the Russians to go home, and if not, he would bless them to fight to the death”
-- Replace with: “answered, ‘Blessed be those who come to cleanse the Muscovite state; and you, accursed traitors of Moscow, be cursed!’”
-- Source: `cic/texts/polnoe-sobranie-russkikh-letopisei_t14-1-povest-o-tsare-feodore-i-novyi-letopisets-rus_1910.txt`, lines 7575-7582: “да будутъ тѣ благословени, которые идутъ на очищение Московскаго государства; а вы, окаянные Московские измѣнники, будете прокляты”
-- Still uncertain: A similar answer may stand at an earlier scene of the chronicle, or in another text. The passages naming him were found by search and the main ones read.
 - Confidence: Documented
 
 ### The Archbishop and the Massacre of 1603
@@ -608,18 +590,6 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Source: `cic/texts/st-andrews-kirk-session_register-pt1-1559-1582_hay-fleming1889.txt`, lines 15138-15142; 25438-25442: “wyth ane papar abowt his head, contenyng wryttyn tharupon, Behald the contempnar”
 - Confidence: Documented
 
-### The Last Day at Trent
-`the-tridentine-church#1`
-
-**W4c-043, major** (text). Waterworth quotes the tears and embraces from the diary of Servanzio, not Massarelli. Another eyewitness, Paleotto, wrote only of joy.
-
-- Now: “The secretary, Angelo Massarelli, recorded that many of the bishops wept, and that men who had argued for years embraced.”
-- Replace with: “One man who was there, Servanzio, wrote in his diary that they left with great gladness, kissing and embracing, and that many shed tears of joy.”
-- Source: `cic/texts/council-of-trent_canons-and-decrees_waterworth1848.txt`, lines 11147-11157: “Servanzio, in his Diary, says : "Si partirono facendo una grande allegrezza, baciandosi, et abbracciandosi stretti, et molti molte lagrime gettando per gran letitia”
-- Also: The teaser’s “The secretary notes that many wept” and the caveat’s “Massarelli’s diary supplies the tears” need the same change.
-- Still uncertain: Massarelli’s own diary is not in the Library. If it says the same, the present wording could stand with a citation.
-- Confidence: Documented
-
 ### Borromeo Walks Barefoot Through the Plague
 `tridentine-parish-renewal-borromean-milan#0`
 
@@ -628,6 +598,17 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Now: “sold or pawned its furnishings, the tapestries and his own bed, to buy food”
 - Replace with: “sent his furniture and his own bed to the plague hospital, had his silver made into coin, and had the palace hangings cut up to clothe the poor”
 - Source: `cic/texts/giussano_life-of-st-charles-borromeo-v1_1884.txt`, lines 16810-16825; 17250-17275: “a quantity of his furniture, including even his bed”
+- Confidence: Documented
+
+### ‘Dimittimini, Exite!’
+`the-remonstrants-and-dort#0`
+
+**W4c-033, minor** (text). The story gives this as Hales’s report. Hales’s letter has other words: “vos delegatorum et synodi nomine dimitto, exite”. “Dimittimini, exite” comes from other accounts.
+
+- Now: “and concluded, ‘Dimittimini, exite!’ — ‘You are dismissed, go!’”
+- Replace with: “and concluded, in Hales’s report, ‘In the name of the delegates and of the synod I dismiss you. Go!’”
+- Source: `cic/texts/hales_letters-from-the-synod-of-dort_1765.txt`, lines 4905-4918: “Quamobrem vos delegatorum et synodi nomine dimitto, exite”
+- Also: The title uses the other form. It can stay if the story says that it is how the scene was later remembered.
 - Confidence: Documented
 
 ### Twenty-Seven on the Old Town Square
@@ -641,6 +622,18 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Also: In the text, “worked for four hours with four swords” should be “worked from five to ten in the morning; twenty-four were beheaded and three hanged”.
 - Confidence: Documented
 
+### The Last Day at Trent
+`the-tridentine-church#1`
+
+**W4c-043, minor** (text). Waterworth quotes the tears and embraces from the diary of Servanzio, not Massarelli. Another eyewitness, Paleotto, wrote only of joy.
+
+- Now: “The secretary, Angelo Massarelli, recorded that many of the bishops wept, and that men who had argued for years embraced.”
+- Replace with: “One man who was there, Servanzio, wrote in his diary that they left with great gladness, kissing and embracing, and that many shed tears of joy.”
+- Source: `cic/texts/council-of-trent_canons-and-decrees_waterworth1848.txt`, lines 11147-11157: “Servanzio, in his Diary, says : "Si partirono facendo una grande allegrezza, baciandosi, et abbracciandosi stretti, et molti molte lagrime gettando per gran letitia”
+- Also: The teaser’s “The secretary notes that many wept” and the caveat’s “Massarelli’s diary supplies the tears” need the same change.
+- Still uncertain: Massarelli’s own diary is not in the Library. If it says the same, the present wording could stand with a citation.
+- Confidence: Documented
+
 ### The Lament, and the Man Who Wrote It
 `the-union-of-brest-and-ruthenian-greek-catholic-#1`
 
@@ -650,6 +643,17 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Replace with: “and his later Uniate biographer says that one reader was buried with it”
 - Source: `cic/texts/susza_saulus-et-paulus-ruthenae-unionis-lat_martynov1864.txt`, lines 576-580; 645-655: “Nec inglorium existimatum cuidam personae haereticae, cum eodem in aeviternum lamentabili modo sepeliri”
 - Confidence: Documented
+
+### ‘We Restore to You the Faith of Your Forefathers’
+`ethiopian-christianity-gragn-to-fasilides#0`
+
+**W4c-146, minor** (text). Telles, the held Jesuit history, has the scouts’ report on 27 June and the battle after it. So the proclamation cannot have been read on 24 June, after the battle, by that account.
+
+- Now: “On 24 June 1632 Susenyos had a proclamation read”
+- Replace with: “Soon after the battle Susenyos had a proclamation read”
+- Source: `cic/texts/telles_travels-of-the-jesuits-in-ethiopia_1710.txt`, lines 18900-18975: “The scouts’ report is dated 27 June, before the battle”
+- Still uncertain: The royal chronicle, which might settle the date, is not held. The day may differ between calendars.
+- Confidence: Contested
 
 ## Era 8
 
@@ -1347,3 +1351,7 @@ Proposed wording for Mark’s review. Nothing live was changed. Each entry gives
 - Replace with: “acquitted him, in a judgment dated 9 January 1893”
 - Source: `cic/texts/briggs-trial_case-against-professor-briggs-pt3_1893.txt`, lines 245-250: “rendered by the Presbytery of New York on the ninth day of January, 1893”
 - Confidence: Documented
+
+## Withdrawn
+
+**W4c-039** (Letters Out of the Kremlin). Withdrawn. The live words are in chapter 262 of the chronicle the story names (lines 7153-7161). This entry had read chapter 286 only. Do not use the replacement.

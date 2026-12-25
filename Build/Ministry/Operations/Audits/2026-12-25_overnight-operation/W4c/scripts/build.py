@@ -5,7 +5,7 @@ import match
 F=rows('findings.jsonl'); C=rows('examined-correct.jsonl')
 L=['# W4c corrections: documented stories, eras 6 to 10','','Proposed wording for Mark’s review. Nothing live was changed. Each entry gives the words as they stand, what the source says, and words to put in their place. “Blocking” means the present text is false, invented or misleading in a way that changes the meaning.','']
 for era in range(6,11):
-    fs=[f for f in F if f['era']==era]
+    fs=[f for f in F if f['era']==era and f['status']!='withdrawn']
     if not fs: continue
     L+=[f'## Era {era}','']
     items=[]
@@ -24,8 +24,9 @@ for era in range(6,11):
             if f['conflicting_evidence']: L+=[f"- Against: {f['conflicting_evidence']}"]
             if f['remaining_uncertainty']: L+=[f"- Still uncertain: {f['remaining_uncertainty']}"]
             L+=[f"- Confidence: {f['confidence']}",'']
+L+=['## Withdrawn','']+[f"**{f['id']}** ({f['title']}). {f['remaining_uncertainty']}" for f in F if f['status']=='withdrawn']
 (O/'corrections/Corrections.md').write_text('\n'.join(L))
-sv=collections.Counter(f['severity'] for f in F)
+sv=collections.Counter(f['severity'] if f['status']!='withdrawn' else 'withdrawn' for f in F)
 done=[r for r in match.out if r['check']=='source_verified']
 P=dict(workstream='W4c',updated_utc=datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%MZ'),
  done=[f"{len(done)} stories checked against a primary text",'primary-text match for all 340 stories, eras 6 to 10'],
