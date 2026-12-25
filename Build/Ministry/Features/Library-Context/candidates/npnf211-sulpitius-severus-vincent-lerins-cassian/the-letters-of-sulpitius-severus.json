@@ -15,7 +15,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "Letters two and three open in the name of Sulpitius Severus, though Halm's edition omits the second greeting. The first calls the life of Martin the writer's own work. The volume lists them as undoubted.",
+   "statement": "Letters two and three open in Sulpitius's name, though Halm omits the second greeting. The volume lists all three as undoubted, and the Dialogues credit Sulpitius with the first.",
    "basis": "editor",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -28,8 +28,8 @@
      "words": "This salutation is"
     },
     {
-     "line": 1996,
-     "words": "mention was made of the little work which I"
+     "line": 4348,
+     "words": "Sulpitius there, though passing over it in his book"
     },
     {
      "line": 417,
@@ -78,13 +78,17 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "The letters go to Eusebius, to the deacon Aurelius, and to Bassula, the writer's mother-in-law.",
+   "statement": "The letters go to Eusebius, whom the Dialogues call a presbyter at the time and later a bishop, to the deacon Aurelius, and to Bassula, the writer's mother-in-law.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 1990,
      "words": "Letter I. To Eusebius."
+    },
+    {
+     "line": 4350,
+     "words": "Eusebius, who was then a presbyter, and is now a bishop"
     },
     {
      "line": 2140,
@@ -201,7 +205,7 @@
   {
    "id": "c11",
    "field": "language",
-   "statement": "The translators' notes discuss Latin wording and variant readings behind the English, so the letters come from a Latin text.",
+   "statement": "The translator's notes discuss Latin wording and variant readings behind the English, so the letters come from a Latin text.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -222,10 +226,14 @@
   {
    "id": "c12",
    "field": "edition",
-   "statement": "This is the English version in the Nicene and Post-Nicene Fathers. Its notes follow or report the readings of Halm's Latin edition, and the translators flag confused sentences.",
+   "statement": "This is Alexander Roberts's English version in the Nicene and Post-Nicene Fathers. Its notes follow or report readings of Halm's Latin edition, and flag a confused sentence.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 340,
+     "words": "Rev. Alexander Roberts, D.D."
+    },
     {
      "line": 406,
      "words": "(1609), of Hornius (1664), of Vorstius (1709), and of Halm"
@@ -285,7 +293,7 @@
    "ref": "Letter I",
    "lines": [
     1999,
-    2076
+    2135
    ],
    "anchor": {
     "line": 2029,
@@ -295,8 +303,9 @@
    "questions": [
     "C14.S1"
    ],
-   "establishes": "Sulpitius argues that almost all the saints are more remarkable for dangers met than for virtues shown, and that Martin's escape from fire does him credit.",
-   "limit": "A heated defence of Martin against a critic, whose words reach us only as Sulpitius reports them."
+   "establishes": "Sulpitius argues that almost all saints are more remarkable for dangers met than virtues shown. He reports Martin's own admission that the devil beguiled him and he was slow to pray.",
+   "limit": "A heated defence; the critic's words come only through Sulpitius. Here the flames burned Martin until he prayed; a speaker in the Dialogues says he had no sensation of being burnt.",
+   "read_with": "Dialogue II, ch. 9 (lines 4345-4353)"
   },
   {
    "id": "p2",
@@ -342,7 +351,7 @@
    "ref": "Letter III",
    "lines": [
     2379,
-    2521
+    2524
    ],
    "anchor": {
     "line": 2465,

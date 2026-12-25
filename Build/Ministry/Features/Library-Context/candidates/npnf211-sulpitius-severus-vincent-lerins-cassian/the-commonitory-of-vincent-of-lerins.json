@@ -99,8 +99,8 @@
    "confidence": "Documented",
    "anchors": [
     {
-     "line": 12137,
-     "words": "elegance and exactness who are confident of their ability"
+     "line": 12139,
+     "words": "Commonitory (or Remembrancer) for myself, such"
     },
     {
      "line": 12145,
@@ -378,7 +378,7 @@
     "C5.S1d"
    ],
    "establishes": "Heretics cite Scripture at length, as the devil did with Christ, and promise that those in their own group have a special grace without effort.",
-   "limit": "Polemic. The words put into heretics' mouths are the author's; the translator reads the last part as aimed at Augustine's followers."
+   "limit": "Polemic. The words put into heretics' mouths are the author's; the translator reads the last part as aimed at Augustine and his followers."
   },
   {
    "id": "p5",
@@ -394,7 +394,6 @@
    },
    "speaker": "The author",
    "questions": [
-    "C5.S2b",
     "C6.S4",
     "C6.S3"
    ],

@@ -16,7 +16,7 @@
   {
    "id": "c1",
    "field": "authorship",
-   "statement": "John Cassian writes in the first person. He says he had just finished his Conferences and that John, bishop of Constantinople, admitted him to the sacred ministry.",
+   "statement": "John Cassian writes in the first person. He says he had already finished his Conferences and that John, bishop of Constantinople, admitted him to the sacred ministry.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -58,9 +58,9 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Gibson, the translator, dates publication to 430, before the Council of Ephesus, since Nestorius is treated throughout as still bishop. He thinks it came before Augustine's death that August.",
+   "statement": "Gibson dates publication to 430, before the Council of Ephesus and, he thinks, before Augustine died that August. Petschenig, the Latin editor, says only between 428 and 431, nearer 431.",
    "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 15599,
@@ -69,6 +69,11 @@
     {
      "line": 15600,
      "words": "in 430, before the Council of Ephesus (for Cassian speaks of Nestorius"
+    },
+    {
+     "file": "cassian_institutes-and-contra-nestorium_petschenig1888.txt",
+     "line": 712,
+     "words": "propius tamen ad a. 431 quam ad 428"
     }
    ]
   },
@@ -173,7 +178,7 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "Gibson's English, Nicene and Post-Nicene Fathers, second series, volume 11, was made before Petschenig's edition of this work appeared. It was then compared with Petschenig's text, and the notes give the chief differences.",
+   "statement": "Gibson's English (Nicene and Post-Nicene Fathers, second series, volume 11) predates Petschenig's edition of this work. He says that edition was compared with Ciacconius's older text, and the notes give the chief differences.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -188,6 +193,10 @@
     {
      "line": 16337,
      "words": "appeared too late for the translation to be made from it"
+    },
+    {
+     "line": 16338,
+     "words": "however, been carefully compared with the text of Ciacconius, which"
     }
    ]
   },
@@ -387,7 +396,7 @@
     "C1.S2"
    ],
    "establishes": "From the angels' words in the Gospels, Cassian argues that the child born was God, so Mary is Theotocos, not only mother of Christ.",
-   "limit": "One side's scriptural argument. The opponent's claims appear only as Cassian words them."
+   "limit": "One side's scriptural argument. In the text itself the opponent's claims come in Cassian's wording; Gibson's note adds words from a sermon by Nestorius's chaplain Anastasius and says Nestorius's sermons partly survive."
   },
   {
    "id": "p5",

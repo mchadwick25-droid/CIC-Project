@@ -70,6 +70,20 @@
    ]
   },
   {
+   "id": "c16",
+   "field": "date",
+   "statement": "Goodspeed's 1914 edition of the apologists dates the Dialogue between 155 and 160.",
+   "basis": "other_source",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 1457,
+     "words": "Der Dialog ist zwischen 155 und",
+     "file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt"
+    }
+   ]
+  },
+  {
    "id": "c4",
    "field": "place",
    "statement": "Eusebius says the conversation took place at Ephesus. In the work Trypho says he escaped the recent war and was living in Greece, chiefly at Corinth.",
@@ -116,7 +130,7 @@
   {
    "id": "c7",
    "field": "genre",
-   "statement": "It is a dialogue: Justin's report of a debate with Trypho and his companions that runs into a second day.",
+   "statement": "It is a dialogue: Justin's report of a debate, running into a second day, with Trypho and his companions about the Law of Moses, who Christ is, and who God's people are.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -127,6 +141,18 @@
     {
      "line": 22917,
      "words": "another of those who came on the second day"
+    },
+    {
+     "line": 17959,
+     "words": "But this is what we are most at a loss about"
+    },
+    {
+     "line": 20882,
+     "words": "give you another testimony, my friends"
+    },
+    {
+     "line": 18030,
+     "words": "For the true spiritual Israel"
     }
    ]
   },
@@ -184,7 +210,7 @@
   {
    "id": "c11",
    "field": "dependency",
-   "statement": "Justin argues from the scriptures, using the Greek translation of the Seventy, and at times quotes Trypho's own reading to meet him.",
+   "statement": "Justin argues from the scriptures, using the Greek translation of the Seventy. He says he earlier quoted a passage in the form his hearers had it, to test how they were disposed.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -249,7 +275,7 @@
   {
    "id": "c15",
    "field": "relationship",
-   "statement": "Eusebius lists this dialogue among Justin's works, calls Trypho a most distinguished Hebrew, and quotes it. An editor says nothing else is known of Trypho.",
+   "statement": "Eusebius lists this dialogue among Justin's works, calls Trypho a most distinguished Hebrew, and quotes it. An editor says nothing is known of Trypho beyond what the dialogue itself shows.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -368,7 +394,7 @@
     "C7.S2",
     "C5.S2c"
    ],
-   "establishes": "Justin reads the flour offering as a type of the Eucharist, kept with thanks in memory of Christ's suffering, and eighth-day circumcision as a type of true circumcision through Christ, risen on the first day.",
+   "establishes": "Justin says the flour offering prefigures the Eucharist, which remembers Christ's suffering. Gentile believers offer its bread and cup as sacrifices everywhere. Eighth-day circumcision prefigures true circumcision through Christ, risen on the first day.",
    "limit": "An argument from Old Testament figures, not a description of how a service was held or which day was kept."
   },
   {
@@ -383,7 +409,7 @@
     "line": 22115,
     "words": "to you that many who belong to the pure and pious faith"
    },
-   "speaker": "Justin",
+   "speaker": "Trypho asks; Justin answers",
    "questions": [
     "C3.S8",
     "C3.S6",

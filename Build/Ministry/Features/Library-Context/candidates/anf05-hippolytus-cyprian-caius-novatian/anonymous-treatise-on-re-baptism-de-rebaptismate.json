@@ -204,9 +204,9 @@
   {
    "id": "c11",
    "field": "language",
-   "statement": "Benson calls the author's speech African and sets him in the Latin-speaking church. A note here says he quotes a Latin form of 1 John. The text held here is English.",
+   "statement": "Benson calls the author's speech African and sets him in the Latin-speaking church. A note here says he quotes a Latin form of 1 John. This file is English; Hartel's Latin is held separately.",
    "basis": "other_source",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
@@ -221,6 +221,11 @@
     {
      "line": 65976,
      "words": "the Latin formula, and not that"
+    },
+    {
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 4987,
+     "words": "Caecili Cypriani finiuit de rebaptismate cod."
     }
    ]
   },
@@ -263,7 +268,7 @@
   {
    "id": "c14",
    "field": "date",
-   "statement": "Benson puts the treatise in the first years of the controversy, partly because it never refers to Cyprian's doctrine of unity.",
+   "statement": "Benson puts the treatise in the first years of the controversy, partly because it never refers to Cyprian's doctrine of unity. Monceaux in 1902 says it cannot belong to the start, and dates it 256.",
    "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
@@ -271,6 +276,11 @@
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
      "line": 23409,
      "words": "absence of any allusion to the doctrine of Unity assigns the"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 5312,
+     "words": "on ne peut placer le traité au début de la"
     }
    ]
   },
@@ -453,7 +463,7 @@
    "speaker": "The unnamed writer, reporting opponents",
    "questions": [],
    "establishes": "Some claim a perfect baptism in which fire appears on the water. He calls it a deceit, rejects the book called The Preaching of Paul, and reads the fire as the Spirit.",
-   "limit": "Hostile report of a group he traces to Simon Magus. It is not their own account of what they did or meant."
+   "limit": "Hostile report of a group he traces to Simon Magus, not their own account. Leclercq in 1907 reports that Beck thought chapters 16-18 not genuine, and that Ernst answered him."
   }
  ]
 }

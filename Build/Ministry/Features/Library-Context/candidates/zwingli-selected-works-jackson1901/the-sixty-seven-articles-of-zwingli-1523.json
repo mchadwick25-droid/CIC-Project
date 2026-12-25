@@ -66,7 +66,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "They were issued before the Zurich disputation of January 1523. The council's mandate and the record's heading date it 29 January; Jackson's introduction has 23 January.",
+   "statement": "Kidd (1911) dates their publication 19 January 1523. The council's mandate, the disputation record's heading and Kidd put the disputation on 29 January; the introduction in Jackson's volume has 23 January.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -85,13 +85,23 @@
     {
      "line": 1692,
      "words": "Day, the zgth day of the month of January"
+    },
+    {
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+     "line": 22874,
+     "words": "Zwingli prepared for it by the publication, 19 Jan."
+    },
+    {
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+     "line": 22872,
+     "words": "for 29 January in a"
     }
    ]
   },
   {
    "id": "c5",
    "field": "uncertainty",
-   "statement": "How long beforehand they circulated is uncertain: Faber is quoted as saying one day; Werner Steiner notes they were handed over on a journey about two or three days before.",
+   "statement": "Their lead time is disputed. Faber is quoted as saying one day; Kidd (1911) gives 19 January, ten days before; Werner Steiner notes Faber, it seems, received them travelling, two or three days before.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -102,6 +112,11 @@
     {
      "line": 3817,
      "words": "handed to him by the pastor of"
+    },
+    {
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+     "line": 22874,
+     "words": "Zwingli prepared for it by the publication, 19 Jan."
     }
    ]
   },
@@ -228,13 +243,27 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Article XL's parenthesis reads obscurely in this English; check another edition before resting anything on it.",
-   "basis": "inference",
-   "confidence": "Inferential-Thin",
+   "statement": "Two articles need checking against Kidd's Latin (1911). XL's parenthesis is obscure here. LV condemns one who pretends to remit a penitent's sin; the Latin condemns one who refuses to.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 4685,
      "words": "XL. They alone may put to death justly"
+    },
+    {
+     "line": 4747,
+     "words": "LV. Whoever pretends to remit to a penitent being any sin"
+    },
+    {
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+     "line": 23183,
+     "words": "idque inoffenso Deo, nisi Deus"
+    },
+    {
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+     "line": 23246,
+     "words": "Qui vel unicum peccatum poenitenti remittere negat"
     }
    ]
   },
@@ -298,6 +327,25 @@
      "words": "*Auslegen und Oriinde der Schlussreden."
     }
    ]
+  },
+  {
+   "id": "c16",
+   "field": "relationship",
+   "statement": "The 1929 volume's introduction says the articles and their exposition gave the Lord's Supper two purposes, remembrance and assurance for the weak, and that Zwingli's 1525 Commentary omits the second.",
+   "basis": "other_source",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "file": "zwingli_latin-works-correspondence-vol3_heller1929.txt",
+     "line": 1589,
+     "words": "In the Conclusions and their Explanation, Zwingli ascribed"
+    },
+    {
+     "file": "zwingli_latin-works-correspondence-vol3_heller1929.txt",
+     "line": 1592,
+     "words": "tary he omits the second purpose"
+    }
+   ]
   }
  ],
  "gaps": [],
@@ -344,7 +392,7 @@
     "C4.S1"
    ],
    "establishes": "The mass is a remembrance and assurance, not a sacrifice; Christ alone mediates; works are good only as Christ's; food is free; clergy may marry; the ban belongs to the congregation with its pastor.",
-   "limit": "Positions put up for dispute, not a record of what Zurich had yet changed. Zwingli later said he wrote on the Eucharist here with the times in view."
+   "limit": "Positions for dispute, not a record of changes made. In 1525 Zwingli said he wrote on the Eucharist under Article XVIII with the times in view; the 1929 volume's footnote names his separate exposition."
   },
   {
    "id": "p3",
@@ -366,7 +414,7 @@
     "C4.S7"
    ],
    "establishes": "Christians owe magistrates obedience unless commanded against God; magistrates alone may put to death; God alone remits sin; Scripture knows no purgatory; priests are those who proclaim the word.",
-   "limit": "Theses for debate. Article LX does not condemn asking God's mercy on the dead; it condemns fixing a period for it and lying for gain."
+   "limit": "Theses for debate. Article LX condemns fixing a period for the dead and lying for gain, not asking God's mercy on them. In Kidd's Latin, LV condemns refusing to remit a penitent's sin."
   }
  ]
 }

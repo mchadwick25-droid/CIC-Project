@@ -89,7 +89,7 @@
   {
    "id": "c4",
    "field": "genre",
-   "statement": "It is a doctrinal treatise in thirty-one chapters that expounds the Rule of Truth: belief in the Father, then the Son, then the Holy Spirit.",
+   "statement": "It is a doctrinal treatise in thirty-one chapters. It expounds the Rule of Truth (belief in the Father, then the Son, then the Holy Spirit) and argues from the Old and New Testaments.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -100,23 +100,24 @@
     {
      "line": 60434,
      "words": "considers those words of the Rule of Truth or Faith"
+    },
+    {
+     "line": 63425,
+     "words": "since the whole of the Old and New Testaments"
     }
    ]
   },
   {
    "id": "c5",
-   "field": "dependency",
-   "statement": "It builds on the Rule of Truth and argues from the Old and New Testaments, quoting them at length.",
-   "basis": "text",
-   "confidence": "Documented",
+   "field": "place",
+   "statement": "The 1919 translator places the writing at Rome.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
    "anchors": [
     {
-     "line": 60470,
-     "words": "The Rule of truth requires that we should first of"
-    },
-    {
-     "line": 63425,
-     "words": "since the whole of the Old and New Testaments"
+     "file": "novatian_treatise-on-the-trinity_moore1919.txt",
+     "line": 406,
+     "words": "Novatian  decided  to"
     }
    ]
   },
@@ -180,21 +181,21 @@
   {
    "id": "c9",
    "field": "caution",
-   "statement": "He calls the Son God yet second to the Father, obedient, and having a beginning in being born, though before all time. Read this on its own terms, not through later creeds.",
+   "statement": "He calls the Son God yet second to the Father, obedient, and having a beginning in being born, though before all time. Editors suspect alterations in chapter XXXI, where he says most of this.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
     {
-     "line": 63573,
-     "words": "necessary—in some degree—that He should be before He"
+     "line": 62911,
+     "words": "acknowledge that the person of the Son is second after the Father"
     },
     {
      "line": 63570,
      "words": "assigned to Him who is before all time"
     },
     {
-     "line": 63579,
-     "words": "a beginning in that He is born"
+     "line": 63618,
+     "words": "gathered His beginning by being born of Him who is one God"
     },
     {
      "line": 63590,
@@ -203,6 +204,16 @@
     {
      "line": 63625,
      "words": "obeys all His Father’s commands"
+    },
+    {
+     "file": "novatian_treatise-on-the-trinity_moore1919.txt",
+     "line": 5966,
+     "words": "The  whole  chapter  bears  signs  of  alterations"
+    },
+    {
+     "file": "novatian_de-trinitate-lat_fausset1909.txt",
+     "line": 12319,
+     "words": "some  liberties  have  been  taken  with"
     }
    ]
   },
@@ -332,10 +343,6 @@
   {
    "field": "audience",
    "looked_in": "the English preface and introductory notice, XML lines 60245-60460; chapter I opening; chapter XXXI ending; Fausset introduction by search"
-  },
-  {
-   "field": "place",
-   "looked_in": "introductory notice, XML lines 60245-60460, and the opening and ending of the treatise; Moore introduction, lines 300-390"
   }
  ],
  "passages": [
@@ -492,7 +499,7 @@
     "C1.S2"
    ],
    "establishes": "The Son is God, born of the Father, obeys him and returns all to him; having his source in the one unbegotten Father, he does not make a second God.",
-   "limit": "One third-century Latin writer's solution, and its date is disputed. Its wording is his own and should not be read as that of later councils."
+   "limit": "One third-century Latin writer's solution, its date disputed. The 1909 and 1919 editors both find chapter XXXI altered, so the exact wording may not be his. Do not read later councils into it."
   }
  ]
 }

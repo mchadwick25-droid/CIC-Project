@@ -203,7 +203,7 @@
   {
    "id": "c11",
    "field": "uncertainty",
-   "statement": "At the end Fortunatus says he may look into the matter after consulting his superiors. Augustine later reports that he did not become Catholic but left Hippo.",
+   "statement": "At the end Fortunatus says he will consult his superiors and, if they cannot answer, may look into Augustine's teaching. Augustine later reports that he did not become Catholic but left Hippo.",
    "basis": "other_source",
    "confidence": "Documented",
    "anchors": [
@@ -271,7 +271,7 @@
   {
    "id": "c15",
    "field": "caution",
-   "statement": "The volume's preface notes that Fortunatus wanted to discuss Manichaean conduct and Augustine would not make good the charges; its note is therefore cautious about Augustine's tract On the Morals of the Manichaeans.",
+   "statement": "The preface says Augustine refused to make good the charges about Manichaean conduct, and urges caution over his tract on their morals. In the debate he does not decline the question, then returns to doctrine.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -282,6 +282,14 @@
     {
      "line": 1299,
      "words": "This cannot but make us cautious in receiving the statements"
+    },
+    {
+     "line": 3235,
+     "words": "I do not decline that question"
+    },
+    {
+     "line": 3247,
+     "words": "So keep the question about morals, if you please, for discussion among your Elect"
     }
    ]
   }
@@ -370,7 +378,7 @@
    ],
    "establishes": "The first man willed freely; after his sin his descendants fell into necessity. We still choose freely before a habit forms, Augustine says, but habit then binds us until God's grace sets us free.",
    "limit": "Augustine's argument in a debate in 392. It should not be read as the full form of anything he taught later.",
-   "read_with": "Augustine's later explanation, in the Retractations, of his words on sin and will in section 21 (claim c14)"
+   "read_with": "Augustine's Retractations, on his words about sin and will in section 21 (claim c14), and on this passage's closing words about the flesh and God's precepts, which he says do not mean that law and precepts will be taken from the Scriptures in God's kingdom"
   },
   {
    "id": "p5",

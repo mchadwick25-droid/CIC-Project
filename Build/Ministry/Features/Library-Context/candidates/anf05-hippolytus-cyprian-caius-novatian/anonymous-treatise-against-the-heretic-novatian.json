@@ -69,7 +69,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "The introduction dates it to 254-256, early in Valerian's reign, and reports Ceillier's date of about 255. Benson, 1897, reports that Harnack placed it in 257-258, under Sixtus II.",
+   "statement": "The introduction dates it to 254-256, and reports Ceillier's date, about 255. Monceaux, 1902, says autumn 253. Benson, 1897, reports Harnack's 257-258 but finds that conditions five or six years earlier would fit.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -85,6 +85,16 @@
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
      "line": 32308,
      "words": "unrecognised Writing of Pope Sixtus II"
+    },
+    {
+     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
+     "line": 32755,
+     "words": "there is nothing which would not fall in with the conditions of five or six years earlier"
+    },
+    {
+     "file": "monceaux_histoire-litteraire-afrique-chretienne-tome2_1902.txt",
+     "line": 5110,
+     "words": "le Ad Novatianum doit donc dater de l'automne"
     }
    ]
   },
@@ -196,7 +206,7 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "Koch says the claim that Novatians would not admit the lapsed to repentance is, taken literally, wrong: they refused readmission to the church's communion.",
+   "statement": "Koch says the charge that Novatians barred the lapsed from repentance is literally wrong: they refused only readmission to communion. He thinks the writer, like Cyprian at times, meant penance leading to readmission.",
    "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -209,6 +219,11 @@
      "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
      "line": 18596,
      "words": "die Zulassung zur Buße, sondern nur die Wiederaufnahme"
+    },
+    {
+     "file": "koch_cyprianische-untersuchungen-deu_1926.txt",
+     "line": 18602,
+     "words": "Demnach wird auch bei unserem Schriftsteller der Sinn derselbe sein"
     }
    ]
   },
@@ -234,7 +249,7 @@
   {
    "id": "c13",
    "field": "transmission",
-   "statement": "The first printing is disputed. The introduction says Erasmus first published it, in 1520; Hartel's apparatus says Erasmus, 1519; Benson says Hartel corrected this to the Deventer edition.",
+   "statement": "The introduction says Erasmus first published it, in 1520. Hartel's note also credits Erasmus, in 1519, but his preface withdraws this: the Deventer edition printed it first, and Erasmus largely repeated it.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -248,9 +263,9 @@
      "words": "Erasmus qui a. 1519 primus edidit"
     },
     {
-     "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
-     "line": 32344,
-     "words": "Ad Novatianum first appeared not"
+     "file": "cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+     "line": 38962,
+     "words": "cipem dicerem erraui ; nondum uideram Dauentriensem, ex qua"
     }
    ]
   },
@@ -374,7 +389,7 @@
   },
   {
    "id": "p5",
-   "label": "Novatian once taught that sins could be undone",
+   "label": "The charge that Novatian once taught sins could be undone",
    "ref": "sections 13-14",
    "lines": [
     64698,

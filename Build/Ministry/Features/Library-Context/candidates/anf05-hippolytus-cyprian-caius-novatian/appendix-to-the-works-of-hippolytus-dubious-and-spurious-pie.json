@@ -222,7 +222,7 @@
     },
     {
      "line": 27047,
-     "words": "princes shall occupy in the temple"
+     "words": "princes shall occupy in the temple. Wanting."
     }
    ]
   },
@@ -448,7 +448,7 @@
    "ref": "Alexandrian canons 1-2",
    "lines": [
     27140,
-    27181
+    27173
    ],
    "anchor": {
     "line": 27168,
@@ -460,7 +460,8 @@
     "C6.S5"
    ],
    "establishes": "The first canon confesses an equal Trinity, separates those who disagree and leaves them to God's judgement. The second requires election by all the people, who declare they want him, then pray.",
-   "limit": "Rules wrongly ascribed to Hippolytus, as the heading says. They state what should happen, at a date these pages do not give."
+   "limit": "The heading says wrongly ascribed to Hippolytus. Harnack, 1904, hears him in the first canon, but calls its equal-Trinity sentence a later addition. The rules state what should happen, at a date not given here.",
+   "read_with": "Harnack 1904, lines 28344-28477 (claim c9)"
   },
   {
    "id": "p8",

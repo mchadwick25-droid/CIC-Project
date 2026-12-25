@@ -10,7 +10,7 @@
   42432,
   46153
  ],
- "in_brief": "Jerome's three-book dialogue, dated 417 by its introduction and 416 elsewhere in the same edition, in which Atticus answers Critobulus on whether people can live without sin. Jerome says he uses the two names to voice his own side and his opponents'.",
+ "in_brief": "Jerome's three-book dialogue, dated 417, 416 or the end of 415 by held editions, in which Atticus answers Critobulus on whether people can live without sin. Jerome says he uses the two names to voice his own side and his opponents'.",
  "claims": [
   {
    "id": "c1",
@@ -32,8 +32,8 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition disagrees with itself: the introduction says 417, within three years of Jerome's death; its table of works says 416. The introduction calls it the last of his controversial works.",
-   "basis": "editor",
+   "statement": "Held editions disagree. This volume's introduction says 417, its table of works 416. The preface in the Latin edition (Migne 1883) argues for the end of 415, from Orosius and a letter of Jerome.",
+   "basis": "other_source",
    "confidence": "Contested",
    "anchors": [
     {
@@ -43,19 +43,33 @@
     {
      "line": 1872,
      "words": "Dialogue with a Pelagian, Bethlehem, 416"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 38325,
+     "words": "nulli dubium sit exeunti anno"
     }
    ]
   },
   {
    "id": "c3",
    "field": "occasion",
-   "statement": "The editor traces Jerome's interest to his growing regard for Augustine and to the arrival of the Spaniard Orosius in 414. Pelagius had also come to Palestine.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The editor traces Jerome's interest to his growing regard for Augustine and to the arrival of the Spaniard Orosius, which he puts in 414; other held editions say 415. Pelagius had also come to Palestine.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 42449,
      "words": "increasing regard for Augustin, and by"
+    },
+    {
+     "line": 42450,
+     "words": "the coming of the young Spaniard, Orosius, in 414"
+    },
+    {
+     "file": "npnf105_augustine-anti-pelagian-writings.xml",
+     "line": 898,
+     "words": "whither in the summer of 415"
     }
    ]
   },
@@ -143,7 +157,7 @@
   {
    "id": "c9",
    "field": "uncertainty",
-   "statement": "Fremantle judges that Jerome sometimes seems to argue against his own side and is far from Augustine's view of human corruption; the introduction notes passages that lean towards Pelagius.",
+   "statement": "Fremantle judges that Jerome sometimes seems to argue against his own side. The introduction says some passages prompt the observation that he unconsciously leaned to Pelagius, but calls the dialogue clear as a whole.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [

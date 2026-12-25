@@ -71,7 +71,7 @@
   {
    "id": "c4",
    "field": "audience",
-   "statement": "Basil addresses his brother Amphilochius, who had asked about the force of small words used of God. Basil's letter about the book names Amphilochius as bishop of Iconium.",
+   "statement": "Basil addresses Amphilochius, whom he calls 'brother', and who had asked about the force of small words used of God. Basil's letter about the book names Amphilochius as bishop of Iconium.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -109,7 +109,7 @@
   {
    "id": "c6",
    "field": "genre",
-   "statement": "A treatise for one reader in thirty chapters, arguing from the prepositions used in praise, from Scripture, from baptism and from unwritten custom.",
+   "statement": "A treatise addressed to one man, in thirty chapters, arguing from the prepositions used in praise, from Scripture, from baptism and from unwritten custom, and closing with a picture of the churches at war.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -118,8 +118,16 @@
      "words": "concerning the force underlying the syllables employed"
     },
     {
-     "line": 14337,
-     "words": "Chapter XXIX"
+     "line": 14786,
+     "words": "Chapter XXX. Exposition of the present state of the Churches"
+    },
+    {
+     "line": 14791,
+     "words": "to some naval battle which has arisen"
+    },
+    {
+     "line": 14893,
+     "words": "storm at sea was ever so fierce and wild"
     }
    ]
   },

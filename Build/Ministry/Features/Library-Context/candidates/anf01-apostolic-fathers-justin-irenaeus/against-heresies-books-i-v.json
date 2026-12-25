@@ -51,7 +51,7 @@
   {
    "id": "c3",
    "field": "date",
-   "statement": "Book III says Eleutherius now holds the office of bishop at Rome. The translators therefore date the writing between AD 182 and 188; a later editor of Eusebius says between 174 and 189.",
+   "statement": "Book III says Eleutherius now holds the bishopric at Rome. The translators date the work AD 182 to 188; a later editor of Eusebius dates it, or at least Book III, 174 to 189.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -381,7 +381,7 @@
     "C1.S7",
     "C5.S1c"
    ],
-   "establishes": "Argues there can be neither more nor fewer than four Gospels, links them to the four living creatures, and rejects Marcion's cut Gospel, those who set John aside, and the Valentinian Gospel of Truth.",
+   "establishes": "Argues for exactly four Gospels, linked to the four living creatures. Rejects Marcion, who he says cut himself off from the Gospel, those who set John's Gospel aside, and the Valentinian Gospel of Truth.",
    "limit": "His reasons rest on symbols such as the four winds. It shows one bishop's case, not a formal decision."
   },
   {
@@ -460,7 +460,8 @@
     "C5.S5"
    ],
    "establishes": "Defends 666 against the reading 616, offers names without deciding, expects a future Antichrist and the Lord's coming, and says John's vision was seen near the end of Domitian's reign.",
-   "limit": "One second-century reading of Revelation. He says the name was purposely withheld."
+   "limit": "One second-century reading. He says the name was purposely withheld. The date under Domitian is his report; the editor of the held Eusebius says most scholars of his day placed Revelation earlier, under Nero.",
+   "read_with": "npnf201_eusebius-church-history-life-of-constantine.xml, note 713, from line 16741, on when Revelation was written"
   }
  ]
 }

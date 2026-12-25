@@ -131,7 +131,7 @@
   {
    "id": "c8",
    "field": "dependency",
-   "statement": "The work quotes the Fundamental Epistle at length, and the translator's headnote wishes Augustine had finished and so kept more of it.",
+   "statement": "The work quotes the Fundamental Epistle at length, and the editor A. H. Newman, in the headnote, wishes Augustine had finished and so kept more of it.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -210,13 +210,17 @@
   {
    "id": "c13",
    "field": "edition",
-   "statement": "This is Richard Stothert's English translation in the Nicene and Post-Nicene Fathers, with a headnote by the editor A. H. Newman.",
+   "statement": "This is Richard Stothert's English translation, made for Dods' 1872 edition and revised by A. H. Newman for the American edition. Newman also signs an addition to the headnote.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
     {
      "line": 3601,
      "words": "rev. richard stothert, m.a.,"
+    },
+    {
+     "line": 548,
+     "words": "revised by Dr. Albert H. Newman"
     },
     {
      "line": 3614,
@@ -382,7 +386,7 @@
     "C2.S7"
    ],
    "establishes": "Whatever exists is good as a nature; evil is corruption against nature. Things can be corrupted because God made them from nothing rather than begetting them.",
-   "limit": "Augustine's philosophical answer to Manichaean dualism, argued from observation and Scripture. It addresses what evil is, not why a particular person suffers."
+   "limit": "Augustine's philosophical answer to Manichaean dualism, argued here from observation and reasoning. It addresses what evil is, not why a particular person suffers."
   },
   {
    "id": "p7",

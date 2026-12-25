@@ -148,7 +148,7 @@
   {
    "id": "c8",
    "field": "language",
-   "statement": "The translators' notes quote the Latin behind the English, so the history is translated from a Latin text.",
+   "statement": "The translator's notes quote the Latin behind the English, so the history is translated from a Latin text.",
    "basis": "inference",
    "confidence": "Widely Accepted",
    "anchors": [
@@ -165,10 +165,14 @@
   {
    "id": "c9",
    "field": "edition",
-   "statement": "This is the English version in the Nicene and Post-Nicene Fathers. Its makers list Halm's 1866 edition among those they used.",
+   "statement": "This is the English version in the Nicene and Post-Nicene Fathers. Its translator, Alexander Roberts, lists Halm's 1866 edition among those he used.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
+    {
+     "line": 340,
+     "words": "Rev. Alexander Roberts, D.D.,"
+    },
     {
      "line": 405,
      "words": "we have had constantly before us the editions"

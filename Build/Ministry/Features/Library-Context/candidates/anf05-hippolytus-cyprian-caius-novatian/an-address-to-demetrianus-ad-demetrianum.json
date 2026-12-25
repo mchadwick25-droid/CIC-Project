@@ -100,7 +100,7 @@
   {
    "id": "c6",
    "field": "uncertainty",
-   "statement": "The printed summary calls Demetrianus proconsul of Africa. Benson, 1897, calls that an older statement exposed by Pearson, and calls him an aged magistrate. Benson adds that Rettberg thought him fictitious, and disagrees.",
+   "statement": "The printed summary calls Demetrianus proconsul of Africa. Benson, 1897, rejects that, calls him an aged magistrate, and disputes Rettberg's view that he was fictitious. Harnack, 1904, calls him a private man, not a statesman.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
@@ -122,6 +122,16 @@
      "file": "benson_cyprian-his-life-his-times-his-work_1897.txt",
      "line": 15771,
      "words": "to be a fictitious personage"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20646,
+     "words": "Ad  Demetrianum  (kein  Staatsmann"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 20647,
+     "words": "sondern  ein  Privatmann"
     }
    ]
   },
@@ -253,6 +263,30 @@
      "words": "has echoed a criticism of Lactantius that Cyprian"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "audience",
+   "statement": "Bardenhewer, 1914, thinks it was aimed less at pagans than at Christians weak in faith. D'Alès, 1922, calls it an open letter, aimed past Demetrianus at the faithful and at public opinion.",
+   "basis": "other_source",
+   "confidence": "Contested",
+   "anchors": [
+    {
+     "file": "bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt",
+     "line": 1257,
+     "words": "Heiden  als  vielmehr  auf  glaubensschwache"
+    },
+    {
+     "file": "dales_theologie-de-saint-cyprien-fra_1922.txt",
+     "line": 19306,
+     "words": "le troupeau fidéle qu'il fallait"
+    },
+    {
+     "file": "dales_theologie-de-saint-cyprien-fra_1922.txt",
+     "line": 19310,
+     "words": "qu’a agir sur l’opinion"
+    }
+   ]
   }
  ],
  "gaps": [
@@ -284,7 +318,7 @@
   },
   {
    "id": "p2",
-   "label": "Masters who torment slaves yet blame God",
+   "label": "Masters who torment slaves yet will not serve God",
    "ref": "section 8",
    "lines": [
     45809,

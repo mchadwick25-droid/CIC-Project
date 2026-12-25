@@ -32,13 +32,21 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The introductory note says the exact date cannot be fixed. From the easy Latin style it thinks Rufinus most probably wrote in the later years of his stay at Aquileia.",
+   "statement": "The introductory note cannot fix the exact date. It finds Rufinus' later years at Aquileia most probable because, it says, he mentions no difficulty in writing Latin and the style is fairly easy.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 56462,
      "words": "Its exact date cannot be fixed;"
+    },
+    {
+     "line": 56463,
+     "words": "he says nothing of his difficulty in writing"
+    },
+    {
+     "line": 56465,
+     "words": "from the comparative ease of the style"
     },
     {
      "line": 56466,
@@ -350,7 +358,7 @@
     "line": 57140,
     "words": "But the Pagans are wont to ridicule us when they hear us speak of a"
    },
-   "speaker": "Rufinus, answering pagan objectors he quotes",
+   "speaker": "Rufinus, answering objections he reports or supposes from pagans",
    "questions": [
     "C1.S2"
    ],

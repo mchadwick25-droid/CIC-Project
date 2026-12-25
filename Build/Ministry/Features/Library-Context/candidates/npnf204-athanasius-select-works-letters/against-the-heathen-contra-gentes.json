@@ -32,7 +32,7 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The editor says certainty is impossible. He reports the usual date, in or shortly before 318, noting that the Arian controversy has left no trace in the work.",
+   "statement": "The editor says certainty is impossible, but accepts the usual date, in or shortly before 318. He notes that the Arian controversy has left no trace in the work.",
    "basis": "editor",
    "confidence": "Inferential-Thin",
    "anchors": [
@@ -43,6 +43,10 @@
     {
      "line": 12090,
      "words": "Hence the date usually adopted"
+    },
+    {
+     "line": 9830,
+     "words": "Probable date of the"
     }
    ]
   },
@@ -228,16 +232,37 @@
      "words": "the necessity of refuting idolatry, which is deduced from the same"
     }
    ]
+  },
+  {
+   "id": "c14",
+   "field": "transmission",
+   "statement": "The editor lists Latin printings first, from Vicenza in 1482, which held these two books. The first Greek edition of Athanasius came in 1601; the Benedictine edition of 1698 superseded all before it.",
+   "basis": "editor",
+   "confidence": "Documented",
+   "anchors": [
+    {
+     "line": 1088,
+     "words": "Before 1601 only Latin translations"
+    },
+    {
+     "line": 1090,
+     "words": "Contained a few works only, viz. the"
+    },
+    {
+     "line": 1118,
+     "words": "The first Greek Edition"
+    },
+    {
+     "line": 1142,
+     "words": "All the above were entirely superseded by the"
+    }
+   ]
   }
  ],
  "gaps": [
   {
    "field": "place",
    "looked_in": "the introduction, lines 12061-12213, and the opening and close of the treatise, lines 12742-12800 and 15099-15144"
-  },
-  {
-   "field": "transmission",
-   "looked_in": "the introduction, lines 12061-12213: it names Jerome and the Benedictine text but gives no manuscript history"
   }
  ],
  "passages": [

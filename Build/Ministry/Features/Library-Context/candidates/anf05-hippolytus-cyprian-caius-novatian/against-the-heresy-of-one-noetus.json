@@ -11,7 +11,7 @@
   23112,
   24035
  ],
- "in_brief": "A Greek homily under Hippolytus's name against the followers of Noetus of Smyrna, who said Christ is the Father himself and that the Father suffered. It tells how presbyters expelled Noetus, then argues from Scripture for one God, with Father and Son as two persons and the Spirit third.",
+ "in_brief": "A Greek work under Hippolytus's name, headed a homily, against the followers of Noetus of Smyrna, who said Christ is the Father himself and that the Father suffered. It tells how presbyters expelled Noetus, then argues from Scripture for one God, with Father and Son as two persons and the Spirit third.",
  "claims": [
   {
    "id": "c1",
@@ -90,23 +90,43 @@
   {
    "id": "c5",
    "field": "date",
-   "statement": "The text says Noetus lived not very long ago.",
-   "basis": "text",
-   "confidence": "Documented",
+   "statement": "Harnack, 1904, takes this as the end of Hippolytus's Syntagma and dates that book to Rome in the first decade of the third century, rejecting Lipsius's 190-195 and Asia Minor.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 23125,
-     "words": "lived not very long ago."
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12537,
+     "words": "bis 195 empfohlen und als Ort der Abfassung Kleinasien"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12539,
+     "words": "als Abfassungsort abzugehen, liegt kein Grund vor"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12547,
+     "words": "Schluß des Werkes (die sog. Homilie gegen Noet)"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12551,
+     "words": "Jahrzehnt des 3. Jahrhunderts und vor die Gegenschrift"
     }
    ]
   },
   {
    "id": "c6",
    "field": "uncertainty",
-   "statement": "Noetus's date is disputed. A note reckons about 245 from Epiphanius; Duchesne, 1907, puts his hearing at Smyrna around the time of Commodus. The introduction puts Hippolytus's death about 235-39.",
+   "statement": "The text says Noetus lived not very long ago. His date is disputed: a note reckons about 245; Duchesne, 1907, puts his hearing around Commodus's time. The introduction puts Hippolytus's death about 235-39.",
    "basis": "editor",
    "confidence": "Contested",
    "anchors": [
+    {
+     "line": 23125,
+     "words": "lived not very long ago."
+    },
     {
      "line": 23138,
      "words": "in the year 375, that would make the date of Noetus about 245"
@@ -240,26 +260,41 @@
   {
    "id": "c14",
    "field": "transmission",
-   "statement": "An editor's note infers from the words 'all these mighty heresies' that the treatise was the closing part of a book against heresies.",
-   "basis": "editor",
-   "confidence": "Inferential-Thin",
+   "statement": "An editor's note takes the treatise as the closing part of a book against heresies. Duchesne, 1907, and Harnack, 1904, who once doubted it, hold the same, naming Hippolytus's Syntagma.",
+   "basis": "other_source",
+   "confidence": "Dominant Modern Reconstruction",
    "anchors": [
     {
      "line": 23528,
      "words": "it is apparent also that this treatise"
+    },
+    {
+     "file": "duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907.txt",
+     "line": 7055,
+     "words": "pitre sur Noët, qui forme la fin de l'ouvrage"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12418,
+     "words": "ist der Schluß des Syntagmas^;"
     }
    ]
   },
   {
    "id": "c15",
    "field": "transmission",
-   "statement": "An editor's note says part of the last section agrees almost word for word with a passage Gelasius cites from a work of Hippolytus on heresies.",
-   "basis": "editor",
+   "statement": "A note says part of the last section agrees almost word for word with a passage Gelasius cites from Hippolytus on heresies. Harnack, 1904, says the homily has been doctrinally corrected throughout.",
+   "basis": "other_source",
    "confidence": "Inferential-Thin",
    "anchors": [
     {
      "line": 23953,
      "words": "agrees almost word for word with what is"
+    },
+    {
+     "file": "harnack_geschichte-der-altchristlichen-litteratur-chronologie-band2-deu_1904.txt",
+     "line": 12464,
+     "words": "dogmatiscli durchkorrigiert"
     }
    ]
   },
@@ -285,12 +320,7 @@
    ]
   }
  ],
- "gaps": [
-  {
-   "field": "place",
-   "looked_in": "the work itself, XML lines 23112-24035; Hippolytus introductory notice, lines 578-900; Lagarde heading, lines 3178-3186"
-  }
- ],
+ "gaps": [],
  "passages": [
   {
    "id": "p1",
@@ -407,7 +437,7 @@
     "C1.S6",
     "C1.S3"
    ],
-   "establishes": "The Word took flesh and a rational soul from the Virgin, truly man except for sin; he hungers, fears, dies and rises to save fallen people.",
+   "establishes": "The Word took flesh from the Virgin and assumed a rational soul, truly man except for sin; he hungers, fears, dies and is raised to save fallen people.",
    "limit": "A closing confession in rhetorical form by one author; it recalls gospel events rather than arguing each."
   }
  ]

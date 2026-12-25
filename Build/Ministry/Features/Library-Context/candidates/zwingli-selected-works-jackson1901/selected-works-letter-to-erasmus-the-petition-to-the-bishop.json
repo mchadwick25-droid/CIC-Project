@@ -10,12 +10,12 @@
   90,
   10427
  ],
- "in_brief": "Jackson's 1901 English selection on the Zurich reform, 1522 to 1527: Zwingli's letter on the bishop's delegation, a petition for priests to marry, an account of the first disputation, a marriage ordinance, and Zwingli's reply to the Baptists. Zwingli edited the disputation account, and the bishop's vicar objected to it.",
+ "in_brief": "Jackson's 1901 English selection on the Zurich reform, 1522 to 1527: Zwingli's letter on the bishop's delegation, a petition for priests to marry, an account of the first disputation, a marriage ordinance, and Zwingli's reply to the Baptists. Jackson says Zwingli edited the disputation account, and the bishop's vicar objected to it.",
  "claims": [
   {
    "id": "c1",
    "field": "genre",
-   "statement": "Five pieces: a letter on an episcopal delegation, a petition for clerical marriage, the record of a disputation, a marriage ordinance, and a polemic against the Baptists.",
+   "statement": "Five pieces: a letter, a petition for clerical marriage, a disputation record, a marriage ordinance, and a polemic. Jackson titles the polemic against \"Baptists\"; his note says he later preferred the literal \"Catabaptists\".",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -30,6 +30,10 @@
     {
      "line": 289,
      "words": "REFUTATION OF THE TRICKS OF THE CATABAFTISTS"
+    },
+    {
+     "line": 291,
+     "words": "This is the literal rendering of the title of the Treatise"
     }
    ]
   },
@@ -65,7 +69,7 @@
   {
    "id": "c3",
    "field": "authorship",
-   "statement": "Jackson says Zwingli wrote the petition that eleven signed. He also reports Bullinger's remark that Zwingli was the author of the court order in the marriage ordinance.",
+   "statement": "Jackson says Zwingli wrote the petition that eleven signed. In a note to the marriage ordinance he reports Bullinger's remark that Zwingli was the author of \"the order of the canonical court\".",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -82,7 +86,7 @@
   {
    "id": "c4",
    "field": "date",
-   "statement": "Events and dates run from the April 1522 delegation, through the petition of 2 July 1522 and the ordinance of 10 May 1525, to the polemic's preface of 31 July 1527.",
+   "statement": "Dates run from the April 1522 delegation, through the petition of 2 July 1522 and the ordinance of May 1525 (day damaged in the scan, apparently the 10th), to the polemic's preface, 31 July 1527.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -182,7 +186,7 @@
   {
    "id": "c8",
    "field": "perspective",
-   "statement": "Zwingli edited Hegenwald's account of the disputation. Faber, the vicar-general, objects in bracketed footnotes that he was misreported, and lines from a reforming satire answer him.",
+   "statement": "Jackson says Zwingli edited Hegenwald's account of the disputation. Faber, the vicar-general, objects in bracketed footnotes that he was misreported, and lines from a reforming satire answer him.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -293,7 +297,7 @@
   {
    "id": "c13",
    "field": "caution",
-   "statement": "Jackson judges Zwingli's part in the persecution of the Baptists a serious blot on his reputation. He says the Bernese Baptists' confession refutes Zwingli's charges of fanaticism and immorality.",
+   "statement": "Jackson judges Zwingli's part in the persecution of the Baptists a serious blot on his reputation. He says the Baptist confession quoted here refutes Zwingli's charges of fanaticism and immorality.",
    "basis": "editor",
    "confidence": "Documented",
    "anchors": [
@@ -309,38 +313,49 @@
   },
   {
    "id": "c14",
-   "field": "caution",
-   "statement": "Jackson's title calls them Baptists; his note says he later thought the literal Catabaptists should have been kept.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "field": "uncertainty",
+   "statement": "Jackson says the Baptists of Bern wrote the confession Zwingli answers. McGlothlin (1911) says Swabian and Swiss brethren drew it up at Schlatten am Randen in 1527, and that a copy is found in Bern.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 291,
-     "words": "This is the literal rendering of the title of the Treatise"
+     "line": 5137,
+     "words": "the Confession of Faith written by the Baptists of"
+    },
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 483,
+     "words": "The  earliest  were  a  set  of  seven  articles  drawn  up  by"
+    },
+    {
+     "file": "mcglothlin_baptist-confessions-of-faith_1911.txt",
+     "line": 509,
+     "words": "A  copy  is  also  found  in  Bern"
     }
    ]
   },
   {
    "id": "c15",
-   "field": "caution",
-   "statement": "The volume's contents list one disputation, that of January 1523. Jackson's headnote to the polemic describes the Second Disputation of October 1523.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "field": "uncertainty",
+   "statement": "The polemic's preface is dated 31 July 1527 in this volume. Kidd's 1911 collection dates the same work 31 July 1531.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
-     "line": 285,
-     "words": "THE ACTS OF THE FIRST ZURICH DISPUTATION"
+     "line": 5340,
+     "words": "ZURICH, July 31, 1527"
     },
     {
-     "line": 5047,
-     "words": "the Second Disputation was held"
+     "file": "kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+     "line": 25472,
+     "words": "strophas  Elenchus',  31  July  1531"
     }
    ]
   },
   {
    "id": "c16",
    "field": "relationship",
-   "statement": "At the end of the disputation the councils decreed that Zwingli continue preaching and that all preachers teach only what they could defend from Scripture.",
+   "statement": "At the end of the disputation the councils decreed that Zwingli continue preaching until something better was made known to him, and that all preachers teach only what they could defend from Scripture.",
    "basis": "text",
    "confidence": "Documented",
    "anchors": [
@@ -430,7 +445,7 @@
     "C7.S7"
    ],
    "establishes": "The vicar says he persuaded an imprisoned priest from Scripture to recant on the saints; Zwingli answers that Christ alone intercedes and asks for the passages.",
-   "limit": "One exchange in a longer argument, from an account Zwingli edited and Faber, the vicar, disputes. Jackson's note says the priest recanted apparently as a result of torture."
+   "limit": "One exchange in a longer argument, from an account that Jackson says Zwingli edited and that Faber, the vicar, disputes. Jackson's note says the priest recanted apparently as a result of torture."
   },
   {
    "id": "p5",

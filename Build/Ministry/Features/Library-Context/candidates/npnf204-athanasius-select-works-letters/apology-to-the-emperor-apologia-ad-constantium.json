@@ -197,17 +197,25 @@
   {
    "id": "c11",
    "field": "caution",
-   "statement": "The letter Montanus brought is not printed here; a note says it is lost or was never inserted. Athanasius says it answered a request he had never written.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "The letter Montanus brought is missing here. Athanasius says it granted a request to visit Italy that he never made; the Historia Acephala says it forbade him to come to court.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 35655,
      "words": "This is as follows"
     },
     {
+     "line": 35643,
+     "words": "assent to my request, on the supposition that I had written to you"
+    },
+    {
      "line": 35648,
      "words": "For I never wrote to you, nor will"
+    },
+    {
+     "line": 61630,
+     "words": "forbidding him to come to court"
     }
    ]
   },
@@ -269,13 +277,26 @@
      "words": "commandant Sebastian against a number of persons"
     }
    ]
+  },
+  {
+   "id": "c15",
+   "field": "place",
+   "statement": "The editor's Prolegomena says Athanasius drew up the main defence before setting out for Italy, then returned into the desert and completed it there.",
+   "basis": "editor",
+   "confidence": "Inferential-Thin",
+   "anchors": [
+    {
+     "line": 5939,
+     "words": "he drew up a carefully elaborated defence"
+    },
+    {
+     "line": 5967,
+     "words": "and at leisure completed his"
+    }
+   ]
   }
  ],
  "gaps": [
-  {
-   "field": "place",
-   "looked_in": "the introduction, lines 34755-34866, and the close of the work, lines 36181-36347: the desert is named as his refuge, but no place of writing is stated there"
-  },
   {
    "field": "transmission",
    "looked_in": "the introduction, lines 34755-34866: no manuscript history found there"
@@ -333,10 +354,8 @@
     "words": "Now why did they form this plot against me"
    },
    "speaker": "Athanasius",
-   "questions": [
-    "C6.S7"
-   ],
-   "establishes": "He would not quit his church on a spoken claim of the emperor's will; Syrianus then broke into a night vigil. A bishop must not desert his flock.",
+   "questions": [],
+   "establishes": "He would not leave without written imperial orders: the officers, he says, neither openly claimed a command nor confirmed one in writing. Syrianus then attacked a night vigil. A bishop must not desert his flock.",
    "limit": "His version of a contested event; the officials' side is not given. It accepts that a written imperial order would have moved him."
   },
   {

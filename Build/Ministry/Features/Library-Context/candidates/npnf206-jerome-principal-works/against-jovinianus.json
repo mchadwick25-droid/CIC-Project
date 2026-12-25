@@ -28,13 +28,18 @@
   {
    "id": "c2",
    "field": "date",
-   "statement": "The edition says Jerome answered Jovinian in 393, after Jovinian's book had been condemned at synods in Rome and Milan about 390.",
+   "statement": "The edition says Jerome answered in 393, after synods at Rome and Milan condemned Jovinian's book about 390; Migne's editor says 393 or late 392, rejecting Baronius's 390.",
    "basis": "editor",
-   "confidence": "Documented",
+   "confidence": "Contested",
    "anchors": [
     {
      "line": 33898,
      "words": "answered them in the present"
+    },
+    {
+     "file": "jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+     "line": 16096,
+     "words": "Anno 393, aut superiore ad exitum vergente"
     }
    ]
   },
@@ -144,10 +149,18 @@
   {
    "id": "c10",
    "field": "relationship",
-   "statement": "Jerome's friends at Rome kept the books from publication, thinking he had exalted virginity too far at marriage's expense; he then wrote to defend them.",
-   "basis": "editor",
-   "confidence": "Documented",
+   "statement": "Jerome says Pammachius withdrew some copies, in vain, for the books were already circulating; the editor's note to Letter 48 says friends withheld them, thinking marriage slighted. Jerome wrote that letter in defence.",
+   "basis": "other_source",
+   "confidence": "Contested",
    "anchors": [
+    {
+     "line": 10303,
+     "words": "have induced you to withdraw from circulation some copies of my work"
+    },
+    {
+     "line": 10304,
+     "words": "against Jovinian. Your diligence, however, has been of no avail, for"
+    },
     {
      "line": 9253,
      "words": "had withheld from publication"
@@ -255,7 +268,7 @@
    "label": "Marriage honoured, virginity preferred, and Jovinian's four claims",
    "ref": "Against Jovinianus I.3",
    "lines": [
-    34007,
+    33992,
     34084
    ],
    "anchor": {
@@ -334,7 +347,7 @@
    "ref": "Against Jovinianus II.1-3",
    "lines": [
     37462,
-    37582
+    37732
    ],
    "anchor": {
     "line": 37547,
@@ -346,7 +359,7 @@
     "C3.S6",
     "C4.S5"
    ],
-   "establishes": "Jerome argues from 1 John that baptised believers can sin and need Christ as advocate, and that those born of God cannot sin only while they abide in that birth.",
+   "establishes": "Jerome argues from 1 John that baptised believers can sin, with Christ as advocate. He answers Montanus and Novatus, who denied renewal by repentance, from Hebrews 6, and cites Christ calling churches to repent.",
    "limit": "His answer to Jovinian's second claim, built on Scripture. It does not set out a system of penance."
   },
   {
