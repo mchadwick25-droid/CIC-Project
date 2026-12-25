@@ -33,3 +33,4 @@ October also points to Origen, Homilies on Luke 35, as a link in this chain. The
 | don | Anonymous Donatist, Passion of Marculus | `monumenta-vetera-donatistarum_migne-pl8.txt` 1019-1022 | complementary | W2-don-007 |
 | cappadocian | Basil of Caesarea, On the Holy Spirit 13 | `npnf208_basil-letters-select-works.xml` 10912-10914 | direct | W2-cappadocian-019 |
 | hal | Jerome, Letter 46, Paula and Eustochium to Marcella, 4 | `npnf206_jerome-principal-works.xml` 8867-8871 | complementary | W2-hal-015 |
+| lpc | Augustine, City of God X.12 | `npnf102_augustine-city-of-god-christian-doctrine.xml` 18627-18630 | complementary | W2-lpc-025 |

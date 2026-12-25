@@ -41,3 +41,5 @@ Zwingli and Xavier wrote 21 years apart. Setting them side by side is our choice
 | syr | Aphrahat, Demonstration XXII.17, On Death and the Latter Times | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 28369-28372 | direct | W2-syr-007 |
 | witt | Martin Luther, Table Talk, on the golden rule | `luther_table-talk_bell1886.txt` 912-914 | complementary | W2-witt-014 |
 | rzg | John Calvin, Institutes III.25 | `calvin_institutes-christian-religion-vol2_beveridge1845.txt` 28202-28203 | direct | W2-rzg-045 |
+| hal | Jerome, Letter 23, to Marcella, 3 | `npnf206_jerome-principal-works.xml` 7042-7048 | complementary | W2-hal-020 |
+| don | Petilian of Cirta, letter quoted in Augustine, Answer to Petilian II.32.72 | `npnf104_augustine-anti-manichaean-anti-donatist.xml` 16463-16464 | direct | W2-don-013 |

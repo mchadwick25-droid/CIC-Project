@@ -1,6 +1,6 @@
 world,subquestion,question,result,status,associations,evidence_labels,reason
 alx,C1.S5,Did he exist; eyewitness chain; outside witnesses,answered,source_verified,W2-alx-010,direct,"A passage in this world's own texts answers it, or a clear part of it."
-alx,C3.S4,Were the wicked destroyed rather than tormented,not_answered,examined,,,Read On First Principles at lines 26645-26654 of anf04. Origen has the soul freed from destruction; he does not teach that it ends.
+alx,C3.S4,Were the wicked destroyed rather than tormented,not_answered,examined,,,"Read On First Principles at anf04 lines 26645-26654, and searched Clement, Origen, Athanasius and the smaller Alexandrians. None teaches that the lost cease to exist."
 alx,C3.S5,"Right after death: waiting place, Sheol, purgatory, prayer for the dead; ghosts; reincarnation",answered,source_verified,W2-alx-013,direct,"A passage in this world's own texts answers it, or a clear part of it."
 alx,C5.S7,The violence in the texts; the cursing psalms,answered,source_verified,W2-alx-011,direct,"A passage in this world's own texts answers it, or a clear part of it."
 alx,C6.S2,The pope and Rome; Peter and 'on this rock',answered,source_verified,W2-alx-012,direct,"A passage in this world's own texts answers it, or a clear part of it."
@@ -13,7 +13,7 @@ alx,C13.S2,"Demons, sickness, exorcists, Antony in the tombs",partly_answered,so
 alx,C13.S3,Miracles seen or heard; true from false; 'fairy tales',answered,source_verified,W2-alx-015,direct,"A passage in this world's own texts answers it, or a clear part of it."
 alx,C13.S5,"Saints, martyrs' graves, relics, intercession, holy water, the idolatry charge",partly_answered,source_verified,W2-alx-016,complementary,A passage bears on it but does not answer it as asked.
 alx,C13.S6,"Magic, amulets, curses, the evil eye",answered,source_verified,W2-alx-020 W2-alx-021,direct,"A passage in this world's own texts answers it, or a clear part of it."
-alx,C14.S3,Anger at God; lament out loud,not_answered,screened,,,Clement holds up Job for patience (anf02 line 39420). Nothing on crying out at God.
+alx,C14.S3,Anger at God; lament out loud,answered,source_verified,W2-alx-022,direct,"A passage in this world's own texts answers it, or a clear part of it."
 alx,C15.S1,Gay marriage,modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
 alx,C15.S5,Christians in politics; voting; 'religion causes wars',modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
 alx,C15.S7,"Church life today: ageing churches, burnt-out pastors, the Bible on a phone, abortion laws",modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
@@ -28,7 +28,7 @@ cappadocian,C6.S2,The pope and Rome; Peter and 'on this rock',answered,source_ve
 cappadocian,C8.S6,Gay people and same-sex relations (never faced as asked),held_for_ruling,unresolved,,,"Basil, Letter 188, canon 7 (npnf208 line 35084)."
 cappadocian,C8.S8,A wife beaten and the church's word (Facilitator ground),held_for_ruling,unresolved,,,"Basil, Letter 188, canon 8 (npnf208 line 35122) and its neighbours. Facilitator ground."
 cappadocian,C12.S2,"Houses, clothes, language at home and in prayer",partly_answered,source_verified,W2-cappadocian-015,complementary,A passage bears on it but does not answer it as asked.
-cappadocian,C13.S2,"Demons, sickness, exorcists, Antony in the tombs",not_answered,screened,,,"Searched Basil's letters and Gregory of Nyssa. The hits are about demon worship and the devil, not sickness or exorcists."
+cappadocian,C13.S2,"Demons, sickness, exorcists, Antony in the tombs",answered,source_verified,W2-cappadocian-023 W2-cappadocian-024 W2-cappadocian-025,direct,"A passage in this world's own texts answers it, or a clear part of it."
 cappadocian,C13.S4,Angels and guardian angels,answered,source_verified,W2-cappadocian-019,direct,"A passage in this world's own texts answers it, or a clear part of it."
 cappadocian,C13.S6,"Magic, amulets, curses, the evil eye",answered,source_verified,W2-cappadocian-017 W2-cappadocian-018,direct,"A passage in this world's own texts answers it, or a clear part of it."
 cappadocian,C13.S7,The dead in dreams; felt presence,answered,source_verified,W2-cappadocian-014 W2-cappadocian-021,complementary direct,"A passage in this world's own texts answers it, or a clear part of it."
@@ -36,40 +36,40 @@ cappadocian,C15.S1,Gay marriage,modern_question,unresolved,,,"Asks about life to
 cappadocian,C15.S2,"Evolution, science, climate",modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
 cappadocian,C15.S5,Christians in politics; voting; 'religion causes wars',modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
 cappadocian,C15.S8,Are we what you hoped for; would you still believe; where would I find you on Sunday; Christians and Jews together,modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
-desert,C1.S6,"His humanity: what he looked like, his Jewishness, what he was like",not_answered,screened,,,"Searched for his face, eyes, look and Jewish birth in the English texts mapped to this world. No passage found that describes him."
+desert,C1.S6,"His humanity: what he looked like, his Jewishness, what he was like",partly_answered,source_verified,W2-desert-018,complementary,A passage bears on it but does not answer it as asked.
 desert,C3.S2,"Was hell forever, or did it end",answered,source_verified,W2-desert-008,direct,"A passage in this world's own texts answers it, or a clear part of it."
 desert,C4.S7,"Indulgences, almsgiving, paying for sin",answered,source_verified,W2-desert-014,direct,"A passage in this world's own texts answers it, or a clear part of it."
 desert,C4.S8,The sin that cannot be forgiven,partly_answered,source_verified,W2-desert-015,complementary,A passage bears on it but does not answer it as asked.
 desert,C5.S8,One passage at a time (VERSE),answered,source_verified,W2-desert-010,direct,"A passage in this world's own texts answers it, or a clear part of it."
-desert,C6.S2,The pope and Rome; Peter and 'on this rock',not_answered,screened,,,"Searched the Sayings for Rome, Peter and the pope. No teaching found."
+desert,C6.S2,The pope and Rome; Peter and 'on this rock',answered,source_verified,W2-desert-016,direct,"A passage in this world's own texts answers it, or a clear part of it."
 desert,C8.S3,"The enslaved: owned, freed, thought wrong, 'slaves obey', one table, the tortured witnesses",partly_answered,source_verified,W2-desert-009,complementary,A passage bears on it but does not answer it as asked.
 desert,C8.S6,Gay people and same-sex relations (never faced as asked),held_for_ruling,unresolved,,,"Cassian, Conferences XXIII.15 (npnf211 line 46821), quoting First Corinthians 6 in a list."
 desert,C8.S7,"Children: raised, taught, treated",partly_answered,source_verified,W2-desert-013,complementary,A passage bears on it but does not answer it as asked.
-desert,C8.S8,A wife beaten and the church's word (Facilitator ground),not_answered,screened,,,No text was located in this pass. Facilitator ground in any case.
+desert,C8.S8,A wife beaten and the church's word (Facilitator ground),not_answered,screened,,,"Searched the Sayings, Palladius, Macarius, Evagrius, Cassian, Sulpicius and the Life of Antony for husbands, wives and blows. Nothing. Facilitator ground in any case."
 desert,C9.S4,"Soldiers, war, judges, the death penalty, 'render unto Caesar'",partly_answered,source_verified,W2-desert-012,complementary,A passage bears on it but does not answer it as asked.
-desert,C10.S5,Usury and lending,not_answered,screened,,,Searched the Sayings and Macarius for usury and lending. Only books and clothes are lent.
+desert,C10.S5,Usury and lending,not_answered,source_verified,W2-desert-019,insufficient,The closest passage was read and does not answer it.
 desert,C12.S4,"Sickness, plague, lifespan, child death",partly_answered,source_verified,W2-desert-011,complementary,A passage bears on it but does not answer it as asked.
-desert,C13.S7,The dead in dreams; felt presence,not_answered,screened,,,Searched for the dead seen in dreams and visions. The dreams found are of other things.
+desert,C13.S7,The dead in dreams; felt presence,answered,source_verified,W2-desert-017,direct,"A passage in this world's own texts answers it, or a clear part of it."
 desert,C15.S4,Which church today; the Catholic church now; megachurches; the Reformation and the East-West split,modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
-don,C1.S6,"His humanity: what he looked like, his Jewishness, what he was like",not_answered,screened,,,"Searched for his face, eyes, look and Jewish birth in the English texts mapped to this world. No passage found that describes him."
-don,C2.S4,The Spirit: person or force; tongues; prophecy; still speaks,not_answered,examined,,,"Read the editor's note at line 1397 of Optatus. It rebuilds Parmenian's view that the Spirit works only in a true bishop's baptism. That is an editor's summary, and it says nothing on tongues or prophecy."
-don,C3.S2,"Was hell forever, or did it end",needs_translation,not_examined,,,No English text by a Donatist takes this up. The Latin sermon and Passions were searched only for heaven.
-don,C3.S6,Heaven; the body raised; seeing loved ones; losing it after baptism,partly_answered,source_verified,W2-don-007,complementary,A passage bears on it but does not answer it as asked.
-don,C5.S8,One passage at a time (VERSE),not_answered,screened,,,"No verse can be promised. The movement's use of scripture is quoted by Optatus and Augustine, who are opponents."
-don,C6.S6,Married clergy; deacons and deaconesses,not_answered,screened,,,October names an editor's note and a canon of Nicaea. Nothing from the movement. The Latin was searched only by keyword.
+don,C1.S6,"His humanity: what he looked like, his Jewishness, what he was like",not_answered,examined,,,"Read all of Petilian's words quoted in Augustine, Answer to Petilian II, and searched the Council of 256. Nothing on what Jesus was like."
+don,C2.S4,The Spirit: person or force; tongues; prophecy; still speaks,answered,source_verified,W2-don-012,direct,"A passage in this world's own texts answers it, or a clear part of it."
+don,C3.S2,"Was hell forever, or did it end",answered,source_verified,W2-don-013,direct,"A passage in this world's own texts answers it, or a clear part of it."
+don,C3.S6,Heaven; the body raised; seeing loved ones; losing it after baptism,answered,source_verified,W2-don-007 W2-don-018,complementary direct,"A passage in this world's own texts answers it, or a clear part of it."
+don,C5.S8,One passage at a time (VERSE),partly_answered,source_verified,W2-don-014,complementary,A passage bears on it but does not answer it as asked.
+don,C6.S6,Married clergy; deacons and deaconesses,not_answered,examined,,,"Read all of Petilian's words quoted in Augustine, Answer to Petilian II. Nothing on married clergy or deaconesses. The Latin texts were searched only by keyword."
 don,C8.S3,"The enslaved: owned, freed, thought wrong, 'slaves obey', one table, the tortured witnesses",partly_answered,source_verified,W2-don-006,complementary,A passage bears on it but does not answer it as asked.
-don,C8.S5,"Sex in marriage, virginity ranked above marriage, contraception, abortion and exposure, extreme asceticism",not_answered,screened,,,Nothing in the movement's own words. Cyprian's book on virgins is held but not mapped to this world.
+don,C8.S5,"Sex in marriage, virginity ranked above marriage, contraception, abortion and exposure, extreme asceticism",not_answered,examined,,,"Read all of Petilian's words quoted in Augustine, Answer to Petilian II. Nothing on marriage or virginity. Cyprian's book on virgins is held but not mapped to this world."
 don,C8.S6,Gay people and same-sex relations (never faced as asked),held_for_ruling,not_examined,,,The October map names a Latin quotation of First Corinthians 6 in Augustine against the Donatists (line 6826). Not opened here.
-don,C8.S8,A wife beaten and the church's word (Facilitator ground),not_answered,screened,,,No text was located in this pass. Facilitator ground in any case.
-don,C9.S4,"Soldiers, war, judges, the death penalty, 'render unto Caesar'",not_answered,screened,,,"October names Augustine's Letter 133, which is an opponent's plea to a judge. Nothing in the movement's own English texts. The Latin Passions were not read for this."
+don,C8.S8,A wife beaten and the church's word (Facilitator ground),not_answered,examined,,,"Read all of Petilian's words quoted in Augustine, Answer to Petilian II. Nothing. Facilitator ground in any case."
+don,C9.S4,"Soldiers, war, judges, the death penalty, 'render unto Caesar'",answered,source_verified,W2-don-011,direct,"A passage in this world's own texts answers it, or a clear part of it."
 don,C10.S3,Sharing in common as in Acts,partly_answered,source_verified,W2-don-008,complementary,A passage bears on it but does not answer it as asked.
 don,C10.S5,Usury and lending,partly_answered,source_verified,W2-don-006,complementary,A passage bears on it but does not answer it as asked.
-don,C11.S1,"Jews: what was said, blame for the crucifixion, harm done, Jewish practices and Jewish Christians, 'to my face'",not_answered,screened,,,Optatus's lines on Jews are an opponent's. Nothing in the movement's own words found.
-don,C12.S2,"Houses, clothes, language at home and in prayer",not_answered,examined,,,"Read npnf104 line 10597: an editor's note that Punic was the common speech around Fussala, once Donatist country. Nothing on homes or clothes."
-don,C13.S1,"The devil: real, personal temptation, used to control, hell monsters",partly_answered,source_verified,W2-don-009,complementary,A passage bears on it but does not answer it as asked.
-don,C13.S2,"Demons, sickness, exorcists, Antony in the tombs",partly_answered,source_verified,W2-don-010,complementary,A passage bears on it but does not answer it as asked.
+don,C11.S1,"Jews: what was said, blame for the crucifixion, harm done, Jewish practices and Jewish Christians, 'to my face'",answered,source_verified,W2-don-015,direct,"A passage in this world's own texts answers it, or a clear part of it."
+don,C12.S2,"Houses, clothes, language at home and in prayer",not_answered,examined,,,"Read all of Petilian's words quoted in Augustine, Answer to Petilian II, and npnf104 line 10597, an editor's note that Punic was the common speech around Fussala, once Donatist country. Nothing on homes or clothes."
+don,C13.S1,"The devil: real, personal temptation, used to control, hell monsters",answered,source_verified,W2-don-009 W2-don-017,complementary direct,"A passage in this world's own texts answers it, or a clear part of it."
+don,C13.S2,"Demons, sickness, exorcists, Antony in the tombs",answered,source_verified,W2-don-010 W2-don-016,complementary direct,"A passage in this world's own texts answers it, or a clear part of it."
 don,C13.S4,Angels and guardian angels,partly_answered,source_verified,W2-don-007,complementary,A passage bears on it but does not answer it as asked.
-don,C13.S6,"Magic, amulets, curses, the evil eye",not_answered,screened,,,Nothing found on charms or curses.
+don,C13.S6,"Magic, amulets, curses, the evil eye",not_answered,examined,,,"Read all of Petilian's words quoted in Augustine, Answer to Petilian II. Nothing on charms or curses."
 don,C13.S7,The dead in dreams; felt presence,partly_answered,source_verified,W2-don-005,complementary,A passage bears on it but does not answer it as asked.
 don,C15.S8,Are we what you hoped for; would you still believe; where would I find you on Sunday; Christians and Jews together,modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
 gallic,C1.S6,"His humanity: what he looked like, his Jewishness, what he was like",partly_answered,source_verified,W2-gallic-009,complementary,A passage bears on it but does not answer it as asked.
@@ -78,8 +78,8 @@ gallic,C3.S2,"Was hell forever, or did it end",partly_answered,source_verified,W
 gallic,C4.S2,"Original sin, inherited guilt, infants",answered,source_verified,W2-gallic-015,direct,"A passage in this world's own texts answers it, or a clear part of it."
 gallic,C4.S6,Those who never heard; good without God,answered,source_verified,W2-gallic-006,direct,"A passage in this world's own texts answers it, or a clear part of it."
 gallic,C4.S8,The sin that cannot be forgiven,partly_answered,source_verified,W2-gallic-013,complementary,A passage bears on it but does not answer it as asked.
-gallic,C5.S4,"Genesis and creation, the six days",not_answered,source_verified,W2-gallic-012,insufficient,The closest passage was read and does not answer it.
-gallic,C5.S6,Who could read or own a Bible; language; translation,not_answered,screened,,,"Searched Cassian, Sulpicius and Vincent. The October map's one line, a reader who failed to appear (npnf211 line 1088), is incidental."
+gallic,C5.S4,"Genesis and creation, the six days",answered,source_verified,W2-gallic-012 W2-gallic-019,direct insufficient,"A passage in this world's own texts answers it, or a clear part of it."
+gallic,C5.S6,Who could read or own a Bible; language; translation,partly_answered,source_verified,W2-gallic-018,complementary,A passage bears on it but does not answer it as asked.
 gallic,C5.S8,One passage at a time (VERSE),partly_answered,source_verified,W2-gallic-016,complementary,A passage bears on it but does not answer it as asked.
 gallic,C8.S6,Gay people and same-sex relations (never faced as asked),held_for_ruling,unresolved,,,"Salvian, On the Government of God (line 9526)."
 gallic,C8.S7,"Children: raised, taught, treated",partly_answered,source_verified,W2-gallic-014,complementary,A passage bears on it but does not answer it as asked.
@@ -88,15 +88,15 @@ gallic,C10.S5,Usury and lending,partly_answered,source_verified,W2-gallic-017,co
 gallic,C11.S1,"Jews: what was said, blame for the crucifixion, harm done, Jewish practices and Jewish Christians, 'to my face'",answered,source_verified,W2-gallic-010,direct,"A passage in this world's own texts answers it, or a clear part of it."
 gallic,C11.S5,Can a good pagan or person of another religion be saved; one way; does God accept all worship,answered,source_verified,W2-gallic-006,direct,"A passage in this world's own texts answers it, or a clear part of it."
 gallic,C15.S1,Gay marriage,modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
-hal,C1.S6,"His humanity: what he looked like, his Jewishness, what he was like",not_answered,screened,,,"Searched for his face, eyes, look and Jewish birth in the English texts mapped to this world. No passage found that describes him."
-hal,C4.S6,Those who never heard; good without God,not_answered,examined,,,"Read around the hits for heathen, philosophers and law. None says what becomes of people who never heard."
+hal,C1.S6,"His humanity: what he looked like, his Jewishness, what he was like",answered,source_verified,W2-hal-017,direct,"A passage in this world's own texts answers it, or a clear part of it."
+hal,C4.S6,Those who never heard; good without God,partly_answered,source_verified,W2-hal-020,complementary,A passage bears on it but does not answer it as asked.
 hal,C4.S7,"Indulgences, almsgiving, paying for sin",partly_answered,source_verified,W2-hal-013,complementary,A passage bears on it but does not answer it as asked.
 hal,C5.S4,"Genesis and creation, the six days",partly_answered,source_verified,W2-hal-016,complementary,A passage bears on it but does not answer it as asked.
 hal,C8.S6,Gay people and same-sex relations (never faced as asked),held_for_ruling,unresolved,,,"Jerome, Letter 55 (npnf206 line 12995)."
 hal,C9.S4,"Soldiers, war, judges, the death penalty, 'render unto Caesar'",partly_answered,source_verified,W2-hal-014,complementary,A passage bears on it but does not answer it as asked.
-hal,C10.S5,Usury and lending,not_answered,examined,,,Read npnf206 lines 4902 and 39602. Both use the parable of the talents of a monk's progress. Neither rules on lending.
+hal,C10.S5,Usury and lending,not_answered,source_verified,W2-hal-019,insufficient,The closest passage was read and does not answer it.
 hal,C13.S4,Angels and guardian angels,partly_answered,source_verified,W2-hal-015,complementary,A passage bears on it but does not answer it as asked.
-hal,C13.S7,The dead in dreams; felt presence,not_answered,screened,,,Searched for the dead seen in dreams and visions. The dreams found are of other things.
+hal,C13.S7,The dead in dreams; felt presence,partly_answered,source_verified,W2-hal-018,complementary,A passage bears on it but does not answer it as asked.
 hal,C15.S1,Gay marriage,modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
 hal,C15.S5,Christians in politics; voting; 'religion causes wars',modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
 hal,C15.S7,"Church life today: ageing churches, burnt-out pastors, the Bible on a phone, abortion laws",modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
@@ -106,14 +106,14 @@ ijc,C3.S5,"Right after death: waiting place, Sheol, purgatory, prayer for the de
 ijc,C3.S6,Heaven; the body raised; seeing loved ones; losing it after baptism,needs_mapping,source_verified,W2-ijc-014,direct,"A passage answers it, but the work is mapped to an unbuilt world and not to this one. A mapping decision comes first."
 ijc,C3.S8,"The end of the world: rapture, Antichrist, 'in your lifetime'",answered,source_verified,W2-ijc-018,direct,"A passage in this world's own texts answers it, or a clear part of it."
 ijc,C5.S3,"Reliability, errors, authorship, 'science disproves it'",answered,source_verified,W2-ijc-019,direct,"A passage in this world's own texts answers it, or a clear part of it."
-ijc,C5.S4,"Genesis and creation, the six days",not_answered,screened,,,"Searched the Statues homilies and Ambrose for Genesis 1 and the six days. The one hit (npnf210 line 12664) is in On the Holy Spirit, which is not mapped to this world."
+ijc,C5.S4,"Genesis and creation, the six days",answered,source_verified,W2-ijc-027,direct,"A passage in this world's own texts answers it, or a clear part of it."
 ijc,C5.S5,Revelation and the end,answered,source_verified,W2-ijc-018,direct,"A passage in this world's own texts answers it, or a clear part of it."
-ijc,C5.S7,The violence in the texts; the cursing psalms,not_answered,examined,,,"Read Ambrose, Concerning Repentance, at npnf210 line 36195. He quotes Psalm 137:1 only and does not reach the hard verse. The work is mapped to another world."
+ijc,C5.S7,The violence in the texts; the cursing psalms,not_answered,examined,,,"Read Ambrose, Concerning Repentance, at npnf210 line 36195: he quotes Psalm 137:1 only. Searched Chrysostom, Leo, Eusebius and the historians for Canaan, Amalek and the hard psalm. Nothing that answers."
 ijc,C5.S8,One passage at a time (VERSE),answered,source_verified,W2-ijc-017,direct,"A passage in this world's own texts answers it, or a clear part of it."
 ijc,C8.S6,Gay people and same-sex relations (never faced as asked),held_for_ruling,unresolved,,,Chrysostom on First Thessalonians (npnf113 line 35657). His homily on Romans 1 is not mapped to this world.
 ijc,C8.S7,"Children: raised, taught, treated",answered,source_verified,W2-ijc-021,direct,"A passage in this world's own texts answers it, or a clear part of it."
-ijc,C8.S8,A wife beaten and the church's word (Facilitator ground),not_answered,screened,,,No text was located in this pass. Facilitator ground in any case.
-ijc,C11.S3,Greek philosophy taken or refused; pagan authors quoted,answered,source_verified,W2-ijc-023,direct,"A passage in this world's own texts answers it, or a clear part of it."
+ijc,C8.S8,A wife beaten and the church's word (Facilitator ground),held_for_ruling,unresolved,,,"Chrysostom on Acts, Homily 15 (npnf111 lines 11959-11975), tells a husband never to be abusive, but his subject there is a wife who abuses. Facilitator ground."
+ijc,C11.S3,Greek philosophy taken or refused; pagan authors quoted,partly_answered,source_verified,W2-ijc-023,complementary,A passage bears on it but does not answer it as asked.
 ijc,C12.S2,"Houses, clothes, language at home and in prayer",answered,source_verified,W2-ijc-022,direct,"A passage in this world's own texts answers it, or a clear part of it."
 ijc,C12.S3,"Work, school, community size, travel, letters, telling time",partly_answered,source_verified,W2-ijc-025,complementary,A passage bears on it but does not answer it as asked.
 ijc,C13.S1,"The devil: real, personal temptation, used to control, hell monsters",answered,source_verified,W2-ijc-020,direct,"A passage in this world's own texts answers it, or a clear part of it."
@@ -127,13 +127,13 @@ lpc,C1.S6,"His humanity: what he looked like, his Jewishness, what he was like",
 lpc,C1.S7,Which gospels and writings about Jesus they had,partly_answered,source_verified,W2-lpc-014,complementary,A passage bears on it but does not answer it as asked.
 lpc,C2.S1,Is God real; who made God,partly_answered,source_verified,W2-lpc-015,complementary,A passage bears on it but does not answer it as asked.
 lpc,C2.S4,The Spirit: person or force; tongues; prophecy; still speaks,partly_answered,source_verified,W2-lpc-016,complementary,A passage bears on it but does not answer it as asked.
-lpc,C2.S8,Pictures and images of God,not_answered,source_verified,W2-lpc-022,insufficient,The closest passage was read and does not answer it.
+lpc,C2.S8,Pictures and images of God,answered,source_verified,W2-lpc-022 W2-lpc-026 W2-lpc-027,direct insufficient,"A passage in this world's own texts answers it, or a clear part of it."
 lpc,C3.S4,Were the wicked destroyed rather than tormented,answered,source_verified,W2-lpc-023,direct,"A passage in this world's own texts answers it, or a clear part of it."
 lpc,C3.S6,Heaven; the body raised; seeing loved ones; losing it after baptism,answered,source_verified,W2-lpc-005,direct,"A passage in this world's own texts answers it, or a clear part of it."
 lpc,C3.S8,"The end of the world: rapture, Antichrist, 'in your lifetime'",answered,source_verified,W2-lpc-011 W2-lpc-012,direct,"A passage in this world's own texts answers it, or a clear part of it."
 lpc,C4.S6,Those who never heard; good without God,answered,source_verified,W2-lpc-009,direct,"A passage in this world's own texts answers it, or a clear part of it."
 lpc,C5.S5,Revelation and the end,answered,source_verified,W2-lpc-011,direct,"A passage in this world's own texts answers it, or a clear part of it."
-lpc,C6.S6,Married clergy; deacons and deaconesses,not_answered,screened,,,"The passage used as a seed is a canon from 692, after this world. October's line is an editor's note. Nothing found in the Confessions and letters."
+lpc,C6.S6,Married clergy; deacons and deaconesses,answered,source_verified,W2-lpc-024,direct,"A passage in this world's own texts answers it, or a clear part of it."
 lpc,C8.S2,"Women leading, preaching, deacons, priests; 'wives, submit'; were women lesser",answered,source_verified,W2-lpc-003,direct,"A passage in this world's own texts answers it, or a clear part of it."
 lpc,C8.S3,"The enslaved: owned, freed, thought wrong, 'slaves obey', one table, the tortured witnesses",answered,source_verified,W2-lpc-004,direct,"A passage in this world's own texts answers it, or a clear part of it."
 lpc,C8.S6,Gay people and same-sex relations (never faced as asked),held_for_ruling,unresolved,,,"Augustine, Confessions III.8 (npnf101 lines 6021-6028)."
@@ -145,7 +145,7 @@ lpc,C11.S3,Greek philosophy taken or refused; pagan authors quoted,answered,sour
 lpc,C13.S1,"The devil: real, personal temptation, used to control, hell monsters",answered,source_verified,W2-lpc-017,direct,"A passage in this world's own texts answers it, or a clear part of it."
 lpc,C13.S2,"Demons, sickness, exorcists, Antony in the tombs",answered,source_verified,W2-lpc-006,direct,"A passage in this world's own texts answers it, or a clear part of it."
 lpc,C13.S3,Miracles seen or heard; true from false; 'fairy tales',answered,source_verified,W2-lpc-008,direct,"A passage in this world's own texts answers it, or a clear part of it."
-lpc,C13.S4,Angels and guardian angels,not_answered,screened,,,"The seed is Origen, who belongs to another world. City of God X.12 (npnf102 line 18585) is on miracles done through angels, and npnf108 line 19907 is about Christ. None speaks of a person's own angel."
+lpc,C13.S4,Angels and guardian angels,partly_answered,source_verified,W2-lpc-025,complementary,A passage bears on it but does not answer it as asked.
 lpc,C13.S6,"Magic, amulets, curses, the evil eye",answered,source_verified,W2-lpc-007,direct,"A passage in this world's own texts answers it, or a clear part of it."
 lpc,C14.S3,Anger at God; lament out loud,partly_answered,source_verified,W2-lpc-021,complementary,A passage bears on it but does not answer it as asked.
 lpc,C15.S1,Gay marriage,modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
@@ -161,11 +161,11 @@ pahc,C8.S6,Gay people and same-sex relations (never faced as asked),held_for_rul
 pahc,C9.S4,"Soldiers, war, judges, the death penalty, 'render unto Caesar'",answered,source_verified,W2-pahc-019,direct,"A passage in this world's own texts answers it, or a clear part of it."
 pahc,C10.S5,Usury and lending,answered,source_verified,W2-pahc-018 W2-pahc-020,complementary direct,"A passage in this world's own texts answers it, or a clear part of it."
 pahc,C10.S6,"Who paid for churches and bishops; accounts, corruption, taking from the poor, paying to belong",answered,source_verified,W2-pahc-014,direct,"A passage in this world's own texts answers it, or a clear part of it."
-pahc,C13.S7,The dead in dreams; felt presence,not_answered,screened,,,"The dreams in Hermas are of living people and heavenly figures, not of the dead."
-pahc,C14.S3,Anger at God; lament out loud,answered,source_verified,W2-pahc-017,direct,"A passage in this world's own texts answers it, or a clear part of it."
+pahc,C13.S7,The dead in dreams; felt presence,answered,source_verified,W2-pahc-021,direct,"A passage in this world's own texts answers it, or a clear part of it."
+pahc,C14.S3,Anger at God; lament out loud,partly_answered,source_verified,W2-pahc-017,complementary,A passage bears on it but does not answer it as asked.
 pahc,C15.S1,Gay marriage,modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
 pahc,C15.S5,Christians in politics; voting; 'religion causes wars',modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
-rzg,C1.S6,"His humanity: what he looked like, his Jewishness, what he was like",not_answered,screened,,,"Searched the Institutes, Book III, for his looks and Jewish birth. Nothing found. Calvin on the gospels is not held in English."
+rzg,C1.S6,"His humanity: what he looked like, his Jewishness, what he was like",answered,source_verified,W2-rzg-048,direct,"A passage in this world's own texts answers it, or a clear part of it."
 rzg,C1.S7,Which gospels and writings about Jesus they had,partly_answered,source_verified,W2-rzg-040,complementary,A passage bears on it but does not answer it as asked.
 rzg,C2.S2,"What God is like: father or judge, angry, the same God as Jews and Muslims; anger at God",answered,source_verified,W2-rzg-032,direct,"A passage in this world's own texts answers it, or a clear part of it."
 rzg,C2.S4,The Spirit: person or force; tongues; prophecy; still speaks,answered,source_verified,W2-rzg-039,direct,"A passage in this world's own texts answers it, or a clear part of it."
@@ -181,7 +181,7 @@ rzg,C10.S3,Sharing in common as in Acts,answered,source_verified,W2-rzg-042,dire
 rzg,C10.S6,"Who paid for churches and bishops; accounts, corruption, taking from the poor, paying to belong",answered,source_verified,W2-rzg-031,direct,"A passage in this world's own texts answers it, or a clear part of it."
 rzg,C11.S1,"Jews: what was said, blame for the crucifixion, harm done, Jewish practices and Jewish Christians, 'to my face'",answered,source_verified,W2-rzg-047,direct,"A passage in this world's own texts answers it, or a clear part of it."
 rzg,C11.S2,Pagans and their gods; eating and festivals with them; getting along with Rome,partly_answered,source_verified,W2-rzg-046,complementary,A passage bears on it but does not answer it as asked.
-rzg,C11.S4,Muslims (worlds after 632 only),not_answered,screened,,,"The seed is a line of an index, and the scan of the page it points to does not give the word. Institutes III (vol. 2 line 16161) says only that some pray no better than ""the Turks or any other heathen"". A remark in passing, not an answer."
+rzg,C11.S4,Muslims (worlds after 632 only),answered,source_verified,W2-rzg-049,direct,"A passage in this world's own texts answers it, or a clear part of it."
 rzg,C12.S4,"Sickness, plague, lifespan, child death",answered,source_verified,W2-rzg-041,direct,"A passage in this world's own texts answers it, or a clear part of it."
 rzg,C13.S2,"Demons, sickness, exorcists, Antony in the tombs",answered,source_verified,W2-rzg-037,direct,"A passage in this world's own texts answers it, or a clear part of it."
 rzg,C13.S3,Miracles seen or heard; true from false; 'fairy tales',answered,source_verified,W2-rzg-036,direct,"A passage in this world's own texts answers it, or a clear part of it."
@@ -192,23 +192,23 @@ syr,C3.S2,"Was hell forever, or did it end",answered,source_verified,W2-syr-006,
 syr,C4.S3,"Free will, predestination, election, Romans 9",answered,source_verified,W2-syr-010,direct,"A passage in this world's own texts answers it, or a clear part of it."
 syr,C4.S4,"Assurance, losing salvation, falling and returning",answered,source_verified,W2-syr-016,direct,"A passage in this world's own texts answers it, or a clear part of it."
 syr,C4.S8,The sin that cannot be forgiven,answered,source_verified,W2-syr-016,direct,"A passage in this world's own texts answers it, or a clear part of it."
-syr,C5.S7,The violence in the texts; the cursing psalms,not_answered,examined,,,Read Ephrem against Marcion at lines 1850-1856. He explains why laws change and creatures do not. He does not speak of the violence or the cursing psalms there.
+syr,C5.S7,The violence in the texts; the cursing psalms,answered,source_verified,W2-syr-017,direct,"A passage in this world's own texts answers it, or a clear part of it."
 syr,C6.S2,The pope and Rome; Peter and 'on this rock',answered,source_verified,W2-syr-009,direct,"A passage in this world's own texts answers it, or a clear part of it."
 syr,C7.S2,"The meal: what happened, how often, real presence or symbol, who was refused",answered,source_verified,W2-syr-011,direct,"A passage in this world's own texts answers it, or a clear part of it."
-syr,C8.S7,"Children: raised, taught, treated",not_answered,screened,,,"Hits on children in Aphrahat and Ephrem are grief or comparison, not how children were raised."
-syr,C8.S8,A wife beaten and the church's word (Facilitator ground),not_answered,screened,,,No text was located in this pass. Facilitator ground in any case.
+syr,C8.S7,"Children: raised, taught, treated",partly_answered,source_verified,W2-syr-018,complementary,A passage bears on it but does not answer it as asked.
+syr,C8.S8,A wife beaten and the church's word (Facilitator ground),not_answered,screened,,,"Searched Ephrem, Aphrahat, Bardesan, the Edessa acts and Palladius for husbands, wives and blows. Nothing. Facilitator ground in any case."
 syr,C9.S4,"Soldiers, war, judges, the death penalty, 'render unto Caesar'",partly_answered,source_verified,W2-syr-014,complementary,A passage bears on it but does not answer it as asked.
-syr,C10.S2,"Giving: tithe, alms, almsgiving and forgiveness",not_answered,source_verified,W2-syr-012,insufficient,The closest passage was read and does not answer it.
-syr,C10.S3,Sharing in common as in Acts,not_answered,screened,,,Searched the Teaching of Addai and the Edessa acts for goods in common. Gifts to the poor only.
+syr,C10.S2,"Giving: tithe, alms, almsgiving and forgiveness",answered,source_verified,W2-syr-012 W2-syr-019,direct insufficient,"A passage in this world's own texts answers it, or a clear part of it."
+syr,C10.S3,Sharing in common as in Acts,partly_answered,source_verified,W2-syr-019,complementary,A passage bears on it but does not answer it as asked.
 syr,C12.S2,"Houses, clothes, language at home and in prayer",answered,source_verified,W2-syr-015,direct,"A passage in this world's own texts answers it, or a clear part of it."
 syr,C13.S1,"The devil: real, personal temptation, used to control, hell monsters",answered,source_verified,W2-syr-008,direct,"A passage in this world's own texts answers it, or a clear part of it."
 syr,C13.S5,"Saints, martyrs' graves, relics, intercession, holy water, the idolatry charge",answered,source_verified,W2-syr-013,direct,"A passage in this world's own texts answers it, or a clear part of it."
-syr,C13.S7,The dead in dreams; felt presence,not_answered,screened,,,Ephrem and Aphrahat speak of the dead as asleep. No account of the dead seen in a dream found; the apostle who appears in the Acts of Thomas is a miracle story.
+syr,C13.S7,The dead in dreams; felt presence,not_answered,screened,,,"Searched Ephrem, Aphrahat, the acts and Palladius for dreams and visions of the dead. They speak of the dead as asleep. The apostle who appears in the Acts of Thomas is a miracle story."
 syr,C15.S1,Gay marriage,modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
 syr,C15.S5,Christians in politics; voting; 'religion causes wars',modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
 syr,C15.S7,"Church life today: ageing churches, burnt-out pastors, the Bible on a phone, abortion laws",modern_question,unresolved,,,"Asks about life today. No text from this world can face it as asked. The answer needs an honest limit, not more reading."
 witt,C4.S6,Those who never heard; good without God,partly_answered,source_verified,W2-witt-014,complementary,A passage bears on it but does not answer it as asked.
-witt,C5.S7,The violence in the texts; the cursing psalms,not_answered,screened,,,Searched four volumes of Luther and the Book of Concord for cursing and the psalms against enemies. Nothing that answers.
+witt,C5.S7,The violence in the texts; the cursing psalms,answered,source_verified,W2-witt-019 W2-witt-020,direct,"A passage in this world's own texts answers it, or a clear part of it."
 witt,C5.S8,One passage at a time (VERSE),answered,source_verified,W2-witt-018,direct,"A passage in this world's own texts answers it, or a clear part of it."
 witt,C8.S3,"The enslaved: owned, freed, thought wrong, 'slaves obey', one table, the tortured witnesses",answered,source_verified,W2-witt-015,direct,"A passage in this world's own texts answers it, or a clear part of it."
 witt,C10.S3,Sharing in common as in Acts,answered,source_verified,W2-witt-016,direct,"A passage in this world's own texts answers it, or a clear part of it."

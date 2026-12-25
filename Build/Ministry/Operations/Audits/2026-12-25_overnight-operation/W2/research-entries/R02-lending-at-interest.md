@@ -29,9 +29,11 @@ Luther's own writing on usury elsewhere uses an anti-Jewish proverb. A guard is 
 | witt | Martin Luther, A Treatise on Usury | `luther_works-v4-selected_various1931.txt` 3297-3302 | direct | W2-witt-003 |
 | syr | Ephrem the Syrian, Hymn 1 on the Nativity | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 17672-17674 | contextual | W2-syr-003 |
 | alx | Clement of Alexandria, Stromateis II.18 | `anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml` 33747-33751 | direct | W2-alx-006 |
-| wsyr | Severus of Antioch, Select Letters VI, I.17 | `severus-of-antioch_select-letters-book6-part1_brooks1903.txt` 4158-4164 | direct | W2-wsyr-001 |
+| wsyr | Severus of Antioch, Select Letters VI, I.36, to Eusebius the deacon | `severus-of-antioch_select-letters-book6-part1_brooks1903.txt` 4158-4182 | direct | W2-wsyr-001 |
 | aec | John Chrysostom, Homilies on Matthew 5 | `npnf110_chrysostom-homilies-matthew.xml` 4123-4126 | direct | W2-aec-002 |
 | don | Augustine, Letter 185, to Boniface, 4.15 | `npnf104_augustine-anti-manichaean-anti-donatist.xml` 19482-19483 | complementary | W2-don-006 |
 | pahc | Anonymous, Didache 1.5 | `anf07_lactantius-apostolic-constitutions-didache-liturgies.xml` 12728-12728 | complementary | W2-pahc-018 |
 | pahc | Tertullian, Against Marcion IV.17 | `anf03_tertullian.xml` 31330-31344 | direct | W2-pahc-020 |
 | gallic | Sulpicius Severus, Sacred History I.18 | `npnf211_sulpitius-severus-vincent-lerins-cassian.xml` 7714-7717 | complementary | W2-gallic-017 |
+| hal | Jerome, Letter 14, to Heliodorus, 8 | `npnf206_jerome-principal-works.xml` 4899-4902 | insufficient | W2-hal-019 |
+| desert | Palladius, Lausiac History 37, Sarapion | `palladius_lausiac-history_clarke1918.txt` 443-443 | insufficient | W2-desert-019 |

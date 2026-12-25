@@ -1,36 +1,36 @@
 {
  "workstream": "W2",
- "updated_utc": "2026-12-25T06:41:51Z",
+ "updated_utc": "2026-12-25T07:02:21Z",
  "done": [
   "October baseline and record/text diff",
-  "275 passages read in context and proposed, 21 worlds",
+  "311 passages read in context and proposed, 21 worlds",
   "coverage inventory (2,730 rows)",
   "ten research entries",
   "acquisition priorities (26 sources)",
-  "17 findings and 53 confirmed October citations",
+  "18 findings and 54 confirmed October citations",
   "October searches run again with a tolerant matcher",
   "218 held rows resolved, each with a result",
-  "W2-F01 and the ijc mapping corrected"
+  "no-answer rows searched again author by author: 41 down to 13",
+  "second reviewer's changes applied"
  ],
  "in_progress": [],
  "remaining": [
-  "30 of the 40 no-answer rows were searched, not read through",
+  "3 of the 13 no-answer rows were searched, not read",
   "unbuilt worlds beyond a few passages each are script-screened only",
   "texts not in English were not searched"
  ],
  "blockers": [],
  "counts": {
-  "source_verified_passages": 275,
+  "source_verified_passages": 311,
   "rows_resolved": 218,
-  "rows_answered": 87,
-  "rows_not_answered": 40,
-  "rows_partly_answered": 43,
-  "rows_held_for_ruling": 12,
+  "rows_answered": 107,
+  "rows_not_answered": 13,
+  "rows_partly_answered": 50,
+  "rows_held_for_ruling": 13,
   "rows_modern_question": 32,
-  "rows_needs_translation": 1,
   "rows_needs_mapping": 3,
-  "inventory_rows_not_examined": 1409,
-  "inventory_rows_source_verified": 345,
+  "inventory_rows_not_examined": 1381,
+  "inventory_rows_source_verified": 373,
   "inventory_rows_screened": 976
  },
  "paths": [

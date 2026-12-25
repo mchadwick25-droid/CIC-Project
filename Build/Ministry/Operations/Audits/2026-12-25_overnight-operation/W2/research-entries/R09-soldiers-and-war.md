@@ -31,3 +31,4 @@ The October map lists Martin for hal and desert as well. He is Gaul's voice.
 | desert | Athanasius of Alexandria, Letter to Amun | `npnf204_athanasius-select-works-letters.xml` 69292-69295 | complementary | W2-desert-012 |
 | pahc | Justin Martyr, First Apology 17 | `anf01_apostolic-fathers-justin-irenaeus.xml` 14592-14595 | direct | W2-pahc-019 |
 | syr | Aphrahat, Demonstration V, On Wars | `npnf213_gregory-great-ephraim-syrus-aphrahat.xml` 25020-25022 | complementary | W2-syr-014 |
+| don | Petilian of Cirta, letter quoted in Augustine, Answer to Petilian II.89.194 | `npnf104_augustine-anti-manichaean-anti-donatist.xml` 17544-17544 | direct | W2-don-011 |

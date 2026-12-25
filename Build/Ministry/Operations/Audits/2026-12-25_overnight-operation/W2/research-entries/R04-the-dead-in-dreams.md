@@ -29,3 +29,6 @@ People ask this in grief. Two voices that disagree, Ambrose and Augustine, serve
 | don | Anonymous Donatist, Passion of Marculus | `monumenta-vetera-donatistarum_migne-pl8.txt` 1109-1112 | complementary | W2-don-005 |
 | witt | Martin Luther, Smalcald Articles II.2 | `book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt` 16175-16178 | direct | W2-witt-012 |
 | cappadocian | Gregory of Nazianzus, Oration 7, on his brother Caesarius, 21 | `npnf207_cyril-jerusalem-gregory-nazianzen.xml` 26649-26657 | direct | W2-cappadocian-021 |
+| desert | Anonymous, Sayings of the Fathers, 409 in this edition | `anan-isho_paradise-v2-sayings_budge1907.txt` 888-888 | direct | W2-desert-017 |
+| pahc | Anonymous, Acts of Paul and Thecla 28 | `anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml` 47972-47975 | direct | W2-pahc-021 |
+| hal | Jerome, Letter 39, to Paula, 7 | `npnf206_jerome-principal-works.xml` 8143-8147 | complementary | W2-hal-018 |

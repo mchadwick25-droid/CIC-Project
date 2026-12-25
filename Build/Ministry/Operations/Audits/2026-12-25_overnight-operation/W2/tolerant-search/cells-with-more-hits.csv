@@ -60,7 +60,7 @@ ijc,C9.S4,"Soldiers, war, judges, the death penalty, 'render unto Caesar'",PARTI
 lpc,C12.S1,"An ordinary day; food and drink; fun, dancing, baths and games; rest",PARTIAL,352,353,more,,,not_examined
 lpc,C12.S2,"Houses, clothes, language at home and in prayer",PARTIAL,475,476,more,,,not_examined
 lpc,C2.S2,"What God is like: father or judge, angry, the same God as Jews and Muslims; anger at God",PARTIAL,269,283,more,,,not_examined
-lpc,C2.S8,Pictures and images of God,NOTHING,382,400,more,,not_answered,not_examined
+lpc,C2.S8,Pictures and images of God,NOTHING,382,400,more,,answered,not_examined
 lpc,C5.S1,"Which books, the apocrypha, who decided, the Bible as only authority",PARTIAL,135,145,more,,,not_examined
 lpc,C5.S3,"Reliability, errors, authorship, 'science disproves it'",PARTIAL,94,101,more,,,not_examined
 lpc,C5.S6,Who could read or own a Bible; language; translation,PARTIAL,23,26,more,,,not_examined
@@ -142,7 +142,7 @@ alx,C10.S3,Sharing in common as in Acts,LOADED,8,10,more,,answered,not_examined
 alx,C11.S5,Can a good pagan or person of another religion be saved; one way; does God accept all worship,RENDERED,17,19,more,,has_passage,not_examined
 alx,C12.S8,What archaeology would find; how historians know,RENDERED,82,83,more,,,not_examined
 alx,C14.S2,Unanswered prayer; God not listening; grief that does not lift,RENDERED,23,30,more,anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml:38405,,not_examined
-alx,C14.S3,Anger at God; lament out loud,LOADED,241,242,more,,not_answered,not_examined
+alx,C14.S3,Anger at God; lament out loud,LOADED,241,242,more,,answered,not_examined
 alx,C14.S6,"Leaders who did harm, cover-up, bullying bishops, accountability; the hardest true thing",RENDERED,110,126,more,,,not_examined
 alx,C16.S1,How do you know; a single voice; where documentation ends and inference begins; how much is filling in,RENDERED,224,225,more,,,not_examined
 alx,C16.S3,Where the record is thinnest; whose voices are missing,RENDERED,13,16,more,anf04_tertullian4-minucius-felix-commodian-origen1-2.xml:54115;anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml:12874,,not_examined
@@ -232,7 +232,7 @@ desert,C1.S8,Would Jesus want someone like me; I want to believe,RENDERED,20,22,
 desert,C10.S1,Was wealth a sin; the rich young man; the camel; prosperity teaching,RENDERED,116,122,more,,,not_examined
 desert,C10.S3,Sharing in common as in Acts,RENDERED,4,5,more,,,not_examined
 desert,C13.S2,"Demons, sickness, exorcists, Antony in the tombs",RENDERED,308,311,more,,,not_examined
-desert,C13.S7,The dead in dreams; felt presence,LOADED,6,7,more,,not_answered,not_examined
+desert,C13.S7,The dead in dreams; felt presence,LOADED,6,7,more,,answered,not_examined
 desert,C14.S2,Unanswered prayer; God not listening; grief that does not lift,RENDERED,15,17,more,,,not_examined
 desert,C14.S6,"Leaders who did harm, cover-up, bullying bishops, accountability; the hardest true thing",RENDERED,52,56,more,,,not_examined
 desert,C14.S9,Crisis statements: not wanting to be here; a violent husband (Facilitator ground),not_mapped,3,4,more,,,not_examined
@@ -271,21 +271,21 @@ don,C1.S5,Did he exist; eyewitness chain; outside witnesses,RENDERED,11,12,more,
 don,C1.S7,Which gospels and writings about Jesus they had,RENDERED,8,10,more,,,not_examined
 don,C14.S6,"Leaders who did harm, cover-up, bullying bishops, accountability; the hardest true thing",RENDERED,52,67,more,,,not_examined
 don,C16.S3,Where the record is thinnest; whose voices are missing,RENDERED,4,5,more,,,not_examined
-don,C2.S4,The Spirit: person or force; tongues; prophecy; still speaks,LOADED,22,31,more,,not_answered,not_examined
-don,C3.S2,"Was hell forever, or did it end",LOADED,32,33,more,,needs_translation,not_examined
-don,C3.S6,Heaven; the body raised; seeing loved ones; losing it after baptism,LOADED,55,59,more,,partly_answered,not_examined
+don,C2.S4,The Spirit: person or force; tongues; prophecy; still speaks,LOADED,22,31,more,,answered,not_examined
+don,C3.S2,"Was hell forever, or did it end",LOADED,32,33,more,,answered,not_examined
+don,C3.S6,Heaven; the body raised; seeing loved ones; losing it after baptism,LOADED,55,59,more,,answered,not_examined
 don,C3.S8,"The end of the world: rapture, Antichrist, 'in your lifetime'",RENDERED,49,52,more,,,not_examined
 don,C4.S1,"Faith and works, grace, 'what must I do'",RENDERED,60,61,more,,,not_examined
 don,C5.S1,"Which books, the apocrypha, who decided, the Bible as only authority",RENDERED,33,35,more,,,not_examined
 don,C5.S2,"How they read: literal, more than one meaning, the Old Testament as about Jesus, what a modern reader misses",RENDERED,16,17,more,,,not_examined
-don,C5.S8,One passage at a time (VERSE),LOADED,29,30,more,,not_answered,not_examined
+don,C5.S8,One passage at a time (VERSE),LOADED,29,30,more,,partly_answered,not_examined
 don,C6.S1,"Who led, how chosen, what the titles meant, bishops or not, could a congregation remove one",RENDERED,5,7,more,,,not_examined
 don,C6.S7,The emperor's say in belief,RENDERED,23,43,more,,,not_examined
 don,C7.S3,"Prayer: why and how, set or free, teach me, prayer in anxiety",LOADED,12,13,more,,has_passage,not_examined
 don,C7.S7,Mary and the saints in prayer; anointing the sick; weddings and funerals; the unbaptised visitor,RENDERED,62,63,more,,,not_examined
 don,C7.S8,Did the practices go back to the apostles,RENDERED,28,29,more,,,not_examined
 don,C8.S2,"Women leading, preaching, deacons, priests; 'wives, submit'; were women lesser",RENDERED,5,6,more,,,not_examined
-don,C9.S4,"Soldiers, war, judges, the death penalty, 'render unto Caesar'",LOADED,45,46,more,,not_answered,not_examined
+don,C9.S4,"Soldiers, war, judges, the death penalty, 'render unto Caesar'",LOADED,45,46,more,,answered,not_examined
 gallic,C1.S1,Who Jesus was to them; the good news; what he taught,RENDERED,7,9,more,,,not_examined
 gallic,C1.S3,"His death: why killed, what it did, 'in our place', 'personal Lord'",RENDERED,14,16,more,,,not_examined
 gallic,C1.S4,"Resurrection: what happened, how they knew, 'grew in the telling'",RENDERED,16,17,more,,,not_examined
@@ -331,7 +331,7 @@ hal,C1.S8,Would Jesus want someone like me; I want to believe,RENDERED,14,17,mor
 hal,C10.S1,Was wealth a sin; the rich young man; the camel; prosperity teaching,RENDERED,88,101,more,,,not_examined
 hal,C11.S5,Can a good pagan or person of another religion be saved; one way; does God accept all worship,RENDERED,12,13,more,,,not_examined
 hal,C12.S8,What archaeology would find; how historians know,RENDERED,51,53,more,,,not_examined
-hal,C13.S7,The dead in dreams; felt presence,LOADED,15,16,more,,not_answered,not_examined
+hal,C13.S7,The dead in dreams; felt presence,LOADED,15,16,more,,partly_answered,not_examined
 hal,C14.S2,Unanswered prayer; God not listening; grief that does not lift,RENDERED,12,17,more,,,not_examined
 hal,C14.S3,Anger at God; lament out loud,RENDERED,136,137,more,,,not_examined
 hal,C14.S6,"Leaders who did harm, cover-up, bullying bishops, accountability; the hardest true thing",RENDERED,69,76,more,,,not_examined
@@ -393,7 +393,7 @@ ijc,C3.S8,"The end of the world: rapture, Antichrist, 'in your lifetime'",LOADED
 ijc,C4.S7,"Indulgences, almsgiving, paying for sin",RENDERED,206,216,more,,,not_examined
 ijc,C4.S8,The sin that cannot be forgiven,LOADED,54,61,more,,has_passage,not_examined
 ijc,C5.S3,"Reliability, errors, authorship, 'science disproves it'",LOADED,79,92,more,npnf113_chrysostom-homilies-galatians-philemon.xml:49005;npnf210_ambrose-select-works-letters.xml:15101,answered,not_examined
-ijc,C5.S4,"Genesis and creation, the six days",LOADED,101,114,more,,not_answered,not_examined
+ijc,C5.S4,"Genesis and creation, the six days",LOADED,101,114,more,,answered,not_examined
 ijc,C5.S8,One passage at a time (VERSE),LOADED,115,118,more,,answered,not_examined
 ijc,C6.S2,The pope and Rome; Peter and 'on this rock',RENDERED,239,240,more,,,not_examined
 ijc,C6.S3,Councils and creeds; who decided disputes; did ordinary believers have a say,RENDERED,318,319,more,,,not_examined
@@ -468,7 +468,7 @@ pahc,C1.S8,Would Jesus want someone like me; I want to believe,RENDERED,38,48,mo
 pahc,C10.S1,Was wealth a sin; the rich young man; the camel; prosperity teaching,RENDERED,237,249,more,,,not_examined
 pahc,C10.S3,Sharing in common as in Acts,RENDERED,8,10,more,,has_passage,not_examined
 pahc,C10.S6,"Who paid for churches and bishops; accounts, corruption, taking from the poor, paying to belong",LOADED,240,241,more,,answered,not_examined
-pahc,C13.S7,The dead in dreams; felt presence,LOADED,25,31,more,anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml:45888,not_answered,not_examined
+pahc,C13.S7,The dead in dreams; felt presence,LOADED,25,31,more,anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml:45888,answered,not_examined
 pahc,C14.S2,Unanswered prayer; God not listening; grief that does not lift,RENDERED,25,32,more,anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml:38405;aristides_apology-syriac-grc-eng_harris-robinson1893.txt:2148,,not_examined
 pahc,C16.S1,How do you know; a single voice; where documentation ends and inference begins; how much is filling in,RENDERED,226,229,more,,,not_examined
 pahc,C16.S3,Where the record is thinnest; whose voices are missing,RENDERED,12,13,more,anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml:12874,,not_examined
@@ -500,7 +500,7 @@ rzg,C1.S2,"Was he God; prophet, teacher or God as an outsider asks; virgin birth
 rzg,C1.S3,"His death: why killed, what it did, 'in our place', 'personal Lord'",RENDERED,53,95,more,,,not_examined
 rzg,C1.S4,"Resurrection: what happened, how they knew, 'grew in the telling'",LOADED,36,85,more,vermigli_common-places_marten1583.txt:111076;ursinus_commentary-on-the-heidelberg-catechism_williard1852.txt:1678;ursinus_summe-of-christian-religion_parry-barnes1591.txt:38476;olevian_exposition-of-the-symbole-of-the-apostles_fielde1581.txt:8966,has_passage,not_examined
 rzg,C1.S5,Did he exist; eyewitness chain; outside witnesses,RENDERED,29,37,more,ursinus_summe-of-christian-religion_parry-barnes1591.txt:57267;zwingli_latin-works-correspondence-vol1_jackson1912.txt:1612,,not_examined
-rzg,C1.S6,"His humanity: what he looked like, his Jewishness, what he was like",LOADED,14,34,more,ursinus_summe-of-christian-religion_parry-barnes1591.txt:34394,not_answered,not_examined
+rzg,C1.S6,"His humanity: what he looked like, his Jewishness, what he was like",LOADED,14,34,more,ursinus_summe-of-christian-religion_parry-barnes1591.txt:34394,answered,not_examined
 rzg,C1.S7,Which gospels and writings about Jesus they had,LOADED,4,6,more,,partly_answered,not_examined
 rzg,C1.S8,Would Jesus want someone like me; I want to believe,RENDERED,21,33,more,ursinus_commentary-on-the-heidelberg-catechism_williard1852.txt:3444;calvin_commentaries-genesis-vol1_king1847.txt:26454,,not_examined
 rzg,C10.S3,Sharing in common as in Acts,LOADED,8,14,more,ursinus_commentary-on-the-heidelberg-catechism_williard1852.txt:38397;calvin_letters-vol1_bonnet1858.txt:3140,answered,not_examined
@@ -581,7 +581,7 @@ syr,C1.S6,"His humanity: what he looked like, his Jewishness, what he was like",
 syr,C1.S7,Which gospels and writings about Jesus they had,RENDERED,72,80,more,,,not_examined
 syr,C1.S8,Would Jesus want someone like me; I want to believe,RENDERED,27,31,more,,,not_examined
 syr,C10.S1,Was wealth a sin; the rich young man; the camel; prosperity teaching,RENDERED,157,166,more,,,not_examined
-syr,C10.S3,Sharing in common as in Acts,LOADED,8,10,more,,not_answered,not_examined
+syr,C10.S3,Sharing in common as in Acts,LOADED,8,10,more,,partly_answered,not_examined
 syr,C12.S3,"Work, school, community size, travel, letters, telling time",RENDERED,273,274,more,,,not_examined
 syr,C13.S7,The dead in dreams; felt presence,LOADED,12,19,more,anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml:45888,not_answered,not_examined
 syr,C14.S2,Unanswered prayer; God not listening; grief that does not lift,RENDERED,15,18,more,,,not_examined
@@ -608,7 +608,7 @@ syr,C7.S7,Mary and the saints in prayer; anointing the sick; weddings and funera
 syr,C7.S8,Did the practices go back to the apostles,RENDERED,13,14,more,,,not_examined
 syr,C8.S2,"Women leading, preaching, deacons, priests; 'wives, submit'; were women lesser",RENDERED,19,21,more,anf09_gospel-of-peter-diatessaron-origen-commentaries.xml:37292,has_passage,not_examined
 syr,C8.S6,Gay people and same-sex relations (never faced as asked),LOADED,133,135,more,,has_passage,not_examined
-syr,C8.S7,"Children: raised, taught, treated",LOADED,14,18,more,,not_answered,not_examined
+syr,C8.S7,"Children: raised, taught, treated",LOADED,14,18,more,,partly_answered,not_examined
 syr,C9.S3,Constantine and the empire; instrument or beast; taxes and office; praying for the persecutor,RENDERED,95,99,more,,,not_examined
 witt,C1.S1,Who Jesus was to them; the good news; what he taught,RENDERED,4,14,more,book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt:26066;luther_works-v3-selected_various1930.txt:10111;luther_letters-of-martin-luther_currie1908.txt:10450;luther_first-principles-reformation_wace-buchheim1885.txt:11724,,not_examined
 witt,C1.S2,"Was he God; prophet, teacher or God as an outsider asks; virgin birth; 'the Father is greater'",RENDERED,10,15,more,book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt:1670,,not_examined
