@@ -1,0 +1,1200 @@
+key,kind,era,title,standard,words,grade,ease,over_limit,sources,recorded,last_audit,note
+era-1,era,1,The Early Church Era,Brief Kit,519,9.1,68.2,False,5,,2026-11-26,
+post-apostolic-house-church,tradition,1,Post-Apostolic Household-Church Christianity,Engine,1876,8.7,70.1,False,23,yes,2026-11-26,Built & Live
+post-apostolic-house-church#0,documented story,1,The grandsons of Jude before the emperor Domitian,Engine,334,8.1,72.0,False,9,no,2026-11-26,tier 1; checked directly against the primary text
+post-apostolic-house-church#1,documented story,1,"The witnesses of Pergamum: Carpus, Papylus and Agathonice",Engine,1104,7.6,75.5,False,8,no,2026-11-26,tier 1; checked directly against the primary text
+post-apostolic-house-church#2,documented story,1,The witnesses of Vienne and Lyon,Engine,1250,8.0,71.9,False,4,no,2026-11-26,tier 1; checked directly against the primary text
+post-apostolic-house-church#3,documented story,1,The Scillitan martyrs at Carthage,Engine,693,6.3,81.0,False,8,no,2026-11-26,tier 1; checked directly against the primary text
+post-apostolic-house-church#4,documented story,1,The Easter quarrel under Victor of Rome,Engine,959,7.7,75.9,False,13,no,2026-11-26,tier 1; checked against the primary text in translation
+greek-apologists-second-century,tradition,1,The Second-Century Greek Apologists,Engine,1584,8.4,72.0,False,8,yes,2026-11-26,Possible Future World (on record)
+greek-apologists-second-century#0,documented story,1,Justin Martyr’s Trial Before the Prefect Rusticus,Original census text,215,9.4,65.3,False,1,stale,2026-11-26,tier 1; checked directly against the primary text
+greek-apologists-second-century#1,documented story,1,"The Woman Who Left Her Husband, and What It Cost Ptolemaeus",Original census text,236,10.1,64.6,True,2,stale,2026-11-26,tier 1; checked directly against the primary text
+latin-apologists,tradition,1,The Latin Apologists,Engine,1562,6.9,76.9,False,11,yes,2026-11-26,Possible Future World (on record)
+latin-apologists#0,documented story,1,The Morning the Church at Nicomedia Came Down,Original census text,444,8.3,71.6,False,4,stale,2026-11-26,tier 1; checked against the primary text in translation
+apocryphal-and-pseudepigraphal-literature,tradition,1,Apocryphal and Pseudepigraphal Literature in Christian Transmission,Engine,1666,7.5,77.7,False,28,yes,2026-11-26,Possible Future World (on record)
+apocryphal-and-pseudepigraphal-literature#0,documented story,1,Serapion Reads the Gospel of Peter Properly,Original census text,194,9.9,67.4,False,2,stale,2026-11-26,tier 1; checked directly against the primary text
+apocryphal-and-pseudepigraphal-literature#1,documented story,1,The Presbyter Who Wrote the Acts of Paul ‘For Love of Paul’,Original census text,164,11.1,63.6,True,3,stale,2026-11-26,tier 1; checked directly against the primary text
+alexandria-catechetical,tradition,1,Alexandrian Catechetical / Christian-Platonist Tradition,Engine,1816,8.2,70.9,False,14,yes,2026-11-26,Built & Live
+alexandria-catechetical#0,documented story,1,"Potamiaena, her mother Marcella and the soldier Basilides",Engine,533,6.7,79.7,False,11,no,2026-11-26,tier 1; checked directly against the primary text
+syriac-edessa-nisibis,tradition,1,Syriac Christianity (Edessa/Nisibis),Engine,1855,7.2,77.0,False,28,yes,2026-11-26,Built & Live
+latin-pastoral-congregational-christianity,tradition,1,Latin Pastoral-Congregational Christianity,Brief Kit,772,7.6,72.7,False,8,yes,2026-11-26,Selected - Not Yet Built
+latin-pastoral-congregational-christianity#0,documented story,1,Cyprian’s Flight and the Letter from Rome,Original census text,242,12.0,57.4,True,3,stale,2026-11-26,tier 1; checked directly against the primary text
+latin-pastoral-congregational-christianity#1,documented story,1,The Night Watch Outside the Officer’s House,Original census text,239,9.7,64.8,False,3,stale,2026-11-26,tier 1; checked directly against the primary text
+latin-pastoral-congregational-christianity#2,documented story,1,The Psalms on the Wall of Augustine’s Room,Original census text,205,7.5,77.3,False,2,stale,2026-11-26,tier 1; checked directly against the primary text
+tertullian-s-voice,person,1,Tertullian,Engine,1578,7.9,73.3,False,1,yes,2026-11-28,Within Another World (A5)
+tertullian-s-voice#0,documented story,1,The Soldier Who Would Not Wear the Crown,Original census text,200,7.0,77.2,False,2,stale,2026-11-28,tier 1; checked directly against the primary text
+tertullian-s-voice#1,documented story,1,"‘You Wretches, If You Want to Die…’",Original census text,120,10.2,65.2,True,1,stale,2026-11-28,tier 1; checked against the primary text in translation
+marcion-marcionism,tradition,1,Marcion / Marcionism,Brief Kit,656,8.6,67.5,False,11,yes,2026-11-26,Excluded - Doctrinal Floor (C1)
+marcion-marcionism#0,documented story,1,The Marcionites Who Died Beside the Catholics,Original census text,267,12.5,53.1,True,4,stale,2026-11-26,tier 1; from reference summaries; primary text not yet read
+valentinian-and-other-gnostic-christianities,tradition,1,Valentinian & other Gnostic Christianities,Engine,1579,8.1,73.3,False,20,yes,2026-11-26,Excluded - Doctrinal Floor (C1)
+manichaeism,tradition,1,Manichaeism,Brief Kit,840,7.4,74.9,False,9,yes,2026-11-26,Excluded - Doctrinal Floor (C1)
+manichaeism#0,documented story,1,Nine Years Waiting for Faustus,Original census text,242,11.9,57.2,True,2,yes,2026-11-26,tier 1; checked directly against the primary text
+ebionite-nazoraean-current,tradition,1,Ebionite / Nazoraean Current,Brief Kit,667,7.3,77.8,False,9,yes,2026-11-26,Contested - Evidentiary
+montanism-the-new-prophecy,tradition,1,Montanism (the New Prophecy),Engine,1596,7.4,72.6,False,23,yes,2026-11-26,Contested - Evidentiary
+montanism-the-new-prophecy#0,documented story,1,The Sister Who Saw Visions During the Service,Original census text,234,13.8,48.2,True,1,stale,2026-11-26,tier 1; checked directly against the primary text
+montanism-the-new-prophecy#1,documented story,1,Zoticus Tries to Silence Maximilla’s Spirit,Original census text,248,12.0,57.5,True,3,stale,2026-11-26,tier 2; checked directly against the primary text
+novatianism,tradition,1,Novatianism (the Katharoi),Engine,1891,8.6,69.5,False,25,yes,2026-11-26,Contested - Evidentiary
+novatianism#0,documented story,1,The Confessors Come Back,Original census text,213,11.5,54.6,True,4,yes,2026-11-26,tier 1; from reference summaries; primary text not yet read
+novatianism#1,documented story,1,The Peasants of Mantinium Take Up Sickles,Original census text,228,11.9,54.9,True,3,yes,2026-11-26,tier 1; checked directly against the primary text
+anatolian-church-third-century,tradition,1,The Anatolian Church in the Third Century,Brief Kit,666,8.3,73.8,False,21,yes,2026-11-28,Possible Future World (on record)
+anatolian-church-third-century#0,documented story,1,After the Raid: Gregory of Neocaesarea’s Case Book,Original census text,249,10.8,57.5,True,2,yes,2026-11-28,tier 1; checked directly against the primary text
+antiochene-church-third-century,tradition,1,The Church of Antioch in the Third Century,Engine,1877,8.5,70.2,False,18,yes,2026-11-28,Possible Future World (on record)
+antiochene-church-third-century#0,documented story,1,"Lucian of Antioch, Put to Death at Nicomedia",Original census text,213,10.2,60.4,True,3,stale,2026-11-28,tier 2; checked directly against the primary text
+palestinian-church-pre-constantinian,tradition,1,The Church of Roman Palestine before Constantine,Engine,1705,8.4,71.5,False,17,yes,2026-11-29,Possible Future World (on record)
+palestinian-church-pre-constantinian#0,documented story,1,Apphianus Seizes the Governor’s Hand,Original census text,244,10.4,67.7,True,3,yes,2026-11-29,tier 1; from reference summaries; primary text not yet read
+palestinian-church-pre-constantinian#1,documented story,1,Africanus Tells Origen the Susanna Story Is Not Genuine,Original census text,250,11.3,57.9,True,3,yes,2026-11-29,tier 1; from reference summaries; primary text not yet read
+palestinian-church-pre-constantinian#2,documented story,1,Pamphilus and the Boy Who Asked for the Bodies,Original census text,229,9.9,63.9,False,3,yes,2026-11-29,tier 1; from reference summaries; primary text not yet read
+roman-church-third-century,tradition,1,The Roman Church in the Third Century,Brief Kit,675,7.1,76.2,False,6,yes,2026-11-29,Possible Future World (on record)
+roman-church-third-century#0,documented story,1,"Callistus, as His Enemy Told It",Original census text,200,14.0,52.9,True,2,stale,2026-11-29,tier 2; checked directly against the primary text
+roman-church-third-century#1,documented story,1,Xistus Killed in the Cemetery,Original census text,232,13.5,49.8,True,3,stale,2026-11-29,tier 1; checked directly against the primary text
+danubian-latin-christianity,tradition,1,Latin Christianity in the Danubian Provinces,Brief Kit,685,8.5,71.2,False,30,stale,2026-11-29,Possible Future World (on record)
+desert-monasticism,tradition,2,Desert Monasticism,Original census text,505,12.3,49.5,True,8,no,,Built & Live
+palestinian-ascetic-monasticism-early,tradition,2,Early Palestinian Ascetic Monasticism,Original census text,181,6.7,71.6,False,0,yes,,Possible Future World (on record)
+palestinian-ascetic-monasticism-early#0,documented story,2,The Christian Charioteer of Gaza Asks the Monk for Help,Original census text,253,14.9,52.3,True,3,stale,,tier 3; checked directly against the primary text
+donatism,tradition,2,Donatism,Original census text,509,7.6,67.0,False,7,no,,Built & Live
+cappadocian-nicene-pastoral-monastic-tradition,tradition,2,Cappadocian Christianity,Original census text,380,8.5,64.5,False,7,no,,Built & Live
+imperial-juridical-christianity,tradition,2,Imperial and Juridical Christianity,Original census text,406,10.3,55.2,True,7,no,,Built & Live
+hieronymian-ascetic-literary,tradition,2,Hieronymian Ascetic-Literary Christianity,Original census text,320,9.6,64.0,False,4,no,,Built & Live
+armenian-christianity-conversion-era,tradition,2,Armenian Christianity (conversion era),Original census text,176,13.2,51.7,True,0,yes,,Deferred by Step 0
+armenian-christianity-conversion-era#0,documented story,2,Mashtots Comes Home with the Letters,Original census text,247,12.4,60.6,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+armenian-christianity-conversion-era#1,documented story,2,"Hripsime, Gayane and the Conversion That Followed",Original census text,233,15.7,51.3,True,3,yes,,tier 3; from reference summaries; primary text not yet read
+aksumite-christianity-conversion-era,tradition,2,Aksumite Christianity (conversion era),Original census text,167,12.2,49.7,True,0,yes,,Deferred by Step 0
+aksumite-christianity-conversion-era#0,documented story,2,The Emperor Writes to Aksum to Recall Its Bishop,Original census text,234,17.6,38.7,True,3,yes,,tier 1; checked directly against the primary text
+persian-church-of-the-east-early,tradition,2,Persian Church of the East (early),Original census text,213,6.7,73.8,False,0,yes,,Deferred by Step 0
+persian-church-of-the-east-early#0,documented story,2,The Old Tutor Who Had Bowed to the Sun,Original census text,232,13.0,60.8,True,3,yes,,tier 2; checked directly against the primary text
+persian-church-of-the-east-early#1,documented story,2,"Tarbula, the Bishop’s Sister",Original census text,246,15.7,44.6,True,3,yes,,tier 2; checked directly against the primary text
+antiochene-exegetical-christianity-chrysostom-ce,tradition,2,Antiochene Exegetical Christianity (Chrysostom-centered),Original census text,208,15.4,45.4,True,0,yes,,Possible Future World (on record)
+antiochene-exegetical-christianity-chrysostom-ce#0,documented story,2,‘Do Not Make Me a Widow a Second Time’,Original census text,233,9.5,68.4,False,4,yes,,tier 1; from reference summaries; primary text not yet read
+antiochene-exegetical-christianity-chrysostom-ce#1,documented story,2,The Eight Sermons Against the Judaizers,Original census text,243,13.7,51.3,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+jerusalem-liturgical-pilgrimage-christianity,tradition,2,Jerusalem Liturgical-Pilgrimage Christianity,Original census text,212,7.7,69.2,False,0,yes,,Possible Future World (on record)
+jerusalem-liturgical-pilgrimage-christianity#0,documented story,2,Why the Deacons Stand Guard Over the Wood,Original census text,224,12.6,62.6,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+jerusalem-liturgical-pilgrimage-christianity#1,documented story,2,Melania Tells the Consular Whose Daughter She Is,Original census text,246,10.6,59.4,True,3,yes,,tier 2; checked directly against the primary text
+ambrosian-milan-standalone,tradition,2,Ambrosian Milan (standalone),Original census text,156,12.4,50.6,True,0,yes,,Possible Future World (on record)
+ambrosian-milan-standalone#0,documented story,2,The Bodies Under the Floor,Original census text,244,15.5,45.6,True,4,yes,,tier 1; checked directly against the primary text
+aquileian-christianity,tradition,2,The Church of Aquileia,Original census text,244,6.2,76.3,False,0,yes,,Possible Future World (on record)
+aquileian-christianity#0,documented story,2,Rufinus Translates Origen While Reggio Burns Across the Strait,Original census text,230,18.9,40.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+gallic-nicene-episcopate,tradition,2,The Gallic Nicene Episcopate,Original census text,178,10.0,61.9,True,0,yes,,Possible Future World (on record)
+gallic-nicene-episcopate#0,documented story,2,The Bishops Who Would Not Eat the Emperor’s Bread,Original census text,247,13.7,51.2,True,4,yes,,tier 1; checked directly against the primary text
+gallic-monastic-ascetic-christianity,tradition,2,Gallic Monastic-Ascetic Christianity,Original census text,220,10.1,61.1,True,0,no,,Built & Live
+priscillianist-asceticism,tradition,2,Priscillianist Asceticism,Original census text,203,7.4,65.6,False,0,yes,,Possible Future World (on record)
+priscillianist-asceticism#0,documented story,2,The Bodies Go Home to Spain,Original census text,233,14.0,45.8,True,4,yes,,tier 1; checked directly against the primary text
+pelagianism,tradition,2,Pelagianism,Original census text,163,7.5,68.0,False,0,yes,,Possible Future World (on record)
+pelagianism#0,documented story,2,Three Letters to a Girl Taking the Veil,Original census text,240,16.2,49.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+homoian-arian-christianity,tradition,2,Homoian ('Arian') Christianity,Original census text,254,6.9,73.1,False,0,yes,,Excluded - Doctrinal Floor (C1)
+homoian-arian-christianity#0,documented story,2,The Moses of the Goths,Original census text,249,20.2,38.1,True,4,yes,,tier 2; checked directly against the primary text
+homoian-arian-christianity#1,documented story,2,"‘I, Ulfila, Bishop and Confessor, Have Always So Believed’",Original census text,249,16.0,43.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+anomoean-eunomian-christianity,tradition,2,Anomoean (Eunomian) Christianity,Original census text,219,7.1,69.8,False,0,yes,,Floor Question (register)
+anomoean-eunomian-christianity#0,documented story,2,"Aetius the Goldsmith, in Two Biographies",Original census text,239,24.4,25.8,True,4,yes,,tier 2; checked directly against the primary text
+pneumatomachian-current,tradition,2,Pneumatomachian ('Macedonian') Christianity,Original census text,175,6.0,75.8,False,0,yes,,Floor Question (register)
+pneumatomachian-current#0,documented story,2,Eleusius Asks His People to Depose Him,Original census text,250,11.4,62.4,True,4,yes,,tier 1; checked directly against the primary text
+apollinarian-christianity,tradition,2,Apollinarian Christianity,Original census text,174,7.2,74.0,False,0,yes,,Floor Question (register)
+apollinarian-christianity#0,documented story,2,The Bible Rewritten as Homer,Original census text,247,15.5,45.9,True,4,yes,,tier 1; checked directly against the primary text
+apollinarian-christianity#1,documented story,2,Excommunicated for a Friendship with a Sophist,Original census text,232,14.1,44.7,True,4,yes,,tier 2; checked directly against the primary text
+modalist-monarchianism,tradition,1,Modalist Monarchianism,Engine,1349,7.4,78.0,False,36,yes,2026-11-29,Floor Question (register)
+bardaisanite-current,tradition,1,Bardaisan and the Bardaisanites,Engine,1699,7.4,76.1,False,27,yes,2026-11-29,Floor Question (register)
+bardaisanite-current#0,documented story,1,"Avida Will Not Ask, So Bardaisan Answers Anyway",Original census text,245,9.5,70.2,False,4,stale,2026-11-29,tier 2; from reference summaries; primary text not yet read
+cyrilline-miaphysite-egyptian-christianity,tradition,3,The Church of Alexandria and Miaphysite Egypt,Original census text,336,4.5,83.0,False,9,yes,,Pre-Survey Candidate
+cyrilline-miaphysite-egyptian-christianity#0,documented story,3,The Death of Hypatia and the Reputation of Cyril of Alexandria,Original census text,110,4.6,81.9,False,2,yes,,tier 1; checked directly against the primary text
+cyrilline-miaphysite-egyptian-christianity#1,documented story,3,Cyril Opens the Council Before John Arrives,Original census text,99,5.4,75.4,False,2,yes,,tier 1; checked directly against the primary text
+cyrilline-miaphysite-egyptian-christianity#2,documented story,3,Dioscorus Will Not Come In,Original census text,87,4.7,82.8,False,3,yes,,tier 1; checked directly against the primary text
+cyrilline-miaphysite-egyptian-christianity#3,documented story,3,Proterius Killed in the Baptistery,Original census text,102,7.0,70.9,False,3,yes,,tier 1; checked directly against the primary text
+cyrilline-miaphysite-egyptian-christianity#4,documented story,3,Benjamin Comes Out of Hiding,Original census text,102,4.8,83.6,False,4,yes,,tier 2; checked directly against the primary text
+syriac-orthodox-west-syriac-christianity,tradition,3,Syriac Orthodox (West Syriac) Christianity,Original census text,216,6.9,75.2,False,6,yes,,Pre-Survey Candidate
+syriac-orthodox-west-syriac-christianity#0,documented story,3,The Bishop in the Horse-Blanket,Original census text,247,13.5,53.3,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+syriac-orthodox-west-syriac-christianity#1,documented story,3,John of Ephesus Converts the Pagans of Asia for Justinian,Original census text,224,9.3,57.0,True,3,stale,,tier 1; checked directly against the primary text
+the-church-of-the-east-under-persia,tradition,3,The Church of the East under Persia,Original census text,179,6.7,71.2,False,6,yes,,Pre-Survey Candidate
+the-church-of-the-east-under-persia#0,documented story,3,The Ferry Across the Tigris,Original census text,247,10.7,62.1,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+the-church-of-the-east-under-persia#1,documented story,3,Three Hundred Students Walk Out of Nisibis,Original census text,336,6.4,72.9,False,5,stale,,tier 2; from reference summaries; primary text not yet read
+armenian-christianity-after-avarayr,tradition,3,Armenian Christianity after Avarayr,Original census text,155,10.0,61.9,False,6,yes,,Pre-Survey Candidate
+armenian-christianity-after-avarayr#0,documented story,3,The Priests Who Were Marched East,Original census text,249,16.4,49.6,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+armenian-christianity-after-avarayr#1,documented story,3,"Vasak Siwni, the Man the Tradition Needed to Blame",Original census text,241,14.9,49.1,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+chalcedonian-monasticism-judean-desert-and-gaza,tradition,3,Chalcedonian Monasticism - Judean Desert & Gaza,Original census text,199,6.4,71.1,False,6,yes,,Pre-Survey Candidate
+chalcedonian-monasticism-judean-desert-and-gaza#0,documented story,3,"Sabas at Court, Aged Ninety-Two",Original census text,236,14.5,50.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+chalcedonian-monasticism-judean-desert-and-gaza#1,documented story,3,The New Laura Is Emptied,Original census text,244,10.7,57.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+chalcedonian-monasticism-judean-desert-and-gaza#2,documented story,3,‘I Carry Half Your Burden’,Original census text,244,14.0,55.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+early-benedictine-italian-monasticism,tradition,3,Early Benedictine / Italian Monasticism,Original census text,164,7.8,71.3,False,6,yes,,Pre-Survey Candidate
+early-benedictine-italian-monasticism#0,documented story,3,The Monks of Vicovaro Poison the Cup,Original census text,241,7.6,76.6,False,3,yes,,tier 3; from reference summaries; primary text not yet read
+early-benedictine-italian-monasticism#1,documented story,3,Scholastica’s Storm,Original census text,255,8.7,74.7,False,3,stale,,tier 3; from reference summaries; primary text not yet read
+roman-church-gregorian,tradition,3,The Roman Church in the Age of Gregory the Great,Original census text,289,7.0,71.4,False,0,yes,,Possible Future World (on record)
+roman-church-gregorian#0,documented story,3,The Procession of 590,Original census text,247,12.5,60.3,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+roman-church-gregorian#1,documented story,3,Give the Synagogue Back,Original census text,248,17.4,43.0,True,4,yes,,tier 1; checked directly against the primary text
+roman-church-gregorian#2,documented story,3,Do Not Destroy the Temples,Original census text,243,16.9,46.2,True,4,yes,,tier 1; checked directly against the primary text
+merovingian-gallic-christianity,tradition,3,Merovingian Gallic Christianity,Original census text,175,14.3,44.2,True,6,yes,,Pre-Survey Candidate
+merovingian-gallic-christianity#0,documented story,3,Caesarius Has the Doors Locked,Original census text,242,11.9,56.9,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+merovingian-gallic-christianity#1,documented story,3,Radegund Walks Out of the Palace,Original census text,239,13.6,58.2,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+merovingian-gallic-christianity#2,documented story,3,Sichar and Chramnesind,Original census text,249,13.8,58.5,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+insular-irish-monastic-christianity,tradition,3,Insular / Irish Monastic Christianity,Original census text,179,7.9,70.2,False,6,yes,,Pre-Survey Candidate
+insular-irish-monastic-christianity#0,documented story,3,Patrick Excommunicates a Warlord,Original census text,249,12.2,62.4,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+insular-irish-monastic-christianity#1,documented story,3,Columbanus Refuses to Bless the Bastards,Original census text,239,10.6,65.4,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+insular-irish-monastic-christianity#2,documented story,3,Colmán Takes the Bones Home,Original census text,234,19.2,41.6,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+aksumite-christianity,tradition,3,Aksumite Christianity,Original census text,186,7.5,71.0,False,6,yes,,Pre-Survey Candidate
+aksumite-christianity#0,documented story,3,The Merchant Who Copied the Stone at Adulis,Original census text,246,12.1,63.1,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+aksumite-christianity#1,documented story,3,Kaleb Crosses the Sea,Original census text,248,17.6,40.7,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+georgian-christianity,tradition,3,Georgian Christianity,Original census text,164,7.1,73.4,False,5,yes,,Pre-Survey Candidate
+georgian-christianity#0,documented story,3,The Chaplain Watches the Queen Beaten,Original census text,245,12.6,59.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+georgian-christianity#1,documented story,3,Kyrion Answers the Armenians,Original census text,245,15.1,47.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+nubian-christianity,tradition,3,Nubian Christianity,Original census text,163,8.0,69.8,False,5,yes,,Pre-Survey Candidate
+nubian-christianity#0,documented story,3,Julian Preaches from a Cave Full of Water,Original census text,227,9.9,69.3,False,3,yes,,tier 2; from reference summaries; primary text not yet read
+gothic-and-vandal-homoian-christianity,tradition,3,"Gothic, Vandal & Lombard Homoian Christianity",Original census text,190,10.0,60.9,False,6,yes,,Floor Question (register)
+gothic-and-vandal-homoian-christianity#0,documented story,3,The Confessors of Tipasa Speak Without Tongues,Original census text,238,11.0,63.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+gothic-and-vandal-homoian-christianity#1,documented story,3,‘We Cannot Command Religion’,Original census text,244,15.8,43.0,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+byzantine-imperial-church-justinianic,tradition,3,The Byzantine Imperial Church (Justinianic),Original census text,152,15.5,37.5,True,0,yes,,Pre-Survey Candidate
+byzantine-imperial-church-justinianic#0,documented story,3,The Pope Clings to the Altar Columns,Original census text,233,13.6,55.6,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+byzantine-imperial-church-justinianic#1,documented story,3,The Deacon Who Could Not Sing,Original census text,248,17.3,45.6,True,3,yes,,tier 3; from reference summaries; primary text not yet read
+church-of-caucasian-albania,tradition,3,The Church of Caucasian Albania,Original census text,176,6.3,76.1,False,0,yes,,Pre-Survey Candidate
+church-of-caucasian-albania#0,documented story,3,Viroy Goes Out to the Khazar Camp,Original census text,245,15.0,49.4,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+latin-africa-under-byzantium,tradition,3,Latin African Christianity under Byzantium,Original census text,182,6.5,73.2,False,0,yes,,Pre-Survey Candidate
+latin-africa-under-byzantium#0,documented story,3,Victor of Tunnuna Records His Own Imprisonment,Original census text,248,15.9,43.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+nicene-visigothic-iberia,tradition,3,Nicene Visigothic Iberia,Original census text,186,7.6,70.3,False,0,yes,,Pre-Survey Candidate
+nicene-visigothic-iberia#0,documented story,3,"Hermenegild: Rebel to One Gregory, Martyr to the Other",Original census text,240,16.2,49.1,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+nicene-visigothic-iberia#1,documented story,3,"Toledo IV, Canon 57",Original census text,277,7.0,73.4,False,4,stale,,tier 1; from reference summaries; primary text not yet read
+british-welsh-christianity,tradition,3,British and Welsh Christianity,Original census text,175,12.3,58.3,True,0,yes,,Pre-Survey Candidate
+british-welsh-christianity#0,documented story,3,The Hermit’s Test at Augustine’s Oak,Original census text,230,10.4,66.2,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+british-welsh-christianity#1,documented story,3,Gildas Names the Dragon of the Island,Original census text,237,10.3,62.5,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-church-of-the-east-on-the-silk-road,tradition,4,The Church of the East on the Silk Road,"Original, readability pass 2026-12-16",176,8.3,63.9,False,5,stale,,Pre-Survey Candidate
+the-church-of-the-east-on-the-silk-road#0,documented story,4,Which Religion Does God Approve?,Original census text,288,6.6,75.1,False,5,stale,,tier 1; from reference summaries; primary text not yet read
+the-church-of-the-east-on-the-silk-road#1,documented story,4,What the Stone Says About Alopen,Original census text,281,7.9,70.4,False,2,stale,,tier 2; from reference summaries; primary text not yet read
+melkite-arabic-christianity,tradition,4,Melkite Arabic Christianity,"Original, readability pass 2026-12-16",175,8.5,62.6,False,5,stale,,Pre-Survey Candidate
+melkite-arabic-christianity#0,documented story,4,Twenty Monks in the Cistern,Original census text,245,9.2,68.2,False,3,yes,,tier 1; from reference summaries; primary text not yet read
+melkite-arabic-christianity#1,documented story,4,Why the Christians of Edessa Stopped Bowing to the Icon,Original census text,255,9.1,62.7,False,3,stale,,tier 1; from reference summaries; primary text not yet read
+coptic-christianity-under-early-islam,tradition,4,Coptic Christianity under Early Islam,"Original, readability pass 2026-12-16",229,9.4,61.5,False,6,stale,,Pre-Survey Candidate
+coptic-christianity-under-early-islam#0,documented story,4,Two Patriarchs Sent to the Rebels,Original census text,229,6.8,78.3,False,6,stale,,tier 1; from reference summaries; primary text not yet read
+coptic-christianity-under-early-islam#1,documented story,4,The Lament Over the Lost Language,Original census text,252,8.1,67.3,False,3,stale,,tier 2; from reference summaries; primary text not yet read
+anglo-saxon-christianity,tradition,4,Anglo-Saxon Christianity,"Original, readability pass 2026-12-16",168,8.6,62.8,False,7,stale,,Pre-Survey Candidate
+anglo-saxon-christianity#0,documented story,4,The Sparrow Through the Hall,Original census text,250,8.2,73.3,False,2,stale,,tier 2; from reference summaries; primary text not yet read
+anglo-saxon-christianity#1,documented story,4,Leoba Asks to Be Remembered,Original census text,258,7.5,77.0,False,3,stale,,tier 1; from reference summaries; primary text not yet read
+anglo-saxon-christianity#2,documented story,4,The Oak at Geismar,Original census text,225,7.1,77.6,False,4,stale,,tier 2; from reference summaries; primary text not yet read
+carolingian-reform-christianity,tradition,4,Carolingian Reform Christianity,"Original, readability pass 2026-12-16",179,8.7,64.2,False,5,stale,,Pre-Survey Candidate
+carolingian-reform-christianity#0,documented story,4,"Verden, the Saxon Law, and Alcuin’s Doubts",Original census text,259,6.8,79.1,False,4,stale,,tier 1; from reference summaries; primary text not yet read
+carolingian-reform-christianity#1,documented story,4,Dhuoda Writes to the Son She Has Been Made to Give Up,Original census text,311,6.9,77.8,False,3,stale,,tier 1; from reference summaries; primary text not yet read
+iconophile-byzantine-monasticism,tradition,4,Iconophile Byzantine Monasticism,"Original, readability pass 2026-12-16",176,6.6,71.7,False,6,yes,,Pre-Survey Candidate
+iconophile-byzantine-monasticism#0,documented story,4,Stephen the Younger Dragged Through the Mese,Original census text,248,8.3,62.8,False,3,stale,,tier 2; from reference summaries; primary text not yet read
+iconophile-byzantine-monasticism#1,documented story,4,Theodore Writes from the Prison at Bonita,Original census text,253,8.8,63.3,False,4,stale,,tier 1; from reference summaries; primary text not yet read
+cyrillo-methodian-slavic-christianity,tradition,4,Cyrillo-Methodian Slavic Christianity,"Original, readability pass 2026-12-16",183,7.9,71.0,False,6,stale,,Pre-Survey Candidate
+cyrillo-methodian-slavic-christianity#0,documented story,4,The Argument in Venice About Three Languages,Original census text,241,7.7,75.4,False,6,stale,,tier 2; from reference summaries; primary text not yet read
+cyrillo-methodian-slavic-christianity#1,documented story,4,Methodius in the Bavarian Prison,Original census text,250,7.7,73.7,False,4,stale,,tier 1; from reference summaries; primary text not yet read
+cyril-and-methodius,person,4,Cyril and Methodius,Brief Kit,473,7.0,75.7,False,1,yes,2026-11-18,Within Another World (A5)
+kievan-rus-christianity,tradition,4,Kievan Rus' Christianity,"Original, readability pass 2026-12-16",179,8.6,65.2,False,5,stale,,Pre-Survey Candidate
+kievan-rus-christianity#0,documented story,4,Boris Sends His Retinue Away,Original census text,247,7.1,75.6,False,3,stale,,tier 2; from reference summaries; primary text not yet read
+kievan-rus-christianity#1,documented story,4,Vladimir’s Carts,Original census text,245,7.9,72.2,False,3,stale,,tier 2; from reference summaries; primary text not yet read
+mozarabic-christianity,tradition,4,Mozarabic Christianity,"Original, readability pass 2026-12-16",171,8.3,65.7,False,6,stale,,Pre-Survey Candidate
+mozarabic-christianity#0,documented story,4,Flora and Maria in the Prison at Córdoba,Original census text,256,7.9,65.0,False,3,stale,,tier 1; from reference summaries; primary text not yet read
+mozarabic-christianity#1,documented story,4,"The Bishop Who Jailed the Priest, and the Girl in the Priest’s House",Original census text,246,7.5,66.9,False,3,stale,,tier 1; from reference summaries; primary text not yet read
+cluniac-reform-monasticism,tradition,4,Cluniac Reform Monasticism,"Original, readability pass 2026-12-16",192,8.1,63.0,False,5,stale,,Pre-Survey Candidate
+cluniac-reform-monasticism#0,documented story,4,The Count Who Fought with the Flat of His Sword,Original census text,242,8.6,69.0,False,3,stale,,tier 3; from reference summaries; primary text not yet read
+cluniac-reform-monasticism#1,documented story,4,The Hermit Who Heard the Demons Complain,Original census text,234,7.8,73.3,False,3,stale,,tier 3; from reference summaries; primary text not yet read
+st-thomas-christians-of-india,tradition,4,St. Thomas Christians of India,"Original, readability pass 2026-12-16",173,8.5,64.2,False,6,stale,,Pre-Survey Candidate
+st-thomas-christians-of-india#0,documented story,4,Who Signed the Kollam Plates,Original census text,263,7.6,67.2,False,6,stale,,tier 1; from reference summaries; primary text not yet read
+paulicians,tradition,4,Paulicians,"Original, readability pass 2026-12-16",149,7.2,70.1,False,6,yes,,Contested - Evidentiary
+paulicians#0,documented story,4,The Empress’s Commissioners in Armeniakon,Original census text,251,8.0,63.8,False,4,stale,,tier 2; from reference summaries; primary text not yet read
+bogomils,tradition,4,Bogomils,"Original, readability pass 2026-12-16",136,7.6,67.3,False,6,yes,,Floor Question (register)
+scandinavian-conversion-christianity,tradition,4,Scandinavian Conversion Christianity,"Original, readability pass 2026-12-16",187,6.5,72.3,False,6,yes,,Pre-Survey Candidate
+scandinavian-conversion-christianity#0,documented story,4,The Assembly at Birka Casts Lots,Original census text,249,9.0,64.8,False,3,stale,,tier 2; from reference summaries; primary text not yet read
+scandinavian-conversion-christianity#1,documented story,4,Raud the Strong and the Snake,Original census text,245,7.4,75.5,False,3,stale,,tier 3; from reference summaries; primary text not yet read
+byzantine-imperial-church-heraclian-iconoclast,tradition,4,The Byzantine Imperial Church (Heraclian & Iconoclast Eras),"Original, readability pass 2026-12-16",189,8.4,61.7,False,0,stale,,Pre-Survey Candidate
+byzantine-imperial-church-heraclian-iconoclast#0,documented story,4,‘No Teaching of My Own’,Original census text,297,7.0,76.2,False,3,stale,,tier 1; from reference summaries; primary text not yet read
+byzantine-imperial-church-heraclian-iconoclast#1,documented story,4,Pope Martin Writes from the Crimea,Original census text,367,7.6,78.6,False,4,stale,,tier 1; from reference summaries; primary text not yet read
+byzantine-imperial-church-macedonian,tradition,4,The Byzantine Imperial Church (Macedonian Era),"Original, readability pass 2026-12-16",159,8.1,65.0,False,0,stale,,Pre-Survey Candidate
+byzantine-imperial-church-macedonian#0,documented story,4,A Hundred and Six Questions from Bulgaria,Original census text,246,7.4,73.7,False,3,stale,,tier 1; from reference summaries; primary text not yet read
+byzantine-imperial-church-macedonian#1,documented story,4,The Emperor Turned Away at the Door on Christmas Day,Original census text,245,8.2,66.6,False,4,stale,,tier 1; from reference summaries; primary text not yet read
+bagratid-armenian-christianity,tradition,4,Bagratid Armenian Christianity,"Original, readability pass 2026-12-16",165,6.8,70.6,False,0,stale,,Pre-Survey Candidate
+bagratid-armenian-christianity#0,documented story,4,The King Who Would Not Eat Without the Poor,Original census text,252,8.0,67.8,False,3,stale,,tier 2; from reference summaries; primary text not yet read
+bagratid-armenian-christianity#1,documented story,4,The Book Called Narek,Original census text,222,6.7,80.1,False,5,stale,,tier 2; from reference summaries; primary text not yet read
+syriac-orthodox-under-islam,tradition,4,Syriac Orthodox Christianity under Islam,"Original, readability pass 2026-12-16",156,7.8,62.2,False,0,stale,,Pre-Survey Candidate
+syriac-orthodox-under-islam#0,documented story,4,Jacob of Edessa Burns the Canons at the Patriarch’s Door,Original census text,322,6.7,77.0,False,4,stale,,tier 2; from reference summaries; primary text not yet read
+syriac-orthodox-under-islam#1,documented story,4,Dionysius Tells the Caliph the Rebels Are Being Crushed,Original census text,310,7.7,76.9,False,4,stale,,tier 1; from reference summaries; primary text not yet read
+makurian-nubian-christianity,tradition,4,Makurian Nubian Christianity,"Original, readability pass 2026-12-16",160,7.8,67.5,False,0,stale,,Pre-Survey Candidate
+makurian-nubian-christianity#0,documented story,4,King Kyriakos Marches North for the Patriarch,Original census text,313,8.2,73.3,False,3,stale,,tier 2; from reference summaries; primary text not yet read
+makurian-nubian-christianity#1,documented story,4,Prince Georgios Goes to Baghdad,Original census text,308,6.5,77.7,False,3,stale,,tier 2; from reference summaries; primary text not yet read
+late-anglo-saxon-christianity,tradition,4,Late Anglo-Saxon Christianity,"Original, readability pass 2026-12-16",193,7.2,69.6,False,0,yes,,Pre-Survey Candidate
+late-anglo-saxon-christianity#0,documented story,4,Ælfheah Will Not Be Ransomed,Original census text,234,7.4,76.6,False,4,stale,,tier 1; from reference summaries; primary text not yet read
+late-anglo-saxon-christianity#1,documented story,4,Dunstan Drags the King Back to His Coronation Feast,Original census text,246,8.7,66.4,False,4,stale,,tier 2; from reference summaries; primary text not yet read
+georgian-revival-tao-klarjeti,tradition,4,Georgian Revival — Tao-Klarjeti and Athos,"Original, readability pass 2026-12-16",178,6.8,70.1,False,0,yes,,Pre-Survey Candidate
+georgian-revival-tao-klarjeti#0,documented story,4,Grigol and the Prince’s Mistress,Original census text,249,7.8,70.8,False,3,stale,,tier 2; from reference summaries; primary text not yet read
+georgian-revival-tao-klarjeti#1,documented story,4,The Monk Who Went Back to War to Build a Monastery,Original census text,250,7.4,73.6,False,4,stale,,tier 2; from reference summaries; primary text not yet read
+post-aksumite-ethiopian-christianity,tradition,4,Post-Aksumite Ethiopian Christianity,"Original, readability pass 2026-12-16",186,8.3,65.9,False,0,stale,,Pre-Survey Candidate
+cistercian-monasticism,tradition,5,Cistercian Monasticism,Original census text,163,7.6,66.7,False,6,yes,,Pre-Survey Candidate
+cistercian-monasticism#0,documented story,5,Bernard Rides to the Rhineland to Stop Radulf,Original census text,246,14.2,47.8,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+cistercian-monasticism#1,documented story,5,The Lay Brothers of Schönau Refuse to Work,Original census text,240,15.9,41.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+carthusian-life,tradition,5,Carthusian Life,Original census text,196,13.7,53.8,True,6,yes,,Pre-Survey Candidate
+carthusian-life#0,documented story,5,Hugh of Lincoln Faces the Mob at Stamford,Original census text,242,12.9,55.5,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+carthusian-life#1,documented story,5,The Bishop Who Would Not Pay for the King’s War,Original census text,248,11.4,61.3,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+canons-regular-victorine-school,tradition,5,Canons Regular / Victorine School,Original census text,143,7.5,66.9,False,6,yes,,Pre-Survey Candidate
+canons-regular-victorine-school#0,documented story,5,"How Saint-Victor Began, According to the Man Who Humiliated Its Founder",Original census text,243,16.7,36.6,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-franciscan-movement,tradition,5,The Franciscan Movement,Original census text,181,14.0,48.1,True,6,yes,,Pre-Survey Candidate
+the-franciscan-movement#0,documented story,5,‘The Lord Led Me Among Lepers’,Original census text,242,10.7,66.0,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-franciscan-movement#1,documented story,5,Francis Walks Into the Sultan’s Camp,Original census text,246,14.6,53.6,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-franciscan-movement#2,documented story,5,The Order Orders the Old Lives Destroyed,Original census text,247,14.0,49.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-dominican-order,tradition,5,The Dominican Order,Original census text,143,18.1,28.4,True,6,yes,,Pre-Survey Candidate
+the-dominican-order#0,documented story,5,Dominic Sells His Books,Original census text,209,7.0,75.9,False,2,stale,,tier 2; checked directly against the primary text
+the-dominican-order#1,documented story,5,The Inquisitor on the Road to Milan,Original census text,241,12.7,50.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+athonite-and-comnenian-byzantine-monasticism,tradition,5,Athonite & Comnenian Byzantine Monasticism,Original census text,152,7.0,69.3,False,6,yes,2026-11-25,Pre-Survey Candidate
+athonite-and-comnenian-byzantine-monasticism#0,documented story,5,The Founder Killed by His Own Church,Original census text,207,7.0,75.3,False,6,stale,2026-11-25,tier 2; from reference summaries; primary text not yet read
+athonite-and-comnenian-byzantine-monasticism#1,documented story,5,Symeon Is Sent Across the Bosporus for Loving His Teacher Too Much,Original census text,232,7.1,75.8,False,3,stale,2026-11-25,tier 2; from reference summaries; primary text not yet read
+the-beguines,tradition,5,The Beguines,Original census text,158,7.4,65.2,False,6,yes,,Pre-Survey Candidate
+the-beguines#0,documented story,5,Marguerite Porete Will Not Speak to the Inquisitor,Original census text,232,12.7,54.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-beguines#1,documented story,5,‘I Was Warned About This Book’,Original census text,223,12.7,60.8,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-waldensians,tradition,5,The Waldensians,Original census text,139,8.4,66.0,False,6,yes,,Pre-Survey Candidate
+the-waldensians#0,documented story,5,Walter Map Makes Fun of the Poor Men of Lyon,Original census text,224,13.1,57.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+zagwe-and-early-solomonic-ethiopian-christianity,tradition,5,Zagwe Ethiopian Christianity,Original census text,174,6.2,78.8,False,6,yes,,Pre-Survey Candidate
+maronite-christianity,tradition,5,Maronite Christianity,Original census text,155,7.0,72.1,False,6,yes,,Pre-Survey Candidate
+maronite-christianity#0,documented story,5,What Rome Asked of the Maronites,Original census text,250,14.8,52.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+military-religious-orders-templars-hospitallers,tradition,5,"Military-Religious Orders (Templars, Hospitallers)",Original census text,167,7.6,67.0,False,6,yes,,Pre-Survey Candidate
+military-religious-orders-templars-hospitallers#0,documented story,5,White Bread for Our Lords the Sick,Original census text,241,8.3,71.3,False,3,yes,,tier 1; from reference summaries; primary text not yet read
+military-religious-orders-templars-hospitallers#1,documented story,5,Jacques de Molay Takes Back His Confession,Original census text,240,15.6,43.7,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+cathars-albigensians,tradition,5,Cathars / Albigensians,Original census text,164,7.3,67.2,False,6,yes,,Floor Question (register)
+cathars-albigensians#0,documented story,5,Béziers: ‘Kill Them All’,Original census text,239,14.5,51.8,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+cathars-albigensians#1,documented story,5,Pierre Maury Explains Himself to the Bishop,Original census text,246,17.7,39.8,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+joachimite-current,tradition,5,Joachimite Current,Original census text,150,8.6,70.8,False,6,yes,,Within Another World (A5)
+joachimite-current#0,documented story,5,Salimbene Gives Up the Prophecy,Original census text,232,14.3,50.8,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+free-spirit-heresy,tradition,5,'Free Spirit' Heresy,Original census text,159,7.9,66.5,False,6,yes,,Contested - Evidentiary
+the-georgian-golden-age,tradition,5,The Georgian Golden Age,Original census text,122,14.1,46.9,True,6,yes,,Pre-Survey Candidate
+the-georgian-golden-age#0,documented story,5,David the Builder and the Muslims of Tbilisi,Original census text,244,18.1,38.6,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+serbian-and-bulgarian-medieval-monasticism,tradition,5,Serbian & Bulgarian Medieval Monasticism,Original census text,163,6.9,71.8,False,6,yes,,Pre-Survey Candidate
+serbian-and-bulgarian-medieval-monasticism#0,documented story,5,Sava Lays His Father on a Mat,Original census text,244,13.9,55.7,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+serbian-and-bulgarian-medieval-monasticism#1,documented story,5,Tsar Boril Convenes a Synod Against the Bogomils,Original census text,244,11.7,59.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+byzantine-church-after-1054,tradition,5,The Byzantine Church after the Schism,Original census text,127,6.5,72.6,False,0,yes,,Pre-Survey Candidate
+byzantine-church-after-1054#0,documented story,5,Niketas Choniates Watches the Latins in Hagia Sophia,Original census text,234,13.7,55.6,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+byzantine-church-after-1054#1,documented story,5,Michael VIII Punishes the Anti-Unionists,Original census text,248,15.6,45.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+latin-papal-church-gregorian,tradition,5,The Latin Papal Church (Gregorian Reform to Innocent III),Original census text,177,7.7,65.1,False,0,yes,,Pre-Survey Candidate
+latin-papal-church-gregorian#0,documented story,5,Gregory VII Explains Canossa to the German Princes,Original census text,248,15.5,45.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+latin-papal-church-gregorian#1,documented story,5,"Lateran IV, Canon 68",Original census text,243,16.1,41.1,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+kievan-rus-christianity-1054-1240,tradition,5,"Kievan Rus' Christianity, 1054-1240",Original census text,136,14.0,42.2,True,0,yes,,Pre-Survey Candidate
+kievan-rus-christianity-1054-1240#0,documented story,5,The Boy Who Wanted to Bake the Bread,Original census text,231,12.8,60.7,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+kievan-rus-christianity-1054-1240#1,documented story,5,Isaac and the Demons Who Made Him Dance,Original census text,236,16.1,49.7,True,3,yes,,tier 3; from reference summaries; primary text not yet read
+armenian-cilicia,tradition,5,Armenian Christianity in Cilicia,Original census text,140,5.7,76.2,False,0,yes,,Pre-Survey Candidate
+armenian-cilicia#0,documented story,5,Nerses Tells the Emperor What Armenians Will Not Do,Original census text,228,15.4,50.7,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+syriac-renaissance,tradition,5,The Syriac Renaissance,Original census text,137,12.2,47.7,True,0,yes,,Pre-Survey Candidate
+syriac-renaissance#0,documented story,5,Michael the Syrian Records His Own Schism,Original census text,240,16.0,40.5,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+syriac-renaissance#1,documented story,5,Bar Hebraeus Is Mourned by Four Churches,Original census text,246,15.9,43.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+church-of-the-east-under-the-mongols,tradition,5,The Church of the East under the Mongols,Original census text,161,17.1,42.7,True,0,yes,,Pre-Survey Candidate
+church-of-the-east-under-the-mongols#0,documented story,5,The Cardinals Ask Rabban Sauma About the Holy Spirit,Original census text,229,11.6,62.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+church-of-the-east-under-the-mongols#1,documented story,5,The Citadel of Erbil,Original census text,241,12.3,59.6,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-carmelites,tradition,5,The Carmelites,Original census text,144,15.1,48.8,True,0,yes,,Pre-Survey Candidate
+balkan-bogomil-continuation,tradition,5,"Balkan Bogomilism, 1054-1300",Original census text,139,12.2,48.9,True,0,yes,,Floor Question (register)
+balkan-bogomil-continuation#0,documented story,5,Basil the Physician and the Two Pyres,Original census text,232,12.9,53.7,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+latin-church-of-outremer,tradition,5,The Latin Church of Outremer,Original census text,143,5.5,76.6,False,0,yes,,Pre-Survey Candidate
+latin-church-of-outremer#0,documented story,5,The Year the Holy Fire Did Not Come,Original census text,249,12.2,55.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+latin-church-of-outremer#1,documented story,5,Jacques de Vitry Counts the Christians of Acre,Original census text,238,13.0,53.7,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+coptic-christianity-fatimid-to-mamluk,tradition,5,"Coptic Christianity, Fatimid to Mamluk",Original census text,143,16.4,40.9,True,0,yes,,Pre-Survey Candidate
+coptic-christianity-fatimid-to-mamluk#0,documented story,5,The Synod That Wrote Rules for Its Own Patriarch,Original census text,242,16.0,41.3,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-humiliati,tradition,5,The Humiliati,Original census text,153,6.0,71.6,False,1,yes,,Pre-Survey Candidate
+the-english-mystics-and-devout,tradition,6,The English Mystics and Devout,Original census text,202,6.7,69.4,False,6,yes,,Pre-Survey Candidate
+the-english-mystics-and-devout#0,documented story,6,Margery Kempe Before the Archbishop of York,Original census text,248,10.4,65.0,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-english-mystics-and-devout#1,documented story,6,"Julian Asks for the Sickness, and Gets It",Original census text,247,11.4,68.7,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+rhineland-mysticism-and-the-friends-of-god,tradition,6,Rhineland Mysticism & the Friends of God,Original census text,187,5.3,79.1,False,6,yes,,Pre-Survey Candidate
+rhineland-mysticism-and-the-friends-of-god#0,documented story,6,"‘I May Err, but I Cannot Be a Heretic’",Original census text,246,15.5,45.6,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+rhineland-mysticism-and-the-friends-of-god#1,documented story,6,Elsbeth Stagel Steals the Servant’s Story,Original census text,223,15.1,52.5,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+devotio-moderna-brethren-of-the-common-life,tradition,6,Devotio Moderna / Brethren of the Common Life,Original census text,205,7.3,67.0,False,6,yes,,Pre-Survey Candidate
+devotio-moderna-brethren-of-the-common-life#0,documented story,6,Geert Grote Gives His House Away,Original census text,240,13.5,58.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+devotio-moderna-brethren-of-the-common-life#1,documented story,6,Salome Sticken Refuses to Be Called Holy,Original census text,247,19.6,40.8,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+hesychasm-and-the-palamite-synthesis,tradition,6,Hesychasm & the Palamite Synthesis,Original census text,158,6.6,70.8,False,6,yes,,Pre-Survey Candidate
+hesychasm-and-the-palamite-synthesis#0,documented story,6,Palamas Among the Turks,Original census text,249,15.0,49.5,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+lollardy,tradition,6,Lollardy,Original census text,187,6.4,68.2,False,6,yes,,Pre-Survey Candidate
+lollardy#0,documented story,6,William Thorpe Argues with the Archbishop,Original census text,249,13.6,52.9,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+lollardy#1,documented story,6,What Hawisia Moone Was Made to Say,Original census text,237,18.6,44.7,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-hussite-and-bohemian-brethren-movement,tradition,6,The Hussite & Bohemian Brethren Movement,Original census text,179,7.0,68.9,False,6,yes,,Pre-Survey Candidate
+the-hussite-and-bohemian-brethren-movement#0,documented story,6,The Sixth of July at Constance,Original census text,239,12.7,57.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-hussite-and-bohemian-brethren-movement#1,documented story,6,The Brethren at Kunvald Elect Their Own Priests by Lot,Original census text,238,16.0,51.6,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+the-ethiopian-monastic-flowering,tradition,6,The Ethiopian Monastic Flowering,Original census text,175,5.6,76.7,False,6,yes,,Pre-Survey Candidate
+the-ethiopian-monastic-flowering#0,documented story,6,Estifanos Will Not Bow to the King’s Cross,Original census text,232,17.5,38.3,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+the-ethiopian-monastic-flowering#1,documented story,6,The Council of Debre Mitmaq Concedes the Sabbath,Original census text,239,13.6,49.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+muscovite-monastic-christianity,tradition,6,Muscovite Monastic Christianity,Original census text,181,6.6,69.4,False,6,yes,,Pre-Survey Candidate
+muscovite-monastic-christianity#0,documented story,6,Stephen of Perm and the Shaman’s Ordeal,Original census text,237,11.6,63.3,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+muscovite-monastic-christianity#1,documented story,6,Nil Sorsky Stands Up at the Council of 1503,Original census text,239,12.9,55.9,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+observant-reform-and-popular-preaching,tradition,6,Observant Reform & Popular Preaching,Original census text,190,5.8,74.4,False,7,yes,,Pre-Survey Candidate
+observant-reform-and-popular-preaching#0,documented story,6,Bernardino Tells the Women of Siena to Stop Talking,Original census text,235,13.9,54.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+observant-reform-and-popular-preaching#1,documented story,6,Capistrano at Breslau,Original census text,250,13.1,49.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+late-medieval-lay-parish-piety,tradition,6,Late-Medieval Lay Parish Piety,Original census text,166,6.9,70.5,False,6,yes,,Pre-Survey Candidate
+late-medieval-lay-parish-piety#0,documented story,6,Alice Chester Pays for the Rood Loft,Original census text,245,18.8,46.3,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+taborite-radicalism,tradition,6,Taborite Radicalism,Original census text,182,6.9,72.9,False,5,yes,,Within Another World (A5)
+taborite-radicalism#0,documented story,6,‘Flee to the Mountains’: The Five Cities and the Date That Passed,Original census text,244,13.2,53.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+fraticelli-spiritual-franciscan-rigorists,tradition,6,Fraticelli (Spiritual Franciscan rigorists),Original census text,168,7.3,67.1,False,6,yes,,Within Another World (A5)
+fraticelli-spiritual-franciscan-rigorists#0,documented story,6,Na Prous Boneta Tells the Inquisitor Who She Is,Original census text,234,16.3,46.7,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+inquisition-record-sects-adamites-and-kin,tradition,6,Inquisition-Record 'Sects' (Adamites and kin),Original census text,133,6.9,71.6,False,3,yes,,Contested - Evidentiary
+latin-papal-church-avignon-to-lateran-v,tradition,6,The Latin Papal Church (Avignon to Fifth Lateran),Original census text,188,7.3,63.0,False,0,yes,,Pre-Survey Candidate
+latin-papal-church-avignon-to-lateran-v#0,documented story,6,"‘Be a Man, Father, Arise!’",Original census text,241,13.4,59.0,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+latin-papal-church-avignon-to-lateran-v#1,documented story,6,Julius II Rides Into Bologna,Original census text,244,16.6,48.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+byzantine-church-palaiologan,tradition,6,"The Byzantine Church, Palaiologan Era",Original census text,182,5.5,77.9,False,0,yes,,Pre-Survey Candidate
+byzantine-church-palaiologan#0,documented story,6,The Pope Asks Whether Mark Has Signed,Original census text,243,15.8,43.6,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+byzantine-church-palaiologan#1,documented story,6,‘Better the Turkish Turban Than the Latin Mitre’,Original census text,243,16.9,45.4,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+waldensians-in-the-alps,tradition,6,The Waldensians in the Alps,Original census text,162,5.4,77.0,False,0,yes,,Pre-Survey Candidate
+waldensians-in-the-alps#0,documented story,6,The Cave of the Val Louise,Original census text,248,15.6,44.5,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+church-of-the-east-timur-to-hakkari,tradition,6,The Church of the East — Timur's Catastrophe and the Northern Remnant,Original census text,174,7.3,70.2,False,0,yes,,Pre-Survey Candidate
+terminal-christian-nubia,tradition,6,Terminal Christian Nubia (Late Makuria and Dotawo),Original census text,151,5.9,73.1,False,0,yes,,Pre-Survey Candidate
+franciscan-order-era-6,tradition,6,The Franciscan Order — Spirituals Crisis to the Great Division,Original census text,171,6.6,71.9,False,0,yes,,Pre-Survey Candidate
+franciscan-order-era-6#0,documented story,6,The Night the Minister General Left Avignon,Original census text,248,16.4,39.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-bosnian-church,tradition,6,The Bosnian Church (Krstjani),Original census text,150,6.1,73.5,False,0,yes,,Pre-Survey Candidate
+the-bosnian-church#0,documented story,6,"What Gost Radin Left, and to Whom",Original census text,245,19.9,38.0,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+armenian-cilicia-after-the-kingdom,tradition,6,Armenian Christianity after the Kingdom (Sis to Etchmiadzin),Original census text,201,6.7,76.3,False,0,yes,,Pre-Survey Candidate
+armenian-cilicia-after-the-kingdom#0,documented story,6,Tovma Metsopetsi Brings the Catholicosate Home,Original census text,248,14.6,45.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+maronite-christianity-era-6,tradition,6,Maronite Christianity — the Union Formalized,Original census text,186,6.6,73.1,False,0,yes,,Pre-Survey Candidate
+st-thomas-christians-1300-1517,tradition,6,"St Thomas Christians, 1300-1517",Original census text,185,6.4,74.3,False,0,yes,,Pre-Survey Candidate
+st-thomas-christians-1300-1517#0,documented story,6,Four Bishops Write Home from Malabar,Original census text,250,17.0,46.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+lutheran-wittenberg-and-its-congregations,tradition,7,Lutheran Wittenberg & Its Congregations,Original census text,188,13.8,41.8,True,6,no,,Built & Live
+the-reformed-cities-zurich-and-geneva,tradition,7,The Reformed Cities - Zurich & Geneva,Original census text,128,12.7,48.6,True,6,no,,Built & Live
+the-anabaptist-movements,tradition,7,The Anabaptist Movements,Original census text,143,6.5,73.3,False,6,yes,,Pre-Survey Candidate
+the-anabaptist-movements#0,documented story,7,Dirk Willems Turns Back on the Ice,Original census text,241,12.5,57.8,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+the-anabaptist-movements#1,documented story,7,The Kingdom at Münster,Original census text,250,13.0,51.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-english-reformation-and-elizabethan-settleme,tradition,7,The English Reformation & Elizabethan Settlement,Original census text,147,11.4,55.3,True,6,yes,,Pre-Survey Candidate
+the-english-reformation-and-elizabethan-settleme#0,documented story,7,Cranmer Puts His Right Hand in the Fire First,Original census text,250,14.7,52.6,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+the-english-reformation-and-elizabethan-settleme#1,documented story,7,Morebath Hides the Vestments,Original census text,248,13.4,52.4,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-scottish-reformation-and-kirk,tradition,7,The Scottish Reformation & Kirk,Original census text,131,16.7,33.5,True,6,yes,,Pre-Survey Candidate
+the-scottish-reformation-and-kirk#0,documented story,7,Knox Makes the Queen Weep,Original census text,241,10.9,64.6,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-scottish-reformation-and-kirk#1,documented story,7,The Stool of Repentance at St Andrews,Original census text,240,16.7,35.5,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-huguenots,tradition,7,The Huguenots,Original census text,119,14.9,38.7,True,6,yes,,Pre-Survey Candidate
+the-huguenots#0,documented story,7,Charlotte Arbaleste Walks Out of Paris,Original census text,242,15.7,54.3,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-huguenots#1,documented story,7,Jean Migault’s Dragoons,Original census text,249,14.2,47.7,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+recusant-english-catholicism,tradition,7,Recusant English Catholicism,Original census text,110,11.7,49.3,True,6,yes,,Pre-Survey Candidate
+recusant-english-catholicism#0,documented story,7,Margaret Clitherow Refuses to Plead,Original census text,245,9.1,73.1,False,3,yes,,tier 2; from reference summaries; primary text not yet read
+recusant-english-catholicism#1,documented story,7,John Gerard Crosses the Moat on a Rope,Original census text,245,12.5,57.7,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+puritanism,tradition,7,Puritanism,Original census text,126,8.6,64.4,False,6,yes,,Pre-Survey Candidate
+puritanism#0,documented story,7,Nehemiah Wallington Tries to Die,Original census text,246,13.9,57.8,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+puritanism#1,documented story,7,Lady Hoby Writes Down Her Day,Original census text,247,14.9,50.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+dutch-further-reformation-and-refuge-culture,tradition,7,Dutch Further Reformation & Refuge Culture,Original census text,131,14.3,39.5,True,5,yes,,Pre-Survey Candidate
+dutch-further-reformation-and-refuge-culture#0,documented story,7,Anna Maria van Schurman Asks Whether a Christian Woman Should Study,Original census text,247,15.5,45.5,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-waldensian-reformed-union,tradition,7,The Waldensian-Reformed Union,Original census text,115,14.2,43.8,True,5,yes,,Pre-Survey Candidate
+the-waldensian-reformed-union#0,documented story,7,The Piedmontese Easter and Cromwell’s Envoy,Original census text,248,15.7,45.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-society-of-jesus,tradition,7,The Society of Jesus,Original census text,138,14.3,40.3,True,6,yes,,Pre-Survey Candidate
+the-society-of-jesus#0,documented story,7,Xavier Writes from Kagoshima,Original census text,234,11.1,61.6,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-society-of-jesus#1,documented story,7,"Brébeuf’s Instructions, and What Happened to Him",Original census text,243,12.1,62.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+tridentine-parish-renewal-borromean-milan,tradition,7,Tridentine Parish Renewal - Borromean Milan,Original census text,135,17.3,29.5,True,6,yes,,Pre-Survey Candidate
+tridentine-parish-renewal-borromean-milan#0,documented story,7,Borromeo Walks Barefoot Through the Plague,Original census text,231,14.7,47.4,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+tridentine-parish-renewal-borromean-milan#1,documented story,7,The Humiliati Try to Shoot the Archbishop at Prayer,Original census text,250,12.0,52.6,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+mission-born-christianities-kirishitan-japan-kon,tradition,7,Mission-Born Christianities (Kirishitan Japan; Kongo; China; New Spain/Andes),Original census text,153,11.4,51.6,True,6,yes,,Label - Assessed Per Body (A3)
+mission-born-christianities-kirishitan-japan-kon#0,documented story,7,Afonso of Kongo Writes to the King of Portugal About the Slave Traders,Original census text,249,12.9,57.4,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+mission-born-christianities-kirishitan-japan-kon#1,documented story,7,The Twenty-Six at Nagasaki,Original census text,250,12.3,62.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+mission-born-christianities-kirishitan-japan-kon#2,documented story,7,Guaman Poma Draws the Priests,Original census text,242,18.2,36.7,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+kongo-christianity-afonso-to-1650,tradition,7,"Kongo Christianity, Afonso I to 1650",Original census text,454,5.6,84.2,False,0,no,,Pre-Survey Candidate
+kirishitan-japan,tradition,7,Kirishitan Japan,Original census text,628,6.3,79.3,False,0,no,,Pre-Survey Candidate
+china-mission-born-christianity,tradition,7,Mission-Born Christianity in Ming China,Original census text,447,6.4,76.6,False,0,no,,Pre-Survey Candidate
+new-spain-and-andes-mission-born-christianity,tradition,7,Mission-Born Christianity in New Spain and the Andes,Original census text,488,5.2,82.7,False,0,no,,Pre-Survey Candidate
+anti-trinitarian-currents-servetus-polish-brethr,tradition,7,Anti-Trinitarian Currents (Servetus; Polish Brethren/Socinians; Transylvanian Unitarians),Original census text,108,11.9,56.8,True,6,yes,,Floor Question (register)
+anti-trinitarian-currents-servetus-polish-brethr#0,documented story,7,"Servetus at Champel, and Castellio’s Answer",Original census text,243,12.7,57.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+anti-trinitarian-currents-servetus-polish-brethr#1,documented story,7,Ferenc Dávid Is Imprisoned by the Unitarians,Original census text,246,14.9,44.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+schwenckfelders,tradition,7,Schwenckfelders,Original census text,118,13.4,50.3,True,5,yes,,Floor Question (register)
+schwenckfelders#0,documented story,7,The Standing Still,Original census text,247,14.6,50.8,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+family-of-love-and-spiritualists-franck-niclaes,tradition,7,"Family of Love & Spiritualists (Franck, Niclaes)",Original census text,120,8.1,64.0,False,6,yes,,Floor Question (register)
+family-of-love-and-spiritualists-franck-niclaes#0,documented story,7,Familists in the Yeomen of the Guard,Original census text,248,17.0,34.7,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+orthodoxy-under-the-ottomans-parish-millet-and-n,tradition,7,"Orthodoxy under the Ottomans - Parish, Millet & Neomartyrs",Original census text,133,13.7,35.5,True,6,yes,,Pre-Survey Candidate
+orthodoxy-under-the-ottomans-parish-millet-and-n#0,documented story,7,Jeremias II Asks the Lutherans to Stop Writing,Original census text,242,14.4,51.8,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+orthodoxy-under-the-ottomans-parish-millet-and-n#1,documented story,7,Cyril Lucaris Is Strangled on a Boat,Original census text,248,14.3,45.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+st-thomas-christians-under-portuguese-pressure-d,tradition,7,St. Thomas Christians under Portuguese Pressure - Diamper & the Coonan Cross,Original census text,127,6.6,72.0,False,6,yes,,Pre-Survey Candidate
+st-thomas-christians-under-portuguese-pressure-d#0,documented story,7,"The Bishop Who Never Arrived, and the Oath at the Bent Cross",Original census text,230,11.8,60.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+st-thomas-christians-under-portuguese-pressure-d#1,documented story,7,Diamper: The Synod That Burned the Books,Original census text,239,12.9,48.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+philippine-catholicism,tradition,7,Philippine Catholicism,Original census text,133,11.9,55.1,True,5,yes,,Pre-Survey Candidate
+philippine-catholicism#0,documented story,7,The Governor’s License and the Chinese Printer,Original census text,236,16.1,50.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+philippine-catholicism#1,documented story,7,The Archbishop and the Massacre of 1603,Original census text,230,12.5,56.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-union-of-brest-and-ruthenian-greek-catholic-,tradition,7,The Union of Brest & Ruthenian Greek Catholic Christianity,Original census text,133,12.0,55.5,True,6,yes,,Pre-Survey Candidate
+the-union-of-brest-and-ruthenian-greek-catholic-#0,documented story,7,"Vitebsk, 12 November 1623",Original census text,232,13.3,57.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-union-of-brest-and-ruthenian-greek-catholic-#1,documented story,7,"The Lament, and the Man Who Wrote It",Original census text,232,10.4,61.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-kyiv-mohyla-orthodox-revival,tradition,7,The Kyiv-Mohyla Orthodox Revival,Original census text,122,10.7,53.1,True,6,yes,,Pre-Survey Candidate
+the-kyiv-mohyla-orthodox-revival#0,documented story,7,Feed for the Sturgeon of the Dnieper,Original census text,223,15.6,48.4,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-kyiv-mohyla-orthodox-revival#1,documented story,7,Digging Up the Church of the Tithes,Original census text,221,12.9,57.3,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+the-tridentine-church,tradition,7,The Tridentine Church,Original census text,126,15.6,36.2,True,0,yes,,Pre-Survey Candidate
+the-tridentine-church#0,documented story,7,The Primate of Spain in the Inquisition’s Prison,Original census text,233,12.3,51.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-tridentine-church#1,documented story,7,The Last Day at Trent,Original census text,235,13.4,50.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-tridentine-church#2,documented story,7,Twenty-Eight Names in a Book at Brescia,Original census text,241,14.7,49.5,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+russian-church-stoglav-to-nikon,tradition,7,"The Russian Church, Stoglav to the Eve of Nikon",Original census text,146,14.2,43.7,True,0,yes,,Pre-Survey Candidate
+russian-church-stoglav-to-nikon#0,documented story,7,Letters Out of the Kremlin,Original census text,248,12.3,62.3,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+russian-church-stoglav-to-nikon#1,documented story,7,The Guest Who Could Not Leave,Original census text,239,11.6,58.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+russian-church-stoglav-to-nikon#2,documented story,7,The Hundred Chapters and the Two Fingers,Original census text,231,16.4,45.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+czech-churches-last-century,tradition,7,The Czech Churches' Last Century (Utraquists and Unitas),Original census text,150,18.2,28.4,True,1,yes,,Pre-Survey Candidate
+czech-churches-last-century#0,documented story,7,Twenty-Seven on the Old Town Square,Original census text,238,14.7,49.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+czech-churches-last-century#1,documented story,7,The Bequest of the Dying Mother,Original census text,237,13.7,56.3,True,3,stale,,tier 1; from reference summaries; primary text not yet read
+ethiopian-christianity-gragn-to-fasilides,tradition,7,Ethiopian Christianity — Gragn to Fasilides,Original census text,116,11.5,52.6,True,0,yes,,Pre-Survey Candidate
+ethiopian-christianity-gragn-to-fasilides#0,documented story,7,‘We Restore to You the Faith of Your Forefathers’,Original census text,233,8.5,68.1,False,4,yes,,tier 1; from reference summaries; primary text not yet read
+ethiopian-christianity-gragn-to-fasilides#1,documented story,7,The Emperor’s Confession of Faith,Original census text,247,12.7,58.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-remonstrants-and-dort,tradition,7,The Remonstrants and Dort,Original census text,131,11.3,51.1,True,0,yes,,Pre-Survey Candidate
+the-remonstrants-and-dort#0,documented story,7,"‘Dimittimini, Exite!’",Original census text,250,9.9,60.3,False,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-remonstrants-and-dort#1,documented story,7,"A Brotherhood in Exile, and a Church That Could Not Be Seen from the Street",Original census text,220,14.0,49.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+scandinavian-reformation-kingdoms,tradition,7,The Scandinavian Reformation Kingdoms,Original census text,125,11.3,51.2,True,0,yes,,Pre-Survey Candidate
+scandinavian-reformation-kingdoms#0,documented story,7,"Skálholt, 7 November 1550",Original census text,240,12.3,61.4,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+scandinavian-reformation-kingdoms#1,documented story,7,The Bishop’s Speech to the Parish,Original census text,242,15.3,56.4,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+scandinavian-reformation-kingdoms#2,documented story,7,The King Condemns His Reformers,Original census text,229,11.1,65.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+armenian-christianity-new-julfa,tradition,7,Armenian Christianity — Etchmiadzin and New Julfa,Original census text,122,17.4,42.7,True,0,yes,,Pre-Survey Candidate
+armenian-christianity-new-julfa#0,documented story,7,Type Cut by Hand in New Julfa,Original census text,232,9.8,69.5,False,4,yes,,tier 1; from reference summaries; primary text not yet read
+armenian-christianity-new-julfa#1,documented story,7,The Stones of the Altar Carried to Isfahan,Original census text,240,12.8,56.3,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+carmelite-reform-and-spanish-mystics,tradition,7,The Carmelite Reform and the Spanish Mystics,Original census text,142,8.9,66.7,False,0,yes,,Pre-Survey Candidate
+carmelite-reform-and-spanish-mystics#0,documented story,7,A Princess Denounces a Book,Original census text,241,11.3,60.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+carmelite-reform-and-spanish-mystics#1,documented story,7,Nine Months in a Cupboard at Toledo,Original census text,246,13.6,60.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+church-of-the-east-schism-of-1552,tradition,7,The Church of the East — the Schism of 1552,Original census text,116,14.6,39.3,True,0,yes,,Within Another World (A5)
+church-of-the-east-schism-of-1552#0,documented story,7,Sulaqa Goes to Rome,Original census text,246,17.8,39.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-quakers-religious-society-of-friends,tradition,8,The Quakers (Religious Society of Friends),Original census text,154,12.7,50.1,True,6,yes,,Pre-Survey Candidate
+the-quakers-religious-society-of-friends#0,documented story,8,James Nayler Rides into Bristol,Original census text,241,10.6,65.3,True,4,stale,,tier 1; from reference summaries; primary text not yet read
+the-quakers-religious-society-of-friends#1,documented story,8,"Germantown, 1688: A Protest the Meetings Set Aside",Original census text,239,23.6,30.8,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-quakers-religious-society-of-friends#2,documented story,8,"The Bill of Sale John Woolman Wrote, and the One He Refused",Original census text,243,13.8,57.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+german-pietism-spener-francke-halle,tradition,8,"German Pietism - Spener, Francke, Halle",Original census text,182,10.6,58.7,True,7,yes,,Pre-Survey Candidate
+german-pietism-spener-francke-halle#0,documented story,8,Four Thalers Sixteen Groschen,Original census text,246,13.8,57.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+german-pietism-spener-francke-halle#1,documented story,8,The Missionary in the Commandant’s Prison,Original census text,244,16.5,47.6,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+radical-pietism-and-the-brethren-dunkers-ephrata,tradition,8,"Radical Pietism & the Brethren (Dunkers, Ephrata)",Original census text,148,21.7,25.2,True,6,yes,,Pre-Survey Candidate
+radical-pietism-and-the-brethren-dunkers-ephrata#0,documented story,8,"Eight in the Eder, and the Name Never Told",Original census text,247,11.8,64.3,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+radical-pietism-and-the-brethren-dunkers-ephrata#1,documented story,8,The Printer Marched to Valley Forge,Original census text,239,11.9,61.4,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+radical-pietism-and-the-brethren-dunkers-ephrata#2,documented story,8,Ephrata Nurses the Army,Original census text,228,13.3,44.9,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+the-moravian-church-at-herrnhut,tradition,8,The Moravian Church at Herrnhut,Original census text,407,4.9,79.6,False,10,yes,,Pre-Survey Candidate
+the-moravian-church-at-herrnhut#0,documented story,8,"The Count on St Thomas, 1739",Original census text,246,13.0,55.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-moravian-church-at-herrnhut#1,documented story,8,"The Sifting Time, and the Letter from London",Original census text,242,17.7,40.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-methodist-revival,tradition,8,The Methodist Revival,Original census text,178,11.6,57.2,True,6,yes,,Pre-Survey Candidate
+the-methodist-revival#0,documented story,8,White Gutters on Black Cheeks,Original census text,232,12.6,63.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-methodist-revival#1,documented story,8,Whitefield Asks for Slaves,Original census text,245,12.3,54.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-methodist-revival#2,documented story,8,"‘The Best of All Is, God Is with Us’",Original census text,249,9.7,69.8,False,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-evangelical-awakening-in-new-england,tradition,8,The Evangelical Awakening in New England,Original census text,166,6.8,69.4,False,6,yes,,Pre-Survey Candidate
+the-evangelical-awakening-in-new-england#0,documented story,8,The Sabbath Morning Joseph Hawley Cut His Throat,Original census text,248,17.4,43.8,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-evangelical-awakening-in-new-england#1,documented story,8,Davenport’s Bonfire on the New London Wharf,Original census text,244,13.0,55.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-evangelical-awakening-in-new-england#2,documented story,8,Northampton Dismisses Its Minister,Original census text,241,14.9,47.7,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-old-believers,tradition,8,The Old Believers,Original census text,163,15.1,43.9,True,6,yes,,Pre-Survey Candidate
+the-old-believers#0,documented story,8,"‘Until Our Very Death, Markovna’",Original census text,246,8.5,70.7,False,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-old-believers#1,documented story,8,The Monastery That Held Out for Eight Years,Original census text,250,12.9,56.6,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-old-believers#2,documented story,8,"The Burnings, and the Archpriest’s Blessing",Original census text,245,17.3,43.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-hesychast-revival-paisius-and-the-philokalia,tradition,8,The Hesychast Revival - Paisius & the Philokalia,Original census text,136,21.2,22.1,True,6,yes,,Pre-Survey Candidate
+the-hesychast-revival-paisius-and-the-philokalia#0,documented story,8,The Manuscripts at the Skete of St Basil,Original census text,245,13.2,62.6,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+the-hesychast-revival-paisius-and-the-philokalia#1,documented story,8,The Kollyvades Driven from the Mountain,Original census text,249,14.4,45.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+port-royal-jansenism,tradition,8,Port-Royal Jansenism,Original census text,170,12.9,53.4,True,6,yes,,Pre-Survey Candidate
+port-royal-jansenism#0,documented story,8,The Paper Sewn into Pascal’s Coat,Original census text,248,7.7,71.5,False,6,yes,,tier 1; from reference summaries; primary text not yet read
+port-royal-jansenism#1,documented story,8,"‘Pure as Angels, Proud as Devils’",Original census text,249,17.9,42.0,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-welsh-revival-tradition,tradition,8,The Welsh Revival Tradition,Original census text,140,12.9,52.2,True,6,yes,,Pre-Survey Candidate
+the-welsh-revival-tradition#0,documented story,8,The Breach of 1750,Original census text,245,17.5,40.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-welsh-revival-tradition#1,documented story,8,Mary Jones Walks to Bala,Original census text,248,10.6,67.8,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+the-antonian-movement-in-kongo,tradition,8,The Antonian Movement in Kongo,Original census text,121,10.3,56.9,True,5,yes,,Pre-Survey Candidate
+the-antonian-movement-in-kongo#0,documented story,8,The Last Week of Dona Beatriz,Original census text,241,12.4,59.1,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+shakers,tradition,8,Shakers,Original census text,151,12.8,47.9,True,6,yes,,Floor Question (register)
+shakers#0,documented story,8,Mother Ann in the Albany Jail,Original census text,250,14.6,53.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+shakers#1,documented story,8,Dragged Out Feet First at Petersham,Original census text,247,16.9,45.1,True,4,yes,,tier 3; from reference summaries; primary text not yet read
+swedenborgian-new-church,tradition,8,Swedenborgian New Church,Original census text,129,17.8,42.1,True,5,yes,,Floor Question (register)
+swedenborgian-new-church#0,documented story,8,The Gothenburg Heresy Trial,Original census text,235,15.3,43.5,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+swedenborgian-new-church#1,documented story,8,Seventy-Seven Signatures at Great East Cheap,Original census text,240,16.8,45.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+quietist-controversy-molinos-guyon,tradition,8,"Quietist Controversy (Molinos, Guyon)",Original census text,125,14.9,43.5,True,5,yes,,Within Another World (A5)
+quietist-controversy-molinos-guyon#0,documented story,8,Molinos Abjures at the Minerva,Original census text,237,15.0,46.6,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+quietist-controversy-molinos-guyon#1,documented story,8,Madame Guyon before the Lieutenant of Police,Original census text,242,15.3,46.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+camisard-prophetism,tradition,8,Camisard Prophetism,Original census text,146,9.6,62.6,False,5,yes,,Within Another World (A5)
+camisard-prophetism#0,documented story,8,The Night at Pont-de-Montvert,Original census text,243,16.4,51.8,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+camisard-prophetism#1,documented story,8,"Bunhill Fields, 25 May 1708",Original census text,239,12.5,57.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-baptists,tradition,8,The Baptists,Original census text,189,6.8,67.3,False,6,yes,,Pre-Survey Candidate
+the-baptists#0,documented story,8,"‘The King Is a Mortal Man, and Not God’",Original census text,249,15.1,49.1,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+the-baptists#1,documented story,8,Agnes Beaumont Rides behind Mr Bunyan,Original census text,249,14.2,56.6,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-baptists#2,documented story,8,George Liele Indentures Himself to Reach Jamaica,Original census text,250,14.8,50.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+colonial-latin-american-devotional-catholicism,tradition,8,Colonial Latin American Devotional Catholicism,Original census text,970,7.4,71.8,False,14,yes,,Pre-Survey Candidate
+colonial-latin-american-devotional-catholicism#0,documented story,8,Úrsula de Jesús Falls Down a Well,Original census text,246,10.5,67.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+colonial-latin-american-devotional-catholicism#1,documented story,8,"‘I, the Worst of All’",Original census text,244,13.2,54.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+colonial-latin-american-devotional-catholicism#2,documented story,8,The Extirpators and the Book They Left,Original census text,250,19.3,30.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+orthodoxy-under-the-ottomans-1650-1821,tradition,8,Orthodoxy under the Ottomans — the Second Act,Original census text,338,7.9,62.5,False,2,yes,,Pre-Survey Candidate
+orthodoxy-under-the-ottomans-1650-1821#0,documented story,8,The Monk Who Preached under a Wooden Cross,Original census text,245,16.1,51.3,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+orthodoxy-under-the-ottomans-1650-1821#1,documented story,8,The Patriarch Who Cursed the Revolt and Was Hanged for It,Original census text,245,17.8,38.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+catholic-church-ancien-regime,tradition,8,The Catholic Church of the Ancien Régime,Original census text,283,8.9,60.0,True,0,yes,,Pre-Survey Candidate
+catholic-church-ancien-regime#0,documented story,8,Sixteen Carmelites Sing to the Scaffold,Original census text,247,15.6,46.3,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+catholic-church-ancien-regime#1,documented story,8,The Last General in Castel Sant’Angelo,Original census text,235,14.1,51.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+catholic-church-ancien-regime#2,documented story,8,Liguori Signs What He Cannot Read,Original census text,243,16.7,35.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+restoration-georgian-church-of-england,tradition,8,The Restoration and Georgian Church of England,Original census text,171,11.5,54.6,True,0,yes,,Pre-Survey Candidate
+restoration-georgian-church-of-england#0,documented story,8,"The Seven Bishops, Acquitted and Then Deprived",Original census text,234,13.6,55.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+restoration-georgian-church-of-england#1,documented story,8,"SOCIETY, Branded on the Chest",Original census text,240,15.4,43.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+restoration-georgian-church-of-england#2,documented story,8,Parson Woodforde’s Christmas Dinner,Original census text,239,14.8,49.1,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+russian-church-nikon-to-holy-synod,tradition,8,The Russian Church — Nikon to the Holy Synod,Original census text,475,7.2,69.4,False,3,yes,,Pre-Survey Candidate
+russian-church-nikon-to-holy-synod#0,documented story,8,Nikon Takes Off His Vestments,Original census text,248,20.0,37.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+russian-church-nikon-to-holy-synod#1,documented story,8,"The Seal of Confession, by Imperial Decree",Original census text,247,15.8,43.8,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+russian-church-nikon-to-holy-synod#2,documented story,8,The Bishop Who Asked Forgiveness for Being Struck,Original census text,245,13.5,53.3,True,3,yes,,tier 3; from reference summaries; primary text not yet read
+church-of-the-desert-huguenots,tradition,8,The Church of the Desert,Original census text,166,12.2,49.2,True,0,yes,,Pre-Survey Candidate
+church-of-the-desert-huguenots#0,documented story,8,"The Last Pastor Hanged, and the Three Brothers",Original census text,250,14.4,54.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+church-of-the-desert-huguenots#1,documented story,8,The Synod in the Quarry,Original census text,247,17.1,44.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+church-of-the-desert-huguenots#2,documented story,8,Letters from the Tour de Constance,Original census text,247,14.6,53.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+melkite-greek-catholic-church,tradition,8,The Melkite Greek Catholic Split,Original census text,243,7.3,66.7,False,2,yes,,Pre-Survey Candidate
+melkite-greek-catholic-church#0,documented story,8,Patriarch Sylvester Comes to Aleppo,Original census text,243,15.9,42.8,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+armenian-apostolic-church-era-8,tradition,8,Armenian Apostolic Church — Etchmiadzin and Constantinople,Original census text,369,5.9,75.6,False,0,yes,,Pre-Survey Candidate
+armenian-christianity-era-8,tradition,8,Armenian Christianity — the Mekhitarists and the Catholic Patriarchate,Original census text,165,14.4,39.4,True,0,yes,,Pre-Survey Candidate
+armenian-christianity-era-8#0,documented story,8,The Priest Gomidas at Parmakkapı,Original census text,249,13.3,54.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+armenian-christianity-era-8#1,documented story,8,The Leper Island,Original census text,245,15.0,47.6,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+church-of-utrecht,tradition,8,The Church of Utrecht,Original census text,128,14.2,48.5,True,0,yes,,Pre-Survey Candidate
+church-of-utrecht#0,documented story,8,A Bishop on His Way to Persia,Original census text,248,14.8,43.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+english-old-dissent,tradition,8,English Old Dissent — Presbyterians and Congregationalists,Original census text,204,6.0,76.2,False,0,yes,,Pre-Survey Candidate
+english-old-dissent#0,documented story,8,The Farewell Sermons,Original census text,246,15.0,50.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+english-old-dissent#1,documented story,8,"‘Richard, Thou Art an Old Knave’",Original census text,240,13.4,58.8,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+english-old-dissent#2,documented story,8,Church and King Burn Priestley’s House,Original census text,238,15.9,50.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+early-american-unitarians-universalists,tradition,8,Early American Unitarians & Universalists,Original census text,126,13.1,44.0,True,0,yes,,Floor Question (register)
+early-american-unitarians-universalists#0,documented story,8,The Parish Sells the Universalists’ Silver,Original census text,250,17.6,41.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+early-american-unitarians-universalists#1,documented story,8,King’s Chapel Ordains Its Own Minister,Original census text,249,13.5,52.7,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+ruthenian-uniate-18th-century,tradition,8,The Ruthenian Uniate Church — Zamość to the Partitions,Original census text,321,8.9,62.0,False,1,yes,,Pre-Survey Candidate
+ruthenian-uniate-18th-century#0,documented story,8,"Uman, June 1768",Original census text,247,15.1,48.4,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+ruthenian-uniate-18th-century#1,documented story,8,The Bohohlasnyk at Pochaiv,Original census text,246,20.3,35.9,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+ruthenian-uniate-18th-century#2,documented story,8,The Ukase of 1794,Original census text,243,18.2,35.1,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+philippine-catholicism-era-8,tradition,8,Philippine Catholicism — Era-8 Segment,Original census text,171,16.4,36.6,True,0,yes,,Pre-Survey Candidate
+philippine-catholicism-era-8#0,documented story,8,"The Bishop, the Rebel and the Assassin",Original census text,249,18.2,38.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+philippine-catholicism-era-8#1,documented story,8,‘No More Oarsmen on the Pasig’,Original census text,246,16.7,37.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-black-church-in-america,tradition,9,The Black Church in America,Original census text,339,8.8,66.5,False,7,yes,,Pre-Survey Candidate
+the-black-church-in-america#0,documented story,9,The Nurses of 1793,Original census text,243,12.0,56.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-black-church-in-america#1,documented story,9,Nat Turner and the Silencing of the Black Pulpit,Original census text,245,9.9,62.9,False,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-second-great-awakening-and-camp-meeting-worl,tradition,9,The Second Great Awakening & Camp-Meeting Tradition,Original census text,135,15.7,41.9,True,6,yes,,Pre-Survey Candidate
+the-second-great-awakening-and-camp-meeting-worl#0,documented story,9,The Exercises at Cane Ridge,Original census text,244,13.1,55.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-second-great-awakening-and-camp-meeting-worl#1,documented story,9,"New Lebanon, 1827: The Old Revivalists Try to Stop the New",Original census text,246,12.3,55.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-stone-campbell-restoration-movement,tradition,9,The Stone-Campbell Restoration Movement,Original census text,161,11.4,52.9,True,6,yes,,Pre-Survey Candidate
+the-stone-campbell-restoration-movement#0,documented story,9,New Year's Day at Hill Street,Original census text,243,13.8,56.9,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+the-stone-campbell-restoration-movement#1,documented story,9,The Sand Creek Address and Declaration,Original census text,249,14.8,43.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-holiness-movement,tradition,9,The Holiness Movement,Original census text,163,17.9,38.2,True,6,yes,,Pre-Survey Candidate
+the-holiness-movement#0,documented story,9,"Hamilton, October 1857",Original census text,246,12.4,54.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-holiness-movement#1,documented story,9,"Brighton, and the Fall of Robert Pearsall Smith",Original census text,243,14.7,50.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-oxford-movement-and-anglo-catholic-revival,tradition,9,The Oxford Movement & Anglo-Catholic Revival,Original census text,169,15.4,43.1,True,6,yes,,Pre-Survey Candidate
+the-oxford-movement-and-anglo-catholic-revival#0,documented story,9,The Passionist Comes to Littlemore in the Rain,Original census text,250,12.3,61.7,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-oxford-movement-and-anglo-catholic-revival#1,documented story,9,Father Lowder in the Cholera,Original census text,243,16.4,49.4,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-oxford-movement-and-anglo-catholic-revival#2,documented story,9,Twenty Months in Lancaster Castle,Original census text,247,12.3,49.6,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-salvation-army,tradition,9,The Salvation Army,Original census text,148,13.2,50.3,True,6,yes,,Pre-Survey Candidate
+the-salvation-army#0,documented story,9,The Purchase of Eliza Armstrong,Original census text,243,8.6,69.0,False,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-salvation-army#1,documented story,9,The Skeleton Army at Hastings,Original census text,244,13.0,55.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-missionary-movement-s-native-churches-seramp,tradition,9,The Missionary Movement's Native Churches (Serampore India; Sierra Leone & the Niger; Pacific Islands; China Coast & CIM),Original census text,548,6.9,72.2,False,9,yes,,Pre-Survey Candidate
+the-missionary-movement-s-native-churches-seramp#0,documented story,9,Krishna Pal Goes into the Hooghly,Original census text,247,11.1,63.7,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-missionary-movement-s-native-churches-seramp#1,documented story,9,"Onitsha, August 1890",Original census text,246,10.7,57.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-missionary-movement-s-native-churches-seramp#2,documented story,9,"The Boxer Summer, and a Mission That Refused Its Damages",Original census text,251,14.3,47.0,True,4,stale,,tier 1; from reference summaries; primary text not yet read
+the-haugean-awakening,tradition,9,The Haugean Awakening,Original census text,127,6.4,71.4,False,5,yes,,Pre-Survey Candidate
+the-haugean-awakening#0,documented story,9,Let Out to Make Salt,Original census text,248,13.4,54.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-haugean-awakening#1,documented story,9,Ten Years to a Verdict,Original census text,246,9.1,68.2,False,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-reveil-and-inner-mission-awakening,tradition,9,The Reveil & Inner-Mission Awakening,Original census text,142,5.8,75.7,False,5,yes,,Pre-Survey Candidate
+the-reveil-and-inner-mission-awakening#0,documented story,9,‘Love Belongs to Me as Faith Does’,Original census text,244,14.8,50.6,True,5,yes,,tier 1; from reference summaries; primary text not yet read
+the-reveil-and-inner-mission-awakening#1,documented story,9,Monod Dismissed at Lyon,Original census text,246,12.8,51.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+restorationist-apocalyptic-ferment-and-adventism,tradition,9,Restorationist-Apocalyptic Ferment & Adventism,Original census text,139,19.0,20.2,True,6,yes,,Floor Question (register)
+restorationist-apocalyptic-ferment-and-adventism#0,documented story,9,"‘We Wept, and Wept, Till the Day Dawn’",Original census text,248,10.1,61.9,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+restorationist-apocalyptic-ferment-and-adventism#1,documented story,9,The Shut Door,Original census text,243,13.1,53.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-optina-elders-and-russian-ascetic-renewal,tradition,9,The Optina Elders & Russian Ascetic Renewal,Original census text,139,6.5,69.0,False,6,yes,,Pre-Survey Candidate
+the-optina-elders-and-russian-ascetic-renewal#0,documented story,9,The Bishop Forbids the Elder to Receive the People,Original census text,250,11.4,62.2,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+the-optina-elders-and-russian-ascetic-renewal#1,documented story,9,Shamordino,Original census text,250,12.3,54.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-kollyvades-and-greek-renewal,tradition,9,The Kollyvades & Greek Renewal,Original census text,162,12.1,49.0,True,5,yes,,Pre-Survey Candidate
+the-kollyvades-and-greek-renewal#0,documented story,9,Constantine of Hydra Prepares to Die,Original census text,246,17.2,43.3,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+the-kollyvades-and-greek-renewal#1,documented story,9,"Unseen Warfare, and Where It Came From",Original census text,240,14.5,51.3,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+coptic-revival-under-cyril-iv,tradition,9,The Coptic Revival — Cyril IV and After,Original census text,131,11.0,54.6,True,5,yes,,Pre-Survey Candidate
+coptic-revival-under-cyril-iv#0,documented story,9,The Press Received Like a Patriarch,Original census text,249,12.3,56.1,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+coptic-revival-under-cyril-iv#1,documented story,9,The Burned Icons and the Sudden Death,Original census text,247,11.7,59.5,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+latter-day-saints-lds,tradition,9,Latter-day Saints (LDS),Original census text,166,12.6,45.3,True,6,yes,,Floor Question (register)
+latter-day-saints-lds#0,documented story,9,Haun's Mill,Original census text,250,10.4,64.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+latter-day-saints-lds#1,documented story,9,The Upper Room of the Red Brick Store,Original census text,250,12.0,57.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+latter-day-saints-lds#2,documented story,9,Mountain Meadows,Original census text,248,10.0,56.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+jehovah-s-witnesses-bible-students,tradition,9,Jehovah's Witnesses (Bible Students),Original census text,167,6.2,74.9,False,5,yes,,Floor Question (register)
+jehovah-s-witnesses-bible-students#0,documented story,9,Mrs Russell Leaves the Watch Tower,Original census text,247,12.2,50.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+jehovah-s-witnesses-bible-students#1,documented story,9,The Colporteurs and the Date,Original census text,245,11.9,56.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+christian-science,tradition,9,Christian Science,Original census text,157,12.2,53.0,True,5,yes,,Floor Question (register)
+christian-science#0,documented story,9,The Fall on the Ice at Lynn,Original census text,244,14.1,54.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+christian-science#1,documented story,9,The Death of Lottie Corner,Original census text,250,11.5,56.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+christadelphians,tradition,9,Christadelphians,Original census text,144,13.8,46.1,True,5,yes,,Floor Question (register)
+christadelphians#0,documented story,9,A Name for the Draft Board,Original census text,243,10.3,60.3,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+christadelphians#1,documented story,9,The Inspiration Division,Original census text,249,13.3,48.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+catholic-apostolic-church-irvingites,tradition,9,Catholic Apostolic Church (Irvingites),Original census text,163,12.3,47.6,True,6,yes,,Floor Question (register)
+catholic-apostolic-church-irvingites#0,documented story,9,The Voice in the Church at Annan,Original census text,245,7.2,72.4,False,3,yes,,tier 1; from reference summaries; primary text not yet read
+catholic-apostolic-church-irvingites#1,documented story,9,Baxter Recants,Original census text,241,11.3,55.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+oneida-community,tradition,9,Oneida Community,Original census text,131,12.2,45.0,True,5,yes,,Floor Question (register)
+oneida-community#0,documented story,9,Tirzah Miller's Diary,Original census text,242,13.0,48.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+oneida-community#1,documented story,9,The Founder Crosses to Canada,Original census text,250,13.9,43.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+spiritualism-new-thought,tradition,9,Spiritualism / New Thought,Original census text,160,15.7,39.0,True,5,yes,,Outside Article 4 Scope
+korean-catholic-origins,tradition,9,Korean Catholic Origins,Original census text,214,10.6,60.6,True,7,yes,,Pre-Survey Candidate
+korean-catholic-origins#0,documented story,9,Yun Ji-chung Burns the Tablets,Original census text,243,11.4,56.1,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+korean-catholic-origins#1,documented story,9,What the Silk Letter Asked For,Original census text,250,9.8,64.9,False,4,yes,,tier 1; from reference summaries; primary text not yet read
+laestadianism-and-the-nordic-revivals,tradition,9,Laestadianism & the Nordic Revivals,Original census text,139,13.3,40.5,True,6,yes,,Pre-Survey Candidate
+laestadianism-and-the-nordic-revivals#0,documented story,9,"Kautokeino, 8 November 1852",Original census text,244,15.5,45.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+laestadianism-and-the-nordic-revivals#1,documented story,9,Raattamaa Finds the Keys,Original census text,248,13.4,53.8,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+plymouth-brethren-and-dispensational-formation,tradition,9,Plymouth Brethren & Dispensational Formation,Original census text,159,16.7,30.7,True,5,yes,,Pre-Survey Candidate
+plymouth-brethren-and-dispensational-formation#0,documented story,9,Not a Penny in Hand at Ashley Down,Original census text,243,13.6,59.3,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+plymouth-brethren-and-dispensational-formation#1,documented story,9,"The Bethesda Circular, and Ten Minutes at the Orphan House",Original census text,244,12.2,51.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-sunday-school-and-bible-institute-movement,tradition,9,The Sunday School & Bible-Institute Movement,Original census text,148,14.4,34.7,True,5,yes,,Pre-Survey Candidate
+the-sunday-school-and-bible-institute-movement#0,documented story,9,Sooty Alley,Original census text,249,11.3,62.1,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-sunday-school-and-bible-institute-movement#1,documented story,9,Emma Dryer Builds the School and Leaves It,Original census text,250,11.7,54.5,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-student-volunteer-movement-and-edinburgh-191,tradition,9,The Student Volunteer Movement & Edinburgh 1910,Original census text,163,12.7,52.0,True,5,yes,,Pre-Survey Candidate
+the-student-volunteer-movement-and-edinburgh-191#0,documented story,9,The Mount Hermon Hundred,Original census text,250,11.4,56.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-student-volunteer-movement-and-edinburgh-191#1,documented story,9,Latin America Left Off the Map,Original census text,243,13.1,49.0,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+indonesian-christianity,tradition,9,Indonesian Christianity,Original census text,163,12.2,55.2,True,6,yes,,Pre-Survey Candidate
+indonesian-christianity#0,documented story,9,The Mission Calls for the Army,Original census text,250,14.2,47.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+indonesian-christianity#1,documented story,9,Kiai Sadrach under Suspicion,Original census text,249,14.7,37.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+northeast-india-revivals-and-the-mar-thoma-refor,tradition,9,Northeast India Revivals & the Mar Thoma Reform,Original census text,159,16.3,33.1,True,5,yes,,Pre-Survey Candidate
+northeast-india-revivals-and-the-mar-thoma-refor#0,documented story,9,The Reformers Send to Mardin,Original census text,248,13.0,49.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+northeast-india-revivals-and-the-mar-thoma-refor#1,documented story,9,"Mairang, 1905",Original census text,249,15.7,44.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+orthodoxy-after-1821-balkan-autocephalies,tradition,9,Orthodoxy after 1821 — the National Churches,Original census text,244,6.0,72.3,False,2,yes,,Pre-Survey Candidate
+orthodoxy-after-1821-balkan-autocephalies#0,documented story,9,The Regency Closes the Monasteries,Original census text,244,12.2,49.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+orthodoxy-after-1821-balkan-autocephalies#1,documented story,9,The Epiphany Liturgy of 1872,Original census text,243,14.1,47.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+catholic-church-long-nineteenth-century,tradition,9,The Catholic Church of the Long Nineteenth Century,Original census text,378,7.5,68.1,False,0,yes,,Pre-Survey Candidate
+catholic-church-long-nineteenth-century#0,documented story,9,The Taking of Edgardo Mortara,Original census text,244,10.1,65.3,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+catholic-church-long-nineteenth-century#1,documented story,9,The Vote in the Storm,Original census text,249,12.1,50.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+catholic-church-long-nineteenth-century#2,documented story,9,Bernadette and the Commissioner,Original census text,234,11.3,65.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+victorian-church-of-england,tradition,9,The Victorian Church of England,Original census text,327,9.2,60.5,False,1,yes,,Pre-Survey Candidate
+victorian-church-of-england#0,documented story,9,William Ngidi’s Question,Original census text,249,14.4,45.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+victorian-church-of-england#1,documented story,9,Josephine Butler Against the Acts,Original census text,246,12.0,56.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+russian-church-synodal-century,tradition,9,The Russian Church — the Synodal Century,Original census text,296,8.5,60.5,False,3,yes,,Pre-Survey Candidate
+russian-church-synodal-century#0,documented story,9,The Pentateuch Burned at the Brickworks,Original census text,244,11.1,57.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+russian-church-synodal-century#1,documented story,9,The House of Industry at Kronstadt,Original census text,242,12.1,61.0,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+armenian-christianity-zartonk,tradition,9,Armenian Christianity — the Zartonk Century,Original census text,210,9.7,53.1,True,2,yes,,Pre-Survey Candidate
+armenian-christianity-zartonk#0,documented story,9,The Anathema of 1846,Original census text,246,14.0,48.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+armenian-christianity-zartonk#1,documented story,9,The Paper Ladle,Original census text,250,13.1,54.9,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+old-catholic-churches-union-of-utrecht,tradition,9,The Old Catholic Churches — Utrecht to the Union,Original census text,151,14.3,44.5,True,0,yes,,Pre-Survey Candidate
+old-catholic-churches-union-of-utrecht#0,documented story,9,"'As a Christian, as a Theologian, as a Historian, as a Citizen'",Original census text,250,12.0,52.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+old-catholic-churches-union-of-utrecht#1,documented story,9,The Bonn Conferences,Original census text,243,17.1,34.0,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+nineteenth-century-methodism,tradition,9,Nineteenth-Century Methodism,Original census text,162,15.6,39.5,True,0,yes,,Pre-Survey Candidate
+nineteenth-century-methodism#0,documented story,9,The Case of Bishop Andrew,Original census text,244,10.5,53.6,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+nineteenth-century-methodism#1,documented story,9,The Tolpuddle Preachers,Original census text,250,12.0,57.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+nineteenth-century-baptists,tradition,9,Nineteenth-Century Baptists,Original census text,131,14.0,41.9,True,0,yes,,Pre-Survey Candidate
+nineteenth-century-baptists#0,documented story,9,The Night at the Surrey Gardens Music Hall,Original census text,247,9.8,68.0,False,3,yes,,tier 1; from reference summaries; primary text not yet read
+nineteenth-century-baptists#1,documented story,9,"The Test Case, and the Answer from Boston",Original census text,250,11.4,50.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+nineteenth-century-quakerism-separations,tradition,9,Nineteenth-Century Quakerism — the Separations,Original census text,160,11.8,51.1,True,0,yes,,Pre-Survey Candidate
+nineteenth-century-quakerism-separations#0,documented story,9,The Clerk’s Table,Original census text,249,14.0,49.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+nineteenth-century-quakerism-separations#1,documented story,9,Behind the Bar at Freemasons’ Hall,Original census text,245,14.9,50.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+american-unitarianism-universalism-consolidations,tradition,9,American Unitarianism & Universalism — the Consolidations,Original census text,213,4.8,78.5,False,0,yes,,Floor Question (register)
+american-unitarianism-universalism-consolidations#0,documented story,9,The Divinity School Address,Original census text,248,15.5,46.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+american-unitarianism-universalism-consolidations#1,documented story,9,A Bible and a Knife,Original census text,247,12.7,58.5,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+ruthenian-greek-catholic-polotsk-to-galicia,tradition,9,The Ruthenian Greek Catholic Church — Polotsk to Galicia,Original census text,160,6.5,72.4,False,0,yes,,Pre-Survey Candidate
+ruthenian-greek-catholic-polotsk-to-galicia#0,documented story,9,"Pratulin, 24 January 1874",Original census text,243,14.2,46.3,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+ruthenian-greek-catholic-polotsk-to-galicia#1,documented story,9,The Almanac the Church Banned,Original census text,247,14.6,44.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+philippine-catholicism-gomburza-to-aglipay,tradition,9,Philippine Catholicism — Gomburza to the Aglipayan Schism,Original census text,471,7.2,68.3,False,2,yes,,Pre-Survey Candidate
+philippine-catholicism-gomburza-to-aglipay#0,documented story,9,The Morning at Bagumbayan,Original census text,246,11.8,59.2,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+philippine-catholicism-gomburza-to-aglipay#1,documented story,9,"Excommunicated, and the Assembly at Paniqui",Original census text,247,14.6,43.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+church-of-the-east-chaldean-consolidation,tradition,9,The Church of the East & the Chaldean Consolidation,Original census text,219,9.1,64.6,False,1,yes,,Pre-Survey Candidate
+church-of-the-east-chaldean-consolidation#0,documented story,9,The Mission House at Asheetha,Original census text,245,14.0,48.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+church-of-the-east-chaldean-consolidation#1,documented story,9,Patriarch Audo at the Council,Original census text,249,13.2,47.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+confessional-lutheran-revival-emigrations,tradition,9,The Confessional Lutheran Revival & the Emigrations,Original census text,159,5.2,74.3,False,0,yes,,Pre-Survey Candidate
+confessional-lutheran-revival-emigrations#0,documented story,9,Christmas Eve at Hönigern,Original census text,248,13.7,45.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+confessional-lutheran-revival-emigrations#1,documented story,9,Stephan Rowed Across the River,Original census text,250,11.0,55.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+malagasy-christianity,tradition,9,Malagasy Christianity — the Self-Carried Church,Original census text,158,9.6,60.5,False,0,yes,,Pre-Survey Candidate
+malagasy-christianity#0,documented story,9,The Eighteen of March 1849,Original census text,236,11.9,60.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+malagasy-christianity#1,documented story,9,The Kingdom Made to Pray,Original census text,250,14.1,49.0,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+east-african-christianity-uganda-martyrs,tradition,9,East African Christianity & the Uganda Martyrs,Original census text,160,16.9,40.5,True,0,yes,,Pre-Survey Candidate
+east-african-christianity-uganda-martyrs#0,documented story,9,The Battle of Mengo,Original census text,248,12.1,56.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+east-african-christianity-uganda-martyrs#1,documented story,9,Apolo at Mboga,Original census text,249,11.1,64.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+taiping-heavenly-kingdom,tradition,9,The Taiping Heavenly Kingdom,Original census text,178,13.5,49.9,True,0,yes,,Floor Question (register)
+taiping-heavenly-kingdom#0,documented story,9,The Tianjing Incident,Original census text,249,12.7,52.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+taiping-heavenly-kingdom#1,documented story,9,Roberts Leaves Nanjing,Original census text,250,12.0,57.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+japanese-christianity-hidden-emergence-meiji,tradition,9,Japanese Christianity — the Hidden Christians’ Emergence & the Meiji Church,Original census text,230,10.2,61.8,True,1,yes,,Pre-Survey Candidate
+japanese-christianity-hidden-emergence-meiji#0,documented story,9,The Fourth Fall of Urakami,Original census text,248,12.5,52.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+japanese-christianity-hidden-emergence-meiji#1,documented story,9,Nikolai Tells His Church to Pray for Japan,Original census text,242,10.7,60.6,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+haitian-church-rupture-to-concordat,tradition,9,The Haitian Church — Rupture to Concordat,Original census text,158,11.8,50.5,True,0,yes,,Pre-Survey Candidate
+haitian-church-rupture-to-concordat#0,documented story,9,The Coronation of Faustin I,Original census text,241,15.8,42.2,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+alaskan-mission-herman-veniaminov,tradition,9,The Alaskan Mission — Herman’s Decades & Veniaminov,Original census text,169,10.1,64.5,True,0,yes,,Pre-Survey Candidate
+alaskan-mission-herman-veniaminov#0,documented story,9,‘Do You Love God?’,Original census text,250,13.0,55.8,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+alaskan-mission-herman-veniaminov#1,documented story,9,Netsvetov on the Yukon,Original census text,247,13.0,55.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+nineteenth-century-latin-american-catholicism,tradition,9,Nineteenth-Century Latin American Catholicism,Original census text,364,8.9,61.0,False,3,yes,,Pre-Survey Candidate
+nineteenth-century-latin-american-catholicism#0,documented story,9,The Bishop of Olinda Goes to Prison,Original census text,249,13.5,47.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+nineteenth-century-latin-american-catholicism#1,documented story,9,‘God Does Not Die’,Original census text,250,12.7,52.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+ethiopian-christianity-tewodros-to-menelik,tradition,9,Ethiopian Christianity — Tewodros to Menelik,Original census text,245,5.2,79.2,False,0,yes,,Pre-Survey Candidate
+ethiopian-christianity-tewodros-to-menelik#0,documented story,9,The Missionaries Who Cast the Emperor's Mortar,Original census text,249,16.2,40.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+ethiopian-christianity-tewodros-to-menelik#1,documented story,9,The Baptism of Wollo,Original census text,249,13.2,49.6,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+dutch-neo-calvinism-secession-churches,tradition,9,Dutch Neo-Calvinism & the Secession Churches,Original census text,178,12.9,45.8,True,0,yes,,Pre-Survey Candidate
+dutch-neo-calvinism-secession-churches#0,documented story,9,"Ulrum, October 1834",Original census text,249,11.3,53.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+dutch-neo-calvinism-secession-churches#1,documented story,9,The Panel-Sawing,Original census text,249,14.4,45.6,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+russian-evangelicals-stundists,tradition,9,Russian Evangelicals — Stundists to the Baptist Union,Original census text,192,6.8,67.2,False,0,yes,,Pre-Survey Candidate
+russian-evangelicals-stundists#0,documented story,9,The Congress the Police Broke Up,Original census text,243,13.0,49.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+russian-evangelicals-stundists#1,documented story,9,‘An Especially Harmful Sect’,Original census text,249,18.0,27.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+azusa-street-and-early-pentecostalism,tradition,10,Azusa Street & Early Pentecostalism,Original census text,164,7.5,75.1,False,6,yes,,Pre-Survey Candidate
+azusa-street-and-early-pentecostalism#0,documented story,10,Parham Comes to Azusa Street,Original census text,248,12.6,58.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+azusa-street-and-early-pentecostalism#1,documented story,10,The Split of 1911 and the Clause of 1915,Original census text,248,12.9,56.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-1904-07-revival-family-wales-mukti-india-pyo,tradition,10,The 1904-07 Revival Family (Wales; Mukti India; Pyongyang Korea),Original census text,159,10.3,60.6,True,5,yes,,Pre-Survey Candidate
+the-1904-07-revival-family-wales-mukti-india-pyo#0,documented story,10,The Elder Confesses at Pyongyang,Original census text,243,16.7,46.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-1904-07-revival-family-wales-mukti-india-pyo#1,documented story,10,Evan Roberts Falls Silent,Original census text,250,13.4,53.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-east-african-revival-balokole,tradition,10,The East African Revival (Balokole),Original census text,141,15.0,36.7,True,6,yes,,Pre-Survey Candidate
+the-east-african-revival-balokole#0,documented story,10,The Mukono Expulsions,Original census text,243,12.8,51.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-east-african-revival-balokole#1,documented story,10,The Bishop Who Walked to Rwanda,Original census text,249,13.0,55.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+african-initiated-churches-harrist-aladura-zioni,tradition,10,African-Initiated Churches (Harrist; Aladura; Zionist/ZCC; Kimbanguist),Original census text,257,7.5,72.6,False,11,stale,,Pre-Survey Candidate
+african-initiated-churches-harrist-aladura-zioni#0,documented story,10,Kimbangu before the Military Court,Original census text,249,15.5,45.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+african-initiated-churches-harrist-aladura-zioni#1,documented story,10,"Christianah Abiodun’s Trance, and What Became of Her",Original census text,249,12.8,58.0,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-chinese-church-indigenous-and-suffering,tradition,10,The Chinese Church - Indigenous & Suffering,Original census text,181,6.7,69.1,False,6,yes,,Pre-Survey Candidate
+the-chinese-church-indigenous-and-suffering#0,documented story,10,‘I Am Peter’,Original census text,250,11.6,59.7,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+the-chinese-church-indigenous-and-suffering#1,documented story,10,Watchman Nee’s Last Note,Original census text,248,14.8,42.5,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+the-confessing-church,tradition,10,The Confessing Church,Original census text,152,12.4,50.4,True,6,yes,,Pre-Survey Candidate
+the-confessing-church#0,documented story,10,"Stuttgart, October 1945",Original census text,249,13.8,51.7,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+catholic-lay-renewal-worlds-catholic-worker-foco,tradition,10,Catholic Lay Renewal Traditions (Catholic Worker; Focolare; Charismatic Renewal; L'Arche),Original census text,187,12.0,48.4,True,8,yes,,Pre-Survey Candidate
+catholic-lay-renewal-worlds-catholic-worker-foco#0,documented story,10,Dorothy Day Sits in the Park,Original census text,242,12.6,57.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+latin-american-base-communities,tradition,10,Latin American Base Communities,Original census text,156,12.3,51.1,True,6,yes,,Pre-Survey Candidate
+latin-american-base-communities#0,documented story,10,The End of Solentiname,Original census text,242,13.7,49.0,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+latin-american-base-communities#1,documented story,10,The Road to El Paisnal,Original census text,214,15.4,47.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+emigre-orthodoxy-and-the-paris-school,tradition,10,Emigre Orthodoxy & the Paris School,Original census text,158,11.9,53.4,True,5,yes,,Pre-Survey Candidate
+emigre-orthodoxy-and-the-paris-school#0,documented story,10,The Condemnations of 1935,Original census text,249,17.0,34.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+emigre-orthodoxy-and-the-paris-school#1,documented story,10,Mother Maria at the Vélodrome d’Hiver,Original census text,249,12.2,55.4,True,3,yes,,tier 2; from reference summaries; primary text not yet read
+the-coptic-monastic-and-sunday-school-revival,tradition,10,The Coptic Monastic & Sunday-School Revival,Original census text,122,10.8,53.1,True,4,yes,,Pre-Survey Candidate
+the-coptic-monastic-and-sunday-school-revival#0,documented story,10,The Deacon Who Taught the Bishops,Original census text,223,13.1,56.2,True,5,yes,,tier 1; from reference summaries; primary text not yet read
+the-coptic-monastic-and-sunday-school-revival#1,documented story,10,The Patriarch Sent to the Desert,Original census text,250,14.6,44.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+global-south-pentecostal-christianity,tradition,10,Global South Pentecostal Christianity,Original census text,148,6.3,71.0,False,7,yes,,Pre-Survey Candidate
+global-south-pentecostal-christianity#0,documented story,10,Two Swedes Sail for Pará,Original census text,249,12.5,59.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+persecuted-church-worlds-of-the-communist-era-in,tradition,10,Persecuted-Church Traditions of the Communist Era (Initsiativniki Baptists; Romania's Lord's Army),Original census text,144,12.8,43.6,True,5,yes,,Pre-Survey Candidate
+persecuted-church-worlds-of-the-communist-era-in#0,documented story,10,The Council of Prisoners’ Relatives,Original census text,244,15.6,43.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+persecuted-church-worlds-of-the-communist-era-in#1,documented story,10,Trifa Buried Without His Vestments,Original census text,249,14.6,44.6,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+messianic-judaism,tradition,10,Messianic Judaism,Original census text,164,12.4,45.5,True,6,yes,,Pre-Survey Candidate
+messianic-judaism#0,documented story,10,The Vote at Messiah College,Original census text,246,13.8,50.5,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+messianic-judaism#1,documented story,10,Beresford v. Minister of the Interior,Original census text,241,11.5,54.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+ecumenical-community-worlds-taize-and-iona,tradition,10,Ecumenical Community Traditions - Taize & Iona,Original census text,126,6.6,66.6,False,5,yes,,Pre-Survey Candidate
+ecumenical-community-worlds-taize-and-iona#0,documented story,10,The Evening of 16 August 2005,Original census text,218,12.6,58.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+ecumenical-community-worlds-taize-and-iona#1,documented story,10,The Craftsmen and the Ministers on Iona,Original census text,248,15.6,44.5,True,3,yes,,tier 1; from reference summaries; primary text not yet read
+oneness-pentecostalism,tradition,10,Oneness Pentecostalism,Original census text,203,4.3,81.8,False,6,yes,,Floor Question (register)
+oneness-pentecostalism#0,documented story,10,"St Louis, October 1916",Original census text,245,8.4,67.6,False,5,yes,,tier 1; from reference summaries; primary text not yet read
+oneness-pentecostalism#1,documented story,10,The White Ministers Leave the Pentecostal Assemblies of the World,Original census text,249,15.5,46.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+iglesia-ni-cristo-the-way-international-unificat,tradition,10,The Way International; Unification Church; La Luz del Mundo,Original census text,122,6.0,72.1,False,5,yes,,Floor Question (register)
+iglesia-ni-cristo-the-way-international-unificat#0,documented story,10,Two Thousand Couples and a Tax Trial,Original census text,221,12.8,50.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+branch-davidians-and-apocalyptic-splinters,tradition,10,Branch Davidians & Apocalyptic Splinters,Original census text,133,12.3,51.1,True,4,yes,,Floor Question (register)
+branch-davidians-and-apocalyptic-splinters#0,documented story,10,The Seals Left Unwritten,Original census text,244,10.0,62.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+progressive-christianity-a-broad-label-not-one-m,tradition,10,"Progressive Christianity (a broad label, not one movement)",Original census text,148,10.2,48.3,True,4,yes,,Label - Assessed Per Body (A3)
+the-sayfo-and-the-syriac-diaspora,tradition,10,The Sayfo & the Syriac Diaspora,Original census text,153,11.4,50.1,True,5,yes,,Pre-Survey Candidate
+the-sayfo-and-the-syriac-diaspora#0,documented story,10,Shall This Nation Die?,Original census text,240,10.9,55.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-sayfo-and-the-syriac-diaspora#1,documented story,10,The Patriarch Shot at His Own Door,Original census text,242,12.1,54.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+modern-ethiopian-and-eritrean-christianity,tradition,10,Modern Ethiopian & Eritrean Christianity,Original census text,163,14.1,39.0,True,6,yes,,Pre-Survey Candidate
+modern-ethiopian-and-eritrean-christianity#0,documented story,10,Debre Libanos,Original census text,233,13.2,50.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+modern-ethiopian-and-eritrean-christianity#1,documented story,10,Two Churchmen the Derg Killed,Original census text,246,13.0,49.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-ukrainian-greek-catholic-underground,tradition,10,The Ukrainian Greek Catholic Underground,Original census text,180,9.2,62.3,False,6,yes,,Pre-Survey Candidate
+the-ukrainian-greek-catholic-underground#0,documented story,10,A Council Without Bishops,Original census text,245,11.5,54.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-ukrainian-greek-catholic-underground#1,documented story,10,"Eighteen Years, Then a Train to Rome",Original census text,249,12.3,55.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-russian-new-martyrs-and-the-catacomb-church,tradition,10,The Russian New Martyrs & the Catacomb Church,Original census text,151,12.9,44.7,True,5,yes,,Pre-Survey Candidate
+the-russian-new-martyrs-and-the-catacomb-church#0,documented story,10,Carried to Butovo on a Stretcher,Original census text,245,13.0,49.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-russian-new-martyrs-and-the-catacomb-church#1,documented story,10,Your Joys Are Our Joys,Original census text,237,13.6,48.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-post-vatican-ii-parish-world,tradition,10,The Post-Vatican-II Parish Tradition,Original census text,138,14.1,39.1,True,6,yes,,Pre-Survey Candidate
+the-post-vatican-ii-parish-world#0,documented story,10,The First Sunday in Italian,Original census text,250,14.6,53.6,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-post-vatican-ii-parish-world#1,documented story,10,Operation Survival,Original census text,242,11.8,51.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+lausanne-era-global-evangelicalism,tradition,10,Lausanne-Era Global Evangelicalism,Original census text,150,14.1,45.5,True,13,yes,,Pre-Survey Candidate
+lausanne-era-global-evangelicalism#0,documented story,10,The Gospel Has No Nationality,Original census text,248,13.8,44.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+lausanne-era-global-evangelicalism#1,documented story,10,Two Hundred Empty Seats,Original census text,237,14.7,41.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+african-diaspora-and-reverse-mission-churches-in,tradition,10,African Diaspora & Reverse-Mission Churches in Europe,Original census text,120,9.7,51.4,True,4,yes,,Pre-Survey Candidate
+african-diaspora-and-reverse-mission-churches-in#0,documented story,10,Seven People in a Kyiv Flat,Original census text,233,14.6,48.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+african-diaspora-and-reverse-mission-churches-in#1,documented story,10,The Regulator and the Birthday,Original census text,225,16.9,30.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+ratana-church-and-pacific-adjustment-movements,tradition,10,Ratana Church & Pacific Adjustment Movements,Original census text,151,6.2,73.2,False,5,yes,,Floor Question (register)
+ratana-church-and-pacific-adjustment-movements#0,documented story,10,The Petition Nobody Would Receive,Original census text,246,12.9,52.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+ratana-church-and-pacific-adjustment-movements#1,documented story,10,"A Potato, a Watch, a Tiki and a Feather",Original census text,234,8.9,63.5,False,4,yes,,tier 2; from reference summaries; primary text not yet read
+the-armenian-church-after-the-genocide-medz-yegh,tradition,10,The Armenian Church after the Genocide (Medz Yeghern),Original census text,116,8.7,60.5,False,4,yes,,Pre-Survey Candidate
+the-armenian-church-after-the-genocide-medz-yegh#0,documented story,10,Christmas Eve at Holy Cross,Original census text,235,14.3,50.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-armenian-church-after-the-genocide-medz-yegh#1,documented story,10,The Empty Throne at Etchmiadzin,Original census text,242,11.4,55.7,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+the-emerging-church-and-post-evangelical-movemen,tradition,10,The Emerging Church & Post-Evangelical Movement,Original census text,136,13.0,47.9,True,8,yes,,Pre-Survey Candidate
+the-emerging-church-and-post-evangelical-movemen#0,documented story,10,Church in the Upstairs Room of a Pub,Original census text,248,12.6,53.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+dispensational-prophecy-culture,tradition,10,Dispensational Prophecy Culture,Original census text,152,11.0,59.2,True,5,yes,,Pre-Survey Candidate
+dispensational-prophecy-culture#0,documented story,10,Eighty-Eight Reasons,Original census text,245,11.9,51.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+dispensational-prophecy-culture#1,documented story,10,The Notes at the Foot of the Page,Original census text,247,17.1,33.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-megachurch-and-seeker-movement,tradition,10,The Megachurch & Seeker Movement,Original census text,156,10.4,58.8,True,6,yes,,Pre-Survey Candidate
+the-megachurch-and-seeker-movement#0,documented story,10,The Wake-Up Call,Original census text,246,12.5,53.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-narrative-kingdom-renewal-the-bible-as-one-s,tradition,10,The Narrative-Kingdom Renewal (the Bible as one story fulfilled in Jesus),Original census text,119,9.3,61.3,False,4,yes,,Pre-Survey Candidate
+the-narrative-kingdom-renewal-the-bible-as-one-s#0,documented story,10,"Home by Bus, Then Winson Green",Original census text,240,11.4,64.9,True,6,yes,,tier 1; from reference summaries; primary text not yet read
+fundamentalism-1910-1970s,tradition,10,Fundamentalism,Original census text,147,8.7,57.6,True,10,yes,,Pre-Survey Candidate
+fundamentalism-1910-1970s#0,documented story,10,Bryan on the Lawn,Original census text,249,10.6,63.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+fundamentalism-1910-1970s#1,documented story,10,The Active Obedience of Christ,Original census text,248,9.3,61.6,False,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-social-gospel,tradition,10,The Social Gospel,Original census text,133,12.3,51.5,True,5,yes,,Pre-Survey Candidate
+the-social-gospel#0,documented story,10,The Children's Funerals,Original census text,242,10.4,63.8,True,5,yes,,tier 1; from reference summaries; primary text not yet read
+the-social-gospel#1,documented story,10,The Newspaper Jesus Would Edit,Original census text,246,12.6,52.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-mainline-century-liberal-and-neo-orthodox,tradition,10,The Mainline Century — Liberal Protestantism & Neo-Orthodoxy,Original census text,149,10.7,53.5,True,7,yes,,Pre-Survey Candidate
+the-mainline-century-liberal-and-neo-orthodox#0,documented story,10,Shall the Fundamentalists Win?,Original census text,249,10.1,58.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-mainline-century-liberal-and-neo-orthodox#1,documented story,10,The Inaugural That Went to Trial,Original census text,247,13.7,50.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+new-calvinism-young-restless-reformed,tradition,10,"New Calvinism (Young, Restless, Reformed)",Original census text,145,10.5,53.9,True,5,yes,,Pre-Survey Candidate
+new-calvinism-young-restless-reformed#0,documented story,10,The Sunday After,Original census text,224,13.2,55.9,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+indonesian-christianity-the-independent-century,tradition,10,Indonesian Christianity — the Independent Century,Original census text,157,10.7,51.9,True,5,yes,,Pre-Survey Candidate
+indonesian-christianity-the-independent-century#0,documented story,10,The Night at Soe,Original census text,237,13.3,51.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+indonesian-christianity-the-independent-century#1,documented story,10,Two Million in Six Years,Original census text,234,14.1,45.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+northeast-india-and-mar-thoma-twentieth-century,tradition,10,Northeast India & the Mar Thoma Church — the 20th Century,Original census text,132,15.7,39.4,True,4,yes,,Pre-Survey Candidate
+northeast-india-and-mar-thoma-twentieth-century#0,documented story,10,The Church Leaders' Committee and the Accord,Original census text,252,12.5,53.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+northeast-india-and-mar-thoma-twentieth-century#1,documented story,10,The Sadhu on the Sandbed,Original census text,235,14.8,48.2,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+the-malankara-churches-orthodox-and-jacobite,tradition,10,The Malankara Churches — Orthodox & Jacobite,Original census text,122,13.3,40.6,True,4,yes,,Pre-Survey Candidate
+the-malankara-churches-orthodox-and-jacobite#0,documented story,10,A Deposed Patriarch at Niranam,Original census text,245,13.0,41.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-malankara-churches-orthodox-and-jacobite#1,documented story,10,One Generation of Peace,Original census text,237,15.7,32.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-georgian-orthodox-church-restored,tradition,10,The Georgian Orthodox Church Restored,Original census text,142,12.2,40.7,True,3,yes,,Pre-Survey Candidate
+the-georgian-orthodox-church-restored#0,documented story,10,"Mtskheta, Then a Cell at Martkopi",Original census text,233,8.9,60.2,False,3,yes,,tier 1; from reference summaries; primary text not yet read
+the-georgian-orthodox-church-restored#1,documented story,10,My Soul Belongs to God,Original census text,242,12.6,47.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+churches-of-christ-twentieth-century,tradition,10,Churches of Christ,Original census text,149,12.4,43.0,True,5,yes,,Pre-Survey Candidate
+churches-of-christ-twentieth-century#0,documented story,10,The Tent Meetings of Marshall Keeble,Original census text,249,11.6,55.3,True,5,yes,,tier 1; from reference summaries; primary text not yet read
+churches-of-christ-twentieth-century#1,documented story,10,The Quarantine,Original census text,249,13.8,40.2,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+disciples-of-christ-and-independent-christian-churches,tradition,10,Disciples of Christ & the Independent Christian Churches,Original census text,119,14.6,40.4,True,4,yes,,Pre-Survey Candidate
+disciples-of-christ-and-independent-christian-churches#0,documented story,10,The Design,Original census text,250,12.9,46.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+disciples-of-christ-and-independent-christian-churches#1,documented story,10,A Congregation in Good Standing,Original census text,245,12.7,46.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-black-church-in-the-twentieth-century,tradition,10,The Black Church in the Twentieth Century,Original census text,142,12.5,54.9,True,4,yes,,Pre-Survey Candidate
+the-black-church-in-the-twentieth-century#0,documented story,10,"Kansas City, 1961",Original census text,247,9.2,60.7,False,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-black-church-in-the-twentieth-century#1,documented story,10,The Love That Forgives,Original census text,248,10.8,65.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+seventh-day-adventist-church-twentieth-century,tradition,10,The Seventh-day Adventist Church in the 20th Century,Original census text,202,11.8,49.7,True,5,yes,,Pre-Survey Candidate
+seventh-day-adventist-church-twentieth-century#0,documented story,10,Questions on Doctrine,Original census text,245,9.9,57.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+seventh-day-adventist-church-twentieth-century#1,documented story,10,Glacier View,Original census text,229,11.7,50.4,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+charismatic-renewal-and-the-jesus-movement,tradition,10,Charismatic Renewal & the Jesus Movement,Original census text,144,13.8,45.1,True,9,yes,,Pre-Survey Candidate
+charismatic-renewal-and-the-jesus-movement#0,documented story,10,Nine O'Clock in the Morning,Original census text,250,12.5,53.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+charismatic-renewal-and-the-jesus-movement#1,documented story,10,The Preacher Two Movements Forgot,Original census text,244,10.5,62.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-ecumenical-movement-and-the-wcc,tradition,10,The Ecumenical Movement & the World Council of Churches,Original census text,178,6.0,74.6,False,7,yes,,Pre-Survey Candidate
+the-ecumenical-movement-and-the-wcc#0,documented story,10,"Lausanne, 1927",Original census text,243,11.5,55.5,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-ecumenical-movement-and-the-wcc#1,documented story,10,The Special Fund,Original census text,256,13.2,49.0,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-catholic-church-pius-x-to-the-council,tradition,10,The Catholic Church — Pius X to the Eve of the Council,Original census text,143,9.7,53.6,True,4,yes,,Pre-Survey Candidate
+the-catholic-church-pius-x-to-the-council#0,documented story,10,The Grave at Storrington,Original census text,245,11.2,62.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+the-catholic-church-pius-x-to-the-council#1,documented story,10,Out of the Factories by March,Original census text,232,10.2,56.1,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+american-orthodoxy-autocephaly-and-the-convert-wave,tradition,10,American Orthodoxy — Autocephaly & the Convert Wave,Original census text,119,11.8,44.2,True,5,yes,,Pre-Survey Candidate
+american-orthodoxy-autocephaly-and-the-convert-wave#0,documented story,10,"Turned Away at the Phanar, Received in Van Nuys",Original census text,248,12.7,51.8,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+american-orthodoxy-autocephaly-and-the-convert-wave#1,documented story,10,A Dying Patriarch's Last Act,Original census text,253,14.0,49.3,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+hebrew-roots-and-torah-observance-movements,tradition,10,Hebrew Roots & Torah-Observance Movements,Original census text,190,6.7,68.3,False,5,yes,,Pre-Survey Candidate
+hebrew-roots-and-torah-observance-movements#0,documented story,10,"One Law, Reconsidered",Original census text,247,12.4,49.7,True,4,yes,,tier 1; from reference summaries; primary text not yet read
+hebrew-roots-and-torah-observance-movements#1,documented story,10,"The Faith, 1937",Original census text,244,13.4,53.1,True,4,yes,,tier 2; from reference summaries; primary text not yet read
+the-christian-right,cross-church movement,10,The Christian Right,Original census text,130,5.6,75.4,False,12,stale,,Pre-Survey Candidate
+iglesia-ni-cristo,tradition,10,Iglesia ni Cristo,Original census text,107,6.4,71.6,False,2,yes,,Floor Question (register)
+the-anglican-communion-twentieth-century,tradition,10,The Anglican Communion in the Twentieth Century,Original census text,142,6.4,70.4,False,8,yes,,Pre-Survey Candidate
+the-rescue-mission-movement,cross-church movement,10,The Rescue Mission Movement,Original census text,131,7.5,63.1,False,7,yes,,Pre-Survey Candidate
+the-christian-homeschool-movement,cross-church movement,10,The Christian Homeschool Movement,Original census text,144,7.4,67.3,False,9,yes,,Pre-Survey Candidate
+the-liturgical-movement,cross-church movement,10,The Liturgical Movement,Original census text,108,7.6,63.6,False,6,yes,,Pre-Survey Candidate
+the-third-wave-and-the-vineyard,cross-church movement,10,The Third Wave & the Vineyard,Original census text,156,4.3,82.8,False,12,yes,,Pre-Survey Candidate
+promise-keepers-and-the-christian-mens-movement,cross-church movement,10,Promise Keepers & the Christian Men's Movement,Original census text,126,7.5,58.4,True,6,yes,,Pre-Survey Candidate
+the-catholic-church-in-africa-twentieth-century,tradition,10,The Catholic Church in Africa in the Twentieth Century,Original census text,221,6.1,70.8,False,13,yes,,Pre-Survey Candidate
+the-church-struggle-against-apartheid,cross-church movement,10,The Church Struggle against Apartheid,Original census text,121,7.1,66.7,False,4,yes,,Pre-Survey Candidate
+sudanese-christianity-through-the-civil-wars,tradition,10,Sudanese Christianity through the Civil Wars,Original census text,148,7.3,62.9,False,7,yes,,Pre-Survey Candidate
+latin-american-catholicism-twentieth-century,tradition,10,Latin American Catholicism in the Twentieth Century,Original census text,282,6.0,72.4,False,11,yes,,Pre-Survey Candidate
+protestantism-in-latin-america,tradition,10,Protestantism in Latin America,Original census text,323,5.4,74.0,False,10,yes,,Pre-Survey Candidate
+korean-protestantism-twentieth-century,tradition,10,Korean Protestantism in the Twentieth Century,Original census text,133,8.9,55.5,True,6,yes,,Pre-Survey Candidate
+chinese-catholicism-twentieth-century,tradition,10,Chinese Catholicism — the First Chinese Bishops to the Divided Church,Original census text,163,9.4,49.6,True,4,yes,,Pre-Survey Candidate
+philippine-catholicism-twentieth-century,tradition,10,Philippine Catholicism in the Twentieth Century,Original census text,107,5.8,69.3,False,4,yes,,Pre-Survey Candidate
+philippine-independent-church-twentieth-century,tradition,10,The Philippine Independent Church in the Twentieth Century,Original census text,156,6.8,70.3,False,4,yes,,Pre-Survey Candidate
+japanese-christianity-after-1906,tradition,10,Japanese Christianity after 1906,Original census text,143,8.7,57.6,True,3,yes,,Pre-Survey Candidate
+the-russian-orthodox-church-council-patriarchate-and-reunion,tradition,10,"The Russian Orthodox Church — Council, Patriarchate and Reunion",Original census text,159,7.1,66.5,False,9,yes,,Pre-Survey Candidate
+polish-catholicism-wyszynski-and-john-paul-ii,tradition,10,Polish Catholicism — Wyszyński and John Paul II,Original census text,180,5.3,82.6,False,9,yes,,Pre-Survey Candidate
+orthodoxy-in-the-communist-balkans,tradition,10,"Orthodoxy in the Communist Balkans — the Serbian, Romanian, Bulgarian and Albanian Churches",Original census text,153,5.6,71.0,False,7,yes,,Pre-Survey Candidate
+the-greek-church-and-the-ecumenical-patriarchate,tradition,10,The Greek Church and the Ecumenical Patriarchate in the Twentieth Century,Original census text,107,8.6,56.4,True,3,yes,,Pre-Survey Candidate
+the-romanian-greek-catholic-church-suppression-and-return,tradition,10,The Romanian Greek Catholic Church — Suppression and Return,Original census text,60,6.2,70.8,False,5,yes,,Pre-Survey Candidate
+melitian-schism,tradition,2,The Melitian Schism,Original census text,377,4.6,82.1,False,0,yes,,Pre-Survey Candidate
+melitian-schism#0,documented story,2,A Night of Soldiers at the Camp,Original census text,114,4.5,86.1,False,3,yes,,tier 1; checked directly against the primary text
+luciferians,tradition,2,The Luciferians,Original census text,415,4.3,85.4,False,0,yes,,Pre-Survey Candidate
+carthusians-later-middle-ages,tradition,6,The Carthusians — The Later Medieval Charterhouses,Original census text,386,5.2,83.4,False,0,yes,,Pre-Survey Candidate
+new-france-mission-born-christianity,tradition,7,Mission-Born Christianity in New France,Original census text,402,4.2,86.2,False,0,yes,,Pre-Survey Candidate
+swedish-lutherans-of-new-sweden,tradition,8,The Swedish Lutherans of New Sweden,Original census text,312,4.3,84.2,False,0,yes,,Pre-Survey Candidate
+english-unitarianism,tradition,8,English Unitarianism,Original census text,404,4.9,80.8,False,0,yes,,Floor Question (register)
+hutterite-brethren,tradition,7,The Hutterite Brethren,Original census text,225,5.0,79.6,False,0,yes,,Pre-Survey Candidate
+mennonites-and-amish-after-1650,tradition,8,The Mennonites and the Amish,Original census text,460,4.3,83.7,False,2,yes,,Pre-Survey Candidate
+melkite-greek-catholic-church-after-1815,tradition,9,The Melkite Greek Catholic Church after 1815,Original census text,230,4.3,81.3,False,0,yes,,Pre-Survey Candidate
+augustine-of-hippo,person,2,Augustine of Hippo,Brief Kit,747,6.4,79.1,False,1,yes,2026-11-18,Within Another World (A5)
+cyprian-of-carthage,person,1,Cyprian of Carthage,Brief Kit,1010,7.1,76.2,False,1,yes,2026-11-26,Within Another World (A5)
+irenaeus-of-lyon,person,1,Irenaeus of Lyon,Brief Kit,797,7.3,75.1,False,1,yes,2026-11-29,Within Another World (A5)
+jovinian,person,2,Jovinian,Profile bar (Nov),230,5.1,78.6,False,0,no,,Pre-Survey Candidate
+ambrose-of-milan,person,2,Ambrose of Milan,Brief Kit,726,6.3,77.5,False,1,yes,2026-11-21,Within Another World (A5)
+jerome,person,2,Jerome,Brief Kit,680,6.6,76.7,False,1,yes,2026-11-21,Within Another World (A5)
+origen,person,1,Origen,Brief Kit,983,8.9,67.8,False,1,yes,2026-11-26,Within Another World (A5)
+athanasius-of-alexandria,person,2,Athanasius of Alexandria,Brief Kit,623,6.7,78.4,False,1,yes,2026-11-18,Within Another World (A5)
+gregory-of-nyssa,person,2,Gregory of Nyssa,Brief Kit,314,8.2,68.9,False,1,yes,2026-11-25,Within Another World (A5)
+ephrem-the-syrian,person,2,Ephrem the Syrian,Brief Kit,418,6.7,79.2,False,1,stale,2026-11-22,Within Another World (A5)
+john-chrysostom,person,2,John Chrysostom,Brief Kit,746,8.2,69.9,False,1,yes,2026-11-24,Within Another World (A5)
+nestorius,person,2,Nestorius,Brief Kit,568,6.6,76.1,False,1,yes,2026-11-18,Within Another World (A5)
+simeon-of-beth-arsham,person,3,Simeon of Beth Arsham,Profile bar (Nov),193,3.8,90.2,False,0,no,,Within Another World (A5)
+peter-the-iberian,person,3,Peter the Iberian,Profile bar (Nov),183,3.2,92.0,False,0,no,,Pre-Survey Candidate
+gregory-the-great,person,3,Gregory the Great,Profile bar (Nov),217,4.6,84.2,False,0,no,,Within Another World (A5)
+william-tyndale,person,7,William Tyndale,Brief Kit,639,7.2,76.1,False,1,yes,2026-11-18,Within Another World (A5)
+thomas-a-kempis,person,6,Thomas à Kempis,Brief Kit,425,7.0,76.1,False,1,yes,2026-11-17,Within Another World (A5)
+john-wyclif,person,6,John Wyclif,Brief Kit,460,7.1,76.3,False,1,yes,2026-11-17,Within Another World (A5)
+jan-hus,person,6,Jan Hus,Brief Kit,774,6.9,75.8,False,1,yes,2026-11-21,Within Another World (A5)
+catherine-of-siena,person,6,Catherine of Siena,Brief Kit,687,6.3,78.3,False,1,yes,2026-11-21,Within Another World (A5)
+gregory-palamas,person,6,Gregory Palamas,Brief Kit,669,5.9,78.9,False,1,yes,2026-11-21,Within Another World (A5)
+martin-luther,person,7,Martin Luther,Brief Kit,666,7.0,74.9,False,1,yes,2026-11-18,Within Another World (A5)
+john-calvin,person,7,John Calvin,Brief Kit,646,7.5,72.2,False,1,yes,2026-11-18,Within Another World (A5)
+ignatius-of-loyola,person,7,Ignatius of Loyola,Profile bar (Nov),180,3.2,92.7,False,0,no,,Within Another World (A5)
+huldrych-zwingli,person,7,Huldrych Zwingli,Brief Kit,668,6.2,78.0,False,1,yes,2026-11-21,Within Another World (A5)
+thomas-cranmer,person,7,Thomas Cranmer,Brief Kit,672,6.0,80.1,False,1,yes,2026-11-21,Within Another World (A5)
+teresa-of-avila,person,7,Teresa of Ávila,Brief Kit,680,5.5,82.7,False,1,yes,2026-11-21,Within Another World (A5)
+john-wesley,person,8,John Wesley,Brief Kit,595,7.2,71.6,False,1,yes,2026-11-25,Within Another World (A5)
+polycarp-of-smyrna,person,1,Polycarp of Smyrna,Engine,1553,7.4,77.2,False,1,yes,2026-11-26,Within Another World (A5)
+methodius-of-olympus,person,1,Methodius of Olympus,Brief Kit,503,8.9,70.5,False,1,yes,2026-11-28,Within Another World (A5)
+lactantius,person,1,Lactantius,Brief Kit,670,8.6,67.5,False,1,yes,2026-11-28,Within Another World (A5)
+paula-of-rome,person,2,Paula of Rome,Profile bar (Nov),163,4.8,81.7,False,0,no,,Within Another World (A5)
+constantine-the-great,person,2,Constantine the Great,Brief Kit,346,7.2,75.9,False,1,yes,2026-11-21,Within Another World (A5)
+basil-of-caesarea,person,2,Basil of Caesarea,Brief Kit,734,7.9,73.8,False,1,yes,2026-11-24,Within Another World (A5)
+gregory-of-nazianzus,person,2,Gregory of Nazianzus,Brief Kit,326,7.2,73.9,False,1,yes,2026-11-21,Within Another World (A5)
+patrick-of-ireland,person,3,Patrick,Brief Kit,524,7.6,73.1,False,1,yes,2026-11-18,Within Another World (A5)
+justinian-i,person,3,Justinian I,Profile bar (Nov),177,5.3,78.8,False,0,no,,Within Another World (A5)
+bede-of-jarrow,person,4,Bede,Profile bar (Nov),405,5.7,78.1,False,1,no,2026-11-11,Within Another World (A5)
+gregory-vii,person,5,Gregory VII,Profile bar (Nov),177,4.2,88.4,False,0,no,,Within Another World (A5)
+innocent-iii,person,5,Innocent III,Profile bar (Nov),189,4.0,88.3,False,0,no,,Within Another World (A5)
+hugo-grotius,person,7,Hugo Grotius,Profile bar (Nov),104,5.2,78.0,False,1,no,2026-11-11,Within Another World (A5)
+pamphilus-of-caesarea,person,1,Pamphilus of Caesarea,Brief Kit,666,8.1,70.4,False,1,yes,2026-11-26,Within Another World (A5)
+bonaventure,person,5,Bonaventure,Profile bar (Nov),239,5.3,81.5,False,0,no,,Within Another World (A5)
+francis-of-assisi,person,5,Francis of Assisi,Brief Kit,682,6.3,79.5,False,1,yes,2026-11-21,Within Another World (A5)
+bernard-of-clairvaux,person,5,Bernard of Clairvaux,Brief Kit,681,5.9,80.8,False,1,yes,2026-11-21,Within Another World (A5)
+thomas-aquinas,person,5,Thomas Aquinas,Brief Kit,673,5.9,79.5,False,1,yes,2026-11-21,Within Another World (A5)
+heraclius,person,4,Heraclius,Profile bar (Nov),246,6.3,77.0,False,0,no,,Within Another World (A5)
+the-coptic-church-under-the-ottomans,tradition,8,The Coptic Church under the Ottomans: the Patriarchate and the Archons,Original census text,270,4.7,79.7,False,6,yes,,Pre-Survey Candidate
+catholics-of-the-ottoman-balkans,tradition,8,Catholics of the Ottoman Balkans: the Bosnian Franciscans,Original census text,238,4.6,83.8,False,1,yes,,Pre-Survey Candidate
+chinese-catholicism-1650-1906,tradition,8,Chinese Catholics Under Edict and Treaty,Original census text,595,5.8,74.1,False,4,yes,,Pre-Survey Candidate
+church-of-the-east-three-patriarchates,tradition,8,The Church of the East — Three Patriarchates,Original census text,296,4.9,79.5,False,4,yes,,Pre-Survey Candidate
+ethiopian-christianity-gondar-to-the-zemene-mesafint,tradition,8,Ethiopian Christianity — Gondar to the Zemene Mesafint,Original census text,485,5.0,82.5,False,6,yes,,Pre-Survey Candidate
+georgian-church-1650-1811,tradition,8,"The Georgian Church — Between Persia, the Ottomans and Russia",Original census text,243,4.9,76.8,False,2,yes,,Pre-Survey Candidate
+hungarian-and-transylvanian-protestantism-1650-1815,tradition,8,"Hungarian and Transylvanian Protestantism, 1650 to 1815",Original census text,379,4.7,81.6,False,2,yes,,Pre-Survey Candidate
+japans-hidden-christians,tradition,8,Japan's Hidden Christians,Original census text,318,5.5,78.1,False,1,yes,,Pre-Survey Candidate
+kongo-christianity-after-1650,tradition,8,Kongo Christianity after 1650,Original census text,264,4.4,87.5,False,5,yes,,Pre-Survey Candidate
+protestant-churches-of-the-voc-world,tradition,8,Protestant Churches of the VOC World,Original census text,278,4.7,80.0,False,2,yes,,Pre-Survey Candidate
+society-of-jesus-1650-1814,tradition,8,"The Society of Jesus, 1650 to 1814",Original census text,500,5.5,77.6,False,5,yes,,Pre-Survey Candidate
+vietnamese-catholicism-to-1815,tradition,8,Vietnamese Catholicism — Vicars Apostolic and Catechists,Original census text,318,5.1,77.9,False,5,yes,,Pre-Survey Candidate
+the-dutch-reformed-church-at-the-cape,tradition,8,The Dutch Reformed Church at the Cape,Original census text,309,5.5,77.3,False,1,yes,,Pre-Survey Candidate
+catholics-of-dutch-ceylon,tradition,8,Catholics of Dutch Ceylon,Original census text,384,4.7,81.7,False,2,yes,,Pre-Survey Candidate
+st-thomas-christians-two-obediences,tradition,8,The St Thomas Christians — Two Obediences,Original census text,392,4.7,81.0,False,3,yes,,Pre-Survey Candidate
+romanian-greek-catholic-church-1698-1815,tradition,8,"The Romanian Greek Catholic Church, 1698 to 1815",Original census text,469,5.5,77.3,False,2,yes,,Pre-Survey Candidate
+southern-african-mission-churches,tradition,9,Southern African Mission Churches,Original census text,351,5.1,81.0,False,5,yes,,Pre-Survey Candidate
+caribbean-churches-of-slavery-and-emancipation,tradition,9,The Caribbean Churches of Slavery and Emancipation,Original census text,400,4.9,78.5,False,8,yes,,Pre-Survey Candidate
+maronite-church-1815-1906,tradition,9,"The Maronite Church — Mountain, War and One Governor",Original census text,240,6.0,73.0,False,2,yes,,Pre-Survey Candidate
+moravian-church-after-1815,tradition,9,The Moravian Church after 1815,Original census text,330,5.1,77.4,False,1,yes,,Pre-Survey Candidate
+old-believers-after-1815,tradition,9,The Old Believers After 1815,Original census text,449,4.4,81.7,False,2,yes,,Pre-Survey Candidate
+polish-and-lithuanian-catholicism-under-the-partitions,tradition,9,Polish and Lithuanian Catholicism Under the Partitions,Original census text,220,5.5,74.1,False,1,yes,,Pre-Survey Candidate
+romanian-greek-catholic-church-1815-1906,tradition,9,"The Romanian Greek Catholic Church, 1815 to 1906",Original census text,291,5.0,78.6,False,1,yes,,Pre-Survey Candidate
+vietnamese-catholicism-1815-1906,tradition,9,Vietnamese Catholicism — Edicts and French Conquest,Original census text,247,6.1,71.1,False,2,yes,,Pre-Survey Candidate
+arab-evangelical-churches,tradition,9,"The Arab Evangelical Churches of Syria, Lebanon and Egypt",Original census text,380,5.5,76.5,False,2,yes,,Pre-Survey Candidate
+canudos-belo-monte,tradition,9,Canudos (Belo Monte),Original census text,412,5.5,77.0,False,2,yes,,Pre-Survey Candidate
+transylvanian-unitarian-church-1660-1906,tradition,8,"The Transylvanian Unitarian Church, 1660 to 1906",Original census text,890,4.4,84.8,False,3,yes,,Floor Question (register)
+josephus,person,1,Josephus,Brief Kit,791,8.8,71.2,False,1,yes,2026-11-26,Within Another World (A5)
+tacitus,person,1,Tacitus,Brief Kit,590,8.6,69.7,False,1,yes,2026-11-26,Within Another World (A5)
+hermas,person,1,Hermas,Brief Kit,503,7.4,74.9,False,1,yes,2026-11-29,Within Another World (A5)
+ignatius-of-antioch,person,1,Ignatius of Antioch,Engine,1356,6.8,80.3,False,1,stale,2026-11-28,Within Another World (A5)
+pliny-the-younger,person,1,Pliny the Younger,Brief Kit,625,7.4,71.7,False,1,yes,2026-11-29,Within Another World (A5)
+valentinus,person,1,Valentinus,Brief Kit,639,7.1,78.8,False,1,yes,2026-11-26,Within Another World (A5)
+marcion-of-pontus,person,1,Marcion of Pontus,Brief Kit,412,5.5,81.9,False,1,yes,2026-11-29,Within Another World (A5)
+bardaisan-of-edessa,person,1,Bardaisan of Edessa,Brief Kit,773,8.3,74.6,False,1,yes,2026-11-28,Within Another World (A5)
+justin-martyr,person,1,Justin Martyr,Brief Kit,690,7.2,75.0,False,1,yes,2026-11-28,Within Another World (A5)
+tatian,person,1,Tatian,Brief Kit,675,7.5,72.2,False,1,yes,2026-11-26,Within Another World (A5)
+clement-of-alexandria,person,1,Clement of Alexandria,Brief Kit,638,8.0,70.0,False,1,yes,2026-11-26,Within Another World (A5)
+polycrates-of-ephesus,person,1,Polycrates of Ephesus,Brief Kit,534,7.5,74.2,False,1,yes,2026-11-29,Within Another World (A5)
+hippolytus-of-rome,person,1,Hippolytus of Rome,Brief Kit,674,7.3,77.6,False,1,yes,2026-11-26,Within Another World (A5)
+dionysius-of-alexandria,person,1,Dionysius of Alexandria,Brief Kit,677,6.6,80.0,False,1,yes,2026-11-29,Within Another World (A5)
+novatian,person,1,Novatian,Brief Kit,647,6.9,74.5,False,1,yes,2026-11-29,Within Another World (A5)
+pontius-the-deacon,person,1,Pontius the Deacon,Brief Kit,668,6.2,79.3,False,1,yes,2026-11-26,Within Another World (A5)
+eusebius-of-caesarea,person,1,Eusebius of Caesarea,Brief Kit,889,8.2,71.6,False,1,yes,2026-11-26,Within Another World (A5)
+anatolius-of-alexandria-and-laodicea,person,1,Anatolius of Alexandria and Laodicea,Brief Kit,678,7.9,72.8,False,1,yes,2026-11-26,Within Another World (A5)
+peter-of-alexandria,person,1,Peter of Alexandria,Brief Kit,698,8.7,69.1,False,1,yes,2026-11-26,Within Another World (A5)
+antony-the-great,person,2,Antony the Great,Brief Kit,452,5.7,82.2,False,1,yes,2026-11-18,Within Another World (A5)
+hilarion-of-gaza,person,2,Hilarion of Gaza,Profile bar (Nov),323,4.8,83.4,False,1,no,,Within Another World (A5)
+pachomius,person,2,Pachomius,Brief Kit,450,7.2,73.2,False,1,yes,2026-11-17,Within Another World (A5)
+hilary-of-poitiers,person,2,Hilary of Poitiers,Brief Kit,684,6.5,75.1,False,1,yes,2026-11-21,Within Another World (A5)
+melitius-of-lycopolis,person,2,Melitius of Lycopolis,Profile bar (Nov),322,4.7,78.6,False,1,no,,Within Another World (A5)
+epiphanius-of-salamis,person,2,Epiphanius of Salamis,Brief Kit,758,7.4,73.8,False,1,yes,2026-11-24,Within Another World (A5)
+ulfila,person,2,Ulfila,Brief Kit,679,7.0,73.6,False,1,no,2026-11-22,Within Another World (A5)
+alexander-of-alexandria,person,2,Alexander of Alexandria,Profile bar (Nov),326,4.4,84.4,False,1,no,,Within Another World (A5)
+cyril-of-jerusalem,person,2,Cyril of Jerusalem,Brief Kit,745,6.6,74.7,False,1,yes,2026-11-21,Within Another World (A5)
+arius,person,2,Arius,Brief Kit,455,7.7,69.2,False,1,yes,2026-11-17,Within Another World (A5)
+eusebius-of-nicomedia,person,2,Eusebius of Nicomedia,Brief Kit,670,6.7,73.6,False,1,yes,2026-11-21,Within Another World (A5)
+marcellus-of-ancyra,person,2,Marcellus of Ancyra,Profile bar (Nov),319,5.1,79.6,False,1,no,,Within Another World (A5)
+ammianus-marcellinus,person,2,Ammianus Marcellinus,Profile bar (Nov),324,6.8,69.2,False,1,no,,Within Another World (A5)
+frumentius,person,2,Frumentius,Brief Kit,678,6.0,79.8,False,1,no,2026-11-22,Within Another World (A5)
+ossius-of-cordoba,person,2,Ossius of Cordoba,Profile bar (Nov),329,5.6,78.2,False,1,no,,Within Another World (A5)
+rufinus-of-aquileia,person,2,Rufinus of Aquileia,Brief Kit,677,6.5,76.6,False,1,no,2026-11-22,Within Another World (A5)
+evagrius-ponticus,person,2,Evagrius Ponticus,Brief Kit,685,6.2,78.8,False,1,yes,2026-11-21,Within Another World (A5)
+apollinaris-of-laodicea,person,2,Apollinaris of Laodicea,Brief Kit,676,6.4,77.7,False,1,yes,2026-11-21,Within Another World (A5)
+aetius-of-antioch,person,2,Aetius of Antioch,Profile bar (Nov),323,5.9,76.6,False,1,no,,Within Another World (A5)
+didymus-the-blind,person,2,Didymus the Blind,Profile bar (Nov),322,5.0,81.1,False,1,no,,Within Another World (A5)
+liberius-of-rome,person,2,Liberius of Rome,Profile bar (Nov),324,6.0,75.1,False,1,no,,Within Another World (A5)
+lucifer-of-cagliari,person,2,Lucifer of Cagliari,Profile bar (Nov),320,4.6,81.7,False,1,no,,Within Another World (A5)
+eunomius-of-cyzicus,person,2,Eunomius of Cyzicus,Brief Kit,674,5.9,77.1,False,1,yes,2026-11-21,Within Another World (A5)
+john-cassian,person,2,John Cassian,Brief Kit,675,5.8,82.0,False,1,no,2026-11-22,Within Another World (A5)
+mesrop-mashtots,person,2,Mesrop Mashtots,Brief Kit,663,6.8,76.5,False,1,no,2026-11-22,Within Another World (A5)
+sulpicius-severus,person,2,Sulpicius Severus,Profile bar (Nov),324,4.8,83.6,False,1,no,,Within Another World (A5)
+philostorgius,person,2,Philostorgius,Profile bar (Nov),326,5.5,78.1,False,1,no,,Within Another World (A5)
+damasus-of-rome,person,2,Damasus of Rome,Brief Kit,678,6.6,75.3,False,1,yes,2026-11-21,Within Another World (A5)
+olympias-of-constantinople,person,2,Olympias of Constantinople,Profile bar (Nov),323,5.9,74.0,False,1,no,,Within Another World (A5)
+sozomen,person,2,Sozomen,Profile bar (Nov),321,5.8,75.5,False,1,no,,Within Another World (A5)
+paulinus-of-milan,person,2,Paulinus of Milan,Profile bar (Nov),325,4.6,82.0,False,1,no,,Within Another World (A5)
+macrina-the-younger,person,2,Macrina the Younger,Brief Kit,370,6.7,81.5,False,1,yes,2026-11-18,Within Another World (A5)
+priscillian,person,2,Priscillian,Brief Kit,676,7.4,69.5,False,1,yes,2026-11-22,Within Another World (A5)
+socrates-of-constantinople,person,2,Socrates of Constantinople,Profile bar (Nov),326,4.7,83.1,False,1,no,,Within Another World (A5)
+tyconius,person,2,Tyconius,Profile bar (Nov),323,5.8,76.8,False,1,no,,Within Another World (A5)
+auxentius-of-durostorum,person,2,Auxentius of Durostorum,Profile bar (Nov),317,5.7,78.7,False,1,no,,Within Another World (A5)
+palladius-of-helenopolis,person,2,Palladius of Helenopolis,Profile bar (Nov),327,5.3,76.1,False,1,no,,Within Another World (A5)
+theodoret-of-cyrrhus,person,2,Theodoret of Cyrrhus,Brief Kit,679,7.1,77.4,False,1,no,2026-11-22,Within Another World (A5)
+fabiola-of-rome,person,2,Fabiola of Rome,Profile bar (Nov),324,5.2,80.7,False,1,no,,Within Another World (A5)
+martin-of-tours,person,2,Martin of Tours,Brief Kit,585,7.9,71.9,False,1,yes,2026-11-18,Within Another World (A5)
+melania-the-elder,person,2,Melania the Elder,Profile bar (Nov),323,5.5,77.7,False,1,no,,Within Another World (A5)
+possidius-of-calama,person,2,Possidius of Calama,Profile bar (Nov),325,4.7,86.9,False,1,no,,Within Another World (A5)
+moses-the-black,person,2,Moses the Black,Brief Kit,353,5.1,83.3,False,1,yes,2026-11-25,Within Another World (A5)
+marcella-of-rome,person,2,Marcella of Rome,Profile bar (Nov),324,5.2,78.5,False,1,no,,Within Another World (A5)
+pelagius,person,2,Pelagius,Brief Kit,686,5.9,78.9,False,1,no,2026-11-22,Within Another World (A5)
+cyril-of-alexandria,person,2,Cyril of Alexandria,Brief Kit,599,7.1,76.3,False,1,yes,2026-11-18,Within Another World (A5)
+honoratus-of-arles,person,2,Honoratus of Arles,Profile bar (Nov),325,4.7,83.5,False,1,no,,Within Another World (A5)
+germanus-of-auxerre,person,2,Germanus of Auxerre,Profile bar (Nov),325,5.7,79.3,False,1,no,,Within Another World (A5)
+hilary-of-arles,person,2,Hilary of Arles,Profile bar (Nov),324,6.2,78.3,False,1,no,,Within Another World (A5)
+marius-mercator,person,2,Marius Mercator,Profile bar (Nov),324,5.4,78.2,False,1,no,,Within Another World (A5)
+prosper-of-aquitaine,person,2,Prosper of Aquitaine,Profile bar (Nov),325,6.3,75.1,False,1,no,,Within Another World (A5)
+koriun,person,2,Koriun,Profile bar (Nov),328,4.7,85.7,False,1,no,,Within Another World (A5)
+leo-of-rome,person,2,Leo of Rome,Brief Kit,681,6.6,74.8,False,1,yes,2026-11-21,Within Another World (A5)
+eutyches,person,2,Eutyches,Brief Kit,675,6.8,72.1,False,1,no,2026-11-22,Within Another World (A5)
+eznik-of-kolb,person,2,Eznik of Kolb,Profile bar (Nov),330,6.6,74.7,False,1,no,,Within Another World (A5)
+councils-of-rome-and-carthage-251,major-council,1,Councils of Carthage and Rome on the lapsed,Brief Kit,589,7.4,69.2,False,1,yes,2026-11-26,Major council
+council-of-arles-314,major-council,2,Council of Arles,Profile bar (Nov),400,6.1,71.8,False,1,yes,,Major council
+council-of-nicaea-325,major-council,2,Council of Nicaea,Brief Kit,535,6.6,74.9,False,1,yes,2026-11-18,Major council
+council-of-nicaea-325#0,documented story,2,How Nicaea decided,Engine,265,7.4,73.9,False,0,yes,2026-11-18,tier 1; checked directly against the primary text
+council-of-sardica-343,major-council,2,Council of Sardica,Profile bar (Nov),398,5.4,77.8,False,1,no,,Major council
+councils-of-ariminum-and-seleucia-359,major-council,2,Councils of Ariminum and Seleucia,Profile bar (Nov),400,6.2,76.9,False,1,no,,Major council
+first-council-of-constantinople-381,major-council,2,First Council of Constantinople,Profile bar (Nov),399,5.4,78.2,False,1,no,,Major council
+conference-of-carthage-411,major-council,2,Conference of Carthage,Profile bar (Nov),397,5.8,76.3,False,1,no,,Major council
+council-of-ephesus-431,major-council,2,Council of Ephesus,Brief Kit,590,7.3,68.4,False,1,no,2026-11-22,Major council
+council-of-chalcedon-451,major-council,2,Council of Chalcedon,Brief Kit,570,8.1,65.8,False,1,yes,2026-11-17,Major council
+euthymius-the-great,person,3,Euthymius the Great,Profile bar (Nov),321,4.7,86.8,False,1,no,,Within Another World (A5)
+faustus-of-riez,person,3,Faustus of Riez,Profile bar (Nov),325,6.3,76.2,False,1,no,,Within Another World (A5)
+dioscorus-of-alexandria,person,3,Dioscorus of Alexandria,Profile bar (Nov),398,5.6,79.2,False,1,no,,Within Another World (A5)
+barsauma-of-nisibis,person,3,Barsauma of Nisibis,Brief Kit,627,7.3,72.8,False,1,yes,2026-11-18,Within Another World (A5)
+elishe,person,3,Elishe,Profile bar (Nov),324,6.8,72.6,False,1,no,,Within Another World (A5)
+vardan-mamikonian,person,3,Vardan Mamikonian,Brief Kit,443,7.5,73.7,False,1,yes,2026-11-17,Within Another World (A5)
+severinus-of-noricum,person,3,Severinus of Noricum,Profile bar (Nov),324,4.9,84.0,False,1,no,,Within Another World (A5)
+theopistus,person,3,"Theopistus, deacon of Dioscorus",Profile bar (Nov),304,6.0,79.4,False,1,no,,Within Another World (A5)
+brigid-of-kildare,person,3,Brigid of Kildare,Profile bar (Nov),333,5.4,80.1,False,1,no,,Within Another World (A5)
+timothy-aelurus,person,3,Timothy Aelurus,Profile bar (Nov),404,5.5,80.6,False,1,no,,Within Another World (A5)
+narsai,person,3,Narsai of Nisibis,Brief Kit,410,6.3,79.7,False,1,yes,2026-11-17,Within Another World (A5)
+avitus-of-vienne,person,3,Avitus of Vienne,Profile bar (Nov),325,4.8,81.2,False,1,no,,Within Another World (A5)
+caesarius-of-arles,person,3,Caesarius of Arles,Profile bar (Nov),403,5.5,81.9,False,1,no,,Within Another World (A5)
+constantius-of-lyon,person,3,Constantius of Lyon,Profile bar (Nov),325,6.0,80.7,False,1,no,,Within Another World (A5)
+john-rufus,person,3,John Rufus,Profile bar (Nov),321,6.3,78.6,False,1,no,,Within Another World (A5)
+gennadius-of-marseilles,person,3,Gennadius of Marseilles,Profile bar (Nov),325,5.9,80.5,False,1,no,,Within Another World (A5)
+boethius,person,3,Boethius,Profile bar (Nov),400,5.7,77.7,False,1,no,,Within Another World (A5)
+benedict-of-nursia,person,3,Benedict of Nursia,Brief Kit,475,6.7,77.4,False,1,yes,2026-11-18,Within Another World (A5)
+cassiodorus,person,3,Cassiodorus,Profile bar (Nov),405,5.1,84.5,False,1,no,,Within Another World (A5)
+moses-of-khoren,person,3,Moses of Khoren,Profile bar (Nov),323,5.2,82.7,False,1,no,,Within Another World (A5)
+victor-of-vita,person,3,Victor of Vita,Profile bar (Nov),322,5.9,80.3,False,1,no,,Within Another World (A5)
+lazar-parpetsi,person,3,Lazar Parpetsi,Profile bar (Nov),321,6.0,80.9,False,1,no,,Within Another World (A5)
+ruricius-of-limoges,person,3,Ruricius of Limoges,Profile bar (Nov),324,5.2,81.6,False,1,no,,Within Another World (A5)
+philoxenus-of-mabbug,person,3,Philoxenus of Mabbug,Profile bar (Nov),402,5.2,82.8,False,1,no,,Within Another World (A5)
+romanos-the-melodist,person,3,Romanos the Melodist,Profile bar (Nov),325,5.8,83.7,False,1,no,,Within Another World (A5)
+zachariah-rhetor,person,3,Zachariah Rhetor,Profile bar (Nov),325,6.0,76.0,False,1,no,,Within Another World (A5)
+dionysius-exiguus,person,3,Dionysius Exiguus,Profile bar (Nov),402,5.9,80.3,False,1,no,,Within Another World (A5)
+gildas,person,3,Gildas,Profile bar (Nov),403,5.1,83.8,False,1,no,,Within Another World (A5)
+fulgentius-of-ruspe,person,3,Fulgentius of Ruspe,Profile bar (Nov),405,5.5,82.0,False,1,no,,Within Another World (A5)
+joshua-the-stylite,person,3,Joshua the Stylite,Profile bar (Nov),325,5.1,82.6,False,1,no,,Within Another World (A5)
+john-of-ephesus,person,3,John of Ephesus,Profile bar (Nov),320,5.5,79.3,False,1,no,,Within Another World (A5)
+eugippius,person,3,Eugippius,Profile bar (Nov),325,5.8,78.4,False,1,no,,Within Another World (A5)
+caesaria-of-arles-the-elder,person,3,Caesaria of Arles the Elder,Profile bar (Nov),316,5.4,80.5,False,1,no,,Within Another World (A5)
+severus-of-antioch,person,3,Severus of Antioch,Profile bar (Nov),404,5.7,77.0,False,1,no,,Within Another World (A5)
+marcellinus-comes,person,3,Marcellinus Comes,Profile bar (Nov),325,5.0,81.1,False,1,no,,Within Another World (A5)
+samson-of-dol,person,3,Samson of Dol,Profile bar (Nov),325,5.5,78.5,False,1,no,,Within Another World (A5)
+columba,person,3,Columba,Brief Kit,467,6.7,77.6,False,1,yes,2026-11-18,Within Another World (A5)
+cyril-of-scythopolis,person,3,Cyril of Scythopolis,Profile bar (Nov),322,4.7,84.9,False,1,no,,Within Another World (A5)
+cosmas-indicopleustes,person,3,Cosmas Indicopleustes,Profile bar (Nov),320,5.6,80.8,False,1,no,,Within Another World (A5)
+theodora-wife-of-justinian,person,3,"Theodora, wife of Justinian",Profile bar (Nov),405,4.8,81.4,False,1,no,,Within Another World (A5)
+barsanuphius-and-john-of-gaza,person,3,Barsanuphius and John of Gaza,Profile bar (Nov),322,4.8,82.8,False,1,no,,Within Another World (A5)
+procopius-of-caesarea,person,3,Procopius of Caesarea,Profile bar (Nov),324,5.8,76.0,False,1,no,,Within Another World (A5)
+venantius-fortunatus,person,3,Venantius Fortunatus,Profile bar (Nov),325,4.4,85.2,False,1,no,,Within Another World (A5)
+theodosius-i-of-alexandria,person,3,Theodosius I of Alexandria,Profile bar (Nov),401,5.3,80.2,False,1,no,,Within Another World (A5)
+liberatus-of-carthage,person,3,Liberatus of Carthage,Profile bar (Nov),325,6.0,78.2,False,1,no,,Within Another World (A5)
+evagrius-scholasticus,person,3,Evagrius Scholasticus,Profile bar (Nov),325,5.9,77.8,False,1,no,,Within Another World (A5)
+vigilius-of-rome,person,3,Vigilius of Rome,Profile bar (Nov),405,5.6,79.3,False,1,no,,Within Another World (A5)
+john-of-beth-aphthonia,person,3,John of Beth Aphthonia,Profile bar (Nov),324,4.4,84.4,False,1,no,,Within Another World (A5)
+gregory-of-tours,person,3,Gregory of Tours,Profile bar (Nov),349,8.1,75.9,False,1,yes,2026-11-15,Within Another World (A5)
+mar-aba-i,person,3,Mar Aba I,Profile bar (Nov),402,5.5,79.9,False,1,no,,Within Another World (A5)
+dorotheus-of-gaza,person,3,Dorotheus of Gaza,Profile bar (Nov),325,5.6,78.2,False,1,no,,Within Another World (A5)
+jacob-baradaeus,person,3,Jacob Baradaeus,Profile bar (Nov),402,4.7,85.0,False,1,no,,Within Another World (A5)
+julian-missionary-to-the-nobadae,person,3,"Julian, missionary to the Nobadae",Profile bar (Nov),378,5.9,77.9,False,1,no,,Within Another World (A5)
+columbanus,person,3,Columbanus,Profile bar (Nov),403,6.5,75.2,False,1,no,,Within Another World (A5)
+ciaran-of-clonmacnois,person,3,Ciaran of Clonmacnois,Profile bar (Nov),323,5.0,83.9,False,1,no,,Within Another World (A5)
+ferrandus-of-carthage,person,3,Ferrandus of Carthage,Profile bar (Nov),321,6.7,72.7,False,1,no,,Within Another World (A5)
+martin-of-braga,person,3,Martin of Braga,Profile bar (Nov),336,5.7,80.3,False,1,no,,Within Another World (A5)
+primasius-of-hadrumetum,person,3,Primasius of Hadrumetum,Profile bar (Nov),324,5.8,79.1,False,1,no,,Within Another World (A5)
+agathias,person,3,Agathias of Myrina,Profile bar (Nov),323,4.8,83.4,False,1,no,,Within Another World (A5)
+victor-of-tunnuna,person,3,Victor of Tunnuna,Profile bar (Nov),321,5.7,76.7,False,1,no,,Within Another World (A5)
+brendan-of-clonfert,person,3,Brendan of Clonfert,Profile bar (Nov),331,5.3,83.5,False,1,no,,Within Another World (A5)
+john-climacus,person,3,John Climacus,Profile bar (Nov),405,6.0,79.8,False,1,no,,Within Another World (A5)
+longinus-bishop-of-the-nobadae,person,3,"Longinus, bishop of the Nobadae",Profile bar (Nov),320,5.5,81.5,False,1,no,,Within Another World (A5)
+babai-the-great,person,3,Babai the Great,Brief Kit,492,6.6,81.0,False,1,yes,2026-11-18,Within Another World (A5)
+henana-of-adiabene,person,3,Henana of Adiabene,Profile bar (Nov),325,6.2,73.5,False,1,no,,Within Another World (A5)
+marius-of-avenches,person,3,Marius of Avenches,Profile bar (Nov),324,5.8,78.9,False,1,no,,Within Another World (A5)
+john-of-biclaro,person,3,John of Biclaro,Profile bar (Nov),325,5.3,83.2,False,1,no,,Within Another World (A5)
+leander-of-seville,person,3,Leander of Seville,Profile bar (Nov),404,5.2,80.2,False,1,no,,Within Another World (A5)
+barhadbeshabba-arbaya,person,3,Barhadbeshabba 'Arbaia of Halwan,Profile bar (Nov),327,4.7,85.2,False,1,no,,Within Another World (A5)
+reccared,person,3,Reccared,Profile bar (Nov),396,5.5,80.1,False,1,no,,Within Another World (A5)
+radegund,person,3,Radegund,Brief Kit,454,6.1,80.4,False,1,yes,2026-11-18,Within Another World (A5)
+david-of-wales,person,3,David of Wales,Profile bar (Nov),323,5.6,79.9,False,1,no,,Within Another World (A5)
+augustine-of-canterbury,person,3,Augustine of Canterbury,Profile bar (Nov),402,5.4,83.0,False,1,no,,Within Another World (A5)
+baudonivia,person,3,Baudonivia,Brief Kit,348,5.8,84.1,False,1,yes,2026-11-17,Within Another World (A5)
+john-moschus,person,3,John Moschus,Profile bar (Nov),333,5.4,82.2,False,1,no,,Within Another World (A5)
+isidore-of-seville,person,3,Isidore of Seville,Profile bar (Nov),405,5.3,81.7,False,1,no,,Within Another World (A5)
+second-council-of-constantinople-553,major-council,3,Second Council of Constantinople,Profile bar (Nov),400,6.3,73.7,False,1,no,,Major council
+third-council-of-toledo-589,major-council,3,Third Council of Toledo,Brief Kit,423,7.3,73.9,False,1,yes,2026-11-17,Major council
+council-of-dvin-609,major-council,3,Council of Dvin,Profile bar (Nov),371,5.1,80.2,False,1,no,,Major council
+pisentius-of-coptos-and-john-the-elder,person,4,Pisentius of Coptos and John the Elder,Profile bar (Nov),400,5.5,83.6,False,1,no,,Within Another World (A5)
+cogitosus,person,4,Cogitosus,Profile bar (Nov),327,6.6,74.2,False,1,no,,Within Another World (A5)
+theodore-of-tarsus,person,4,Theodore of Tarsus,Profile bar (Nov),329,4.8,81.0,False,1,no,,Within Another World (A5)
+paulus-emeritanus,person,4,Paulus Emeritanus,Profile bar (Nov),348,5.0,84.2,False,1,no,,Within Another World (A5)
+hild-of-whitby,person,4,Hild of Whitby,Brief Kit,421,7.2,77.2,False,1,yes,2026-11-18,Within Another World (A5)
+beuno,person,4,Beuno,Profile bar (Nov),346,3.7,87.0,False,1,no,,Within Another World (A5)
+antony-of-choziba,person,4,Antony of Choziba,Profile bar (Nov),348,5.2,82.7,False,1,no,,Within Another World (A5)
+benjamin-i-of-alexandria,person,4,Benjamin I of Alexandria,Profile bar (Nov),405,6.3,73.8,False,1,no,,Within Another World (A5)
+adomnan-of-iona,person,4,Adomnán of Iona,Profile bar (Nov),404,6.2,79.1,False,1,no,,Within Another World (A5)
+braulio-of-zaragoza,person,4,Braulio of Zaragoza,Profile bar (Nov),328,5.2,82.2,False,1,no,,Within Another World (A5)
+sophronius-of-jerusalem,person,4,Sophronius of Jerusalem,Profile bar (Nov),354,5.8,81.6,False,1,no,,Within Another World (A5)
+wilfrid-of-ripon,person,4,Wilfrid of Ripon,Profile bar (Nov),346,4.9,84.2,False,1,no,,Within Another World (A5)
+alopen,person,4,Alopen,Brief Kit,370,7.3,73.7,False,1,yes,2026-11-17,Within Another World (A5)
+aidan-of-lindisfarne,person,4,Aidan of Lindisfarne,Profile bar (Nov),405,5.4,84.2,False,1,no,,Within Another World (A5)
+jonas-of-bobbio,person,4,Jonas of Bobbio,Profile bar (Nov),327,6.9,76.0,False,1,no,,Within Another World (A5)
+maximus-the-confessor,person,4,Maximus the Confessor,Profile bar (Nov),405,6.4,74.1,False,1,no,,Within Another World (A5)
+martin-i-of-rome,person,4,Martin I of Rome,Profile bar (Nov),405,5.4,81.7,False,1,no,,Within Another World (A5)
+ildefonsus-of-toledo,person,4,Ildefonsus of Toledo,Profile bar (Nov),328,5.6,81.3,False,1,no,,Within Another World (A5)
+sebeos,person,4,Sebeos,Profile bar (Nov),354,5.4,82.3,False,1,no,,Within Another World (A5)
+agathon-of-alexandria,person,4,Agathon of Alexandria,Profile bar (Nov),360,5.0,82.2,False,1,no,,Within Another World (A5)
+cedd-and-chad,person,4,Cedd and Chad,Profile bar (Nov),392,5.4,81.2,False,1,no,,Within Another World (A5)
+tirechan,person,4,Tirechan,Profile bar (Nov),336,6.6,74.8,False,1,no,,Within Another World (A5)
+boniface-of-mainz,person,4,Boniface of Mainz,Profile bar (Nov),403,6.3,77.8,False,1,no,,Within Another World (A5)
+john-iii-of-samannud,person,4,John III of Samannud,Profile bar (Nov),352,5.2,82.0,False,1,no,,Within Another World (A5)
+julian-of-toledo,person,4,Julian of Toledo,Profile bar (Nov),342,5.3,83.5,False,1,no,,Within Another World (A5)
+cuthbert-of-lindisfarne,person,4,Cuthbert of Lindisfarne,Profile bar (Nov),335,4.9,85.6,False,1,no,,Within Another World (A5)
+jacob-of-edessa,person,4,Jacob of Edessa,Profile bar (Nov),404,5.7,79.0,False,1,no,,Within Another World (A5)
+isaac-of-alexandria,person,4,Isaac of Alexandria,Profile bar (Nov),344,5.9,76.3,False,1,no,,Within Another World (A5)
+john-of-nikiu,person,4,John of Nikiu,Profile bar (Nov),352,5.4,79.4,False,1,no,,Within Another World (A5)
+simon-i-of-alexandria,person,4,Simon I of Alexandria,Profile bar (Nov),381,4.7,85.1,False,1,no,,Within Another World (A5)
+willibrord,person,4,Willibrord,Profile bar (Nov),332,5.2,83.3,False,1,no,,Within Another World (A5)
+muirchu,person,4,Muirchu maccu Machtheni,Profile bar (Nov),338,5.2,81.8,False,1,no,,Within Another World (A5)
+alexander-ii-of-alexandria,person,4,Alexander II of Alexandria,Profile bar (Nov),366,4.5,83.9,False,1,no,,Within Another World (A5)
+eadburga-of-thanet,person,4,Eadburga of Thanet,Profile bar (Nov),350,4.9,83.1,False,1,no,,Within Another World (A5)
+elipandus-of-toledo-and-felix-of-urgell,person,4,Elipandus of Toledo and Felix of Urgell,Profile bar (Nov),399,5.5,83.0,False,1,no,,Within Another World (A5)
+abbess-bugga,person,4,Abbess Bugga,Profile bar (Nov),372,7.0,72.1,False,1,no,,Within Another World (A5)
+paul-the-deacon,person,4,Paul the Deacon,Profile bar (Nov),365,4.6,85.5,False,1,no,,Within Another World (A5)
+leoba,person,4,Leoba,Profile bar (Nov),337,5.2,82.5,False,1,no,,Within Another World (A5)
+michael-i-of-alexandria,person,4,Michael I of Alexandria,Profile bar (Nov),362,5.4,80.3,False,1,no,,Within Another World (A5)
+alcuin-of-york,person,4,Alcuin of York,Profile bar (Nov),404,6.1,78.0,False,1,no,,Within Another World (A5)
+timothy-i-of-baghdad,person,4,Timothy I of Baghdad,Brief Kit,541,6.5,78.5,False,1,yes,2026-11-18,Within Another World (A5)
+adam-jingjing,person,4,Adam (Jingjing),Profile bar (Nov),361,6.1,75.3,False,1,no,,Within Another World (A5)
+dionysius-of-tel-mahre,person,4,Dionysius of Tel Mahre,Profile bar (Nov),404,6.3,76.4,False,1,no,,Within Another World (A5)
+dhuoda,person,4,Dhuoda,Brief Kit,452,6.1,82.0,False,1,yes,2026-11-18,Within Another World (A5)
+joseph-i-of-alexandria,person,4,Joseph I of Alexandria,Profile bar (Nov),362,4.9,82.0,False,1,no,,Within Another World (A5)
+thomas-of-marga,person,4,Thomas of Marga,Profile bar (Nov),356,5.3,81.4,False,1,no,,Within Another World (A5)
+prudentius-of-troyes,person,4,Prudentius of Troyes,Profile bar (Nov),345,6.3,75.4,False,1,no,,Within Another World (A5)
+hincmar-of-reims,person,4,Hincmar of Reims,Profile bar (Nov),406,6.3,76.2,False,1,no,,Within Another World (A5)
+nennius,person,4,Nennius,Profile bar (Nov),340,5.6,76.9,False,1,no,,Within Another World (A5)
+photius-of-constantinople,person,4,Photius of Constantinople,Profile bar (Nov),404,5.9,75.8,False,1,no,,Within Another World (A5)
+al-baladhuri,person,4,al-Baladhuri,Profile bar (Nov),368,6.5,74.5,False,1,no,,Within Another World (A5)
+moses-bar-kepha,person,4,Moses bar Kepha,Profile bar (Nov),356,5.5,79.7,False,1,no,,Within Another World (A5)
+severus-ibn-al-muqaffa,person,4,Severus ibn al-Muqaffa,Profile bar (Nov),350,5.2,81.8,False,1,no,,Within Another World (A5)
+gregory-of-narek,person,4,Gregory of Narek,Profile bar (Nov),405,5.9,76.6,False,1,no,,Within Another World (A5)
+athanasios-the-athonite,person,4,Athanasios the Athonite,Profile bar (Nov),405,5.5,80.4,False,1,no,,Within Another World (A5)
+elias-of-nisibis,person,4,Elias of Nisibis,Profile bar (Nov),372,4.9,81.0,False,1,no,,Within Another World (A5)
+symeon-the-new-theologian,person,4,Symeon the New Theologian,Profile bar (Nov),404,5.9,78.2,False,1,no,,Within Another World (A5)
+yahya-ibn-said-of-antioch,person,4,Yahya ibn Said of Antioch,Profile bar (Nov),370,6.2,75.3,False,1,no,,Within Another World (A5)
+niketas-stethatos,person,4,Niketas Stethatos,Profile bar (Nov),354,7.4,73.1,False,1,no,,Within Another World (A5)
+humbert-of-silva-candida,person,4,Humbert of Silva Candida,Profile bar (Nov),394,6.1,78.6,False,1,no,,Within Another World (A5)
+map:silesian-childrens-prayer-revival,map story,8,The Silesian Children's Prayer Revival,Original census text,167,18.3,37.5,True,3,yes (match not checked),,Widely Accepted
+map:plinys-two-ministrae,map story,1,The Two Enslaved Deaconesses of Bithynia,Original census text,167,11.5,54.2,True,2,yes (match not checked),,Documented
+map:perpetua-and-felicity,map story,1,Perpetua and Felicity,Original census text,173,15.6,44.6,True,3,yes (match not checked),,Documented
+map:abercius-epitaph,map story,1,The Epitaph of Abercius,Original census text,178,19.2,36.9,True,3,yes (match not checked),,Widely Accepted
+map:abitinian-martyrs,map story,1,The Abitinian Martyrs: 'Without the Lord's Day We Cannot',Original census text,171,14.1,43.8,True,3,yes (match not checked),,Widely Accepted
+map:forty-martyrs-of-sebaste,map story,2,The Forty Martyrs of Sebaste,Original census text,174,16.2,41.2,True,3,yes (match not checked),,Widely Accepted
+map:julians-galileans,map story,2,Julian's Complaint About the 'Impious Galileans',Original census text,156,12.5,50.8,True,2,yes (match not checked),,Documented
+map:moses-the-ethiopian,map story,2,Moses the Ethiopian,Original census text,180,15.5,47.6,True,3,yes (match not checked),,Widely Accepted
+map:fabiolas-hospital,map story,2,Fabiola's Hospital,Original census text,170,16.4,36.7,True,2,yes (match not checked),,Documented
+map:olympias-the-deaconess,map story,2,Olympias the Deaconess,Original census text,188,12.6,46.0,True,3,yes (match not checked),,Documented
+map:simeon-on-the-pillar,map story,2,Simeon on the Pillar,Original census text,193,20.0,36.7,True,3,yes (match not checked),,Documented
+map:genevieve-of-paris,map story,3,Geneviève and the Grain Boats,Original census text,179,11.2,60.9,True,2,yes (match not checked),,Widely Accepted
+map:severinus-of-noricum,map story,3,Severinus and the End of Roman Noricum,Original census text,188,15.9,47.3,True,3,yes (match not checked),,Documented
+map:cassiodorus-vivarium,map story,3,Cassiodorus Retires to Vivarium,Original census text,187,14.8,44.2,True,2,yes (match not checked),,Documented
+map:masona-of-merida,map story,3,Bishop Masona's Free Clinic at Mérida,Original census text,185,17.5,35.9,True,2,yes (match not checked),,Widely Accepted
+map:john-the-almsgiver,map story,3,John the Almsgiver and the Refugees of 614,Original census text,193,19.5,37.8,True,2,yes (match not checked),,Documented
+map:caedmons-hymn,map story,4,Cædmon's Hymn,Original census text,198,11.7,61.9,True,3,yes (match not checked),,Documented
+map:hugeburc-of-heidenheim,map story,4,Hugeburc Signs Her Name in Code,Original census text,176,18.7,38.2,True,3,yes (match not checked),,Documented
+map:kassia-the-hymnographer,map story,4,Kassia the Hymnographer,Original census text,178,12.4,50.2,True,3,yes (match not checked),,Widely Accepted
+map:hrotsvitha-of-gandersheim,map story,4,Hrotsvitha Writes Plays in a Saxon Convent,Original census text,205,13.1,52.2,True,2,yes (match not checked),,Documented
+map:peace-of-god,map story,4,The Peace of God at Charroux,Original census text,210,16.0,39.9,True,3,yes (match not checked),,Documented
+map:christina-of-markyate,map story,5,Christina of Markyate's Escape,Original census text,215,15.6,46.6,True,3,yes (match not checked),,Documented
+map:hildegard-preaches,map story,5,Hildegard of Bingen Preaches in Public,Original census text,211,16.4,37.3,True,3,yes (match not checked),,Documented
+map:great-alleluia-1233,map story,5,The Great Alleluia of 1233,Original census text,211,18.5,35.8,True,2,yes (match not checked),,Documented
+map:juliana-and-corpus-christi,map story,5,Juliana of Cornillon and the Feast of Corpus Christi,Original census text,186,11.7,59.4,True,3,yes (match not checked),,Documented
+map:flagellants-of-1260,map story,5,The Flagellants of 1260,Original census text,191,17.9,33.7,True,3,yes (match not checked),,Documented
+map:ramon-llull,map story,6,"Ramon Llull, Layman to the Muslims",Original census text,225,12.4,60.4,True,3,yes (match not checked),,Widely Accepted
+map:bianchi-of-1399,map story,6,The Bianchi of 1399,Original census text,182,16.9,37.7,True,2,yes (match not checked),,Documented
+map:joan-of-arc,map story,6,Joan of Arc,Original census text,227,12.2,57.3,True,3,yes (match not checked),,Documented
+map:drummer-of-niklashausen,map story,6,The Drummer of Niklashausen,Original census text,199,13.9,53.9,True,3,yes (match not checked),,Documented
+map:bruder-klaus-at-stans,map story,6,Bruder Klaus and the Diet of Stans,Original census text,191,13.2,55.6,True,3,yes (match not checked),,Widely Accepted
+map:montesinos-advent-sermon,map story,6,Montesinos's Advent Sermon on Hispaniola,Original census text,192,10.7,56.0,True,3,yes (match not checked),,Documented
+map:anne-askew,map story,7,Anne Askew's Examinations,Original census text,189,13.0,48.1,True,3,yes (match not checked),,Documented
+map:walatta-petros,map story,7,Walatta Petros Resists the Jesuits,Original census text,182,18.1,28.9,True,2,yes (match not checked),,Documented
+map:little-gidding,map story,7,Little Gidding,Original census text,205,16.0,38.9,True,3,yes (match not checked),,Documented
+map:jakob-boehme-the-shoemaker,map story,7,"Jakob Böhme, the Shoemaker of Görlitz",Original census text,216,14.4,54.1,True,3,yes (match not checked),,Documented
+map:hungarian-galley-pastors,map story,8,The Hungarian Galley-Slave Pastors,Original census text,187,16.6,41.8,True,3,yes (match not checked),,Documented
+map:candida-xu,map story,8,"Candida Xu, Patroness of the Chinese Church",Original census text,182,17.7,33.1,True,2,yes (match not checked),,Documented
+map:joseph-vaz-in-ceylon,map story,8,Joseph Vaz Slips into Ceylon,Original census text,218,14.1,47.6,True,3,yes (match not checked),,Documented
+map:salzburg-emigrants,map story,8,The Salzburg Emigrants,Original census text,188,17.5,35.6,True,3,yes (match not checked),,Documented
+map:cambuslang-wark,map story,8,The Cambuslang Wark,Original census text,195,16.3,34.2,True,3,yes (match not checked),,Documented
+map:genadendal-pear-tree,map story,8,The New Testament under the Pear Tree at Genadendal,Original census text,186,12.7,57.3,True,3,yes (match not checked),,Widely Accepted
+map:ntsikanas-great-hymn,map story,9,Ntsikana's Great Hymn,Original census text,206,16.8,46.9,True,3,yes (match not checked),,Widely Accepted
+map:asad-shidyaq,map story,9,"As'ad Shidyaq, the First Arab Protestant",Original census text,182,15.6,37.0,True,3,yes (match not checked),,Documented
+map:sam-sharpe-baptist-war,map story,9,Sam Sharpe's Christmas Strike,Original census text,231,15.7,39.3,True,3,yes (match not checked),,Documented
+map:tarores-gospel,map story,9,Tarore's Gospel,Original census text,219,11.9,59.6,True,3,yes (match not checked),,Widely Accepted
+map:damien-of-molokai,map story,9,Damien at Kalaupapa,Original census text,231,16.2,43.9,True,3,yes (match not checked),,Documented
+map:onesimos-and-aster-ganno,map story,9,Onesimos Nesib and Aster Ganno's Oromo Bible,Original census text,234,9.7,65.3,False,3,yes (match not checked),,Documented
+map:le-chambon-sur-lignon,map story,10,The Plateau That Hid the Children,Original census text,220,17.1,36.5,True,3,yes (match not checked),,Documented
+map:franz-jagerstatter,map story,10,Franz Jägerstätter Refuses,Original census text,226,14.3,48.8,True,3,yes (match not checked),,Documented
+map:hebrides-revival-1949,map story,10,The Two Old Women of Barvas,Original census text,206,14.8,48.6,True,3,yes (match not checked),,Widely Accepted
+map:ludmila-javorova,map story,10,"Ludmila Javorová, Priest in Secret",Original census text,224,18.6,26.4,True,3,yes (match not checked),,Documented
+map:elcho-island-revival,map story,10,The Fire at Galiwin'ku,Original census text,201,16.0,41.3,True,2,yes (match not checked),,Widely Accepted
+map:wulfstan-bristol-slave-trade,map story,5,Wulfstan Preaches Down the Bristol Slave Trade,Original census text,131,10.7,63.6,True,2,yes (match not checked),,Widely Accepted
+map:montecorvino-at-khanbaliq,map story,6,"John of Montecorvino, Alone in Khanbaliq",Original census text,191,16.4,43.7,True,2,yes (match not checked),,Documented
+map:benjamin-lay-burlington,map story,8,Benjamin Lay's Sword and Bladder of Berry Juice,Original census text,215,19.5,31.3,True,3,yes (match not checked),,Documented
+map:gnadenhutten-massacre,map story,8,The Gnadenhutten Massacre,Original census text,187,14.1,48.5,True,3,yes (match not checked),,Documented
+map:ko-tha-byu-karen-apostle,map story,9,"Ko Tha Byu, the Karen Apostle",Original census text,151,16.0,33.1,True,2,yes (match not checked),,Documented
+map:ditt-chuhra-movement,map story,9,Ditt and the Chuhra Movement,Original census text,163,19.2,27.0,True,3,yes (match not checked),,Documented
+map:nickel-mines-forgiveness,map story,10,The Amish Forgiveness at Nickel Mines,Original census text,178,20.2,29.0,True,2,yes (match not checked),,Documented
+map:abuse-reports-ireland,map story,10,The Abuse Reports in Ireland,Original census text,161,8.0,68.6,False,2,no,,Widely Accepted
+map:presbyterian-church-in-taiwan-speaks,map story,10,The Presbyterian Church in Taiwan Speaks,Original census text,168,7.1,67.7,False,3,no,,Widely Accepted
+map:chambesy-agreed-statement-1990,map story,10,The Chambésy Agreed Statement of 1990,Original census text,161,8.2,67.5,False,1,no,,Widely Accepted
