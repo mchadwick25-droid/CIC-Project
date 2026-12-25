@@ -1,0 +1,324 @@
+{
+ "W1d-001": {
+  "verdict": "confirmed",
+  "severity_after_review": "blocking",
+  "reasons": "Jerome in the cited letter: 'If it were Gentiles or Jews who thus assailed their mode of life ... But, shameful to say, it is Christians'. The record gives the blame to the wrong people.",
+  "candidate": "sound",
+  "candidate_check": "Right to leave open that some critics were pagan. The id still says 'pagan'."
+ },
+ "W1d-002": {
+  "verdict": "severity_changed",
+  "severity_after_review": "major",
+  "reasons": "The Latin has 'Nolo tibi uenire superbiam de proposito' and 'comites propositi tui', to Eustochium. The denial is false and a guard enforces it. It concerns one word, not what these people believed or did.",
+  "candidate": "sound",
+  "candidate_check": "It is right that the women themselves are never quoted using it."
+ },
+ "W1d-003": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Irenaeus says that Polycarp 'conversed with many who had seen Christ'. The record is chosen for exactly this question and leaves it out.",
+  "candidate": "sound",
+  "candidate_check": "Add that Quadratus survives only as Eusebius quotes him."
+ },
+ "W1d-004": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "The same omission in the answer spoken first.",
+  "candidate": "sound",
+  "candidate_check": "As 003."
+ },
+ "W1d-005": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "What the record says stays true: no unbroken line was claimed. Jerome's use of Philo is a good addition, not a correction.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-006": {
+  "verdict": "confirmed_with_changes",
+  "severity_after_review": "major",
+  "reasons": "'Nearly all our writings say' is false.",
+  "candidate": "candidate_faulty",
+  "candidate_check": "It turns Jerome round. He says 'Let each man examine himself' to rebuke married people who come to communion on the day after sex. The candidate makes it a mild welcome and leaves the rule out of the text. State the rule plainly as his, with the guard, or do not quote the line."
+ },
+ "W1d-007": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "The cited section says 'it was from these that Marcella heard of the life of the blessed Antony'. The record says that no outside teacher had named it.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-008": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Jerome was building the monastery himself, and sent his brother to sell family property for it. 'The entire Bethlehem foundation' is wrong.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-009": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "One word too strong ('all we built') in a record about something else.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-010": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Here the claim is the point of the entry: everything rested on one widow's fortune.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-011": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Jerome names Eusebius of Cremona 'in our monastery', and Vincent and Paulinian. The guard forbade it.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-012": {
+  "verdict": "severity_changed",
+  "severity_after_review": "major",
+  "reasons": "The hours stand in the letter that the record cites. A real fault, with a guard behind it. But the entry already says that the women met to pray, so nothing is turned round.",
+  "candidate": "sound",
+  "candidate_check": "Reworded guard is good."
+ },
+ "W1d-013": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Jerome gives no date. 'Before anything was built at Bethlehem' is made up.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-014": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "One congregation, at Oea, is told of, and it wrote no letter. Augustine did.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-015": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "A plural for a singular. The same record names Oea correctly.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-016": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "The record said honestly that the point had not been checked. Now it has been.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-017": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Augustine: 'you have now convinced me of the benefits'. He still did not want it read in church, and the candidate says both.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-018": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "The core denies three things that Jerome mentions: the hours, people brought for baptism, and how to treat enslaved women.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-019": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "The volumes hold a Homoian sermon, the debate with Maximinus, and Palladius. 'The one substantial piece' is false.",
+  "candidate": "sound",
+  "candidate_check": "The worker read headings and openings only, and so did I. The texts are mapped to other worlds, and the candidate does not voice them, which is right."
+ },
+ "W1d-020": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "A passing phrase. The point of the entry, that Homoian belief is known mostly from opponents, stands.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-021": {
+  "verdict": "confirmed_with_changes",
+  "severity_after_review": "major",
+  "reasons": "Confessions VIII.12 is a second scene, and it is licensed here as an outside witness.",
+  "candidate": "needs a change",
+  "candidate_check": "'Was not yet one of us' claims Augustine for this world. Say 'was not one of us'. The second review asked for this on W1c-004."
+ },
+ "W1d-022": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "The bishops were asked one by one whether the letter agreed with the creeds, and 161 answers were taken. They did weigh it.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-023": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "The sentence is true. It leaves out an earlier witness.",
+  "candidate": "sound",
+  "candidate_check": "Rufinus, about 402, should be named too (second review, W1c-009)."
+ },
+ "W1d-024": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "Jerome names only verses, so the citation is wrong. But the fact is true.",
+  "candidate": "candidate_faulty",
+  "candidate_check": "It removes true history. The Library holds the Book of the Popes, which says that Damasus searched out the bodies of the saints 'and marked them with verses' (liber-pontificalis_book-of-the-popes-v1_loomis1916.txt, 6619-6621, with the editor's note at 6659-6666). Mend the citation and keep the sentence. That book is later, and no map row gives this part to this world yet."
+ },
+ "W1d-025": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "As 024.",
+  "candidate": "candidate_faulty",
+  "candidate_check": "As 024. It drops Damasus from the record altogether."
+ },
+ "W1d-026": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "The record leans too hard on Jerome, but it also names the inscriptions themselves.",
+  "candidate": "candidate_faulty",
+  "candidate_check": "'None of the texts we draw on describes them' holds only for this world's own list. The Library has one; see 024."
+ },
+ "W1d-027": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Rests on the second review of W1c-003. I did not reopen Pulcheria's letter.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-028": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "I read the record: 'none of us wrote them down'. The source rests on the second review of W1c-010.",
+  "candidate": "not checked (W1c file)",
+  "candidate_check": ""
+ },
+ "W1d-029": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "The record describes the gathering, and Tatian was not yet a believer when he read alone. The word 'not' is a little too strong.",
+  "candidate": "needs a change",
+  "candidate_check": "The spoken text should say that Tatian later left the church. Only the positions say so."
+ },
+ "W1d-030": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "'No one could simply point to someone who had been there' does not fit Irenaeus on John and Polycarp. The cause was stated as fact.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-031": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "Maximilla's saying is real, but the conclusion, that these groups are known through opponents, does not change.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-032": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "On the usual dates Ignatius wrote before the three movements that he is said to answer. The record's own dates show it.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-033": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Justin tells of a Christian petition to the governor at Alexandria. This world's own writer weakens the argument from silence.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-034": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Justin at his trial: 'if any one wished to come to me, I communicated to him the doctrines of truth'. 'No counterpart anywhere' is false.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-035": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Justin tells of Ptolemaeus, Lucius and a third man, condemned at Rome for the name alone. 'One governor, in one province' is false.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-036": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "False as worded, but it is a remark about links between patterns, not about how the churches lived.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-037": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "Theophilus: 'I myself also used to disbelieve'. Justin was not the only one, and the visitor has just said that they cannot believe.",
+  "candidate": "sound",
+  "candidate_check": "Good work. It limits his doubt to the resurrection, and the guard keeps his threat away from the visitor."
+ },
+ "W1d-038": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "The record says that the baptism manual is silent and that people left no account. Both are true. Hermas is an addition.",
+  "candidate": "candidate_faulty",
+  "candidate_check": "It does not fit the question. The visitor is afraid or unsure. Hermas's people draw back at the thought of chastity and 'walk after their own wicked desires'. The candidate leaves that ending out, and says 'so it did happen' of a vision. I would not add it here."
+ },
+ "W1d-039": {
+  "verdict": "severity_changed",
+  "severity_after_review": "minor",
+  "reasons": "Justin gives this work to the one presiding, so the citation is wrong. But Hermas shows deacons charged with widows and orphans, so the picture is partly right.",
+  "candidate": "sound",
+  "candidate_check": ""
+ },
+ "W1d-040": {
+  "verdict": "confirmed",
+  "severity_after_review": "major",
+  "reasons": "The record still says 'exactly two data points'. Hermas gives those who suffered the place on the right hand.",
+  "candidate": "none",
+  "candidate_check": "No draft. Leaving it to the world's thread is right."
+ },
+ "W1d-041": {
+  "verdict": "confirmed_with_changes",
+  "severity_after_review": "major",
+  "reasons": "Charito and Euelpistus speak at the trial, and Polycarp writes against the docetists. The core denies both.",
+  "candidate": "needs a change",
+  "candidate_check": "The new sentence on Polycarp splits caution 1. 'Its date and authorship are open' now points at him, not at the letters of Ignatius. Put that sentence last."
+ },
+ "W1d-043": {
+  "verdict": "confirmed",
+  "severity_after_review": "minor",
+  "reasons": "The emperor said that the order 'has been rectified'.",
+  "candidate": "none",
+  "candidate_check": ""
+ },
+ "W1d-046": {
+  "verdict": "confirmed",
+  "severity_after_review": "minor",
+  "reasons": "The edition says 'There is no Preface to the other books of the Pentateuch'.",
+  "candidate": "none",
+  "candidate_check": ""
+ },
+ "W1d-048": {
+  "verdict": "cannot_determine",
+  "severity_after_review": "minor",
+  "reasons": "Rests on W1c-023; not reopened.",
+  "candidate": "none",
+  "candidate_check": ""
+ },
+ "W1d-050": {
+  "verdict": "confirmed",
+  "severity_after_review": "minor",
+  "reasons": "The proconsul is named in chapter 21.",
+  "candidate": "none",
+  "candidate_check": ""
+ },
+ "W1d-051": {
+  "verdict": "confirmed",
+  "severity_after_review": "minor",
+  "reasons": "Polycarp makes the same refusal in chapter 7.",
+  "candidate": "none",
+  "candidate_check": ""
+ }
+}

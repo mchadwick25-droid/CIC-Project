@@ -1,9 +1,10 @@
 {
  "workstream": "W1d",
- "updated_utc": "2026-12-25T08:17Z",
+ "updated_utc": "2026-12-25T08:32Z",
  "done": [
   "122 of 122 records examined",
   "candidates for the serious faults",
+  "correction pass after review 4",
   "candidates for W1c-112 to W1c-124",
   "gates run on the three worlds"
  ],
@@ -12,20 +13,29 @@
   "pahc.force.martyrdom-meaning has no draft; its frame is for the world's own thread"
  ],
  "blockers": [],
+ "held_back": [
+  "hal.dw.sin-grace",
+  "hal.source.jerome-ep48",
+  "ijc.force.transmission-archival",
+  "ijc.gravity.sacramental-institutional-tension",
+  "ijc.term.martyrium",
+  "pahc.demo.becoming-one-of-us"
+ ],
  "counts": {
   "examined": 122,
   "source_verified": 120,
   "unresolved": 2,
   "findings": 51,
-  "candidate_files": 56,
+  "candidate_files": 50,
   "findings_by_severity": {
-   "blocking": 3,
-   "major": 38,
-   "minor": 10
+   "blocking": 1,
+   "major": 26,
+   "minor": 24
   },
   "examined_correct": 69
  },
  "paths": [
+  "SUMMARY.md",
   "build.py",
   "candidates",
   "edits_cores.py",
@@ -36,10 +46,12 @@
   "fault-rate.json",
   "findings.jsonl",
   "guard_check.py",
+  "on-hold",
   "pool.json",
   "pool.py",
   "progress.json",
   "results.py",
+  "review4-verdicts.json",
   "validate.py",
   "validate_all.sh",
   "validation.md",

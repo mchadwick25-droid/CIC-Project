@@ -39,7 +39,7 @@ text: Reading, for us, was first of all something we did together. On the day we
   read aloud. They read the memoirs the apostles left or the writings of the prophets. This went on for
   as long as there was time. Then whoever led us instructed us, and urged us to follow the good things
   we had heard. That is how someone who could not read for themselves received it - the same way everyone
-  in the room did, by hearing it and by the teaching that followed. Not everyone first met them that way. Tatian, who had listened to Justin, wrote that he went off by himself to look for the truth. There he came on these writings, and they led him to believe. What we called scripture, mostly, was what you call the Old Testament. One of us, Justin, read the prophets at length, watching for how their
+  in the room did, by hearing it and by the teaching that followed. Not everyone first met them that way. Tatian, who had listened to Justin, wrote that he went off by himself to look for the truth. There he came on these writings, and they led him to believe. He later left the church. What we called scripture, mostly, was what you call the Old Testament. One of us, Justin, read the prophets at length, watching for how their
   own words already pointed toward Christ, long before Christ came.
 use_note:
   means: "Scripture was heard aloud at the weekly gathering, the apostles' memoirs or the writings of the prophets read as time allowed, then followed by the presider's instruction and urging."

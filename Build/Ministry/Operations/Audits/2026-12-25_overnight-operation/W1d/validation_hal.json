@@ -1,12 +1,12 @@
 {
  "world": "hal",
- "candidates": 24,
+ "candidates": 22,
  "source_records_borrowed_from_W1c": [
   "hal.source.jerome-ep84.md"
  ],
  "baseline_findings": 45,
- "overlay_findings": 67,
+ "overlay_findings": 66,
  "new": {},
  "cleared": {},
- "expected_draft_status": 22
+ "expected_draft_status": 21
 }

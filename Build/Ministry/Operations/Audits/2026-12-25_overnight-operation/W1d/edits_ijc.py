@@ -17,7 +17,7 @@ E("ijc.term.homoios",
 
 E("ijc.limit.reading-alone",
   [("What we do have is a moment when scripture met fear directly. During the siege",
-    "Two things come near it. One is told by Augustine, who taught rhetoric at Milan and was not yet one of us. He was weeping over his own life when he opened Paul's letters and read one passage in silence. He says that all his doubt went away. The other is a moment when scripture met fear directly. During the siege"),
+    "Two things come near it. One is told by Augustine, who taught rhetoric at Milan and was not one of us. He was weeping over his own life when he opened Paul's letters and read one passage in silence. He says that all his doubt went away. The other is a moment when scripture met fear directly. During the siege"),
    ("is a devotional genre this world's corpus does not contain; its scripture-engagement survives as argument and liturgy. The one attested scene of scripture meeting fear is the psalm-singing",
     "is rare in this world's corpus, whose scripture-engagement survives mostly as argument and liturgy. Augustine gives one such account, at Milan in 386, as an outside witness (Confessions VIII.12). The attested scene of scripture meeting a whole people's fear is the psalm-singing"),
    ("the one scene we have is a besieged congregation singing hymns and psalms together.",

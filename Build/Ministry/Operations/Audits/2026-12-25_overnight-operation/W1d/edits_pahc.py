@@ -21,7 +21,7 @@ E("pahc.witness.reading-scripture",
    ("- \"A person who could not read received", "- \"Not everyone first met the scriptures by hearing them. Tatian, once a hearer of Justin, says that he found these writings when he had gone off by himself. Irenaeus says that Tatian later left the church.\"\n- \"A person who could not read received"),
    ("Reading, for us, was not a private thing done alone with a scroll. On the day we gathered,", "Reading, for us, was first of all something we did together. On the day we gathered,"),
    ("by hearing it and by the teaching that followed. What we called scripture,",
-    "by hearing it and by the teaching that followed. Not everyone first met them that way. Tatian, who had listened to Justin, wrote that he went off by himself to look for the truth. There he came on these writings, and they led him to believe. What we called scripture,")],
+    "by hearing it and by the teaching that followed. Not everyone first met them that way. Tatian, who had listened to Justin, wrote that he went off by himself to look for the truth. There he came on these writings, and they led him to believe. He later left the church. What we called scripture,")],
   [("pahc.source.tatian-address", "ch. 29 (anf02 lines 6965-6985)")], [])
 
 E("pahc.force.neronian-persecution",

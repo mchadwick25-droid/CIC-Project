@@ -1,10 +1,10 @@
 {
  "world": "ijc",
- "candidates": 13,
+ "candidates": 10,
  "source_records_borrowed_from_W1c": [],
  "baseline_findings": 51,
- "overlay_findings": 64,
+ "overlay_findings": 61,
  "new": {},
  "cleared": {},
- "expected_draft_status": 13
+ "expected_draft_status": 10
 }

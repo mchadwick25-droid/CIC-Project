@@ -1,12 +1,13 @@
 {
- "what_this_is": "Every record in ijc, hal and pahc that W1c screened but whose source it had not opened. This is a full count of those records, not a sample.",
+ "what_this_is": "Every record in ijc, hal and pahc that W1c screened but whose source it had not opened. This is a full count of those records, not a sample. Serious means as graded by review 4; the worker's first count is kept beside it.",
  "worlds": {
   "ijc": {
    "records": 32,
    "any_fault": 14,
    "any_fault_pct": 44,
-   "serious_fault": 10,
-   "serious_fault_pct": 31,
+   "serious_fault": 5,
+   "serious_fault_pct": 16,
+   "serious_fault_as_first_graded_by_W1d": 10,
    "new_root_faults": 6,
    "new_serious_root_faults": 2,
    "repeats_of_a_known_root": 8
@@ -15,42 +16,45 @@
    "records": 53,
    "any_fault": 19,
    "any_fault_pct": 36,
-   "serious_fault": 16,
-   "serious_fault_pct": 30,
+   "serious_fault": 12,
+   "serious_fault_pct": 23,
+   "serious_fault_as_first_graded_by_W1d": 16,
    "new_root_faults": 10,
-   "new_serious_root_faults": 10,
+   "new_serious_root_faults": 8,
    "repeats_of_a_known_root": 9
   },
   "pahc": {
    "records": 37,
    "any_fault": 18,
    "any_fault_pct": 49,
-   "serious_fault": 15,
-   "serious_fault_pct": 41,
+   "serious_fault": 10,
+   "serious_fault_pct": 27,
+   "serious_fault_as_first_graded_by_W1d": 15,
    "new_root_faults": 12,
-   "new_serious_root_faults": 11,
+   "new_serious_root_faults": 6,
    "repeats_of_a_known_root": 6
   },
   "all": {
    "records": 122,
    "any_fault": 51,
    "any_fault_pct": 42,
-   "serious_fault": 41,
-   "serious_fault_pct": 34,
+   "serious_fault": 27,
+   "serious_fault_pct": 22,
+   "serious_fault_as_first_graded_by_W1d": 41,
    "new_root_faults": 28,
-   "new_serious_root_faults": 23,
+   "new_serious_root_faults": 16,
    "repeats_of_a_known_root": 23
   }
  },
  "by_type_any_serious_total": {
   "doctrinal_witness": [
    4,
-   4,
+   2,
    7
   ],
   "contested_claim": [
    4,
-   3,
+   2,
    12
   ],
   "honest_limit": [
@@ -65,12 +69,12 @@
   ],
   "figure": [
    2,
-   1,
+   0,
    18
   ],
   "demonstration": [
    5,
-   4,
+   3,
    11
   ],
   "world_core": [
@@ -80,17 +84,17 @@
   ],
   "force": [
    13,
-   8,
+   7,
    23
   ],
   "gravity": [
    6,
-   5,
+   2,
    10
   ],
   "term": [
    12,
-   11,
+   6,
    34
   ]
  }

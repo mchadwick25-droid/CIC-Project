@@ -20,6 +20,7 @@ A1, A2, A8 = T + "anf01_apostolic-fathers-justin-irenaeus.xml", T + "anf02_herma
 E1, C14 = T + "npnf201_eusebius-church-history-life-of-constantine.xml", T + "npnf214_seven-ecumenical-councils.xml"
 SOC, AUG, AMB = T + "npnf202_socrates-sozomen-ecclesiastical-histories.xml", T + "npnf101_augustine-confessions-letters.xml", T + "npnf210_ambrose-select-works-letters.xml"
 
+DAM = "Jerome's notice names only verses, so this citation does not support the sentence. The fact itself is true: the Book of the Popes, a later work in the Library, says that Damasus found the bodies of many saints 'and marked them with verses'. Mend the citation and keep the history."
 # record, severity, defect, problem, file, lines, passage, conflicting evidence, uncertainty, same root as
 F = [
  ("hal.force.pagan-backlash", "blocking", "cited passage says the opposite", "The record says that pagan families judged the ascetic women. In the very passage it cites, Jerome says that the attackers were Christians.", J6, "8584-8715 (Ep. 45 sec. 4 at 8668)", "If it were Gentiles or Jews who thus assailed their mode of life ... But, shameful to say, it is Christians", "", "Some critics may well have been pagan. No cited passage says so. The record's id still says 'pagan'; renaming it is for the world's thread.", ""),
@@ -45,9 +46,9 @@ F = [
  ("ijc.limit.reading-alone", "major", "false absence claim", "It says that the besieged basilica is the one scene of scripture meeting fear. Confessions VIII, licensed for this world, tells of Augustine at Milan, weeping, opening Paul and losing his doubt.", AUG, "13109-13140", "all the gloom of doubt vanished away", "", "Augustine is an outside witness, not an ordinary believer. The candidate keeps that.", "W1c-004"),
  ("ijc.term.tomus", "major", "cited source says otherwise", "It says that Leo's letter was 'not an opinion for the bishops to weigh'. The council weighed it: some asked for explanations, and 161 bishops were asked one by one whether it agreed with the creeds.", C14, "20000-20015; 20118-20138", "let each one of the bishops here assembled declare whether the epistle of most blessed archbishop Leo is in accordance", "", "Rome may well have meant it to bind. That part is kept.", ""),
  ("ijc.figure.theodosius", "major", "missing evidence that changes the answer", "It rests the emperor's penance on two later historians. Augustine tells of it too, and earlier.", T + "npnf102_augustine-city-of-god-christian-doctrine.xml", "11210-11218", "being laid hold of by the discipline of the church, did penance", "", "", "W1c-009"),
- ("ijc.force.transmission-archival", "major", "source does not say this", "It rests a program of public inscription on Jerome's notice of Damasus, which names only verses.", J3, "41380-41384", "had a fine talent for making verses", "", "The inscriptions are known to modern scholars. No text in this world's list describes them.", "W1c-074"),
- ("ijc.gravity.sacramental-institutional-tension", "major", "source does not say this", "The same, used as evidence that Damasus turned holiness to the service of rank. Leo's sermon does show this, so the candidate rests on Leo.", J3, "41380-41384", "See W1d-024.", "", "", "W1c-074"),
- ("ijc.term.martyrium", "major", "source does not say this", "It says that Jerome attests the inscriptions at the martyrs' shrines.", J3, "41380-41384", "See W1d-024.", "", "", "W1c-074"),
+ ("ijc.force.transmission-archival", "major", "wrong citation for a true fact", DAM, J3, "41380-41384", "had a fine talent for making verses", "", "The Book of the Popes (liber-pontificalis_book-of-the-popes-v1_loomis1916.txt line 6621) is later than Damasus, and no map row gives this part of it to this world yet.", "W1c-074"),
+ ("ijc.gravity.sacramental-institutional-tension", "major", "wrong citation for a true fact", DAM, J3, "41380-41384", "See W1d-024.", "", "", "W1c-074"),
+ ("ijc.term.martyrium", "major", "wrong citation for a true fact", DAM, J3, "41380-41384", "See W1d-024.", "", "", "W1c-074"),
  ("ijc.core.imperial-juridical", "major", "false absence claim repeated", "It says that women appear never in their own words. A letter from Pulcheria is kept in Leo's correspondence.", "See W1c-003", "See W1c-003", "See W1c-003.", "", "Not reopened tonight; it rests on W1c-003, which a reviewer has seen.", "W1c-003"),
  ("ijc.demo.ordinary-day", "major", "false absence claim repeated", "It repeats the claim of ijc.limit.f5-ordinary-day. W1c has already drafted this record.", "See W1c-010", "See W1c-010", "See W1c-010.", "", "", "W1c-010"),
  ("pahc.witness.reading-scripture", "major", "one text made into a universal", "It says that reading was 'not a private thing' among us. Tatian, Justin's hearer, says that he went off by himself, found the scriptures and was led to believe.", A2, "6960-6985", "retiring by myself, I sought how I might be able to discover the truth", "", "Tatian later left the church, and the candidate says so.", ""),
@@ -74,18 +75,22 @@ F = [
  ("pahc.contested.martyrdom-polycarp-dating", "minor", "missing link in the argument", "It says that the date comes from the text's own details, and that chapters 20 to 22 are later additions. It does not say that the proconsul who fixes the date is named in chapter 21. It also repeats 'exactly two Native data points'.", A1, "4298", "Statius Quadratus being proconsul", "", "The scholarship it names is not in the Library.", "W1c-086 in part"),
  ("pahc.force.boundary-drawing", "minor", "understatement", "It gives Ignatius alone. Polycarp's letter makes the same refusal in brief.", A1, "3432-3440", "whosoever does not confess that Jesus Christ has come in the flesh, is antichrist", "", "", "W1c-087"),
 ]
+REV = json.load(open(HERE / "review4-verdicts.json"))
 NODRAFT = {"ijc.demo.ordinary-day": "W1c/candidates/ijc/ijc.demo.ordinary-day.md", "pahc.force.martyrdom-meaning": ""}
 norm = lambda s: " ".join(s.replace("''", "'").split())
 rows = []
 for n, (rid, sev, defect, problem, sf, sl, sp, conf_ev, unc, root) in enumerate(F, 1):
     path = HERE / "candidates" / rid.split(".")[0] / f"{rid}.md"
     ed = EDITS.get(rid, [])
-    cand = f"candidates/{rid.split('.')[0]}/{rid}.md" if path.exists() else NODRAFT.get(rid, "")
+    rev = REV.get(f"W1d-{n:03d}", {})
+    held = rid in build.HOLD
+    path = build.place(rid)
+    cand = str(path.relative_to(HERE)) if path.exists() else NODRAFT.get(rid, "")
     rows.append({"id": f"W1d-{n:03d}", "world": rid.split(".")[0], "record_id": rid, "original_claim": " ... ".join(norm(o) for o, _ in ed) if ed else problem,
-                 "problem": problem, "defect_type": defect, "severity": sev, "source_file": sf, "source_lines": sl, "source_passage": sp, "supporting_evidence": "",
+                 "problem": problem, "defect_type": defect, "severity": rev.get("severity_after_review") or sev, "worker_severity": sev, "review4": {k: rev[k] for k in ("verdict", "reasons", "candidate_check") if rev.get(k)}, "source_file": sf, "source_lines": sl, "source_passage": sp, "supporting_evidence": "",
                  "conflicting_evidence": conf_ev, "proposed_wording": " ... ".join(norm(w) for _, w in ed) if ed else "", "confidence": "Documented", "remaining_uncertainty": unc,
                  "dependencies": "", "same_root_as": root, "known_or_new": "known" if root.startswith("W1c") else "new",
-                 "status": "candidate_prepared" if cand else "source_verified", "candidate_file": cand})
+                 "status": "candidate_prepared" if cand else "source_verified", "candidate_file": cand, "candidate_on_hold": held})
 bad = {"ijc.contested.homoian-content": "Contested", "pahc.contested.egypt-exclusion": "Contested", "pahc.force.contemporary-rival-movements": "Contested"}
 for r in rows:
     r["confidence"] = bad.get(r["record_id"], r["confidence"])
@@ -124,7 +129,7 @@ C = {
  "hal.term.vidua": ("Marcella refused a second husband; Fabiola after her second", J6, "17345-17530; 26084", ""),
  "hal.term.virginitas": ("virginity ranked above marriage, marriage not condemned", J6, "9655-9677", ""),
  "hal.term.vulgata": ("Gospels for Damasus, then the Hebrew books at Bethlehem", J6, "46727-46800", ""),
- "hal.term.xenodochium": ("the hospice at Bethlehem; the one at Portus", J6, "15230; 15686-15700", ""),
+ "hal.term.xenodochium": ("the hospice at Bethlehem; the one at Portus", J6, "15230; 15686-15700", "Review 4 found a minor fault that I missed: it says that Paula's fortune built the monasteries (see W1d-008). Not in the rates."),
  "ijc.dw.record-under-question": ("acts, canons and letters checkable; the winners kept most", C14 + "; " + J3, "20000-20138; npnf203 10198-10290, 16069-16150", ""),
  "ijc.contested.office-holder-scope": ("one view of a congregation, through Augustine", AUG, "13750-13765", "Read by W1c; the passage is as described."),
  "ijc.figure.constantius": ("the creed of 360: like the Father", SOC, "8557; 9542", ""),
@@ -175,16 +180,19 @@ dump("examined-correct.jsonl", [{"item": k, "claims_checked": v[0], "source_file
 W = {"ijc.contested.damasine-decretals": 112, "ijc.dw.how-we-read": 113, "ijc.force.chalcedon-failed-consensus": 114, "ijc.term.primatus": 115, "hal.force.jerome-arrival": 116, "hal.gravity.hebraica-veritas": 117,
      "hal.term.exegesis-as-practiced-authority": 118, "hal.term.origenism": 119, "hal.term.praefatio": 120, "hal.term.scriptorium": 121, "pahc.force.apostolic-testimony-inheritance": 122, "pahc.force.selective-canonization": 123, "pahc.term.two-ways": 124}
 NOTE = {123: "W1c's wording said that Hermas 'stood less securely near the canon' than Ignatius. No evidence was given, and Hermas is in Codex Sinaiticus while Ignatius's letters are in no such book named here. The candidate leaves that out.",
+        112: "Same question as W1d-024: do not use until the wording on Damasus's verses at the graves is settled. The wrong citation is real, but the edit also drops the inscriptions.",
+        115: "Same question as W1d-024: do not use until the wording on Damasus's verses at the graves is settled.",
         114: "The later refusal rests on modern scholarship, as before."}
 dump("w1c-sample-candidates.jsonl", [{"finding": f"W1c-{n}", "record_id": r, "candidate_file": f"candidates/{r.split('.')[0]}/{r}.md", "status": "candidate_prepared", "note": NOTE.get(n, "")} for r, n in W.items()])
 
-serious = lambda r: r["severity"] in ("blocking", "major")
+SER = ("blocking", "major")
+serious = lambda r: r["severity"] in SER
 own = lambda r: not r["same_root_as"]
-rate = {"what_this_is": "Every record in ijc, hal and pahc that W1c screened but whose source it had not opened. This is a full count of those records, not a sample.", "worlds": {}}
+rate = {"what_this_is": "Every record in ijc, hal and pahc that W1c screened but whose source it had not opened. This is a full count of those records, not a sample. Serious means as graded by review 4; the worker's first count is kept beside it.", "worlds": {}}
 for w in ("ijc", "hal", "pahc", "all"):
     p = [r for r in pool if w in ("all", r.split(".")[0])]
     f = [faulty[r] for r in p if r in faulty]
-    rate["worlds"][w] = {"records": len(p), "any_fault": len(f), "any_fault_pct": round(100 * len(f) / len(p)), "serious_fault": sum(map(serious, f)), "serious_fault_pct": round(100 * sum(map(serious, f)) / len(p)),
+    rate["worlds"][w] = {"records": len(p), "any_fault": len(f), "any_fault_pct": round(100 * len(f) / len(p)), "serious_fault": sum(map(serious, f)), "serious_fault_pct": round(100 * sum(map(serious, f)) / len(p)), "serious_fault_as_first_graded_by_W1d": sum(r["worker_severity"] in SER for r in f),
                          "new_root_faults": sum(map(own, f)), "new_serious_root_faults": sum(own(r) and serious(r) for r in f), "repeats_of_a_known_root": sum(not own(r) for r in f)}
 bt = collections.defaultdict(lambda: [0, 0, 0])
 for r in pool:
@@ -196,9 +204,9 @@ rate["by_type_any_serious_total"] = bt
 (HERE / "fault-rate.json").write_text(json.dumps(rate, indent=1) + "\n", encoding="utf-8")
 cands = list((HERE / "candidates").glob("*/*.md"))
 prog = {"workstream": "W1d", "updated_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
-        "done": ["122 of 122 records examined", "candidates for the serious faults", "candidates for W1c-112 to W1c-124", "gates run on the three worlds"], "in_progress": [],
+        "done": ["122 of 122 records examined", "candidates for the serious faults", "correction pass after review 4", "candidates for W1c-112 to W1c-124", "gates run on the three worlds"], "in_progress": [],
         "remaining": ["pahc.force.martyrdom-meaning has no draft; its frame is for the world's own thread"], "blockers": [],
-        "counts": {"examined": len(pool), "source_verified": len(pool) - len(UNT), "unresolved": len(UNT), "findings": len(rows), "candidate_files": len(cands),
+        "held_back": sorted(build.HOLD), "counts": {"examined": len(pool), "source_verified": len(pool) - len(UNT), "unresolved": len(UNT), "findings": len(rows), "candidate_files": len(cands),
                    "findings_by_severity": dict(collections.Counter(r["severity"] for r in rows)), "examined_correct": len(C) - len(UNT)},
         "paths": sorted(p.name for p in HERE.iterdir() if p.name != "__pycache__")}
 (HERE / "progress.json").write_text(json.dumps(prog, indent=1) + "\n", encoding="utf-8")

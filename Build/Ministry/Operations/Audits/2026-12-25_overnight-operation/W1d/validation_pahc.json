@@ -1,12 +1,12 @@
 {
  "world": "pahc",
- "candidates": 19,
+ "candidates": 18,
  "source_records_borrowed_from_W1c": [
   "pahc.source.martyrdom-of-justin.md",
   "pahc.source.justin-second-apology.md"
  ],
  "baseline_findings": 44,
- "overlay_findings": 57,
+ "overlay_findings": 56,
  "new": {
   "readability": [
    "pahc.force.alexandria-emergence: description scores FK grade 13.8, above the ceiling of 10",
@@ -19,5 +19,5 @@
    "pahc.force.alexandria-emergence: description scores FRE 20.8, below the floor of 60"
   ]
  },
- "expected_draft_status": 13
+ "expected_draft_status": 12
 }

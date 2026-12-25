@@ -8,6 +8,12 @@ import yaml
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parents[5]
 OUT = HERE / "candidates"
+# Held back after review 4; see on-hold/README.md. They are written there, not to candidates/.
+HOLD = {"hal.dw.sin-grace", "hal.source.jerome-ep48", "ijc.force.transmission-archival", "ijc.gravity.sacramental-institutional-tension", "ijc.term.martyrium", "pahc.demo.becoming-one-of-us"}
+
+
+def place(rid):
+    return (HERE / "on-hold" if rid in HOLD else OUT) / rid.split(".")[0] / f"{rid}.md"
 
 
 def E(rid, edits, sources, guards):
@@ -38,7 +44,7 @@ def E(rid, edits, sources, guards):
         else:
             s = s.replace("\ncanon_question_id:", "\nclaim_guards:\n" + "".join(f"- {g}\n" for g in guards) + "canon_question_id:", 1)
     yaml.safe_load(s[4:].split("\n---", 1)[0])
-    p = OUT / world / f"{rid}.md"
+    p = place(rid)
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text(s, encoding="utf-8")
 
@@ -48,7 +54,7 @@ def S(rid, world_id, author, work, edition, citation, volume, conf="Documented",
            "confidence": {"citation_specificity": "A", "verification_state": "verified-direct", "evidentiary_weight": "corroborating", "formation_confidence": conf, "divergence_note": note},
            "sources": [], "author": author, "work": work, "edition": edition, "citation": citation, "kind": "vendored", "rights_status": "public-domain",
            "attribution_status": "attributed", "discovery_channel": "overnight claim check, 2026-12-25", "external_ids": {"ccel_volume": volume}}
-    p = OUT / rid.split(".")[0] / f"{rid}.md"
+    p = place(rid)
     p.parent.mkdir(parents=True, exist_ok=True)
     p.write_text("---\n" + yaml.safe_dump(rec, sort_keys=False, allow_unicode=True, width=110) + "---\nContents opened at the lines named above.\n", encoding="utf-8")
 

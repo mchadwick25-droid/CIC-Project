@@ -22,7 +22,7 @@ sources:
   license: public-domain
 statement: >-
   You ask whether the Bible ever confused or frightened one of us the way it does you. We do not have
-  an ordinary believer's own account of that struggle. Two things come near it. One is told by Augustine, who taught rhetoric at Milan and was not yet one of us. He was weeping over his own life when he opened Paul's letters and read one passage in silence. He says that all his doubt went away. The other is a moment when scripture met fear directly. During the siege of our basilica, soldiers surrounded the building, and our people
+  an ordinary believer's own account of that struggle. Two things come near it. One is told by Augustine, who taught rhetoric at Milan and was not one of us. He was weeping over his own life when he opened Paul's letters and read one passage in silence. He says that all his doubt went away. The other is a moment when scripture met fear directly. During the siege of our basilica, soldiers surrounded the building, and our people
   did not sit with it alone. They sang hymns and psalms together, so that sorrow would not wear them
   down.
 why_sources_cannot_answer: Personal testimony about the experience of reading - confusion, fright,
