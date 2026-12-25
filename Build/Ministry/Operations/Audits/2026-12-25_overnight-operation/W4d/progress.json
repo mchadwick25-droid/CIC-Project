@@ -1,6 +1,6 @@
 {
  "workstream": "W4d",
- "updated_utc": "2026-12-25T08:20Z",
+ "updated_utc": "2026-12-25T08:41Z",
  "done": [
   "alexandria-catechetical",
   "anatolian-church-third-century",
@@ -336,8 +336,8 @@
  "remaining": "see SUMMARY.md",
  "blockers": [],
  "counts": {
-  "candidate_prepared": 28,
-  "examined": 45,
+  "candidate_prepared": 37,
+  "examined": 38,
   "source_verified": 189
  },
  "paths": [

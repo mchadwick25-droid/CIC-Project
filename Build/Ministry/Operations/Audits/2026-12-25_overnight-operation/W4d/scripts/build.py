@@ -30,6 +30,14 @@ def T(item, checked, group, note='', needs=''):
     assert item in MS, item; assert item not in TA, item
     n = sentences(MS[item].get('longDescription')); TA[item] = dict(item=item, era=MS[item]['era'], group=group, sentences=n, checked=min(checked, n), needs_source=needs, note=note)
 for f in sorted(glob.glob(W + 'batches/b*.py')): exec(open(f).read())
+def rep_ok(m, r): return any(r in str(v) for v in m.values()) or any(r in str(q) for q in (m.get('voices') or []))
+for x in FN:
+    for r in re.findall(r'“([^”]+)” Write', x['repeated_in']):
+        if not rep_ok(MS[x['item']], r): ERR.append(f"repeat not verbatim: {x['item']}: {r[:70]}")
+    for one in x['source_file'].split('; '):
+        if one:
+            try: open(one)
+            except OSError: ERR.append(f'no such source: {one}')
 rank = {'blocking': 0, 'major': 1, 'minor': 2}
 for i, x in enumerate(FN, 1): x['id'] = f'W4d-{i:03d}'
 by = collections.defaultdict(list)
@@ -60,15 +68,17 @@ def rate(rs):
 R = dict(all=rate(rows), by_era={e: rate([x for x in rows if x['era'] == e]) for e in range(1, 11)}, by_group={g: rate([x for x in rows if x['group'] == g]) for g in sorted({x['group'] for x in rows})},
     severity=collections.Counter(x['severity'] for x in FN), finding_status=collections.Counter(x['status'] for x in FN))
 json.dump(R, open(W + 'rates.json', 'w'), indent=1)
-o = ['# Corrections proposed by W4d', '', 'Proposed work for Mark’s review. Nothing live was changed. Every entry gives the exact words on the page now and the words to put in their place. “Examined” means the correction rests on general knowledge, or on the text itself, and needs a source before release.', '']
+o = ['# Corrections proposed by W4d', '', 'Proposed work for Mark’s review. Nothing live was changed. Every entry gives the exact words on the page now and the words to put in their place. “Examined” means the correction rests on general knowledge, or on the text itself, and needs a source before release. One independent reviewer checked findings 001 to 041; both grades are shown. Wordings changed after that review have not been checked again.', '']
 for sev in ('blocking', 'major', 'minor'):
     xs = [x for x in FN if x['severity'] == sev]
     if not xs: continue
     o += [f'## {sev.capitalize()} ({len(xs)})', '']
     for x in xs:
         o += [f"### {x['id']} · era {x['era']} · {MS[x['item']]['name']} (`{x['item']}`, {x['field']})", '', f"- **Now:** {x['original_claim']}", f"- **Fault:** {x['problem']}", f"- **Write:** {x['proposed_wording']}"]
+        if x['first_wording']: o.append(f"- **Not to be used as written:** my first wording, “{x['first_wording']}”. The review found that it would add a new error. Use the wording above.")
+        o.append(f"- **Severity:** worker {x['worker_severity']}, reviewer {x['reviewer_severity']}")
         if x['repeated_in']: o.append(f"- **Same fault elsewhere:** {x['repeated_in']}")
-        o.append('- **Source:** ' + (f"`{x['source_file']}`, {x['source_lines']}: “{x['source_passage']}”" if x['source_file'] else 'none opened') + f" ({x['confidence']}; {x['status']})")
+        o.append('- **Source:** ' + (f"`{x['source_file']}`, {x['source_lines']}: “{x['source_passage']}”" if x['source_file'] else f"online, {x['source_url']}, {x['source_lines']}: “{x['source_passage']}”" if x['source_url'] else 'none opened') + f" ({x['confidence']}; {x['status']})")
         if x['remaining_uncertainty']: o.append(f"- **Still open:** {x['remaining_uncertainty']}")
         o.append('')
 open(W + 'Corrections.md', 'w').write('\n'.join(o))

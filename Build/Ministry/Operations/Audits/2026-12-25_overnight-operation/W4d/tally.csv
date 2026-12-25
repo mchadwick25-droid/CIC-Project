@@ -38,7 +38,7 @@ luciferians,2,no sources shown,34,14,yes,,,,"Strong. The Library map has no entr
 pelagianism,2,no sources shown,11,1,no,,,,
 persian-church-of-the-east-early,2,no sources shown,14,4,yes,,,,
 pneumatomachian-current,2,no sources shown,13,3,yes,,,,
-priscillianist-asceticism,2,no sources shown,15,8,yes,major,001 002,,
+priscillianist-asceticism,2,no sources shown,15,8,yes,minor,001 002,,
 aksumite-christianity,3,"sensitive or remaining, eras 2 to 6",11,2,yes,,,,
 armenian-christianity-after-avarayr,3,"sensitive or remaining, eras 2 to 6",7,1,yes,minor,026,,
 british-welsh-christianity,3,no sources shown,6,3,yes,,,,
@@ -46,7 +46,7 @@ byzantine-imperial-church-justinianic,3,no sources shown,5,0,no,,,,
 chalcedonian-monasticism-judean-desert-and-gaza,3,"sensitive or remaining, eras 2 to 6",16,0,no,,,,Read; no source line opened.
 cyrilline-miaphysite-egyptian-christianity,3,"sensitive or remaining, eras 2 to 6",29,1,yes,,,,
 early-benedictine-italian-monasticism,3,"sensitive or remaining, eras 2 to 6",9,2,yes,,,,
-georgian-christianity,3,"sensitive or remaining, eras 2 to 6",10,1,yes,blocking,023,"Iakob Tsurtaveli, The Martyrdom of St Shushanik (Lang)",
+georgian-christianity,3,"sensitive or remaining, eras 2 to 6",10,1,yes,major,023,"Iakob Tsurtaveli, The Martyrdom of St Shushanik (Lang)",
 insular-irish-monastic-christianity,3,"sensitive or remaining, eras 2 to 6",10,3,yes,,,,
 latin-africa-under-byzantium,3,no sources shown,13,4,yes,,,,Its story has findings in W4 (004 to 007).
 merovingian-gallic-christianity,3,"sensitive or remaining, eras 2 to 6",6,2,yes,,,,
@@ -61,7 +61,7 @@ bogomils,4,"sensitive or remaining, eras 2 to 6",9,1,yes,major,025,,
 byzantine-imperial-church-heraclian-iconoclast,4,no sources shown,12,4,yes,minor,013,,
 byzantine-imperial-church-macedonian,4,no sources shown,10,1,yes,,,,
 carolingian-reform-christianity,4,"sensitive or remaining, eras 2 to 6",10,1,yes,,,,
-coptic-christianity-under-early-islam,4,"sensitive or remaining, eras 2 to 6",12,2,yes,,,,Second pass: a source line was opened.
+coptic-christianity-under-early-islam,4,"sensitive or remaining, eras 2 to 6",12,2,yes,major,042,,Second pass: a source line was opened.
 georgian-revival-tao-klarjeti,4,no sources shown,13,2,yes,,,,
 iconophile-byzantine-monasticism,4,"sensitive or remaining, eras 2 to 6",13,2,yes,,,,
 kievan-rus-christianity,4,"sensitive or remaining, eras 2 to 6",10,3,yes,,,,
@@ -116,7 +116,7 @@ rhineland-mysticism-and-the-friends-of-god,6,"sensitive or remaining, eras 2 to 
 st-thomas-christians-1300-1517,6,no sources shown,13,5,yes,,,,
 taborite-radicalism,6,"sensitive or remaining, eras 2 to 6",12,6,yes,,,,Second pass: a source line was opened.
 terminal-christian-nubia,6,no sources shown,13,1,yes,,,The Dongola inscription of 1317,
-the-bosnian-church,6,no sources shown,12,2,yes,,,,
+the-bosnian-church,6,no sources shown,12,2,yes,minor,043,,
 the-english-mystics-and-devout,6,"sensitive or remaining, eras 2 to 6",16,1,yes,,,,
 the-ethiopian-monastic-flowering,6,"sensitive or remaining, eras 2 to 6",14,2,yes,,,,
 the-hussite-and-bohemian-brethren-movement,6,"sensitive or remaining, eras 2 to 6",13,1,yes,,,,
@@ -132,7 +132,7 @@ ethiopian-christianity-gragn-to-fasilides,7,no sources shown,5,1,yes,,,,
 family-of-love-and-spiritualists-franck-niclaes,7,"sensitive or remaining, eras 7 to 9",8,1,no,,,,
 hutterite-brethren,7,no sources shown,19,3,yes,,,,
 kirishitan-japan,7,no sources shown,38,9,yes,,,,
-kongo-christianity-afonso-to-1650,7,no sources shown,27,15,yes,blocking,015 016 017,,
+kongo-christianity-afonso-to-1650,7,no sources shown,27,15,yes,major,015 016 017,,
 mission-born-christianities-kirishitan-japan-kon,7,"sensitive or remaining, eras 7 to 9",7,2,yes,,,,
 new-france-mission-born-christianity,7,no sources shown,33,13,yes,,,,Strong.
 new-spain-and-andes-mission-born-christianity,7,no sources shown,35,12,yes,minor,018,,
@@ -233,7 +233,7 @@ nineteenth-century-methodism,9,no sources shown,5,2,yes,,,,
 nineteenth-century-quakerism-separations,9,no sources shown,7,2,yes,,,,
 northeast-india-revivals-and-the-mar-thoma-refor,9,"sensitive or remaining, eras 7 to 9",5,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 old-believers-after-1815,9,"sensitive or remaining, eras 7 to 9",42,1,no,,,,
-old-catholic-churches-union-of-utrecht,9,no sources shown,5,1,yes,major,020 021,Acts of the German Old Catholic synods (1874 to 1889); the Declaration of Utrecht,
+old-catholic-churches-union-of-utrecht,9,no sources shown,5,1,yes,minor,020 021,Acts of the German Old Catholic synods (1874 to 1889); the Declaration of Utrecht,
 oneida-community,9,"sensitive or remaining, eras 7 to 9",6,1,yes,,,,Second pass: a source line was opened.
 orthodoxy-after-1821-balkan-autocephalies,9,"sensitive or remaining, eras 7 to 9",21,1,yes,,,,Second pass: a source line was opened.
 philippine-catholicism-gomburza-to-aglipay,9,"sensitive or remaining, eras 7 to 9",33,3,yes,,,,
