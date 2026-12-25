@@ -2,7 +2,7 @@
 
 Proposed work for Mark’s review. Nothing live was changed. Every entry gives the exact words on the page now and the words to put in their place. “Examined” means the correction rests on general knowledge, or on the text itself, and needs a source before release.
 
-## Major (10)
+## Major (13)
 
 ### W4d-001 · era 2 · Priscillianist Asceticism (`priscillianist-asceticism`, longDescription)
 
@@ -81,7 +81,34 @@ Proposed work for Mark’s review. Nothing live was changed. Every entry gives t
 - **Write:** a body of German, Swiss and Austrian Catholics refused to accept it. They were professors, priests and laypeople. Their best-known voice was the church historian Ignaz von Döllinger, though he would not join the separate church they formed.
 - **Source:** `cic/texts/dollinger_declarations-and-letters-on-the-vatican-decrees-1869-1887_1891.txt`, 5700-5725: “Nor do I wish to be a member of a schismatic society : I am isolated.” (Documented; candidate_prepared)
 
-## Minor (12)
+### W4d-023 · era 3 · Georgian Christianity (`georgian-christianity`, longDescription)
+
+- **Now:** he locked her up and beat her until she died.
+- **Fault:** She was not beaten to death. The tree’s own story of Shushanik, on this same page, follows the oldest account: she was beaten, chained in a cell, and died there in the seventh year.
+- **Write:** he had her beaten and chained in a cell. She died there in the seventh year.
+- **Same fault elsewhere:** why: “Its oldest surviving book tells of Queen Shushanik, beaten to death in the 470s because she would not follow her husband out of the faith.” Write: “Its oldest surviving book tells of Queen Shushanik. In the 470s she died in chains, after seven years, because she would not follow her husband out of the faith.”. teaser: “the story of a queen beaten to death for refusing to follow her husband out of the faith” Write: “the story of a queen who was beaten and died in chains for refusing to follow her husband out of the faith”.
+- **Source:** none opened (Documented; examined)
+- **Still open:** The priest’s own account is not in the Library. It should be opened (Lang, Lives and Legends of the Georgian Saints). Ioselian, who is held, says only that she suffered “at the hand of her husband”.
+
+### W4d-024 · era 3 · Nubian Christianity (`nubian-christianity`, longDescription)
+
+- **Now:** In 652 the two sides signed the Baqt, a treaty of exchange rather than of conquest, and it left Christian Nubia standing on its own terms.
+- **Fault:** The same fault as in the Makurian entry. The treaty bound Nubia to hand over 360 slaves a year, chosen from the best of the country.
+- **Write:** In 652 the two sides signed the Baqt. Nubia had to hand over 360 slaves each year, and Egypt sent goods in return. In exchange Christian Nubia was left to rule itself.
+- **Same fault elsewhere:** The why, teaser (“negotiated their own terms”) and legacy (“an unusually durable settlement”) texts praise the treaty and do not name the slaves.
+- **Source:** `cic/texts/quatremere_memoires-geographiques-et-historiques-sur-l-egypte-tome2-fra_quatremere1811.txt`, 1781-1790, 1848-1870: “Vous livrerez chaque année trois cent soixante esclaves, des deux sexes, qui seront choisis parmi les meilleurs de votre pays” (Documented; candidate_prepared)
+- **Still open:** The treaty is known only from later Muslim writers, and its first form is debated.
+
+### W4d-025 · era 4 · Bogomils (`bogomils`, longDescription)
+
+- **Now:** As with the Paulicians, none of their own writing survives.
+- **Fault:** One text very likely does. The “Questions of John”, in Latin, was found in the inquisitors’ archive at Carcassonne. A note at its end says that it was the secret book of the heretics of Concorezzo, brought from Bulgaria by their bishop Nazarius.
+- **Write:** Very little of their own writing survives. One book, the Questions of John, comes down in Latin. A note in it says that it was brought from Bulgaria.
+- **Same fault elsewhere:** legacy: “The Bogomils left no text of their own. Every account of their belief that survives was written by someone who opposed it.” Write: “Almost every account of their belief that survives was written by someone who opposed it. One book, the Questions of John, may be their own.”. teaser: “who are described entirely by their opponents” Write: “who are described almost entirely by their opponents”. The next sentence of the main text (“All we know of them …”) needs “Almost all”. The later Balkan entry says “about themselves”, which is true.
+- **Source:** `cic/texts/racki_bogomili-i-patareni-rad-x-hrv_jazu1870.txt`, 4655-4685: “hoc est secretum hereticorum de Concorezio, portatum de Bulgaria Nazario suo episcopo, plenum erroribus” (Widely Accepted; candidate_prepared)
+- **Still open:** The note is the copyist’s or an inquisitor’s. Whether the book is wholly Bogomil is debated.
+
+## Minor (15)
 
 ### W4d-002 · era 2 · Priscillianist Asceticism (`priscillianist-asceticism`, longDescription)
 
@@ -174,3 +201,26 @@ Proposed work for Mark’s review. Nothing live was changed. Every entry gives t
 - **Write:** keeping goods in a common treasury, planning to share out the land,
 - **Source:** none opened (Widely Accepted; examined)
 - **Still open:** From general knowledge. Lindley and Meadows (held) tell of the common treasury, not of the land law.
+
+### W4d-026 · era 3 · Armenian Christianity after Avarayr (`armenian-christianity-after-avarayr`, longDescription)
+
+- **Now:** By then it had a Bible and a liturgy in an alphabet barely fifty years old, and a body of historical writing — Elishe's and Lazar's accounts of the war.
+- **Fault:** “By then” points to the council of 554. The alphabet, made around 405 by the tree’s own dating, was then a century and a half old. It was about fifty years old at the battle of 451.
+- **Write:** By then it had its own alphabet, a century and a half old, with a Bible and a liturgy. It also had histories of the war, by Elishe and Lazar.
+- **Source:** none opened (Documented; examined)
+
+### W4d-027 · era 5 · The Humiliati (`the-humiliati`, longDescription)
+
+- **Now:** In 1184 Pope Lucius III condemned the Waldensians for preaching without leave. Later writers say he condemned the Humiliati with them.
+- **Fault:** It is not only later writers. The decree of 1184 itself names them. It condemns those “who falsely call themselves Humiliati or Poor Men of Lyon”.
+- **Write:** In 1184 Pope Lucius III condemned the Waldensians for preaching without leave. His decree also condemns people who “falsely” called themselves Humiliati.
+- **Source:** `cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-22-lat_welter-facsimile1903.txt`, 46714: “eos qui se Humiliatos, vel Pauperes de Lugduno, falso nomine mentiuntur” (Documented; candidate_prepared)
+- **Still open:** The wording may mean only some of the Humiliati, or the Waldensians under another name. The next sentence must drop “If so, their story then” and begin “Their story then”.
+
+### W4d-028 · era 5 · The Dominican Order (`the-dominican-order`, longDescription)
+
+- **Now:** Dominic de Guzmán was a Spanish cathedral canon who, traveling through Languedoc, concluded that the church was losing the argument with dissenters because its own preachers arrived on horseback with baggage while their opponents walked and fasted.
+- **Fault:** The earliest accounts give this insight to his bishop, Diego of Osma, with whom he was traveling. Diego told the pope’s legates to send their horses away.
+- **Write:** Dominic de Guzmán was a Spanish cathedral canon who traveled through Languedoc with his bishop, Diego. The church’s preachers there rode with horses and baggage while the dissenters walked and fasted. Diego told them to go on foot, and Dominic made that life his own.
+- **Source:** none opened (Widely Accepted; examined)
+- **Still open:** From general knowledge (Jordan of Saxony, Libellus; Peter of les Vaux-de-Cernay). Neither is in the Library.
