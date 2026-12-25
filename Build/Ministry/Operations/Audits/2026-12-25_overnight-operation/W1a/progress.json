@@ -1,0 +1,35 @@
+{
+ "workstream": "W1a",
+ "updated_utc": "2026-12-25T05:55Z",
+ "done": [
+  "screening of all four worlds",
+  "syr: every claim record read; highest-risk records checked against sources"
+ ],
+ "in_progress": [
+  "alx"
+ ],
+ "remaining": [
+  "desert",
+  "cappadocian",
+  "second pass in risk order"
+ ],
+ "blockers": [],
+ "counts": {
+  "screened": 455,
+  "examined": 92,
+  "source_verified": 28,
+  "candidate_prepared": 22,
+  "independently_checked": 0,
+  "unresolved": 0
+ },
+ "paths": [
+  "screening.csv",
+  "findings.jsonl",
+  "examined-correct.jsonl",
+  "candidates/",
+  "validation.md",
+  "validation.json",
+  "SUMMARY.md",
+  "tools/"
+ ]
+}

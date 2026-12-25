@@ -1,0 +1,39 @@
+"""Assemble findings.jsonl and examined-correct.jsonl from tools/findings_*.py, and check each entry:
+original_claim must be word for word in the record, source_passage word for word in the source at the cited lines
+(markup, line breaks and footnotes ignored). Run from the repo root: python3 <this file>"""
+import glob, importlib.util, json, os, re, yaml
+HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.dirname(HERE)
+KEYS = ['id','world','record_id','original_claim','problem','defect_type','severity','source_file','source_lines','source_passage','supporting_evidence','conflicting_evidence','proposed_wording','confidence','remaining_uncertainty','dependencies','known_or_new','status','candidate_file']
+def norm(s): return re.sub(r'[^a-z0-9]+', '', s.lower().replace('\u2019', "'"))
+def flat(v):
+    if isinstance(v, str): return v
+    if isinstance(v, list): return ' '.join(flat(x) for x in v)
+    if isinstance(v, dict): return ' '.join(flat(x) for x in v.values())
+    return str(v)
+def src(f, rng):
+    L = open('cic/texts/' + f, encoding='utf-8', errors='replace').read().split('\n'); out = []
+    for a, b in re.findall(r'(\d+)(?:-(\d+))?', rng): out += L[int(a)-1:int(b or a)]
+    s = '\n'.join(out); s = re.sub(r'<note.*?</note>', '', s, flags=re.S); s = re.sub(r'<[^>]*>', '', s, flags=re.S)
+    return re.sub(r'\[[^\]]{0,20}\]', '', s)
+bad, F, C, n = [], [], [], 0
+for p in sorted(glob.glob(os.path.join(HERE, 'findings_*.py'))):
+    sp = importlib.util.spec_from_file_location('m', p); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
+    for e in m.FINDINGS:
+        n += 1; e = {'id': f'W1a-{n:03d}', 'world': m.WORLD, **e}
+        e.setdefault('known_or_new', 'new'); e.setdefault('dependencies', ''); e.setdefault('conflicting_evidence', ''); e.setdefault('supporting_evidence', '')
+        cf = f"candidates/{m.WORLD}/{e['record_id']}.md"; has = os.path.exists(os.path.join(OUT, cf))
+        e.setdefault('candidate_file', cf if has else ''); e.setdefault('status', 'candidate_prepared' if has else 'source_verified')
+        rp = glob.glob(f"records/{m.WORLD}/*/{e['record_id']}.md")
+        rt = norm(flat(yaml.safe_load(open(rp[0], encoding='utf-8').read().split('---\n', 2)[1])))
+        for part in e['original_claim'].split(' ... '):
+            if norm(part) not in rt: bad.append((e['id'], 'claim', part[:70]))
+        if e['source_file']:
+            st = norm(src(e['source_file'], e['source_lines']))
+            for part in e['source_passage'].split(' ... '):
+                if norm(part) not in st: bad.append((e['id'], 'passage', part[:70]))
+        F.append({k: e.get(k, '') for k in KEYS})
+    C += [{'world': m.WORLD, **c} for c in m.CORRECT]
+for name, rows in (('findings.jsonl', F), ('examined-correct.jsonl', C)):
+    with open(os.path.join(OUT, name), 'w', encoding='utf-8') as f:
+        for r in rows: f.write(json.dumps(r, ensure_ascii=False) + '\n')
+print(len(F), 'findings', len(C), 'correct;', 'check failures:', bad)

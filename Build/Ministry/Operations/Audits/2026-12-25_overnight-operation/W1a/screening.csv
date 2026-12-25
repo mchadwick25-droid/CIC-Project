@@ -1,0 +1,456 @@
+world,record_id,record_type,score,formation_confidence,verification_state,n_sources,sources_without_line,thin_for_confidence,out_of_window_years,collective_we,absolutes,causal,absence,sensitive,status
+cappadocian,cappadocian.core.cappadocian,world_core,29,Dominant Modern Reconstruction,verified-via-authority,5,5,0,,47,20,2,3,12,screened
+syr,syr.core.syriac,world_core,28,Widely Accepted,verified-via-authority,4,4,1,,25,19,0,5,7,screened
+desert,desert.core.desert,world_core,24,Widely Accepted,verified-via-authority,5,5,1,,27,9,0,2,3,screened
+syr,syr.demo.someone-like-me,demonstration,23,Widely Accepted,verified-via-authority,5,5,1,,23,4,0,3,3,screened
+syr,syr.demo.woman-authority,demonstration,22,Widely Accepted,verified-via-authority,4,4,1,,17,6,0,1,8,screened
+alx,alx.core.alexandria,world_core,20,Widely Accepted,verified-via-authority,3,3,1,,9,5,0,0,3,screened
+desert,desert.story.virgin-who-hid-athanasius,story,20,Contested,verified-direct,1,1,0,,0,5,3,0,5,screened
+alx,alx.dw.suffering,doctrinal_witness,19,Widely Accepted,verified-via-authority,2,2,1,,10,4,0,0,6,screened
+alx,alx.demo.woman-authority,demonstration,19,Widely Accepted,verified-via-authority,3,3,1,,15,4,0,0,8,screened
+cappadocian,cappadocian.demo.hardest-true-thing,demonstration,19,Widely Accepted,verified-direct,2,2,1,,13,1,1,2,5,screened
+syr,syr.dw.unsettled,doctrinal_witness,19,Widely Accepted,verified-via-authority,3,3,1,,22,4,0,1,3,screened
+cappadocian,cappadocian.dw.not-later-formulas,doctrinal_witness,18,Widely Accepted,verified-via-authority,4,4,1,,11,2,0,1,4,screened
+cappadocian,cappadocian.dw.authority-and-spread,doctrinal_witness,17,Widely Accepted,verified-via-authority,4,4,1,,13,6,0,1,0,screened
+cappadocian,cappadocian.dw.doubt-and-unfinished-growth,doctrinal_witness,17,Widely Accepted,verified-via-authority,3,3,1,,13,5,1,0,0,screened
+cappadocian,cappadocian.dw.where-record-thinnest,doctrinal_witness,17,Documented,verified-direct,4,4,1,,17,6,0,1,3,screened
+cappadocian,cappadocian.demo.woman-authority,demonstration,17,Widely Accepted,verified-direct,3,3,1,,6,5,0,0,5,screened
+syr,syr.dw.corpus-and-its-edges,doctrinal_witness,17,Widely Accepted,verified-direct,3,3,1,,14,3,0,1,5,screened
+syr,syr.dw.failures,doctrinal_witness,17,Widely Accepted,verified-via-authority,3,3,1,,21,2,0,0,7,screened
+syr,syr.demo.unsettled,demonstration,17,Widely Accepted,verified-via-authority,3,3,1,,15,3,0,1,2,screened
+cappadocian,cappadocian.dw.catholic-and-its-rivals,doctrinal_witness,16,Widely Accepted,verified-via-authority,5,5,1,318,16,2,0,1,0,screened
+cappadocian,cappadocian.story.valens-caesarea,story,16,Documented,verified-via-authority,2,2,1,,0,8,1,0,0,screened
+cappadocian,cappadocian.term.theosis,term,16,Widely Accepted,verified-via-authority,2,2,1,,2,6,1,0,3,screened
+desert,desert.dw.god,doctrinal_witness,16,Widely Accepted,verified-via-authority,2,2,1,,9,5,0,0,1,screened
+desert,desert.story.antony-secret-burial,story,16,Widely Accepted,verified-direct,1,1,1,,0,5,2,0,0,screened
+syr,syr.dw.physician,doctrinal_witness,16,Widely Accepted,verified-direct,3,3,1,,8,5,1,0,2,screened
+alx,alx.dw.jesus,doctrinal_witness,15,Widely Accepted,verified-via-authority,3,2,0,,3,5,1,0,1,screened
+cappadocian,cappadocian.dw.cost-and-the-letters-that-held-us,doctrinal_witness,15,Widely Accepted,verified-via-authority,4,4,1,,10,3,0,1,0,screened
+cappadocian,cappadocian.dw.stillness-and-the-summons,doctrinal_witness,15,Widely Accepted,verified-via-authority,3,3,1,,8,3,1,0,0,screened
+cappadocian,cappadocian.dw.who-was-jesus,doctrinal_witness,15,Widely Accepted,verified-via-authority,6,6,1,,22,2,0,0,3,screened
+cappadocian,cappadocian.term.apatheia,term,15,Widely Accepted,verified-via-authority,2,2,1,,1,5,1,1,0,screened
+cappadocian,cappadocian.demo.who-was-jesus,demonstration,15,Widely Accepted,verified-direct,3,3,1,,16,1,5,0,1,screened
+desert,desert.dw.jesus,doctrinal_witness,15,Widely Accepted,verified-direct,1,0,0,,4,1,2,0,5,screened
+desert,desert.limit.f2-scripture-detail,honest_limit,15,Documented,verified-via-authority,1,1,1,,6,2,0,1,1,screened
+syr,syr.dw.death-judgment,doctrinal_witness,15,Widely Accepted,verified-via-authority,3,3,1,,8,4,0,0,1,screened
+syr,syr.dw.jesus,doctrinal_witness,15,Widely Accepted,verified-direct,3,3,1,,4,4,1,0,2,screened
+syr,syr.dw.reading,doctrinal_witness,15,Widely Accepted,verified-via-authority,3,3,1,,8,7,0,0,0,screened
+syr,syr.term.anti-jewish-polemic,term,15,Documented,verified-via-authority,3,3,1,,3,4,0,0,7,screened
+syr,syr.demo.authority,demonstration,15,Widely Accepted,verified-via-authority,3,3,1,,8,4,0,0,1,screened
+syr,syr.demo.jesus,demonstration,15,Widely Accepted,verified-direct,3,3,1,,12,7,1,0,1,screened
+syr,syr.demo.physician,demonstration,15,Widely Accepted,verified-direct,2,2,1,,10,5,1,0,1,screened
+alx,alx.story.origen-demetrius,story,14,Widely Accepted,verified-via-authority,1,1,1,,4,2,0,1,0,screened
+alx,alx.story.potamiaena,story,14,Dominant Modern Reconstruction,verified-via-authority,1,0,0,,1,1,1,0,4,screened
+alx,alx.demo.going-to-hell,demonstration,14,Widely Accepted,verified-direct,3,3,1,,15,7,0,0,2,screened
+alx,alx.demo.marriage-ending,demonstration,14,Widely Accepted,verified-via-authority,2,2,1,,9,0,1,1,0,screened
+alx,alx.demo.someone-like-me,demonstration,14,Widely Accepted,verified-via-authority,3,3,1,,10,4,0,0,0,screened
+alx,alx.demo.women-own-words,demonstration,14,Documented,verified-direct,2,2,1,,8,0,0,1,7,screened
+cappadocian,cappadocian.dw.macrina-and-its-cost,doctrinal_witness,14,Widely Accepted,verified-direct,4,4,1,,7,6,0,0,2,screened
+cappadocian,cappadocian.dw.marriage-ending,doctrinal_witness,14,Widely Accepted,named-not-rechecked,4,4,1,,5,0,0,0,8,screened
+cappadocian,cappadocian.dw.ordinary-day,doctrinal_witness,14,Widely Accepted,verified-via-authority,4,4,1,,10,1,0,1,1,screened
+cappadocian,cappadocian.dw.want-to-believe,doctrinal_witness,14,Widely Accepted,verified-via-authority,2,2,1,,17,4,0,0,0,screened
+cappadocian,cappadocian.term.epektasis,term,14,Widely Accepted,verified-direct,1,1,1,,1,4,4,0,0,screened
+cappadocian,cappadocian.term.koinonia,term,14,Documented,verified-direct,3,3,1,,3,4,2,1,1,screened
+cappadocian,cappadocian.force.policy-oscillation,force,14,Documented,verified-via-authority,2,2,1,,2,3,2,0,1,screened
+cappadocian,cappadocian.demo.never-settled,demonstration,14,Widely Accepted,verified-direct,3,3,1,,14,7,0,1,0,screened
+cappadocian,cappadocian.demo.taught-most,demonstration,14,Widely Accepted,verified-direct,3,3,1,,5,2,0,1,3,screened
+desert,desert.limit.doubt-and-doctrine,honest_limit,14,Documented,verified-via-authority,1,1,1,,13,1,1,0,1,screened
+desert,desert.story.pachomius-founding,story,14,Widely Accepted,verified-via-authority,2,2,1,,0,1,2,0,0,screened
+desert,desert.demo.identity-collision-someone-like-me,demonstration,14,Widely Accepted,verified-direct,1,1,1,,10,4,0,1,0,screened
+syr,syr.dw.authority-lived,doctrinal_witness,14,Widely Accepted,verified-via-authority,3,3,1,,4,3,0,0,1,screened
+syr,syr.dw.born-again-endtimes,doctrinal_witness,14,Widely Accepted,verified-via-authority,4,4,1,,8,2,0,1,0,screened
+syr,syr.dw.remains,doctrinal_witness,14,Widely Accepted,verified-via-authority,4,4,1,,10,4,0,0,0,screened
+syr,syr.demo.marriage-ending,demonstration,14,Documented,verified-via-authority,2,2,1,,7,2,0,1,0,screened
+cappadocian,cappadocian.dw.a-stranger-weather,doctrinal_witness,13,Widely Accepted,verified-via-authority,5,5,1,,16,3,0,0,0,screened
+cappadocian,cappadocian.dw.how-it-reached-us,doctrinal_witness,13,Widely Accepted,verified-via-authority,4,4,1,318,17,1,0,0,0,screened
+cappadocian,cappadocian.dw.power-and-its-discipline,doctrinal_witness,13,Widely Accepted,verified-via-authority,4,4,1,,18,2,0,0,1,screened
+cappadocian,cappadocian.limit.whose-voice-we-lack,honest_limit,13,Documented,verified-direct,5,5,1,,11,5,0,0,2,screened
+cappadocian,cappadocian.term.doxologia,term,13,Widely Accepted,verified-via-authority,2,2,1,,2,3,2,0,0,screened
+cappadocian,cappadocian.gravity.precision-reserve,gravity,13,Documented,verified-via-authority,3,3,1,,6,7,0,1,0,screened
+cappadocian,cappadocian.force.canonization-sieve,force,13,Documented,verified-via-authority,3,3,1,398,1,1,1,0,2,screened
+desert,desert.dw.councils,doctrinal_witness,13,Widely Accepted,verified-via-authority,1,1,1,,3,0,1,0,0,screened
+desert,desert.dw.judgment-and-resurrection,doctrinal_witness,13,Widely Accepted,verified-direct,1,1,1,,9,3,1,0,0,screened
+desert,desert.limit.outsiders-condemned,honest_limit,13,Documented,verified-via-authority,1,1,1,,3,2,0,0,1,screened
+desert,desert.limit.tithe,honest_limit,13,Documented,verified-via-authority,2,2,1,,3,2,0,1,0,screened
+desert,desert.term.kellion,term,13,Documented,verified-via-authority,2,2,1,500,0,3,1,0,0,screened
+desert,desert.demo.center-who-was-jesus,demonstration,13,Widely Accepted,verified-direct,1,0,0,,10,3,0,1,3,screened
+desert,desert.demo.honest-limit-scripture-difficulty,demonstration,13,Documented,verified-via-authority,1,1,1,,11,0,0,1,0,screened
+desert,desert.demo.identity-collision-divorce,demonstration,13,Widely Accepted,verified-direct,1,1,1,,11,2,0,1,1,screened
+syr,syr.dw.one-church,doctrinal_witness,13,Widely Accepted,verified-via-authority,3,3,1,,10,3,0,0,0,screened
+syr,syr.demo.room-for-doubt,demonstration,13,Documented,verified-direct,2,2,1,,13,4,0,0,2,screened
+alx,alx.dw.god,doctrinal_witness,12,Widely Accepted,verified-via-authority,3,1,0,,8,6,0,0,0,screened
+alx,alx.dw.record,doctrinal_witness,12,Widely Accepted,verified-via-authority,3,3,1,,9,2,0,0,0,screened
+alx,alx.dw.resurrection,doctrinal_witness,12,Widely Accepted,verified-via-authority,2,2,1,,7,1,0,0,1,screened
+alx,alx.dw.was-jesus-god,doctrinal_witness,12,Widely Accepted,verified-via-authority,5,1,0,,5,5,0,0,0,screened
+alx,alx.story.leonides-martyrdom,story,12,Widely Accepted,verified-via-authority,1,1,1,,3,1,0,0,1,screened
+alx,alx.term.eikon,term,12,Widely Accepted,named-not-rechecked,2,2,1,,1,6,1,0,0,screened
+alx,alx.term.paideia,term,12,Widely Accepted,verified-via-authority,2,2,1,,1,4,0,0,2,screened
+cappadocian,cappadocian.dw.becoming-one-of-us,doctrinal_witness,12,Widely Accepted,verified-via-authority,5,5,1,,5,2,0,0,0,screened
+cappadocian,cappadocian.dw.confession-not-a-vote,doctrinal_witness,12,Widely Accepted,verified-via-authority,4,4,1,,9,0,1,0,0,screened
+cappadocian,cappadocian.dw.customs-from-the-apostles,doctrinal_witness,12,Documented,verified-direct,2,2,1,,21,5,0,0,0,screened
+cappadocian,cappadocian.dw.holy-spirit-honored,doctrinal_witness,12,Documented,verified-via-authority,4,4,1,,6,2,0,0,0,screened
+cappadocian,cappadocian.dw.psalms-teach-the-singer,doctrinal_witness,12,Widely Accepted,verified-via-authority,2,2,1,,8,1,0,0,1,screened
+cappadocian,cappadocian.dw.reading-scripture,doctrinal_witness,12,Widely Accepted,verified-via-authority,3,3,1,,14,2,0,0,0,screened
+cappadocian,cappadocian.dw.unwritten-carries-too,doctrinal_witness,12,Documented,verified-direct,3,3,1,,8,7,0,0,0,screened
+cappadocian,cappadocian.dw.wealth-answerable-to-the-poor,doctrinal_witness,12,Widely Accepted,unverified,5,5,1,,4,2,0,0,3,screened
+cappadocian,cappadocian.story.slave-market-sermon,story,12,Documented,named-not-rechecked,1,1,1,,2,0,0,1,1,screened
+cappadocian,cappadocian.term.homoousios,term,12,Widely Accepted,verified-via-authority,2,2,1,318,2,0,2,0,0,screened
+cappadocian,cappadocian.term.paideia-philosophia,term,12,Widely Accepted,verified-via-authority,2,2,1,,2,1,1,0,3,screened
+cappadocian,cappadocian.term.paradosis,term,12,Widely Accepted,verified-via-authority,2,2,1,,1,4,1,0,0,screened
+cappadocian,cappadocian.force.plateau-itself,force,12,Widely Accepted,verified-via-authority,2,2,1,,1,2,1,0,2,screened
+cappadocian,cappadocian.demo.where-was-god,demonstration,12,Widely Accepted,verified-direct,3,3,1,,15,3,0,0,2,screened
+desert,desert.dw.grace-and-effort,doctrinal_witness,12,Contested,verified-direct,1,1,0,,10,2,0,0,5,screened
+desert,desert.dw.never-settled,doctrinal_witness,12,Widely Accepted,verified-via-authority,2,2,1,,5,2,0,0,0,screened
+desert,desert.dw.someone-like-me,doctrinal_witness,12,Widely Accepted,verified-direct,1,1,1,,5,2,0,0,2,screened
+desert,desert.dw.writings,doctrinal_witness,12,Widely Accepted,verified-via-authority,3,3,1,,10,2,0,0,0,screened
+desert,desert.story.sarapion-anthropomorphite,story,12,Widely Accepted,verified-direct,1,1,1,,2,6,0,0,0,screened
+desert,desert.term.anachoresis,term,12,Widely Accepted,verified-via-authority,6,6,1,,0,4,0,1,0,screened
+desert,desert.term.geron-abba-amma,term,12,Widely Accepted,verified-via-authority,2,2,1,,0,1,0,1,3,screened
+desert,desert.demo.center-coming-to-belief,demonstration,12,Inferential-Thin,verified-via-authority,2,2,0,,12,3,0,1,0,screened
+desert,desert.demo.center-how-we-know,demonstration,12,Widely Accepted,verified-via-authority,3,3,1,,9,2,0,0,0,screened
+desert,desert.demo.lament-suffering,demonstration,12,Contested,verified-direct,2,2,0,,12,1,0,2,3,screened
+syr,syr.dw.god,doctrinal_witness,12,Widely Accepted,verified-direct,4,4,1,,7,7,0,0,0,screened
+syr,syr.story.choirs-tradition,story,12,Contested,verified-via-authority,1,1,0,500,2,1,0,0,2,screened
+syr,syr.story.simeon-martyrdom,story,12,Widely Accepted,verified-direct,1,1,1,,1,2,1,0,1,screened
+syr,syr.demo.suffering,demonstration,12,Widely Accepted,verified-direct,3,3,1,,12,1,0,1,2,screened
+alx,alx.story.origen-daring-deed,story,11,Contested,verified-via-authority,1,0,0,,0,1,0,1,1,screened
+alx,alx.term.apokatastasis,term,11,Widely Accepted,verified-via-authority,2,2,1,,0,8,0,0,0,screened
+alx,alx.term.autexousia,term,11,Widely Accepted,named-not-rechecked,2,2,1,,0,3,1,0,1,screened
+alx,alx.term.ekklesia,term,11,Widely Accepted,named-not-rechecked,2,2,1,,0,2,2,0,0,screened
+alx,alx.force.chalcedonian-fracture,force,11,Widely Accepted,verified-via-authority,1,1,1,451,0,2,0,0,0,screened
+alx,alx.force.teacher-bishop-ongoing,force,11,Widely Accepted,verified-via-authority,1,1,1,,1,2,1,0,0,screened
+cappadocian,cappadocian.dw.baptism-and-new-birth,doctrinal_witness,11,Widely Accepted,named-not-rechecked,2,2,1,,14,2,0,0,0,screened
+cappadocian,cappadocian.contested.eustathian-radicals,contested_claim,11,Contested,verified-via-authority,3,3,0,,0,3,0,1,3,screened
+cappadocian,cappadocian.contested.homoian-nicene-reversal,contested_claim,11,Contested,verified-via-authority,4,4,0,,1,6,0,1,1,screened
+cappadocian,cappadocian.story.basil-death-funeral,story,11,Widely Accepted,verified-via-authority,3,3,1,,0,0,0,0,2,screened
+cappadocian,cappadocian.term.akatalepsia,term,11,Widely Accepted,verified-via-authority,5,5,1,,3,5,0,0,0,screened
+cappadocian,cappadocian.term.basileias,term,11,Widely Accepted,verified-via-authority,3,3,1,,1,1,0,0,4,screened
+cappadocian,cappadocian.term.eikon,term,11,Widely Accepted,verified-via-authority,2,2,1,,4,2,0,0,3,screened
+cappadocian,cappadocian.term.kanon-kanonikai,term,11,Widely Accepted,named-not-rechecked,1,1,1,,0,0,0,0,6,screened
+cappadocian,cappadocian.term.philoptochia,term,11,Widely Accepted,verified-via-authority,5,5,1,,2,1,0,0,4,screened
+cappadocian,cappadocian.gravity.ascetic-reordering,gravity,11,Widely Accepted,verified-via-authority,3,3,1,,2,0,0,0,5,screened
+cappadocian,cappadocian.gravity.triune-confession,gravity,11,Widely Accepted,verified-via-authority,3,3,1,,5,7,0,0,0,screened
+cappadocian,cappadocian.demo.was-jesus-god,demonstration,11,Widely Accepted,verified-direct,3,3,1,,16,4,0,0,0,screened
+desert,desert.dw.apostolic,doctrinal_witness,11,Contested,verified-via-authority,1,1,0,,7,1,0,1,0,screened
+desert,desert.dw.strangest,doctrinal_witness,11,Widely Accepted,verified-direct,1,1,1,,2,3,0,0,0,screened
+desert,desert.term.apotage,term,11,Widely Accepted,verified-via-authority,3,3,1,,0,1,0,1,2,screened
+desert,desert.term.theoria,term,11,Widely Accepted,verified-via-authority,2,2,1,,0,5,0,0,0,screened
+desert,desert.force.authority-tension-vulnerability,force,11,Widely Accepted,verified-via-authority,0,0,1,,4,3,0,1,0,screened
+desert,desert.demo.identity-collision-womens-authority,demonstration,11,Widely Accepted,verified-via-authority,1,0,0,,14,0,0,0,3,screened
+desert,desert.demo.quiet-head,demonstration,11,Documented,verified-direct,2,2,1,,13,2,1,0,0,screened
+syr,syr.dw.apostolic,doctrinal_witness,11,Widely Accepted,verified-via-authority,3,3,1,,13,1,0,0,0,screened
+syr,syr.dw.outsiders-empire,doctrinal_witness,11,Widely Accepted,verified-via-authority,3,3,1,,2,0,0,0,1,screened
+syr,syr.contested.qyama-structure,contested_claim,11,Widely Accepted,verified-via-authority,3,3,1,2024,2,2,0,0,1,screened
+syr,syr.limit.f5-enslaved,honest_limit,11,Documented,verified-direct,2,2,1,,8,2,0,0,3,screened
+syr,syr.limit.f5-women-own-words,honest_limit,11,Documented,verified-direct,2,2,1,,7,2,0,1,1,screened
+syr,syr.term.ihidaya,term,11,Widely Accepted,verified-via-authority,5,5,1,,2,7,0,0,0,screened
+alx,alx.dw.apostolic,doctrinal_witness,10,Widely Accepted,verified-via-authority,2,2,1,,16,0,0,0,0,screened
+alx,alx.dw.doubt,doctrinal_witness,10,Widely Accepted,verified-via-authority,3,3,1,,4,0,0,0,0,screened
+alx,alx.contested.didaskaleion-institution,contested_claim,10,Contested,verified-via-authority,1,1,0,1995 1997,0,2,1,0,0,screened
+alx,alx.term.eucharistia,term,10,Widely Accepted,verified-via-authority,1,1,1,,1,1,0,1,0,screened
+alx,alx.term.kanon-pisteos,term,10,Widely Accepted,verified-via-authority,1,1,1,,0,3,0,0,0,screened
+alx,alx.term.salvation,term,10,Widely Accepted,named-not-rechecked,2,2,1,,1,3,0,0,2,screened
+alx,alx.force.johannine-logos,force,10,Widely Accepted,verified-via-authority,2,2,1,,0,2,0,1,0,screened
+alx,alx.force.scripture-ongoing,force,10,Widely Accepted,verified-via-authority,2,2,1,,1,4,0,0,0,screened
+cappadocian,cappadocian.dw.was-jesus-god,doctrinal_witness,10,Widely Accepted,verified-direct,6,6,1,,19,3,0,0,0,screened
+cappadocian,cappadocian.limit.no-stones-to-show,honest_limit,10,Widely Accepted,verified-via-authority,3,3,1,,13,1,0,0,0,screened
+cappadocian,cappadocian.story.athens-friendship,story,10,Widely Accepted,named-not-rechecked,1,1,1,,2,1,0,0,0,screened
+cappadocian,cappadocian.story.doxology-stand,story,10,Documented,verified-via-authority,2,2,1,,2,1,0,0,0,screened
+cappadocian,cappadocian.story.gregory-constantinople,story,10,Widely Accepted,named-not-rechecked,2,2,1,,0,0,1,0,0,screened
+cappadocian,cappadocian.story.nyssa-exile,story,10,Widely Accepted,named-not-rechecked,2,2,1,,1,2,0,0,0,screened
+cappadocian,cappadocian.story.sasima-wound,story,10,Widely Accepted,named-not-rechecked,4,4,1,,1,2,0,0,0,screened
+cappadocian,cappadocian.term.diastema,term,10,Widely Accepted,named-not-rechecked,1,1,1,,0,4,0,0,0,screened
+cappadocian,cappadocian.term.hesychia,term,10,Widely Accepted,verified-via-authority,4,4,1,,2,4,0,0,0,screened
+desert,desert.dw.melitian-power,doctrinal_witness,10,Contested,verified-via-authority,2,2,0,,13,3,0,0,0,screened
+desert,desert.dw.only-true-religion,doctrinal_witness,10,Contested,verified-direct,1,1,0,,10,3,0,1,0,screened
+desert,desert.limit.communal-wrong-unrepaired,honest_limit,10,Documented,verified-direct,1,1,1,,7,1,0,1,0,screened
+desert,desert.limit.original-sin-eucharist-faith,honest_limit,10,Documented,verified-via-authority,3,3,1,,6,0,0,0,1,screened
+desert,desert.story.antony-call,story,10,Widely Accepted,verified-direct,1,0,0,,1,1,0,0,5,screened
+desert,desert.story.antony-withdrawal,story,10,Widely Accepted,verified-direct,1,1,1,,0,3,0,0,0,screened
+desert,desert.story.sarah-answer,story,10,Widely Accepted,verified-via-authority,1,0,0,,2,0,0,0,3,screened
+desert,desert.term.diakrisis,term,10,Widely Accepted,verified-via-authority,2,2,1,,1,2,1,0,0,screened
+desert,desert.term.penthos,term,10,Widely Accepted,verified-via-authority,2,2,1,,0,2,1,0,0,screened
+desert,desert.demo.center-jesus-as-god,demonstration,10,Contested,verified-via-authority,2,2,0,,10,3,0,0,0,screened
+syr,syr.dw.adam-grace,doctrinal_witness,10,Widely Accepted,verified-direct,3,3,1,,5,2,0,0,1,screened
+syr,syr.dw.cost-distance,doctrinal_witness,10,Widely Accepted,verified-via-authority,3,3,1,,7,0,0,0,0,screened
+syr,syr.dw.decides,doctrinal_witness,10,Widely Accepted,verified-via-authority,5,4,0,,7,1,1,0,0,screened
+syr,syr.dw.doubt,doctrinal_witness,10,Widely Accepted,verified-via-authority,3,3,1,,6,0,0,0,0,screened
+syr,syr.dw.penitence-prayer,doctrinal_witness,10,Widely Accepted,verified-direct,3,3,1,,9,2,0,0,1,screened
+syr,syr.dw.was-jesus-god,doctrinal_witness,10,Widely Accepted,verified-direct,5,5,1,,16,1,1,0,0,screened
+syr,syr.story.edessa-flood-201,story,10,Widely Accepted,verified-direct,1,1,1,513,4,0,0,0,1,screened
+syr,syr.story.ephrem-famine-death,story,10,Widely Accepted,verified-direct,2,1,0,,0,2,1,0,3,screened
+syr,syr.term.ewangeliyon-da-mhallete,term,10,Widely Accepted,verified-via-authority,3,3,1,172,3,2,0,0,0,screened
+syr,syr.term.memra,term,10,Widely Accepted,verified-via-authority,1,1,1,,2,3,0,0,0,screened
+alx,alx.dw.church-failure,doctrinal_witness,9,Widely Accepted,verified-via-authority,4,2,0,,9,1,0,0,1,screened
+alx,alx.limit.f5-women-own-words,honest_limit,9,Documented,verified-direct,2,2,1,,2,0,0,0,3,screened
+alx,alx.term.anastasis,term,9,Widely Accepted,named-not-rechecked,1,1,1,,0,0,1,0,1,screened
+alx,alx.term.episkopos,term,9,Widely Accepted,named-not-rechecked,3,3,1,,0,0,2,0,0,screened
+alx,alx.term.gnosis,term,9,Widely Accepted,verified-via-authority,1,1,1,,0,2,0,0,0,screened
+alx,alx.term.photismos,term,9,Widely Accepted,verified-via-authority,1,1,1,,0,0,1,0,0,screened
+alx,alx.term.prayer,term,9,Widely Accepted,named-not-rechecked,1,1,1,,0,3,0,0,0,screened
+alx,alx.force.arab-conquest,force,9,Widely Accepted,verified-via-authority,0,0,1,641,0,1,0,0,0,screened
+alx,alx.force.philonic-inheritance,force,9,Widely Accepted,verified-via-authority,1,1,1,,0,1,0,0,1,screened
+alx,alx.force.platonic-environment,force,9,Widely Accepted,verified-via-authority,1,1,1,,1,0,0,1,0,screened
+alx,alx.force.septuagint-inheritance,force,9,Widely Accepted,verified-via-authority,1,1,1,,1,0,0,0,2,screened
+alx,alx.demo.couldnt-believe,demonstration,9,Documented,verified-direct,3,3,1,,9,2,0,0,0,screened
+cappadocian,cappadocian.dw.not-a-death-wish,doctrinal_witness,9,Widely Accepted,unverified,3,3,1,,10,2,0,0,0,screened
+cappadocian,cappadocian.story.money-changers-unbegotten,story,9,Documented,named-not-rechecked,1,1,1,,0,0,0,0,0,screened
+cappadocian,cappadocian.term.eusebeia,term,9,Widely Accepted,named-not-rechecked,3,3,1,,3,1,0,1,1,screened
+cappadocian,cappadocian.term.ousia-hypostasis,term,9,Widely Accepted,verified-via-authority,4,4,1,,2,3,0,0,0,screened
+cappadocian,cappadocian.term.pleonexia,term,9,Widely Accepted,unverified,2,2,1,,1,1,0,0,6,screened
+cappadocian,cappadocian.term.theologia-oikonomia,term,9,Widely Accepted,verified-via-authority,2,2,1,,1,0,1,0,1,screened
+cappadocian,cappadocian.gravity.contested-church,gravity,9,Documented,verified-via-authority,3,3,1,,4,3,0,0,0,screened
+cappadocian,cappadocian.gravity.renunciation-order,gravity,9,Documented,verified-via-authority,3,3,1,,3,2,0,0,1,screened
+cappadocian,cappadocian.force.famine-crisis,force,9,Documented,verified-via-authority,2,2,1,,0,0,0,0,3,screened
+cappadocian,cappadocian.force.network-strains,force,9,Documented,verified-via-authority,2,2,1,,2,3,0,0,0,screened
+cappadocian,cappadocian.force.paideia-ladder,force,9,Documented,verified-via-authority,2,2,1,,0,2,0,0,1,screened
+cappadocian,cappadocian.force.persecutions-nearness,force,9,Documented,verified-via-authority,4,4,1,320,0,1,0,0,0,screened
+cappadocian,cappadocian.demo.want-to-believe,demonstration,9,Widely Accepted,verified-direct,2,2,1,,12,2,0,0,0,screened
+desert,desert.dw.born-again,doctrinal_witness,9,Contested,verified-direct,1,1,0,,4,2,0,1,0,screened
+desert,desert.dw.marriage-ending,doctrinal_witness,9,Widely Accepted,verified-direct,1,1,1,,4,0,0,0,1,screened
+desert,desert.dw.the-heart-and-the-spirit,doctrinal_witness,9,Contested,verified-direct,1,1,0,,5,4,0,0,0,screened
+desert,desert.story.angel-hands-the-tablet,story,9,Documented,verified-direct,1,1,1,,0,0,1,0,0,screened
+desert,desert.story.moses-leaking-jug,story,9,Widely Accepted,verified-via-authority,1,0,0,,1,2,0,0,0,screened
+desert,desert.term.apophthegma,term,9,Widely Accepted,verified-via-authority,2,2,1,,2,3,0,0,0,screened
+desert,desert.term.xeniteia,term,9,Widely Accepted,verified-via-authority,2,2,1,,3,3,0,0,0,screened
+desert,desert.gravity.spiritual-combat,gravity,9,Widely Accepted,verified-via-authority,3,3,1,,2,3,0,0,0,screened
+syr,syr.dw.suffering,doctrinal_witness,9,Widely Accepted,verified-direct,3,3,1,,5,0,0,0,2,screened
+syr,syr.contested.edessa-origins,contested_claim,9,Widely Accepted,verified-via-authority,4,4,1,,0,1,0,0,2,screened
+syr,syr.limit.marriage,honest_limit,9,Widely Accepted,verified-via-authority,2,2,1,,5,0,0,0,0,screened
+syr,syr.story.jacob-nicaea,story,9,Widely Accepted,verified-via-authority,2,2,1,,2,0,0,0,0,screened
+syr,syr.term.mar,term,9,Widely Accepted,verified-via-authority,1,1,1,512,0,0,0,0,0,screened
+syr,syr.force.transmission-ongoing,force,9,Documented,verified-direct,3,3,1,,1,2,0,1,2,screened
+syr,syr.force.yazdegerd-toleration,force,9,Widely Accepted,named-not-rechecked,1,1,1,,0,0,0,1,1,screened
+alx,alx.dw.councils,doctrinal_witness,8,Widely Accepted,verified-via-authority,3,2,0,,4,1,0,0,0,screened
+alx,alx.dw.one-church,doctrinal_witness,8,Widely Accepted,verified-via-authority,3,2,0,,7,1,0,0,0,screened
+alx,alx.term.allegoria,term,8,Widely Accepted,verified-via-authority,3,3,1,,0,2,0,0,0,screened
+alx,alx.term.baptism,term,8,Widely Accepted,named-not-rechecked,1,1,1,,5,2,0,0,0,screened
+alx,alx.term.christological-reading,term,8,Widely Accepted,named-not-rechecked,2,2,1,,0,3,0,0,0,screened
+alx,alx.term.elpis,term,8,Widely Accepted,named-not-rechecked,2,2,1,,1,1,1,0,0,screened
+alx,alx.term.hamartia,term,8,Widely Accepted,named-not-rechecked,2,2,1,,0,3,0,0,0,screened
+alx,alx.term.homoiosis,term,8,Widely Accepted,named-not-rechecked,3,3,1,,1,1,0,1,0,screened
+alx,alx.term.methexis,term,8,Widely Accepted,named-not-rechecked,3,3,1,,4,3,0,0,0,screened
+alx,alx.term.mysterion,term,8,Widely Accepted,named-not-rechecked,2,2,1,,0,3,0,0,0,screened
+alx,alx.term.oikonomia,term,8,Widely Accepted,verified-via-authority,3,3,1,,0,2,0,0,0,screened
+alx,alx.term.oikos,term,8,Widely Accepted,named-not-rechecked,1,1,1,,1,1,0,0,1,screened
+alx,alx.term.pneuma-hagion,term,8,Widely Accepted,named-not-rechecked,2,2,1,,1,3,0,0,0,screened
+alx,alx.term.psyche,term,8,Widely Accepted,named-not-rechecked,2,2,1,,0,1,1,0,0,screened
+alx,alx.term.theosis,term,8,Widely Accepted,verified-via-authority,1,1,1,,2,0,0,0,1,screened
+alx,alx.term.word-of-god,term,8,Widely Accepted,named-not-rechecked,3,3,1,,0,1,1,0,0,screened
+alx,alx.gravity.divine-pedagogy,gravity,8,Widely Accepted,verified-via-authority,2,2,1,,1,1,0,0,1,screened
+alx,alx.gravity.martyrdom-contemplative-tension,gravity,8,Widely Accepted,verified-via-authority,2,2,1,,2,2,0,0,0,screened
+alx,alx.gravity.teacher-bishop-tension,gravity,8,Widely Accepted,verified-via-authority,2,2,1,,1,2,0,0,0,screened
+alx,alx.force.knowing-impulse,force,8,Widely Accepted,verified-via-authority,2,2,1,,2,2,0,0,0,screened
+alx,alx.force.transmission-ongoing,force,8,Widely Accepted,verified-via-authority,2,2,1,,2,2,0,0,0,screened
+alx,alx.demo.who-was-jesus,demonstration,8,Widely Accepted,verified-direct,2,2,1,,9,1,0,0,0,screened
+cappadocian,cappadocian.story.julian-schools,story,8,Documented,verified-direct,5,5,1,,3,0,1,0,0,screened
+cappadocian,cappadocian.term.baptisma-photisma,term,8,Widely Accepted,verified-via-authority,2,2,1,,3,0,1,0,0,screened
+cappadocian,cappadocian.term.epinoia-energeia,term,8,Widely Accepted,verified-via-authority,4,4,1,,2,2,0,0,0,screened
+cappadocian,cappadocian.term.exoria,term,8,Widely Accepted,named-not-rechecked,1,1,1,,1,2,0,0,0,screened
+cappadocian,cappadocian.term.panegyris,term,8,Widely Accepted,named-not-rechecked,3,3,1,,0,3,0,0,0,screened
+cappadocian,cappadocian.term.penthos-paraklesis,term,8,Widely Accepted,verified-via-authority,2,2,1,,2,1,0,0,1,screened
+cappadocian,cappadocian.term.philanthropia,term,8,Widely Accepted,verified-via-authority,2,2,1,,1,1,0,0,1,screened
+cappadocian,cappadocian.term.symbolon,term,8,Widely Accepted,named-not-rechecked,1,1,1,318,3,0,0,0,0,screened
+cappadocian,cappadocian.gravity.athens-fishermen,gravity,8,Documented,verified-via-authority,3,3,1,,1,2,0,0,0,screened
+cappadocian,cappadocian.force.family-archive-transmission,force,8,Documented,verified-via-authority,3,3,1,,7,2,0,0,0,screened
+cappadocian,cappadocian.force.gentry-household,force,8,Documented,verified-via-authority,2,2,1,,1,0,0,0,2,screened
+cappadocian,cappadocian.force.imperial-church-arrival,force,8,Documented,verified-via-authority,2,2,1,318 324,3,0,0,0,0,screened
+cappadocian,cappadocian.figure.eustathius,figure,8,Widely Accepted,verified-via-authority,3,3,1,,2,2,0,0,0,screened
+cappadocian,cappadocian.figure.macrina,figure,8,Widely Accepted,verified-direct,2,2,1,,1,1,0,1,2,screened
+cappadocian,cappadocian.demo.someone-like-me,demonstration,8,Widely Accepted,verified-direct,3,3,1,,9,1,0,0,0,screened
+desert,desert.term.koinonia,term,8,Widely Accepted,verified-via-authority,4,4,1,,0,1,0,0,1,screened
+desert,desert.term.logismoi,term,8,Widely Accepted,verified-via-authority,4,4,1,,3,2,0,0,0,screened
+desert,desert.term.nepsis,term,8,Widely Accepted,verified-via-authority,3,3,1,,0,0,1,0,0,screened
+desert,desert.gravity.diakrisis,gravity,8,Widely Accepted,verified-via-authority,2,2,1,,1,2,0,0,0,screened
+desert,desert.gravity.elder-authority,gravity,8,Widely Accepted,verified-via-authority,3,3,1,,0,2,0,0,0,screened
+desert,desert.gravity.koinonia,gravity,8,Widely Accepted,verified-via-authority,4,4,1,,0,2,0,0,0,screened
+desert,desert.force.authority-tension-ongoing,force,8,Widely Accepted,verified-via-authority,3,3,1,,1,2,0,0,0,screened
+desert,desert.force.centralization-trend,force,8,Widely Accepted,verified-via-authority,0,0,1,451,0,0,0,0,0,screened
+desert,desert.force.evagrian-intensification,force,8,Widely Accepted,verified-via-authority,2,2,1,,1,2,0,0,0,screened
+desert,desert.force.melitian-rivalry,force,8,Documented,verified-via-authority,4,4,1,,5,2,0,0,0,screened
+syr,syr.contested.bardaisan-nicene-floor,contested_claim,8,Contested,verified-via-authority,6,6,0,,1,4,0,0,1,screened
+syr,syr.limit.ritual-sequence,honest_limit,8,Documented,verified-direct,2,2,1,,8,0,0,1,0,screened
+syr,syr.story.basil-legend,story,8,Contested,verified-via-authority,2,2,0,,0,2,0,0,0,screened
+syr,syr.story.ephrem-roll-and-vine,story,8,Widely Accepted,verified-direct,2,2,1,,0,2,0,0,0,screened
+syr,syr.story.qyama-morning,story,8,Inferential-Thin,verified-via-authority,4,4,0,,1,1,0,0,1,screened
+syr,syr.gravity.persecution-endurance,gravity,8,Widely Accepted,verified-via-authority,2,2,1,,2,2,0,0,0,screened
+syr,syr.gravity.raza-shrara-method,gravity,8,Widely Accepted,verified-via-authority,3,3,1,,0,2,0,0,0,screened
+syr,syr.force.frontier-plural-milieu,force,8,Widely Accepted,verified-via-authority,3,3,1,,0,0,0,0,2,screened
+syr,syr.force.institutional-consolidation,force,8,Dominant Modern Reconstruction,verified-via-authority,1,1,0,,3,4,0,0,0,screened
+alx,alx.contested.allegory-from-within,contested_claim,7,Contested,verified-via-authority,2,2,0,,1,3,0,0,1,screened
+alx,alx.limit.faith-alone-later-frame,honest_limit,7,Widely Accepted,verified-direct,3,0,0,,4,1,0,0,3,screened
+alx,alx.limit.marriage,honest_limit,7,Documented,verified-direct,1,1,1,,3,0,0,0,0,screened
+alx,alx.limit.material-remains,honest_limit,7,Documented,verified-direct,1,1,1,,3,0,0,0,0,screened
+alx,alx.story.arsinoite-conference,story,7,Documented,verified-direct,2,1,0,,2,4,0,0,0,screened
+alx,alx.story.john-young-robber,story,7,Widely Accepted,verified-via-authority,1,0,0,,1,0,0,0,0,screened
+alx,alx.term.christ,term,7,Widely Accepted,named-not-rechecked,3,3,1,,0,2,0,0,0,screened
+alx,alx.term.didaskalos,term,7,Widely Accepted,named-not-rechecked,2,2,1,,0,0,1,0,0,screened
+alx,alx.term.incarnation,term,7,Widely Accepted,named-not-rechecked,2,2,1,,2,2,0,0,0,screened
+alx,alx.term.interpretation,term,7,Widely Accepted,named-not-rechecked,2,2,1,,0,2,0,0,0,screened
+alx,alx.term.lapsi,term,7,Widely Accepted,verified-via-authority,1,1,1,,0,0,0,0,0,screened
+alx,alx.term.martys,term,7,Widely Accepted,verified-via-authority,2,2,1,,0,0,0,0,1,screened
+alx,alx.term.pistis,term,7,Widely Accepted,named-not-rechecked,2,2,1,,0,2,0,0,0,screened
+alx,alx.term.scripture-as-address,term,7,Widely Accepted,named-not-rechecked,2,2,1,,0,2,0,0,0,screened
+alx,alx.term.son-of-god,term,7,Widely Accepted,named-not-rechecked,4,3,0,,0,3,1,0,0,screened
+alx,alx.term.thanatos,term,7,Widely Accepted,named-not-rechecked,2,2,1,,0,2,0,0,0,screened
+alx,alx.gravity.speculative-doctrinal-tension,gravity,7,Widely Accepted,verified-via-authority,2,2,1,,3,1,0,0,0,screened
+alx,alx.force.gnostic-challenge,force,7,Widely Accepted,verified-via-authority,2,2,1,,1,1,0,0,0,screened
+alx,alx.force.origen-demetrius-conflict,force,7,Widely Accepted,verified-via-authority,1,1,1,,0,0,0,0,0,screened
+alx,alx.force.persecution,force,7,Widely Accepted,verified-via-authority,2,2,1,,1,1,0,0,0,screened
+alx,alx.figure.antony,figure,7,Widely Accepted,verified-via-authority,1,1,1,,0,0,0,0,0,screened
+alx,alx.demo.want-to-believe,demonstration,7,Widely Accepted,verified-direct,2,2,1,,14,0,0,0,0,screened
+cappadocian,cappadocian.contested.agennetos-transmission,contested_claim,7,Contested,verified-via-authority,4,4,0,,2,4,0,0,0,screened
+cappadocian,cappadocian.contested.settlement-historiography,contested_claim,7,Contested,verified-direct,7,7,0,,2,6,0,1,0,screened
+cappadocian,cappadocian.story.famine-open-barns,story,7,Widely Accepted,unverified,2,2,1,,0,0,0,0,1,screened
+cappadocian,cappadocian.story.macrina-deathbed,story,7,Documented,verified-direct,2,2,1,,3,0,0,0,1,screened
+cappadocian,cappadocian.story.thaumaturgus-legend,story,7,Contested,named-not-rechecked,2,2,0,,0,1,0,0,1,screened
+cappadocian,cappadocian.term.anastasis,term,7,Widely Accepted,verified-via-authority,2,2,1,,2,0,0,0,1,screened
+cappadocian,cappadocian.term.chorepiskopos,term,7,Widely Accepted,verified-via-authority,1,1,1,,1,0,0,0,0,screened
+cappadocian,cappadocian.term.mysterion,term,7,Widely Accepted,named-not-rechecked,1,1,1,,2,1,0,0,0,screened
+cappadocian,cappadocian.gravity.hesychia-summons,gravity,7,Documented,verified-via-authority,4,4,1,,2,1,0,0,0,screened
+cappadocian,cappadocian.gravity.household-lineage,gravity,7,Widely Accepted,verified-via-authority,3,3,1,,7,1,0,0,0,screened
+cappadocian,cappadocian.force.ascetic-ferment,force,7,Documented,verified-via-authority,2,2,1,,1,0,0,0,1,screened
+cappadocian,cappadocian.force.eunomian-movement,force,7,Documented,verified-via-authority,5,5,1,,5,1,0,0,0,screened
+cappadocian,cappadocian.force.thaumaturgan-inheritance,force,7,Documented,named-not-rechecked,2,2,1,,0,1,0,0,1,screened
+cappadocian,cappadocian.figure.eupsychius,figure,7,Widely Accepted,named-not-rechecked,1,1,1,,0,1,0,0,0,screened
+desert,desert.dw.death-wish,doctrinal_witness,7,Inferential-Thin,verified-direct,1,1,0,,3,1,0,0,1,screened
+desert,desert.contested.strand-porousness,contested_claim,7,Contested,verified-via-authority,2,2,0,,1,4,0,0,0,screened
+desert,desert.story.arsenius-flee,story,7,Widely Accepted,verified-via-authority,1,0,0,,1,0,0,0,0,screened
+desert,desert.term.hesychia,term,7,Widely Accepted,verified-via-authority,2,2,1,,0,1,0,0,0,screened
+desert,desert.gravity.authority-tension,gravity,7,Widely Accepted,verified-via-authority,5,5,1,,0,1,0,0,0,screened
+desert,desert.gravity.scriptural-engagement,gravity,7,Widely Accepted,verified-via-authority,2,2,1,,2,1,0,0,0,screened
+desert,desert.force.oral-to-written-shift,force,7,Documented,verified-via-authority,3,3,1,,2,1,0,0,0,screened
+desert,desert.figure.pachomius,figure,7,Widely Accepted,verified-via-authority,5,5,1,,1,0,0,0,1,screened
+syr,syr.dw.gospel-harmony,doctrinal_witness,7,Widely Accepted,verified-direct,3,3,1,,13,0,0,0,0,screened
+syr,syr.contested.diatessaron-name,contested_claim,7,Contested,verified-via-authority,2,2,0,,1,4,0,0,0,screened
+syr,syr.force.authority-ambiguity-condition,force,7,Contested,verified-via-authority,2,2,0,,3,0,0,2,0,screened
+syr,syr.force.transmission-ending,force,7,Widely Accepted,verified-via-authority,2,2,1,,0,1,0,0,0,screened
+syr,syr.figure.simeon-bar-sabbae,figure,7,Widely Accepted,verified-via-authority,1,1,1,,0,0,0,0,0,screened
+alx,alx.story.gregory-formation,story,6,Documented,verified-direct,1,0,0,,1,2,0,0,0,screened
+alx,alx.term.fasting,term,6,Widely Accepted,named-not-rechecked,2,2,1,,0,1,0,0,0,screened
+alx,alx.term.katechesis,term,6,Widely Accepted,verified-via-authority,2,2,1,,2,0,0,0,0,screened
+alx,alx.term.logikos,term,6,Contested,named-not-rechecked,2,2,0,,0,2,1,0,0,screened
+alx,alx.term.metanoia,term,6,Widely Accepted,named-not-rechecked,2,2,1,,0,1,0,0,0,screened
+alx,alx.term.restoration,term,6,Widely Accepted,named-not-rechecked,2,2,1,,0,1,0,0,0,screened
+alx,alx.term.sophia,term,6,Widely Accepted,named-not-rechecked,2,2,1,,0,1,0,0,0,screened
+alx,alx.term.transformation,term,6,Widely Accepted,named-not-rechecked,2,2,1,,0,1,0,0,0,screened
+alx,alx.force.arian-controversy,force,6,Widely Accepted,verified-via-authority,2,2,1,,0,0,0,0,0,screened
+alx,alx.force.neoplatonic-challenge,force,6,Widely Accepted,verified-via-authority,2,2,1,,0,0,0,0,0,screened
+alx,alx.force.post-nicene-authority-shift,force,6,Widely Accepted,verified-via-authority,2,2,1,,0,0,0,0,0,screened
+alx,alx.force.transmission-ending,force,6,Widely Accepted,verified-via-authority,2,2,1,,0,0,0,0,0,screened
+cappadocian,cappadocian.story.forty-sebaste,story,6,Widely Accepted,unverified,4,2,0,320,1,1,0,0,0,screened
+cappadocian,cappadocian.term.oikonomos,term,6,Widely Accepted,named-not-rechecked,1,1,1,,1,0,0,0,0,screened
+cappadocian,cappadocian.term.orge,term,6,Widely Accepted,unverified,1,1,1,,3,0,1,0,0,screened
+cappadocian,cappadocian.term.parrhesia,term,6,Widely Accepted,verified-via-authority,2,2,1,,1,0,0,0,0,screened
+cappadocian,cappadocian.term.philotimia,term,6,Widely Accepted,named-not-rechecked,1,1,1,,1,0,0,0,0,screened
+cappadocian,cappadocian.term.psalmodia,term,6,Widely Accepted,named-not-rechecked,1,1,1,,1,0,0,0,0,screened
+cappadocian,cappadocian.gravity.bishop-patron,gravity,6,Widely Accepted,verified-via-authority,3,3,1,,1,0,0,0,0,screened
+cappadocian,cappadocian.gravity.martyrs-land,gravity,6,Widely Accepted,verified-via-authority,3,3,1,,1,0,0,0,0,screened
+cappadocian,cappadocian.gravity.paideia-converted,gravity,6,Documented,verified-via-authority,3,3,1,,1,0,0,0,0,screened
+cappadocian,cappadocian.force.generations-close,force,6,Documented,verified-via-authority,2,2,1,,1,0,0,0,0,screened
+cappadocian,cappadocian.force.movement-institutionalized,force,6,Widely Accepted,verified-via-authority,2,2,1,,0,0,0,0,0,screened
+cappadocian,cappadocian.force.theodosian-settlement,force,6,Widely Accepted,verified-via-authority,2,2,1,,2,0,0,0,0,screened
+cappadocian,cappadocian.figure.gregory-of-nazianzus,figure,6,Documented,verified-via-authority,4,4,1,,0,0,0,0,0,screened
+cappadocian,cappadocian.figure.valens,figure,6,Widely Accepted,verified-via-authority,2,2,1,,0,0,0,0,0,screened
+desert,desert.contested.antony-literacy,contested_claim,6,Contested,verified-via-authority,5,5,0,,0,3,0,0,0,screened
+desert,desert.story.antony-tomb-combat,story,6,Contested,verified-direct,1,1,0,,0,2,0,0,0,screened
+desert,desert.story.kellia-day,story,6,Inferential-Thin,verified-via-authority,4,3,0,,1,0,0,0,0,screened
+desert,desert.term.apatheia,term,6,Contested,verified-via-authority,3,3,0,,0,3,0,0,0,screened
+desert,desert.gravity.evagrian-systematization,gravity,6,Widely Accepted,verified-via-authority,2,2,1,,1,0,0,0,0,screened
+desert,desert.gravity.manual-labor,gravity,6,Documented,verified-direct,4,4,1,,1,3,0,0,0,screened
+desert,desert.force.formation-at-scale,force,6,Widely Accepted,verified-via-authority,3,3,1,,0,0,0,0,0,screened
+desert,desert.force.martyrdom-unavailable,force,6,Inferential-Thin,verified-via-authority,2,2,0,303 311 313,1,1,0,0,0,screened
+desert,desert.figure.sarah,figure,6,Widely Accepted,verified-direct,1,1,1,,0,0,0,0,2,screened
+syr,syr.term.madrasha,term,6,Widely Accepted,verified-via-authority,3,3,1,,2,0,0,0,0,screened
+syr,syr.term.raza-shrara,term,6,Widely Accepted,verified-via-authority,3,3,1,,0,0,0,0,0,screened
+syr,syr.gravity.covenant-life,gravity,6,Documented,verified-direct,3,3,1,,1,2,0,0,1,screened
+syr,syr.force.qyama-commitment,force,6,Widely Accepted,verified-direct,1,1,1,,0,0,0,1,0,screened
+syr,syr.force.shapur-persecution,force,6,Widely Accepted,verified-via-authority,2,2,1,,2,0,0,0,0,screened
+syr,syr.force.synod-410,force,6,Widely Accepted,verified-via-authority,2,2,1,,0,0,0,0,0,screened
+syr,syr.force.two-empires-frontier,force,6,Widely Accepted,verified-via-authority,2,2,1,,0,0,0,0,0,screened
+syr,syr.figure.jacob-of-nisibis,figure,6,Widely Accepted,verified-via-authority,2,2,1,,0,0,0,0,0,screened
+alx,alx.contested.desert-attribution,contested_claim,5,Contested,verified-via-authority,1,1,0,,0,1,0,0,0,screened
+alx,alx.contested.origen-positions,contested_claim,5,Contested,verified-via-authority,2,2,0,,0,2,0,0,0,screened
+alx,alx.story.plague-nursing,story,5,Documented,verified-direct,2,1,0,,2,1,0,0,1,screened
+alx,alx.term.agape,term,5,Widely Accepted,named-not-rechecked,2,2,1,,1,0,0,0,0,screened
+alx,alx.term.arete,term,5,Widely Accepted,named-not-rechecked,2,2,1,,1,0,0,0,0,screened
+alx,alx.term.catechetical-school,term,5,Contested,named-not-rechecked,6,6,0,109,1,1,0,0,0,screened
+alx,alx.term.homoousios,term,5,Widely Accepted,verified-via-authority,3,2,0,,1,2,0,0,0,screened
+alx,alx.term.logos,term,5,Widely Accepted,verified-via-authority,3,2,0,,0,2,0,0,0,screened
+alx,alx.term.nous,term,5,Widely Accepted,named-not-rechecked,2,2,1,,0,0,0,0,0,screened
+cappadocian,cappadocian.story.macrina-refusal,story,5,Contested,verified-direct,1,1,0,,2,0,0,0,1,screened
+cappadocian,cappadocian.story.naucratius-wilderness,story,5,Contested,verified-direct,1,1,0,,0,0,0,0,1,screened
+cappadocian,cappadocian.story.poorhouse-famine-month,story,5,Inferential-Thin,unverified,6,6,0,,1,0,0,1,0,screened
+cappadocian,cappadocian.term.martys-martyrion,term,5,Widely Accepted,unverified,3,3,1,,7,2,0,0,0,screened
+cappadocian,cappadocian.term.phthonos,term,5,Widely Accepted,unverified,1,1,1,,3,0,0,0,1,screened
+cappadocian,cappadocian.figure.modestus,figure,5,Contested,verified-via-authority,1,1,0,,0,1,0,0,0,screened
+desert,desert.limit.origins-no-single-founder,honest_limit,5,Documented,verified-direct,2,0,0,,5,2,0,0,0,screened
+desert,desert.gravity.economic-embeddedness,gravity,5,Contested,verified-via-authority,3,3,0,,4,2,0,0,0,screened
+desert,desert.gravity.withdrawal,gravity,5,Documented,verified-direct,6,6,1,,5,2,0,0,0,screened
+desert,desert.force.economic-embeddedness-ongoing,force,5,Contested,verified-via-authority,5,5,0,,5,2,0,0,0,screened
+syr,syr.contested.aphrahat-episcopacy,contested_claim,5,Contested,verified-via-authority,1,1,0,,0,1,0,0,0,screened
+syr,syr.contested.jacob-death-year,contested_claim,5,Contested,verified-via-authority,2,2,0,649,0,0,0,0,0,screened
+syr,syr.contested.rabbula-peshitta,contested_claim,5,Contested,verified-via-authority,1,1,0,,1,1,0,0,0,screened
+syr,syr.story.abgar-addai-legend,story,5,Contested,verified-direct,2,2,0,,5,1,0,0,1,screened
+syr,syr.story.jacob-deliverance,story,5,Contested,verified-direct,2,2,0,,1,1,0,0,1,screened
+syr,syr.term.tahwyata,term,5,Documented,verified-direct,2,2,1,,0,2,0,0,0,screened
+alx,alx.contested.ecology-wide-primacy,contested_claim,4,Contested,verified-via-authority,2,2,0,,0,1,0,0,0,screened
+alx,alx.gravity.logos-unity,gravity,4,Widely Accepted,verified-via-authority,3,2,0,,2,1,0,0,0,screened
+alx,alx.gravity.scripture-formative,gravity,4,Widely Accepted,verified-via-authority,3,2,0,,3,1,0,0,0,screened
+alx,alx.gravity.soul-transformation,gravity,4,Widely Accepted,verified-via-authority,3,2,0,,2,1,0,0,0,screened
+cappadocian,cappadocian.contested.letter-38-authorship,contested_claim,4,Contested,verified-direct,1,0,0,464,0,1,0,0,0,screened
+cappadocian,cappadocian.term.adelphotes,term,4,Documented,verified-direct,3,3,1,,4,0,0,0,1,screened
+cappadocian,cappadocian.term.askesis,term,4,Documented,verified-direct,3,3,1,,3,1,0,0,0,screened
+cappadocian,cappadocian.force.capitals-gravity,force,4,Dominant Modern Reconstruction,verified-via-authority,1,1,0,,0,0,0,0,0,screened
+cappadocian,cappadocian.figure.julian,figure,4,Documented,verified-direct,2,2,1,,0,0,0,0,1,screened
+desert,desert.contested.alexandria-continuity,contested_claim,4,Contested,verified-via-authority,3,3,0,,0,1,0,0,0,screened
+desert,desert.force.origenist-controversy,force,4,Documented,verified-via-authority,2,1,0,,1,1,0,0,0,screened
+desert,desert.figure.evagrius,figure,4,Widely Accepted,verified-direct,3,3,1,,1,1,0,0,0,screened
+syr,syr.contested.papa-primacy,contested_claim,4,Contested,named-not-rechecked,2,1,0,,0,2,0,0,0,screened
+syr,syr.limit.what-must-one-do,honest_limit,4,Documented,verified-direct,2,1,0,,0,1,0,0,0,screened
+syr,syr.term.catholicos,term,4,Contested,verified-via-authority,1,1,0,,2,0,0,0,0,screened
+syr,syr.gravity.authority-ambiguity,gravity,4,Contested,verified-via-authority,2,2,0,,3,1,0,0,0,screened
+syr,syr.gravity.diatessaron-normative,gravity,4,Documented,verified-direct,3,3,1,,3,1,0,0,0,screened
+syr,syr.gravity.heresiological-self-definition,gravity,4,Documented,verified-direct,3,3,1,,0,1,0,0,0,screened
+syr,syr.figure.marutha,figure,4,Widely Accepted,verified-direct,1,1,1,,0,0,0,0,0,screened
+syr,syr.figure.papa-bar-aggai,figure,4,Contested,named-not-rechecked,1,1,0,,0,1,0,0,0,screened
+syr,syr.figure.rabbula,figure,4,Contested,verified-via-authority,1,1,0,,0,0,0,0,0,screened
+alx,alx.story.didymus-meeting,story,3,Documented,verified-direct,2,1,0,,0,0,0,0,0,screened
+alx,alx.term.fall-descent,term,3,Contested,named-not-rechecked,1,1,0,,2,0,0,0,0,screened
+alx,alx.gravity.learning-community-tension,gravity,3,Dominant Modern Reconstruction,verified-via-authority,2,2,0,,2,0,0,0,0,screened
+alx,alx.gravity.learning-formation,gravity,3,Dominant Modern Reconstruction,verified-via-authority,2,1,0,,0,0,0,0,0,screened
+alx,alx.force.apostolic-tradition,force,3,Widely Accepted,verified-via-authority,3,0,0,,0,0,0,0,0,screened
+alx,alx.figure.dionysius,figure,3,Documented,verified-direct,2,2,1,,0,0,0,0,0,screened
+alx,alx.figure.origen,figure,3,Documented,verified-direct,3,3,1,,1,0,0,0,0,screened
+cappadocian,cappadocian.story.brotherhood-day,story,3,Inferential-Thin,verified-direct,3,3,0,,1,0,0,0,0,screened
+cappadocian,cappadocian.story.panegyris-shrine,story,3,Inferential-Thin,unverified,5,5,0,,0,0,0,0,0,screened
+cappadocian,cappadocian.term.agennetos,term,3,Documented,verified-direct,2,2,1,,2,0,0,0,0,screened
+cappadocian,cappadocian.figure.basil,figure,3,Documented,verified-direct,3,3,1,,0,0,0,0,0,screened
+cappadocian,cappadocian.figure.eunomius,figure,3,Documented,verified-direct,2,2,1,,1,0,0,0,0,screened
+cappadocian,cappadocian.figure.forty-of-sebaste,figure,3,Widely Accepted,unverified,2,2,1,,0,0,0,0,0,screened
+cappadocian,cappadocian.figure.gregory-of-nyssa,figure,3,Documented,verified-direct,3,3,1,,0,0,0,0,0,screened
+syr,syr.force.diatessaron-adoption,force,3,Documented,verified-direct,2,2,1,,0,0,0,0,0,screened
+syr,syr.force.raza-inheritance,force,3,Dominant Modern Reconstruction,verified-via-authority,2,2,0,,1,0,0,0,0,screened
+syr,syr.force.rival-movements,force,3,Documented,verified-direct,3,3,1,,3,0,0,0,0,screened
+syr,syr.figure.aphrahat,figure,3,Widely Accepted,verified-direct,2,2,1,,1,0,0,0,0,screened
+syr,syr.figure.bardaisan,figure,3,Contested,verified-via-authority,6,6,0,,1,0,0,0,0,screened
+syr,syr.figure.tatian,figure,3,Widely Accepted,verified-direct,3,3,1,,0,0,0,0,0,screened
+cappadocian,cappadocian.figure.amphilochius,figure,2,Inferential-Thin,named-not-rechecked,3,3,0,,1,0,0,0,0,screened
+cappadocian,cappadocian.figure.emmelia,figure,2,Inferential-Thin,named-not-rechecked,3,3,0,,0,0,0,0,0,screened
+cappadocian,cappadocian.figure.gregory-thaumaturgus,figure,2,Contested,named-not-rechecked,2,2,0,,2,0,0,0,0,screened
+cappadocian,cappadocian.figure.naucratius,figure,2,Contested,verified-direct,1,1,0,,0,0,0,0,1,screened
+desert,desert.term.antirrhesis,term,2,Widely Accepted,verified-direct,2,1,0,,0,2,0,0,0,screened
+desert,desert.term.puritas-cordis,term,2,Documented,verified-direct,2,0,0,,0,2,0,0,0,screened
+desert,desert.term.synaxis,term,2,Widely Accepted,verified-direct,3,1,0,,0,2,0,0,0,screened
+desert,desert.force.village-ascetic-culture,force,2,Contested,verified-direct,1,1,0,,0,1,0,0,0,screened
+alx,alx.figure.clement,figure,1,Widely Accepted,verified-direct,3,2,0,,2,1,0,0,0,screened
+alx,alx.figure.demetrius,figure,1,Documented,verified-direct,1,0,0,,0,0,0,0,0,screened
+alx,alx.figure.gregory-thaumaturgus,figure,1,Contested,verified-direct,1,0,0,,1,0,0,0,0,screened
+alx,alx.figure.heraclas,figure,1,Widely Accepted,verified-direct,1,0,0,,0,0,0,0,0,screened
+desert,desert.term.cheironaxia,term,1,Widely Accepted,verified-direct,5,3,0,,0,1,0,0,0,screened
+alx,alx.figure.athanasius,figure,0,Documented,verified-direct,3,2,0,,0,0,0,0,0,screened
+alx,alx.figure.didymus,figure,0,Documented,verified-direct,3,0,0,,0,0,0,0,0,screened
+alx,alx.figure.pantaenus,figure,0,Widely Accepted,verified-direct,3,0,0,,0,0,0,0,0,screened
+desert,desert.force.scriptural-address,force,0,Contested,verified-direct,2,1,0,,0,0,0,0,0,screened
+desert,desert.figure.antony,figure,0,Documented,verified-direct,4,3,0,,0,0,0,0,0,screened
+syr,syr.figure.ephrem,figure,0,Widely Accepted,verified-direct,5,4,0,,0,0,0,0,0,screened
