@@ -49,6 +49,7 @@ use_note:
   - a quotation or paraphrase presented as a woman's own words
   - a claim that any text of ours shows how women felt about their lives
   - a claim that no women sang or served in the churches
+  - giving 'the weapon of Satan' as the voice's own view of women
   years:
     from: 200
     to: 410

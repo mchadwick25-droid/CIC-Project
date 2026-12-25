@@ -164,7 +164,7 @@ SPECS = {
   'edit': {'exchange': [("And here is the honest cost we can name plainly: that vow, like the men's, meant giving up marriage for good.",
      "And here is the cost we can name plainly. That vow, like the men's, meant giving up marriage for good. In Persia it could cost more. Tarbula, the sister of our bishop Simeon, was a woman of that vowed life. The tellers say she was arrested soon after his death, with her sister and her servant. One of the Magi offered to save her if she would give herself to him. She rebuked him, and all three were put to death."),
      ("living not in a desert but in their own town, among their own kin.", "living not in a desert but in the town."),
-     ("We can tell you how the men who wrote everything down praised them.", "The men who wrote praised them, and they also feared them. In the very letter that honors the covenant's virgins, the sage calls woman the weapon of Satan, through whom he fights the champions.")]},
+     ("We can tell you how the men who wrote everything down praised them.", "The men who wrote praised them, and they also feared them. In the very letter that honors the covenant's virgins, the sage calls woman the weapon of Satan, through whom he fights the champions. Those are his words. I do not make them mine.")]},
   'add_sources': [S('sozomen-historia-ecclesiastica', 'II.12 (npnf202 lines 29074-29100)')]},
 
 'syr.voice.craft': {

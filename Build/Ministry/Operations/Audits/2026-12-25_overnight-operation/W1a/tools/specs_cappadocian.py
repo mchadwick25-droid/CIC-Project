@@ -128,7 +128,7 @@ SPECS = {
        "But I should tell you of Gordius too. He was a soldier of Caesarea who had fled to the hills. He came down by his own choice into a crowded stadium and told the governor he was a Christian. He had chosen that hour, he said, to do what he wished. Basil praised him for it. So we did honor a man who went to meet his death. What we praised was his open confession, and I do not hold it out as a way for you. In the Forty we praised the refusal to deny the faith, when denial was the one way out.")],
     'positions': [("martyrdom in our own writings is framed as refusal under threat, not as death sought for its own sake", "most of our martyr stories are of refusal under threat. Gordius is different: he gave himself up, and Basil praised him")]},
   'add_sources': [S('basil-martyr-homilies-forty-gordius-julitta-mamas', "the homily on Gordius (Greek at pg31 file line 37021; long English extract in the npnf208 Prolegomena, lines 7669-7747)")],
-  'note': {'means': "Most martyr stories here are of refusing to deny the faith under threat, as the Forty did, but Basil also praised Gordius, who came forward of his own accord."}},
+  'note': {'means': "Most martyr stories here are of refusing to deny the faith under threat, not seeking death, as with the Forty, but Basil also praised Gordius, who came forward of his own accord."}},
 
 'cappadocian.source.nicaea-325-canons': {'new': {'id': 'cappadocian.source.nicaea-325-canons', 'world_id': 'cappadocian-trinitarian', 'record_type': 'source', 'schema_version': 2, 'status': 'draft', 'register': 'etic', 'canon_cells': [],
   'confidence': {'citation_specificity': 'A', 'verification_state': 'verified-direct', 'evidentiary_weight': 'corroborating', 'formation_confidence': 'Documented', 'divergence_note': None},
@@ -155,10 +155,10 @@ SPECS = {
   'add_sources': [S('church-historians-socrates-sozomen-theodoret', "Socrates IV.7 (npnf202 lines 12513-12520)")]},
 
 'cappadocian.term.penthos-paraklesis': {
-  'set': {'plain_meaning': "We had a rich culture of funeral speeches and letters of comfort. Gregory of Nyssa wept for his dying sister and wrote it down without shame. But the same book praises his mother for holding back. She did not cry out or tear her dress. To do so, he says, would have been ignoble. Tears were allowed. Loud mourning was not admired."},
+  'set': {'plain_meaning': "We had a rich culture of funeral speeches and letters of comfort. Gregory of Nyssa wept openly at his dying sister's bedside, and he was not condemned for it. But the same book praises his mother for holding back. She did not cry out or tear her dress. To do so, he says, would have been ignoble. Tears were allowed, and hope was argued for, not simply imposed on the grieving."},
   'edit': {'senses': [("grieve openly, and let hope be argued, not simply asserted over the grief", "tears were human, but the best mourners kept them in hand, and hope was argued, not simply asserted over the grief")]},
   'add_sources': [S('gregory-nyssa-life-of-macrina', "the death of Naucratius (file line 154: 'nor did she behave in any ignoble and womanish way, so as to cry out at the calamity, or tear her dress')")],
-  'note': {'means': "Penthos and paraklesis meant grief and consolation; tears were allowed and hope was argued, yet Gregory of Nyssa praised his mother for not crying out or tearing her dress."}},
+  'note': {'means': "Penthos and paraklesis meant grief and consolation; tears were allowed, despair was refused and hope was argued, yet Gregory of Nyssa praised his mother for not crying out or tearing her dress."}},
 
 'cappadocian.term.orge': {
   'set': {'plain_meaning': "We preached against anger directly. Basil drew the angry man like a mask on a stage: the eyes wild, the voice broken, the body swelling. But he did not condemn all anger. Stirred at the right time and in the right way, he said, it is a weapon against evil.",

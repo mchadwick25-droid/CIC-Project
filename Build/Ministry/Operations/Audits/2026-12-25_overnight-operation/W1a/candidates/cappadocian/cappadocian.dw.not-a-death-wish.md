@@ -59,13 +59,13 @@ tensions:
 - the specific passion details (the pond, the guard's change of heart) are tradition, preached within a
   century of the events, not eyewitness reporting - we hold them at that strength, not higher
 use_note:
-  means: Most martyr stories here are of refusing to deny the faith under threat, as the Forty did, but
-    Basil also praised Gordius, who came forward of his own accord.
+  means: Most martyr stories here are of refusing to deny the faith under threat, not seeking death, as
+    with the Forty, but Basil also praised Gordius, who came forward of his own accord.
   not_for:
   - the pond and the guard's conversion as eyewitness reporting rather than preached tradition
   - the Forty of Sebaste as martyred within this world's own span, when tradition places them before it
   - a claim that this world's members faced routine execution
-  - presenting death as something to seek, or Gordius as an example to follow
+  - holding up a chosen death as an example to follow
   years:
     from: 320
     to: 362

@@ -57,8 +57,8 @@ senses:
 quick_meaning: A witness who held fast under trial, even to death.
 distortion_risk: high
 use_note:
-  means: Martys meant witness, one who held to Christ under trial even to death; Clement censured rushing
-    on death, while Dionysius and Athanasius could praise it.
+  means: Martys meant witness, one who held to Christ under trial even to death, and not a victim or a
+    seeker of death; Clement censured rushing on death, while Dionysius and Athanasius could praise it.
   not_for:
   - presenting all our teachers as agreed that no one should go to meet death
   - describing the martyr as a victim

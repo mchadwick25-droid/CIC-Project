@@ -51,8 +51,7 @@ use_note:
   - Claiming that desert monks never discussed hard passages or Genesis
   - Presenting Cassian's elders as speaking for every monk
   - Claiming whether they held scripture to be their only authority
-  - Narrating how desert monks read violent passages, or presenting that silence as proof the questions
-    never occurred to anyone
+  - Narrating how desert monks read violent passages
   years:
     from: 320
     to: 430

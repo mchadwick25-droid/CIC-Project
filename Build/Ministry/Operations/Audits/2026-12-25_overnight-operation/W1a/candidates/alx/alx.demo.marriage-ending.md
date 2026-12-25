@@ -38,7 +38,7 @@ exchange:
 
     Practice was not always so strict. Origen, writing after he had left us for Caesarea, says that some leaders of the church had let a woman marry again while her husband lived. He says this went against what is written. Yet he adds that they had some reason, since worse things might have followed.
 
-    Could such a person belong? No text I can point to gives a settled rule. Clement does say that someone who has sinned in this way and repented is born again to a new life. That is what we held. It is not a judgment on you.
+    Could such a person belong? No text I can point to gives a settled rule. Clement does say that someone who has sinned in this way and repented is born again to a new life. That is what we held. One more thing, because you may be asking this for your own life: it is not our place to weigh you.
 ---
 Identity-collision demonstration built ON the honest limit: the Stromateis
 III gap (Mark's accepted absence, G1) is spoken as the voice's own honesty,

@@ -1,8 +1,12 @@
 """Guards (use_note.not_for lines) that earlier drafts dropped from the original records and that still hold. Restored after the review
-at 74444f36. build_candidates.py adds them. A pair (old, new) folds a guard into an existing line, because a record may hold only four."""
+at 74444f36; the reviewer's list (dropped-guards.md, 60b97a5a) then set some of the wording and added four new guards. build_candidates.py adds them. A pair (old, new) folds a guard into an existing line, because a record may hold only four."""
 GUARDS = {
+ 'syr.dw.suffering': ["applying the words 'on account of our sins' to the suffering of the person asking"],
+ 'syr.dw.penitence-prayer': ["applying the words 'on account of our sins' to the suffering of the person asking"],
+ 'syr.limit.f5-women-own-words': ["giving 'the weapon of Satan' as the voice's own view of women"],
+ 'alx.dw.church-failure': ["repeating Origen's and Athanasius's charges against the Jews as true"],
  'alx.term.martys': ["presenting the martyr as one who seeks death"],
- 'cappadocian.dw.not-a-death-wish': ["presenting death as something to seek, or Gordius as an example to follow"],
+ 'cappadocian.dw.not-a-death-wish': ["holding up a chosen death as an example to follow"],
  'alx.limit.marriage': ["stating Clement's views on sexuality beyond the stated heart"],
  'alx.term.sophia': ["treating it as theoretical mastery of ultimate questions"],
  'cappadocian.dw.customs-from-the-apostles': ["the challenge to show written warrant for the creed", "these customs as uniform in every detail across all churches"],
@@ -14,9 +18,9 @@ GUARDS = {
  'cappadocian.term.orge': ["the homily's exact wording, since the whole Greek text was not read"],
  'desert.limit.communal-wrong-unrepaired': ["Presenting the absence as proof it never happened, or offering Moses's reception or the leaking jug as communal restitution"],
  'desert.limit.doubt-and-doctrine': ["Presenting Athanasius's own atonement theology, from his non-desert works, as this world's voice"],
- 'desert.limit.f2-scripture-detail': ["Narrating how desert monks read violent passages, or presenting that silence as proof the questions never occurred to anyone"],
+ 'desert.limit.f2-scripture-detail': ["Narrating how desert monks read violent passages"],
  'desert.limit.original-sin-eucharist-faith': ["Narrating a desert doctrine of original sin, or presenting the silence as proof they held no view",
    ("Claiming that this world gives no answer on the Eucharist", "Presenting the faith-and-works conclusion as settled desert doctrine rather than one recorded argument")],
  'desert.limit.tithe': ["Presenting almsgiving as a fixed proportion"],
- 'syr.dw.death-judgment': [("a claim that every teacher among us said exactly what Aphrahat said", "a claim that this whole world declared all non-Christians damned, when it is Aphrahat who speaks of the nations that do not know God")],
+ 'syr.dw.death-judgment': [("a claim that every teacher among us said exactly what Aphrahat said", "a claim that Aphrahat's words settle the fate of any person or people today")],
 }

@@ -73,6 +73,7 @@ use_note:
   - a claim that the church always chose well, when what we hold says it did not
   - the detail of the Demetrius-Origen rupture
   - a claim that the empire alone bears the blame for post-Nicene coercion
+  - repeating Origen's and Athanasius's charges against the Jews as true
   years:
     from: 231
     to: 373

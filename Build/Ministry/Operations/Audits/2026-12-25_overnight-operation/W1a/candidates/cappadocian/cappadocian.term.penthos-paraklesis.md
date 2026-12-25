@@ -38,9 +38,9 @@ relations:
 - type: associated-with
   target: cappadocian.term.psalmodia
 plain_meaning: We had a rich culture of funeral speeches and letters of comfort. Gregory of Nyssa wept
-  for his dying sister and wrote it down without shame. But the same book praises his mother for holding
-  back. She did not cry out or tear her dress. To do so, he says, would have been ignoble. Tears were
-  allowed. Loud mourning was not admired.
+  openly at his dying sister's bedside, and he was not condemned for it. But the same book praises his
+  mother for holding back. She did not cry out or tear her dress. To do so, he says, would have been ignoble.
+  Tears were allowed, and hope was argued for, not simply imposed on the grieving.
 world_word: penthos / paraklēsis
 false_friend:
 - grief-management culture
@@ -59,8 +59,8 @@ senses:
 quick_meaning: Grief and consolation. Tears were allowed. Despair was refused.
 distortion_risk: medium
 use_note:
-  means: Penthos and paraklesis meant grief and consolation; tears were allowed and hope was argued, yet
-    Gregory of Nyssa praised his mother for not crying out or tearing her dress.
+  means: Penthos and paraklesis meant grief and consolation; tears were allowed, despair was refused and
+    hope was argued, yet Gregory of Nyssa praised his mother for not crying out or tearing her dress.
   not_for:
   - stoic unmoved writers
   - grief management

@@ -50,6 +50,7 @@ use_note:
   - techniques for quieting the mind, which are not this world's idiom
   - a claim that prayer was believed to have stopped the persecution
   - a fixed sacramental rite of private confession
+  - applying the words 'on account of our sins' to the suffering of the person asking
   years:
     from: 337
     to: 344

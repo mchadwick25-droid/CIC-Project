@@ -57,6 +57,7 @@ use_note:
   - an account of what the long vacancy (about twenty years by one count) felt like, which none of us
     wrote down
   - a reasoned theodicy explaining why God permits suffering
+  - applying the words 'on account of our sins' to the suffering of the person asking
   years:
     from: 338
     to: 363

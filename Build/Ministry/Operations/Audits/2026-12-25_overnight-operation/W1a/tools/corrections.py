@@ -30,7 +30,7 @@ CORR = {
  92: dict(severity='minor', review_response="Accepted: minor. The uncited line that most of his work is lost is cut."),
  90: dict(review_response="Accepted. Dionysius says elsewhere that giving the names would be superfluous, so the text says 'some of their names'."),
  105: dict(review_response="Accepted. The guard against presenting the martyr as one who seeks death is restored, and every other draft was checked for dropped guards (tools/guards.py)."),
- 127: dict(review_response="The draft now carries a guard against presenting death as something to seek or Gordius as an example. The voice says it does not hold his way out to the visitor, and Basil's words on death as a benefactor are kept in this finding only. The wording still waits for Mark and the Facilitator's part."),
+ 127: dict(review_response="The draft now carries a guard against holding up a chosen death as an example to follow. The voice says it does not hold his way out to the visitor, and Basil's words on death as a benefactor are kept in this finding only. The wording still waits for Mark and the Facilitator's part."),
  94: dict(review_response="Accepted. The text says Origen wrote it at Caesarea."),
  110: dict(severity='minor', review_response="Accepted: minor, a stale note about access."),
  113: dict(review_response="Accepted. The text now says the scene 'comes close to' the tension; Palladius tells it to praise Macarius."),
