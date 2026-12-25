@@ -1,6 +1,6 @@
 {
  "workstream": "W4",
- "updated_utc": "2026-12-25T06:05Z",
+ "updated_utc": "2026-12-25T06:07Z",
  "done": [
   "inventory and screen of 1,199 texts",
   "quotation match against the whole Library",
@@ -21,10 +21,10 @@
  "blockers": [],
  "counts": {
   "screened": 665,
-  "examined": 483,
+  "examined": 479,
   "not_examined": 1,
   "candidate_prepared": 31,
-  "source_verified": 19
+  "source_verified": 23
  },
  "findings": {
   "blocking": 10,
