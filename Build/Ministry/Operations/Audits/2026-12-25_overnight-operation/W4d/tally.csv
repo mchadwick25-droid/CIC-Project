@@ -46,7 +46,7 @@ byzantine-imperial-church-justinianic,3,no sources shown,5,0,no,,,,
 chalcedonian-monasticism-judean-desert-and-gaza,3,"sensitive or remaining, eras 2 to 6",16,0,no,,,,Read; no source line opened.
 cyrilline-miaphysite-egyptian-christianity,3,"sensitive or remaining, eras 2 to 6",29,1,yes,,,,
 early-benedictine-italian-monasticism,3,"sensitive or remaining, eras 2 to 6",9,2,yes,,,,
-georgian-christianity,3,"sensitive or remaining, eras 2 to 6",10,1,yes,major,023,"Iakob Tsurtaveli, The Martyrdom of St Shushanik (Lang)",
+georgian-christianity,3,"sensitive or remaining, eras 2 to 6",10,1,yes,blocking,023,"Iakob Tsurtaveli, The Martyrdom of St Shushanik (Lang)",
 insular-irish-monastic-christianity,3,"sensitive or remaining, eras 2 to 6",10,3,yes,,,,
 latin-africa-under-byzantium,3,no sources shown,13,4,yes,,,,Its story has findings in W4 (004 to 007).
 merovingian-gallic-christianity,3,"sensitive or remaining, eras 2 to 6",6,2,yes,,,,
@@ -61,7 +61,7 @@ bogomils,4,"sensitive or remaining, eras 2 to 6",9,1,yes,major,025,,
 byzantine-imperial-church-heraclian-iconoclast,4,no sources shown,12,4,yes,minor,013,,
 byzantine-imperial-church-macedonian,4,no sources shown,10,1,yes,,,,
 carolingian-reform-christianity,4,"sensitive or remaining, eras 2 to 6",10,1,yes,,,,
-coptic-christianity-under-early-islam,4,"sensitive or remaining, eras 2 to 6",12,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+coptic-christianity-under-early-islam,4,"sensitive or remaining, eras 2 to 6",12,2,yes,,,,Second pass: a source line was opened.
 georgian-revival-tao-klarjeti,4,no sources shown,13,2,yes,,,,
 iconophile-byzantine-monasticism,4,"sensitive or remaining, eras 2 to 6",13,2,yes,,,,
 kievan-rus-christianity,4,"sensitive or remaining, eras 2 to 6",10,3,yes,,,,
@@ -69,7 +69,7 @@ makurian-nubian-christianity,4,no sources shown,10,4,yes,major,010,,
 melkite-arabic-christianity,4,"sensitive or remaining, eras 2 to 6",11,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 mozarabic-christianity,4,"sensitive or remaining, eras 2 to 6",10,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 paulicians,4,"sensitive or remaining, eras 2 to 6",10,1,yes,,,,
-post-aksumite-ethiopian-christianity,4,no sources shown,11,3,yes,major,011 012,,
+post-aksumite-ethiopian-christianity,4,no sources shown,11,3,yes,blocking,011 012,,
 scandinavian-conversion-christianity,4,"sensitive or remaining, eras 2 to 6",14,1,yes,,,,
 st-thomas-christians-of-india,4,"sensitive or remaining, eras 2 to 6",10,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 syriac-orthodox-under-islam,4,no sources shown,12,1,yes,major,009,,
@@ -81,10 +81,10 @@ canons-regular-victorine-school,5,"sensitive or remaining, eras 2 to 6",10,0,no,
 carthusian-life,5,"sensitive or remaining, eras 2 to 6",6,1,yes,,,,
 cathars-albigensians,5,"sensitive or remaining, eras 2 to 6",12,0,no,,,The crusade history of Peter of les Vaux-de-Cernay; Doat’s depositions,"Read; nothing looked wrong, but no source line was opened."
 church-of-the-east-under-the-mongols,5,no sources shown,4,4,yes,,,,
-cistercian-monasticism,5,"sensitive or remaining, eras 2 to 6",11,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+cistercian-monasticism,5,"sensitive or remaining, eras 2 to 6",11,1,yes,,,,Second pass: a source line was opened.
 coptic-christianity-fatimid-to-mamluk,5,no sources shown,4,1,yes,,,,
 free-spirit-heresy,5,"sensitive or remaining, eras 2 to 6",10,2,yes,,,,
-joachimite-current,5,"sensitive or remaining, eras 2 to 6",7,2,yes,,,,
+joachimite-current,5,"sensitive or remaining, eras 2 to 6",7,3,yes,,,,Second pass: a source line was opened.
 kievan-rus-christianity-1054-1240,5,no sources shown,5,4,yes,,,,
 latin-church-of-outremer,5,no sources shown,12,1,yes,minor,014,,
 latin-papal-church-gregorian,5,no sources shown,12,0,no,,,,Read; no source line settles a sentence.
@@ -94,7 +94,7 @@ syriac-renaissance,5,no sources shown,6,1,no,,,,
 the-beguines,5,"sensitive or remaining, eras 2 to 6",12,1,yes,,,,
 the-carmelites,5,no sources shown,4,1,yes,,,The Rule of St Albert,
 the-dominican-order,5,"sensitive or remaining, eras 2 to 6",4,1,yes,minor,028,"Jordan of Saxony, Libellus de principiis; Peter of les Vaux-de-Cernay, Historia Albigensis",
-the-franciscan-movement,5,"sensitive or remaining, eras 2 to 6",6,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+the-franciscan-movement,5,"sensitive or remaining, eras 2 to 6",6,2,yes,,,,Second pass: a source line was opened.
 the-georgian-golden-age,5,"sensitive or remaining, eras 2 to 6",4,0,no,,,The Georgian Chronicles for David IV and Tamar,"Read; nothing looked wrong, but no source line was opened."
 the-humiliati,5,"sensitive or remaining, eras 2 to 6",14,2,yes,minor,027,,
 the-waldensians,5,"sensitive or remaining, eras 2 to 6",8,3,yes,,,,
@@ -105,16 +105,16 @@ devotio-moderna-brethren-of-the-common-life,6,"sensitive or remaining, eras 2 to
 franciscan-order-era-6,6,no sources shown,12,1,yes,,,,
 fraticelli-spiritual-franciscan-rigorists,6,"sensitive or remaining, eras 2 to 6",12,2,yes,,,,
 hesychasm-and-the-palamite-synthesis,6,"sensitive or remaining, eras 2 to 6",12,3,yes,,,,
-inquisition-record-sects-adamites-and-kin,6,"sensitive or remaining, eras 2 to 6",9,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+inquisition-record-sects-adamites-and-kin,6,"sensitive or remaining, eras 2 to 6",9,3,yes,,,,Second pass: a source line was opened.
 late-medieval-lay-parish-piety,6,"sensitive or remaining, eras 2 to 6",12,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 latin-papal-church-avignon-to-lateran-v,6,no sources shown,16,0,no,,,,Read; no source line opened. Its story has a finding in W4 (035).
 lollardy,6,"sensitive or remaining, eras 2 to 6",17,2,yes,,,,
 maronite-christianity-era-6,6,no sources shown,13,3,yes,,,,
-muscovite-monastic-christianity,6,"sensitive or remaining, eras 2 to 6",15,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+muscovite-monastic-christianity,6,"sensitive or remaining, eras 2 to 6",15,2,yes,,,,Second pass: a source line was opened.
 observant-reform-and-popular-preaching,6,"sensitive or remaining, eras 2 to 6",16,2,no,,,The Breslau trial records of 1453; Capistrano’s Life,"The sentences on Capistrano, the Jews and Breslau were not checked: no source held."
 rhineland-mysticism-and-the-friends-of-god,6,"sensitive or remaining, eras 2 to 6",15,2,yes,,,,
 st-thomas-christians-1300-1517,6,no sources shown,13,5,yes,,,,
-taborite-radicalism,6,"sensitive or remaining, eras 2 to 6",12,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+taborite-radicalism,6,"sensitive or remaining, eras 2 to 6",12,6,yes,,,,Second pass: a source line was opened.
 terminal-christian-nubia,6,no sources shown,13,1,yes,,,The Dongola inscription of 1317,
 the-bosnian-church,6,no sources shown,12,2,yes,,,,
 the-english-mystics-and-devout,6,"sensitive or remaining, eras 2 to 6",16,1,yes,,,,
@@ -132,7 +132,7 @@ ethiopian-christianity-gragn-to-fasilides,7,no sources shown,5,1,yes,,,,
 family-of-love-and-spiritualists-franck-niclaes,7,"sensitive or remaining, eras 7 to 9",8,1,no,,,,
 hutterite-brethren,7,no sources shown,19,3,yes,,,,
 kirishitan-japan,7,no sources shown,38,9,yes,,,,
-kongo-christianity-afonso-to-1650,7,no sources shown,27,15,yes,major,015 016 017,,
+kongo-christianity-afonso-to-1650,7,no sources shown,27,15,yes,blocking,015 016 017,,
 mission-born-christianities-kirishitan-japan-kon,7,"sensitive or remaining, eras 7 to 9",7,2,yes,,,,
 new-france-mission-born-christianity,7,no sources shown,33,13,yes,,,,Strong.
 new-spain-and-andes-mission-born-christianity,7,no sources shown,35,12,yes,minor,018,,
@@ -157,7 +157,7 @@ tridentine-parish-renewal-borromean-milan,7,"sensitive or remaining, eras 7 to 9
 armenian-christianity-era-8,8,no sources shown,6,2,yes,,,,
 camisard-prophetism,8,"sensitive or remaining, eras 7 to 9",7,1,yes,,,,
 catholic-church-ancien-regime,8,no sources shown,17,7,yes,,,,
-catholics-of-dutch-ceylon,8,"sensitive or remaining, eras 7 to 9",32,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+catholics-of-dutch-ceylon,8,"sensitive or remaining, eras 7 to 9",32,5,yes,,,,Second pass: a source line was opened.
 catholics-of-the-ottoman-balkans,8,"sensitive or remaining, eras 7 to 9",19,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 chinese-catholicism-1650-1906,8,"sensitive or remaining, eras 7 to 9",49,4,yes,,,,
 church-of-the-desert-huguenots,8,no sources shown,7,3,yes,,,,
@@ -168,16 +168,16 @@ early-american-unitarians-universalists,8,no sources shown,5,3,yes,minor,019,,
 english-old-dissent,8,no sources shown,15,2,yes,,,,
 english-unitarianism,8,no sources shown,34,10,yes,,,,Strong.
 ethiopian-christianity-gondar-to-the-zemene-mesafint,8,"sensitive or remaining, eras 7 to 9",36,4,yes,,,,
-georgian-church-1650-1811,8,"sensitive or remaining, eras 7 to 9",25,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+georgian-church-1650-1811,8,"sensitive or remaining, eras 7 to 9",25,2,yes,,,,Second pass: a source line was opened.
 german-pietism-spener-francke-halle,8,"sensitive or remaining, eras 7 to 9",8,1,yes,minor,035,,
-hungarian-and-transylvanian-protestantism-1650-1815,8,"sensitive or remaining, eras 7 to 9",31,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
-japans-hidden-christians,8,"sensitive or remaining, eras 7 to 9",24,1,yes,,,,
-kongo-christianity-after-1650,8,"sensitive or remaining, eras 7 to 9",19,5,yes,major,033,,
-melkite-greek-catholic-church,8,"sensitive or remaining, eras 7 to 9",18,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+hungarian-and-transylvanian-protestantism-1650-1815,8,"sensitive or remaining, eras 7 to 9",31,4,yes,,,,Second pass: a source line was opened.
+japans-hidden-christians,8,"sensitive or remaining, eras 7 to 9",24,3,yes,,,,Second pass: a source line was opened.
+kongo-christianity-after-1650,8,"sensitive or remaining, eras 7 to 9",19,5,yes,blocking,033,,
+melkite-greek-catholic-church,8,"sensitive or remaining, eras 7 to 9",18,2,yes,,,,Second pass: a source line was opened.
 mennonites-and-amish-after-1650,8,"sensitive or remaining, eras 7 to 9",40,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 orthodoxy-under-the-ottomans-1650-1821,8,"sensitive or remaining, eras 7 to 9",22,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 philippine-catholicism-era-8,8,no sources shown,5,2,yes,,,,
-port-royal-jansenism,8,"sensitive or remaining, eras 7 to 9",6,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+port-royal-jansenism,8,"sensitive or remaining, eras 7 to 9",6,1,yes,,,,Second pass: a source line was opened.
 protestant-churches-of-the-voc-world,8,"sensitive or remaining, eras 7 to 9",24,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 quietist-controversy-molinos-guyon,8,"sensitive or remaining, eras 7 to 9",4,1,no,,,,
 radical-pietism-and-the-brethren-dunkers-ephrata,8,"sensitive or remaining, eras 7 to 9",3,1,yes,,,,
@@ -190,10 +190,10 @@ st-thomas-christians-two-obediences,8,"sensitive or remaining, eras 7 to 9",34,3
 swedenborgian-new-church,8,"sensitive or remaining, eras 7 to 9",3,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 swedish-lutherans-of-new-sweden,8,no sources shown,27,8,yes,,,,
 the-antonian-movement-in-kongo,8,"sensitive or remaining, eras 7 to 9",6,0,no,,,"Thornton, The Kongolese Saint Anthony; the Capuchins’ own reports","Read; nothing looked wrong, but no source line was opened."
-the-baptists,8,"sensitive or remaining, eras 7 to 9",16,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+the-baptists,8,"sensitive or remaining, eras 7 to 9",16,1,yes,,,,Second pass: a source line was opened.
 the-coptic-church-under-the-ottomans,8,"sensitive or remaining, eras 7 to 9",25,1,yes,,,,
 the-dutch-reformed-church-at-the-cape,8,"sensitive or remaining, eras 7 to 9",24,3,yes,,,,
-the-evangelical-awakening-in-new-england,8,"sensitive or remaining, eras 7 to 9",13,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+the-evangelical-awakening-in-new-england,8,"sensitive or remaining, eras 7 to 9",13,2,yes,,,,Second pass: a source line was opened.
 the-hesychast-revival-paisius-and-the-philokalia,8,"sensitive or remaining, eras 7 to 9",3,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 the-methodist-revival,8,"sensitive or remaining, eras 7 to 9",7,1,yes,,,,
 the-moravian-church-at-herrnhut,8,"sensitive or remaining, eras 7 to 9",35,4,yes,minor,034,,
@@ -203,7 +203,7 @@ the-welsh-revival-tradition,8,"sensitive or remaining, eras 7 to 9",5,1,no,,,,
 transylvanian-unitarian-church-1660-1906,8,"sensitive or remaining, eras 7 to 9",72,4,yes,,,,
 alaskan-mission-herman-veniaminov,9,no sources shown,7,2,yes,,,,
 american-unitarianism-universalism-consolidations,9,no sources shown,21,1,yes,,,,
-arab-evangelical-churches,9,"sensitive or remaining, eras 7 to 9",31,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+arab-evangelical-churches,9,"sensitive or remaining, eras 7 to 9",31,3,yes,,,,Second pass: a source line was opened.
 armenian-christianity-zartonk,9,"sensitive or remaining, eras 7 to 9",13,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 canudos-belo-monte,9,"sensitive or remaining, eras 7 to 9",33,3,yes,,,"Euclides da Cunha, Os Sertões; the friar’s report of 1895",
 caribbean-churches-of-slavery-and-emancipation,9,"sensitive or remaining, eras 7 to 9",37,4,yes,,,,
@@ -218,24 +218,24 @@ east-african-christianity-uganda-martyrs,9,no sources shown,4,2,yes,,,"A list of
 ethiopian-christianity-tewodros-to-menelik,9,no sources shown,20,2,yes,,,,
 haitian-church-rupture-to-concordat,9,no sources shown,7,1,yes,,,,
 indonesian-christianity,9,"sensitive or remaining, eras 7 to 9",6,1,yes,minor,036,,
-japanese-christianity-hidden-emergence-meiji,9,"sensitive or remaining, eras 7 to 9",10,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+japanese-christianity-hidden-emergence-meiji,9,"sensitive or remaining, eras 7 to 9",10,3,yes,,,,Second pass: a source line was opened.
 jehovah-s-witnesses-bible-students,9,"sensitive or remaining, eras 7 to 9",12,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 korean-catholic-origins,9,"sensitive or remaining, eras 7 to 9",9,1,no,,,,
 laestadianism-and-the-nordic-revivals,9,"sensitive or remaining, eras 7 to 9",6,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
-latter-day-saints-lds,9,"sensitive or remaining, eras 7 to 9",7,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+latter-day-saints-lds,9,"sensitive or remaining, eras 7 to 9",7,2,yes,,,,Second pass: a source line was opened.
 malagasy-christianity,9,no sources shown,8,1,yes,,,,
 maronite-church-1815-1906,9,"sensitive or remaining, eras 7 to 9",20,1,yes,,,,
 melkite-greek-catholic-church-after-1815,9,no sources shown,22,4,yes,,,,
-moravian-church-after-1815,9,"sensitive or remaining, eras 7 to 9",29,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+moravian-church-after-1815,9,"sensitive or remaining, eras 7 to 9",29,1,yes,,,,Second pass: a source line was opened.
 nineteenth-century-baptists,9,no sources shown,5,1,yes,,,,
-nineteenth-century-latin-american-catholicism,9,"sensitive or remaining, eras 7 to 9",21,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+nineteenth-century-latin-american-catholicism,9,"sensitive or remaining, eras 7 to 9",21,1,yes,,,,Second pass: a source line was opened.
 nineteenth-century-methodism,9,no sources shown,5,2,yes,,,,
 nineteenth-century-quakerism-separations,9,no sources shown,7,2,yes,,,,
 northeast-india-revivals-and-the-mar-thoma-refor,9,"sensitive or remaining, eras 7 to 9",5,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 old-believers-after-1815,9,"sensitive or remaining, eras 7 to 9",42,1,no,,,,
 old-catholic-churches-union-of-utrecht,9,no sources shown,5,1,yes,major,020 021,Acts of the German Old Catholic synods (1874 to 1889); the Declaration of Utrecht,
-oneida-community,9,"sensitive or remaining, eras 7 to 9",6,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
-orthodoxy-after-1821-balkan-autocephalies,9,"sensitive or remaining, eras 7 to 9",21,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+oneida-community,9,"sensitive or remaining, eras 7 to 9",6,1,yes,,,,Second pass: a source line was opened.
+orthodoxy-after-1821-balkan-autocephalies,9,"sensitive or remaining, eras 7 to 9",21,1,yes,,,,Second pass: a source line was opened.
 philippine-catholicism-gomburza-to-aglipay,9,"sensitive or remaining, eras 7 to 9",33,3,yes,,,,
 polish-and-lithuanian-catholicism-under-the-partitions,9,"sensitive or remaining, eras 7 to 9",20,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 restorationist-apocalyptic-ferment-and-adventism,9,"sensitive or remaining, eras 7 to 9",4,1,yes,,,,
@@ -254,12 +254,12 @@ the-optina-elders-and-russian-ascetic-renewal,9,"sensitive or remaining, eras 7 
 the-oxford-movement-and-anglo-catholic-revival,9,"sensitive or remaining, eras 7 to 9",5,2,no,,,,
 the-reveil-and-inner-mission-awakening,9,"sensitive or remaining, eras 7 to 9",11,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 the-salvation-army,9,"sensitive or remaining, eras 7 to 9",5,2,no,,,,
-the-second-great-awakening-and-camp-meeting-worl,9,"sensitive or remaining, eras 7 to 9",4,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
-the-stone-campbell-restoration-movement,9,"sensitive or remaining, eras 7 to 9",7,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+the-second-great-awakening-and-camp-meeting-worl,9,"sensitive or remaining, eras 7 to 9",4,2,yes,,,,Second pass: a source line was opened.
+the-stone-campbell-restoration-movement,9,"sensitive or remaining, eras 7 to 9",7,3,yes,,,,Second pass: a source line was opened.
 the-student-volunteer-movement-and-edinburgh-191,9,"sensitive or remaining, eras 7 to 9",6,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 the-sunday-school-and-bible-institute-movement,9,"sensitive or remaining, eras 7 to 9",6,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
 victorian-church-of-england,9,"sensitive or remaining, eras 7 to 9",18,2,yes,,,,
-vietnamese-catholicism-1815-1906,9,"sensitive or remaining, eras 7 to 9",22,0,no,,,,"Read; nothing looked wrong, but no source line was opened."
+vietnamese-catholicism-1815-1906,9,"sensitive or remaining, eras 7 to 9",22,2,yes,,,,Second pass: a source line was opened.
 african-diaspora-and-reverse-mission-churches-in,10,era 10,8,0,no,,,"Adogame, or Gerloff, on African churches in Europe",Read against general knowledge; no fault seen. Not checkable here.
 african-initiated-churches-harrist-aladura-zioni,10,era 10,14,2,yes,,,,
 american-orthodoxy-autocephaly-and-the-convert-wave,10,era 10,6,0,no,,,"Gillquist, Becoming Orthodox; the tomos of 1970",Read against general knowledge; no fault seen. Not checkable here.
