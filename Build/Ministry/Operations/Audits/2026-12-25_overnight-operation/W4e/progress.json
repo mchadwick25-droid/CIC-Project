@@ -20,8 +20,8 @@
  },
  "findings": {
   "blocking": 1,
-  "major": 3,
-  "minor": 14
+  "major": 2,
+  "minor": 16
  },
  "paths": {
   "corrections": "corrections/Corrections.md",

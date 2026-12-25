@@ -1,6 +1,6 @@
 item,era,sentences,read_with_judgment,found_in_source,names_source_files,faults,worst,findings,status,note
 tertullian-s-voice,1,79,79,1,yes,0,,,examined,
-cyril-and-methodius,4,27,27,0,yes,0,,,examined,
+cyril-and-methodius,4,27,27,0,yes,1,minor,W4e-019,candidate_prepared,
 augustine-of-hippo,2,44,44,1,yes,0,,,examined,
 cyprian-of-carthage,1,56,56,1,yes,0,,,examined,
 irenaeus-of-lyon,1,44,44,1,yes,0,,,examined,no such sentence shown
@@ -50,7 +50,7 @@ josephus,1,36,36,0,yes,0,,,examined,
 tacitus,1,28,28,0,yes,0,,,examined,
 hermas,1,27,27,2,yes,0,,,examined,
 ignatius-of-antioch,1,70,70,1,yes,0,,,examined,
-pliny-the-younger,1,38,38,11,yes,1,minor,W4e-012,candidate_prepared,
+pliny-the-younger,1,38,38,11,yes,0,,,examined,
 valentinus,1,33,33,0,yes,0,,,examined,
 bardaisan-of-edessa,1,35,35,0,yes,0,,,examined,
 justin-martyr,1,38,38,1,yes,0,,,examined,

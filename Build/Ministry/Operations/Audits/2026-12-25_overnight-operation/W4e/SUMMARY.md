@@ -1,31 +1,33 @@
 # W4e, people profiles: summary
 
-Proposed work for Mark's review. No live text was changed, and nobody has yet reviewed these findings.
+Proposed work for Mark's review. No live text was changed, and the night's independent reviewer has checked every finding.
 
 ## The main result
 
-**No serious fault was found in the profiles. The stories about the same people are where the serious faults are.** I read 228 of the 229 profiles outside W4's sample. Seven have a fault in the main text, all minor.
+**About one people profile in ten has a fault, and about one in fifty a serious one.** These are the reviewer's estimates, and they replace my own. They rest on small samples. The profiles are strong; the serious faults are in stories about the same people.
 
-**Read that rate as a floor.** Only about 660 of 6,418 sentences, one in ten, were matched to a source tonight. The rest were read with judgment only. W4 confirmed about half the sentences in its sample of 30 and found faults in 10% of them, one of them serious.
-
-| | Profiles | With a fault | With a serious fault |
+| | Reviewed estimate | Range | My own count |
 |---|---|---|---|
-| This pass | 228 | 7, or 3.1% (95% range 1.5 to 6.2) | 0 (0 to 1.7) |
-| W4's random sample | 30 | 3, or 10% (3 to 26) | 1, or 3% (1 to 17) |
+| Any fault in a profile | **about 10%** | 4 to 37% | 7 of 228 (3%), one of them found by the reviewer |
+| Serious fault in a profile | **about 2%** | 0.4 to 12% | none |
 
-## Most serious: four stories (all recorded except the teaser in 4)
+My 3% was too low. I read 228 of the 229 profiles outside W4's sample, but matched only about one sentence in ten to a source. The reviewer reread 12 that I had passed and found a fault in one, Cyril and Methodius.
+
+## Most serious: three stories, all recorded
 
 1. **Fabiola's Hospital** (map story, blocking). It calls her first husband "violently abusive". Jerome says his faults were terrible and that he will not name them.
 2. **Hermenegild** (era 3, major). It says Gregory the Great had the martyrdom from Leander in Constantinople. Gregory says he had it from many travelers from Spain.
 3. **The Confessors of Tipasa** (era 3, major). It says Procopius saw and heard the men himself. The passage does not say that.
-4. **Moses the Ethiopian** (map story teaser, major). It calls him a runaway slave. His master drove him out.
 
-In all four, the tree's own profile is right.
+In all three, the tree's own profile is right.
 
 ## Minor faults
 
-- **Profiles:** Jovinian and Peter the Iberian are not "known only" through the people named. Zurich ended the Mass in April 1525, not within two years. Alcuin's death in 804 is made to look open. Ignatius's degree and the court at Milan in 374 have doubtful dates; both rest on general knowledge. Pliny's profile and its tradition disagree on whether he ordered deaths. One relations line, on Athanasius, is wrong.
-- **Stories:** Fabiola again, Jacob Baradaeus, Cranmer, Aksum, Martin of Tours, and Olympias, which is **not settled**.
+- **Profiles:** Jovinian and Peter the Iberian are not "known only" through the people named. Zurich ended the Mass in April 1525, not within two years. Alcuin's death in 804 is made to look open. The court was not yet at Milan in 374. The Life of Clement is dated as if its author were agreed (Cyril and Methodius). Ignatius's degree has a doubtful date. One relations line, on Athanasius, is wrong.
+- **Stories:** Fabiola again, Moses the Ethiopian ("runaway"; I had graded it major), Jacob Baradaeus, Cranmer, Aksum, Martin of Tours and Olympias.
+- **Tradition:** the household-church text adds "to death" to Pliny's words. His profile is right.
+
+**Two still need a better source before release:** Ignatius (010) and Olympias (017).
 
 **Withdrawn:** an earlier version said Jovinian's profile was due to come down (Open-Gaps 207). That was wrong. Mark replaced that ruling on 2026-11-21 ("Jovinian stays, and is rebuilt on the kit"; Open-Gaps 353 closes 207). The factual fault in his text stands.
 
@@ -33,16 +35,16 @@ In all four, the tree's own profile is right.
 
 | Era | Profiles read | With a fault | Sentences | Matched to a source |
 |---|---|---|---|---|
-| 1 | 22 | 1 | 931 | 28 |
+| 1 | 22 | 0 | 931 | 28 |
 | 2 | 60 | 2 | 1,815 | 252 |
 | 3 | 72 | 1 | 1,667 | 183 |
-| 4 | 55 | 1 | 1,366 | 175 |
+| 4 | 55 | 2 | 1,366 | 175 |
 | 5 | 5 | 0 | 159 | 4 |
 | 6 | 5 | 0 | 182 | 3 |
 | 7 | 8 | 2 | 261 | 15 |
 | 8 | 1 | 0 | 37 | 2 |
 
-Eras 9 and 10 have no people profiles. There are 18 findings: 1 blocking, 3 major, 14 minor. Eight are in profiles and ten in stories.
+Eras 9 and 10 have no people profiles. There are 19 findings: 1 blocking, 2 major, 16 minor. Eight are in profiles, ten in stories and one in a tradition.
 
 ## Limits
 
@@ -54,6 +56,6 @@ Eras 9 and 10 have no people profiles. There are 18 findings: 1 blocking, 3 majo
 
 ## Suggested next step
 
-Correct the four stories first. Then have someone reread a random 20 of these profiles sentence by sentence, starting with eras 1 and 7, to test the 3%.
+Correct the three stories first. Then look at the rest of the stories, not the profiles: that is where the invented details are.
 
 Files: `corrections/Corrections.md` (start here), `findings.jsonl`, `examined-correct.jsonl`, `tally.csv`, `rates.json`, `quote-check.jsonl`, `scripts/`.
