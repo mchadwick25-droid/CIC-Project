@@ -71,8 +71,7 @@ text: >-
   God was felt among us, and our own texts say so without embarrassment.
   The night before he faced the proconsul, one of our martyrs saw the
   wine in his cup take the shape of a crown shining with blood and light.
-  After the beating he dreamed he fought the emperor himself and was
-  crowned by a bright youth. Another was shown a cup, a crown and a palm
+  The man beaten with him dreamed in prison that he fought the emperor himself and was crowned by a bright youth. Another was shown a cup, a crown and a palm
   while he fasted at Novapetra, before he was thrown from the cliff.
   Those are our own accounts, in our own voice, and we told them as what
   God gave.

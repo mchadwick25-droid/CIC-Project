@@ -402,3 +402,351 @@ rec('gallic/doctrinal_witness/gallic.dw.one-person-two-substances.md',
  ("One man's private word is in our books. Martin, alone in his cell, refused a Christ without wounds.",
   "Two private words to Christ are in our books. Martin, alone in his cell, refused a Christ without wounds. Hilary of Arles, telling how he gave way, thanked the good Jesus for breaking his chains."),
  sources=[HT])
+# ---------------------------------------------------------------- third batch, group 1
+def more(path, *subs, sources=()):
+    s0, src0, n0 = C.get(path, ((), (), None)); C[path] = (tuple(s0)+subs, list(src0)+list(sources), n0)
+PL8='cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt'; PL8A='cic/texts/monumenta-vetera-donatistarum-303-340_migne-pl8.txt'
+OP='cic/texts/optatus_against-the-donatists.txt'
+VIS="The dream was Isaac's. The letter tells it straight after his death in prison, says he completed his martyrdom so that the revelation in his vision should not fail (\"ne in aliquo visionis ejus revelatio falleretur\"), and only then turns to Maximianus as the one who confessed first and outlived him: "+PL8+", lines 1628-1668 and 1745-1767. Monceaux, Histoire litteraire V, reads it the same way (\"la vision d'Isaac\")."
+rec('don/story/don.story.macrobius-letter.md',
+ ("prison, and there Isaac died.\n\n  Maximianus, still living, had his own vision that night: he saw himself in combat, first against the emperor's ministers and then against the emperor himself, whose eye he struck out in the dream - and then a bright youth appeared and crowned him. The proconsul,",
+  "prison, and there Isaac died.\n\n  Isaac had been given a vision first. In a short sleep he saw himself in\n  combat, first against the emperor's ministers and then against the\n  emperor himself, whose eye he struck out in the dream - and then a\n  bright youth appeared and crowned him. As he was carried upward he heard\n  an old man cry three times, woe to you, world, for you are lost. Then,\n  the letter says, he lived out by day what he had seen by night. The proconsul,"),
+ ("That night, Macrobius writes, Maximianus dreamed he fought the emperor's officials and then the emperor himself, and struck out his eye. Then a bright youth crowned him.",
+  "Before he died, Macrobius writes, Isaac dreamed he fought the emperor's officials and then the emperor himself, and struck out his eye. Then a bright youth crowned him."),
+ ("Macrobius does not say how he knew what Maximianus dreamed, and the letter does not report what either man said in his own words at the end.",
+  "Macrobius does not say how he knew what Isaac dreamed. Of what Isaac said besides his cry, he keeps only that Isaac foretold ruin for the world."),
+ ("Maximianus''s combat vision", "Isaac''s combat vision"),
+ ("he identifies himself as bishop to the specific congregation he addresses;", "he writes to the people of Carthage;"),
+ note=VIS)
+rec('don/story/don.story.macrobius-letter-isaac-maximianus.md',
+ ("Maximianus, still living, had his own vision that night: he saw himself", "Isaac had been given a vision first, in a short sleep: he saw himself"),
+ ("Maximianus''s combat-vision", "Isaac''s combat-vision"),
+ note=VIS)
+rec('don/figure/don.figure.maximianus-martyr.md',
+ ("He also dreamed that he fought the emperor himself and was crowned by a bright youth.", "He was beaten with whips and rods, and he was still alive when he was thrown into the sea."),
+ ("the wine-cup omen and the combat vision, which are Macrobius's own reported understanding of what these events signified and are presented as his rather than as independently verified occurrences. Macrobius does not say how he knew what Maximianus dreamed.",
+  "the wine-cup omen, which is Macrobius's own reported understanding of what the event signified and is presented as his rather than as an independently verified occurrence. The combat vision in the same letter is Isaac's."),
+ ("display: a layman of the Carthage congregation, chosen", "display: one of the Carthage congregation (the letter does not say whether he held any office), chosen"),
+ note=VIS)
+rec('don/figure/don.figure.isaac.md',
+ ("and told them to come and heal their madness of unity.", "and told them to come and heal their madness of unity. In prison he dreamed that he fought the emperor himself and was crowned by a bright youth. Then he died."),
+ ("display: a layman of the Carthage congregation, flogged", "display: one of the Carthage congregation (the letter does not say whether he held any office), flogged"),
+ note=VIS)
+rec('don/figure/don.figure.isaac-and-maximianus.md',
+ ("Isaac has a name given like a sign, and Maximianus is the soldier who saw the fight before he fought it.",
+  "Isaac has a name given like a sign, and he saw his fight in a dream. Maximianus is the soldier who saw a crown in his cup."),
+ note=VIS)
+more('don/doctrinal_witness/don.dw.room-for-dissent.md',
+ ("After the beating he dreamed he fought the emperor himself and was crowned by a bright youth. Another was shown",
+  "The man beaten with him dreamed in prison that he fought the emperor himself and was crowned by a bright youth. Another was shown"))
+rec('don/figure/don.figure.macrobius.md',
+ ("bishop over the Carthage congregation he addresses, writing in the immediate aftermath of the deaths of Isaac and Maximianus during the Macarian repression of 347-348",
+  "writes to the people of Carthage about the deaths of Isaac and Maximianus in the Macarian repression of 347-348; usually taken to be the Macrobius whom Optatus names as Donatist bishop in Rome, writing from there some years later"),
+ ("Macrobius, our bishop, writing to his own people", "Macrobius, our bishop, writing to the people of Carthage"),
+ ("Documented as author, office and audience - he names himself, names the congregation he is writing to, and writes close in time to what he describes.",
+  "Documented as author and audience from the closing title of the manuscripts. That he is the Donatist bishop at Rome is the reading of the editors and of Monceaux, Widely Accepted. The date is Contested. Monceaux puts the letter about 366; the text itself gives no year."),
+ sources=[('don.source.optatus-against-the-donatists', f'Against the Donatists II.4, Macrobius in the line of Donatist bishops at Rome -- {OP}, lines 845-859'),
+          ('don.source.monceaux-histoire-litteraire-tome5', 'the chapter on the Passio Maximiani et Isaac: written at Rome, probably about 366 -- cic/texts/monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt, lines 4518-4670')],
+ note="Donatus held Carthage in 347, so Macrobius cannot have been bishop of the congregation he addresses.")
+rec('don/story/don.story.acta-purgationis-felicis.md',
+ ("Nothing tells us what Felix himself said, or what Ingentius said before the threat was made. No account of this inquiry from our own side exists at all - not a defense of the accusation, not a challenge to the proceeding, not an explanation of who sent Ingentius or on whose authority.",
+  "Felix was not there, and he was cleared in his absence. Ingentius did speak before the threat. No one had sent him, he said, and he had called Felix a betrayer to his face, out of grief for his guest. Our side did answer the ruling, but a century later. At Carthage in 411 our bishops said that the judge had shown favor, that false persons had been put forward, and that a man should not be cleared while absent. We can show no fuller defense than that."),
+ ('- "a claim that anyone can show an account of the inquiry from the Donatist side"', '- "a claim that the Donatists let the ruling stand unanswered, since their bishops attacked it in 411"'),
+ sources=[('don.source.breviculus-collationis-cum-donatistis' , f'III.24.42, the Donatist objections to the acquittal of Felix in 411, in Augustine\'s summary -- {PL43}, lines 42863-42884')] if (ROOT/'records/don/source/don.source.breviculus-collationis-cum-donatistis.md').exists() else (),
+ note=f"The Donatist objections of 411: Augustine, Breviculus III.24.42, {PL43}, lines 42863-42884 (\"objicientes gratiam judicis, vel suppositas fuisse personas ... non recte Felicem absentem fuisse absolutum\"). Ingentius before the threat: {OP}, Appendix I, the answers beginning \"No one sent me\".")
+rec('don/story/don.story.gesta-apud-zenophilum.md',
+ ("a formal inquiry was opened into what had actually happened to the church's own money.", "a formal inquiry was opened. It asked whether the bishop of Cirta had been a betrayer, and it went on to ask what had happened to the church's own money."),
+ ("four hundred pieces of silver given by the noble woman Lucilla, for the sake", "four hundred folles, bags of coin, given by the noble woman Lucilla, for the sake"),
+ ("had paid twenty pieces to be made a priest.", "had paid twenty of them to be made a priest."),
+ ("In 320 a Roman official named Zenophilus asked what had become of the church's money.", "In 320 a Roman official named Zenophilus asked whether one of our bishops had been a betrayer. Then he asked what had become of the church's money."),
+ ("had given four hundred pieces of silver.", "had given four hundred bags of coin."),
+ ("the proceeding is about him rather than with him, and no answer of his to any of it is written down.",
+  "the proceeding is about him rather than with him. One answer of his is reported. A witness said that Silvanus had stood up in the basilica and asked the people why they called him a betrayer. Was it because of the lamp and the casket?"),
+ ('- "a claim that anyone can show Silvanus\'s own answer"', '- "a claim that Silvanus was heard in court, since his answer is known only from a witness"\n    - "a claim that Silvanus was shown to have handed over the scriptures, when the witnesses name a lamp and a casket"'),
+ note=f"Money: the Latin has \"folles\" throughout (cic/texts/optatus_appendix-decem-monumentorum-lat_ziwsa1893-csel26-tei.txt, lines 317, 561, 591-632), never silver. Silvanus's reported words: {OP}, line 6380.")
+rec('don/figure/don.figure.silvanus-of-cirta.md',
+ ("A court found that he had handed over the scriptures before he ever became one.", "A court found that he had been a betrayer before he ever became one. The things witnesses saw him give up were a silver lamp and a casket."),
+ note=f"The search report of 303 has Silvanus, then a subdeacon, bring out a silver casket and a silver lamp; the books are said to be with the readers ({OP}, lines 6056-6110). Witnesses in 320 say the same (6308-6380).")
+rec('don/figure/don.figure.lucilla.md',
+ ("the four hundred pieces of silver traced in court", "the four hundred folles (bags of coin) traced in court"))
+rec('don/figure/don.figure.constantine.md',
+ ("For a century after that, we refused to accept the emperor as a judge of the church at all.",
+  "When the bishops at Arles ruled against us, we appealed from them to him. Later we said that the emperor had no business with the church."),
+ sources=[('don.source.optatus-appendix-of-documents', f'Appendix V, Constantine to the bishops after Arles: "they are appealing to my judgement"; "They ask judgement from me, who am myself waiting for the judgement of Christ" -- {OP}, lines 7123-7139')])
+rec('don/figure/don.figure.axido-and-fasir.md',
+ ("named in a Donatist petition reproduced in Optatus's appendix material, alongside the Octavensis killings and a priest named Clarius",
+  "named by Optatus himself (III.4), just before he reports that Donatist bishops wrote to the count Taurinus against such men, and that many were then killed in the district of Octavum; the priest in that story is Clarus"),
+ ("the killings at Octavum and the priest Clarius", "the killings at Octavum and the priest Clarus"),
+ ("verification_state: named-not-rechecked", "verification_state: verified-direct"),
+ note=f"Read at {OP}, lines 2002-2012 (III.4). The letter to Taurinus is reported by Optatus (\"they are said to have written\"); no petition is reproduced.")
+rec('don/figure/don.figure.maximian-of-cebarsussi.md',
+ ("Nothing of his life before or after is recorded.", "Augustine says he was reported to be a kinsman of Donatus (Letter 43.26). Little else of his life is recorded."),
+ sources=[('don.source.augustine-donatist-correspondence', f'Letter XLIII, section 26, "said to be a kinsman of Donatus" -- {L}, lines 28355-28362')])
+OWN="A Donatist telling does exist. The Acts of Saturninus and his companions, in the form the Donatists kept, close by accusing Mensurius of surrendering the books and Caecilian of posting armed men at the prison to keep food from the martyrs: "+PL8A+", lines 2120-2185 and 2340-2350. The Maurists and Ruinart call these sections Donatist additions. In 411 the Donatists also read letters of Mensurius and Secundus: Breviculus III.13.25, same file, lines 5541-5700."
+ABIT=[('don.source.acta-saturnini-abitinian-martyrs', 'sections XVI-XX, the Donatist closing sections against Mensurius and Caecilian -- '+PL8A+', lines 2120-2350')]
+rec('don/story/don.story.lucilla-affair.md',
+ ("Nor does any account of these events from our own side.",
+  "Our side did tell of these men, but not of her. The acts of the martyrs of 304, as we kept them, say that Mensurius gave up the scriptures. They say that Caecilian, his deacon, set men with whips at the prison door to keep food from the martyrs. Of the bone, the gold and the election, we have only Optatus."),
+ ("No account of these events by anyone on our own side survives to set beside it.", "A Donatist account of Mensurius and Caecilian survives in the closing sections of the Acts of Saturninus; it does not mention Lucilla."),
+ ("No proof was ever produced. What", "No proof was ever produced, Optatus says. What"),
+ ("No proof was produced. Instead", "Optatus says no proof was produced. Instead"),
+ sources=ABIT, note=OWN)
+rec('don/story/don.story.lucilla-consecration-dispute.md',
+ ("not something anyone else tells; no account of ours tells these events, to back it or to set it right.",
+  "not something anyone else tells. Our own side told a different story of why Caecilian was refused. In the acts of the martyrs of 304, as we kept them, he keeps food from the martyrs in prison."),
+ ("This world's own founding dispute began with a personal rebuke over an unauthorized relic-kiss, a mishandled treasury, and two men passed over for an office they wanted -- the doctrine came after, to explain a rupture that had already happened for entirely human reasons.",
+  "Optatus wants his reader to think this one began with a rebuke, a mishandled treasury and two men passed over for an office. That is an opponent's explanation. The Donatists gave another. The bishop who consecrated Caecilian had betrayed the scriptures, and Caecilian himself had wronged the martyrs."),
+ sources=ABIT, note=OWN)
+rec('don/contested_claim/don.contested.church-of-the-martyrs.md',
+ ("Augustine disputes something else entirely, and the two arguments must not be merged. On the question of whether the men threw themselves down or were thrown, he argues that the label martyrdom does not apply to a death that was sought",
+  "Augustine disputes something else, and the two arguments must not be merged. He does not grant that Marculus and Donatus were killed. He calls it a great question whether they threw themselves down, says elsewhere that he has heard Marculus did, and argues that the label martyrdom does not apply to a death that was sought"),
+ ("Only the later Macarian repression of 347-348 was suffered AT the rival's own instigation, and it is that second persecution, not the first, that supplies the martyrs actually commemorated (Doc_07 SS3A, carried in don.core.donatism's own formation_logic)",
+  "The repressions after the schism were blamed on the rival. One was under Leontius and Ursatius, for which the Passio Donati sermon blames Caecilian. The other was the Macarian one of 347-348. Those two supply the dead of the three passions this world reads"),
+ ("bare fact of the killing, its visionary", "bare fact of the killing (Optatus grants it; Augustine doubts it), its visionary"),
+ ("What the hostile record supplies is that they were killed, and an argument about whether the killing counts",
+  "Isaac's cry to his floggers and the words Marculus used of his vision are reported by their admirers. The hostile record does not speak with one voice. Optatus grants that they were killed and argues that it does not count, and Augustine reports that Marculus threw himself down"),
+ ("The bare killings are corroborated from two separate hostile directions, but neither hostile writer accepts this communion's account of what happened, so that corroboration covers the killing and nothing beyond it.",
+  "One hostile writer, Optatus, corroborates the killing of Marculus and Donatus, and nothing beyond it. Augustine does not: he leaves open whether they were killed at all."),
+ ('- "a claim that the rivals denied the killings"', '- "a claim that both rivals granted the killings, since Augustine doubted that Marculus and Donatus were killed"'),
+ note=f"Augustine: Answer to Petilian II.20.46 ({D}, lines 16209-16211), Contra Cresconium III.49.54 ({PL43}, lines 34468-34486, \"Nam de Marculo, quod se ipse praecipitaverit audivi ... quid autem verum sit, Deus noverit\"), Tractate on John XI.15.")
+COUNT=("Augustine gives the officials' own count from the conference. It had 279 names on the Donatist side, including absent bishops for whom others had signed and one who had died, against 286 Catholics present, of whom twenty had not signed.")
+CSRC=f"Augustine, Breviculus I.14, {PL43}, lines 40870-40925: \"nomina Donatistarum episcoporum esse ducenta septuaginta novem, annumeratis etiam illis pro quibus absentibus alii subscripserant, computato et illo defuncto. Catholicorum autem omnium praesentium nomina esse constitit ducenta octoginta sex. Viginti enim non subscripserant\" (OCR corrected)."
+rec('don/contested_claim/don.contested.bishop-count-411-conference.md',
+ ("279 Donatist bishops seated against 286 Catholic.'", "279 Donatist bishops present against 286 Catholic.'"),
+ ("The corrected figure rests on one located tally, at one line (73363) of a 19th-century Migne scan this world's own Registry independently flags as 'notably poor OCR quality even by this corpus's own standards' -- legible despite that, but not a manuscript-certain reading placed beyond all doubt by the correction alone.",
+  "The figure of 279 is a count of names, not of men in the room. "+COUNT+" So 279 bishops were not all present, and 'seated' is wrong of either side, since the Donatists refused to sit."),
+ ("The located tally ('...licis 286, et ex Donalislarum parte 279') is Migne's own editorial/summary apparatus surrounding the acts, not necessarily the acta's own verbatim tally list -- a distinction Doc_02 SS1's own correction paragraph carries explicitly as a caveat, not one the correction itself resolves away.",
+  "The Donatists disputed the comparison. They said many more of their bishops had not come and that some of their sees were vacant. The Catholics answered that 120 of theirs were absent and sixty sees vacant (Breviculus I.14)."),
+ (whole('don/contested_claim/don.contested.bishop-count-411-conference.md','concedes','divergence_partners').rstrip('\n'),
+  "concedes: 'The two totals, 279 and 286, are secure. Two witnesses give them: the editors'' summary of the acts and Augustine''s Breviculus, written by a man who was there. The figure of 266 Catholic subscriptions in the acts is not a rival count, because the twenty who had not yet signed make up the difference. What stays open is how many Donatist bishops were in Carthage, and how many each side had in all.'"),
+ ("but rests on one tally.", "and Augustine explains that the 279 includes absent bishops and one who had died."),
+ ("seats 279 Donatist and 286 Catholic bishops at the 411 Conference,", "gives 279 Donatist names and 286 Catholic bishops at the 411 Conference,"),
+ ('- "a claim that any second tally backs the figure"', '- "a claim that 279 Donatist bishops were in the room"'),
+ note=CSRC)
+rec('don/contested_claim/don.contested.parallel-hierarchy.md',
+ ("two hundred and seventy-nine of our bishops seated at Carthage in 411 against two hundred and eighty-six of theirs.", "two hundred and seventy-nine of our bishops named at Carthage in 411 against two hundred and eighty-six of theirs."),
+ ("- reported by a seventeenth-century editor annotating a sermon whose full Latin this build has not read (don.term.catholicus)", f"- made in the Latin of the Passio Donati sermon itself, chapter XII (don.term.catholicus; {PL8}, lines 645-652)"),
+ ("The precise numbers do not agree even inside this communion's own vendored transcript: the volume's editorial summary gives 286 against 279, while the acts' own roll-call reports the Catholic subscriptions at two hundred and sixty-six with twenty further bishops present who had not yet subscribed, and neither figure corrects the other here.",
+  "The precise numbers count different things. "+COUNT+" So 266 signatures and twenty unsigned make the 286, and the 279 is a list of names, not of men in the room."),
+ ('- "a claim that the 411 figures of 279 and 286 are agreed, since the counts given do not agree"', '- "a claim that 279 Donatist bishops were present, since the count includes absent bishops and one who had died"'),
+ note=CSRC)
+rec('don/doctrinal_witness/don.dw.two-churches-in-one-town.md',
+ ("an imperial officer had both communions counted in one room, and the roll was read name by name: two hundred and seventy-nine of ours stood up, against two hundred and eighty-six of theirs.",
+  "an imperial officer had both communions counted, and the roll was read name by name. Our list held two hundred and seventy-nine names. Some were bishops who could not come, and one was a man who had died. Theirs came to two hundred and eighty-six."),
+ ("people on their knees with their eyes closed, clubbed where they knelt.", "people with their hands stretched out to the Lord and their eyes closed, killed with clubs as they prayed."),
+ ("- 'authority ran through bishops and through councils with real disciplinary force, and the structure was a complete duplicate hierarchy: 279 of our bishops against 286 of theirs, counted by name in one room'",
+  "- authority ran through bishops and through councils that could punish. We were a whole second church. Our list in 411 held 279 names, against 286 bishops of theirs"),
+ note=CSRC)
+REC=("Donatists turned to imperial power more often than three times. They petitioned in 313. After Arles they appealed to Constantine himself. Later they petitioned Constantine again, Julian, and the courts against the Maximianists.")
+APP=('don.source.optatus-appendix-of-documents', f'Appendix V, Constantine after Arles, 314: "they are appealing to my judgement" -- {OP}, lines 7123-7139; Appendix VI, Constantine to the Donatist bishops, 315, on their demand that the case be tried again -- lines 7141-7149')
+APPN=f"After Arles: {OP}, lines 7123-7149. A later petition to Constantine, cited by the Donatists themselves in 411: {PL8}, the notes on the Conference index, chapter 544 (\"principi Constantino libellum asserunt proprios dedisse majores\")."
+rec('don/contested_claim/don.contested.refusal-of-imperial-legitimacy.md',
+ ("That is why we rejected Rome in 313 and Arles in 314. It is why our bishops refused the chairs at Carthage in 411 and stood while the judge sat.",
+  "We rejected the rulings of Rome in 313 and Arles in 314. At Carthage in 411 our bishops refused the chairs and stood while the judge sat."),
+ ("This communion turned to the same imperial machinery three times - the 313 petition",
+  "The rejection of Arles was not a refusal of the emperor. This communion appealed from the bishops at Arles to Constantine's own judgment, and he answered that they asked judgment from one who was himself waiting for the judgment of Christ. The refusal of the chairs had its own stated reason, that Christ had stood before the governor. This communion also turned to the same imperial machinery on other occasions - the 313 petition"),
+ ("The earliest of the three is not a late drift", "The earliest of them is not a late drift"),
+ ("Three documented turns to imperial or proconsular machinery stand on the record - 313, 361, and the 390s against this communion's own dissidents - and each falls",
+  "At least four documented turns to imperial or proconsular machinery stand on the record - 313, the appeal after Arles in 314, 361, and the 390s against this communion's own dissidents - and each falls"),
+ sources=[APP], note=APPN)
+rec('don/contested_claim/don.contested.refusal-against-recourse.md',
+ ("We turned to imperial and proconsular machinery three times. In 313 we petitioned Constantine. In 361",
+  "We turned to imperial and proconsular machinery more than once. In 313 we petitioned Constantine. In 314 we appealed to him from the bishops at Arles. In 361"),
+ ("We name these three turns.", "We name these turns."),
+ ("The 313 petition arises alongside", "The 313 petition, with the appeal that followed Arles a year later, arises alongside"),
+ ("Every one of the three instances is Documented", "Every one of these instances is Documented"),
+ sources=[APP], note=APPN)
+rec('don/doctrinal_witness/don.witness.refusal-and-recourse.md',
+ ("But three times we went to that same power ourselves, when it served our case. Once we petitioned the emperor himself for a hearing. Once we asked",
+  "But we went to that same power ourselves, when it served our case. We petitioned the emperor himself for a hearing. When the bishops at Arles ruled against us, we appealed from them to him. Once we asked"),
+ ("We can show no account of how we explained those three times to ourselves.", "We can show no account of how we explained those times to ourselves."),
+ ("and the three exceptions stand beside it.", "and the exceptions stand beside it."),
+ ("'those three turns were not really us.'", "'those turns were not really us.'"),
+ ("and three times we asked him to rule in our favor anyway.", "and more than once we asked him to rule in our favor anyway."),
+ sources=[APP], note=APPN)
+rec('don/doctrinal_witness/don.dw.the-emperor-and-the-church.md',
+ ("and buried inside the walls because there was nowhere else and nobody to stop it.",
+  "and buried inside the walls with their names set over them, so that no one should forget."),
+ ("and both ruled against us, and we refused both. A council can rule, but a court convened, staffed and enforced by a power that has already decided which side is the church is not the church judging itself.",
+  "and both ruled against us, and we refused both. After Arles we appealed to the emperor himself, and he judged against us too. Later we said it plainly. A court called and enforced by a power that has already decided which side is the church is not the church judging itself."),
+ ("Three times we used the same machinery we denied had standing: when we asked Constantine for judges, when we asked a later emperor",
+  "We used the same machinery we denied had standing: when we asked Constantine for judges, when we appealed to him from Arles, when we asked a later emperor"),
+ ("- we rejected the Rome and Arles rulings on the ground that a court convened and enforced by a state that has already named the other side the church is not the church judging itself",
+  "- we rejected the rulings of Rome and Arles. From Arles we appealed to the emperor himself. Later we held that a court the state calls and enforces is not the church judging itself"),
+ ("we used the emperor's machinery three times ourselves. We did so in 313. We did so again", "we used the emperor's power ourselves. We did so in 313. We did so after Arles. We did so again"),
+ ("- reading three separate appeals to imperial power", "- reading these separate appeals to imperial power"),
+ ("and owned three recourses to imperial power.", "and owned their recourses to imperial power."),
+ sources=[APP], note=APPN+f" Burial with names: Passio Donati VIII, {PL8}, lines 528-540: \"et illic ex titulationibus nominum persecutionis ... in finem memoria prorogatur\".")
+rec('don/doctrinal_witness/don.witness.one-formation-aim.md',
+ ("our councils received some Maximianist clergy back without washing or ordaining them again.", "some years after a council of ours condemned them, some Maximianist clergy were received back without being washed or ordained again."),
+ ("The refusal we held as principle, we set aside three times when it served us.", "The refusal we held as principle, we set aside more than once when it served us."),
+ ("We can show no account of how we explained this to ourselves.", "One of ours, Cresconius, said the council had given them time to come back."),
+ ("turned to that emperor's own machinery three times, when it served our case.", "turned to that emperor's own machinery more than once, when it served our case."),
+ note=f"Cresconius on the delay: Contra Cresconium III.15.18, {PL43}, lines 32955-32980. Appeal after Arles: {OP}, lines 7123-7139.")
+rec('don/doctrinal_witness/don.dw.walking-to-one-font.md',
+ ("And when a council of ours took back clergy it had condemned in the harshest words it owned, it took them back without repeating anything",
+  "And when we took back clergy whom a council of ours had condemned in the harshest words it owned, we took them back without repeating anything"))
+CRES="Cresconius, a Donatist layman, gave a reason, and Augustine quotes it: the council had allowed a term within which anyone who came back should be held innocent, so those men had never been cut off when they baptized. Augustine answers that Felicianus and Praetextatus came back long after the term, and that the sentence named them outright."
+CRN=f"Contra Cresconium III.15.18, {PL43}, lines 32955-32980; the date of the reception, De gestis cum Emerito 9, lines 46466-46483."
+rec('don/contested_claim/don.contested.ministerial-purity.md',
+ ("At Bagai in 394 the same body that condemned the Maximianists in the imagery of shipwrecked corpses received Felicianus of Musti and Praetextatus of Assuris back into office without rebaptism and without reordination,",
+  "At Bagai in 394 a council condemned the Maximianists in the imagery of shipwrecked corpses. Two or three years later the same communion received Felicianus of Musti and Praetextatus of Assuris back into office without rebaptism and without reordination,"),
+ ("What this record cannot supply is any reasoning of this communion's own for holding the two together, because none survives; what it can say is that the gap was not hidden,",
+  CRES+" What this record can say beyond that is that the gap was not hidden,"), note=CRN)
+rec('don/contested_claim/don.contested.rebaptism-boundary.md',
+ ("The Maximianist clergy condemned at Bagai in 394 were received back into office without repeated baptism", "Some of the Maximianist clergy condemned at Bagai in 394 were received back into office two or three years later without repeated baptism"),
+ ("The rite's own councils suspended it for the Maximianist clergy without saying why, and nothing of that reasoning survives.",
+  "The rite was not required of the returning Maximianist clergy or of those they had baptized. "+CRES),
+ ('- "a claim that anyone can show the reasoning for suspending the rite for Maximianist clergy"', '- "a claim that no reason was given for sparing the Maximianist clergy, since Cresconius gave one and Augustine disputed it"'), note=CRN)
+rec('don/doctrinal_witness/don.dw.hypocrites-and-those-who-left.md',
+ ("Several of the letters end the same way. Let no one learn of it.", "Several of the letters say the same thing. Let no one learn of it."),
+ ("and those are our founding bishops in their own hand, arranging for a true charge to go quiet.", "and those are our founding bishops, read out in court, arranging for a true charge to go quiet."),
+ ("Our own texts do not argue where God was when suffering came to us. They tell it.", "Where was God when suffering came to us? Our own texts mostly tell what happened, and now and then they answer."),
+ ("Nowhere in that letter does he explain why any of it was allowed. What he does instead, at the end, is turn",
+  "He does say why it was allowed. The Lord let their dead bodies be troubled too, he writes, to add to their victory, so that his power could be seen in the dead as well as the living. Then, at the end, he turns"),
+ ("to the people reading and tell them the two are waiting for them, and that they should hurry after them. That is the whole of the answer he gave.",
+  "to the people reading and tells them the two are waiting for them, and that they should hurry after them. That is the answer he gave."),
+ ("It was never a teaching about suffering that we worked out.", "The preacher of our yearly sermon asked it too. Why did God's great mercy not let everyone be killed that day? God sees the heart, he answered, and he crowned them all, because he looks for faith and not for blood. One of our bishops, Petilian, wrote that Christ told us to die for the faith and never to kill for it."),
+ ("- 'our texts answer suffering by narration rather than by argument: what was done, and that the same may yet be asked of the reader, with no explanation of why it was permitted'",
+  "- our texts mostly tell what we suffered. When they give a reason, they say God allows it, to crown the faithful and to show his power"),
+ ("- we produced no worked-out teaching about suffering at all, and the nearest thing to one is a pastoral letter written to people who expected to be next",
+  "- we wrote no treatise on suffering. We have a letter and a yearly sermon. We have Petilian's words too, that we may die for the faith and never kill for it"),
+ ("- \"a claim that the Donatists worked out a teaching about suffering\"", "- \"a claim that the Donatists wrote a treatise on suffering\""),
+ ("a bishop's letter narrating martyrdom without explaining it,", "a letter and a sermon that give reasons for martyrdom,"),
+ sources=[('don.source.augustine-answer-to-petilian', f'II.88.192 and II.90.196, Petilian: "not any form of slaying, but one of dying only" -- {D}, lines 17530 and 17569')],
+ note=f"Macrobius's reason: {PL8}, lines 1768-1778 (\"Hoc illis ad cumulos triumphorum providerat Dominus, ut ... in defunctis corporibus posset sicut et in vivis exhibere virtutem\"). The sermon's: same file, Passio Donati IX (\"Viderit enim cur non omnes permiserit summa pietas trucidari ... non sanguinem sed fidem credentium quaerit\").")
+rec('don/doctrinal_witness/don.dw.what-belonging-cost.md',
+ ("What we cannot give you is the smaller ledger: what belonging cost inside one family or one street. Whether a man lost his brother over which font he walked to. Whether a household split. Whether the neighbors stopped speaking. That much nobody among us wrote down, and the people who wrote about us were arguing with us and had no reason to.",
+  "The smaller ledger is thinner: what belonging cost inside one family or one street. Nobody among us wrote it down. One man who wrote against us did. Augustine told our bishop at Hippo that husbands and wives agreed at home and were divided at the altar of Christ. Children lived in one house with their parents, he said, and did not share one house of God. He was pleading for peace when he wrote it, and he names no one. Whether the neighbors stopped speaking, we cannot tell you."),
+ ("- most of the personal cost the question asks about - a household split, a brother lost over which font he walked to, neighbors who stopped speaking - is still nowhere recorded, and the legal record still cannot be transposed into a personal one",
+  "- households divided at the altar are attested in one general sentence of Augustine's, addressed to a Donatist bishop; no single family is named, no Donatist tells it, and the legal record cannot be transposed into a personal one"),
+ ("and by one count two hundred and seventy-nine of our bishops in another room seventeen years later,", "and most of the two hundred and seventy-nine on our list at Carthage seventeen years later,"),
+ ("reaches only as far as grief after violence, not the different question of a household divided by the schism itself", "reaches only as far as grief after violence"),
+ ('- "a claim that Donatist households are shown to have split by the schism"', '- "a claim about any one named household, since Augustine speaks of divided homes only in general"'),
+ sources=[('don.source.augustine-donatist-correspondence', f'Letter XXXIII, section 5, to Proculeianus, Donatist bishop at Hippo: "Husbands and wives, agreeing together at the family hearth, are divided at the altar of Christ" -- {L}, lines 26119-26128')])
+PET=('don.source.augustine-answer-to-petilian', f"Book II, Petilian's letter quoted chapter by chapter, with some of its longest runs of scripture at chapters 32-49 and 63-79 -- {D}, lines 16452-16877 and 17102-17336")
+rec('don/doctrinal_witness/don.dw.how-we-read-and-heard.md',
+ ("That is our reading in one exchange. We went", "That is our reading in one exchange. A letter of our bishop Petilian shows more. He quotes scripture on almost every page. He takes the Beatitudes one by one against our rivals. He hears our baptism in the psalm of the shepherd and the still waters. Even there he keeps to the same quarrel. We went"),
+ ("- the one exchange that shows our bishops handling a text at length reaches this telling in the corpus's worst-damaged copy, so the sequence of verses is carried as reported and not as quotable wording",
+  "- our bishops handle scripture at length in two places, the exchange of 411 and the letter of Petilian; the first is in a badly damaged copy, and the second is quoted piece by piece by the man answering it"),
+ sources=[PET])
+rec('don/doctrinal_witness/don.dw.the-test-we-took-from-the-text.md',
+ ("The true church, we held, was the one being hated.", "The true church, we held, was the one being hated. Our bishop Petilian read the same way in his letter. \"Blessed are they which are persecuted,\" he quoted, and turned it on the men who persecuted us."),
+ ("Whether the violence in those books troubled us, we cannot tell. Nobody among us left a line about it either way, and we would rather leave it open than answer it with someone else's words.",
+  "Did the violence in those books trouble us? Petilian comes near it. Has God ordered the killing even of schismatics? he asked. God never took joy in human blood, he said, for he let even Cain live. Of the wars in the old books we can show you nothing."),
+ ("- the whole description rests on one extended exchange preserved in a transcript, which is a narrow base for a claim about a community's habitual reading",
+  "- the description rests on one exchange in a transcript and one bishop's letter quoted by his opponent, which is a narrow base for a claim about a community's habitual reading"),
+ ("- nothing survives of what we thought about the violence in the scriptures, in either direction, and none is supplied here",
+  "- Petilian argues from scripture that God does not want bloodshed; nothing is held on the wars of the Old Testament, and none is supplied here"),
+ ('- "a claim about the whole community\'s habit of reading beyond the one 411 exchange"', '- "a claim about the whole community\'s habit of reading beyond the 411 exchange and Petilian\'s letter"'),
+ sources=[PET, ('don.source.augustine-answer-to-petilian', f'II.72.159, II.86.188 and II.87.190 -- {D}, lines 17227, 17492 and 17504')])
+CRF=("Cresconius, who was one of ours, said that our bishops had forbidden such deaths and condemned them in council.")
+CRFN=f"Contra Cresconium III.49.54, {PL43}, lines 34476-34480: \"quod conciliis suis hoc vestri episcopi prohibuisse et damnasse se jactant, sicut ipse commemorasti\" (OCR corrected). Augustine reports it in order to say it did no good. The council acts are not known."
+rec('don/doctrinal_witness/don.dw.not-a-death-wish.md',
+ ("That accusation is real and we cannot dismiss it - but almost everything", "That accusation is real and we cannot dismiss it. "+CRF+" Augustine repeats that, and says it did no good. Almost everything"),
+ ("- reading the martyr ideal as settled readiness rather than appetite is an interpretation of a genre and not a rule anyone among us set down",
+  "- reading the martyr ideal as settled readiness rather than appetite is an interpretation of a genre; the nearest thing to a rule is the report that our bishops condemned self-sought deaths in council"),
+ ('- "a claim that any Donatist set down a rule defining the martyr ideal, or that the martyr texts tell how Donatists actually behaved"',
+  '- "a claim that the wording of the councils that condemned self-sought deaths is known, or that the martyr texts tell how Donatists actually behaved"'),
+ note=CRFN)
+rec('don/honest_limit/don.limit.fate-of-those-who-end-their-own-lives.md',
+ ("In our words that I know, there is no teaching on it.", "We left no teaching on what becomes of them. "+CRF),
+ ("They record no Donatist teaching on the fate of the dead.", "They record no Donatist teaching on the fate of the dead. One passage reports a Donatist rule about the act. Augustine tells Cresconius that the Donatist bishops boast of having forbidden and condemned it in their councils, as Cresconius himself had said (Contra Cresconium III.49.54, "+PL43+", lines 34476-34480)."),
+ ("We give no teaching on the fate of a person who dies by suicide, and no verdict on any such person.", "We give no teaching on the fate of a person who dies by suicide, and no verdict on any such person; Donatist bishops are reported to have forbidden the act."),
+ note="Safety-adjacent: the added sentence reports a prohibition and gives no verdict on any person. A Representative does not handle a person in danger; that stays with the Facilitator.")
+rec('don/doctrinal_witness/don.dw.older-than-the-schism.md',
+ ("We never argued that our practice came down from the apostles in an unbroken chain of custom. We argued something narrower and, we thought, harder to dodge: that it came down from Carthage.",
+  "We did not claim an unbroken chain of custom from the apostles. We argued two things. One came from the apostles' own acts. Paul met men at Ephesus who had been washed with John's baptism, and he had them baptized again. Our bishop Petilian asked why he should not do the same for men guilty of sacrilege. The other came from Carthage."),
+ ("Past that we cannot go. We cannot show you the apostles.", "Past that we have the story of Paul at Ephesus, and no line of custom to join the two."),
+ ("so an apostolic claim is not available to us even if we had wanted to make one", "and Petilian's appeal to Paul at Ephesus is an argument from scripture, not a line of custom"),
+ ("- we did not claim an unbroken apostolic pedigree for our practice; the claim we made was that it was the settled African position, ruled on by eighty-seven bishops under Cyprian half a century before the schism",
+  "- we did not claim an unbroken line of custom from the apostles. We argued from what Paul did at Ephesus. We also said that eighty-seven African bishops had ruled our way under Cyprian, half a century before the split"),
+ ("an African rather than apostolic pedigree, while conceding", "and Petilian argued it from Paul at Ephesus, while conceding"),
+ ('- "a claim that Donatists asserted an apostolic pedigree for their practice"', '- "a claim that Donatists showed an unbroken line of custom from the apostles"'),
+ sources=[('don.source.augustine-answer-to-petilian', f"II.34.79 and II.37.85, Petilian's argument from Acts 19 -- {D}, lines 16541 and 16586-16592")])
+TY=[('don.source.tyconius-liber-regularum', 'Rule III, De promissis et lege: no one is justified by works of the law; grace alone, through faith, sets free -- cic/texts/tyconius_liber-regularum_burkitt1894.txt, lines 7371-7383, 7571-7586 and 7938-7962')]
+rec('don/honest_limit/don.limit.questions-we-never-argued.md',
+ (whole('don/honest_limit/don.limit.questions-we-never-argued.md','statement','why_sources').rstrip('\n'),
+  'statement: '+F('''
+You have asked us three questions. Two of them we never argued. We held one creed with the church we fought, and the split was never about God or the bread. It was about whose hand may give what the church gives.
+
+So we wrote no book that I can show you on whether a baby is born guilty. We wrote none on what the bread becomes. We did share the cup. Our enemies accuse us of breaking the other church's chalices and throwing its bread to the dogs. Our bishop Petilian told them that a sinner's sacrifice is worth nothing. That is all about the priest, not about the bread.
+
+On faith set against works, one of us did write. Tyconius gave it the third of his seven rules. No one is ever made righteous by the works of the law, he said. Only grace, through faith, sets a captive free. He was the man our own bishop told to stop, and for another reason. We cannot tell you how many of us thought as he did.''')),
+ ("and never once have to correct a Donatist position on original sin, on the eucharistic elements, or on justification - because none was on offer to correct.",
+  "and never once have to correct a Donatist position on original sin or on the eucharistic elements. On faith and works a Donatist text does exist: Tyconius, Book of Rules, Rule III, argues at length that no one is justified by works of the law and that grace alone, through faith, frees. It is one man's teaching, and Augustine later used it and judged it incomplete."),
+ ("nothing of theirs on inherited guilt, the bread, or faith against works can be shown.", "nothing of theirs on inherited guilt or the bread can be shown, and on faith against works only Tyconius's third rule."),
+ ('- "a claim that Donatists held a distinctive position on inherited guilt, the eucharistic bread, or faith against works"', '- "a claim that Donatists held a distinctive position on inherited guilt or the eucharistic bread"\n    - "a claim that Tyconius on faith and works speaks for the whole communion"'),
+ sources=TY, note=f"Chalices and the Eucharist: Optatus II.19 and VI.2, {OP}, lines 1121-1123 and 4492-4494. Petilian on sacrifice: II.52.119, {D}, line 16922.")
+rec('don/honest_limit/don.limit.doubt-and-reception.md',
+ ("What a believer felt who wavered, who feared, or who quietly drifted back to the rival church -- none of that is in our own words anywhere. Nor can I tell you how our own people received the ruling against us at Carthage in 411, or the day the Vandals took Carthage from the empire that had so long ruled against us. Those days happened. What they felt like from inside, no word of ours says.",
+  "What a believer felt who wavered or feared, no one of ours wrote down. Augustine tells what some said after the laws had pushed them into his church. We already knew this was true, some said, but old custom held us. We thought it did not matter where we kept the faith of Christ, said others. He had good reason to repeat it, and they had good reason to say it. After the ruling at Carthage in 411, he says, our bishops told the people that the judge had been bribed and had given his sentence by night. That is how our leaders took it, as an enemy tells it. How the people took it, I cannot tell you. Of the day the Vandals took Carthage, we have no word at all."),
+ ("''is not recoverable from surviving sources'' at Forces 3A-1, 3A-2, 3B-1, and 3B-2", "''is not recoverable from surviving sources'' at Forces 3A-1, 3A-2, 3B-1, and 3B-2 (two hostile reports qualify this: Augustine, Letter XCIII.17-18, on what converts said, and Ad Donatistas post collationem 1.1 and following, on what the Donatist bishops told their people about the 411 sentence)"),
+ ("No Donatist text keeps what wavering believers felt, or how people received the 411 ruling and the Vandal conquest.", "No Donatist text keeps what wavering believers felt or how the 411 ruling was received; Augustine reports what converts said and that Donatist bishops called the judge bribed."),
+ ('- "a claim that anyone can show the community\'s own reception of the 411 verdict"', '- "a claim that Augustine\'s report of the bishops\' answer to the 411 verdict is a neutral one"'),
+ note=f"Letter XCIII: {L}, lines 38270-38305. The bribe and the night sentence: {PL43}, lines 42990-43005, 43798-43806 and 44050-44060.")
+rec('don/honest_limit/don.limit.bagai-violence-no-account.md',
+ ("I cannot tell you our own side of any of them. I can show you no account from inside our own communion, answering these charges in our own words. I will not build you one out of what is not there.'",
+  "I can show you no answer of ours to any one of them. Our bishop Petilian did write, about the year 400, that it was far from our conscience to force anyone into our faith. Augustine answered him with charges like these. I cannot settle that quarrel for you, and I will not build you an answer out of what is not there.'"),
+ ("and none is supplied.", "and none is supplied; Petilian made only a general denial of forcing anyone."),
+ sources=[('don.source.augustine-answer-to-petilian', f'II.83.183-84.184, Petilian: "far be it from our conscience to compel any one to embrace our faith", with Augustine\'s answer -- {D}, lines 17417-17440')])
+rec('don/doctrinal_witness/don.dw.the-word-catholic-and-no-door-today.md',
+ ("- the counter-pun on catholicus reaches this telling through a modern editor's annotation of a sermon whose own full Latin has not been read here, and is attributed to that editor rather than voiced as ours",
+  f"- the counter-pun on the word catholic is in the Latin of our own sermon, the Passio Donati, chapter XII; the text is a rough scan of an early edition"),
+ ('- "a claim that the pun on catholicus comes from more than a single report"', '- "a claim that the pun on catholicus comes from more than one sermon"'),
+ note=f"{PL8}, lines 645-652: \"Nam et hoc ad injuriam magnopere procuravit nominis inimicus, ut eam vulgo dici fecisset catholicam, ubi impune committitur quicquid publico jure damnatur\" (OCR corrected).")
+# lpc
+MAX=('lpc.source.augustine-general-correspondence', f'Letter XVI, from Maximus of Madaura to Augustine (about 390): martyrs honored above the gods, crowds at tombs, a God worshipped "in secret places" -- {L}, lines 23369-23433')
+rec('lpc/honest_limit/lpc.limit.the-outsiders-own-view.md',
+ ("Were we really hiding in catacombs, and what would an outsider have found strangest about us? On these two, I cannot answer from inside our own writings.",
+  "Were we really hiding in catacombs? I cannot answer that from our own writings. What would an outsider have found strangest about us? One told Augustine to his face. Maximus, an old pagan teacher at Madaura, wrote to him about the year 390. He could not bear to see dead men with ugly names honored above Jupiter. He called the crowds at the martyrs' tombs fools. And he asked who this God was whom we \"pretend to see present\" among us \"in secret places,\" when his people worshipped in open day. That is one man's letter, and we have it whole."),
+ ("- a claim that we have an outsider's own words", "- a claim that Maximus speaks for every outsider"),
+ ("Our writings cannot say if Christians hid in catacombs or what outsiders thought odd.", "Our writings cannot say if Christians hid in catacombs; one pagan teacher's letter tells Augustine what offended him."),
+ ("neither states a position on catacombs or an outsider''s own strangeness-perception.", "neither states a position on catacombs. An outsider''s own view is in Augustine''s correspondence: Letter XVI from Maximus of Madaura, and later letters from Nectarius of Calama (XC, CIII)."),
+ sources=[MAX])
+rec('lpc/doctrinal_witness/lpc.witness.blamed-for-the-worlds-troubles.md',
+ ("We still cannot tell you what an outsider would have found strangest about us, in his own voice.", "For an outsider in his own voice, we have a letter that Maximus, a pagan teacher at Madaura, wrote to Augustine about 390."),
+ ('- "a claim about what an outsider found strangest about them"', '- "a claim that this charge is what every outsider found strangest about them"'),
+ sources=[MAX])
+CEL=('lpc.source.cyprian-epistles', f'Epistle XX (Celerinus to Lucian), section 2: "weeping day and night, have spent the days in tears, in sackcloth, and ashes" -- {A}, lines 30569-30590')
+rec('lpc/honest_limit/lpc.limit.ordinary-interior-life.md',
+ ("There is one real exception, and it is not really ordinary. Augustine's own Confessions", "There are two real exceptions, and neither is quite ordinary. In 250 Celerinus wrote to a friend in prison about his sister, who had sacrificed. He was a believer who had confessed Christ, and he held no office yet. He spent the days of Easter in tears, he said, \"weeping day and night.\" The other is Augustine. His own Confessions"),
+ ("Both of our own voices are otherwise bishops.", "Almost all our other voices are bishops."),
+ ("and that -- with this one exception -- is still not ours to give you.", "and that -- with these two exceptions -- is still not ours to give you."),
+ ("Every text in this world''s own Native corpus is authored by Cyprian or Augustine, addressed either to fellow clergy or to a congregation being taught or corrected -- almost never a first-person account by a believer of their own experience. One real exception exists: Confessions IX.vi.14,",
+  "Most texts in this world''s own Native corpus are by Cyprian or Augustine, addressed either to fellow clergy or to a congregation being taught or corrected -- almost never a first-person account by a believer of their own experience. Two exceptions are used here. Epistle XX in the Cyprian collection is a letter from Celerinus, a confessor not yet ordained, on his grief for his lapsed sister. The other is Confessions IX.vi.14,"),
+ sources=[CEL])
+rec('lpc/honest_limit/lpc.limit.apostolic-origin-undefended.md',
+ ("Neither of them traces catechesis, the road back, or the teaching before the water to the apostles by name. That gap is real.",
+  "The yearly feasts of the Lord's passion, his rising and his going up, he says, were set up either by the apostles or by great councils. For the teaching before the water he pointed to Peter. The three thousand were baptized in one day, but Peter first told them, at length, to leave this crooked age. So people coming to baptism must hear how to live as well as what to believe. Neither of them traces the road back to the apostles by name. That gap is real."),
+ ("Two of our practices, infant baptism and the refusal to rebaptize, Augustine traces to the apostles by name.", "Two of our practices, infant baptism and the refusal to rebaptize, Augustine traces to the apostles outright."),
+ ('- "a claim that catechesis, the road back or teaching before the water is traced to the apostles"', '- "a claim that the road back is traced to the apostles"\n    - "a claim that Augustine traces the whole order of catechesis to the apostles, when he argues from Peter\'s example"'),
+ sources=[('lpc.source.augustine-general-correspondence', f'Letter LIV (to Januarius), section 1, on the yearly feasts -- {L}, lines 29892-29901')],
+ note="Teaching before baptism: Augustine, De fide et operibus 8.13, cic/texts/augustine_de-fide-et-operibus-lat_zycha1900-csel41-tei.txt, lines 696-789 (Acts 2:37-41).")
+BAR='cic/texts/bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914.txt'
+rec('lpc/contested_claim/lpc.contested.de-unitate-recensions.md',
+ ("Chapman's own foundational study (1902-03) first identified and argued the interpolation thesis at length, but the question he opened has not, on this world's own Registry's own account, been closed by scholarly consensus in the seven decades since -- van den Eynde's 1933 restatement",
+  "The interpolation view was the older one, held by Hartel, Cyprian's editor. Chapman's study (1902-03) argued against it and concluded that Cyprian himself wrote the second version. Bardenhewer (1914) calls that reading almost generally accepted by then. Koch opposed it. Van den Eynde's 1933 restatement"),
+ ("the foundational 1902-03 study first identifying and arguing the two-recension interpolation thesis", "the 1902-03 study arguing that the second version is not an interpolation but Cyprian''s own later revision"),
+ sources=[('lpc.source.bardenhewer-geschichte-altkirchliche-literatur-band2', f'on De unitate 4: Chapman became convinced that it is not an interpolation but a new version by Cyprian himself -- {BAR}, lines 1124-1181')] if (ROOT/'records/lpc/source/lpc.source.bardenhewer-geschichte-altkirchliche-literatur-band2.md').exists() else (),
+ note=f"Chapman's position as reported by Bardenhewer, {BAR}, lines 1124-1181 (\"dass es sich nicht um eine Interpolation, sondern um eine von Cyprian selbst herruehrende neue Redaktion handle\"). Chapman's article itself is not in the Library and was not opened.")
+P5='cic/texts/npnf105_augustine-anti-pelagian-writings.xml'
+rec('lpc/contested_claim/lpc.contested.grace-pelagius-characterization.md',
+ ("On that reading, Pelagius held that a believer can keep God's commands by their own effort. They need no help.",
+  "On that reading, Pelagius held that a believer can keep God's commands by the power God gave our nature. What he called grace was that power, with the law, Christ's example and forgiveness, and not an inner help to will and do the good."),
+ ("and no Pelagian first-person answer survives in this world's own Native record to check that characterization against.",
+  "and that corpus itself carries Pelagius's own words against the plainest form of the charge. Asked in Palestine, he anathematized anyone who says that God's grace is not necessary for every moment and every act. Augustine quotes that, and answers that Pelagius meant something less by grace. Pelagius's own letter to Demetrias is also in the Library and has not been weighed here."),
+ note=f"The anathema: On the Grace of Christ I.2.2, {P5}, lines 10648-10661. Letter to Demetrias: cic/texts/pelagius_epistula-ad-demetriadem-lat_migne.txt.")
+# gallic
+GB='cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt'; P33='cic/texts/augustine_epistulae-maurist-order-lat_migne-pl33.txt'
+EPN=f"The letters of Prosper and Hilary (Epp. 225 and 226) are in the Library in Latin twice: {P33}, lines 73480-73960, and {GB}, lines 16888-17850. They are absent only from the English volume (npnf101). Celestine's letter to the bishops of Gaul is in cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-4-410-431-lat_welter-facsimile1901.txt, from line 45545, and in cic/texts/facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865.txt, lines 21219-21281."
+rec('gallic/contested_claim/gallic.contested.beginning-of-good-will.md',
+ ("Augustine's own statement of what the brethren hold - \"faith itself of ourselves, but ... its increase is of God\" - is his characterization of a report by Prosper and Hilary whose own letters (Epp. 225-226) are absent from this library. The summary the claim rests on reaches this record at two removes and on one side.",
+  "Augustine's own statement of what the brethren hold - \"faith itself of ourselves, but ... its increase is of God\" - rests on the letters Prosper and Hilary sent him (Epp. 225-226), which are in the Library in Latin. Prosper says the brethren want obedience to come before grace, so that the beginning of salvation is from the one who is saved (225.6). Hilary says they grant that no one can begin or finish a good work alone, but do not count the frightened wish to be healed as a work (226.2). Neither letter names Cassian. Both writers were asking for help against the men they describe."),
+ sources=[('gallic.source.prosper-aquitaine-ep-225' if (ROOT/'records/gallic/source/gallic.source.prosper-aquitaine-ep-225.md').exists() else 'gallic.source.augustine-letters-221-226-absence', f"Epp. 225.6 and 226.2 read in Latin -- {P33}, lines 73480-73960")], note=EPN)
+rec('gallic/contested_claim/gallic.contested.who-holds-antiquity.md',
+ ("(obstinationem suam vetustate defendunt, Ep. 225 - the letter itself unvendored, the phrase known here only as Heurtley's Latin quotation)",
+  "(obstinationem suam vetustate defendunt, Ep. 225.3 - read in the Latin). His complaint in the same sentence is that they say no churchman ever understood Paul as Augustine does"),
+ ("because the reporters' letters are not in this library, Celestine's letter reaches this record as editorial paraphrase and Vincent's own quotation, and the Commonitory's fuller applications were lost with its second book.",
+  "because each side claimed it in letters written to win, Celestine's own letter names no doctrine of theirs when it says \"if the case be so\", and the Commonitory's fuller applications were lost with its second book."),
+ note=EPN)
