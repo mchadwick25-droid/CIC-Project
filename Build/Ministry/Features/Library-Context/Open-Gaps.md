@@ -37,7 +37,7 @@ Paused by the project lead as designed. The release, its links and the lookup ar
 
 **Indirect testimony is kept.** Words retold go forward as attributed evidence, with who retold them, and never as a quotation. They are not raised to direct testimony and not thrown away. A charge is kept as an outside view. "Cannot tell" is kept with its doubt shown. `setting.said_by` names the carrier: "Petilian, as Augustine quotes him"; "Donatists, as Augustine reports them".
 
-**To settle when building.** Today's rule never searches scholarship (System Hub Decision Log, 2026-12-16), and 1,865 of 2,097 outside-view rows carry no date to tell a modern scholar from an ancient one. Searching every row therefore finds scholars too. The reader's "editor or scholar" keeps them from passing as testimony; the rule that no scholar's words enter a record stays.
+**Modern scholarship, ruled 2026-12-26.** The finder may search it: for research, verification, disagreements, confidence and leads to primary evidence. It may inform scholarly apparatus and source notes, with attribution and licensing. It is never primary testimony and never brings later knowledge into a Representative's voice. This replaces the rule that scholarship is never searched (System Hub Decision Log, 2026-12-16); the rule that keeps a signposting scholar's words out of records stays. 1,865 of 2,097 outside-view rows carry no date to tell a modern scholar from an ancient writer, so the reader's "editor or scholar" does that work.
 
 **Are the existing parts enough?**
 

@@ -35,6 +35,7 @@ Tests, 2026-12-26: 64 pass (`cd Sandbox && python3 -m pytest library-release/tes
 - The Donatist correction stands. All other shelving corrections are paused.
 - The architectural direction on evidence: `Build/worlds/_cross-world/LIBRARY-DECISION-LOG.md`, 2026-12-26, last entry.
 - The passage-finding change, with two refinements: later books must not hide earlier testimony, and indirect testimony is kept as attributed evidence. Design and tests: `Open-Gaps.md`, gap 3. Approved to build in the next development window, not in the remaining allowance.
+- Modern scholarship may be used for research, discovery, historical verification, identifying disagreements, evaluating confidence and locating primary evidence. It may inform scholarly apparatus and source notes, with attribution and licensing. It is never primary historical testimony and never brings later knowledge into a Representative's voice.
 
 **Proposed, not approved**
 - 144 `voice_of` values: `Subject-Lookup/voice_of-proposals.csv`.
@@ -57,11 +58,10 @@ Tests, 2026-12-26: 64 pass (`cd Sandbox && python3 -m pytest library-release/tes
 ## 4. Waiting on Mark
 
 1. An allowance for the next development window. The passage-finding change needs no model run; its proof with readers needs its own approval.
-2. Whether passage-finding may search modern scholarship as leads, now that every row is to be searched (gap 3, "To settle when building").
-3. The first tradition pair and exchange rulings. Donatists and Catholics are the natural first pair, with 95 waived findings.
-4. The 29 shelf rows, starting with Pelagianism (14).
-5. The founding-question links: seven by id, thirteen by choice.
-6. Four pairs of answers for a blind reading, in the report "Donatist world comparison: results". Optional.
+2. The first tradition pair and exchange rulings. Donatists and Catholics are the natural first pair, with 95 waived findings.
+3. The 29 shelf rows, starting with Pelagianism (14).
+4. The founding-question links: seven by id, thirteen by choice.
+5. Four pairs of answers for a blind reading, in the report "Donatist world comparison: results". Optional.
 
 ## 5. Next step, and what depends on what
 
