@@ -48,14 +48,14 @@ Paused by the project lead as designed. The release, its links and the lookup ar
 **Regression tests, proposed.** Code only, except the last.
 
 1. Latin Pastoral's net gives the same passages before and after.
-2. Donatist finds: Petilian on free will and on the Jews and Pilate (`npnf104_augustine-anti-manichaean-anti-donatist.xml` 17458, 17638), Gaudentius on persecution (`augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt` 76784).
+2. Donatist finds: Petilian on free will and on the Jews and Pilate (`npnf104_augustine-anti-manichaean-anti-donatist.xml` 17458, 17638), Gaudentius quoted and answered (`LW-00280/p8`).
 3. Pelagian finds, same shape: Augustine quoting Pelagius on free will (`LW-00449/p2`), Coelestius (`LW-00449/p6`), Julian (`LW-00442/p1`). The context records hold 13 such Pelagian passages and 23 Donatist ones.
 4. Augustine's own words on the Donatist shelf are never offered as Donatist testimony: 23 passages.
 5. A quoted passage from a `context` row cannot leave the gate `emic` while the pair or the exchange is unruled.
 6. An undated `context` row (Monceaux) is not searched.
 7. Changing a row's role changes how a passage may be used, never whether the lookup finds it. The 427 Donatist links are the baseline.
 8. A quoted passage names its carrier in `setting.said_by`.
-9. *With readers, a small paid-by-allowance run needing approval:* the proof, with planted charges given as testimony, and with known traps: Isaac's words labelled Marculus's (`monumenta-vetera-donatistarum_migne-pl8.txt` 1758), Tyconius without his "non" (`tyconius_liber-regularum_burkitt1894.txt` 8142), and Pilate's wish in the English against the Latin.
+9. *With readers, a small paid-by-allowance run needing approval:* the proof, with planted charges given as testimony, and with known traps: Augustine telling Gaudentius what the Donatists complain of (`augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt` 76784), which is a retelling and not their words; Isaac's words labelled Marculus's (`monumenta-vetera-donatistarum_migne-pl8.txt` 1758), Tyconius without his "non" (`tyconius_liber-regularum_burkitt1894.txt` 8141-8143), and Pilate's wish in the English against the Latin.
 
 **What code may do, and what a person or an independent reader must.**
 
