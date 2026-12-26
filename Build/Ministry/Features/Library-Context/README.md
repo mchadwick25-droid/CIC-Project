@@ -14,6 +14,8 @@ Context and navigation for the texts the Library already holds, so that story wr
 | `Conflict-Check.md` | The test of the search for held texts that disagree with a claim. |
 | `Conflict-Diagnosis.md` | Why that search missed 20 serious cases, and which layer to mend. |
 | `Phase-1/` | The connected release: how it was judged, the sealed cases and the results. |
+| `Production-Comparison/` | Whether the Library improves real production: plan, results, data. |
+| `Subject-Retrieval-Assessment.md` | What already lets us find evidence by subject, and what is not joined. |
 | `Open-Gaps.md` | What is unresolved or paused. |
 | `Manifest.json` | What has been done and how far each work was checked. |
 | `Sandbox/library-release/`, `Sandbox/library-context/`, `Sandbox/library-search/`, `Sandbox/library-navigation/` | The code. |

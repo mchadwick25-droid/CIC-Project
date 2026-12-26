@@ -6,7 +6,7 @@ You are the research hand. The step page is `Build/Ministry/Features/Church-Fami
 
 Facts for this subject:
 
-- The council has no shelf entry of its own. Its sources stand on the shelves of the two churches that met: `cic/corpus-map/donatism.yaml` and `cic/corpus-map/latin-pastoral-congregational-christianity.yaml`. Use `shelf_leads.py` with either id.
+- The council has no shelf entry of its own. Its sources stand on the shelves of the two churches that met: `cic/corpus-map/donatism.yaml` and `cic/corpus-map/latin-pastoral-congregational-christianity.yaml`. `shelf_leads.py` has been run for both; its output is in `leads/`. `python3 cic/engine/corpus_index.py "words" --limit 10` searches every text.
 - The story now in the census is a lead, never a source. So are the records in `records/don/`.
 - Texts are large and many are poor scans. Never print a whole file (`cut -c1-600`, `head -40`, `sed -n` with short ranges).
 
