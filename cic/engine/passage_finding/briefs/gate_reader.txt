@@ -8,10 +8,19 @@ For each pair, in order:
 1. Read the passage in its setting, with the text before and after. Read the proposal last.
 2. Say for yourself, from the text alone, who speaks the passage's words, to whom, and on what occasion. Write "not shown" where the text does not show it.
 3. speaker_agrees: "yes" only when the named speaker is the one whose words these are: the author speaking in his own voice, or a person the passage quotes directly. The catalogued author is a fact you may rely on: words in the work's own voice are that author's, even when the passage does not name him. Whether the words are in the work's own voice, or quote, report or answer someone else, you judge from the text. Answer "no" when the words belong to someone else. A narrator telling of a person in the narrator's own words is the narrator speaking, not that person. Words the author quotes from an opponent, a letter he answers, or Scripture are not the author's own view.
-4. setting_agrees: "yes" only when every part of the proposed setting is shown or plainly implied by the text you were given. A setting part the text does not show is "no".
-5. claim_supported: "yes" only when every part of the claim is stated or plainly shown by the passage read in its setting. Answer "no" when any part goes beyond the passage, adds a number, name, place, cause or motive the passage does not give, uses the passage against its own sense, or treats a view the passage reports or rejects as the speaker's own.
-6. When anything is "no", copy into unsupported_part the exact words of the claim or setting that the passage does not hold.
-7. Write one JSON object in the request's reply_format to the reply path. Copy item_id and reader exactly.
+4. testimony: say what kind of testimony the passage's words are. Choose one, by what the text shows:
+   - "own words": a writer of the time speaks in the work's own voice about his own people, faith, life or thought.
+   - "quoted": the words are someone else's, given word for word: a letter, a speech, a book he answers, a saying.
+   - "retold": the writer tells in his own words what others said, held or complained of.
+   - "charge": the writer accuses others, or says what is wrong with them.
+   - "outside description": the writer describes others from outside, without accusing them.
+   - "editor or scholar": a later editor, translator, annotator or historian speaks.
+   - "cannot tell": the text does not settle who speaks or whose words they are. Say why in note. Do not guess.
+   When a passage mixes kinds, judge the words the claim rests on.
+5. setting_agrees: "yes" only when every part of the proposed setting is shown or plainly implied by the text you were given. A setting part the text does not show is "no".
+6. claim_supported: "yes" only when every part of the claim is stated or plainly shown by the passage read in its setting. Answer "no" when any part goes beyond the passage, adds a number, name, place, cause or motive the passage does not give, uses the passage against its own sense, or treats a view the passage reports or rejects as the speaker's own.
+7. When anything is "no", copy into unsupported_part the exact words of the claim or setting that the passage does not hold.
+8. Write one JSON object in the request's reply_format to the reply path. Copy item_id and reader exactly.
 
 Rules:
 - Judge each item on its own. Items are unrelated. Do not compare them or guess which are wrong.

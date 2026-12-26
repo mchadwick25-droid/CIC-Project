@@ -1,29 +1,46 @@
 """The gate a found passage passes before it may become a draft record.
 
 A proposal names a passage, the words to quote from it, who speaks them, the setting, and the claim the passage supports.
-It passes only when every code check passes and a blind reader, reading the passage in its setting, agrees on the
+It holds only when every code check passes and a blind reader, reading the passage in its setting, agrees on the
 speaker, the setting and the claim. A proposal that fails is dropped, never repaired; narrowing.py gives a claim
 failure one narrowing pass.
+
+A proposal that holds is evidence, and `settle` says what kind: the reader names whose testimony it is, and the shelf
+says whose book carries it. It ends as `pass` when permission.py finds nothing against a Representative using it, and
+otherwise as `evidence`, kept with its kind, its carrier, both dates and the reasons it is held. A speaker the reader
+cannot settle is kept with the doubt and without a name.
 
 Code checks:
   quote_verbatim   the quote is in the vendored file, inside the passage's own lines, by the verbatim grammar the
                    records gate uses (engine/m1/quote_verbatim.py)
   quote_in_passage the quote's words are inside the passage the reader judged, not its neighbours
-  work             the passage is bound to one tradition row of the world's corpus map, the proposal names that row,
-                   and a named source record is shelved on that row
-  dates            the proposal's years sit inside the world's window and overlap the row's own dated window
+  work             the passage is bound to one row of the world's corpus map, the proposal names that row, and a named
+                   source record is shelved on that row
+  dates            the years of the testimony, where given, are a span no later than the book that carries it
 """
 import hashlib
 import json
-from dataclasses import asdict, dataclass, field
+from dataclasses import asdict, dataclass, field, replace
 from pathlib import Path
 
-from . import texts
+from . import permission, texts
 from .paths import RECORDS_DIR, REPO_ROOT, TEXTS_DIR
 
 BRIEF = Path(__file__).resolve().parent / "briefs" / "gate_reader.txt"
 SETTING_FIELDS = ("said_by", "to_whom", "occasion", "answers")
 YES, NO = "yes", "no"
+CANNOT_TELL = "cannot tell"
+TESTIMONY = {
+    permission.OWN_WORDS: "direct testimony",
+    permission.QUOTED: "preserved quotation",
+    "retold": "reported testimony",
+    "charge": "accusation",
+    "outside description": "outside observation",
+    "editor or scholar": "scholarship",
+    CANNOT_TELL: "uncertain",
+}
+OUTSIDE_AUTHOR = "outside author's own words"
+UNDATED = "undated"
 
 
 @dataclass
@@ -64,6 +81,7 @@ class Verdict:
     who_speaks: str = ""
     note: str = ""
     unsupported_part: str = ""
+    testimony: str = ""
 
     @property
     def passed(self) -> bool:
@@ -76,6 +94,7 @@ class Decision:
     outcome: str
     checks: list = field(default_factory=list)
     verdict: dict | None = None
+    evidence: dict | None = None
 
 
 def brief_digest(path: Path = BRIEF) -> str:
@@ -135,8 +154,6 @@ def _work(p: Proposal, passage: texts.Passage | None, rows: dict, sources: dict)
     if not bound:
         return Check("work", False, "the passage is not bound to exactly one row of the world's corpus map")
     row = next(r for r in file_rows if r["row_id"] == bound)
-    if row.get("role") != "tradition":
-        return Check("work", False, f"row {bound} has role {row.get('role')}, not tradition")
     if p.row_id != bound:
         return Check("work", False, f"proposal names row {p.row_id}, the passage is bound to {bound}")
     if p.source_id:
@@ -148,25 +165,36 @@ def _work(p: Proposal, passage: texts.Passage | None, rows: dict, sources: dict)
     return Check("work", True, bound)
 
 
-def _dates(p: Proposal, rows: dict, window: dict) -> Check:
+def carrier_date(row: dict) -> dict | None:
+    """The span the shelf gives the book that carries the words, or None when it gives none."""
+    dated = row.get("date") or {}
+    if isinstance(dated.get("start"), int) and isinstance(dated.get("end"), int):
+        return {"start": dated["start"], "end": dated["end"]}
+    return None
+
+
+def shelf_row(p: Proposal, rows: dict) -> dict:
+    return next((r for rs in rows.values() for r in rs if r["row_id"] == p.row_id), {})
+
+
+def _dates(p: Proposal, rows: dict) -> Check:
     years = p.years or {}
+    if not years:
+        return Check("dates", True, "the testimony is undated")
     start, end = years.get("from"), years.get("to")
     if not isinstance(start, int) or not isinstance(end, int) or start > end:
         return Check("dates", False, f"years {years} are not a span")
-    if start < window["start"] or end > window["end"]:
-        return Check("dates", False, f"years {start}-{end} fall outside the world's window {window['start']}-{window['end']}")
-    row = next((r for rs in rows.values() for r in rs if r["row_id"] == p.row_id), None)
-    dated = (row or {}).get("date") or {}
-    if isinstance(dated.get("start"), int) and isinstance(dated.get("end"), int):
-        if end < dated["start"] or start > dated["end"]:
-            return Check("dates", False, f"years {start}-{end} miss the row's dated window {dated['start']}-{dated['end']}")
-        return Check("dates", True, f"inside the row's window {dated['start']}-{dated['end']}")
-    return Check("dates", True, "the row carries no dated window; the world's window holds")
+    carrier = carrier_date(shelf_row(p, rows))
+    if carrier is None:
+        return Check("dates", True, "the book that carries it is undated")
+    if start > carrier["end"]:
+        return Check("dates", False, f"years {start}-{end} are later than the book that carries them, {carrier['start']}-{carrier['end']}")
+    return Check("dates", True, f"no later than its carrier, {carrier['start']}-{carrier['end']}")
 
 
-def code_checks(p: Proposal, db: Path, rows: dict, window: dict, sources: dict) -> list[Check]:
+def code_checks(p: Proposal, db: Path, rows: dict, sources: dict) -> list[Check]:
     passage = texts.get(db, p.passage_id)
-    return [_quote_verbatim(p), _quote_in_passage(p, passage), _work(p, passage, rows, sources), _dates(p, rows, window)]
+    return [_quote_verbatim(p), _quote_in_passage(p, passage), _work(p, passage, rows, sources), _dates(p, rows)]
 
 
 def catalogued(passage: texts.Passage, rows: dict) -> dict:
@@ -184,7 +212,7 @@ def catalogued(passage: texts.Passage, rows: dict) -> dict:
 
 def reader_request(p: Proposal, db: Path, reader: str, rows: dict) -> dict:
     """What the blind reader sees: the work and its catalogued author, the passage in its setting, and the proposal's
-    speaker, setting and claim. Never the question, the finder's rank, a record, a scholar or a note."""
+    speaker, setting and claim. Never the question, the finder's rank, a record, the shelf's role or date, or a note."""
     passage = texts.get(db, p.passage_id)
     return {
         "item_id": p.proposal_id,
@@ -193,7 +221,7 @@ def reader_request(p: Proposal, db: Path, reader: str, rows: dict) -> dict:
         **texts.setting_of(db, passage),
         "proposal": {"speaker": p.speaker, "setting": {k: v for k, v in (p.setting or {}).items() if v}, "claim": p.claim},
         "reply_format": {"item_id": "copy", "reader": "copy", "who_speaks": "text", "to_whom": "text", "occasion": "text",
-                         "speaker_agrees": "yes|no", "setting_agrees": "yes|no", "claim_supported": "yes|no",
+                         "testimony": "|".join(TESTIMONY), "speaker_agrees": "yes|no", "setting_agrees": "yes|no", "claim_supported": "yes|no",
                          "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
                          "note": "one sentence"},
     }
@@ -206,8 +234,11 @@ def parse_verdict(reply: dict) -> Verdict:
             raise ValueError(f"{reply.get('item_id')}: {name} is {reply.get(name)!r}, not yes or no")
         return value == YES
 
+    testimony = str(reply.get("testimony", "")).strip().casefold()
+    if testimony and testimony not in TESTIMONY:
+        raise ValueError(f"{reply.get('item_id')}: testimony is {testimony!r}, not one of {', '.join(TESTIMONY)}")
     return Verdict(yes("speaker_agrees"), yes("setting_agrees"), yes("claim_supported"), str(reply.get("who_speaks", "")),
-                   str(reply.get("note", "")), str(reply.get("unsupported_part", "")))
+                   str(reply.get("note", "")), str(reply.get("unsupported_part", "")), testimony)
 
 
 def decide(p: Proposal, checks: list[Check], verdict: Verdict | None) -> Decision:
@@ -223,6 +254,46 @@ def decide(p: Proposal, checks: list[Check], verdict: Verdict | None) -> Decisio
     else:
         outcome = "fail_claim"
     return Decision(p.proposal_id, outcome, [asdict(c) for c in checks], asdict(verdict) if verdict else None)
+
+
+def _attribution(testimony: str, speaker: str, author: str) -> str:
+    carrier = author or "an unnamed author"
+    if testimony == CANNOT_TELL:
+        return f"speaker not certain, in a work catalogued under {carrier}"
+    if testimony == permission.QUOTED:
+        return f"{speaker}, as quoted by {carrier}"
+    if testimony == "retold":
+        return f"as retold by {speaker}"
+    return speaker
+
+
+def settle(p: Proposal, decision: Decision, verdict: Verdict | None, row: dict, rules: permission.Rules) -> Decision:
+    """What a proposal that holds is evidence of, and whether a Representative may use it. Other outcomes stand."""
+    doubtful = verdict is not None and verdict.testimony == CANNOT_TELL
+    if not (decision.outcome == "pass" or decision.outcome == "fail_speaker" and doubtful and verdict.claim_supported):
+        return decision
+    if not verdict.testimony:
+        raise ValueError(f"{p.proposal_id}: the reader did not say what kind of testimony this is")
+    carrier, years = carrier_date(row), p.years or {}
+    own = verdict.testimony == permission.OWN_WORDS
+    if own and years and carrier and years["to"] < carrier["start"]:
+        return replace(decision, outcome="fail_dates")
+    kind = OUTSIDE_AUTHOR if own and row.get("role") != "tradition" else TESTIMONY[verdict.testimony]
+    author = str(row.get("author") or "").replace("-", " ").title()
+    held = permission.held_for(verdict.testimony, p.speaker, years, row, rules)
+    evidence = {
+        "kind": kind,
+        "speaker": "" if doubtful else p.speaker,
+        "attribution": _attribution(verdict.testimony, p.speaker, author),
+        "setting": {} if doubtful else p.setting,
+        "doubt": (verdict.note or "the reader could not settle who speaks") if doubtful else "",
+        "own_words_survive": verdict.testimony in (permission.OWN_WORDS, permission.QUOTED),
+        "testimony_years": years or UNDATED,
+        "carrier": {"row_id": p.row_id, "role": row.get("role"), "work": row.get("work"), "author": row.get("author"),
+                    "date": carrier or UNDATED, "edition_date": row.get("edition_date") or UNDATED},
+        "representative": {"may_use": not held, "held_for": held},
+    }
+    return replace(decision, outcome="evidence" if held else "pass", evidence=evidence)
 
 
 def read_json(path: Path):

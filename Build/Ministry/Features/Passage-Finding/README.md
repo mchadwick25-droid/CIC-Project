@@ -2,6 +2,8 @@
 
 The build step Mark adopted on 2026-12-16 ("1" to "Do we adopt this shape and start building it?"). It finds passages for a world's records at build time, between Source Ecology (Doc_02) and record writing. The design and its tests are on the page "Answering from the whole tradition", sections 6 to 13. The change orders are in the System Hub Decision Log, 2026-12-16. The code is `cic/engine/passage_finding/`.
 
+**Changed 2026-12-26.** The step now searches every row of a world's shelf and keeps what a Representative may not use as evidence (`Build/Ministry/Features/Library-Context/Open-Gaps.md`, gap 3). The proof below was made with the earlier instructions. It no longer unlocks the gate, and a new proof needs the project lead's approval. The stored runs are the record of the earlier step.
+
 ## What is here
 
 | Folder | What it holds |

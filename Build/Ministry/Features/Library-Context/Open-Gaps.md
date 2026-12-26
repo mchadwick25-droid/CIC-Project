@@ -15,13 +15,19 @@ Append only. Numbers never change.
 
 **Not tried.** Meaning search across languages over the whole Library; reading the scholarship once and storing which ancient passage each page discusses; a reader free to search as often as it needs (it found more than the packet alone, 16 of 23 against 10, at about twice the tokens).
 
+**Update, 2026-12-26.** A strong reader free to search reported 19 of 30 serious cases (`Conflict-Check.md`, "Second method"). Better than before, not proven, and still about a third missed. The gap stays open. Disputes about a text's own wording need another check, against the critical edition.
+
 **Until then** the independent audit is the safeguard. All earlier test cases are spent; a new attempt needs new ones.
 
 ## 2. Phase 2 of the connected Library — paused (2026-12-25)
 
 Paused by the project lead as designed. The release, its links and the lookup are kept (`Sandbox/library-release/`).
 
-## 3. Passage-finding cannot see an opponent's book, or a later one — direction approved, not built (2026-12-26)
+## 3. Passage-finding cannot see an opponent's book, or a later one — built, not proven with readers (2026-12-26)
+
+**Built 2026-12-26** on `claude/library-integration`, tests first (`cic/engine/passage_finding/tests/test_testimony.py`). Finding is `net.py`: every row, with role and date as labels. Assessing is `gate.py`: the reader names one of seven kinds of testimony, a charge and an outside description kept apart as the ruling asks. Permission is `permission.py`, by the records gate's own `voicing-pair` rule. A passage a Representative may not use now ends as `evidence`, with its reasons, and is not dropped. On the Donatist shelf 57 rows go to the search where 7 did; gap 10 says which of them it can read.
+
+**Not proven.** The readers' instructions changed, so the stored 95% proof no longer counts and the gate refuses to run. It needs a new proof with readers, and the proof needs plants it does not have yet: a charge, a paraphrase and an editor's note passed off as testimony. The text below is the design as approved; its line numbers are of the old code.
 
 **Verified.** Two lines in one component impose it: `cic/engine/passage_finding/net.py:23` searches only rows with role `tradition`, and `gate.py:138` accepts only those. Two more stop a later book: `net.py:27` drops a row dated outside the world's window, and `gate.py:162` fails testimony whose years miss the book's own. Nothing else in the engine stops discovery. The question lookup (`Sandbox/library-release/ask.py`) already finds such passages.
 
@@ -94,3 +100,11 @@ A context record names about seven passages a work, however long. The lookup rea
 - *Briefs and stories* on Pelagianism, Novatianism and Priscillianism may have counted opponents' books as "their own sources". Not checked.
 - *Conversations:* no live package changed. The lookup is connected to no product.
 - *Donatist quote records* on Donatus and Emeritus are drafts whose Latin was not found by a plain search of the scan. Re-check before use.
+
+## 9. Passage-finding: what more books on the shelf do to the twenty — open (2026-12-26)
+
+The net still hands on twenty passages for a question, now drawn from every row. Outside books may push out a passage of the tradition's own that the old net showed. The 19 passages the Latin Pastoral run accepted still pass every rule, but nobody has measured whether the wider net still shows them. Code alone can: cast the old and new nets for that world and compare. Do it before the first production run.
+
+## 10. Passage-finding still cannot read Latin, or a file whose rows name no divisions — open (2026-12-26)
+
+Gap 3 said nothing else stops discovery. Two other rules in `search/lens.py` do. It reads English passages only. And where a file has several rows, it skips every passage no row claims by division. The Donatist documents in Migne PL 8 fall to both, and Petschenig's edition, where Augustine retells the complaints put to Gaudentius, is in Latin. So the approved change opens the English volumes and not these. `net.json` now names the rows it could not reach (`unreached_rows`). The multilingual search reads Latin (`Sandbox/library-search`); joining it is a design choice for the project lead.

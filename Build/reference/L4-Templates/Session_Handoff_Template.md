@@ -1,8 +1,23 @@
+---
+workstream: <name>
+status: current
+branch: <branch the next session starts from>
+replaces: []
+approved:
+  - <decision still in force>
+unfinished:
+  - <work>
+waiting:
+  - <decision for Mark>
+allowance: <what is left, and of what cap>
+---
 # Handoff — <topic> — <YYYY-MM-DD>
 
 From session: <link> · World or workstream: <code or name> · Branch / PR: <branch>, <PR link>
 
 For a world moving from the Library thread to its build thread, use `World_Build_Handoff_Manifest_Template.md` instead.
+
+`tools/continuity.py` shows the header above to every new session. Set `status: closed` when the work ends, and list under `replaces` the commit of any other version this page takes over.
 
 ## 1. Done, and how it was checked
 

@@ -1,5 +1,15 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear",
+        "hooks": [
+          { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR\"/tools/continuity.py", "timeout": 30 }
+        ]
+      }
+    ]
+  },
   "permissions": {
     "allow": [
       "Read", "Glob", "Grep", "Edit", "Write",

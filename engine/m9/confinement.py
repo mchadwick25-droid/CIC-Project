@@ -191,6 +191,26 @@ def gate_verbatim_in_shelf(records: dict, shelf: Shelf) -> list[str]:
     return findings
 
 
+def exchange_problem(row: dict, census_id: str, pairs: dict) -> str:
+    """Why a world may not yet voice from an outside row, or an empty string when both rulings are in: the two
+    traditions knew one another, and this work belonged to the exchange."""
+    voice_of = row.get("voice_of")
+    if not voice_of:
+        return f" (row has role {row.get('role')!r}) but the row carries no voice_of"
+    pair = pairs.get(frozenset({census_id, voice_of}))
+    if pair is None:
+        return f", whose voice_of {voice_of!r} has no PAIRS.yaml ruling with {census_id!r}"
+    relation = pair.get("relation")
+    if relation != "mutual-awareness":
+        return f"; the ({census_id}, {voice_of}) pair is ruled {relation!r}, not mutual-awareness"
+    if pair.get("confidence") == "needs-ruling":
+        return f"; the ({census_id}, {voice_of}) pair's mutual-awareness ruling is still needs-ruling"
+    documented_exchange = row.get("documented_exchange")
+    if documented_exchange != "confirmed":
+        return f"; the pair is mutual-awareness but the row's own documented_exchange is {documented_exchange!r}, not confirmed"
+    return ""
+
+
 def gate_voicing_pair(records: dict, shelf: Shelf) -> list[str]:
     """For every emic citable record, each cited source record that
     resolves to a row (kind: vendored, a real shelf_row) is either
@@ -214,27 +234,9 @@ def gate_voicing_pair(records: dict, shelf: Shelf) -> list[str]:
                 continue
             if row.get("role") == "tradition":
                 continue
-            voice_of = row.get("voice_of")
-            if not voice_of:
-                findings.append(f"{rid}: cites {source_id!r} (row has role {row.get('role')!r}) but the row carries no voice_of")
-                continue
-            pair = shelf.pairs.get(frozenset({shelf.census_id, voice_of}))
-            if pair is None:
-                findings.append(f"{rid}: cites {source_id!r}, whose voice_of {voice_of!r} has no PAIRS.yaml ruling with {shelf.census_id!r}")
-                continue
-            relation = pair.get("relation")
-            if relation != "mutual-awareness":
-                findings.append(f"{rid}: cites {source_id!r}; the ({shelf.census_id}, {voice_of}) pair is ruled {relation!r}, not mutual-awareness")
-                continue
-            if pair.get("confidence") == "needs-ruling":
-                findings.append(f"{rid}: cites {source_id!r}; the ({shelf.census_id}, {voice_of}) pair's mutual-awareness ruling is still needs-ruling")
-                continue
-            documented_exchange = row.get("documented_exchange")
-            if documented_exchange != "confirmed":
-                findings.append(
-                    f"{rid}: cites {source_id!r}; the pair is mutual-awareness but the row's own "
-                    f"documented_exchange is {documented_exchange!r}, not confirmed"
-                )
+            problem = exchange_problem(row, shelf.census_id, shelf.pairs)
+            if problem:
+                findings.append(f"{rid}: cites {source_id!r}{problem}")
     return findings
 
 

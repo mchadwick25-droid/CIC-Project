@@ -11,7 +11,7 @@ Context and navigation for the texts the Library already holds, so that story wr
 | `search/` | The multilingual search report and benchmark. |
 | `Brief.md` | How a record is written and checked. |
 | `Audit/` | Independent checks of finished records, with every error found. |
-| `Conflict-Check.md` | The test of the search for held texts that disagree with a claim. |
+| `Conflict-Check.md` | The two tests of finding held texts that disagree with a claim. |
 | `Conflict-Diagnosis.md` | Why that search missed 20 serious cases, and which layer to mend. |
 | `Phase-1/` | The connected release: how it was judged, the sealed cases and the results. |
 | `Production-Comparison/` | Whether the Library improves real production: plan, results, data. |

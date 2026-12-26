@@ -26,7 +26,7 @@ SHAPE_BRIEF = Path(__file__).resolve().parent / "briefs" / "claim_shaper.txt"
 _FILE = re.compile(r"cic/texts/(\S+?\.(?:xml|txt))")
 
 
-def _front(path: Path) -> dict:
+def front_matter(path: Path) -> dict:
     return yaml.safe_load(path.read_text(encoding="utf-8").split("---", 2)[1]) or {}
 
 
@@ -38,7 +38,7 @@ def eligible(world: str, db: Path, records_dir: Path = RECORDS_DIR) -> list[dict
     """Reviewed quote records with a figure speaker, a not_for list and an English passage the index holds."""
     out = []
     for path in sorted((records_dir / world / "quote").glob("*.md")):
-        data = _front(path)
+        data = front_matter(path)
         note = data.get("use_note") or {}
         speaker = data.get("speaker_or_author") or ""
         if note.get("status") != "reviewed" or not note.get("means") or not note.get("not_for"):

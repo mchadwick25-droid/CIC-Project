@@ -10,8 +10,7 @@ the corpus-map rows use), it has an English reading, and it is not apparatus:
                                            on the shelf at file level, the work is not known, and it is outside.
 
 The rows are read from the corpus map, not from the index's own row tie, which ties every passage of a multi-row file to all
-of the file's rows. A caller that knows the rows whose dated window sits inside the world's window passes them as
-`window_rows`; neither the index nor the rows give a dated window here.
+of the file's rows. A caller may narrow the lens to some rows with `window_rows`.
 """
 import sqlite3
 from pathlib import Path
@@ -33,7 +32,9 @@ def world_rows(world: str) -> dict[str, list[dict]]:
         if name and (TEXTS_DIR / name).is_file():
             by_file.setdefault(name, []).append({"row_id": row.get("row_id"), "locus_ids": row.get("locus_ids"),
                                                  "role": row.get("role"), "date": row.get("date") or {},
-                                                 "work": row.get("work"), "author": row.get("author")})
+                                                 "work": row.get("work"), "author": row.get("author"),
+                                                 "edition_date": row.get("edition_date"), "voice_of": row.get("voice_of"),
+                                                 "documented_exchange": row.get("documented_exchange")})
     return by_file
 
 
@@ -65,3 +66,15 @@ def lens_ids(db_path: Path, rows: Mapping[str, Sequence[dict]], window_rows: Col
     finally:
         connection.close()
     return sorted(out)
+
+
+def rows_reached(db_path: Path, rows: Mapping[str, Sequence[dict]], ids: Collection[int]) -> dict[str, str]:
+    """The row each passage of the lens is bound to, by passage id."""
+    wanted = set(ids)
+    connection = sqlite3.connect(db_path)
+    try:
+        return {passage_id: bound_row(rows[file], locus)
+                for pid, passage_id, file, locus in connection.execute("SELECT id, passage_id, file, division_locus FROM passages")
+                if pid in wanted}
+    finally:
+        connection.close()

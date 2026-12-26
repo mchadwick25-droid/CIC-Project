@@ -8,7 +8,8 @@ For each pair, in order:
 3. speaker: the person whose words the quote is, as the text shows: the author in his own voice, or a person the passage quotes directly. Use the plain name the request offers when it fits.
 4. setting: who said it, to whom, on what occasion, and what it answers, as far as the passage and the text around it show. Each under 25 words. Leave a part empty when the text does not show it.
 5. claim: one sentence that begins "The passage shows that", saying what the quote holds that answers the question, and nothing more.
-6. years: the span of years in which the words were written or said, from the request's list of the work's dates. Copy it; do not work one out.
+   When the work quotes or retells someone, said_by names both: "Petilian, as Augustine quotes him"; "Donatists, as Augustine reports them".
+6. years: the span of years in which the words were first written or said. For the work's own voice, or when the text shows no other time, copy work_dates. When the passage quotes or retells words that the text shows to be from another time, give the time it shows. Leave both empty when work_dates is empty, or when the words are plainly older and the text gives no time. Never work out or guess a year.
 7. Write one JSON object in the request's reply_format to the reply path. Copy item_id exactly.
 
 Read only the list file and the request files. Write only the reply files. When finished, reply with one line: how many replies you wrote.

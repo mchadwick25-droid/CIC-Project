@@ -1195,7 +1195,7 @@ jobs:
           python-version: "3.11"
           cache: pip
       - run: pip install pytest pyyaml
-      - run: python -m pytest tools/tests/test_check_live_commentary.py tools/tests/test_check_live_commentary_scope.py tools/tests/test_check_paths.py tools/tests/test_live_watch.py tools/tests/test_check_spelling.py tools/tests/test_check_card_containment.py tools/tests/test_check_brief_craft.py tools/tests/test_check_live_commentary_gates.py tools/tests/test_check_live_commentary_library_sites.py tools/tests/test_check_open_gaps_numbers.py tools/tests/test_orientation_question_links.py tools/tests/test_repin_stale_worlds.py tools/tests/test_talk_page_conversation_bars.py tools/tests/test_talk_page_ours_param.py -q
+      - run: python -m pytest tools/tests/test_check_live_commentary.py tools/tests/test_check_live_commentary_scope.py tools/tests/test_check_paths.py tools/tests/test_live_watch.py tools/tests/test_check_spelling.py tools/tests/test_check_card_containment.py tools/tests/test_check_brief_craft.py tools/tests/test_check_live_commentary_gates.py tools/tests/test_check_live_commentary_library_sites.py tools/tests/test_check_open_gaps_numbers.py tools/tests/test_continuity.py tools/tests/test_orientation_question_links.py tools/tests/test_repin_stale_worlds.py tools/tests/test_talk_page_conversation_bars.py tools/tests/test_talk_page_ours_param.py -q
 
   docker-build:
     needs: changes

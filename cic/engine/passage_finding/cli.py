@@ -20,9 +20,10 @@ import json
 import sys
 from dataclasses import asdict
 from datetime import date
+from functools import lru_cache
 from pathlib import Path
 
-from . import gate, narrowing, net, proof, reader, texts
+from . import gate, narrowing, net, permission, proof, reader, texts
 from .paths import REPO_ROOT
 
 if str(REPO_ROOT) not in sys.path:
@@ -67,6 +68,7 @@ def _split(items: list, per: int) -> dict[str, list]:
     return {f"R{n + 1}": items[n::count] for n in range(count)}
 
 
+@lru_cache
 def _world(world: str) -> tuple[dict, dict]:
     from engine.m1.registry import load_registry
 
@@ -128,22 +130,28 @@ def cmd_net(args) -> int:
     from .search.meaning import VectorStore
     from .search.onnx_models import BgeSmallEmbedder
 
-    rows, window = _world(args.world)
+    from .search.lens import rows_reached
+
+    rows, _ = _world(args.world)
     models = Path(args.models)
     embedder = BgeSmallEmbedder(models / "bge-small-en-v1.5.onnx", models / "bge-small-en-v1.5.tokenizer.json")
-    allowed = net.window_rows(rows, window)
     search = Search(Path(args.db), args.world, embedder=embedder, rows=rows)
     full = VectorStore.load(VectorStore.folder_for(Path(args.vectors), Path(args.db), args.world, embedder.model_id, search.lens))
     if full is None:
         raise SystemExit("no vectors for this world's lens; build them first")
-    search = Search(Path(args.db), args.world, embedder=embedder, rows=rows, window_rows=allowed, store=full)
+    search.store = full
+    labels, reached = net.row_labels(rows), rows_reached(Path(args.db), rows, search.lens)
+    unreached = sorted(set(labels) - set(reached.values()))
     questions = net.load_questions(Path(args.questions))
     result = {"world": args.world, "questions_sha256": net.questions_digest(Path(args.questions)),
-              "searched_rows": len(allowed), "lens_passages": len(search.lens), "nets": {}}
+              "searched_rows": len(labels) - len(unreached), "unreached_rows": unreached,
+              "lens_passages": len(search.lens), "nets": {}, "labels": {}}
     for q in questions["questions"]:
         result["nets"][q["id"]] = [texts.get(Path(args.db), i).passage_id for i in net.cast(search, q)]
+    result["labels"] = {p: {"row_id": reached[p], **labels[reached[p]]} for p in sorted({p for ps in result["nets"].values() for p in ps})}
     _write(Path(args.out) / "net.json", result)
-    print(f"net: {len(result['nets'])} question(s), {len(allowed)} row(s), {len(search.lens)} passage(s) in the lens")
+    print(f"net: {len(result['nets'])} question(s), {result['searched_rows']} row(s), {len(search.lens)} passage(s) in the lens; "
+          f"{len(unreached)} row(s) with no passage to search")
     return 0
 
 
@@ -166,11 +174,22 @@ def cmd_read_export(args) -> int:
     return 0
 
 
-def _years_for(row: dict, window: dict) -> dict:
-    dated = row.get("date") or {}
-    if isinstance(dated.get("start"), int) and isinstance(dated.get("end"), int):
-        return {"from": max(dated["start"], window["start"]), "to": min(dated["end"], window["end"])}
-    return {}
+def work_dates(row: dict, window: dict) -> dict:
+    """The dates offered for words in the work's own voice: the book's, cut to the world's window where they meet.
+    A tradition's own undated book is offered the window; an undated outside book is offered nothing."""
+    dated = gate.carrier_date(row)
+    if dated is None:
+        return {"from": window["start"], "to": window["end"]} if row.get("role") == "tradition" else {}
+    if dated["end"] < window["start"] or dated["start"] > window["end"]:
+        return {"from": dated["start"], "to": dated["end"]}
+    return {"from": max(dated["start"], window["start"]), "to": min(dated["end"], window["end"])}
+
+
+def _settled(p: gate.Proposal, checks: list[dict], reply: dict | None) -> gate.Decision:
+    """The gate's decision on a proposal, then what kind of evidence it is and whether a Representative may use it."""
+    verdict = gate.parse_verdict(reply) if reply else None
+    decision = gate.decide(p, [gate.Check(**c) for c in checks], verdict)
+    return gate.settle(p, decision, verdict, gate.shelf_row(p, _world(p.world)[0]), permission.rules_for(p.world))
 
 
 def cmd_propose_export(args) -> int:
@@ -192,10 +211,10 @@ def cmd_propose_export(args) -> int:
         requests.append({"item_id": qid, "question": questions[qid]["wordings"][0], "work": row_id,
                          **texts.setting_of(Path(args.db), passage),
                          "speaker_names": sorted({proof.speaker_name(p.stem) for p in (Path(gate.RECORDS_DIR) / args.world / "figure").glob("*.md")}),
-                         "work_dates": _years_for(row, window) or {"from": window["start"], "to": window["end"]},
+                         "work_dates": work_dates(row, window),
                          "reply_format": {"item_id": "copy", "quote": "exact words", "speaker": "name",
                                           "setting": {f: "text or empty" for f in gate.SETTING_FIELDS}, "claim": "one sentence",
-                                          "years": {"from": "year", "to": "year"}}})
+                                          "years": {"from": "year or empty", "to": "year or empty"}}})
         picks[qid].update({"passage_id": pid, "row_id": row_id})
     _write(out / "picks.json", picks)
     _export(out / "propose", _split(requests, args.per_reader))
@@ -225,7 +244,7 @@ def cmd_gate_export(args) -> int:
     proposals, requests = {}, []
     for qid, reply in _replies(out / "propose").items():
         p = _proposal_from(qid, reply, picks[qid], db, args.world, sources)
-        checks = gate.code_checks(p, db, rows, window, sources)
+        checks = gate.code_checks(p, db, rows, sources)
         proposals[qid] = {"proposal": asdict(p), "checks": [asdict(c) for c in checks]}
         if all(c.ok for c in checks):
             requests.append(gate.reader_request(p, db, "", rows))
@@ -245,11 +264,10 @@ def cmd_narrow_export(args) -> int:
     replies = _replies(out / "gate")
     for qid, entry in proposals.items():
         p = gate.Proposal.from_dict(entry["proposal"])
-        verdict = gate.parse_verdict(replies[qid]) if qid in replies else None
-        decision = gate.decide(p, [gate.Check(**c) for c in entry["checks"]], verdict)
+        decision = _settled(p, entry["checks"], replies.get(qid))
         decisions[qid] = asdict(decision)
         if decision.outcome == "fail_claim":
-            requests.append(narrowing.request(p, db, verdict.note, verdict.unsupported_part))
+            requests.append(narrowing.request(p, db, decision.verdict["note"], decision.verdict["unsupported_part"]))
     _write(out / "gate_decisions.json", decisions)
     _export(out / "narrow", _split(requests, args.per_reader))
     return 0
@@ -267,7 +285,7 @@ def cmd_recheck_export(args) -> int:
         if new is None:
             narrowed[qid] = {"dropped": why}
             continue
-        checks = gate.code_checks(new, db, rows, window, sources)
+        checks = gate.code_checks(new, db, rows, sources)
         narrowed[qid] = {"proposal": asdict(new), "checks": [asdict(c) for c in checks]}
         if all(c.ok for c in checks):
             requests.append(gate.reader_request(new, db, "", rows))
@@ -295,12 +313,14 @@ def cmd_final(args) -> int:
             final[qid] = {"outcome": "none", "why": pick["reply"].get("why", "")}
         elif qid not in proposals:
             final[qid] = {"outcome": "no_proposal"}
-        elif decisions.get(qid, {}).get("outcome") == "pass":
-            final[qid] = {"outcome": "pass", "proposal": proposals[qid]["proposal"], "narrowed": False}
+        elif decisions.get(qid, {}).get("outcome") in ("pass", "evidence"):
+            final[qid] = {"outcome": decisions[qid]["outcome"], "proposal": proposals[qid]["proposal"], "narrowed": False,
+                          "evidence": decisions[qid]["evidence"]}
         elif qid in narrowed and "proposal" in narrowed[qid] and "dropped" not in narrowed[qid]:
             reply = rechecks.get(f"{qid}.n")
-            passed = reply is not None and gate.parse_verdict(reply).passed
-            final[qid] = ({"outcome": "pass", "proposal": narrowed[qid]["proposal"], "narrowed": True} if passed
+            again = _settled(gate.Proposal.from_dict(narrowed[qid]["proposal"]), narrowed[qid]["checks"], reply)
+            final[qid] = ({"outcome": again.outcome, "proposal": narrowed[qid]["proposal"], "narrowed": True, "evidence": again.evidence}
+                          if again.outcome in ("pass", "evidence")
                           else {"outcome": "dropped", "stage": "recheck", "note": (reply or {}).get("note", "unread")})
         else:
             d = decisions.get(qid, {})

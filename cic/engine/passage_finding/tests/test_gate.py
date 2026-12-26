@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pytest
 
-from cic.engine.passage_finding import gate, narrowing, net, proof, reader, texts
+from cic.engine.passage_finding import gate, narrowing, net, permission, proof, reader, texts
 from cic.engine.passage_finding.contract import Passage
 from cic.engine.passage_finding.tests.fixture_db import write_db
 
@@ -47,7 +47,7 @@ def _proposal(**over):
 
 
 def _checks(db, p, sources=None):
-    return {c.name: c for c in gate.code_checks(p, db, ROWS, WINDOW, sources or {})}
+    return {c.name: c for c in gate.code_checks(p, db, ROWS, sources or {})}
 
 
 def test_a_sound_proposal_passes_every_code_check(world):
@@ -75,10 +75,19 @@ def test_the_wrong_row_or_a_source_on_another_row_fails_the_work_check(world):
     assert _checks(world, _proposal(source_id="w.source.y"), {"w.source.y": {"shelf_row": "w.row"}})["work"].ok
 
 
-def test_years_outside_the_world_or_the_row_fail_the_dates_check(world):
-    assert not _checks(world, _proposal(years={"from": 200, "to": 210}))["dates"].ok
+def test_years_later_than_the_book_or_not_a_span_fail_the_dates_check(world):
     assert not _checks(world, _proposal(years={"from": 300, "to": 310}))["dates"].ok
-    assert not _checks(world, _proposal(years={}))["dates"].ok
+    assert not _checks(world, _proposal(years={"from": 265, "to": 260}))["dates"].ok
+    assert _checks(world, _proposal(years={"from": 200, "to": 210}))["dates"].ok
+    assert _checks(world, _proposal(years={}))["dates"].ok
+
+
+def test_years_outside_the_world_or_missing_are_still_refused_to_the_representative(world):
+    rules = permission.Rules(window=WINDOW, census_id="w", pairs={}, figures=frozenset())
+    row = ROWS["w_file.txt"][0]
+    assert permission.held_for("own words", "Pontius", {"from": 260, "to": 265}, row, rules) == []
+    assert permission.held_for("own words", "Pontius", {"from": 200, "to": 210}, row, rules)
+    assert permission.held_for("own words", "Pontius", {}, row, rules)
 
 
 def test_the_reader_request_holds_no_question_record_or_rank(world):
@@ -133,10 +142,10 @@ def test_the_strict_reader_shuffles_by_seed_and_keeps_only_sure_picks(world):
         reader.pick({"pick": "P99", "certainty": "sure"}, key)
 
 
-def test_the_net_searches_tradition_rows_inside_the_window_only():
+def test_the_net_searches_every_row_of_the_shelf():
     rows = {**ROWS, "old.txt": [{"row_id": "w.early", "role": "tradition", "date": {"start": 200, "end": 203}}],
             "undated.txt": [{"row_id": "w.undated", "role": "tradition", "date": {}}]}
-    assert net.window_rows(rows, WINDOW) == ["w.row", "w.undated"]
+    assert set(net.row_labels(rows)) == {"w.row", "w.scholar", "w.early", "w.undated"}
 
 
 def test_the_proof_needs_ninety_five_percent_and_every_item_read():

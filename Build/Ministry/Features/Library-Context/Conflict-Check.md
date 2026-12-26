@@ -1,4 +1,8 @@
-# Finding held texts that disagree with a claim: test of 2026-12-25
+# Finding held texts that disagree with a claim
+
+Two methods have been tested. The first is below; the second, of 2026-12-26, is at the end. Neither replaces the audit.
+
+## First method, 2026-12-25
 
 Step 1 of the project lead's order. Code: `conflicts.py` as it stood at `41efe206`; its work now sits in `Sandbox/library-release/check.py`. Every test item and answer: `Audit/conflict_test.json`.
 
@@ -56,3 +60,30 @@ A rival design let the reader run its own searches. On the same 75 development i
 - The held-back cases used here are now spent. 95 minor held-back cases and half the development set were not run.
 - The kinds in the ledger were matched by words: 59 serious, as reported, and 264 minor against the 273 reported. Four had no item to test.
 - Every judge was an AI reader. No person has checked the verdicts.
+
+## Second method, 2026-12-26
+
+A strong reader (Opus) searches as often as it needs, quotes what it finds, and code checks the quote. A second reader then tries to refute each report. Run by a session that did not know the first test existed. Every report, verdict and miss: `Audit/conflict_test_2.json`. Instructions: `Sandbox/library-release/briefs/`.
+
+| 36 records, 788 items | |
+|---|---|
+| Serious logged disputes reported | 19 of 30 (chance range about 46% to 78%) |
+| Minor logged disputes reported | 7 of 12 |
+| Quotations found at their line | 86 of 86 |
+| Reports called false by either of two judges | 3 of 86 |
+| Reports called false when read by hand | 2 of a seeded 12; 8 real but small, 2 important |
+
+**Against the first method.** On the 22 serious cases both ran, it reported 14 and the first 9, and it missed none the first found (p 0.06). The two totals, 19 of 30 and 12 of 34, are not alike: the first counts disputes made plain in finished wording, the second counts reports.
+
+**What made the difference is not known.** Both the reader's strength and its freedom to search changed. The first session tried free searching with a weaker reader: 16 of 23 against 14, for twice the tokens, and dropped it. On nine development records the weaker reader found 4 of 8 serious cases and the stronger 7 of 8.
+
+**What it misses.** Eight of the 11 missed turn on the wording of the text itself: a manuscript reading, a conjecture, a translator's choice. That grouping was made after the result.
+
+**Cost.** About 71,000 tokens a record for the reader (input, cache writes and output), against about 175,000 for all readers of the first method. The stronger reader costs more for each token.
+
+**Read with care.**
+- The cases were unseen by its readers but were not new: most had been used in the first test. All logged serious cases are now spent.
+- The judges are the same model as the reader, and were kinder than a reading by hand.
+- One dispute, the date of Anan-Isho's Syriac version, stands in both halves under different books, and is 2 of the 19.
+- It ran on its own word index, which is not kept: `check.py look` finds the same pages. The instructions now name that search and ask for the kind of testimony. In that form they have not been tested.
+- The separate index, test sheets and scoring code stay on `claude/exciting-feynman-egiyd3` (`7b076762`).

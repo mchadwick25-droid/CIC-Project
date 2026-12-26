@@ -56,6 +56,15 @@ class Shelf:
     vendored_files: frozenset[str] = field(default_factory=frozenset)
 
 
+def pair_rulings(pairs_list: list[dict]) -> dict[frozenset, dict]:
+    """PAIRS.yaml's raw `pairs` list, keyed by the two census ids."""
+    return {
+        frozenset({p["a"], p["b"]}): {key: p.get(key) for key in ("relation", "direction", "confidence")}
+        for p in pairs_list
+        if p.get("a") and p.get("b")
+    }
+
+
 def build_shelf(
     *,
     world_key: str,
@@ -94,24 +103,13 @@ def build_shelf(
             "documented_exchange": entry.get("documented_exchange"),
         }
 
-    pairs: dict[frozenset, dict] = {}
-    for p in pairs_list:
-        a, b = p.get("a"), p.get("b")
-        if not a or not b:
-            continue
-        pairs[frozenset({a, b})] = {
-            "relation": p.get("relation"),
-            "direction": p.get("direction"),
-            "confidence": p.get("confidence"),
-        }
-
     return Shelf(
         world_key=world_key,
         census_id=census_id,
         rows=rows,
         files=files,
         units=dict(units_by_file),
-        pairs=pairs,
+        pairs=pair_rulings(pairs_list),
         parties=dict(parties),
         vendored_files=frozenset(vendored_files),
     )

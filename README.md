@@ -50,7 +50,7 @@ production engine), `repin_stale_worlds.py`, `slim_map_data.mjs` and `validate-c
 root `tools/`, with the tests for them in `tools/tests/`. A few hand-run scripts also remain there
 (`build_answers_sidecar.py`, `build_search_index.mjs`, `cft_usage_report.py`, `check_brief_craft.py`,
 `check_tree_domains.mjs`, `cut_source_excerpts.py`, `verify_world_source_citations.py`,
-`verify_world_source_docs.py`); every other script moved to
+`verify_world_source_docs.py`), with `continuity.py`, which each session runs as it starts to find the current handoff; every other script moved to
 `Build/tools/` with the rest below.
 
 | entry | what it is |

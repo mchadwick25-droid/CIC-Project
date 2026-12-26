@@ -1,33 +1,25 @@
 """The wide net: for each question on the world's fixed list, word search and meaning search over the world's own shelf,
 merged, top twenty.
 
-The net searches only tradition rows whose dated window, where the row has one, overlaps the world's window. Scholarship
-and other context rows are never searched. Every wording of a question is a ranking of its own, by words and by meaning,
+The net searches every row of the shelf, whatever its role and whatever its date. A row's role and the date of the book
+go forward as labels and never decide what is searched. Every wording of a question is a ranking of its own, by words and by meaning,
 and the rankings are merged by reciprocal rank fusion. The net only proposes; a strict reader chooses.
 """
 import hashlib
 import json
 from pathlib import Path
 
+from . import gate
 from .search import fuse
 
 NET_SIZE = 20
 DEPTH = 100
 
 
-def window_rows(rows: dict, window: dict) -> list[str]:
-    """Row ids the net may search: tradition rows inside or overlapping the world's window, or with no dated window."""
-    out = []
-    for file_rows in rows.values():
-        for row in file_rows:
-            if row.get("role") != "tradition":
-                continue
-            dated = row.get("date") or {}
-            start, end = dated.get("start"), dated.get("end")
-            if isinstance(start, int) and isinstance(end, int) and (end < window["start"] or start > window["end"]):
-                continue
-            out.append(row["row_id"])
-    return sorted(out)
+def row_labels(rows: dict) -> dict[str, dict]:
+    """Every row of the shelf, with the role and the carrier's date a later step will want."""
+    return {row["row_id"]: {"role": row.get("role"), "carrier_date": gate.carrier_date(row) or gate.UNDATED}
+            for file_rows in rows.values() for row in file_rows if row.get("row_id")}
 
 
 def load_questions(path: Path) -> dict:
