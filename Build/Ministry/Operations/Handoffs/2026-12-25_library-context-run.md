@@ -1,52 +1,79 @@
-# Handoff — Library context records, section maps and search — 2026-12-25
+# Handoff — Library-Context — updated 2026-12-26
 
-From session: https://claude.ai/code/session_01JMNsSDXVv9HJYwiAYbPGiN · Workstream: Library-Context · Branch / PR: `claude/funny-gauss-mntbck`, https://github.com/mchadwick25-droid/CIC-Project/pull/2059 (draft)
+From session: https://claude.ai/code/session_01JMNsSCujbkD4aqd4jx8H1p · Workstream: Library-Context · Branch: `claude/youthful-mayer-jg9b8z`, no pull request. It builds on `claude/funny-gauss-mntbck`, https://github.com/mchadwick25-droid/CIC-Project/pull/2059 (draft). Nothing is merged, live or published.
 
-Read first: `Build/Ministry/Features/Library-Context/Report.md`, then `README.md` and `Brief.md` in the same folder. This page does not repeat them.
+Read first: this page, then `Build/Ministry/Features/Library-Context/Open-Gaps.md`. The folder's `README.md` lists the rest.
 
 ## 1. Done, and how it was checked
 
-| What was done | How it was checked |
+| What was done | How it was checked | Commit |
+|---|---|---|
+| 1,992 context records, 518 audited; 882 section maps; multilingual search | Earlier session. `Report.md`, `Audit/ledger.json`, `search/Report.md` | pull request 2059 |
+| Conflict check, and why it misses | Held-back tests. `Conflict-Check.md`, `Conflict-Diagnosis.md` | `41efe206` |
+| Library release: one relational file built from what is held, with links | Permanent ids unchanged; loads in PostgreSQL 16. `Phase-1/` | `59157e1b`, `7fb8a1f7` |
+| Production comparison, Donatist world | Blind judges, planted errors 20 of 20. `Production-Comparison/Results-World.md` | `d8a98105` |
+| Research comparison, Carthage 411 | Blind judges, planted errors 11 of 12. `Results-Research-411.md` | `cb8c0e2f` |
+| Lookup by founding question and sub-question | Every held link returned, none added. `Subject-Lookup/README.md` | `43f5c1e0` |
+| Seventeen works by Augustine shelved as an outside view on the Donatist shelf | 427 of 427 links kept; engine access check clean before and after. `Subject-Lookup/Shelving.md` | `f9a7d4c5` |
+
+Tests, 2026-12-26: 64 pass (`cd Sandbox && python3 -m pytest library-release/tests library-context`). 99 pass, in five minutes (`python3 -m pytest cic/engine/passage_finding/tests engine/m9/tests`). `python3 -m engine.m9.cli check` is clean. `python3 cic/engine/tests_corpus_map.py` passes. No failure is outstanding. No worker is running.
+
+**Results that did not succeed, kept as found**
+
+| Test | Result |
 |---|---|
-| 1,992 context records, all candidates | `python Sandbox/library-context/sheets.py check` passes on all; `Manifest.json` gives each record's review state; `Audit/ledger.json` holds every check, second reading and audit |
-| 518 of them independently audited, errors mended | `Audit/ledger.json`, `audit` entries |
-| 882 section maps | 72 files read by fresh readers: `navigation/independent_check.json` |
-| Multilingual search | Blind-graded: `search/Report.md` and the files beside it |
-| Export for other platforms | `python Sandbox/library-context/export.py --coverage` |
-| Tests | 18, 34 and 35 pass in the three Sandbox folders, run in the session. The pull request's own checks do not run them: they skip Sandbox code |
+| Conflict check, first method | 12 of 34 serious disputes made plain |
+| Phase 1, sealed test | right passage 47 to 49 of 88; the mark was 12 points: missed |
+| Phase 1, corrected test | 35 to 32 of 90: missed. The card step was removed |
+| Library in world production | no threshold met; inside the noise. Extra tools pointed to 6 of 88 passages |
+| Library in research | two extra finds, both by multilingual search; judges split |
 
-## 2. Not done
+## 2. Approved, proposed, unresolved
 
-- 1,474 records have no independent audit. 289 of them are in texts the built worlds use. About 1 in 5 should be expected to hold a serious error, more in era 7.
-- About 1,180 of the traditions' own works have no record, mostly eras 7 to 10. Bulk production is stopped by Mark's order below.
-- Up to three parts of two books were skipped by a name collision: Malech's history and the Morebath accounts.
-- Whether the records improve a story or an answer has not been tested.
-- Place, genre, source type and most works' own dates are still sentences, not values.
+**Approved by Mark, 2026-12-25 and 26**
+- Phase 2 of the connected Library is paused as designed. Conflict detection stays an unresolved engineering problem.
+- The Donatist correction stands. All other shelving corrections are paused.
+- The architectural direction on evidence: `Build/worlds/_cross-world/LIBRARY-DECISION-LOG.md`, 2026-12-26, last entry.
+
+**Proposed, not approved**
+- The passage-finding change, its tests, and who decides what: `Open-Gaps.md`, gap 3.
+- 144 `voice_of` values: `Subject-Lookup/voice_of-proposals.csv`.
+- Links for the 20 founding questions: `Subject-Lookup/Shelving.md`.
+- Not writing the two Carthage stories: the research gave no sign they would show more.
+
+**Unresolved**
+- 29 suspected shelving errors: `Subject-Lookup/suspected-shelving.csv`. One session's reading.
+- Finding texts that disagree with a claim: gap 1. Thin links inside a world: gap 7.
+- Whether built records, briefs or stories lean on an opponent's charge: gap 8. Not examined.
+- 1,474 context records have no independent audit. About 1 in 5 should be expected to hold a serious error.
 
 ## 3. Re-check before you trust it
 
-- Any record you will write from — open its anchors in the text, or audit it with `audit.workflow.js`.
-- The end of any section map — about 1 in 10 is wrong.
-- The Latin and Greek search figures — few passages had vectors, and the question pairs were read only at their openings.
-- The final checks on the pull request — two were still running when this was written.
+- The 29 and the 73 Donatist records in gap 8 — open the row and the passage. Counts come from code; the judgement does not.
+- Any context record you write from — open its lines. A speaker is named as the record names them.
+- The lookup's "author" and "quoted or retold" readings — rules on a phrase; about 5 in 100 doubtful.
+- Not saved outside the container: the built release (`build.py`, 15 seconds), the multilingual index of the Donatist texts (`Sandbox/library-search`, about two and a half hours of machine time), the lead finder's index (`cic/engine/corpus_index.py --build`, about ten minutes), and the workers' transcripts.
 
 ## 4. Waiting on Mark
 
-- Whether, and how, any of this becomes canonical. The bulk work was an isolated exception to the ruling of 2026-11-16 on finding guides and does not change it.
-- Which story and which world to use for step 2.
+1. Whether to build the passage-finding change (gap 3). Everything below waits on it or gains from it.
+2. Documented dates for undated outside sources such as Optatus and the 411 acts, so that the finder may search them.
+3. The first tradition pair and exchange rulings. Donatists and Catholics are the natural first pair, with 95 waived findings.
+4. The 29 shelf rows, starting with Pelagianism (14).
+5. The founding-question links: seven by id, thirteen by choice.
+6. Four pairs of answers for a blind reading, in the report "Donatist world comparison: results". Optional.
 
-Ruled, not waiting: today's search stays. The question C14-15 and its group C14.S9 are for testing the safety process and are never searched or linked; `sheets.py` refuses the link. The move of the source texts to S3 is to be weighed after this run; code and records stay on GitHub.
+## 5. Next step, and what depends on what
 
-## 5. Next step
+1. Rule on gap 3. Build it in code with tests 1 to 8, changing `net.py`, `gate.py` and the reader's brief. No model run.
+2. Approve and run the small proof (test 9).
+3. Correct the 29 rows. After step 1 nothing is hidden by a correction. Before it, each correction takes opponents' quotations out of passage-finding.
+4. Fill `voice_of` from the approved proposals; rule the first pair; watch the waived count fall. The waivers end on 2027-03-15.
+5. Read the Donatist records in gap 8, the twelve that rest on Augustine alone first.
+6. Run passage-finding on the Donatist world.
 
-Mark's order, 2026-12-25: (1) improve automated detection of conflicting historical evidence; (2) show whether the Library improves an actual story and a conversation world; (3) measure quality, production time and cost; (4) resume larger-scale production only once those results justify it.
-
-Start with (1). Take from `Audit/ledger.json` the audit errors whose kind speaks of a dispute: 59 serious, 273 minor. Each has the fault, the proving lines and the fix. Split them by a fixed seed before designing anything, and hold part back. The records themselves are already mended, so take the faulty wording from the ledger's `what`, or from the record's earlier version in git. Build a step that, for one claim, searches the other held texts for a differing view, and measure catches and false alarms on the held-back part. Add claims that audits found sound as the control.
-
-Not kept outside the session's container: evidence packs (`packs.py` makes them again), the search index, vectors and models (`Sandbox/library-search`, commands in `search/Report.md`), and the agents' transcripts (`batches.py added` needs those of its own run).
-
-Lessons that cost something: do not start two lanes on overlapping ranges of one list. Tell auditors which faults to look for; the untold ones reported 0.3% where the told ones found 1.0 to 1.6%. A point a checker adds needs its own second reader.
+The founding-question links depend on nothing and can be done at any time.
 
 ## 6. Spend
 
-Allowance share used: Mark read 87% at about 19:05 UTC; about 50 million tokens followed. Record lanes used about 635 million tokens in all, as far as reported. Metered: none.
+Experiment cap 4,800,000 allowance tokens (input, cache writes and output; cache reads apart). Used: world comparison 1,786,304; Carthage research 2,468,391, of which 344,559 is a first run set aside; lookup, shelving and this handoff about 380,000. Total about 4,630,000. Left: about 170,000. Metered: none. Any increase needs Mark's authorization.

@@ -1065,3 +1065,9 @@ The census gains `armenian-christianity-before-the-bagratids` (II.19, c. 554-884
 **What changed.** Fourteen are also `latin-pastoral-congregational-christianity`'s own. That row keeps its id and its role; the Donatist placement has a row of its own with the next free suffix. The other three (Psalmus contra Partem Donati, Contra Fulgentium, and the whole-file Migne PL 43 row) stand on `donatism` alone and keep their ids. No work left the shelf. No Donatist record names any of the seventeen rows.
 
 **Left as they are.** Whether those three should also stand on the Latin pastoral shelf, and the Acts of the Council of Carthage under Cyprian (256), `tradition` in its npnf214 row and `antecedent` in its other two. `voice_of` is not filled.
+
+## 2026-12-26 — Evidence stays findable wherever it survives; further shelving corrections paused
+
+**Ruling.** Mark, 2026-12-26: "Historical evidence must remain discoverable wherever it survives. Document authorship, historical speaker, subject tradition and evidentiary authority are separate considerations. An opponent's work may preserve a tradition's own words. Those words must remain discoverable, with their context and transmission acknowledged. Distinguish direct testimony, preserved quotations, reported testimony, accusations, external observations and scholarly interpretation. An opponent's characterization or accusation must never automatically become that tradition's own testimony. A book should be classified according to its origin. A passage should be discoverable according to its content. Its evidentiary value should reflect whose testimony it preserves and how it was transmitted."
+
+**Paused.** Shelving corrections beyond the seventeen, Pelagianism included, until the passage-finding restriction is settled. The Donatist correction stands. What the restriction is, and the change proposed: `Build/Ministry/Features/Library-Context/Open-Gaps.md`, gap 3.

@@ -17,7 +17,7 @@ Context and navigation for the texts the Library already holds, so that story wr
 | `Production-Comparison/` | Whether the Library improves real production: plan, results, data. |
 | `Subject-Lookup/` | Ask the Library by question: how, what it covers, what it cannot say; whose book and whose voice. |
 | `Subject-Retrieval-Assessment.md` | What already lets us find evidence by subject, and what is not joined. |
-| `Open-Gaps.md` | What is unresolved or paused. |
+| `Open-Gaps.md` | What is unresolved, paused or proposed, the passage-finding change among it. The current handoff is `Build/Ministry/Operations/Handoffs/2026-12-25_library-context-run.md`. |
 | `Manifest.json` | What has been done and how far each work was checked. |
 | `Sandbox/library-release/`, `Sandbox/library-context/`, `Sandbox/library-search/`, `Sandbox/library-navigation/` | The code. |
 
