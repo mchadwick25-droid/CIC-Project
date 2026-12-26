@@ -34,9 +34,9 @@ Tests, 2026-12-26: 64 pass (`cd Sandbox && python3 -m pytest library-release/tes
 - Phase 2 of the connected Library is paused as designed. Conflict detection stays an unresolved engineering problem.
 - The Donatist correction stands. All other shelving corrections are paused.
 - The architectural direction on evidence: `Build/worlds/_cross-world/LIBRARY-DECISION-LOG.md`, 2026-12-26, last entry.
+- The passage-finding change, with two refinements: later books must not hide earlier testimony, and indirect testimony is kept as attributed evidence. Design and tests: `Open-Gaps.md`, gap 3. Approved to build in the next development window, not in the remaining allowance.
 
 **Proposed, not approved**
-- The passage-finding change, its tests, and who decides what: `Open-Gaps.md`, gap 3.
 - 144 `voice_of` values: `Subject-Lookup/voice_of-proposals.csv`.
 - Links for the 20 founding questions: `Subject-Lookup/Shelving.md`.
 - Not writing the two Carthage stories: the research gave no sign they would show more.
@@ -56,8 +56,8 @@ Tests, 2026-12-26: 64 pass (`cd Sandbox && python3 -m pytest library-release/tes
 
 ## 4. Waiting on Mark
 
-1. Whether to build the passage-finding change (gap 3). Everything below waits on it or gains from it.
-2. Documented dates for undated outside sources such as Optatus and the 411 acts, so that the finder may search them.
+1. An allowance for the next development window. The passage-finding change needs no model run; its proof with readers needs its own approval.
+2. Whether passage-finding may search modern scholarship as leads, now that every row is to be searched (gap 3, "To settle when building").
 3. The first tradition pair and exchange rulings. Donatists and Catholics are the natural first pair, with 95 waived findings.
 4. The 29 shelf rows, starting with Pelagianism (14).
 5. The founding-question links: seven by id, thirteen by choice.
@@ -65,8 +65,8 @@ Tests, 2026-12-26: 64 pass (`cd Sandbox && python3 -m pytest library-release/tes
 
 ## 5. Next step, and what depends on what
 
-1. Rule on gap 3. Build it in code with tests 1 to 8, changing `net.py`, `gate.py` and the reader's brief. No model run.
-2. Approve and run the small proof (test 9).
+1. Build gap 3 in code, on the isolated branch: `net.py`, `gate.py`, the reader's brief, and the code tests in its table. Write the tests first. No model run.
+2. With approval, run the small proof with readers (last line of the table).
 3. Correct the 29 rows. After step 1 nothing is hidden by a correction. Before it, each correction takes opponents' quotations out of passage-finding.
 4. Fill `voice_of` from the approved proposals; rule the first pair; watch the waived count fall. The waivers end on 2027-03-15.
 5. Read the Donatist records in gap 8, the twelve that rest on Augustine alone first.
@@ -76,4 +76,4 @@ The founding-question links depend on nothing and can be done at any time.
 
 ## 6. Spend
 
-Experiment cap 4,800,000 allowance tokens (input, cache writes and output; cache reads apart). Used: world comparison 1,786,304; Carthage research 2,468,391, of which 344,559 is a first run set aside; lookup, shelving and this handoff about 380,000. Total about 4,630,000. Left: about 170,000. Metered: none. Any increase needs Mark's authorization.
+Experiment cap 4,800,000 allowance tokens (input, cache writes and output; cache reads apart). Used: world comparison 1,786,304; Carthage research 2,468,391, of which 344,559 is a first run set aside; lookup, shelving and this handoff about 420,000. Total about 4,670,000. Left: about 130,000. Metered: none. Any increase needs Mark's authorization.

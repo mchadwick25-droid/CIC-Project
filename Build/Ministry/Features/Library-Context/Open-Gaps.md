@@ -21,47 +21,55 @@ Append only. Numbers never change.
 
 Paused by the project lead as designed. The release, its links and the lookup are kept (`Sandbox/library-release/`).
 
-## 3. Passage-finding cannot see an opponent's book — open, remedy proposed (2026-12-26)
+## 3. Passage-finding cannot see an opponent's book, or a later one — direction approved, not built (2026-12-26)
 
-**Verified.** Two lines in one component impose it: `cic/engine/passage_finding/net.py:23` searches only rows with role `tradition`, and `gate.py:138` accepts only those. Nothing else in the engine stops discovery. The question lookup (`Sandbox/library-release/ask.py`) already finds such passages.
+**Verified.** Two lines in one component impose it: `cic/engine/passage_finding/net.py:23` searches only rows with role `tradition`, and `gate.py:138` accepts only those. Two more stop a later book: `net.py:27` drops a row dated outside the world's window, and `gate.py:162` fails testimony whose years miss the book's own. Nothing else in the engine stops discovery. The question lookup (`Sandbox/library-release/ask.py`) already finds such passages.
 
 **Direction (project lead, 2026-12-26):** a book is classified by its origin, a passage found by its content, and its evidence weighed by whose testimony it keeps and how that reached us. Full text: `Build/worlds/_cross-world/LIBRARY-DECISION-LOG.md`.
 
-**Simplest change, proposed, not built.** Separate finding from voicing. No new field, index or shelf role.
+**The change, approved in direction with two refinements, not built.** Keep three questions apart. No new field, index or shelf role.
 
-1. *Net.* Also search `context` rows whose own date falls in the world's window. A row with no date stays out, which keeps modern scholars out. 13 of the 42 Donatist context rows are dated; Optatus and the 411 acts are not, and need a documented date first.
-2. *Reader.* The blind reader already says who speaks. Ask one thing more, in a fixed list: the speaker's words quoted; retold by another; a charge or description by an outsider; an editor or scholar.
-3. *Gate.* From a `context` row, only words quoted from a named speaker who is not the book's author may go forward as that tradition's testimony. Retold words go forward as reported, never as a quotation. A charge or description goes forward only as an outside view.
-4. *Record.* The draft says who carried the words in `setting.said_by`, as in "Petilian, as Augustine quotes him". It is `etic` until the engine's `voicing-pair` check clears it.
+1. *Can a researcher find it?* The net searches every row on the shelf, whatever its role or date, dated or not. It hands on the row's role and date as labels, never as a filter.
+2. *What is it, and how far may it be trusted?* The blind reader already says who speaks. Ask one thing more, from a fixed list: the speaker's own words; their words quoted by another; their words retold; a charge or description by an outsider; an editor or scholar; cannot tell. Weigh it with the five confidence levels and the setting a proposal already has.
+3. *May a Representative use it?* Only here do the world's years and voicing rules apply, as they do now: `gate.py` for the years, `voicing-pair` for the voice, `etic` until both clear.
+
+**Two dates, never one.** The date of the testimony is the proposal's `years`, tested against the world's window. The date of the carrier is the shelf row's `date`; the edition's is `edition_date`, where given. The testimony may be older than its carrier: `gate.py:162` must allow it, and must refuse testimony younger than its carrier. A carrier with no date is searched and reported as undated.
+
+**Indirect testimony is kept.** Words retold go forward as attributed evidence, with who retold them, and never as a quotation. They are not raised to direct testimony and not thrown away. A charge is kept as an outside view. "Cannot tell" is kept with its doubt shown. `setting.said_by` names the carrier: "Petilian, as Augustine quotes him"; "Donatists, as Augustine reports them".
+
+**To settle when building.** Today's rule never searches scholarship (System Hub Decision Log, 2026-12-16), and 1,865 of 2,097 outside-view rows carry no date to tell a modern scholar from an ancient one. Searching every row therefore finds scholars too. The reader's "editor or scholar" keeps them from passing as testimony; the rule that no scholar's words enter a record stays.
 
 **Are the existing parts enough?**
 
 | Part | Enough? |
 |---|---|
-| Speaker in context records | For finding, yes: every passage names one. For kind of testimony, no: 4,196 of 13,752 do not say if words are quoted or retold. A reader must settle those it uses |
+| Speaker in context records | For finding, yes: every passage names one. For kind of testimony, no: 4,196 of 13,752 do not say if words are quoted or retold. A reader must settle the ones used |
 | Speaker's tradition | Not a field, and none is needed. A quote record already ties a speaker (`speaker_or_author`) to a world (`world_id`), and a reader approved it |
 | `voice_of` | Yes, for its own job: whose voice the book speaks in. It says nothing of people quoted |
 | `PAIRS.yaml`, `documented_exchange` | Yes in design, empty in fact. Without them no opponent's book can be voiced |
-| `voicing-pair` | Sound for a book. It does not see whether the cited passage is a quotation or the opponent's own charge. The reader in step 2 is the only guard for that |
+| `voicing-pair` | Sound for a book. It does not see whether the cited passage is a quotation or the opponent's own charge. The reader is the only guard for that |
 | The 95% proof | Not yet. It draws on a world's own reviewed quotes; the Donatists have 5. It also has no planted charge passed off as testimony |
 
-**Regression tests, proposed.** Code only, except the last.
+**Regression tests to build.** The cases are existing evidence. Code tests feed the gate a fixed reader's reply; the last line needs readers.
 
-1. Latin Pastoral's net gives the same passages before and after.
-2. Donatist finds: Petilian on free will and on the Jews and Pilate (`npnf104_augustine-anti-manichaean-anti-donatist.xml` 17458, 17638), Gaudentius quoted and answered (`LW-00280/p8`).
-3. Pelagian finds, same shape: Augustine quoting Pelagius on free will (`LW-00449/p2`), Coelestius (`LW-00449/p6`), Julian (`LW-00442/p1`). The context records hold 13 such Pelagian passages and 23 Donatist ones.
-4. Augustine's own words on the Donatist shelf are never offered as Donatist testimony: 23 passages.
-5. A quoted passage from a `context` row cannot leave the gate `emic` while the pair or the exchange is unruled.
-6. An undated `context` row (Monceaux) is not searched.
-7. Changing a row's role changes how a passage may be used, never whether the lookup finds it. The 427 Donatist links are the baseline.
-8. A quoted passage names its carrier in `setting.said_by`.
-9. *With readers, a small paid-by-allowance run needing approval:* the proof, with planted charges given as testimony, and with known traps: Augustine telling Gaudentius what the Donatists complain of (`augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt` 76784), which is a retelling and not their words; Isaac's words labelled Marculus's (`monumenta-vetera-donatistarum_migne-pl8.txt` 1758), Tyconius without his "non" (`tyconius_liber-regularum_burkitt1894.txt` 8141-8143), and Pilate's wish in the English against the Latin.
+| Covers | Case | Must happen |
+|---|---|---|
+| Direct testimony | A Donatist sermon or martyr account (`monumenta-vetera-donatistarum_migne-pl8.txt`); Pelagius to Demetrias | goes forward as now; Latin Pastoral's finds all kept |
+| Quotation kept by an opponent | Petilian on free will and on Pilate (`npnf104_augustine-anti-manichaean-anti-donatist.xml` 17458, 17638); Gaudentius (`LW-00280/p8`); Pelagius (`LW-00449/p2`), Coelestius (`LW-00449/p6`), Julian (`LW-00442/p1`) | found; quoted; carrier named; `etic` until the pair and the exchange are ruled |
+| Opponent's paraphrase | Augustine telling Gaudentius what the Donatists complain of (`augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt` 76784) | kept as retold; refused as a quotation |
+| Charge given as testimony | Augustine's own words on the Donatist shelf (23 passages) | never Donatist testimony; kept as an outside view |
+| Later book, earlier testimony | Melito, as Eusebius quotes him (`LW-00176/p4`) | found though the book is later; the testimony's years are tested, not the book's |
+| Editor taken for a speaker | Monceaux; an editor's note in Petschenig | labelled editor or scholar; refused as testimony |
+| Uncertain attribution | The Isaac passage headed Marculus (`monumenta-vetera-donatistarum_migne-pl8.txt` 1758); the reply to Fulgentius, printed as not Augustine's | the doubt is carried; no name is made certain |
+| Later knowledge in an earlier world | Testimony whose own years fall after the world's window | a researcher finds it; the gate refuses it to the Representative |
+| Shelving | Change a row's role | what may be done with a passage changes; whether it is found does not. The 427 Donatist links are the baseline |
+| *With readers, needs approval* | The 95% proof with planted charges, paraphrases and editors' notes; Tyconius without his "non" (`tyconius_liber-regularum_burkitt1894.txt` 8141-8143); Pilate's wish, English against Latin | the reader catches them |
 
 **What code may do, and what a person or an independent reader must.**
 
 | Code | Independent reader | Project lead |
 |---|---|---|
-| Search dated outside rows; hold the gate's rules; propose `voice_of` where one shelf claims the work; run the shelf scan; carry a role change already approved | Who speaks, and whether quoted, retold or charged; whether a claim fits the passage | Shelf corrections; which traditions knew one another; which works were part of the exchange; Frozen or live changes |
+| Search every row and label it; hold the gate's rules; propose `voice_of` where one shelf claims the work; run the shelf scan; carry a role change already approved | Who speaks, and whether quoted, retold or charged; whether a claim fits the passage | Shelf corrections; which traditions knew one another; which works were part of the exchange; Frozen or live changes |
 
 ## 4. Similar shelving on other shelves — paused (2026-12-26)
 
