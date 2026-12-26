@@ -14,9 +14,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: desert.source.apophthegmata-patrum
-  locus: "scattered sayings across named elders, regardless of settlement"
+  locus: "scattered sayings; ch. II no. 88 (Agathon), no. 102 (Poemen on fasting), ch. IX no. 447 (Ammon turns an old man from extreme plans) (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 232, 260, 966); Questions and Answers no. 31 (fasting, works and watching help when mingled with discretion; line 1436)"
+  license: public-domain
 - source_id: desert.source.cassian-conferences
-  locus: "Conference II (On Discretion) - Cassian's record of the teaching, export screen applies"
+  locus: "Conference II (On Discretion) - Cassian's record of the teaching, export screen applies; II.2 (Antony: discretion alone was wanting; cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 27236-27252), II.4 (the mother of all virtues, their guardian and regulator; lines 27338-27346), II.10 (not to trust at all in your own judgment; lines 27530-27537); Institutes preface (a new establishment in the West, in the parts of Gaul; lines 16521-16523)"
   license: public-domain
 retrieval:
   tier: 1
@@ -47,34 +48,17 @@ false_friend:
 - trusting your gut
 - private intuition
 senses:
-  informational: "The capacity to judge rightly - which thought is which, how much discipline a given person can bear, which authority to follow. It recurs across named elders in the sayings tradition regardless of settlement, and it is the mechanism by which every other practice was calibrated: this world's formation had no fixed syllabus, so discernment did the work a curriculum does elsewhere."
-  evidential: "Attested across the sayings tradition - itself filtered through later, anonymous compilers who arranged and selected what survives, so how far the pattern crossing settlement lines reflects the settlements themselves and how far it reflects the compilers' own hand is not settled. Cassian, writing decades later in Latin for a Gallic audience, devotes a whole Conference to it as the teaching he received in Egypt. A recurring narrative pattern carries it: an eager newcomer asks an elder for an extreme practice and is redirected toward something more moderate - not less asceticism, but discerned asceticism."
+  informational: "The capacity to judge rightly - which thought is which, how much discipline a given person can bear, which authority to follow. It recurs across the sayings of the elders. It is the means by which every other practice was measured. In Cassian's Conference, Abbot Moses calls it the mother of all the virtues and their guardian. He says it leads a monk by fixed stages to God."
+  evidential: "The sayings of our elders teach it: fasting, work and watching help a person only when they are mingled with discernment. Later hands gathered those sayings and set them in order. Cassian, writing decades later in Latin for a Gallic audience, devotes a whole Conference to it as the teaching he received in Egypt. A recurring narrative pattern carries it: a monk asks an elder about a hard practice and is turned toward a more modest one - not less asceticism, but discerned asceticism."
   personal: You learned discernment under an elder's eye. It aimed first at self-deception, because your own judgment is what excess and vanity spoil. It was there to stop you trusting yourself without question.
   translational: Not a gut feeling, and not a private hunch. It was closer to trained clinical judgment, formed with other people and wary of its own confidence.
 quick_meaning: "Judging rightly - how much, for whom, and whether you are fooling yourself."
 distortion_risk: medium
 use_note:
-  means: "Diakrisis meant the trained skill of judging rightly between thoughts, practices, and counsels, and it did the work of a curriculum in this world."
+  means: "Diakrisis meant the trained skill of judging rightly between thoughts, deeds, and counsels, and it guided and weighed all our other ways."
   not_for:
     - "Hearing it as gut feeling or private spiritual intuition"
-    - "Attributing the phrase mother of all virtues to Cassian, a claim we do not make"
     - "Presenting Cassian's Conference II as a transcript of what Egyptian elders said"
   years: {from: 320, to: 430}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_06 SS1.5 (Tier 1; anchors gravity 5) and Doc_05
-SS11's ecological-hub finding (diakrisis is the most cross-referenced
-term in the lexicon - reflected in this record's six relations, the
-graph's hub). The fabricated "mother of all virtues"/Cassian
-attribution is deliberately not reintroduced; Conference II is cited
-as Cassian's record of the teaching, no epithet claimed.
-
-The Cassian export screen - retrospective Latin curation, decades
-later, for a new audience - is stated in the evidential sense itself,
-where the Conference is actually cited, not only as a locus label. The
-informational sense's claim that this recurs "regardless of settlement"
-rests on the sayings collection, whose own source record states every
-citation carries the compiler screen (selection, arrangement, and
-possible cross-strand harmonization are the editors' work); that
-caveat is carried in the evidential sense, matching xeniteia's phrasing
-for the same source.

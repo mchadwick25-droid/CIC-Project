@@ -25,7 +25,7 @@ use_note:
     - "a claim that the people held a formal ballot"
     - "a claim that the people always prevailed"
   years: {from: 246, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -39,10 +39,14 @@ confidence:
     handle, and whether plebs becomes the world word is not settled.'
 sources:
 - source_id: lpc.source.cyprian-epistles
-  locus: Epistle XXXIX, addressed to the people concerning five schismatic presbyters
+  locus: Epistle XXXIX, addressed to the people concerning five schismatic presbyters; Epistle LXVII 5 --
+    the neighboring bishops assemble with the people, and 'the bishop should be chosen in the presence
+    of the people', by the suffrage of the whole brotherhood and the sentence of the bishops; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
+    lines 37556-37570
   license: public-domain
 - source_id: lpc.source.augustine-general-correspondence
-  locus: Letter CXXVI 1, the Hippo crowd; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44486-44507
+  locus: Letter CXXVI 1, the Hippo crowd; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44486-44507; Letter CXXVI 7 -- Pinianus's 'riches so great' kindled the people's admiration; lines 44670-44687;
+    Letter CXXV, salutation -- Alypius, Augustine's 'Partner in the Priestly Office'; lines 44277-44280
   license: public-domain
 - source_id: lpc.source.augustine-general-correspondence
   locus: Letter XXXI 4, Augustine's own account of accepting the episcopate -- 'the love of Valerius and the importunity of the people'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 25850-25858
@@ -69,21 +73,21 @@ senses:
     wealthy man made their presbyter and did not get the ordination; they clamored, they abused another bishop present,
     and when told the bishop was bound by a promise they grew still more excited, calculating the promise
     might break. He held his ground. Real leverage, loudly exercised, and finally bounded by one man's
-    refusal -- that is the shape of it. This is the active face of the flock and the ground of suffrage.
+    refusal -- that is the shape of it. This is the flock in action, and the same people whose voice
+    puts men into office.
   evidential: Epistle XXXIX is addressed to the people concerning five schismatic presbyters; Letter CXXVI carries the Hippo episode, re-verified at source; Letter XXXI, Augustine's own account, cites 'the love of Valerius and the importunity of the people.' In the vendored English edition of Cyprian the Latin plebs occurs
     only three times, all inside the 19th-century editor's own prose. Cyprian's Latin letters do use
     it in running text, so 'the people' is the English volume's recurring rendering and a working handle,
     not a settled headword.
   translational: A modern listener may hear either a passive congregation or a modern democratic electorate
-    with formal voting rights. Neither is right. A corporate body whose consent and demand genuinely constitute
-    a call to office, and which can be exerted disruptively, but which holds no procedural mechanism and
-    can still be refused.
+    with formal voting rights. Neither is right. We mean a body whose consent and demand truly call a man
+    to office. It can press hard, even with uproar. When a bishop is chosen, its voice works within
+    our custom, with the nearby bishops gathered. It can still be refused.
   heard_today: A modern listener may hear either a passive congregation or a modern democratic electorate
     with formal voting rights.
-  meant_here: We mean a corporate body whose consent and demand genuinely constitute a call to office,
-    and which can be exerted disruptively, but which holds no procedural mechanism and can still be
-    refused.
+  meant_here: We mean a body whose consent and demand truly call a man to office. It can press hard,
+    even with uproar. When a bishop is chosen, its voice works within our custom, with the nearby bishops
+    gathered. It can still be refused.
 quick_meaning: For us, 'the people' names the congregation when it acts. They consent, they demand, and
   they elect -- unlike the flock, which is the congregation being cared for.
 ---
-Re-derived from Doc_03 Section A (candidate roster, Tier 2 -- 'supporting and disambiguating the suffrage entry') and Doc_06 SS2's own Tier 2 confirmation, plus Lexicon-Chunks/lpclex010_the-people.md. Relations: five terms per this term's own Related-Terms line.

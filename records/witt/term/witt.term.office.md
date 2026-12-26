@@ -63,8 +63,8 @@ senses:
     is a peasant or a townsman like the rest'' -- against the claim of an indelible clerical character.
     ''A cobbler, a smith, a farmer, each has the work and office of his trade.'' Even God''s Spirit, we
     say, has ''His office.'''
-  evidential: Attested at the founder's own argument and the confession's continued use of the word for
-    the two governments' distinct powers.
+  evidential: We say it in our founder's own argument. Our confession also uses the word for the separate
+    powers of the two governments.
   personal: 'This word refuses any permanent clerical rank: a function held for a time, held by pastor,
     cobbler and prince alike.'
   translational: 'Do not hear ''office'' as rank or a physical position: we mean a function held for a
@@ -77,8 +77,5 @@ use_note:
     - "'office' as a position of rank or a physical room"
     - "the priesthood claim itself"
   years: {from: 1520, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 6.3 (office / office-holder, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][TC][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

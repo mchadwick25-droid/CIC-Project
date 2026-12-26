@@ -20,23 +20,27 @@ sources:
 - source_id: desert.source.athanasius-vita-antonii
   locus: "SS68 - Athanasius narrating that Antony 'never held communion with the Meletian schismatics, knowing their wickedness and apostacy from the beginning'; SS89 - Athanasius narrating Antony's own deathbed exhortation to 'have nought to do with the Meletian schismatics, for you know their wicked and profane character'"
   license: public-domain
+- source_id: desert.source.bell-jews-christians-egypt
+  locus: "the Melitian monks of the London papyri: Pageus, priest, and the monastery of monks called Hathor in the eastern desert of the Upper Cynopolite nome, with its priors, a deputy chosen by the monks, and stewards, in the contract of 334 (cic/texts/bell_jews-christians-egypt-meletian-papyri_1924.txt, lines 3897-3917); Bell's summary of the letters on the Meletian monks' common life (lines 3520-3530); Meletian monks still traced centuries later (lines 3382-3404); Bell's account of the charges the Meletians brought against Athanasius (lines 3615-3631) and of his reprisals against them (lines 3676-3692); the letter of Callistus, in which the adherents of Athanasius beat Meletian monks and confine their bishops (lines 4686-4740)"
+  license: public-domain
 - source_id: desert.source.apophthegmata-patrum
   locus: "the sayings tradition's own comparable silence about Melitian ascetics as a named, ongoing presence (compiler-mediated, per this source's own compiler screen)"
+  license: public-domain
 name: "The Melitian schism as a persistent, doctrinally distinct rival ascetic movement [2A - ongoing/external]"
 kind: ongoing
-description: "The Melitians were a rival ascetic movement, separate from the Nicene church this world's own writings come from.
-  Throughout their active life they occupied the same land and the same social world as this world's own Nicene
+description: "The Melitians were a rival church body in Egypt, separate from the Nicene church this world's own writings come from.
+  They had monks of their own. In this world's years they occupied the same land and the same social world as this world's own Nicene
   community. They had their own ways of organizing.
 
 
-  Our Nicene writings say almost nothing about Melitian ascetics as a live, named rival. We read that silence as possibly meaningful, not neutral. The reason is Athanasius. He was the Melitian schism's most powerful opponent in the church.
+  Our Life of Antony says almost nothing of Melitian monks as a live, named rival. The sayings we tell do not name them at all. We read the Life's silence as maybe meaningful, not neutral. The reason is Athanasius. He fought the Melitians hard, and they brought charges against him.
 
 
-  Much of our written picture of ourselves was produced under his influence. He wrote the Life of Antony for his own purposes, and in it Antony will have nothing to do with the Melitians. From both points we draw a conclusion of our own. This writing had reason not to dwell on Melitian ascetic communities as rightful partners in the same way of forming a life."
+  He wrote the Life of Antony, and in it Antony will have nothing to do with the Melitians. From both points we draw a conclusion of our own. This writing had reason not to dwell on Melitian ascetic communities as rightful partners in the same way of forming a life."
 matrix_cell: 2A
 manifestations:
-- "the Nepheros archive's own Melitian community, documented in the same period and region as the Nicene-communion material this world otherwise centers"
-- "the Vita itself naming the Melitians only twice, both times to have Antony reject them - once narrating that he never held communion with them (Vita SS68), once in Antony's own reported deathbed exhortation to 'have nought to do' with them (SS89, the founder's dying instruction) - rather than engaging them as ongoing ascetic co-participants: deliberate polemical non-recognition within this world's own founding narrative specifically, not a claim that Athanasius's writing generally is silent about the Melitians (it is not - see divergence_note); and the sayings tradition's own comparable silence about Melitian ascetics as a named, ongoing presence (compiler-mediated)"
+- "the Melitian monks in the papyri Bell published, as at the monastery of Hathor. They lived in Egypt in the same years as the Nicene monks this world centers."
+- "the Vita itself naming the Melitians only twice, both times to have Antony reject them - once narrating that he never held communion with them (Vita SS68), once in Antony's own reported deathbed exhortation to 'have nought to do' with them (SS89, the founder's dying instruction) - rather than engaging them as ongoing ascetic co-participants: polemical non-recognition within this world's own founding narrative specifically, not a claim that Athanasius's writing generally is silent about the Melitians (it is not - see divergence_note); and the sayings tradition's own comparable silence about Melitian ascetics as a named, ongoing presence (compiler-mediated)"
 relations:
 - type: associated-with
   target: desert.gravity.economic-embeddedness
@@ -45,30 +49,3 @@ relations:
 - type: associated-with
   target: desert.quote.antony-arians-serpents
 ---
-Re-derived from the prior build's cleared Doc_08 Cell 2A-ii. This
-record cannot yet trace a formation impact with confidence beyond what
-gravity 8 (economic embeddedness) already carries as an evidential
-complication - whether Melitian material should be read as directly
-informative about this world's own mainstream practice is the same
-open question desert.contested.strand-porousness already holds open
-(the Nepheros "fourth pattern" question), and this force is that
-question's own generating pressure, not a new resolution of it.
-
-kind: ongoing maps Doc_08's own Cell 2A (ongoing/external); the cell
-code is carried in this record's own name, per the convention
-established at desert.force.martyrdom-unavailable's own body note.
-
-sources[1] (brakke-athanasius) supports what that source record's own
-`work` field actually carries - the Vita Antonii as literary
-construction; Doc_02 SS6's own sentence about Athanasius's role toward
-the Melitian schism is cited there as background, not attached to this
-source's own locus. manifestations[1] names both of the Vita's two
-Meletian occurrences (SS68 and SS89, Antony's own deathbed exhortation)
-scoped to the Vita specifically - not to Athanasius's wider corpus,
-where a mechanical count of `npnf204_athanasius-select-works-letters.xml`
-finds 112 Meletian occurrences, 47 of them in the Apologia contra
-Arianos - and states the narration/action distinction accurately:
-Athanasius narrates that Antony "never held communion." The "sayings
-tradition" clause registers desert.source.apophthegmata-patrum with its
-own compiler-mediation flagged. The Nepheros locus carries both of that
-source's own standing cautions.

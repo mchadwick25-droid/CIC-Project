@@ -16,7 +16,14 @@ confidence:
     row 194; no divergence flagged for this force''s own bare occurrence.'
 sources:
 - source_id: lpc.source.cyprian-opera-spuria-vita-pontius-acta-proconsularia-csel3-pars3
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: Acta Proconsularia 1-5 (Valerian and Gallienus order Roman rites; Cyprian exiled to Curubis;
+    recalled and taken under the consuls Tuscus and Bassus; sentenced to the sword and put to death) --
+    cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt, lines 41413-41595
+  license: public-domain
+- source_id: lpc.source.prosper-epitoma-chronicon-mommsen1892
+  locus: Epitoma Chronicon entries 867-870 (Valerian stirs up persecution against the Christians; the
+    consuls Tuscus and Bassus entered as the year 258) -- cic/texts/prosper_chronica-minora-1-lat_mommsen1892.txt,
+    lines 51247-51262
   license: public-domain
 relations:
 - type: associated-with
@@ -41,7 +48,7 @@ description: >-
   This persecution confirms two of the world's concerns rather than reshaping them: the pastoral office,
   and the tension between confessors and bishops. It closes the first phase by showing what the confessors'
   credential had been about. It shows this in the person of the bishop who had regulated the lapsed. It
-  also ends the writings of the first phase.
+  also ends Cyprian's own writings.
 
 
   The Valerianic persecution repeats the Decian test on a community that has now built a discipline for
@@ -50,4 +57,3 @@ manifestations:
 - Cyprian's own exile and martyrdom under Valerian in 258, recorded in the Acta Proconsularia
 matrix_cell: 2A
 ---
-Taken from Doc_08 §3 Force 2A-1 (Cell 2A, Ongoing/External). relations[] carries the gravity<->force edges (G1, G4, G8) and the force<->force edge (1A-1) named above.

@@ -46,7 +46,7 @@ retrieval:
   - '''in and under'''
   - who may or may not come to the table
   prefer_instead:
-  - the participant wants our own account of the Marburg Colloquy or the Reformed controversy -- our library
+  - the participant wants our own account of the Marburg Colloquy or the Reformed controversy -- this entry
     does not narrate it
   - "the participant asks about the thinness of the evidence for this doctrine's boundary role (retrieve witt.gravity.bodily-presence)"
 relations:
@@ -95,8 +95,8 @@ senses:
     ''a food of souls, which nourishes and strengthens the new man,'' ''a daily pasture and sustenance.''
     Its gate and its freedom are stated together: ''none are admitted except they be first examined,''
     yet ''no one should by any means be coerced or compelled, lest we institute a new murdering of souls.'''
-  evidential: Attested at both catechisms, the confession, and the founder's own sacramental treatises,
-    entire in the Large Catechism.
+  evidential: Both catechisms, our confession and our founder's own treatises on the sacrament teach it.
+    The Large Catechism gives it a whole part.
   personal: Christ's body and blood are truly there for us, taken on his word with no theory of
     the how required -- a testament received, not a work offered, food for the daily battle.
   translational: 'Do not hear the Supper as a memorial meal, or its presence-doctrine as a rival theory
@@ -110,11 +110,8 @@ use_note:
   not_for:
     - "the Supper as a memorial meal only"
     - "'consubstantiation' as a word or theory the world used"
-    - "the argument at Marburg with those who read the Supper differently, which we do not narrate"
+    - "the story of the Marburg talks with those who read the Supper another way"
     - "how little we hold on this doctrine's boundary role"
   years: {from: 1519, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 5.3 (the Sacrament of the Altar / Lord's Supper, Tier 1, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [AS][TC][DR][RT]. Author Gravity: none -- both voices. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

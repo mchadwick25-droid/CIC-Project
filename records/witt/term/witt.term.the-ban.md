@@ -16,10 +16,16 @@ confidence:
     of 'ruthless excommunications.'
 sources:
 - source_id: witt.source.luther-treatise-concerning-the-ban
-  locus: Concerning the Ban -- 'exclusion from this fellowship,' the lesser and greater ban
+  locus: >-
+    Concerning the Ban -- 'exclusion from this fellowship,' the lesser and greater ban (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt,
+    lines 1147-1201); the ban to seek 'only the correction of our neighbor' and to stop short of death
+    (lines 1222-1229)
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
-  locus: the Eight Wittenberg Sermons -- 'exclude him and put him under the ban before the whole assembly'
+  locus: >-
+    the Eight Wittenberg Sermons -- 'exclude him and put him under the ban before the whole assembly';
+    of this practice 'no longer even a trace' is found (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt,
+    lines 15620-15650)
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: the Augsburg Confession -- condemning 'ruthless excommunications'; the power kept 'without human
@@ -40,8 +46,8 @@ relations:
   target: witt.term.pastor
 - type: associated-with
   target: witt.term.sacrament-of-the-altar
-plain_meaning: The ban excludes someone from our table, never from God's own mercy. We use it only to
-  correct, and only by speaking the Word, never by force.
+plain_meaning: The ban excludes someone from our table, never from God's own mercy. It is meant only
+  to correct, and only by speaking the Word, never by force.
 world_word: the ban -- exclusion from the visible fellowship only, for correction, without force
 false_friend:
 - excommunication heard as damnation, or as a political weapon
@@ -52,13 +58,14 @@ senses:
     put him under the ban before the whole assembly... for the sake of the congregation, until he comes
     to himself and is received back again.' Our confession condemns 'ruthless excommunications' and keeps
     the power 'without human force, simply by the Word.'
-  evidential: Attested at the founder's own treatise and the confession's condemnation of its abuse.
-  personal: This fences only the visible table, for correction and restoration, never for death and never
-    by force.
+  evidential: Our founder wrote a treatise on it, and our confession condemns its abuse.
+  personal: This fences only the visible fellowship. It is for correction and restoration, never for death
+    and never by force.
   translational: Do not hear excommunication as damnation or a political weapon; we mean a fence around
-    the visible table only, for correction, without force -- and a practice our founder himself said was
+    the visible fellowship only, for correction, without force -- and a practice our founder himself said was
     no longer being kept.
-quick_meaning: Exclusion from the table, for correction, by the Word alone, never by force.
+quick_meaning: Kept from the table and the visible fellowship, to correct, by the Word alone and never
+  by force.
 distortion_risk: high
 use_note:
   means: "The ban meant exclusion from the visible fellowship only, never from God's mercy, used to correct by speaking the Word and without force."
@@ -66,8 +73,5 @@ use_note:
     - "excommunication as damnation or a political weapon"
     - "the civil ruler's power"
   years: {from: 1520, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 5.9 (the ban / excommunication, Tier 2, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][TC][DR]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

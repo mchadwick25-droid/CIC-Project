@@ -16,7 +16,8 @@ confidence:
 sources:
 - source_id: ijc.source.optatus-imperial-dossier
   locus: Appendix X, the rescript to the Numidian bishops, A.D. 330 (optatus_against-the-donatists.txt
-    line 7193); the convening letter at Appendix III (line 7084); Anulinus' report at Appendix XII
+    line 7193; the Donatists refuse to give back the basilicas despite warnings, and the bishops ask for another site, line 7222);
+    the convening letter at Appendix III (line 7084); Anulinus' report at Appendix XII
   license: public-domain
 retrieval:
   tier: 2
@@ -32,8 +33,8 @@ narrative_tier_justification: 'Tier 1 (documented historical narrative): the eve
   chancery documents themselves - the emperor''s own rescript, his convening letter, and a proconsul''s
   report to him - collected as an appendix to Optatus and printed in the vendored edition. Administrative
   paperwork rather than a later account of it.'
-tellable_as: the year the emperor lost an argument with a church and paid for a second building rather
-  than send soldiers
+tellable_as: the year the emperor did not get his way in a church quarrel, and paid for a second building
+  rather than send soldiers
 modern_contrast: >-
   A modern reader expects an emperor with a religious policy to enforce it, and expects the story of
   Christian empire to run in one direction - toward more compulsion. Both halves of this world's record
@@ -57,32 +58,5 @@ use_note:
     - "a claim that the empire was gentle toward dissenters"
     - "a claim that the story of Christian empire ran in only one direction"
   years: {from: 330, to: 330}
-  status: reviewed
+  status: provisional
 ---
-Verified directly against the vendored file: the convening
-letter to Aelafius at line 7084 and its text from 7095 ("Already some
-time back, since it was brought to my knowledge that many persons in our
-dominion of Africa had begun to separate from one another with mad
-fury"); the 330 rescript at line 7193, whose introduction states that
-the Donatists "should, lest worse things befall, be left in undisturbed
-possession of their ill-gotten goods, and that a new Church should be
-built, again at his expense" - that phrasing is the 1917 editor's
-summary, and the telling above deliberately does not put "ill-gotten"
-into the emperor's mouth.
-
-TRANSLATOR CAVEAT applies, as on the source record: the file's own front
-matter attributes the translation to Vassall-Phillips on external
-bibliographic grounds and says the text itself names no translator. This
-telling is in the build's own words rather than quoted, which keeps the
-weaker attribution off any verbatim claim.
-
-WHY THIS WORLD NEEDS IT. Its other stories show the alliance's limit
-asserted by BISHOPS - Ambrose at the basilica, Ambrose at Callinicum,
-Theodosius doing penance. Every one of them is the church pushing back.
-This is the limit appearing from the other side: the state declining to
-use force it plainly had, in a case it had already adjudicated twice.
-Nothing else in this world's registry shows that, and a world about
-church and empire that only ever shows emperors yielding to bishops or
-crushing them has a shape its own sources do not support.
-
-The text is written at the register bar: short sentences, everyday words; every claim, name, quote, and reviewed constraint holds.

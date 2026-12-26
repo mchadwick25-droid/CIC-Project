@@ -12,14 +12,13 @@ use_note:
     Cyprian wrote that the baptized are prepared by divine regeneration to be born of both sacraments,
     citing John 3:5.
   not_for:
-  - a claim that Cyprian says what the two sacraments of the birth are
   - a claim that Augustine and Cyprian disagreed about whether baptism is a new birth
   - a claim about what a baptized infant or a catechumen understood by the birth
   - a claim that either bishop used the phrase born again as a slogan
   years:
     from: 246
     to: 258
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -31,6 +30,12 @@ sources:
   locus: Epistle LXXII (to Jubaianus, on the baptism of heretics), section 21, the sentence on those who
     come from heresy and are baptized "by divine regeneration" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
     lines 38920-38927
+  license: public-domain
+- source_id: lpc.source.cyprian-epistles
+  locus: Epistle LXXI (to Stephen, from Cyprian and his colleagues), section 1, a small matter to "lay hands
+    on them that they may receive the Holy Ghost" unless they also receive the Church's baptism, and born
+    "of each sacrament" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
+    lines 38306-38316
   license: public-domain
 retrieval:
   tier: 2
@@ -52,11 +57,12 @@ positions:
   where he argued that baptism outside the church could not give it.
 tensions:
 - The letter is about whether baptism outside the church counts. It does not describe how the birth was
-  felt, what a candidate understood by it, or what it did for a child. It does not say what the two
-  sacraments are.
+  felt, what a candidate understood by it, or what it did for a child. In a letter to Stephen, our bishop
+  and his colleagues spoke of being born of each sacrament. There they joined the Church's baptism to
+  the laying on of hands, so that people may receive the Holy Ghost.
 claim_guards:
 - The passages we give have Cyprian's own words on regeneration and being born of water and of the Spirit; the speaker must not say our bishops avoided the language of a new birth.
-- The passages we give do not say what the two sacraments are; the speaker must not name them.
+- The passages we give tie the two sacraments to baptism and the laying on of hands; the speaker must not name others.
 - The passages we give have no account of how the birth was felt or understood; the speaker must not supply one.
 text: Cyprian wrote to Jubaianus about people who come to the church from heresy. They ought to be baptized,
   he said, so that, prepared "in the lawful, and true, and only baptism of the holy Church, by divine
@@ -64,4 +70,3 @@ text: Cyprian wrote to Jubaianus about people who come to the church from heresy
   Scripture, "Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God."
   So for our bishop, baptism was a regeneration, a birth.
 ---
-Grounded directly in Cyprian, Epistle LXXII (to Jubaianus), section 21 -- verified against the vendored file at the lines above. Each quoted clause is the ANF English word for word. This record answers whether our bishops spoke of baptism as a new birth. It holds Cyprian's own wording, and no claim about how the birth was understood.

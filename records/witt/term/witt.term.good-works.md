@@ -25,7 +25,7 @@ sources:
   locus: Christian Liberty
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
-  locus: the Augsburg Confession, answering the charge that we forbid good works
+  locus: the Augsburg Confession XX, answering the charge that we forbid good works
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: the Apology, 'confidence in the merit of love or of works is excluded in justification'
@@ -65,9 +65,9 @@ senses:
     to do good works, not that we should trust to merit grace by them, but because it is the will of God.''
     Love and works ''must follow faith''; they are not excluded from following, only confidence in their
     merit is excluded.'
-  evidential: Attested in the founder's own treatise and the confession's answer to the standing accusation
-    against us.
-  personal: 'This is our answer to being called antinomians: the whole of ordinary life, commanded and
+  evidential: Our founder's treatise on good works says this, and so does our confession where it answers
+    the charge against us.
+  personal: 'This is our answer to the charge that we forbid good works: the whole of ordinary life, commanded and
     therefore good in faith, worth nothing as a price.'
   translational: 'Do not hear ''works'' as charity or ritual alone, and do not hear ''faith alone'' as
     their abolition: we mean the whole of ordinary life, commanded and therefore good, necessary and worthless
@@ -81,8 +81,5 @@ use_note:
     - "'faith alone' as the abolition of works"
     - "merit specifically"
   years: {from: 1517, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 2.3 (good works, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

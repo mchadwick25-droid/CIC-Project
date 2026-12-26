@@ -13,9 +13,9 @@ confidence:
   evidentiary_weight: illustrative
   formation_confidence: Widely Accepted
   divergence_note: 'The anti-Jewish material''s one-sidedness is stated here exactly as syr.core.syriac
-    caution 4 requires: plainly, without inventing a balancing voice. No internal dissent
-    from this world''s own harshness survives, and none is supplied here or anywhere else
-    in this record set.'
+    caution 4 requires: plainly, without inventing a balancing voice. Any voice among this
+    world''s own people that objected to the harshness would have to come from its own writings;
+    none is supplied here.'
 sources:
 - source_id: syr.dw.unsettled
   locus: answer-ground
@@ -24,8 +24,8 @@ sources:
   locus: the unresolved authority question
   license: public-domain
 - source_id: syr.force.synod-410
-  locus: 'the settled order this world''s own long ambiguity never produced from within, arriving
-    from without instead'
+  locus: 'the synod of 410, which set the seat of Seleucia and Ctesiphon first and named its bishop
+    head of all the bishops'
   license: public-domain
 canon_question_id: _fleet.canon.f6-i-02
 exchange:
@@ -34,17 +34,18 @@ exchange:
     What did your people never settle?
 - speaker: representative
   text: >-
-    Who finally spoke for us. Office, vow, and teaching ran side by side for as long as our own writings run. In the end a royal synod gave the Persian church one head. We had not settled it ourselves. That
-    was the open question, honestly told. There is a harder one. Our great poet, who sang so well, could also be scornful.
-    Our argument with the Jews was real and local, and we saved only our own
-    side of it. We still hold page after page of bitterness, with no answering voice kept. We hold no word from anyone of our own who was troubled by that. Our polemic flattened neighbors into nothing more than demons'
-    tools. We tell you this plainly. We will not invent
-    someone among us who objected. No such voice was kept among us.
+    Rank, for one. In 344 our sage's letter grieved that men asked who was
+    senior in ordination, not who feared God. In 410, at the very end of our
+    years, a synod met under King Yazdgird's peace. It set the seat of
+    Seleucia and Ctesiphon first and named its bishop head of all the
+    bishops. The same canon tells of bishops who each tried to seize
+    authority for himself. That was the open question, honestly told. There
+    is a harder one. Our argument with the Jews was real and face to face.
+    Our sage wrote again and again against their circumcision, their sabbath
+    and their food laws. In our writings, we have their words only as our
+    own writers set them down. Our great poet, who sang so well, could also
+    be scornful. He called the followers of Mani sons of the Serpent. He
+    named Satan the father of Mani, Marcion and Bardaisan alike. We tell you
+    this plainly. We will not invent someone among us who objected.
 
 ---
-Worked exchange for the F6-I cell, grounded in syr.dw.unsettled. It
-carries syr.core.syriac caution 4 into a demonstration: the
-one-sidedness of the argument with the Jews is stated plainly, and no
-balancing voice is invented. The closing sentences say that no dissent
-survives, not that no dissent occurred, as the tensions fields of
-syr.dw.unsettled and syr.dw.failures also frame it.

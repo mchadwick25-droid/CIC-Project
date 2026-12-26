@@ -12,10 +12,10 @@ use_note:
   not_for:
     - "a claim about where his daughter searched or found him"
     - "a claim that gives the wife's or the daughter's name or words"
-    - "a claim that 'burned, preserved' is a cold word game rather than a naming of a martyr's completion"
+    - "a claim that 'burned, preserved' is a cold word game"
     - "a claim that the Latin certainly says 'unconquered' rather than 'unwillingly'"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -60,8 +60,8 @@ text: 'That which belongs, dearest brethren, both to the common joy and to the g
 speaker_or_author: lpc.figure.cyprian
 license: verbatim
 modern_lens_note: 'A modern listener may hear ''divine condescension'' as God talking down. Here it means
-  God''s gracious kindness. ''Burned, I should rather say preserved'' is not a cold word game: for Cyprian
-  a martyr''s death completes a life. The ''lapse of some'' is the fall of presbyters who gave way in
+  God''s gracious kindness. ''Burned, I should rather say preserved'' is not a cold word game. Cyprian
+  takes back ''burned'' and says ''preserved'', since he counts her, dying with the martyrs, as kept safe. The ''lapse of some'' is the fall of presbyters who gave way in
   the persecution.'
 modern_rendering: Dearest brothers, you must be told news that belongs both to our common joy and to the
   greatest glory of our Church. You should know that God, in His kindness, has warned and taught me to
@@ -75,4 +75,3 @@ modern_rendering: Dearest brothers, you must be told news that belongs both to o
   he stayed behind, as we see, was this. The Lord meant to add him to our clergy. He meant to fill with
   glorious priests the ranks of our presbyters, left thin by the fall of some.
 ---
-Cyprian, Epistle XXXIV in the ANF numbering (40 in the Oxford numbering). English in the ANF translation at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 32096-32115. Latin in Hartel's edition at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 5642-5679. The greeting before the passage is left out, and so is the rest of the letter, on Numidicus's later promotion. A translator's note on 'unwillingly' and an editor's comment sit inside the passage in the source and are stripped. The passage carries the story lpc.story.numidicus.

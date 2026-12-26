@@ -20,9 +20,20 @@ sources:
   locus: 'AC 322-324: ''they reject those that teach otherwise'''
   license: public-domain
 - source_id: witt.source.luther-on-the-bondage-of-the-will
-  locus: 'Co 16090-16092: the one in-voice word, ''Sacramentarians''. The Marburg Articles (1529) -- the
-    located lead this force''s every layer waits on -- are not independently vendored anywhere in this
-    library; disclosed here rather than cited as a source'
+  locus: 'Co 16090-16092: ''Sacramentarians'' among the tares'
+  license: public-domain
+- source_id: witt.source.marburg-articles
+  locus: 'WA 30/3 12354-12493: the fifteenth article, German, manuscripts and print side by side, ending with
+    Luther, Jonas and Melanchthon; 12628-12640: Osiander, Agricola, Brenz, Oecolampadius, Zwingli, Bucer, Hedio'
+  license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: 'Currie 12499-12526 (to the Landgrave, 23 June 1529): little hope, parting without fruit if they do not
+    yield; 12746-12764 (to Katharina, 4 Oct. 1529): agreed on nearly all points but the bread and wine, brethren
+    refused, peace wished, Zwingli''s and Oecolampadius''s arguments; 10737, 15940: Sacramentarians named;
+    13161-13167: the Zwinglians and the one article'
+  license: public-domain
+- source_id: witt.source.luther-large-catechism
+  locus: 'LC 3841, 3916, 4069, 4095: ''new spirits'' and ''fanatical spirits'' in the sacrament sections'
   license: public-domain
 relations:
 - type: associated-with
@@ -34,35 +45,40 @@ relations:
 name: The Reformed rival, refused at Marburg (1529) -- a force held by located absence [2A - ongoing/external]
 kind: ongoing
 matrix_cell: 2A
-description: 'We searched all ten files in this library, and neither Zwingli nor Marburg appears in any of them; Oecolampadius
-  turns up only once, in an editor''s footnote. Luther uses the word "Sacramentarians" in his own voice exactly
-  once, in On the Bondage of the Will. The Marburg Articles of 3 October 1529 are a known lead, and Luther and
-  Melanchthon were among those who signed them, but this library does not hold a copy. The silence comes from
-  dates and genre, not suppression: the rival is missing because the texts held here are early or are confessions
-  of faith, and nobody removed it. The searches themselves are well documented. We read the two sides as differing sharply, and specifically at the
-  Eucharist, and we treat that difference as a boundary of this world. That weight rests on our own comparison
-  across the wider project. This claim is not yet well supported by anything in the library itself. Our library does
-  not hold the Marburg Articles, so it cannot be checked against that text.
+description: 'The Reformed rival met our side at Marburg in 1529. In June of that year our founder wrote that he had
+  little hope of agreement. If the other side did not yield, he said, they would part without fruit (Currie
+  12499-12526). On 4 October he wrote to Katharina from Marburg. We had agreed on nearly all points, he told her.
+  The other side held that only the bread and wine are present in the sacrament, though they granted that
+  Christ is present in spirit. The Landgrave pressed
+  both sides to call each other brethren. We would not, but we wished to live at peace and on good terms (Currie
+  12746-12756).
 
-  On this boundary, the library gives this world one clause, one word, and some general labels. The clause is
-  "they reject those that teach otherwise" (AC 322-324). The word appears in a list of weeds among the wheat:
-  "Sacramentarians, Donatists, Arians, Anabaptists, Epicureans, &c." (Co 16090-16092). The labels come from the
-  sections on the sacrament, which speak of "new spirits" and "fanatics," general labels rather than names. This
-  library cannot show how this world itself experienced Marburg, and nothing here describes the Reformed side at
-  all.
+  The Marburg Articles of 3 October 1529 bear the names of Luther, Jonas and Melanchthon, and of Zwingli,
+  Oecolampadius and others on the other side. In the fifteenth article all hold that the sacrament of the altar is
+  a sacrament of the true body and blood of Christ. All say they have not agreed at this time whether that body
+  and blood are bodily in the bread and wine. Yet each side is to show the other Christian love, as far as each
+  conscience can bear. Both sides are to pray that God will confirm the right understanding by his Spirit.
 
-  This force intensified the teaching on the bodily presence in the Supper, though the library cannot show the
-  force at work. It also split that teaching outward, toward other traditions, which we know from our own comparison across the
-  wider project rather than from any text held in this library. The force pressed on the teaching
-  of promise and sign, the sacraments, in ways we cannot see, and it did not touch the terrified and comforted
-  conscience at all. This entry is short because the evidence is missing, not because the force mattered little,
-  while other entries are short for the opposite reason. Acquiring the Marburg Articles would change every part of
-  this entry.'
+  Our confession gives this boundary one clause: "they reject those that teach otherwise" (AC 322-324). Our
+  founder''s letters call the other side Sacramentarians and Zwinglians. In On the Bondage of the Will the word
+  stands in a list of weeds among the wheat: "Sacramentarians, Donatists, Arians, Anabaptists, Epicureans, &c."
+  (Co 16090-16092). The catechism''s sections on the sacraments speak of "new spirits" and "fanatics," general
+  labels rather than names. From Marburg our founder reports one argument of Zwingli''s: a body cannot be without
+  a place, so Christ''s body is not in the bread. We tell the Reformed side no further than these signed words
+  and our founder''s letters.
+
+  This force intensified the teaching on the bodily presence in the Supper. It also drew that teaching''s line
+  outward: the two sides signed shared articles and still parted on the bodily presence. The force pressed on
+  the teaching of promise and sign as well. Yet both sides signed that God gave the use of the sacrament,
+  like the word, to move weak consciences to faith through the Holy Spirit.'
 manifestations:
-- '"Zwingli" and "Marburg" return zero hits in all ten vendored files (Doc_02 §13 item 1)'
+- "the fifteenth Marburg article, signed on both sides: no agreement yet on the bodily presence, but Christian
+  love on each side (WA 30/3 12462-12493, 12628-12640)"
+- our founder to Katharina from Marburg, agreed upon "nearly all points," though the other side held that only
+  the bread and wine are present while granting Christ's spiritual presence (Currie 12748-12752, 4 October 1529)
 - '"they reject those that teach otherwise" (AC 322-324)'
 - '"Sacramentarians, Donatists, Arians, Anabaptists, Epicureans, &c." among the tares (Co 16090-16092,
   OCR-recovered)'
-- the 'new spirits' and 'fanatics' of the sacrament sections -- "generic labels, not names" (Doc_02 §12.5)
+- the 'new spirits' and 'fanatics' of the catechism's sacrament sections, general labels rather than names (LC
+  3841, 3916, 4069, 4095)
 ---
-Re-derived from the approved Doc_08 (Cell 2A, Force 2A-6). Cross-cell connections (Doc_08 §4): witt.force.internal-radical-force (associated-with). Gravity linkage (Doc_08 §5): witt.gravity.promise-and-sign (associated-with), witt.gravity.bodily-presence (associated-with) -- precondition-for used exactly where Doc_08 §5's own text uses the verb 'generated' (or its own paraphrases, 'generated as the refusal of...', 'generated in response', 'generated from the inheritance refused') for this pair, associated-with for every other verb, matching Gallic's own precedent exactly (gallic.force.egyptian-standard: 'the founding relationship an initiating-cell force has to the gravity it originates'). Canon_cells left empty, matching fleet convention for gravity/force records.

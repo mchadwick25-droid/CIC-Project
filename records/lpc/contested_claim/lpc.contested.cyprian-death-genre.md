@@ -14,7 +14,7 @@ use_note:
     - "a claim that the question is settled in either direction"
     - "a claim that the strengthened hand of the executioner is a fact"
   years: {from: 258, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: B
   verification_state: verified-via-authority
@@ -24,7 +24,10 @@ confidence:
 sources:
 - source_id: lpc.source.pontius-life-and-passion-of-cyprian
   locus: Life §§15-19; the Zacchaeus typology and the providential strengthening of the executioner's
-    hand, both directly quoted and re-verified
+    hand, both directly quoted and re-verified; §12, chosen among his household companions to a voluntary
+    exile; §15, we, his associates and friends, were as usual in his company on the last night; §19, the
+    author grieves that he remained behind (cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines
+    28055-28058, 28182-28185 and 28296-28303)
   license: public-domain
 - source_id: lpc.source.acta-proconsularia-sancti-cypriani
   locus: an early Christian compilation built around the records of Cyprian's hearings; its compiler is
@@ -33,7 +36,15 @@ sources:
   license: public-domain
 - source_id: lpc.source.delehaye-passions-des-martyrs-genres-litteraires
   locus: the genre scholarship licensing this world's own hagiographic-convention assessment (Zacchaeus
-    typology, providential intervention, the death as completion of a formed life)
+    typology, providential intervention, the death as completion of a formed life); Les passions historiques,
+    the Life is anonymous in the manuscripts, Jerome names its author Pontius, Cyprian's deacon, and the
+    account shows he shared the exile and was at Cyprian's side the night before the martyrdom (cic/texts/delehaye_passions-martyrs-genres-litteraires-fra_1921.txt,
+    lines 3903-3908)
+  license: public-domain
+- source_id: lpc.source.harnack-vita-cypriani-commentary
+  locus: the introduction, on when Pontius wrote -- hardly later than a year after the martyrdom, so the
+    year 259, which Harnack calls the prevailing view (cic/texts/harnack_vita-cypriani-commentary-lat-deu_1913.txt,
+    lines 367-381)
   license: public-domain
 - source_id: lpc.source.delehaye-cyprien-dantioche-et-cyprien-de-carthage
   locus: the further, related hazard this world's own Registry records -- the later conflation of Cyprian
@@ -43,8 +54,9 @@ relations:
 - type: associated-with
   target: lpc.story.the-death-of-cyprian
 claim: >-
-  Pontius gives us direct testimony of Cyprian's death (Life §§15-19). He is a named author, and a deacon
-  who saw it. The account can be dated with fair confidence. The Scriptural patterns and the talk of God's
+  Pontius gives us direct testimony of Cyprian's death (Life §§15-19). The account shows that its author
+  shared Cyprian's exile and was with him on his last night. Jerome names him as Cyprian's deacon. He wrote
+  after the death, as one who lived on. The account can be dated with fair confidence. The Scriptural patterns and the talk of God's
   plan decorate a real public execution. They do not show that the account cannot be trusted.
 held_against:
 - The account itself discloses its own patterning on Scripture as an authorial aside, not a reader's inference
@@ -66,18 +78,19 @@ held_against:
   clause and a hagiographic-convention clause, and at lpcstory006 they point opposite ways. The question is
   routed to the project lead. lpcstory006 no longer depends on the answer, because it is told at Tier 1 on
   the core both texts attest and marks the details only Pontius gives as his.
-concedes: 'Pontius meets Tier 1''s own author test on every element CF V7.4 names -- eyewitness deacon,
-  identifiable social location, datable with reasonable confidence -- exactly as lpcstory001 and lpcstory002
-  are assigned Tier 1 on that same basis. The tier''s genus clause excludes an eyewitness, and Pontius is
-  one. What is genuinely unresolved is which of CF V7.4''s own two clauses governs when they point in
+concedes: 'Pontius meets Tier 1''s own author test on the elements CF V7.4 names, as far as the account
+  and its later naming show -- a companion at Cyprian''s side through his exile and his last night, named
+  by Jerome as his deacon, writing after the death as one who outlived him, and dated by Harnack to within a year of it -- exactly as lpcstory001 and lpcstory002
+  are assigned Tier 1 on that same basis. The tier''s genus clause excludes an eyewitness, and Pontius was at
+  Cyprian''s side through his last night. What is genuinely unresolved is which of CF V7.4''s own two clauses governs when they point in
   opposite directions at one and the same account. That is a Construction Framework question, and Doc_09
   routes it to the project lead. This record does not resolve it either.
   The bare historical facts are not in dispute: Cyprian was certainly executed under Valerian in 258,
-  and the account we have of it was written in praise by his own deacon, in a form that patterns deaths
+  and the account we have of it was written in praise by a companion whom Jerome names as his deacon,
+  in a form that patterns deaths
   on Scripture -- both true at once, and neither settles which Tier clause the account itself belongs
   under.'
 divergence_partners:
 - lpc.source.pontius-life-and-passion-of-cyprian
 - lpc.source.acta-proconsularia-sancti-cypriani
 ---
-Re-derived from Doc_09_Story_Inventory.md's own Story Index (row lpcstory006) and its own §8 item 7 and Disposition section, and Story-Chunks/lpcstory006_the-death-of-cyprian.md's own Tier Justification section. Its own text states the contest directly. relations[] carries one story edge (lpc.story.the-death-of-cyprian) named in this script's own docstring under RECIPROCITY, not a fresh gravity-level edge to G1 or G8 -- the story record's own existing relations[] already carries those, and this record's own subject is the genre-classification question specifically, one level more specific than either gravity. This record gives an already-argued, already-escalated contest its own dedicated contested_claim treatment, exactly as don.contested.cirta-reserved-to-the-lord did for a comparable story-chunk-level contest, rather than leaving it inside a chunk's own Tier Justification prose. This record does not resolve the CF V7.4 governance question named at Doc_09 §8 item 7 in either direction; that question is reserved for the project lead.

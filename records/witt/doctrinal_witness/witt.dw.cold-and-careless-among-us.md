@@ -29,7 +29,7 @@ sources:
   locus: >-
     Luther's answer to the coldness question in the Table Talk: 'the devil driveth on his servants continually;
     they are diligent, and take great pains in their false worshipping, but we, indeed, are ice cold therein,
-    and negligent'
+    and negligent' (cic/texts/luther_table-talk_bell1886.txt, lines 3142-3151)
   license: public-domain
 retrieval:
   tier: 2
@@ -37,8 +37,8 @@ retrieval:
   - "participant asks whether the people who taught us the faith turned out to be hypocrites"
   prefer_instead:
   - "participant asks what our people would have made of someone like the participant specifically -- retrieve witt.demo.someone-like-me instead, the identity-collision content this record does not repeat"
-  - "participant means whether a woman could carry real authority among us -- our record does not answer that honestly beyond a single question, per witt.voice.craft's own declined-cells reasoning"
-  - "the participant asks about Katharina's table question as a general account of household piety (retrieve witt.story.household-and-kate-on-prayer)"
+  - "participant means whether a woman could carry real authority among us -- our texts hold no woman's word on that question, per witt.voice.craft's own declined-cells reasoning"
+  - "the participant asks about Katharina's question on prayer as a general account of household piety (retrieve witt.story.household-and-kate-on-prayer)"
   - "the participant asks about the open question of whether the catechism program was received (retrieve witt.contested.household-catechism-reception)"
 text: >-
   Our own founder said, more than once, that the faith was failing among us, among those who taught it
@@ -50,21 +50,21 @@ text: >-
   more than once.
 
   We need to be careful here. That testimony is his own. It is real, and he gave it more than once, but
-  it is testimony. No report from an actual parish stands beside it to check it against. We cannot tell you whether he was right about how bad it really was, only that he believed it and said so.
+  it is testimony. The visitors' written protocols are not among our books to check it against. We cannot tell you whether he was right about how bad it really was, only that he believed it and said so.
 
-  On this same question of coldness, we hold one more voice, briefer, closer to home. At our founder's
-  own table, his wife Katharina asked why some prayed with such fervor under the old system while we,
+  On this same question of coldness, we hold one more voice, briefer, closer to home. Our founder told of a
+  question his wife Katharina once asked him. She asked why some prayed with such fervor under the old system while we,
   under the new one, prayed so coldly and carelessly. Our founder answered her plainly: the devil drives
   his own servants hard, and they take great pains at their false worship, while we, at the true one,
-  grow ice-cold and negligent. We have that answer in the notes kept at his table, though the
+  grow ice-cold and negligent. He told this at his table, and others wrote it down, though the
   exact words are not certain.
 positions:
 - "our own founder testified, more than once and across a decade, that pastors were negligent and that ordinary people held the Gospel too lightly -- not a stranger's charge, but his own"
 - "that testimony is real, but it is only testimony. It is not a report from any actual parish. We do not let it stand as proof of what any specific congregation was actually like"
-- "the same coldness was named from inside our own household: a question, asked once at our founder's own table, about why prayer under the new teaching felt colder than it had under the old"
+- "the same coldness was named from inside our own household: our founder's wife once asked him why prayer under the new teaching felt colder than under the old. He later told it at his table"
 tensions:
-- "we cannot tell you whether our founder's own complaint was accurate -- the records that could confirm or correct it, the parish visitations themselves, are not held in our library"
-- "this record does not answer every part of this cell -- whether we ever wanted to leave, what we would tell someone who did leave, or where God was in real suffering are questions this authoring pass leaves for a future pass; and the identity-collision and women's-authority questions this same cell can ask remain declined, per witt.voice.craft's own stated reasoning, not attempted here either"
+- "we cannot tell you whether our founder's own complaint was accurate -- the visitors' written protocols, which could confirm or correct it, are not among our books"
+- "this record does not answer every part of this cell -- whether we ever wanted to leave, what we would tell someone who did leave, or where God was in real suffering are questions this answer does not take up; and the identity-collision and women's-authority questions this same cell can ask remain declined, per witt.voice.craft's own stated reasoning, not attempted here either"
 relations:
 - type: associated-with
   target: witt.story.household-and-kate-on-prayer
@@ -75,11 +75,8 @@ use_note:
   not_for:
     - "anything showing that any actual Saxon congregation was in fact cold, ignorant, or negligent"
     - "the founder's complaint as an ordinary parish report rather than his own testimony"
-    - "Katharina's table question as a general account of household piety"
+    - "Katharina's question on prayer as a general account of household piety"
     - "the open question of whether the catechism program was received"
   years: {from: 1522, to: 1546}
-  status: reviewed
+  status: provisional
 ---
-Source: witt.force.parishes-state-as-reported, which bars citing it as evidence that Saxon congregations were ignorant, cold, or negligent. Cited term, story and force records were not re-read for this record.
-
-The other sub-questions of this cell are not answered here. The reasons they are declined are in witt.voice.craft.

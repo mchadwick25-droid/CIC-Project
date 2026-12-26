@@ -14,13 +14,16 @@ confidence:
   divergence_note: null
 sources:
 - source_id: desert.source.athanasius-vita-antonii
-  locus: "SS3 - working with his hands from the start"
+  locus: "SS3 - working with his hands from the start, because the idle should not eat, part spent on bread and part given to the needy (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31289-31293)"
   license: public-domain
 - source_id: desert.source.palladius-lausiac-history
-  locus: "ch. VII - Nitria's linen-manufacture, self-support"
+  locus: "ch. VII - Nitria's linen-manufacture, self-support (cic/texts/palladius_lausiac-history_clarke1918.txt, line 225, VII.5)"
   license: public-domain
 - source_id: desert.source.nepheros-archive
   locus: "documentary corroboration, Melitian-caveated; its editors also read it as organizationally intermediary, between full cenobium and hermit-scatter, no clean fit to this world's three strands"
+- source_id: desert.source.apophthegmata-patrum
+  locus: "Budge II, sayings 394, 395 and 422 - brethren going to the market or the city to sell their handiwork (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 858, 860, 914)"
+  license: public-domain
 - source_id: desert.source.kellia-excavations
   locus: "at least one commercial center at the settlement"
 relations:
@@ -45,13 +48,12 @@ description: "Cheironaxia is hand-work. People did it to make a living. They als
   Our texts show it, Athanasius and Palladius among them. Survival, almsgiving and the fight against idleness all depend on it directly. It was seen as formation in itself. It holds in every part of this world.
 
 
-  It strengthens withdrawal and the pattern of economic ties to villages. The tension in that pattern is with withdrawal's rhetoric, not with manual labor itself. There is also a soft tension, and only a soft one, with a purely contemplative reading of Evagrius's systematic teaching. Manual labor grew stronger as martyrdom ended. It answers that pressure directly. It was not something that merely sat beside it."
+  It strengthens withdrawal and the pattern of economic ties to villages. The tension in that pattern is with withdrawal's rhetoric, not with manual labor itself. There is also a soft tension, and only a soft one, with a purely contemplative reading of Evagrius's systematic teaching."
 classification: primary
 manifestations:
 - "Antony working with his hands from the start of his withdrawal (Vita SS3)"
 - "Nitria's linen-manufacture, 'so that all are self-supporting' (Palladius ch. VII)"
-- "Kellia's excavated commercial center, showing the trade actually running"
-- "the Nepheros archive's ordinary monastic business letters, Melitian and caveated - its own editors also read the community as organizationally intermediary, no clean fit to this world's three strands - but kindred in pattern"
+- "brethren in the sayings who went to the market or the city to sell their handiwork, showing the trade actually running"
 use_note:
   means: "Hand-work was held to be a discipline in its own right, not merely economic necessity, though the same labor supplied the settlements' village trade ties."
   not_for:
@@ -59,33 +61,5 @@ use_note:
     - "Presenting a rival community's business as typical of this world's three strands"
     - "Presenting the labor as proof the monks were worldly"
   years: {from: 270, to: 430}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the prior build's cleared Doc_04 SS1 candidate 4, SS2
-row 4, SS3, SS4, SS5 row 4, SS6 (gravity 4). Doc_04's own Interaction-
-test finding for this candidate, in full: "Reinforces withdrawal (1)
-and candidate 8; some tension with a purely contemplative reading of
-candidate 9." The first clause matches this record's associated-with
-relations to gravity 1 and gravity 8 directly. The second - tension
-with a *reading* of gravity 9, not with the gravity itself - is
-deliberately not declared as a full tension-with relation here, since
-that would overstate a hedged claim; it is carried instead at
-GRAVITY-INDEX.md's Interaction Matrix, cells 4x9/9x4, as
-"soft-tension*", with the reasoning stated in the matrix's own notes.
-The tension Doc_04 names between gravity 1 and gravity 8 directly is a
-separate, stronger finding, and this record does not manufacture a
-parallel one between gravity 4 and gravity 8.
-
-desert.source.kellia-excavations's own wording is "at least one
-commercial center," singular, and this record matches it. Both of the
-Nepheros record's mandatory standing cautions (Melitian identity /
-representativeness, and organizationally intermediary with no clean
-fit to this world's three strands) are carried in the description and
-the manifestation, not only in the locus. The Nepheros
-organizationally-intermediary complication is now the full
-contested_claim record desert.contested.strand-porousness, with a
-reciprocal associated-with relation. desert.force.economic-embeddedness-ongoing
-and desert.force.martyrdom-unavailable are both declared as reciprocal
-relations, per Doc_08's own gravity-force synthesis table and Doc_04
-SS4's five-gravity forces finding (withdrawal, spiritual-combat,
-elder-authority, manual-labor, diakrisis).

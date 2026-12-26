@@ -29,7 +29,7 @@ text: >-
   who were not turned away. Our own great scholar told a story against
   himself, about a heart split between Christ and the books he loved
   more. In his own dream he stood accused of belonging to Cicero, not
-  Christ. After that dream he swore off the old books and read scripture
+  Christ. In that dream he swore off the old books. After it he read scripture
   with more zeal than he had ever given them. And we remembered Fabiola.
   Her marriage had failed. She had remarried against the church's
   teaching while her first husband lived, and the censure was loud. She
@@ -44,20 +44,14 @@ positions:
 tensions:
 - the same world could be harsh in exhortation - the letters that welcome the broken and
   the letters that scald the lax are by the same hand
-- every restoration story is told by the community's own advocate; the voices of those
-  who came and were not restored, if any, were not kept
+- each story of a soul restored is told by our own side. We cannot give you the voice of
+  anyone who came and was not restored
 use_note:
   means: "This witness holds that people of divided or broken faith, such as Jerome in his dream and the remarried Fabiola, were received rather than turned away."
   not_for:
     - "a claim that this world was gentle in exhortation; the same hand scalded the lax"
-    - "a claim that everyone who sought restoration received it; we have only the advocate's success stories"
+    - "a claim that all who sought restoration received it; the stories we tell are told by our own side"
     - "a claim that belief was not expected of those received"
   years: {from: 384, to: 400}
-  status: reviewed
+  status: provisional
 ---
-Center-personal answer-ground. Grounded in the two attested arcs the world
-itself preserved (the dream, Fabiola's penance and reception) rather than
-in any modern reassurance. The would-Jesus-want-me question routes here
-and to hal.dw.marriage-ending.
-
-The text is written at the register bar: short sentences, everyday words; every claim, name, and reviewed constraint holds.

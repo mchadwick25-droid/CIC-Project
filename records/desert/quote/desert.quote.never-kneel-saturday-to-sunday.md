@@ -25,6 +25,12 @@ sources:
 - source_id: desert.source.cassian-institutes
   locus: "Institutes II.18 (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 17735-17743)"
   license: public-domain
+- source_id: desert.source.cassian-conferences
+  locus: "Conference XXI.11 and XXI.20 (Abbot Theonas on why the Egyptians neither kneel nor fast on Sunday and through the fifty days, and that Cassian had not seen it kept so carefully in Syria; cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 44952-44976 and 45305-45318)"
+  license: public-domain
+- source_id: desert.source.palladius-lausiac-history
+  locus: "ch. VII.5, the mountain of Nitria (the monks occupy the church only on Saturday and Sunday; cic/texts/palladius_lausiac-history_clarke1918.txt, line 225)"
+  license: public-domain
 text: "This, too, we ought to know,—that from the evening of Saturday which precedes the Sunday, up
   to the following evening, among the Egyptians they never kneel, nor from Easter to Whitsuntide; nor
   do they at these times observe a rule of fasting..."
@@ -35,44 +41,27 @@ modern_rendering: >-
 speaker_or_author: John Cassian, describing Egyptian monastic practice
 license: verbatim
 modern_lens_note: >-
-  Ties directly to the same weekly shape desert.term.synaxis already names from Palladius (the church
-  at Nitria occupied only Saturday and Sunday): this adds specific bodily practice - standing rather
-  than kneeling - to that already-attested weekly rhythm. But the practice itself was not unique to
-  monks; it traces back to ordinary second-century Christian custom marking Sunday as a day the
-  resurrection was embodied, not mourned. Use it to answer what the body did during the gathering, not
-  as evidence this world invented or was distinguished by the custom.
+  It ties to the weekly shape desert.term.synaxis names from Palladius, who says the monks of
+  Nitria met in their church only on Saturday and Sunday. This adds what the body did then:
+  standing rather than kneeling. By Cassian's own account the custom was not a monks' invention.
+  Abbot Theonas tells him that earlier teachers taught it out of reverence for the Lord's
+  Resurrection, since kneeling is a sign of penitence and mourning. The English editor's note also
+  points to Tertullian and Irenaeus for the same second-century custom in the wider early church. Cassian does
+  say he had never seen it kept so carefully in the monasteries of Syria. Use it to answer what
+  the body did during the gathering, not as evidence this world invented the custom.
 retrieval:
   tier: 2
   retrieve_when:
   - "participant asks what prayer actually looked like, physically, during the weekly gathering"
   prefer_instead:
-  - "participant asks whether this posture rule was distinctive to ascetic communities - it was ordinary early-church practice, not a monastic invention"
+  - "participant asks whether this posture rule was distinctive to ascetic communities - Cassian's teachers call it a custom handed down, not a monastic invention"
 relations:
 - {type: illustrates, target: desert.term.synaxis}
 use_note:
   means: "Cassian reports that Egyptian monks never knelt from Saturday evening to Sunday evening or from Easter to Pentecost, and did not fast then."
   not_for:
-    - "the custom as a monastic invention or distinctive to this world, when it was general early-church practice"
+    - "the custom as a monks' invention, when Abbot Theonas says earlier teachers taught it"
     - "proof from any other writing that the Nitria, Kellia or Scetis communities kept it"
   years: {from: 385, to: 429}
-  status: reviewed
+  status: provisional
 ---
-Same supplemental source review as desert.quote.
-twelve-psalms-by-an-angel. Text verified directly against
-cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml at line
-17728. The quoted text stops at "rule of fasting" and marks that
-truncation with an ellipsis; the chapter continues with Cassian's own
-meta-commentary deferring the reason to the later Conferences and
-apologizing for brevity ("the reason for which shall be explained...
-lest our book exceed its due limits") - cut because it adds nothing
-beyond authorial throat-clearing, not because it changes the claim.
-
-WHY THIS IS FLAGGED, NOT JUST ADDED. The vendored file's own endnote at
-this passage cites Tertullian's De Corona Militis and a fragment of
-Irenaeus for the same no-kneeling custom in general early-church usage,
-outside any monastic context. This world's own sources do not show the
-Nitria/Kellia/Scetis communities observing this as their own distinctive
-practice - Cassian reports it as Egyptian-monastic, but the custom's own
-history is wider than this world. Named here so this quote is not
-mistaken for evidence of a practice unique to this world's own
-communities.

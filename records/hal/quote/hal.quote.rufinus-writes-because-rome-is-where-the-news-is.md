@@ -31,7 +31,7 @@ modern_rendering: >-
 speaker_or_author: Rufinus of Aquileia, Apology to Anastasius, sec. 1
 license: verbatim
 modern_lens_note: >-
-  This is what 'who decides' actually looked like here, and it is not a court. Rufinus has not been summoned, is not on trial, and does not travel; his own reasons for not going are that he has just come home after thirty years away and the journey would break him. He writes because he has HEARD a report that his name is being used, and because Rome is where such reports collect. The mechanism is reputation, letters, and patrons - the accusers were a Roman widow and a senator, working two successive bishops - and the outcome was not a verdict: Anastasius disapproved of the translation and left Rufinus to his own conscience.
+  This is how an accusation reached a man here, and it does not read as a court. Rufinus writes because he has heard a report that his name is being used. He says he cannot come in person. He has just come home after nearly thirty years away, and the long journey has left him too weak to travel again. So he makes his position clear in a letter.
 retrieval:
   tier: 1
   retrieve_when:
@@ -48,11 +48,5 @@ use_note:
     - "a claim that the bishop of Rome held a settled authority over the whole church"
     - "a claim that the dispute ended in a formal verdict"
   years: {from: 400, to: 401}
-  status: reviewed
+  status: provisional
 ---
-Opened for F1-E, served by hal.dw.authority alone, whose two loci both read 'whole work' -
-a body of text rather than a place in one, which is why the instrument ruled this cell NEEDS READING.
-
-Read from the other side first. The cell's question is who had the right to decide; Rufinus's opening
-paragraph is the mechanism in operation, and it answers by showing that nobody exercised a right -
-what moved was a report.

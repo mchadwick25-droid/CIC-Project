@@ -16,13 +16,31 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.aphrahat-select-demonstrations
-  locus: VI (the covenant teaching); VI.8 (ihidaya)
+  locus: 'Dem. VI.2 (they conquer the adversary by fasting, are wakeful, sing psalms and pray, dwell alone; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25797-25808)'
+  license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: 'Dem. VI.4 (counsel to the solitaries who take no wives and the virgins who do not marry; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25843-25846)'
+  license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: 'Dem. VI.6-7 (the Only Begotten shall cause all the solitaries to rejoice; virgins betrothed to Christ answer that they are betrothed to a royal husband; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 25929-25951)'
+  license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: 'Dem. VIII.23 (Aphrahat names his earlier work the Demonstration concerning Solitaries; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 26808-26811)'
+  license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: 'Dem. XXII.25 (the first ten Demonstrations written in the 648th year of Alexander; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 28555-28561)'
   license: public-domain
 - source_id: syr.source.aphrahat-demonstrations-hallock
-  locus: VII.20 (ihidaya)
+  locus: 'Dem. VII.20 (the preachers of the Church warn, before baptism, those who choose virginity and holiness; cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, lines 57-57)'
+  license: public-domain
+- source_id: syr.source.aphrahat-demonstrations-hallock
+  locus: 'Dem. VII.25 (some choose to become solitaries, sons of a covenant, and religious; cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt, lines 62-62)'
   license: public-domain
 - source_id: syr.source.ephrem-hymns-on-faith-pearl
-  locus: Hymn II (the pearl as type exact of the Only-Begotten)
+  locus: 'Pearl Hymn II.1 (O solitary one, type exact of the Only-Begotten; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 21878-21880)'
+  license: public-domain
+- source_id: syr.source.ephrem-nisibene-hymns
+  locus: 'Nisibene Hymn XXI.5 (to bishop Abraham: be a wall to the consecrated virgins; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 15491-15494)'
   license: public-domain
 relations:
 - type: associated-with
@@ -42,31 +60,23 @@ relations:
 - type: illustrated-by
   target: syr.story.ephrem-famine-death
 name: Covenanted Ascetic Life (qyama / ihidaya) [PRIMARY - C2]
-description: 'The community''s ascetic core is the covenant. Its members are men and women vowed to lifelong celibacy and service, who stay inside the town congregation. They are the bnay and bnat qyama, also called ihidaye, ''single ones''. The same word is also a name of Christ, the Only-Begotten. In the Pearl hymns Ephrem calls the lone pearl, a "solitary one", the "type exact of the Only-Begotten". But neither Aphrahat nor Ephrem says in his writings that the vowed share Christ''s singleness. We rest this on what both authors'' own texts say. Aphrahat gives it in Demonstration 6. Both of them give it in the ihidaya material.'
+description: 'The covenant is a vowed way of life within our church. Aphrahat writes to his beloved solitaries, who do not take wives, and to "the virgins who do not marry." He calls them sons of a covenant. They
+  fasted, kept watch, sang psalms and prayed. Aphrahat writes that the Only Begotten "shall cause all
+  the solitaries to rejoice." Ephrem calls the lone pearl a "solitary one" and a "type exact of the Only-Begotten."
+  That hymn speaks of Christ, not of the vowed. Ephrem also asks our bishop to be "a wall to the consecrated
+  virgins."'
 manifestations:
-- 'Aphrahat''s Demonstration 6: practical instruction to an order already established'
-- 'the one word ihidaya heard in both voices, for the single life and for the Only-Begotten, with no text saying that the vowed share Christ''s singleness'
-- choirs of the daughters of the covenant performing the madrashe (later accounts report the performance;
-  Ephrem's personal leadership of it rests on later memory alone)
+- 'Aphrahat''s book on the solitaries: his word to men and virgins who had taken up the yoke'
+- 'the preachers of the church, who Aphrahat says should speak before baptism to those who choose to stay unwed and holy'
+- 'virgins betrothed to Christ, who answer a man who would live with them: "To a royal husband am I betrothed"'
+- 'Ephrem''s plea to our bishop to be "a wall to the consecrated virgins"'
 classification: primary
 use_note:
-  means: "The community's ascetic core is the covenant: men and women vowed to lifelong celibacy and service inside the town congregation, also called ihidaye, as Aphrahat's Demonstration 6 tells it."
+  means: "The covenant is a vowed way of life in our church; its men took no wives, and its virgins did not marry, as Aphrahat tells it."
   not_for:
     - "a claim that Ephrem personally organized the women's choirs"
     - "a claim that covenanters were monks or nuns in a cloister"
     - "a claim that the order was a targeted group in the persecution"
   years: {from: 337, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Classification (Doc_04 C2): Primary, on the evidentiary basis set out
-above, which excludes the 6th-century Ephrem-choir claim. Cross-check:
-every remaining stream is independently Documented; Author Gravity is
-LOW. Forces-connection (Doc_04): HELD - no evidence located of this
-gravity shifting under external pressure in-window, and none
-manufactured. Interaction: reshapes the authority ambiguity (the
-covenant's charismatic standing is one of the two legitimation
-pathways in C4) - carried as the association with
-syr.gravity.authority-ambiguity; the C2xC6 cell stays 'no
-demonstrated relationship' (the persecution record centers on the
-episcopal hierarchy; qyama members are not attested as a targeted
-group - absence reported, not assumed).

@@ -15,7 +15,7 @@ use_note:
     - "a claim that we have the sermon in Cyprian's own hand"
     - "a claim that we have a pagan Carthaginian's account of being helped"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -87,9 +87,7 @@ telling: 'A dreadful plague broke out in our city and went from house to house, 
 absent_detail: Whether the persecutors themselves were among those helped is not something Pontius says
   one way or the other, and no text outside his own describes the relief operation at all. No pagan Carthaginian
   of ours left a word about being helped by us during this epidemic.
-modern_contrast: 'A modern listener may hear ''love your enemies'' as a maxim available anywhere. What
-  is not available everywhere is the specific setting: said to a frightened congregation, in a city where
-  the dead were left where they fell, by a bishop who would himself be executed a few years later.'
+modern_contrast: 'A modern listener may hear ''love your enemies'' as a maxim available anywhere. But the setting here is not found everywhere. It was said to a frightened congregation, in a city where the dead were left where they fell. It was said by a bishop who would himself be banished, and executed a few years later.'
 heart: Pontius says that when plague struck and people put out their own, Cyprian taught us to love even our enemies. Then good was done to all people, not only to our own.
 events:
 - line: A dreadful plague broke out and carried off countless people every day.
@@ -156,4 +154,3 @@ telling_long: 'A dreadful plague broke out in our city and went through the hous
 
   Our deacon Pontius set this beside the story of Tobias, a man known for his great kindness. He judged that more was done in our city, and he asked Tobias to forgive him again and again for saying so. Tobias must admit, Pontius wrote, that much was possible before Christ came but more after, since all is made complete in the time of Christ. When the king killed people and threw out their bodies, Tobias gathered up the dead, but he gathered only those of his own people.'
 ---
-Derived from Story-Chunks/lpcstory002_the-plague-and-the-enemies.md, recast into first-person register. The epidemic description and Cyprian's reported address are in the Life and Passion of Cyprian by Pontius, in cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, several thousand lines after the passage lpcstory001 uses.

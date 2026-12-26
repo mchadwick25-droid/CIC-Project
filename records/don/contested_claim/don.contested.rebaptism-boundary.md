@@ -14,7 +14,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: don.source.augustine-on-baptism-against-the-donatists
-  locus: 'seven books answering this practice: the practice attested directly rather than merely described'
+  locus: 'seven books answering this practice: the practice attested directly rather than merely described (Book I.1.1, the aim to show that Cyprian''s authority tells against the Donatists; I.1.2 and I.5.7, those Felicianus baptized in schism not baptized again, said to settle the whole question; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 10811-10824, 10826-10838 and 10906-10912)'
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
   locus: 'Petilian''s own quoted argument for the practice'
@@ -27,10 +27,17 @@ sources:
   license: public-domain
 - source_id: don.source.seventh-council-of-carthage-256-anf05
   locus: the 256 council under Cyprian at which eighty-seven African bishops gave their sentences on baptism
-    given outside the church
+    given outside the church (Cyprian's opening, judging no one and removing no one from communion for thinking
+    differently; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 56858-56872)
   license: public-domain
 - source_id: don.source.turchi-gregorii-magni-epistolae-selectae
   locus: 'Gregory''s letters of 592 and 594, naming rebaptism as a live Donatist practice: in Numidia in 592, in Africa in 594'
+  license: public-domain
+- source_id: don.source.boyd-ecclesiastical-edicts-theodosian-code
+  locus: 'Boyd''s account of the edicts forbidding repetition of baptism: Valentinian, Gratian, and three edicts of Honorius against the rebaptizers (cic/texts/boyd_ecclesiastical-edicts-theodosian-code_1905.txt, lines 6999-7027)'
+  license: public-domain
+- source_id: don.source.migne-pl11-collatio-carthaginiensis
+  locus: 'the 411 Conference acts, act 251 in this printing: the Donatist bishops'' letter read into the record, which rejects the baptism of heretics and appeals to the decrees of the holy martyrs (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 129600-129602, 129931-129934 and 129994-129998)'
   license: public-domain
 claim: >-
   Baptism given outside the true church is no baptism at all. A person who comes over to us is not
@@ -39,22 +46,23 @@ claim: >-
   innovation: it is what the African bishops assembled under Cyprian at Carthage in 256 already held.
 held_against:
 - Augustine answered the practice with seven books, and answered it from inside this practice's own claimed
-  inheritance rather than from outside it - the whole force of On Baptism, Against the Donatists is that
-  Cyprian, the African authority this rite invokes, did not break communion over the question, so the
-  authority claimed here does not license what is done with it (don.source.augustine-on-baptism-against-the-donatists;
-  don.source.cyprian-epistles)
+  inheritance rather than from outside it - On Baptism, Against the Donatists sets out to show that the
+  authority of Cyprian, which the Donatists use as a prop, tells against them. Cyprian opened the council
+  of 256 by judging no one and removing no one from communion for thinking differently, so the authority
+  claimed here does not license separation over the question (don.source.augustine-on-baptism-against-the-donatists;
+  don.source.seventh-council-of-carthage-256-anf05)
 - The practice's own boundary was not held at its own boundary case. The Maximianist clergy condemned at
-  Bagai in 394 were received back into office without repeated baptism - the exception that presupposes
-  the norm, and the exception Augustine pressed hardest (don.story.bagai-reconciliation)
-- Successive imperial edicts named rebaptism of Catholics specifically as a targeted legal offense, so
-  the rival communion's reading of the rite became the law that this communion then lived under. The practice's
-  own most direct attestation across the window is therefore, repeatedly, legislation against it
-  (don.source.codex-theodosianus-book-16)
-- The corroboration this rite has from a Donatist voice comes from within the hostile text's own quotation
-  of that voice - Petilian argued FOR the practice in words Augustine preserved in order to answer them
-  - not from any source outside the Optatus/Augustine corpus, unlike the martyr-cult material, which is
-  attested in Donatist-authored texts and in stone (don.gravity.rebaptism-boundary's own divergence_note;
-  Doc_04 SS5)
+  Bagai in 394 were later received back into office, and those they had baptized in schism were not
+  baptized again - the exception that presupposes
+  the norm, and the exception Augustine said settles the whole question (don.story.bagai-reconciliation)
+- Successive imperial edicts made the repetition of baptism a legal offense, Honorius issuing three against
+  the rebaptizers, so the rival communion's reading of the rite became the law that this communion then
+  lived under. Across the window the rite is therefore named again and again in legislation against it
+  (don.source.boyd-ecclesiastical-edicts-theodosian-code)
+- Most of the Donatist voice for this rite comes from within the hostile text's own quotation of that voice
+  - Petilian argued FOR the practice in words Augustine preserved in order to answer them. Outside the
+  Optatus/Augustine corpus, the 411 acts carry the Donatist bishops' own letter, which rejects the baptism
+  of heretics and appeals to the decrees of the holy martyrs (don.gravity.rebaptism-boundary's own divergence_note; Doc_04 SS5)
 - The one attestation of the practice surviving past this world's own window is likewise an opponent's -
   Gregory the Great's letters of 592 and 594, urging inquiry and suppression. Nothing about the rite's
   scale, doctrine or self-understanding at that date can be extended beyond what those letters themselves
@@ -62,8 +70,8 @@ held_against:
 concedes: >-
   The bare practice is not in dispute and this record does not pretend it is contested ground: it is
   attested directly and repeatedly, argued for in a Donatist voice, legislated against by name, and still named as a live practice in Africa a century and a half after this world's window closes. What this communion's own record concedes
-  is narrower and harder. The rite's own councils suspended it for the Maximianist clergy without saying
-  why, and nothing of that reasoning survives. And the claim that Cyprian's Carthage of 256 is simply this
+  is narrower and harder. This communion did not repeat the baptism of those the Maximianist clergy had
+  baptized in schism. Its own reasoning cannot be shown, beyond what Augustine reports it held: that the baptism was real but did them no good until they were received back. And the claim that Cyprian's Carthage of 256 is simply this
   rite's own earlier self is a claim about continuity that the rival communion contested from inside the
   same texts - the African bishops of 256 held the position without making it a ground of separation, which
   is precisely the step taken here and not there.
@@ -94,35 +102,8 @@ use_note:
   means: "On the Donatist claim, baptism outside the true church is no baptism, so converts receive their first true baptism, as Cyprian's bishops held in 256."
   not_for:
     - "a claim that Cyprian's Carthage of 256 is simply this rite's earlier self"
-    - "a claim that the rite was held without exception, since Maximianist clergy were received without repeated baptism"
-    - "a claim that anyone can show the reasoning for suspending the rite for Maximianist clergy"
+    - "a claim that the rite was held without exception, since those the Maximianist clergy baptized in schism were not baptized again"
+    - "a claim that anyone can show, in the communion's own words, its reasoning for not baptizing again those the Maximianist clergy had baptized"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built for the Table Readiness Round from the cleared Doc_04 SS3.2 (candidate G2, six of six PASS,
-classified Primary at SS4, Confidence/Gravity Cross-Check CONSISTENT with no significant divergence -
-the least qualified of the four Primaries on its own terms) and Doc_04 SS5's own Cross-Voice finding
-about where that confidence actually rests. Held for don.gravity.rebaptism-boundary per this step's
-Primary-gravity minimum; associated-with recorded reciprocally on that gravity record in the same
-pass.
-
-THE CLAIM IS DELIBERATELY NOT "THE PRACTICE HAPPENED." That is Documented and contesting it would be
-a false contest. What a Table Readiness Round needs from this gravity is the claim the practice
-carries - that baptism outside this communion is nothing, so the rite is a first baptism and not a
-repetition - together with what a Cyprianic-inheritance claim can and cannot bear. The concedes field
-above states the second half of that at the strength this world's own construction record states it,
-and no further.
-
-THE CYPRIAN CONTINUITY POINT, STATED CAREFULLY. This record does not adjudicate whether Cyprian's own
-position licenses this practice; it records that both communions argued the question from the same
-African texts, that this communion read 256 as its own earlier self, and that Augustine's seven books
-answer from inside that same inheritance rather than dismissing it. don.source.cyprian-epistles and
-don.source.seventh-council-of-carthage-256-anf05 are cited above for the African material both sides
-used, not as evidence that either reading of it is correct. Registry row 29's own standing exclusion
-is respected here and named for the same reason it exists: Novatianist rebaptism at Rome c. 251 is a
-genuine surface similarity to this rite and is NOT continuous with it, and nothing in this record
-treats it as a comparandum.
-
-GREGORY THE GREAT IS CARRIED AT DOC_02 SS7'S OWN NARROWER HEDGE, not extended. The 592-594 letters fix that rebaptism was named as a live Donatist practice at that date (in Numidia in 592, in Africa in 594) and nothing else -
-not its scale, not its doctrine, not how those who practiced it understood themselves. canon_cells
-left empty, matching this world's records generally.

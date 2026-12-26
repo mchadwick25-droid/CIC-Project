@@ -21,7 +21,7 @@ sources:
   locus: seven books, c. 400 - the Maximianist argument at its most direct
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: three books quoting Petilian's own letters clause by clause
+  locus: three books quoting Petilian's own letters clause by clause; Book II ch. 93, sec. 205 (Constantine judged "most justly" for unity and ordered the basilicas taken from us, while our petition went to Julian)
   license: public-domain
 - source_id: don.source.augustine-correction-of-the-donatists
   locus: Letter 185, c. 417 - the defence of imperial coercion after the 411 Conference
@@ -41,8 +41,9 @@ dates:
     at the 411 Conference of Carthage
 narratable: true
 bridge_line: A bishop of the other communion, not one of us. He quoted more of our own arguments than
-  anyone else did, so that he could take them apart. After the Conference went wrong for us, he wrote
-  the defense of using the state against us.
+  anyone else did, so that he could take them apart. Before the Conference he had already defended the emperors'
+  rulings against us. After the Conference went wrong for us, he wrote the defense of using the
+  state against us.
 relations:
 - type: associated-with
   target: don.story.passio-marculi
@@ -55,31 +56,3 @@ relations:
 - type: associated-with
   target: don.story.conference-of-carthage-411
 ---
-STRICTLY AN OUTSIDE VOICE, and marked etic on the same reasoning as
-don.figure.optatus-of-milevis. Augustine belongs to the other communion.
-He is here because he is, by volume, the largest part of this world's
-surviving evidence - which this world's own source ecology names as its
-central problem rather than as good fortune.
-
-THE FOUR PLACES HE APPEARS IN THIS INVENTORY DO FOUR DIFFERENT THINGS,
-and collapsing them would be a mistake:
-  - As a hostile corroborator, on the Zenophilus money, where his letter
-    independently confirms a fact from the opposite side decades later.
-  - As a hostile disputant, on Marculus, where he questions whether the
-    deaths count as martyrdom at all - a different argument from
-    Optatus's, on a different question.
-  - As the sole channel for a real internal tension, on the Maximianist
-    reception, which he quotes at length because it serves his central
-    case and which reaches us essentially nowhere else.
-  - As a participant with his own recorded words, at the 411 Conference,
-    where for once he is not the one doing the selecting.
-The last of these is worth noticing on its own: at 411 Augustine is a
-speaker in a transcript rather than an author of a refutation, and
-Emeritus answers him directly, verse for verse, on the record.
-
-HE IS NOT A FOIL AND MUST NOT BE FLATTENED INTO ONE. His argument that
-the church holds good and bad together until the harvest is a serious
-one, made from Scripture, and Emeritus took it seriously enough to
-answer it from the same books. What a Representative must also be able
-to say is what he wrote afterward: the defense of correcting us by
-imperial force.

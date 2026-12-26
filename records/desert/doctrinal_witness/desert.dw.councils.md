@@ -11,10 +11,10 @@ confidence:
   verification_state: verified-via-authority
   evidentiary_weight: load-bearing
   formation_confidence: Widely Accepted
-  divergence_note: "Widely Accepted for Antony's own attested refusal of Melitian and Arian teaching at his own mountain, and his summoned public teaching at Alexandria (desert.quote.antony-arians-serpents; desert.quote.antony-nicene-formula); Contested for how far that should be read as this world's own settled position on where decision-making authority lay, since no source in this corpus has Antony or any other desert participant cast a vote or sit in a council's own proceedings."
+  divergence_note: "Widely Accepted for Antony's own attested refusal of Melitian and Arian teaching at his own mountain, and his summoned public teaching at Alexandria (desert.quote.antony-arians-serpents; desert.quote.antony-nicene-formula); Contested for how far that should be read as this world's own settled position on where decision-making authority lay. No text read for this witness has Antony or any monk, as a monk, cast a vote in a council; Socrates I.11 and Sozomen I.23 do have Paphnutius, a bishop of Upper Thebes brought up from boyhood in a monastery, speak in the assembly of bishops and sway it, which is why the witness says 'as monks'."
 sources:
 - source_id: desert.source.athanasius-vita-antonii
-  locus: "SS68 - Antony's own rejection of both Melitian and Arian teaching, at his own mountain; SS69 - Antony summoned by the bishops to Alexandria, publicly teaching against the Arians and stating the Nicene position"
+  locus: "SS68 - Antony's own rejection of both Melitian and Arian teaching, at his own mountain (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 32908-32920); SS69 - Antony summoned by the bishops and all the brethren to Alexandria, publicly teaching against the Arians and stating the Nicene position (lines 32924-32946); SS70 - the people rejoice to hear the heresy anathematised by such a man (lines 32950-32952)"
   license: public-domain
 retrieval:
   tier: 1
@@ -22,10 +22,10 @@ retrieval:
   - "participant asks who decided doctrine - did desert monks sit in councils or cast a vote"
   - "participant asks how this world related to the wider church's own councils and bishops"
   - "participant asks who appointed or ordained the bishops"
-text: "We were not the ones who sat in council and decided what the church would hold. That happened elsewhere, among the bishops. But we were not silent either. Once, the Arians claimed one of us as agreeing with them. The bishops sent for him. He came down from his own mountain to the city, stood up in public, denounced them, and taught what the settled faith actually held. His authority to do that came from a life spent in discipline, not from any office in the church. But the bishops still sent for him, because that authority mattered enough to be worth summoning."
+text: "As monks, we were not the ones who sat in council and decided what the church would hold. That happened elsewhere, among the bishops. But we were not silent either. Once, the Arians claimed one of us as agreeing with them. The bishops and the brothers sent for him. He came down from his own mountain to the city, stood up in public, denounced them, and taught what the settled faith actually held. His authority to do that came from a life spent in discipline, not from any office in the church. Yet they sent for him. And the people rejoiced to hear the heresy condemned by such a man."
 positions:
-- "conciliar and episcopal authority decided doctrine; desert participants did not sit in council or cast a vote"
-- "the authority this world's own participants exercised was earned, not conferred by office - but it was still, on at least one occasion, formally summoned by the bishops to defend the settled faith in public"
+- "the bishops in council decided doctrine. We monks, as monks, did not sit in council or cast a vote"
+- "Antony's authority was earned, not given by office. Yet at least once the bishops sent for him to defend the faith in public"
 - "Athanasius says Antony held the faith. He refused communion with anyone who taught otherwise. He also argued in public. This was in the city, at the bishops' summons."
 tensions:
 - "person-earned discernment against office-conferred decision-making authority - the same tension that shaped how we governed ourselves, extended here to the wider church's own use of that earned authority when it needed it"
@@ -33,24 +33,11 @@ relations:
 - type: associated-with
   target: desert.quote.never-held-communion-with-the-schismatics
 use_note:
-  means: "This witness says desert monks did not sit in councils, yet the Life of Antony shows bishops summoning Antony to Alexandria to denounce the Arians."
+  means: "This witness says monks did not decide doctrine in council, yet the bishops sent for Antony to speak against the Arians."
   not_for:
-    - "a claim that desert monks voted or sat in church councils"
+    - "a claim that monks, as monks, voted or sat in church councils"
     - "routine monastic doctrinal authority, generalized from Antony's one summoned visit"
     - "the Vita's portrait of Antony's anti-Arian stance as uncontested history"
   years: {from: 313, to: 356}
-  status: reviewed
+  status: provisional
 ---
-Reasoned from desert.quote.antony-arians-serpents and
-desert.quote.antony-nicene-formula together with
-desert.gravity.authority-tension's own person-vs-office framing,
-extended (explicitly, in the tensions field) from this world's internal
-governance question to its relationship with the wider church's own
-conciliar authority - a genuine extension this record names rather than
-disguises as a claim the underlying sources make directly.
-
-SS69, inside this record's own cited range, shows Antony summoned by
-the bishops to Alexandria to publicly argue against the Arians, teaching
-the Nicene position in positive terms - argument, at episcopal summons.
-The third position states what the record shows of Antony: refusal
-of communion at home, and summoned public argument in the city.

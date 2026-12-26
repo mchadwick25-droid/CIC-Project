@@ -15,7 +15,8 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.hilary-de-synodis
-  locus: the quoted formulae (hostile but conciliatory contemporary transmission)
+  locus: the quoted formulae (hostile but conciliatory contemporary transmission); De Synodis 11, the
+    Sirmium formula given in full and argued from Scripture (npnf209 lines 7933-7990)
   license: public-domain
 - source_id: ijc.source.auxentius-letter-ulfila
   locus: the one self-testimony fragment (referenced-only)
@@ -28,19 +29,16 @@ claim: What Homoian Christians actually believed and taught - the position's own
 held_against:
 - Nearly the entire record of Homoian theology survives through opponents - later Nicene historians
   writing after their side had won, plus Hilary's contemporary but adversarial quotations
-- 'The one substantial piece of Homoian self-testimony (Auxentius on Ulfila) survives as partly-erased
+- 'The one substantial piece of Homoian self-testimony outside the creeds (Auxentius on Ulfila) survives as partly-erased
   marginal material in a single manuscript, with no public-domain English translation - and even its
   author''s own identity carries a confidence gap: he is very likely (dominant, not unanimous
   identification) the same Auxentius who confronts Ambrose at Milan in 386, but the case rests on
   Ambrose''s own naming argument, not on the fragment identifying itself'
-- The standard modern account (Hanson 1988) is a reconstruction - the best available, and honest about
-  being one
 concedes: 'What IS secure: the Homoian establishment''s institutional history (its councils, creeds by
   date, enforcement, and reversals) is Documented; the formulae''s texts survive verbatim in Hilary; and
   the position was a considered, scripturally-argued confession, not a caricature - the fragment''s
   existence alone establishes that a considered Homoian self-account existed. The MECHANISM is Documented;
-  the full interior CONTENT is reconstruction, and every ijc record touching Homoian belief carries that
-  difference.'
+  the full interior CONTENT is reconstruction.'
 divergence_partners: []
 use_note:
   means: "On one reading, Homoian belief can be stated with the same confidence as Nicene belief; we hold the Homoians' own account of their belief mostly as their opponents told it, so this is contested."
@@ -50,10 +48,3 @@ use_note:
   years: {from: 357, to: 451}
   status: reviewed
 ---
-Derived from Doc_04 Candidate 3's Confidence/Gravity
-Cross-Check divergence (carried through Doc_05, Doc_08 SS7's
-Named Tension, and Doc_09's Validation Layer as a standing unresolved
-item), here made a first-class record a participant can reach. The
-same divergence is carried on ijc.gravity.orthodoxy-enforcement's own
-confidence block. canon_cells: F2-E (where is your own record thinnest
-- the Homoian silence is among this world's sharpest answers).

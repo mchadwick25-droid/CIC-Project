@@ -19,7 +19,7 @@ sources:
   locus: X (the soul's self-determination and "God compels not")
   license: public-domain
 - source_id: alx.source.origen-de-principiis
-  locus: III.1
+  locus: "III.1 (it is within our own power to devote ourselves to a life worthy of praise or of blame; God the husbandman delays a cure so the inside is healed and not the outside; what is in our own power is not done without the help of God; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 27846-27848, 28441-28462, 28990-28999)"
   license: public-domain
 retrieval:
   tier: 1
@@ -44,11 +44,11 @@ senses:
     formation at all, only replacement.
   evidential: 'Clement ties genuine freedom to the soul''s own self-determination: choice depends on the
     man as being free, "for God compels not (for compulsion is repugnant to God)," and it is exactly
-    that freedom from compulsion that lets salvation become the soul''s own; Origen''s On First Principles
-    III.1 is the fullest systematic account of self-determination as both moral ground and the condition
-    of formation.'
+    that freedom from compulsion that lets salvation become the soul''s own. Origen, in On First Principles
+    III.1, argues at length that a life worthy of praise or blame is within our own power. He adds that
+    what is in our power is not done without the help of God.'
   personal: "The soul that turned away from God was not thereby more free. The person who had learned to want what is good was freer."
-  translational: "Doesn't God forming you take away your freedom? This world asked a different question. The issue was not whether I can refuse, but what freedom is for. The answer was the soul's own turning toward God, which formation enables rather than overrides."
+  translational: "Doesn't God forming you take away your freedom? This world answered that God compels no one, and the soul really can refuse. But freedom was for the soul's own turning toward God, which formation enables rather than overrides."
 quick_meaning: The soul's real power to turn toward or away from God, which formation works with, never around.
 distortion_risk: high
 use_note:
@@ -58,13 +58,5 @@ use_note:
     - "claiming that God's forming takes the soul's freedom away"
     - "presenting formation as a change imposed on the soul"
   years: {from: 180, to: 254}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex013, "Freedom / Autexousia") at Mark's direction,
-as a draft, not a final version.
-
-The supporting vendored text is Quis Dives Salvetur ch. X (anf02, line
-56381-56385): "the self-determination of the soul... For choice depended
-on the man as being free... For God compels not (for compulsion is
-repugnant to God)." Sources and the evidential wording cite
-alx.source.clement-quis-dives at that locus.

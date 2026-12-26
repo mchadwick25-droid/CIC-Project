@@ -17,7 +17,10 @@ confidence:
     Documented as Augustine's own eyewitness account - he was in Milan during the basilica standoff of 386 and says so. It is retrospective and devotional, written a decade later, and the phrase 'we, still unmelted by the heat of Thy Spirit' marks his own distance from the crowd he is describing.
 sources:
 - source_id: ijc.source.augustine-confessions
-  locus: "Confessions IX.7, on the Milan basilica standoff of 386 (cic/texts/npnf101_augustine-confessions-letters.xml, lines 13767-13775)"
+  locus: "Confessions IX.7, on the Milan basilica standoff of 386 (cic/texts/npnf101_augustine-confessions-letters.xml, lines 13767-13775); the people keeping guard in the church, ready to die with their bishop (lines 13764-13766)"
+  license: public-domain
+- source_id: ijc.source.ambrose-epistles
+  locus: "Ep. XX.11, the basilica surrounded by soldiers (cic/texts/npnf210_ambrose-select-works-letters.xml, lines 41559-41560)"
   license: public-domain
 text: >-
   There my mother, Thy handmaid, bearing a chief part of those cares and watchings, lived in prayer. We, still unmelted by the heat of Thy Spirit, were yet moved by the astonished and disturbed city. At this time it was instituted that, after the manner of the Eastern Church, hymns and psalms should be sung, lest the people should pine away in the tediousness of sorrow; which custom, retained from then till now, is imitated by many, yea, by almost all of Thy congregations throughout the rest of the world.
@@ -31,7 +34,7 @@ modern_rendering: >-
 speaker_or_author: Augustine of Hippo, Confessions
 license: verbatim
 modern_lens_note: >-
-  A practice with a birthday, which is rare. Congregational hymn-singing is dated here to a specific crisis - a congregation occupying its basilica against imperial troops - and borrowed from the East to keep people from despair through a long occupation. A world asked whether its practices came from the apostles has, in this one case, an honest and different answer: this one started in Milan, in 386, and everyone copied it.
+  A practice with a known beginning. Augustine dates the singing of hymns and psalms at Milan to a specific crisis. The faithful kept guard in their church, ready to die with their bishop. Soldiers surrounded the church. The singing was borrowed from the Eastern Church, to keep the people from wasting away in sorrow through the long watch. A world asked where its practices came from can, in this case, say when one came to Milan. It began there in 386, after the Eastern manner, and almost all congregations later copied it.
 retrieval:
   tier: 1
   retrieve_when:
@@ -47,15 +50,8 @@ use_note:
   means: "Augustine dates Milan's singing of hymns and psalms after the Eastern manner to the 386 vigil, and says nearly all congregations later imitated it."
   not_for:
     - "a claim that this passage describes the first Latin hymns ever written"
-    - "a claim that the singing described was antiphonal in form"
+    - "a claim that Augustine here says the singing was antiphonal in form"
     - "a claim that this is a contemporaneous report rather than a devotional retrospect written about a decade later"
   years: {from: 397, to: 400}
-  status: reviewed
+  status: provisional
 ---
-Opened for F4-E and F5-I together. Both were served without a quote, and both cited
-this same passage - ijc.dw.ancient-custom for "a practice's beginning honestly dated",
-ijc.limit.f5-ordinary-day for "the single congregational interior".
-
-Monica is kept in the excerpt deliberately. The one interior scene this world can offer of ordinary
-people at worship has a named woman keeping vigil in it, and cutting to the institution of hymnody
-would lose the only person in the room.

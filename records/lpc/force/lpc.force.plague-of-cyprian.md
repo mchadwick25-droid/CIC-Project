@@ -16,7 +16,15 @@ confidence:
     for this force''s own bare occurrence.'
 sources:
 - source_id: lpc.source.cyprian-minor-pastoral-treatises
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: On the Mortality (Treatise VII, ANF numbering), chs. 15-16 (the righteous die as well as the
+    unrighteous; the plague searches out the righteousness of each one, whether the healthy tend the sick,
+    whether kin love their kin) -- cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47024-47058
+  license: public-domain
+- source_id: lpc.source.pontius-life-and-passion-of-cyprian
+  locus: Life and Passion of Cyprian, chs. 9-10 (a dreadful plague over the whole city; Cyprian gathers
+    the people, urges mercy even to enemies; services are distributed by each one's means, and good is
+    done to all, not only to the household of faith) -- cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
+    lines 27938-27994
   license: public-domain
 relations:
 - type: associated-with
@@ -30,20 +38,16 @@ description: >-
   De Mortalitate.
 
 
-  It was a pressure no discipline could sort. Persecution at least asked a question a person could answer
-  rightly or wrongly, but the plague asked nothing -- it took the faithful and the lapsed alike.
+  It struck the righteous and the unrighteous alike. Yet Cyprian taught that their deaths were not the
+  same. He said it searched each heart. It showed whether the healthy would tend the sick, and whether kin
+  would love their kin.
 
 
-  This is the clearest case in this world of a pressure that produced teaching rather than structure.
-  It created no lasting concern the world organizes around, and no practice. It produced a treatise. That
-  makes it the sharpest example of how this world typically responded to crisis: by turning it into teaching,
-  through preaching and catechesis.
-
-
-  It is the clearest case of a pressure that shaped what was taught without shaping how the church was
-  built.
+  It created no lasting concern the world organizes around. It left its mark on teaching and on care.
+  Cyprian answered it with a treatise and with preaching. Pontius, who wrote his life, tells that he
+  gathered the people and urged mercy even toward enemies. Then each served as his means allowed, and good was done
+  to all, not only to the household of faith.
 manifestations:
 - De Mortalitate, Cyprian's own treatise directly addressing the plague of c. 249-262
 matrix_cell: 2A
 ---
-Taken from Doc_08 §3 Force 2A-2 (Cell 2A, Ongoing/External). relations[] carries only the gravity<->force edges (G1, G4) named above -- deliberately NO force<->force edge, per Doc_08 §4's own explicit 'deliberately isolated' finding for this force, named rather than silently applied, matching don's own F3A-2/2A-2-equivalent precedent for a disclosed non-connection.

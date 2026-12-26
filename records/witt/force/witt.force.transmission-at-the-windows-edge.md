@@ -24,10 +24,23 @@ sources:
   locus: the 1543 hymnal's authorship fence; the Cithara Lutheri preface, editorial
   license: public-domain
 - source_id: witt.source.bente-concordia-triglotta
-  locus: Bente and Dau's Concordia Triglotta (1921), the Missouri Synod's confessional edition
+  locus: 'Bente and Dau''s translation as printed in Triglot Concordia: The Symbolical Books of the Ev. Lutheran
+    Church (St. Louis: Concordia, 1921); LC file lines 1-42, the edition''s own heading'
   license: public-domain
 - source_id: witt.source.robert-translators-notes-and-public-domain-release
   locus: Robert E. Smith's Project Wittenberg release notes -- the Small Catechism without its 1529 preface
+  license: public-domain
+- source_id: witt.source.cyriacus-preface-to-the-cithara-lutheri
+  locus: 'Hy 556-571: Spangenberg''s 1545 preface, "yet in Luther''s life-time": among all Mastersingers since the
+    apostles, Luther "is and always will be the best"'
+  license: public-domain
+- source_id: witt.source.henry-translators-preface
+  locus: 'Co 140-171: the translation undertaken at the request of several friends, moved by Toplady''s praise of
+    the treatise; Co 200-202: translated from Melanchthon''s edition "immediately after Luther''s death"'
+  license: public-domain
+- source_id: witt.source.philadelphia-vols-i-iii-general-introduction
+  locus: 'v1 128-174: the committee''s plan, treatises "of most permanent value", toward the jubilee; v3 20821-20824:
+    the Treatise on Monastic Vows "excluded from this volume because of its size"'
   license: public-domain
 relations:
 - type: enabled-by
@@ -49,39 +62,33 @@ name: 'Transmission at the window''s edge and past it: the founder''s anticipate
   - ending-transforming/internal]'
 kind: ending
 matrix_cell: 3B
-description: 'Within the period this library covers, this world acted on its own record. In his 1539 preface Luther wrote, "I
+description: 'Within our own years, this world acted on its own writings. In his 1539 preface Luther wrote, "I
   would gladly have seen all my books forgotten and destroyed." His 1545 preface looks back: "Such a Saul was
   I." The 1543 hymnal put a fence around its own authorship. In 1545 Spangenberg wrote a preface to the Cithara
-  Lutheri. It assesses how the hymns were received. It was written within the period by someone other than
-  the founder, and it praises the hymns and takes a side. At the edge of the period, Melanchthon published an edition of
-  the Latin works "immediately after Luther''s death." He also gave Luther''s funeral oration.
+  Lutheri. He judged the founder the best of all the singers since the apostles. He wrote within our years, he
+  was not the founder, and he praises the hymns and takes a side. Later tellers say that Melanchthon published an
+  edition of On the Bondage of the Will "immediately after Luther''s death."
 
-  The point where the period closes is itself a filter on what survives. The library ends at 1545 because it is
-  built around the founder''s writings, and his last prefaces are dated 1545. After the period, the works passed
-  through named lines of editors, each with its own stated interests. The Philadelphia Edition committee worked
-  toward "the approaching jubilee of the Reformation in 1917." It chose treatises "of most permanent value" and
-  left out On Monastic Vows "because of its size." Bente and Dau published the Concordia Triglotta, the
-  Missouri Synod''s confessional edition, in 1921. Robert E. Smith''s Project Wittenberg released the Small
-  Catechism into the public domain without its 1529 preface. Henry Cole''s 1823 translation of On the Bondage
-  of the Will was urged by a Reformed-Anglican patron.
+  Our founder''s last prefaces are dated 1545. After our years, the works passed through lines of later editors,
+  each with its own stated aims. One set of later editors worked toward "the approaching jubilee of the
+  Reformation." They chose treatises "of most permanent value," and they left the Treatise on Monastic Vows out
+  of one volume "because of its size." Other later editors gathered our confessions and catechisms in one
+  book. One later English Small Catechism leaves out its own 1529 preface. A later English translator took up On
+  the Bondage of the Will at the request of friends. Those friends were moved by a churchman''s high praise of it.
 
   This world held that its own books should not outlive the Bible. Luther wrote: "I would gladly have seen all my
-  books forgotten and destroyed... comforted with the thought that my books will yet be forgotten in the dust" (v1
-  260-300). The communities that came after 1545 had their own sense of what they were preserving, but that falls
-  outside the period, and this record does not describe it.
+  books forgotten and destroyed... I comfort myself with the thought that my books will yet be forgotten in the dust" (v1
+  260-300). The communities after 1545 had their own sense of what to keep, and we do not tell it here.
 
-  The way these writings were handed down decides what can and cannot be rebuilt. The founder''s argued doctrine
-  survives in abundance. Other things are missing: the parish, the women, the 1543 treatise, the Marburg
-  boundary, and the service orders. They are all missing "for the same modern reason -- a
-  twentieth-century translation economy and a twenty-first-century hosting problem, not sixteenth-century
-  suppression."'
+  The way these writings were handed down shapes what we can tell. Our founder''s argued teaching is told in
+  full measure. We say less of the parish''s own life and of women''s own voices. We do not quote one treatise he wrote in 1543
+  against the Jews. The later editors chose by size, by worth, and by their own aims.'
 manifestations:
-- '"I would gladly have seen all my books forgotten and destroyed... comforted with the thought that my
+- '"I would gladly have seen all my books forgotten and destroyed... I comfort myself with the thought that my
   books will yet be forgotten in the dust" (v1 260-300)'
 - '"Such a Saul was I at that time" (v1 365, the 1545 preface''s own retrospect)'
-- the Philadelphia editors, selecting treatises "of most permanent value" toward "the approaching jubilee
-  of the Reformation in 1917" (v1 132-175)
+- later editors, selecting treatises "of most permanent value" toward "the approaching jubilee of the
+  Reformation" (v1 132-174)
 - On Monastic Vows "excluded from this volume because of its size" (v3 20823-20824)
-- Project Wittenberg's Small Catechism, released to the public domain without its own 1529 preface
+- a later English Small Catechism, released to the public domain without its own 1529 preface
 ---
-Re-derived from the approved Doc_08 (Cell 3B, Force 3B-2). Cross-cell connections (Doc_08 §4): witt.force.transmission-within-the-worlds-life (enabled-by). Gravity linkage (Doc_08 §5): witt.gravity.justified-by-faith-alone (associated-with), witt.gravity.promise-and-sign (associated-with), witt.gravity.household-catechism (associated-with), witt.gravity.vows-chastity-and-marriage (associated-with), witt.gravity.bodily-presence (associated-with), witt.gravity.hearers-and-repeaters-of-words (associated-with) -- precondition-for used exactly where Doc_08 §5's own text uses the verb 'generated' (or its own paraphrases, 'generated as the refusal of...', 'generated in response', 'generated from the inheritance refused') for this pair, associated-with for every other verb, matching Gallic's own precedent exactly (gallic.force.egyptian-standard: 'the founding relationship an initiating-cell force has to the gravity it originates'). Canon_cells left empty, matching fleet convention for gravity/force records.

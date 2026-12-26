@@ -13,10 +13,10 @@ confidence:
   evidentiary_weight: load-bearing
   formation_confidence: Documented
   divergence_note: >-
-    Documented as Origen's argument in the standard English of the ANF Origen volume, read directly at the section cited. The text survives only in Rufinus's Latin, which alx.term.kanon-pisteos already flags for this work; Rufinus admitted smoothing what he thought had been corrupted, so the wording is his even where the argument is Origen's.
+    Documented as Origen's argument in the standard English of the ANF Origen volume, read directly at the section cited. The ANF heading says this chapter is translated from the Greek, and the Philocalia gives the same passage from the Greek too, so Rufinus's Latin, which alx.term.kanon-pisteos flags for this work and in which Rufinus admitted leaving out or reshaping what he judged corrupt, is not the only witness here.
 sources:
 - source_id: alx.source.origen-de-principiis
-  locus: "de Principiis IV.1.16 (cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 33725-33732)"
+  locus: "de Principiis IV.1.16 (cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 33725-33732); Book IV ch. 1 heading, sections 1-23 translated from the Greek (cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, line 33010)"
   license: public-domain
 text: >-
   For who that has understanding will suppose that the first, and second, and third day, and the evening and the morning, existed without a sun, and moon, and stars? and that the first day was, as it were, also without a sky? And who is so foolish as to suppose that God, after the manner of a husbandman, planted a paradise in Eden, towards the east, and placed in it a tree of life, visible and palpable, so that one tasting of the fruit by the bodily teeth obtained life?
@@ -31,7 +31,7 @@ modern_rendering: >-
 speaker_or_author: Origen of Alexandria, On First Principles IV.1.16
 license: verbatim
 modern_lens_note: >-
-  Third century, and the objection to reading Genesis 1 as an account of days is Origen's OWN, made against literalists in his own church rather than against science. His reason is internal to the text: the light-bearers are made on the fourth day, so the first three days cannot be solar days. He does not conclude that the passage is false. He concludes it was written to be read at more than one level, and that the impossibilities are deliberate - placed there, he says a paragraph earlier, so that a reader would have to work. The modern quarrel between literal and figurative would have struck him as a quarrel over the first rung of a ladder.
+  Third century, and the objection to reading Genesis 1 as an account of days is Origen's OWN, made against literalists in his own church rather than against science. His reason is internal to the text: the light-bearers are made on the fourth day, so the first three days cannot be solar days. He does not conclude that the passage is false. He concludes it was written to be read at more than one level, and that the impossibilities are deliberate - placed there, he says a paragraph earlier, so that a reader would have to work. For him the plain sense is the first level of reading, and in places like this one it gives way to a deeper sense.
 retrieval:
   tier: 1
   retrieve_when:
@@ -48,16 +48,16 @@ use_note:
   not_for:
     - "a claim that Origen thought Genesis false or mere fiction"
     - "an objection from the natural sciences, when his reasons are internal to the text"
-    - "Origen's exact Greek wording, when we hold his words in a Latin version"
+    - "Origen's exact Greek wording, when we hold it in English translation"
     - "Origen's reading generalized to all Alexandrian Christians, when he argues against literalists in his own church"
   years: {from: 203, to: 254}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: "Origen, On First Principles IV, on how to read Scripture."
   source_says: The Spirit wove in some events that never happened, to make readers search; sunless days
     are one example.
   historians_conclude:
-    text: "Origen asks who with understanding would think the first days existed 'without a sun, and moon, and stars'. He says such details point to 'certain mysteries'. The English is from Rufinus's Latin."
+    text: "Origen asks who with understanding would think the first days existed 'without a sun, and moon, and stars'. He says such details point to 'certain mysteries'. This chapter's English is from the Greek."
     confidence: Documented
   contributes: It shows hard passages taken as a call to read deeper.
   whose_view: "Origen argues against literal readers in his church; Nepos's churches later opposed allegorists."
@@ -69,16 +69,10 @@ reading_card:
   sources:
     setting: alx.source.origen-de-principiis, De Principiis IV.1, anf04
     source_says: alx.source.origen-de-principiis, De Principiis IV.1.15-16, anf04 lines 33683-33740
-    historians_conclude: "anf04 De Principiis IV.1.16 (lines 33725-33740)"
+    historians_conclude: "anf04 De Principiis IV.1.16 (lines 33725-33740); anf04 Book IV ch. 1 heading, translated from the Greek (line 33010)"
     contributes: alx.term.allegoria; alx.term.interpretation
     whose_view: alx.quote.no-sun-no-moon-no-sky, use_note.not_for; alx.contested.allegory-from-within,
       held_against
-    open: alx.source.origen-de-principiis, De Principiis IV.1.19, anf04 line 33869; work field (Rufinus)
+    open: alx.source.origen-de-principiis, De Principiis IV.1.19, anf04 line 33869
     reads_differently_today: alx.quote.no-sun-no-moon-no-sky, modern_lens_note
 ---
-Opened for F2-T, whose three serving terms (allegoria, interpretation, kanon-pisteos) all
-cite loci in vendored files and none could show a sentence.
-
-The cell's second question asks whether Genesis was read the way modern people argue about it. The
-answer is a locus its own term record was already citing - Book IV - and the surprise is that the
-argument runs the other way round from what the question assumes.

@@ -19,7 +19,10 @@ sources:
   locus: I, V
   license: public-domain
 - source_id: alx.source.origen-de-principiis
-  locus: IV
+  locus: "IV; IV.1.26 (no created mind can attain full comprehension; having found some objects of its search, it sees others still to be sought out; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 34250-34256)"
+  license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "I.1 (he did not disclose to the many what did not belong to the many, but to the few capable of receiving and being moulded according to them; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 27526-27531) and VI.15 (the mysteries veiled in parables, kept for those selected to knowledge in consequence of their faith; lines 48374-48378)"
   license: public-domain
 retrieval:
   tier: 1
@@ -34,7 +37,7 @@ plain_meaning: Not a puzzle waiting to be solved, but a depth known only from in
 world_word: mysterion
 false_friend:
 - an unsolved puzzle that explanation will eventually dissolve
-- a secret teaching reserved for an inner circle
+- a secret kept for a fixed inner circle, rather than opened to those formed enough to receive it
 senses:
   informational: Someone outside a mystery can describe its surface accurately. Someone formed enough to
     enter it knows something from inside that no outside description can fully carry - and that inside
@@ -42,20 +45,17 @@ senses:
   evidential: Clement treats mystery as the movement from surface to depth in both Scripture and
     formation; Origen reads Scripture's depths as genuinely present but received only as far as the
     reader's formation allows.
-  personal: "The most formed person was not the one who had explained everything. It was the one most aware of how much of God still lay beyond what they had received."
+  personal: "A person who had gone further had not explained everything. However far they came, they still saw more of God beyond what they had received."
   translational: >-
     Isn't a mystery just something not yet explained, a gap waiting to be filled in? This world meant
     something that does not dissolve when explained - a depth entered further, not a problem solved once.
 quick_meaning: Not a puzzle to solve - a depth known only from inside.
 distortion_risk: high
 use_note:
-  means: "Mysterion meant a depth known only from inside through formation, neither an unsolved puzzle nor a secret reserved for an inner circle."
+  means: "Mysterion meant a depth known only from inside, open to those formed enough to take it in, not a puzzle to solve."
   not_for:
     - "describing it as a puzzle that explanation will eventually dissolve"
-    - "presenting it as secret teaching reserved for insiders"
+    - "presenting it as a secret kept by a closed set of insiders, with no regard to formation"
   years: {from: 180, to: 254}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex040, "Mystery / Mysterion") at Mark's direction,
-as a draft, not a final version. The old record's citation of Ignatius of Antioch is omitted here since
-no corresponding source record exists yet in the new registry.

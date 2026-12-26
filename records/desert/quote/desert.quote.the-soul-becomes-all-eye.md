@@ -24,7 +24,7 @@ modern_rendering: >-
   her that is not full of the spiritual eyes of light.
 speaker_or_author: "the Macarian Homilies, transmitted under the name of Macarius the Egyptian; author unknown"
 license: verbatim
-modern_lens_note: "'All eye' is not a figure for insight or cleverness. In the allegory it answers the eyes of Ezekiel's living creatures directly: the soul becomes the chariot God rides. The gendered 'her' is the Greek psyche, grammatically feminine, carried through by Mason - not a claim about women."
+modern_lens_note: "'All eye' is not a figure for insight or cleverness. In the allegory it answers the eyes of Ezekiel's living creatures directly: the soul becomes the chariot God rides. The 'her' is the soul, as the homily itself names her, and not a claim about women."
 retrieval:
   tier: 1
   retrieve_when:
@@ -40,12 +40,7 @@ use_note:
     - "Macarius the Egyptian's own words, an ascription that nothing outside backs"
     - "all eye as cleverness or insight rather than the image of Ezekiel's living creatures"
     - "the same teaching as Evagrius's nous beholding its own radiance"
-    - "the feminine her as a claim about women rather than the grammar of psyche"
+    - "the feminine her as a claim about women rather than a word for the soul"
   years: {from: 380, to: 430}
-  status: reviewed
+  status: provisional
 ---
-The most famous image in the Macarian corpus and the clearest single sentence of the affective
-tradition: the goal is not a cleared mind but an indwelt and illuminated one. Set beside
-desert.quote.the-nous-beholds-its-own-radiance, which is Evagrius on the same territory, the contrast
-is the whole point of vendoring both - Evagrius has the nous behold its OWN proper radiance, this has
-the soul irradiated by Another and become his seat. Neither record harmonizes them.

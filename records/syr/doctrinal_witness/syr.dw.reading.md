@@ -23,6 +23,9 @@ sources:
 - source_id: syr.source.diatessaron-arabic-harmony
   locus: the one story read whole
   license: public-domain
+- source_id: syr.source.doctrine-of-addai
+  locus: Addai's charge to the church (the ministers read the Old Testament and the New and meditate on them every day; the Law, the Prophets and the Gospel are read every day before the people, in the churches; cic/texts/addai_doctrine-of-addai.txt, lines 65 and 79)
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
@@ -35,12 +38,12 @@ text: >-
   pearl. That was his way of reading. We do not say every teacher among us read
   so. Asked whether the Bible was the only authority, we would have found the
   question strange. Scripture was supreme and everywhere: sung, quoted, woven
-  into every argument. But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice. The book and the community that sang it were never
+  into every argument. But it reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice. Our founding story named the books to read in the churches, and said to read no others. It had the Law, the Prophets and the Gospel read every day before the people. The book and the community that sang it were never
   rivals. The question assumes a separation we had not made.
 positions:
 - Ephrem read Scripture by symbol toward truth. We do not say every teacher read so
 - 'Scripture''s authority was supreme in practice: everything is argued from it'
-- it was received through worship, harmony, and teachers - never as a bare book alone
+- it was received through worship, harmony, and teachers
 tensions:
 - '''only authority'' and ''science'' are later frames; the record answers from beside them, and the difference
   is part of the answer'
@@ -48,11 +51,10 @@ relations:
 - type: associated-with
   target: syr.quote.on-a-certain-day-a-pearl
 use_note:
-  means: "We say Ephrem read Scripture as symbols bound to the truth they carry, and that Scripture was supreme in authority yet always received through worship, the harmony and teachers."
+  means: "We say Ephrem read Scripture as symbols bound to the truth they carry, and that Scripture was supreme in authority yet received through worship, the harmony and teachers."
   not_for:
     - "a claim that Ephrem's way of reading was every teacher's way, or that he set aside the plain account in Genesis"
     - "a claim that this world held Scripture alone apart from the church"
   years: {from: 200, to: 373}
-  status: reviewed
+  status: provisional
 ---
-The raza method, grounded in the same textual base as the method gravity.

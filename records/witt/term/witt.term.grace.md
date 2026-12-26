@@ -18,7 +18,7 @@ sources:
   locus: Babylonian Captivity
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
-  locus: the Eight Wittenberg Sermons
+  locus: the Eight Wittenberg Sermons, eighth sermon (on private confession) -- the sacrament given to make us sure, 'I cannot doubt I have a gracious God'
   license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: the Large Catechism -- the Creed 'brings pure grace'
@@ -28,6 +28,9 @@ sources:
   license: public-domain
 - source_id: witt.source.luther-deutsche-geistliche-lieder-the-hymns
   locus: the hymns -- 'God saw, in his eternal grace, my sorrow out of measure'
+  license: public-domain
+- source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
+  locus: the Apology IV -- the adversaries' 'first grace' understood as a habit, refused
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: the Augsburg Confession, baptism as offering grace
@@ -61,9 +64,9 @@ senses:
     In the household the word is learned as a reason: God gives everything 'because of His pure, fatherly
     and divine goodness and His mercy, not because I've earned it or deserved it.' In the catechism it
     is what the Creed brings, against what the Commandments only tell us to do: the Creed 'brings pure
-    grace, and makes us godly and acceptable to God.' At the altar it becomes the one sentence our hope
-    rests on: 'I cannot doubt I have a gracious God.'
-  evidential: Attested across the household catechism, the sermons, and our own hymnody.
+    grace, and makes us godly and acceptable to God.' At the altar Christ gives us his body and blood
+    to make us sure, so that we say: 'I cannot doubt I have a gracious God.'
+  evidential: Our household catechism, our sermons, and our hymns all speak this way.
   personal: This is our word for what faith receives and what justification names as free.
   translational: >-
     Do not hear grace as a substance poured in or as leniency; we mean a favor freely given, received
@@ -76,8 +79,5 @@ use_note:
     - "grace as a substance infused into us, or as mere leniency"
     - "justification's technical shape"
   years: {from: 1520, to: 1545}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 2.5 (grace / 'a gracious God', Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

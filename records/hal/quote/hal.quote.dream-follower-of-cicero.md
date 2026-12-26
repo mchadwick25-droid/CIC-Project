@@ -34,22 +34,9 @@ retrieval:
 use_note:
   means: "Jerome's 384 letter to Eustochium reports the Judge in his dream telling him he lies, being a follower of Cicero and not of Christ."
   not_for:
-    - "a claim that the dream literally happened as told; only Jerome's written account tells it"
+    - "a claim that the dream literally happened as told; we have it only from Jerome's own telling"
     - "a claim that the treasure saying is the dream's own coinage; it quotes Matthew 6:21"
     - "a claim that this world forbade pagan learning outright"
   years: {from: 374, to: 384}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored npnf206 (Ep. 22 sec. 30,
-div v.XXII). ATTRIBUTION SHAPE: these are the words of the Judge in
-Jerome's own reported dream - Jerome is the author reporting speech within
-his own dream-vision; the dream as a literally-experienced event is
-Inferential-Thin (Doc_09a S8), while the text as Jerome's written words is
-Documented. The oath that follows in the same section ('Lord, if ever
-again I possess worldly books, or if ever again I read such, I have denied
-Thee') is likewise verified and may be quoted with this record's same
-caveats. Serves F2-P (the confused-bored-by-the-Bible cell: the dream
-turns exactly on loving polished prose more than scripture's plainness)
-and F1-P (doubt and the divided heart).
-
-The spoken form is a modern-English translation, not a summary; the original wording stays as text, shown at Level 3.

@@ -16,7 +16,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.sozomen-he
-  locus: "VII.4 (the 380 law's heretic clause, npnf202 line 40625)"
+  locus: "VII.4 (the 380 law's heretic clause, npnf202 line 40625); VII.5 (npnf202 lines 40668-40683), Demophilus told to conform or give up the churches; VII.13 (npnf202 lines 41194-41200), a law for those who held the creed of Ariminum, with death for those who hindered it"
+  license: public-domain
+- source_id: ijc.source.eusebius-vita-constantini
+  locus: "III.64-65 (npnf201 lines 66062-66146), Constantine's statute against the heretics takes their houses of prayer"
   license: public-domain
 - source_id: ijc.source.canons-nicaea
   locus: the Creed's anathemas
@@ -39,14 +42,10 @@ false_friend:
 - a purely doctrinal category with no legal consequence
 - a boundary that always pointed the same direction (under Homoian emperors it pointed at the Nicenes)
 senses:
-  informational: 'A teaching becomes haeresis when the church gathered declares it so - and, from Theodosius
-    onward, when imperial law gives the declaration force: the Thessalonica law reserved the very name
-    "Catholic Church" to one confession and handed the rest the name of heretics, with consequences.'
-  evidential: 'The creed''s anathemas show the church''s own half of the act from 325; the historians preserve
-    the law''s half, including its wording. The record also shows the category''s direction reversing:
-    the machinery that condemned the Homoian confession had, under other emperors, enforced it.'
-  personal: "The weight fell first on office-holders. They were deposed, exiled, or found their see declared empty. The record shows this machinery from the side of those who used it and those it removed."
-  translational: "\"Heresy-hunting\" here was a state process, and private zeal was only part of it. Whether it became settled legal machinery all at once or slowly across this window is a live scholarly question. We hold it open."
+  informational: "A teaching becomes haeresis when the church gathered says so. It also becomes so when the emperor's law backs the church's word. Constantine's statute took the heretics' meeting places. Under Theodosius, a law sent from Thessalonica kept the very name \"Catholic Church\" for one faith. It gave all the rest the name of heretics, and they were to be punished."
+  evidential: "The creed's anathemas teach the church's own half of the act from 325. Sozomen tells the law's half and what it did. Our histories also show the law turning the other way. The same power that condemned the Homoian faith had, under other emperors, enforced it."
+  personal: "The weight fell heavily on office-holders. They were deposed, exiled, or found their see declared empty. We tell this machinery from the side of those who used it and those it removed."
+  translational: "\"Heresy-hunting\" here was a state process, and private zeal was only part of it. Whether it became settled legal machinery all at once or slowly across our years, we cannot be sure. We hold it open."
 quick_meaning: A teaching ruled outside the church - and, under our laws, outside legal standing too.
 use_note:
   means: "Heresy is a teaching placed outside what the church would recognize and, increasingly, outside the law; whether that grew into settled legal machinery all at once or slowly is held open."
@@ -54,16 +53,5 @@ use_note:
     - "a claim that heresy was a purely doctrinal category with no legal consequence"
     - "a claim that the boundary of heresy always pointed the same direction"
   years: {from: 312, to: 451}
-  status: reviewed
+  status: provisional
 ---
-Rebuilt from the reviewed legacy lexicon (Doc_06 Tier 2;
-Lexicon-Chunks/ijclex008_haeresis.md). The legacy chunk's Key Source
-was the Theodosian Code directly; no PD English of the Code is
-vendorable (ijc.search.theodosian-code-english), so this record anchors
-the legal half on Sozomen's report of the law's content - the honest
-citation path. The CT (Historical scope) contest - settled category
-from Nicaea vs. gradual legal construction - is carried in the
-translational sense; Hanson (1988) is the referenced scholarship.
-canon_cells: F3-P (your church used power against Christians who
-disagreed - defend that: this term is that question's factual ground),
-F1-I (what you argued about).

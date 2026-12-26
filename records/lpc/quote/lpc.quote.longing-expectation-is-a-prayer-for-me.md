@@ -15,7 +15,7 @@ use_note:
     - "a claim about why or how often the congregation attended"
     - "a claim that Augustine said it to people struggling with a sin"
   years: {from: 391, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -33,7 +33,7 @@ sources:
     the sermon's own opening recalls that at matins Augustine had put off the question he now resolves
     ("it was in the matins of the festival of the Lord's Nativity, that I put off the question which I
     had proposed for resolution"); independently re-located this session at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml,
-    line 9398
+    lines 9397-9398
   license: public-domain
 retrieval:
   tier: 1
@@ -56,12 +56,11 @@ text: But now I imagine that none have come here, but they who desire to hear, a
   is a prayer for me.
 speaker_or_author: lpc.figure.augustine
 license: verbatim
-modern_lens_note: 'A modern listener may hear this as a preacher''s flattery of an attentive crowd. Augustine
-  means something more exact: the congregation''s own act of showing up and waiting to hear him is itself,
-  for him, a form of intercession on his behalf -- not a compliment to them, but a claim about what their
-  attention does for the man who has to speak.'
+modern_lens_note: A modern listener may hear this as a preacher's flattery of an attentive crowd. Augustine
+  is drawing a contrast with an earlier service. There many came for whom the word of God is usually a
+  burden, so he put off his question. Now he thinks only those who want to hear have come. Their longing
+  expectation is itself, for him, a prayer on his behalf.
 modern_rendering: But now I imagine that no one has come here except those who want to hear. So I am not
   speaking to deaf hearts, or to minds that will look down on the word. Instead, this longing expectation
   of yours is a prayer for me.
 ---
-Named directly in the Permanent Prompt's own 'what our own life actually gave us' paragraph, its final named image: 'A preacher naming, to the very people gathered in front of him, that their own waiting is itself a kind of prayer for him.' This is the fifth of the Permanent Prompt's seven candidate images to be built as a quote record -- the other two (the certificate/wide-door contrast and the two-answers-on-baptism contrast) remain synthesized prose without a single quotable sentence, disclosed as such in this script's own docstring rather than built. Sermon I's own delivery date is undated within this world's own construction record beyond the sermon's own words placing it after the Nativity festival's matins, at which Augustine had deferred this same question. No further narrowing of the actual delivery date is attempted here.

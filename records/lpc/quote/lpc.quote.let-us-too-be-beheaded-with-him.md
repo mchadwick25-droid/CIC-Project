@@ -10,12 +10,12 @@ canon_cells:
 use_note:
   means: "The Acta records the brethren crying that they too should be beheaded with Cyprian, and a large crowd then followed him."
   not_for:
-    - "a claim that Pontius records this cry"
+    - "a claim that Pontius quotes this cry"
     - "a claim that anyone besides Cyprian was executed"
     - "a claim that the cry was a riot"
     - "a claim that the cry explains why this world speaks as 'we'"
   years: {from: 258, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -54,4 +54,4 @@ modern_lens_note: A modern listener may hear this cry as a riot. In the Acta it 
 modern_rendering: After this sentence the crowd of the brothers kept saying, “Let us be beheaded with
   him too.” Because of this an uproar rose among the brothers, and a large crowd followed him.
 ---
-Acta Proconsularia of Cyprian, 5.1. Latin in Gebhardt's edition at cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt, lines 6628-6631. The same text is in Knopf and Krueger's edition at cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt, lines 4913-4917, and in Hartel's at cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt, lines 41581-41583; those two OCR files carry misreads inside the passage. The English is a translation made for this record. The passage carries the story lpc.story.the-death-of-cyprian.
+Acta Proconsularia of Cyprian, 5.1. Latin in Gebhardt's edition at cic/texts/gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt, lines 6628-6631.

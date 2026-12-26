@@ -44,7 +44,7 @@ text: >-
   We taught plainly that people are born already guilty, and we did not soften it. Since Adam's fall,
   everyone born the ordinary way is born with sin already in them -- not an act any infant has committed,
   but a condition: no fear of God, no trust in God, and a disordered desire. We called this a disease,
-  a vice of origin, and we said it is truly sin, bringing death to those not born again through baptism
+  a vice of origin, and we said it is truly sin, bringing eternal death to those not born again through baptism
   and the Spirit.
 
   What you call transubstantiation was not how we spoke of the bread and cup, and we were careful about
@@ -78,8 +78,5 @@ use_note:
     - "a claim that faith alone meant good works did not matter"
     - "the infant-baptism teaching"
   years: {from: 1520, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Sources: witt.quote.article-ii-of-original-sin (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt lines 192-201), witt.term.faith, witt.term.sacrament-of-the-altar, and witt.term.transubstantiation. Cited term, story and force records were not re-read for this record.
-
-Related demonstration turns on the same cell: witt.demo.faith-alone and witt.demo.bread-and-cup.

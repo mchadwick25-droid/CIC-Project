@@ -22,7 +22,13 @@ sources:
   locus: canons
   license: public-domain
 - source_id: ijc.source.chalcedon-acts
-  locus: Definition, canons, session extracts
+  locus: "Definition, canons, session extracts; Session IV (npnf214 lines 20124-20129), the 318 fathers at Nice and the 150 in the royal city; Session XVI (npnf214 lines 22578-22594), Rome's legates protest the decrees made after they left"
+  license: public-domain
+- source_id: ijc.source.eusebius-vita-constantini
+  locus: "III.6 (npnf201 lines 64281-64290), Constantine convokes the council at Nicaea and gives the bishops the public conveyance and horses"
+  license: public-domain
+- source_id: ijc.source.leo-letters
+  locus: "Ep. CV.3 (npnf212 lines 9257-9261), Leo does not recognize the bishops' assents against the Nicene canons and annuls them"
   license: public-domain
 retrieval:
   tier: 2
@@ -37,7 +43,7 @@ relations:
 - {type: associated-with, target: ijc.term.haeresis}
 - {type: associated-with, target: ijc.term.tomus}
 plain_meaning: 'A council: bishops gathered, most often at the emperor''s summons, to argue, vote, and issue rules
-  meant to bind the whole church. Our chief tool for settling disputes. It did not always keep
+  meant to bind the whole church. We used it to settle disputes. It did not always keep
   them settled.'
 world_word: concilium (synodos)
 distortion_risk: high
@@ -45,13 +51,8 @@ false_friend:
 - a modern legislature whose majority vote all parties then accept
 - a merely advisory conference with no binding force claimed
 senses:
-  informational: 'The mechanism replayed across the whole window: Nicaea (325), Constantinople (381),
-    Ephesus (431), Chalcedon (451) - hundreds of bishops summoned at imperial expense to one place, arguing
-    to a decision meant to bind everyone.'
-  evidential: 'The canons and creeds survive as the councils'' own instruments; Chalcedon''s session extracts
-    even preserve the arguing. The record also preserves the mechanism failing: the same council that
-    settled Christ''s natures produced a canon on rank that Rome refused to receive - a vote taken is
-    not, in this world, a question closed.'
+  informational: "The same pattern ran through our whole time: Nicaea (325), Constantinople (381), Ephesus (431), Chalcedon (451). Bishops were called to one place. We spoke of the 318 fathers at Nicaea and the 150 at Constantinople. They argued to a ruling meant to bind all. For Nicaea the emperor gave some bishops the public post and some horses."
+  evidential: "We teach the word through the councils' own canons and creeds. Chalcedon's session extracts even show the arguing. They also show the mechanism failing. The same council that defined who Christ is produced a canon on rank that Rome refused to receive. A vote taken is not, in our world, a question closed."
   personal: "To be summoned was to be caught up in the life of the whole empire. After the arguing and the vote, the decision still had to be received, and whether it held depended on who received it."
   translational: "\"Church councils decided everything by committee?\" The vote was real. But reception was a separate act. A council's authority was itself one of the things councils kept having to contest."
 quick_meaning: A gathering of bishops, called to settle what the whole church must hold.
@@ -61,11 +62,5 @@ use_note:
     - "a claim that a council worked like a legislature whose majority vote all parties then accept"
     - "a claim that a council was a merely advisory conference with no binding force claimed"
   years: {from: 325, to: 451}
-  status: reviewed
+  status: provisional
 ---
-Rebuilt from the reviewed legacy lexicon (Doc_06 Tier 2;
-Lexicon-Chunks/ijclex007_concilium.md). canon_cells: F1-I (what did the
-councils in your time decide, and why did it matter so much - the
-direct home question), F1-E (when belief was disputed, who had the
-right to decide - the mechanism half of that answer; the reception
-caveat is the honest other half).

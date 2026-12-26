@@ -78,12 +78,11 @@ use_note:
     a fear and a tax.
   not_for:
   - '''the Turk'' as a political or ethnic enemy in any sense beyond our texts'' own, or as a label for Muslims or Jews'
-  - a claim that Muslims or Jews are the devil's instruments, which no text cited here says
+  - a claim that Muslims or Jews as peoples are the devil's instruments
   - "the devil generally"
   - a developed account of the Turk's faith or wars; the founder's writing on the Turkish war, which his letters name, is not quoted
   years:
     from: 1520
     to: 1546
-  status: reviewed
+  status: provisional
 ---
-The Turk (Doc_06 §5 entry 6.9, Tier 3). Register emic. Doc_06 tags: [SC][RT]. Author Gravity: none. Relations follow Doc_06's Related Terms line for this entry, closed for reciprocity.

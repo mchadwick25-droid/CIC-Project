@@ -25,7 +25,8 @@ sources:
   locus: the sustained legal pressure and property confiscation of the ending phase
   license: public-domain
 - source_id: don.source.turchi-gregorii-magni-epistolae-selectae
-  locus: 'Gregory''s letters of 592 to 594: the contest still alive in Africa, then silence'
+  locus: 'Gregory''s letters of 592 to 594: the contest still alive in Africa, then silence (the Donatist heresy
+    said to be spreading daily; gregory-great_epistolae-selectae_turchi1907.txt, lines 11713-11714)'
   license: public-domain
 relations:
 - type: enabled-by
@@ -42,24 +43,7 @@ description: >-
 manifestations:
 - sustained legal pressure and property confiscation across the ending phase, attrition rather than extinction
 - the movement continuing past 439 under Vandal and then Byzantine rule
-- the later history attested only by the record falling silent, with no Donatist voice narrating its own decline
+- the later history told only in opponents' writings, such as Gregory's letters of the 590s, with no Donatist voice
+  narrating its own decline
 - a real, later, more gradual decline - not a sudden ending at 439
 ---
-Re-derived from the cleared Doc_08 (Cell 3B, Force 3B-1, all three layers). CROSS-CELL CONNECTION
-(Doc_08 SS4, Connection 7, incoming from BOTH ending-external forces): '3A-1 + 3A-2 -> 3B-1 - both
-ending-external forces compound rather than act independently ... the internal attrition Force 3B-1
-documents is the cumulative effect of both, not either alone.' Carried as enabled-by
-don.force.conference-of-411-verdict AND enabled-by don.force.vandal-capture-of-carthage, with
-reciprocal precondition-for declared on each - two relations rather than one, because Doc_08's own
-connection is jointly caused and collapsing it to a single link would lose the compounding this
-connection exists to state. GRAVITY LINKAGE (Doc_08 SS5, Force Index row 3B-1): G4 parallel
-hierarchy only, carried as associated-with. Doc_08 SS5's own description of the link is unusual and
-is carried in full because it is a limit rather than a claim: this force 'names the specific limit
-on what this construction can claim about the hierarchy's own later life'. THE TWO-LEVEL CONFIDENCE,
-CARRIED RATHER THAN COLLAPSED (Doc_08 SS7): bare occurrence Documented, specific
-shape Inferential/Thin. Doc_08 names this the one place in its own confidence assessment where a
-single force carries two different levels for two different claims about itself, and states it
-explicitly rather than collapsing it. This record records the weaker of the two in
-formation_confidence and states both in its divergence_note, so a reader is not left to infer which
-claim the rating covers. Canon_cells left empty, matching this world's gravity and force records
-generally.

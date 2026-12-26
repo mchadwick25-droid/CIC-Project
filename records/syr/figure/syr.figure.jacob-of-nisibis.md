@@ -14,7 +14,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.theodoret-historia-ecclesiastica
-  locus: II.26 (the siege of Nisibis and Bishop Jacobus)
+  locus: "II.26 (the siege of Nisibis and Bishop Jacobus; Ephraim begs Jacobus to mount the wall, he climbs a tower and prays, and gnats are sent; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 11170-11177)"
   license: public-domain
 - source_id: syr.source.ephrem-nisibene-hymns
   locus: I-XXI (the bishops of Nisibis remembered)
@@ -32,17 +32,8 @@ dates:
     has him defending Nisibis in 350; a genuine primary-source conflict, held open and never resolved
     either way
 narratable: true
-bridge_line: the bishop the besieged city remembered praying on its walls
+bridge_line: the bishop later tellers remember praying on the wall of the city under siege
 relations:
 - type: associated-with
   target: syr.contested.jacob-death-year
 ---
-Narratable TRUE on the siege tradition ONLY as remembered story:
-Theodoret's account (the prayer, the gnats, Sapor's withdrawal) is
-hagiographically shaped a century later, and the telling must keep
-'as the church remembered it' audible. The Nisibene Hymns' first
-cycle is the in-world memory of Nisibis's bishops (Jacob, Babu,
-Valgash). His death year stays open in the dates field itself. The
-later 'Jacob = Aphrahat' manuscript confusion (the 512 manuscript's
-'Mar Jacob') is a transmission accident, never an identification -
-see syr.figure.aphrahat.

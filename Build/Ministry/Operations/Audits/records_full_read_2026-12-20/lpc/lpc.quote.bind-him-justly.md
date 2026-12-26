@@ -1,0 +1,2 @@
+Sentences read: 17 | supported+fair: 17 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read whole; no change (text, speaker_or_author, license untouched; body left in place). Text matches cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, line 14225 (Sermon 32, section 7); the Matthew 18 steps the claim guard names stand at lines 14218-14223. Checked: means, not_for, modern_lens_note and modern_rendering. All supported.

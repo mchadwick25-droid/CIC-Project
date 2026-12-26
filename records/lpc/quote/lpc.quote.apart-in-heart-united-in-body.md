@@ -8,13 +8,13 @@ register: emic
 canon_cells:
 - F3-T
 use_note:
-  means: "Augustine tells lay hearers to stay in the Church beside its bad members, apart in heart, and to correct those in their charge."
+  means: "Augustine tells his hearers to stay in the Church beside its bad members, apart in heart, and to correct those in their charge."
   not_for:
     - "a claim that bishops disagreeing with bishops appears in this passage"
     - "a claim that the threshing-floor image just before it is part of the quoted words"
     - "a claim that it permits hearers to ignore wrongdoing"
   years: {from: 391, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -37,8 +37,7 @@ retrieval:
   - participant asks about bishops and their communion with one another -- lpc.quote.bishop-of-bishops
     gives Cyprian's own words
 claim_guards:
-- The passage is addressed to lay hearers about bad members inside the Church; it does not show bishops
-  disagreeing with bishops and must not be used as evidence of a dispute among bishops.
+- The passage is addressed to his hearers about bad members inside the Church. It does not show bishops disagreeing with bishops. It must not be used as evidence of a dispute among bishops.
 - The threshing-floor image in the sentence just before it is not in the passage and must not be supplied
   as if quoted.
 relations:
@@ -60,4 +59,3 @@ modern_rendering: The Winnower will come and divide the bad from the good. Then 
   In body, stay joined with them for a time, but with caution. Yet do not neglect to correct your own
   people, those who in any way are in your care. Do it by warning, by teaching, by urging, or by threats.
 ---
-Augustine, Sermon 38 in the NPNF numbering (88 in the Maurist numbering), section 19. English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 15138-15139. Latin at cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt, lines 38364-38370 (OCR text; the sermon starts at line 37663). The passage begins at the end of line 15138. A Scripture reference note follows at line 15141, outside the passage. In the Latin, ventilator is the winnower, and ad curam vestram is the same word for care that the bishop uses of his own flock; here it is used of those in the hearers' own charge. The sermon carries the gravity lpc.gravity.collegial-communion-preserved in its congregational form, the stay-in-one-Church side.

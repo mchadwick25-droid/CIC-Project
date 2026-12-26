@@ -22,7 +22,7 @@ confidence:
     than the wording that was voted.
 sources:
 - source_id: don.source.augustine-answer-to-letters-of-petilian
-  locus: "Book I, chapter 10 (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15512-15513; the Bagai decree quoted, followed immediately by Optatus Gildonianus advancing with a military force to bring Felicianus and Praetextatus back)"
+  locus: "Book I, chapter 10 (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15508-15514; the decree said to have called forth shouts of applause when it was recited to be decreed, the Bagai decree quoted, followed immediately by Optatus Gildonianus advancing with a military force to bring Felicianus and Praetextatus back); chapter 11 (line 15521; those Praetextatus and Felicianus baptized kept in communion without being again baptized); chapter 13 (lines 15538-15541; no one rebaptizes them, and the condemned are restored again to their position)"
   license: public-domain
 - source_id: don.source.augustine-contra-cresconium
   locus: the same decree quoted again in the later work, pressing the same contradiction
@@ -48,12 +48,11 @@ modern_lens_note: >-
   Praetextatus of Assuris, were restored to office by the same
   communion - with neither their baptism nor their ordination repeated,
   and with troops that came with a bishop enforcing the reconciliation. The
-  ferocity of the language and the quietness of the reversal sit in the
-  same record, unreconciled, and that is precisely why the decree
-  survives: the man quoting it built his central case on the gap.
-  Hearing it read aloud, remember also that it was drafted to be
-  acclaimed, and was: the same source records that it "formerly called
-  forth shouts of unreserved applause."
+  fierce words and the later return stand side by side, unreconciled.
+  Augustine quotes the decree to press that gap against this communion. Hearing it
+  read aloud, remember also that it was cheered when it was read out to
+  be decreed. Augustine says it "formerly called forth shouts of
+  unreserved applause."
 retrieval:
   tier: 2
   retrieve_when:
@@ -79,31 +78,5 @@ use_note:
     - "a claim that anyone but Augustine gives the voted wording of the decree"
     - "a claim that the condemned Maximianist bishops were never received back"
   years: {from: 394, to: 394}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored
-`npnf104_augustine-anti-manichaean-anti-donatist.xml`, in the passage
-where Augustine introduces the words as coming from "the noble decree of
-that Council of theirs which formerly called forth shouts of unreserved
-applause when it was recited among them for the purpose of being
-decreed." No wording added, dropped, or reordered.
-
-The same volume quotes the decree a second time in a shorter and slightly
-differently worded rendering ("Even after the manner of the Egyptians,
-the shores are full of the bodies of the dying, on whom the weightier
-punishment falls in death itself, in that, after their life has been
-wrung from them by the avenging waters, they have not found so much as
-burial"). The fuller of the two is carried here; the existence of the
-second is recorded in `divergence_note` rather than left for a reader to
-discover as a discrepancy.
-
-Register `emic`: the speaker is a council of this communion's own
-bishops, and the words are its own decree, even though the only channel
-by which they reach us is the opponent who quoted them to destroy the
-argument they came from. `don.story.bagai-reconciliation` already carries
-the same passage as narrative; this record carries it as attributable
-speech with the transmission stated.
-
-MODERN RENDERING re-authored: see `worlds/don/Open_Gaps_Tracking.md`
-OG-18 for what changed and why. Reciprocal relation declared on
-`don.dw.what-we-never-settled`.

@@ -22,14 +22,25 @@ confidence:
     what a bystander would have seen.
 sources:
 - source_id: don.source.augustine-contra-epistulam-parmeniani
-  locus: I.1 - Parmenian's rebuke; the condemnation reported with a hedge
+  locus: I.1 - Parmenian's rebuke; the condemnation reported with a hedge (cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt,
+    lines 2125-2187)
   license: public-domain
 - source_id: don.source.optatus-appendix-of-documents
   locus: the Acts of the Council of Cirta - the question put, the admissions, and the room agreeing to
     reserve the matter to the Lord
   license: public-domain
+- source_id: don.source.optatus-against-the-donatists
+  locus: Book I, ch. 14 - the bishops at Cirta, whom Optatus calls the first leaders of the schism, confess
+    and leave the charge to the Lord (cic/texts/optatus_against-the-donatists.txt, line 183)
+  license: public-domain
+- source_id: don.source.augustine-correction-of-the-donatists
+  locus: ch. 4, section 16 - many among us convinced but afraid to come over (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    line 19491)
+  license: public-domain
 - source_id: don.source.passio-isaac-et-maximiani
-  locus: the crown of blood and light in the cup; the dream of combat and the crowning
+  locus: the crown of blood and light in Maximianus's cup the day before his passion; Isaac's dream
+    of combat with the emperor and the crowning (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines
+    1462-1474 and 1626-1727)
   license: public-domain
 - source_id: don.source.passio-marculi
   locus: the cup, the crown and the palm shown in the fast at Novapetra
@@ -44,10 +55,10 @@ retrieval:
   - participant asks what someone did when they could not believe what their own church taught
   - participant asks whether God could be felt and experienced among us or only believed
 text: >-
-  There were two rooms for doubt among us, and both are worth seeing.
+  Here are two rooms for doubt among us, and both are worth seeing.
 
 
-  In the first, our own founding bishops sat at Cirta and were asked
+  In the first, the bishops at Cirta, among them our first leaders, were asked
   straight out whether any of them had handed over the scriptures. Several
   said yes. Then one of them turned the question on the man presiding,
   and the room began to mutter that he was no cleaner than the rest. He
@@ -64,35 +75,34 @@ text: >-
   Scripture that the church is spread across the whole earth - which, if
   true, meant we were the ones who had cut ourselves off from something
   real. He was told by our own bishop at Carthage never to preach it
-  again. He did not recant. He did not go over to the other side either.
-  He kept saying it from inside. It is reported that a council of ours
-  condemned him, and he was never taken back.
+  again. He did not go over to the other side. It is reported that a council of ours
+  condemned him. We cannot tell you that he was ever taken back.
 
 
   God was felt among us, and our own texts say so without embarrassment.
-  The night before he faced the proconsul, one of our martyrs saw the
+  The day before he faced the proconsul, one of our martyrs saw the
   wine in his cup take the shape of a crown shining with blood and light.
-  After the beating he dreamed he fought the emperor himself and was
-  crowned by a bright youth. Another was shown a cup, a crown and a palm
+  His companion Isaac had dreamed, before his own end, that he fought the emperor himself
+  and was crowned by a bright youth. A third told of being shown a cup, a crown and a palm
   while he fasted at Novapetra, before he was thrown from the cliff.
   Those are our own accounts, in our own voice, and we told them as what
   God gave.
 
 
   Whether an ordinary member of ours, on an ordinary evening, could feel
-  nothing and wonder whether it was all a mistake, we cannot tell you. What our enemies wrote down does not keep fear, wavering or quiet leaving. What we have of our inner weather is vindication and defiance, and we have it because it sits in the martyr texts our own
+  nothing and wonder whether it was all a mistake, we cannot tell you. What our enemies wrote down keeps little of fear, wavering or quiet leaving among us. What we can give you of our inner weather is vindication and defiance, from the martyr texts our own
   people wrote.
 positions:
-- our own founding council put the purity question to itself, could not answer it, and agreed to reserve
-  the matter to the Lord rather than finish it
-- 'there was room among us to go on arguing a case against the leadership and no room to prevail: our one
-  dissenting interpreter was rebuked, refused to recant, refused to leave, and was cut off without ever being
-  received back'
+- the bishops at Cirta, among them our first leaders, put the purity question to themselves. They could not answer
+  it, and they agreed to reserve the matter to the Lord rather than finish it
+- there was room among us to argue a case against the leadership and, in one case we can show, no
+  room to prevail. A dissenting interpreter of ours was rebuked and did not leave. He is
+  reported condemned, and we cannot say he was ever received back
 - God was described as directly experienced in our own martyr texts - visions in the cup, dreams of combat
   and crowning, things shown during a fast - and these are told as gift rather than hedged
 tensions:
-- the doubt and wavering of ordinary members is structurally absent from our record, because what survives
-  was kept by opponents who had no reason to preserve it
+- we can tell little of the doubt and wavering of ordinary members. Much of what is told of us was written
+  by opponents, who had no reason to keep it
 - the scene at Cirta is told by the man who wanted it to look like evasion, and what those bishops thought
   they were doing when they sat down cannot be checked against anything
 - the condemnation of our dissenter carries our opponent's own hedge - it is reported, not witnessed -
@@ -106,19 +116,5 @@ use_note:
     - "a claim that the condemnation of Tyconius is directly witnessed rather than reported"
     - "a claim about Tyconius's argument or the Maximianist schism as internal quarrels"
   years: {from: 311, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Closes F1-P. Three of the cell's four variants have real documented
-ground in this compilation, which is why this is a witness and not an
-honest limit: `don.story.council-of-cirta` answers "was there room for
-doubt", `don.story.tyconius-condemnation` answers "what did you do when
-you couldn't believe what your own church taught", and
-`don.story.macrobius-letter` plus `don.story.passio-marculi` answer
-"could God be felt and experienced".
-
-The fourth variant ("I was baptised years ago and I am the same person")
-is deliberately NOT answered with a reassuring saying: nothing in
-`records/don/` records what a washing felt like afterward, and
-`don.core.donatism`'s second `thin_topics` entry names exactly this
-absence. The closing movement states that absence in the voice rather
-than filling it.

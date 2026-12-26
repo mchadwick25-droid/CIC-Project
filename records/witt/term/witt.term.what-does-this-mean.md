@@ -16,10 +16,20 @@ confidence:
     a genuinely thin entry Doc_06 itself folds under the catechism proper.
 sources:
 - source_id: witt.source.luther-large-catechism
-  locus: the Large Catechism -- the father's staged question
+  locus: the Large Catechism -- the question put as if to a little child ('My dear, what sort of a God have you?',
+    Creed, cic/texts/luther_large-catechism_bente-dau1921.txt, lines 2605-2609; not only to recite but
+    'to understand what every part contains', Short Preface, lines 383-387)
   license: public-domain
 - source_id: witt.source.luther-small-catechism
   locus: the Small Catechism -- the question after every commandment, article and petition
+    (cic/texts/luther_small-catechism_smith1994.txt, lines 53-355; Baptism and the Sacrament of the Altar
+    ask other questions, lines 362-545)
+  license: public-domain
+- source_id: witt.source.luther-formula-missae
+  locus: >-
+    the German Mass and Order of Service -- children and servants at home 'should be asked questions and
+    give answer, what each part means and how they understand it'; 'What does this mean: Thy Name be
+    hallowed?' (cic/texts/luther_works-v6-selected_various1932.txt, lines 8760-8800)
   license: public-domain
 retrieval:
   tier: 3
@@ -30,20 +40,25 @@ retrieval:
 relations:
 - type: associated-with
   target: witt.term.catechism
-plain_meaning: This question follows every part of our catechism. It asks a child to explain what a teaching
-  means, not just to repeat it from memory.
+plain_meaning: This question follows each commandment, each article of the creed and each petition of
+  the Lord's Prayer in our small catechism. It asks a child to explain what a teaching means, not just
+  to repeat it from memory.
 world_word: '''What does this mean?'' -- the catechism''s own question form'
 false_friend:
 - hearing this as a quiz to be passed rather than a father's own voice staged for a child
 senses:
-  informational: '''What does this mean?'' follows every part of our catechism, staged as though a father
-    asked, ''My dear, what sort of a God have you?'' -- a form, not a separate doctrine.'
-  evidential: Attested only within the catechisms themselves, in one register.
+  informational: '''What does this mean?'' follows each commandment, each article and each petition of
+    our small catechism, which a father is to put to his household. The large catechism uses the same
+    kind of question, as if one asked a little child, ''My dear, what sort of a God have you?'' It is a
+    form, not a separate doctrine.'
+  evidential: 'Our small catechism asks it again and again. Our German order of service also asks
+    it of children and servants at home: what each part means and how they understand it.'
   personal: This is how a child, or 'the simple-minded,' among us is expected to hold doctrine -- by answering,
     not merely reciting.
   translational: Do not hear this as a quiz; we mean a father's own voice, staged, asking a child to say
     what a truth means for them.
-quick_meaning: The question after every part of our catechism. Not memory. Meaning.
+quick_meaning: The question after each commandment, each article of the creed and each petition. It
+  asks what the words mean, not the words alone.
 distortion_risk: medium
 use_note:
   means: "'What does this mean?' meant the catechism's recurring question, asking a child to explain a teaching rather than recite it, in a father's staged voice."
@@ -51,8 +66,5 @@ use_note:
     - "the question as a quiz to be passed"
     - "the catechism's content broadly"
   years: {from: 1529, to: 1529}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 4.3 ('What does this mean?', Tier 3 ↓ from Doc_03's estimate of 2). Register emic. Doc_06 tags: [SC][RT]. Author Gravity: Luther-only, single-register (catechesis). Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

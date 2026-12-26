@@ -52,7 +52,7 @@ use_note:
     - "a claim that Dionysius conceded Nepos's reading, when he is refuting it"
     - "the conference in the Arsinoite villages itself"
   years: {from: 248, to: 264}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Dionysius, bishop of Alexandria, in his book On the Promises, quoted by Eusebius.
   source_says: Nepos taught an earthly reign of Christ. Dionysius praises the dead bishop, then says unsound
@@ -61,7 +61,7 @@ reading_card:
     text: "Nepos was a bishop in Egypt. His book was aimed at Origen's way of reading Scripture, says the editor. Dionysius answered it."
     confidence: Documented
   contributes: 'It shows disagreement handled inside the household: love the man, argue the teaching.'
-  whose_view: The refuting bishop speaks; Nepos's book is lost and known only through him.
+  whose_view: The refuting bishop speaks. Nepos's book is lost; we know it through Dionysius and Eusebius.
   open: His words are filtered twice, by himself and by Eusebius. 'I confess that' is the translator's.
   reads_differently_today: '''Brethren'' is this translation''s word for the whole community, women included.
     ''Psalmody'' means singing or writing psalms.'
@@ -72,29 +72,8 @@ reading_card:
     source_says: alx.source.eusebius-historia-ecclesiastica, HE VII.24.1-5, npnf201 lines 41285-41330
     historians_conclude: "npnf201 HE VII.24.1-3 (lines 41283-41300) and the editor's notes there (lines 41225-41262, 41295)"
     contributes: alx.term.allegoria; alx.gravity.scripture-formative
-    whose_view: npnf201 editor's note at line ~41297 ('This work of Nepos has entirely perished'); alx.story.arsinoite-conference,
+    whose_view: alx.source.eusebius-historia-ecclesiastica, HE VII.24.1-3, npnf201 lines 41288-41304; npnf201 endnote 2334, lines 41295-41299 ('This work of Nepos has entirely perished'); alx.story.arsinoite-conference,
       absent_detail
-    open: 'Build/worlds/alx/Doc_02_Source_Ecology.md §3.6 (Dionysius: doubly mediated); npnf201 endnote
-      at line 41310'
+    open: alx.source.eusebius-historia-ecclesiastica, HE VII.24.3-4, npnf201 lines 41300-41311
     reads_differently_today: alx.quote.dionysius-nepos, modern_lens_note
 ---
-How this world disagreed inside the household: love the man, honor the
-truth more. Spoken about Nepos, the Egyptian bishop whose Refutation of
-Allegorists Dionysius answered (see alx.contested.allegory-from-within
-and alx.story.arsinoite-conference). Serves F6-I (what troubled/
-never settled) and F1-E (who had the right to decide - and how it was
-actually done). Verified verbatim.
-
-The vendored edition's own endnote at this point (npnf201, line 41310)
-reads "The words 'I confess that' are not in the original, but the
-insertion of some clause of the kind is necessary to complete the
-sentence" - i.e. the edition itself disclaims those three words as
-translator supply, not Dionysius's own wording, even though they are
-printed inline. On a license: verbatim record attributed to Dionysius by
-name, that disclaimed clause is excluded, matching how this registry
-already excludes bracketed/footnoted editorial supply elsewhere. The
-text field opens at "in many other respects," which IS genuine vendored
-translation (line 41312) and carries the qualifier by which Dionysius
-limits his approval - the substantive point this record exists to
-preserve. Locus range 41310-41318 is kept (41310 is where the
-disclaiming endnote sits, useful context for anyone checking the locus).

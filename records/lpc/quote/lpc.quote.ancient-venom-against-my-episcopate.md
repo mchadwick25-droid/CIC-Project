@@ -14,7 +14,7 @@ use_note:
     - "a claim that the rivals' own account of the dispute is heard here"
     - "a claim that the election was a modern vote with a ballot and a count"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -48,12 +48,8 @@ text: Since mindful of their conspiracy, and retaining that ancient venom agains
   their sacrilegious machinations with their accustomed craft.
 speaker_or_author: lpc.figure.cyprian
 license: verbatim
-modern_lens_note: 'A modern listener may hear ''ancient venom'' as ordinary rhetorical exaggeration against
-  a rival. Cyprian''s own point is more specific: the hostility named here is not aimed at him personally
-  so much as at the act by which he became bishop at all -- our own suffrage, joined to what he calls
-  God''s own judgment. Rejecting him, on his own reading, meant rejecting that acclamation itself.'
+modern_lens_note: "A modern listener may hear 'ancient venom' as ordinary rhetorical exaggeration against a rival. Cyprian's own point is more specific. He says the venom is aimed at his office as bishop. So it is aimed at the people's suffrage and God's judgment. On his own reading, to reject him was to reject the people's choice and God's judgment."
 modern_rendering: For they have not forgotten their conspiracy. They still carry that old venom against
   my office as bishop, which means against your suffrage and against God's judgment. They are renewing
   their old attack on me, and once again they are starting their sacrilegious plots with their usual cunning.
 ---
-The passage is Ep. XXXIX, not Ep. XL; lpc.source.cyprian-epistles's divergence_note names the same locus. It stands at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 32371-32375. The quotation begins mid-sentence in the source ('...since mindful of their conspiracy...'). Under Doc_09 SS2's transcription convention the first letter is capitalized here without an opening ellipsis, and no wording is altered.

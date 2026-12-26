@@ -24,7 +24,7 @@ text: >-
   A certain Paul, a rustic peasant, exceedingly guileless and simple, was wedded to a most beautiful woman of depraved character, who for a very long while concealed her sins from him. However, Paul came in suddenly from work and found his wife and her lover behaving shamefully, Providence thus guiding Paul to what was best for himself. And laughing discreetly he called to them and said: "Good, good. I don't mind, truly. By Jesus, I'll take her no longer. Go, you have her and her children, for I am going to become a monk."
 modern_rendering: >-
   There was a certain Paul, a simple peasant from the countryside, utterly without guile. He was
-  married to a very beautiful woman of corrupt character. For a long time she hid her sins from
+  married to a very beautiful woman of corrupt character. For a very long time she hid her sins from
   him. But one day Paul came home suddenly from work. He found his wife and her lover behaving
   shamefully. Providence was guiding Paul toward what was best for him. He laughed quietly and
   said to them: "Good, good. I truly don't mind. By Jesus, I will not keep her any longer. Go --
@@ -32,7 +32,7 @@ modern_rendering: >-
 speaker_or_author: Palladius, reporting the tale told him by Cronius and Hierax
 license: verbatim
 modern_lens_note: >-
-  The laugh is the hardest thing here and should not be smoothed over: a man discovers his wife with another man and finds it funny. Palladius calls it discreet laughter and reads the discovery as providence. Whether that is holiness, shock, or a story shaped for its ending is not something the source lets a reader settle, and this record does not settle it either.
+  The laugh is the hardest thing here and should not be smoothed over: a man discovers his wife with another man and finds it funny. Palladius calls it discreet laughter and reads the discovery as providence. Palladius does not say whether that is holiness, shock, or a story shaped for its ending. We leave it open too.
 retrieval:
   tier: 1
   retrieve_when:
@@ -50,18 +50,5 @@ use_note:
     - "a general rule on how this world treated divorce or betrayal"
     - "Palladius's own eyewitness account, when he reports a tale told him"
   years: {from: 419, to: 420}
-  status: reviewed
+  status: provisional
 ---
-This record fills canon cell F6-T. desert.dw.marriage-ending alone serves this cell, and has nothing
-quotable there.
-
-The record deliberately stops before Antony turns Paul away at the door for being sixty years old -
-that continuation is already carried by the witness and by desert.demo.identity-collision-divorce.
-What was missing was the moment itself, in the source's own words, including the laugh.
-
-The text field carries no stray literal backslashes before quote marks (a YAML folded-scalar
-authoring artifact). It carries the clause "Providence thus guiding Paul to what was best for
-himself" in full, matching what modern_lens_note already discusses ("reads the discovery as
-providence"). Verification cannot yet clear past "exceedingly" early in the first sentence: the
-source has a page-break marker and two bare footnote digits ("|97", "work 163", "lover 164") that
-the automated verification gate does not strip.

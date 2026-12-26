@@ -39,12 +39,5 @@ use_note:
     - "a sure fact that Jerome was a candidate to become bishop of Rome"
     - "a neutral account of why he left Rome rather than his aggrieved self-defense"
   years: {from: 382, to: 385}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored npnf206 (Ep. 45 sec. 3,
-div v.XLV; the file's editorial footnote on the Latin elided). Written on
-shipboard at Ostia, August 385, leaving under slander: the fall from favor
-in his own aggrieved telling - self-pitying, unverifiable in its
-superlatives ('worthy of the episcopate' is his own report of others'
-opinion), and precious evidence of what reputation-based standing felt
-like to lose. Serves F6-I.

@@ -24,7 +24,9 @@ sources:
     Concerning the Blessed Sacrament (1519) -- the sign, its significance, and the faith required
   license: public-domain
 - source_id: witt.source.luther-babylonian-captivity-of-the-church
-  locus: Babylonian Captivity -- 'I must deny that there are seven sacraments'
+  locus: >-
+    Babylonian Captivity -- 'I must deny that there are seven sacraments'; strictly two, baptism and bread,
+    with penance added (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 10360-10365)
   license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: the Large Catechism -- 'accedat verbum ad elementum et fit sacramentum'
@@ -33,7 +35,10 @@ sources:
   locus: the Augsburg Confession XIII -- sacraments 'instituted to awaken and confirm faith'
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
-  locus: the Apology XIII -- 'Baptism, the Lord's Supper, and Absolution... are truly Sacraments'
+  locus: >-
+    the Apology XIII -- 'Baptism, the Lord's Supper, and Absolution... are truly Sacraments'; the count
+    of seven refused but the number not fought over, ordination and even prayer allowed the name
+    (cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 6422-6449, 6478-6512)
   license: public-domain
 retrieval:
   tier: 1
@@ -71,8 +76,9 @@ relations:
   target: witt.term.sects-and-new-spirits
 - type: associated-with
   target: witt.term.catechism
-plain_meaning: A sacrament is God's promise joined to a visible sign, like water or bread. We count two,
-  or three counting confession, never seven. None of them work for us without faith.
+plain_meaning: A sacrament is God's promise joined to a visible sign, like water or bread. We refused the
+  fixed count of seven. Our founder said that, strictly, there are two, baptism and the bread. The Apology
+  adds absolution and calls all three truly sacraments. We do not quarrel over the number. None of them work for us without faith.
 world_word: sacrament -- 'when the Word is joined to the element, it becomes a Sacrament'
 false_friend:
 - '''sacrament'' heard as a ritual that works simply by being performed'
@@ -89,24 +95,21 @@ senses:
     and to which the promise of grace has been added'' -- and so ''Baptism, the Lord''s Supper, and Absolution,
     which is the Sacrament of Repentance, are truly Sacraments.'' How a sacrament is used is by faith,
     and only by faith: ''faith clings to the water, and believes that it is Baptism.'''
-  evidential: Attested at both voices, from the 1519 treatises through the confession and the Apology
-    XIII, read entire this pass.
-  personal: 'This is the second pole of our own doctrine of promise: God''s promise made visible in an
+  evidential: Both our voices say it. It runs from the 1519 treatises through the confession and the Apology's
+    thirteenth article.
+  personal: 'This is our doctrine of promise again: God''s promise made visible in an
     element, useless to us apart from the faith that takes it.'
   translational: 'Do not hear ''sacrament'' as a ritual that works on its own, or as a mere symbol: we
     mean a promise made visible -- Word plus element -- that does nothing without the faith that takes
-    it, two or three in number by God''s own command.'
-quick_meaning: God's promise joined to a visible sign. Two or three, never seven. Useless without faith.
+    it, counted by God''s own command and promise, not by a fixed seven.'
+quick_meaning: God's promise joined to a visible sign. Not a fixed count of seven. Useless without faith.
 distortion_risk: high
 use_note:
-  means: "Sacrament meant God's promise joined to a visible element such as water or bread, counted as two or three and never seven, working only with faith."
+  means: "Sacrament meant God's promise joined to a visible element such as water or bread, with no fixed count of seven, working only with faith."
   not_for:
     - "a sacrament as a rite that works by being performed"
     - "a sacrament as a mere symbol with no promise attached"
     - "the Supper's own teaching"
   years: {from: 1519, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 5.1 (sacrament, Tier 1, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][TC][DR][RT]. Author Gravity: none -- both voices. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

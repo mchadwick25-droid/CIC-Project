@@ -17,7 +17,8 @@ confidence:
     §1.4 -- carried here, not resolved.
 sources:
 - source_id: witt.source.luther-open-letter-to-the-christian-nobility
-  locus: 'v2 2155-2244: the first ''wall,'' Scripture''s authority against a claimed papal monopoly'
+  locus: 'v2 2155-2244: the first ''wall,'' Scripture''s authority against a claimed papal monopoly; v2 4590-4599:
+    the Gospel idle in the dust under the bench'
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
   locus: 'v2 14850-14939: Sermon 2, the restraint sense, jus verbi/executio'
@@ -29,6 +30,9 @@ sources:
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: 'AC 246-261, 631-633: the Word and Sacraments as instruments; the additive Scripture/Church Catholic
     form'
+  license: public-domain
+- source_id: witt.source.luther-selections-from-luthers-prefaces-to-his
+  locus: 'v1 255-270, 298-306: the 1539 preface, his books gladly forgotten, the Bible under the bench'
   license: public-domain
 - source_id: witt.source.luther-earnest-exhortation-for-all-christians-warning
   locus: "Karsthans's fictional peasant's demand for German Scripture, per Doc_02 §1.1 (Contested as opinion)
@@ -94,29 +98,30 @@ description: 'Scripture''s authority stands against pope, councils and "doctrine
   to the whole community'' (v2 2384-2390). The second is a sense of restraint: ''the Word must do this thing, and
   not we poor sinners'' (v2 14917-14918). And: ''I did nothing; the Word did it all'' (14931).
 
-  Much of this world''s shape traces back to it: the whole structure of the polemical writings, the definition of
-  a sacrament, the Confession''s condemnation of the Anabaptists, and the pattern of what this world printed.
+  Much of this world''s shape traces back to it: the polemical writings, the definition of a sacrament, the
+  Confession''s condemnation of the Anabaptists, and the founder''s wish that his own books give way to the Bible.
 
   It lasts from 1517 to 1531 and on into the prefaces of 1539 and 1543, though the tone differs across that time.
-  One form is sharp, while Melanchthon''s form adds to Scripture: "Scriptures... and the Church Catholic" (AC 631-633).
+  One form is sharp, while Melanchthon''s form adds a second test: our doctrine varies in nothing from the
+  Scriptures, "or from the Church Catholic" (AC 631-633).
   But this reads as one rule stated two ways, not as two rules.
 
-  The voice from outside the founders is Karsthans''s fictional peasant, demanding "the divine truth in our language."
-  Nothing we hold tells of its reception beyond Wittenberg''s own congregation, which the founder himself says has "the pure
-  Word of God" (v2 14744-14745).
+  A voice from outside the founders takes it up too. Karsthans''s fictional peasant demands "the divine truth in our
+  language." The founder, for his part, tells Wittenberg''s own congregation that it has "the pure Word
+  of God" (v2 14744-14745).
 
   It began as a refusal: the papacy claimed the authority to bind conscience apart from Scripture, and this world
   refused that claim, then turned the refusal into a positive teaching. It grew from the early papal pressure, inside
-  the imperial frame. Later papal pressure, under the bull and the Leipzig polemic, sharpened it into the harsh
-  "under the bench" form.
+  the imperial frame. Later papal pressure, under the bull and the Leipzig polemic, sharpened it. In the schools and the
+  courts, the founder writes, the Gospel lies idle "in the dust under the bench" (v2 4597-4598).
 
   The reform''s own radicals reshaped it twice. In 1522, set against Karlstadt''s pace, it became the restraint
   of the Word, keeping its right to be preached but not the power to enforce it. In 1529-31, set against the "new
   spirits," it became an explicitly external Word (AC V).
 
   Under the Emperor''s ongoing pressure, it was stated in the additive form, adding "the Church Catholic" beside
-  Scripture without changing the underlying rule. Through print as a medium, and through handing on within the world''s
-  own life, it is "the thing printed." At the close of the period, when the world''s own inner fracture was fenced
+  Scripture without changing the underlying rule. Through print, and through handing on within the world''s own
+  life, it reaches readers, and the founder would gladly see his own books forgotten so that the Bible is read. At the close of the period, when the world''s own inner fracture was fenced
   off, it supplies the test at the world''s own internal edge: "the external Word."'
 manifestations:
 - '"it is a wickedly invented fable... that the interpretation of Scripture or the confirmation of its
@@ -134,9 +139,8 @@ use_note:
   means: "The Word names Scripture's authority against pope, councils and doctrines of men, and the Word as the agent that 'must do' the work of reform."
   not_for:
     - "the Word as the Bible-as-book read alone"
-    - "a fixed slogan for Scripture's authority, no such formula occurring in our texts"
+    - "a single fixed slogan for Scripture's authority"
     - "the term-level definitions"
   years: {from: 1520, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the approved Doc_04 (§2.1 candidate G2 -> §3 G2 -> §7 row G2; PRIMARY). Interaction Matrix (Doc_04 §5, row/col G2): G1 (R), G3 (R), G4 (R), G5 (R), G6 (S), G7 (R), G8 (C), G9 (R), G10 (S), G11 (R), G12 (R), G13 (C) -- all carried as associated-with here, R/S/C character preserved in this record's own description field above, per Gallic's own precedent (relation TYPE is not overloaded to carry the R/S/C code). DECLARED ABSENCES, not converted into a relation here: none -- every other candidate shows a demonstrated relationship. Forces-connection (Doc_08 §5): witt.force.papal-force-initiating (enabled-by), witt.force.imperial-frame (enabled-by), witt.force.papal-force-ongoing (associated-with), witt.force.internal-radical-force (associated-with), witt.force.imperial-force-ongoing (associated-with), witt.force.print-as-medium (associated-with), witt.force.transmission-within-the-worlds-life (associated-with), witt.force.internal-fracture-fenced (associated-with) -- enabled-by used exactly where Doc_04's own notation uses the verb 'generated' for this force/gravity pair, associated-with for every other verb (held, intensified, shifted, reshaped, fenced, fractured, re-set, reversed, settled, pressed, corrupted), matching Gallic's own precedent exactly.

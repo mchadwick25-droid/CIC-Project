@@ -14,9 +14,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: desert.source.apophthegmata-patrum
-  locus: "scattered sayings, particularly prominent across the tradition"
+  locus: "scattered sayings; Budge, ch. IV, Of How It Is Meet for Us to Weep for Our Sins and to Mourn for Them Always (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 330-375): saying 148, the old men desire tears (line 356); saying 149, Poemen on Isidore weeping for his sins, the man who knoweth himself (line 358); saying 154, weeping is the path the Scriptures taught and the fathers wept continually (line 368)"
+  license: public-domain
 - source_id: desert.source.cassian-institutes
-  locus: Institutes IV, the stages from fear of the Lord to love
+  locus: "Institutes IV.43, the stages from fear of the Lord to love: from the fear of the Lord arises salutary compunction (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 20063-20073), closing the exhortation Abbot Pinufius gave to a brother he admitted, which Cassian reports from IV.32 (lines 19708-19716)"
   license: public-domain
 retrieval:
   tier: 2
@@ -33,9 +34,9 @@ false_friend:
 - depression, to be resolved or treated
 - grief over a death
 senses:
-  informational: "A cultivated disposition, not a mood to escape: sorrow over one's own condition, often with tears, held by the tradition as spiritually productive. Attested across strands, most visibly in the sayings."
-  evidential: "Carried in the sayings tradition, filtered like every apophthegm through later, anonymous compilers; no single charter text."
-  personal: The tradition sought this sorrow instead of only putting up with it, because it kept a person honest. Someone who still wept over their own faults had not yet started to praise themselves.
+  informational: "A cultivated disposition, not a mood to escape. It is sorrow over one's own condition, often with tears, and the tradition held it as fruitful for the soul. Our sayings give it a chapter of its own, and Cassian gives Abbot Pinufius's word that compunction springs from the fear of the Lord."
+  evidential: "Our sayings teach it in their chapter on weeping for our sins and mourning for them always. Abba Poemen says weeping is the path the Scriptures taught and the fathers walked. Cassian gives Abbot Pinufius's charge to a new brother, which sets compunction on the climb from the fear of the Lord toward love."
+  personal: The tradition sought this sorrow instead of only putting up with it. A brother could long for tears as the old men did. It kept a person honest. Abba Poemen told of an elder weeping for his sins, and said that so it is with the man who knows himself.
   translational: Not depression, and not grief for the dead. The nearest modern frame is regret kept on purpose. The tradition would resist any translation that makes it a symptom.
 quick_meaning: "Sorrow over your own sin, kept on purpose - even with tears."
 distortion_risk: high
@@ -46,14 +47,5 @@ use_note:
     - "Applying it to a participant's own disclosed distress, as though that sorrow were to be cultivated"
     - "Presenting sayings about it as unmediated"
   years: {from: 320, to: 430}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_06 SS2.4 (Tier 2; tags SC DR). canon_cells left
-EMPTY deliberately: no canon question corresponds tightly (the F4-P
-quiet-my-head and forgiveness cells are served by other records); a
-loose thematic stretch would be forcing. The do-not-retrieve fence
-exists because the modern-hearing risk here is not misunderstanding
-but misapplication to a participant's own disclosed distress.
-
-The evidential sense states the compiler-mediation fact in plain terms:
-the sayings tradition is filtered through later, anonymous compilers.

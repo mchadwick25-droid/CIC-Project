@@ -17,13 +17,19 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep108
-  locus: secs. 5-6, 15-16 (Paula)
+  locus: "secs. 5-6, 15-16 (Paula); sec. 17, alms are not where the highest virtue lies (cic/texts/npnf206_jerome-principal-works.xml, lines 21506-21518)"
   license: public-domain
 - source_id: hal.source.jerome-ep22
   locus: passim (the exhortation)
   license: public-domain
 - source_id: hal.source.jerome-ep77
-  locus: secs. 6-10 (Fabiola)
+  locus: "secs. 6-10 (Fabiola); sec. 2, harder to part with arrogance than with gold and gems (cic/texts/npnf206_jerome-principal-works.xml, lines 17372-17374)"
+  license: public-domain
+- source_id: hal.source.jerome-ep127
+  locus: "sec. 1, forsaking wealth and rank (cic/texts/npnf206_jerome-principal-works.xml, lines 25967-25969); secs. 3-4, plain dress and plain food (lines 26035-26038, 26067-26070); secs. 6-7, many years of the ascetic life before Jerome came to Rome (lines 26135-26136, 26157-26158)"
+  license: public-domain
+- source_id: hal.source.jerome-ep39
+  locus: "sec. 6, the crowd at Blaesilla's funeral says she was killed with fasting (cic/texts/npnf206_jerome-principal-works.xml, lines 8109-8117)"
   license: public-domain
 relations:
 - type: associated-with
@@ -45,33 +51,20 @@ relations:
 - type: illustrated-by
   target: hal.story.desert-romances
 name: Voluntary ascetic self-impoverishment [PRIMARY]
-description: "Wealth, the chance of marriage, and social rank were given up on purpose as part of Christian formation. This was the heart of the women's own ascetic life. It was also the money behind all we built. For the women, renunciation was not preparation for formation. It was the formation itself."
+description: "Wealth, the chance of marriage, and social rank were given up on purpose for Christ. Jerome praises it in Paula, Fabiola, and Marcella. It was also the money behind all we built. Yet in his letter on Paula he says that alms alone are not the highest virtue, and the body is the harder test. Of Fabiola he says it is harder to part with pride than with gold."
 manifestations:
 - Paula's divestment and her funding of the Bethlehem monasteries and hospice
 - Fabiola's fortune spent on the sick (the Roman hospital) and on the harbor hospice
-- Marcella's plain-dress, plain-food Aventine household, decades before Jerome arrived
-- the family resistance and public judgment the choice provoked - and, in Blaesilla's death, its
-  most terrible cost
+- Marcella's plain-dress, plain-food household at Rome, many years before Jerome came there
+- the protest of family and the blame of Rome, and the crowd at Blaesilla's funeral who said fasting
+  had killed her
 classification: primary
 use_note:
-  means: "Deliberately unmaking wealth, marriage, and rank was itself the women's formation, yet that same unmade wealth was the material source of everything we built."
+  means: "Giving up wealth, marriage, and rank for Christ, which Jerome praised in Paula, Fabiola, and Marcella, and which paid for all we built."
   not_for:
     - "treating three letters by one author as three separate witnesses"
     - "asserting Paula's total impoverishment as fact"
-    - "treating renunciation as preparation for formation rather than formation itself"
+    - "treating the giving away of money as the highest virtue Jerome praised"
   years: {from: 382, to: 404}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the cleared Doc_04 (G2: passes all six tests; bipolar
-geography holds). The corrected evidentiary basis is carried: the three
-women's cases are three texts by ONE author in one idealizing genre - not
-independent attestation; the pattern's real corroboration is the
-independent social-historical evidence for senatorial renunciation. The
-totality question stays Contested
-(hal.contested.paula-renunciation-totality). Forces-connection: enabled by
-the pre-existing Roman ascetic movement (1A-1) and seeded internally by
-Marcella's household (1B-1); held/intensified under the pagan-aristocratic
-backlash (2A-1) - it survived its social cost without diminishing.
-Canon_cells at authoring: F4-I (how the faith was lived - fasting,
-discipline, renunciation as practice), F5-T (money and poverty), F5-P
-(what belonging cost).

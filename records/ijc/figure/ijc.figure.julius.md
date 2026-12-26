@@ -27,11 +27,5 @@ dates:
   floruit: bishop of Rome 337-352; the letter to the Eusebian party (the anti-Nicene faction named for
     Eusebius of Nicomedia, not Eusebius of Caesarea the historian) 341
 narratable: true
-bridge_line: "The bishop of Rome who wrote in 341 as if Rome's right to review another church's judgment were old custom. Among the letters we hold, his is the earliest to voice that claim. Victor, about 190, and Stephen, 256, made Roman claims earlier still."
+bridge_line: "The bishop of Rome who wrote in 341 as if Rome's right to review another church's judgment were old custom. Of the letters we tell, his is the first to voice that claim. Victor, about 190, and Stephen, 256, made Roman claims earlier still."
 ---
-Strand A's earliest attested claimant. His one load-bearing document
-survives only inside Athanasius's Apologia (doubly mediated - Julius's
-words through a beneficiary's apologetic use; the mediation is carried
-on the source record and stated wherever the letter is used). Almost
-nothing else about him is load-bearing for this world; the record is
-the letter.

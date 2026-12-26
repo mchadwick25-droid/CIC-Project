@@ -1,0 +1,2 @@
+Sentences read: 23 | supported+fair: 23 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read; no change. text matches cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, On Baptism II.3.4 (lines 11301-11304). modern_lens_note's last sentence (Augustine uses this to say Cyprian's council could be wrong without Cyprian cut off) is fair: chapter 4 (lines 11313-11320) says Cyprian with his provincial council would have yielded to a plenary council and that 'the bond of unity remains'.

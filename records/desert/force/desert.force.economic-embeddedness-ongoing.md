@@ -20,55 +20,27 @@ sources:
 - source_id: desert.source.goehring-ascetics
   locus: "the documentary challenge to the 'flight to the desert' narrative"
 - source_id: desert.source.apophthegmata-patrum
-  locus: "the sayings tradition's own comparable emphasis on total withdrawal, silent on economic entanglement (compiler-mediated, per this source's own compiler screen)"
+  locus: "the sayings tradition's own emphasis on withdrawal, with its notices of trade and hire, mostly in passing (compiler-mediated, per this source's own compiler screen): Budge's Syriac, Chapter IX, saying 416, three brethren reaping a harvest together for a sum of money, and saying 422, Abba Agathon coming to the city to sell his handiwork; Chapter VIII, saying 320, Abba Or sending the price for palm leaves and refusing leaves bought on another man's deposit; Questions and Answers, no. 280, the men of the Thebaid who sell their work and buy food in the market, and the old man whose market is his cell (cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 902, 914, 708, 1944)"
 - source_id: desert.source.athanasius-vita-antonii
   locus: "the Vita's own emphasis on total withdrawal - not, in its own preserved words, dwelling on the economic entanglement documented elsewhere, though the Vita itself does register Antony's own hand-work (SS3, SS50, SS53), the same passages desert.gravity.manual-labor cites this source for"
   license: public-domain
+- source_id: desert.source.palladius-lausiac-history
+  locus: "ch. VII, Mount Nitria: seven bakeries, doctors and confectioners, wine on sale, and all working at linen-manufacture; ch. XXXII.8-9, Aphthonius sent to Alexandria to sell the Tabennesiots' produce and buy necessaries, and their surplus output feeding the women's convents and the prisons (cic/texts/palladius_lausiac-history_clarke1918.txt, lines 225-227, 405)"
+  license: public-domain
+- source_id: desert.source.bell-jews-christians-egypt
+  locus: "P. Lond. 1914, a Melitian brother buying wheat at 14 talents the artaba and asking for the artaba of wheat to be sent for; P. Lond. 1915, brethren asked to collect money for a brother whose creditors had carried off his children (Bell's English, cic/texts/bell_jews-christians-egypt-meletian-papyri_1924.txt, lines 4743-4758, 5800-5821)"
+  license: public-domain
 name: "Ongoing economic and administrative embeddedness in the surrounding Nile valley economy [2A - ongoing/external]"
 kind: ongoing
-description: "A steady outside pressure kept us tied to the surrounding villages and the wider provincial economy, through our whole working life and not only at the moment of withdrawal. This is the force whose felt side we can speak of least confidently. Our own accounts, Athanasius and the sayings, stress total withdrawal and do not, in their own words, dwell on these ties. Whether that silence was a choice of how to speak, what people really felt, or only what was kept, we cannot say."
+description: "A steady outside pressure kept us tied to the surrounding villages and the wider provincial economy, through our whole working life and not only at the moment of withdrawal. This is a force whose felt side we can speak of with little confidence. Our own accounts, Athanasius and the sayings, stress withdrawal. The sayings tell of brothers selling handiwork in the city and reaping for hire. But they mostly tell it in passing, as the setting of some other lesson. A few sayings turn on buying and selling itself. Whether that was a choice of how to speak, or what people really felt, we cannot say."
 matrix_cell: 2A
 manifestations:
-- "Kellia's excavated commercial center, showing trade actually running alongside the ascetic settlement"
-- "the Nepheros archive's ordinary monastic business letters, corroborating a similar pattern at one remove - Melitian and caveated for mainstream representativeness, and read by its own editors as organizationally 'intermediary,' not mapping cleanly onto this world's three strands"
-- "the near-total silence of this world's own preserved literary voice on this same economic entanglement"
+- "trade running alongside the ascetic settlement on Mount Nitria, where Palladius found doctors and confectioners, wine on sale, and all the men working at linen to support themselves"
+- "Melitian monastic letters edited by Bell, in which a brother buys wheat at 14 talents the artaba and brethren gather money for a debtor whose creditors seized his children. They are Melitian, and caveated for mainstream representativeness."
+- "the sayings' own notices of brothers selling handiwork in the city and reaping for hire, mostly in passing, set inside a literary voice that stresses withdrawal"
 relations:
 - type: associated-with
   target: desert.gravity.manual-labor
 - type: associated-with
   target: desert.gravity.economic-embeddedness
 ---
-Re-derived from the prior build's cleared Doc_08 Cell 2A-i. Directly
-generates desert.gravity.manual-labor (Primary) and desert.gravity.economic-embeddedness
-(Tensional) - precisely because this force's own documentation of the
-world's-own-experience layer is thin relative to the documentary and
-archaeological evidence, exactly the discrepancy the Confidence/Gravity
-Cross-Check flags for gravity 8's own Tensional classification.
-
-This layer-2 account, like desert.force.melitian-rivalry's, is built
-substantially from source-critical reasoning (survivorship analysis,
-the rhetorical-versus-practiced-reality argument) rather than direct
-from-within testimony, because direct from-within testimony on this
-specific point is not available anywhere in this corpus - this
-record's own honest position is that this world did not thematize this
-tension in its own preserved voice, not that an external analytic
-overlay stands in for a recoverable from-within account that exists
-somewhere unexamined.
-
-kind: ongoing maps Doc_08's own Cell 2A (ongoing/external); the cell
-code is carried in this record's own name, per the convention
-established at desert.force.martyrdom-unavailable's own body note.
-
-The description's scope is Layer 2 specifically, among forces that have
-a Layer 2 account to give at all - desert.force.centralization-trend
-and desert.force.oral-to-written-shift are both less documentable at
-that level. desert.source.apophthegmata-patrum is registered for the
-description's "sayings tradition" clause, with that source's own
-compiler screen carried in its locus. divergence_note and
-manifestations[1] carry both of desert.source.nepheros-archive's own
-standing cautions. desert.source.athanasius-vita-antonii's Vita locus
-names the hand-work passages (SS3, SS50, SS53) explicitly rather than
-asserting a blanket silence: the Vita is not silent about work, only
-about the wider economic ties (trade, provincial administration) this
-force documents, matching desert.gravity.manual-labor's own citation of
-the same source for the same passages.

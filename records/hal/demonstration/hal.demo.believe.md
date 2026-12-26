@@ -15,6 +15,7 @@ confidence:
 sources:
   - {source_id: hal.dw.believe, locus: "answer-ground", license: public-domain}
   - {source_id: hal.quote.dream-follower-of-cicero, locus: "paraphrase source (Cicero-dream accusation)", license: public-domain}
+  - {source_id: hal.source.jerome-ep77, locus: "sec. 6 (restored to communion, she was the first to found a hospital, gathered sufferers out of the streets and carried the sick on her own shoulders; cic/texts/npnf206_jerome-principal-works.xml, lines 17534-17551)", license: public-domain}
 canon_question_id: _fleet.canon.c-p-01
 tags: [lament, personal-wound]
 exchange:
@@ -31,14 +32,9 @@ exchange:
     himself to the Scriptures with more zeal than he had ever given to the books
     of men. We also remember Fabiola. Her marriage had failed. She married again
     while her first husband lived - against what we teach - and all Rome knew
-    it. She came in sackcloth and was received, and she spent the rest of her
-    life carrying the sick in from the streets with her own hands. It is only
+    it. She came in sackcloth and was received. Then she founded a hospital,
+    and she carried the sick in from the streets with her own hands. It is only
     this: the door was opened to the divided and the broken among us, and what
     they could not yet believe, we helped them live toward.
 
 ---
-Personal-wound register: witness before answer, statement 1 (per the
-fleet's own seven statements) deliberately suspended for the turn, matching
-alx.demo.want-to-believe's precedent for the same canon_question_id.
-We-voice throughout, including the promise at the close; no self-naming
-(this turn was never asking about the voice's own nature).

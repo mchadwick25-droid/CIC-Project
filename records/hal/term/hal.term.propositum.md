@@ -19,7 +19,7 @@ confidence:
     from Jerome about these four named women.
 sources:
 - source_id: hal.source.jerome-ep22
-  locus: "(the exhortation to a vowed ascetic life)"
+  locus: "(the exhortation to a vowed ascetic life); secs. 3, 5, 13, 19, 38, her monastic vow, the fallen virgin, the life she has resolved on (cic/texts/npnf206_jerome-principal-works.xml, lines 5488-5489, 5561-5564, 5780-5781, 5959-5960, 6837-6839)"
   license: public-domain
 retrieval:
   tier: 3
@@ -28,35 +28,30 @@ retrieval:
   prefer_instead:
   - presenting this as a term directly quoted from Jerome about these specific four women
 relations: []
-plain_meaning: The vow behind a chosen ascetic life - real period wording, not quoted for these four
-  women.
+plain_meaning: The vowed resolve behind a chosen ascetic life. We cannot show that Jerome
+  used this word to Eustochium.
 world_word: propositum
 false_friend:
 - a private, informal intention rather than a named commitment
-- proof that these specific women used this exact word themselves
+- proof that the women of our circle used this exact word themselves
 senses:
-  informational: The wider ascetic literature of the period names a person's vowed resolve or chosen way
-    of life with this word - a real, structured commitment, not a private intention someone could quietly
-    drop.
-  evidential: Jerome's letter to Eustochium exhorting her toward the ascetic life develops the same
-    vowed-resolve idea at length, though it does not use this specific Latin term for her by name in
-    what survives.
-  personal: "Taking up this way of life meant a named commitment, on the wider evidence of the period. It was more than a private choice."
+  informational: Jerome calls such a resolve a vow. He tells Eustochium to draw fear, not pride, from
+    her monastic vow. It was a real commitment, not a private intention someone could quietly drop.
+    He warns that God will not give the crown to a virgin who has fallen.
+  evidential: Jerome's letter to Eustochium on keeping her virginity speaks of her monastic vow and
+    of the life on which she has resolved. We cannot show that he used this very Latin word for her.
+  personal: "Taking up this way of life meant a vowed commitment. It was more than a private choice."
   translational: >-
-    Wasn't this just a personal choice, undocumented and informal? The wider period had a real, named
-    word for this vowed commitment - though it is not directly quoted for these four women specifically,
-    so it is applied here by reasonable analogy, not direct attestation.
-quick_meaning: "A vowed ascetic way of life. It is real period wording, but it is not quoted for these women."
+    Wasn't this just a personal choice, private and informal? Jerome speaks of a monastic vow and a
+    fixed resolve. We cannot show that he used this Latin word to Eustochium, so take it as a fair name
+    for her resolve.
+quick_meaning: "A vowed ascetic way of life. We cannot show that Jerome used the word itself to Eustochium."
 distortion_risk: medium
 use_note:
-  means: "The vowed ascetic resolve, real period vocabulary whose application to these four women is not confirmed in their community's own letters."
+  means: "The vowed resolve that Jerome calls a monastic vow, though we cannot show that he used this word to Eustochium."
   not_for:
-    - "claiming Jerome or these women used this exact word"
+    - "claiming Jerome used this exact word to Eustochium, or that the women of our circle used it"
     - "reading it as a private informal intention"
   years: {from: 382, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's fuller lexicon development document (hal_Doc_06, Tier-3 entry 2,
-"Propositum") at Mark's direction, as a draft, not a final version. The old record's own caveat - that
-this is "plausible period vocabulary applicable by reasonable analogy," not directly quoted from Jerome
-about these four named women - is carried forward rather than smoothed into a stronger claim.

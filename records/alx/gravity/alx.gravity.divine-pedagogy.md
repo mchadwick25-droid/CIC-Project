@@ -21,6 +21,15 @@ sources:
 - source_id: alx.source.origen-philocalia
   locus: I-X
   license: public-domain
+- source_id: alx.source.clement-paidagogos
+  locus: "I.1 (the all-benignant Word first exhorts, then trains, and finally teaches; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18726-18729)"
+  license: public-domain
+- source_id: alx.source.origen-philocalia
+  locus: "I.16 (the Word of God arranged for stumbling-blocks and impossibilities to be embedded in the Law and the history, so that readers search for a meaning worthy of God; cic/texts/origen_philocalia_lewis1911.txt, line 81)"
+  license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "IV.11 (the Lord did not wish us to be persecuted but foretold it, training us to endurance; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 38902-38909)"
+  license: public-domain
 relations:
 - type: associated-with
   target: alx.gravity.scripture-formative
@@ -32,26 +41,22 @@ relations:
   target: alx.force.knowing-impulse
 name: Divine Pedagogy [SUPPORTING - explanatory framework]
 description: >-
-  God is always teaching. He teaches through the hard places in Scripture, through catechesis
-  and through suffering. This makes our practices one act of God, not two. Take it away and the
-  practices remain, but unexplained.
+  Our teachers spoke of God as one who teaches. Clement said the Word first exhorts us, then trains
+  us, and at last teaches us. Origen said the Word set stumbling blocks in Scripture on purpose, so
+  that readers would search for a sense worthy of God. Clement said the Lord did not wish us to be
+  persecuted. He foretold it, and so trained us to endure. In each of these, God is the one who
+  teaches and trains us.
 manifestations:
 - the Instructor (Paidagogos) as a whole - Christ the pedagogue of souls
 - 'scriptural difficulty read as intentional teaching (Philocalia I-X: solecisms, stumbling-blocks, the
   sealed book)'
-- persecution understood as God teaching through suffering (the martyr literature's frame)
+- "persecution met as training to endure: Clement says the Lord did not want it, but told of it first, to train us to endure"
 classification: supporting
 use_note:
-  means: "God is always teaching through Scripture's difficulty, catechesis, and suffering, a frame that holds our practices together as one divine act."
+  means: "Our teachers said God teaches by his Word, by hard places in Scripture, and by foretelling trials so we could endure them."
   not_for:
     - "presenting it as a force with a set of practices of its own"
     - "treating Origen's systematic form of it as settled across Alexandria"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_04 SS3.3, including its correction note: Supporting
-on its relationship to the Primaries; any downstream always-present
-salience is a deployment matter, never a back-door reclassification.
-Core Widely Accepted; Origen's systematic form DMR. Channel shifts at
-Nicaea from teacher-mediated toward bishop-mediated (Festal Letters as
-annual whole-community pedagogy).

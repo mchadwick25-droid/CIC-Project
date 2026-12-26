@@ -105,3 +105,78 @@ Record-note history moved here from the record body under the standing
 rule that a PR editing a live file also removes its commentary: the
 record's F6-T cell was assigned 2026-08-27, when it had none and sat
 outside coverage.
+
+---
+
+## Stretch revision of nine records — 2026-12-19
+
+Nine records were rewritten whole to what their vendored sources say:
+`syr.term.qyama`, `syr.gravity.covenant-life`, `syr.term.catholicos`, and
+the witnesses `authority-lived`, `unsettled`, `god`, `adam-grace`,
+`gospel-harmony` and `outsiders-empire`. The work order was Mark's, given
+on 2026-12-19 after the Ergo readability trial traced most Stretch-graded
+sentences to the built records. `Open_Gaps_Tracking.md` item 68 carries
+the full account and what stays open.
+
+- Sources: every entry now names exact lines in `cic/texts/`. The
+  citations of five unvendored modern books came off these records and
+  the claims that rested only on them are held. One source record was
+  added for a text already in the Library:
+  `syr.source.synodicon-orientale-chabot`.
+- Bodies: emptied. The old text is kept word for word in
+  `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-19.md`.
+- Confidence: `formation_confidence` unchanged on all nine;
+  `use_note.status` set to provisional.
+- Evidence and notes per record:
+  `Build/Ministry/Operations/Audits/records_stretch_revision_2026-12-19/evidence/`.
+- Reviews: Opus, three rounds (the cap); files in
+  `Build/Ministry/Operations/Audits/syr_record_stretch_revision_*_2026-12-19.md`.
+  Round 3 found two blocking guard lines; both went back to wording a
+  reviewer had read, and no fourth round was run.
+- Package rebuilt and repinned; site page data recompiled; waiver counts
+  for `m1:readability/syr`, `m9:emic-vendored-only/syr` and
+  `m9:shelf-row/syr` matched to the run.
+
+Disposition: not self-assigned past Cleared review. The draft PR waits on
+Mark.
+
+---
+
+## Stretch fix pass — 2026-12-20
+
+32 records were changed in the fix pass that followed Mark's "Fix" of
+2026-12-20. `Open_Gaps_Tracking.md` item 69 carries the account and what
+stays open.
+
+- Notes per record (old words, new words, passage):
+  `Build/Ministry/Operations/Audits/records_stretch_fix_2026-12-20/`.
+- Bodies of the changed records: emptied, and kept word for word in
+  `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20.md`.
+- Reviews: Opus, two rounds; files in
+  `Build/Ministry/Operations/Audits/syr_stretch_fix_*_2026-12-20.md`.
+- Package rebuilt and repinned; site page data recompiled; the Library
+  index regenerated.
+
+Disposition: Cleared review. The draft PR waits on Mark.
+
+## Full read of the rest of the world — 2026-12-20
+
+Scope: the 119 voiced records the stretch revision of nine records did
+not cover, read sentence by sentence against the vendored texts. 93
+changed, 26 read and left as they were. Detail and the open items are in
+`Build/worlds/syr/Open_Gaps_Tracking.md`, item 70.
+
+- Notes per record (tally, old words, new words, passage, held claims):
+  `Build/Ministry/Operations/Audits/records_full_read_2026-12-20/syr/`.
+- Bodies of the changed records: emptied, and kept word for word in
+  `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20_syr_full_read.md`.
+- Reviews: Opus, three rounds; files in
+  `Build/Ministry/Operations/Audits/syr_full_read_*_2026-12-20.md`.
+- Dates resting on an editor's or the standard dating were left as they
+  stood; the question is the project lead's.
+- Package rebuilt and repinned; site page data recompiled; the Library
+  index regenerated.
+
+Disposition: Cleared review, except `syr.dw.death-judgment`, where the
+third and last round found one false sentence; it was deleted and the
+deletion has had no review. The draft PR waits on Mark.

@@ -15,54 +15,72 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.diatessaron-arabic-harmony
-  locus: the harmony (what 'the Gospel' was)
+  locus: Section I opening and the Borgian and Vatican subscriptions (the harmony opens with John 1 and runs straight on into Luke 1; the subscriptions call it the Gospel compiled from the four Gospels; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 2195-2211 and 10422-10442)
+  license: public-domain
+- source_id: syr.source.eusebius-historia-ecclesiastica
+  locus: IV.29.6 (Tatian formed a combination and collection of the Gospels, gave it the title Diatessaron, still in the hands of some; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 26424-26426, 26433 and 26479)
+  license: public-domain
+- source_id: syr.source.doctrine-of-addai
+  locus: the people at Edessa came daily to the prayer of the service and to the reading of the Old and New Testament, of the Diatessaron, and buried their dead in the hope of the resurrection; Addai's charge to read the Law, the Prophets and the Gospel before the people (cic/texts/addai_doctrine-of-addai.txt, lines 65 and 79)
+  license: public-domain
+- source_id: syr.source.doctrine-of-addai
+  locus: the Prophets of old spoke of Christ in their mysteries; what is taught of him is written in the Book of the Prophets; Abgar blessed for believing without seeing; Addai sent to Abgar after the Ascension (cic/texts/addai_doctrine-of-addai.txt, lines 27, 29, 47 and 75)
   license: public-domain
 - source_id: syr.source.aphrahat-select-demonstrations
-  locus: VIII.1-3 (the seed, put to readers who already hold that the dead will rise); I (the foundation)
+  locus: Dem. XVII §9 and Dem. I §2 (this Jesus promised beforehand in the Prophets; the Prophets beforehand called him the Stone; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27285-27286 and 24615-24617)
+  license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: Dem. I §19 (belief in the resurrection of the dead is part of the faith of the Church of God; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 24989-24996)
+  license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: Dem. VIII §1-3 (those who already say the dead shall rise ask with what body; the seed sown is not quickened unless it dies; the body laid in the earth is the one that shall rise; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 26380-26410)
+  license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: Dem. XXI §23 (in our days these things happened to us also; the cloud of confession is our honour, wherein many confess and are slain; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 27988-27991)
   license: public-domain
 - source_id: syr.source.ephrem-three-homilies
-  locus: On Our Lord (the resurrection as pledge)
+  locus: On Our Lord §1 (our Lord gave his resurrection as a pledge to mortals, to bring them from Sheol to the Kingdom; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 22309-22314)
   license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
 text: >-
-  What we actually had about Jesus was the Gospel woven into one continuous story. This harmony was what our churches read in worship. The name Ewangeliyon da-Mhallete, the Gospel of the Mixed, belongs to it, though we cannot say how early it was used. Alongside it stood the Law and the
-  Prophets, read as one long promise pointing to him. We did not claim living
-  eyewitnesses. A century and more stood between us and the events, and our
-  own story of an apostle sent to our king is our cherished legend, not how we knew Jesus. Asked how we knew the resurrection really happened, we answered
-  from the preaching we had received. The sage's picture of the seed answers a
-  different question. His readers already held that the dead will rise. They
-  asked with what body. He gave them the Apostle's picture: what you sow does
-  not come to life unless it dies. And the whole community staked itself on the risen Lord as the
-  pledge that Sheol gives back its dead. Our kind of knowing was trust in a
-  received witness, tested in how people lived and, on the Persian side, in
-  how they died.
+  In our church the Gospel was read as one continuous story, with the
+  Gospels woven into one. Our own story of Addai tells how the people of
+  Edessa came day by day to the prayer of the service. There they heard
+  the reading of the Old and New Testament, of the Diatessaron. In that
+  story Addai charges our priests to read the Law, the Prophets and the
+  Gospel before the people. We read the Prophets as speaking of him. Our
+  sage said this Jesus was promised beforehand in the Prophets. They
+  called him the Stone before he came. Our story also tells of Abgar our
+  king, who believed in Jesus without seeing him. The Lord called him
+  blessed for it. We held the resurrection as part of the faith we had
+  received. The sage counted belief in the resurrection of the dead as
+  part of the faith of the Church of God. The sage's picture of the seed
+  answers a different question. The people he answered already held that
+  the dead will rise. They asked with what body. He gave them the
+  Apostle's word. The seed you sow does not come to life unless it dies.
+  The body laid in the earth is the body that will rise. Ephrem said that
+  our Lord gave his resurrection as a pledge to mortals. By it he would
+  bring them out of Sheol into the Kingdom. In our own days many among us
+  confessed and were slain. The sage called that cloud of confession our
+  honor.
 positions:
-- the Gospel came as one continuous narrative, received through the church's worship
-- no living memory-chain is claimed; the Abgar story is the community's own legend of origin
-- the resurrection is held on received preaching and trust
+- in our church the Gospel was read as one woven story, and our story of Addai tells of the people coming daily to hear it read
+- the Law and the Prophets were read before the people too, and we read the Prophets as promising him beforehand
+- the resurrection was held as part of the faith we received, heard and believed
 - the seed argument tells how the dead rise, for readers who already believe they will
-- martyrdom under Persia is the community's own costliest testimony to what it believed
+- our story of Abgar calls blessed the one who believes without seeing
+- in our own days many confessed and were slain, and the sage called this our honor
 tensions:
-- the distance between the events and this world's window is real and stated - its certainty is faith's,
-  not an archive's
-- the one document-chain it did claim (the Abgar correspondence) is judged a later composition
+- We did not see the Lord with our own eyes. We believed what was preached to us, as the Lord blessed Abgar for believing without seeing. Our story of Addai also tells of an apostle who saw and heard, and of signs and healings.
 use_note:
-  means: "We say our Gospel was the harmony read in worship, that we claimed no living eyewitnesses, and that we held the resurrection on received preaching and trust."
+  means: "We say our Gospel was read as one woven story, with the Law and the Prophets, and we held the resurrection as part of the faith we received and believed."
   not_for:
     - "a claim that the Abgar correspondence is a written eyewitness account"
-    - "a claim that the resurrection was argued from archives or living memory"
-    - "a claim that a translated copy of the harmony reproduces the Syriac text exactly"
-  years: {from: 200, to: 373}
-  status: reviewed
+    - "a claim that the resurrection rested on written reports or eyewitnesses alone"
+    - "a claim that a copy of the harmony in another tongue gives our own Syriac words"
+    - "a claim about any Syriac name for the harmony in our own years beyond the word our story of Addai uses"
+  years: {from: 200, to: 410}
+  status: provisional
 ---
-Serves the evidential Center cell without overclaiming: the
-seed argument verified in Dem VIII; the pledge language in the
-Homily. The legend-vs-record split is syr.contested.edessa-origins.
-
-The spoken field is a plain modern-English translation, not a summary; every sourced claim and name is preserved.
-
-Written in short sentences, at the approved register level, with all claims and hedges kept.
-
-The harmony's own name is labeled in the what-we-had witness, at its exact territory: plain meaning first, the world's own word after it as a label.

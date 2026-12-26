@@ -1,0 +1,2 @@
+Sentences read: 11 | supported+fair: 11 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read whole; text matches NPNF line 14444 and PL 38 lines 36195-36201; the unruly-boys illustration (lines 14437-14443) and its application to the brethren (line 14445, "Thus then would I advise, my Brethren, that we love our brethren") support modern_lens_note; modern_rendering follows the Latin (culpam de corde abjiciamus, si per charitatem). No change.

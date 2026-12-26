@@ -21,7 +21,8 @@ sources:
   locus: Canon XXVIII
   license: public-domain
 - source_id: ijc.source.leo-letters
-  locus: Ep. CIV-CVI
+  locus: Ep. CIV-CVI (Ep. CIV.3, things secular stand on a different basis from things divine; npnf212
+    lines 9078-9090)
   license: public-domain
 claim: Canon 3 and Canon 28's "New Rome" reasoning merely described an already-accepted fact about
   Constantinople's standing - the councils recognized, rather than invented, the new capital's rank.
@@ -44,8 +45,8 @@ concedes: 'The underlying political-geographic fact is not contested by anyone: 
 divergence_partners:
 - modern Eastern Orthodoxy's own self-understanding of Constantinople's historic rank as ecumenical
   patriarchate, descending from this canon
-- the Roman Catholic position that ecclesiastical rank never followed civil rank, carried unbroken from
-  Leo's own rejection
+- the Roman Catholic position that ecclesiastical rank never followed civil rank, which appeals to Leo's
+  own rejection
 use_note:
   means: "On one reading, Canons 3 and 28 merely described Constantinople's already-accepted rank rather than inventing it; Rome's rejection disputes this."
   not_for:
@@ -54,18 +55,3 @@ use_note:
   years: {from: 381, to: 451}
   status: reviewed
 ---
-Rebuilt from the reviewed Doc_06 SS3's presbeia CT entry (Contest Type:
-Meaning) and Doc_02 SS8 (Contested tier). All three instruments
-verified in the vendored corpus. The translation variance on ta
-presbeia tes times (Percival "prerogative of honour") is carried on
-ijc.term.presbeia. canon_cells: F6-I (what did your people never
-settle - the direct participant-facing home of this contest).
-
-A demonstration built from this
-record (ijc.demo.never-settled) asserts the legates' objection
-without qualification; Percival's own excursus (npnf214:22345-22365)
-reads it as narrower - Paschasinus's own words at Session I already
-conceded Constantinople's rank "next after" Rome, before Lucentius's
-later protest. This is held_against material: it strengthens the unresolved holding
-(the objection itself is real and contemporary) rather than weakening
-it.

@@ -1,0 +1,2 @@
+Sentences read: 15 | supported+fair: 15 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read; no change. text matches npnf106, Sermon XXXVIII section 23 (line 15208); guards checked against lines 15204-15207: the Isaiah verse ('Isa. lii. 11' in the editor's note) and 'according to each one's grade and condition' precede the passage; Donatists are not named.

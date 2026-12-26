@@ -11,10 +11,10 @@ use_note:
   means: "Confessors claimed a loose power to give peace to the lapsed, against the bishop's own penance, and neither won."
   not_for:
     - "a claim that the tension was resolved"
-    - "a claim that anything beyond Cyprian's letters supports it"
+    - "a claim that it rests on many writers, not mainly on Cyprian"
     - "a claim that the confessors were either usurpers or heroes"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-via-authority
@@ -26,10 +26,13 @@ confidence:
     of A on the strength of the primary confessor-voice locus.'
 sources:
 - source_id: lpc.source.cyprian-epistles
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: Epistle IX SS2, sinners "may do penance for a set time" and receive communion by "imposition of the
+    hand of the bishop and clergy"; Epistle X SS4, certificates for "Such a one with his friends"; Epistle
+    XIV SS2, "thousands of certificates were daily given"; Epistles XX-XXI, the confessors' own letters
   license: public-domain
 - source_id: lpc.source.cyprian-de-lapsis
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: On the Lapsed, SS20, the martyrs "can do nothing against the Gospel" and cannot be the authority
+    for the bishops acting against God's command
   license: public-domain
 - source_id: lpc.source.tertullian-de-pudicitia
   locus: On Modesty (De Pudicitia) XXII, adulterers and fornicators who seek peace from imprisoned martyrs;
@@ -57,13 +60,14 @@ description: >-
   The first side is the confessors. These were Christians who held firm when questioned under persecution.
   Because of that, they wrote notes asking that named lapsed people be taken back. This was an informal
   claim to grant peace. The second side is Cyprian's own process of penance. The bishop ran it and controlled
-  it. He built it to answer that rival claim.
+  it. He held to it against that rival claim.
 
 
   The tension keeps coming back. Letters XX and XXI show the confessors using this claimed power themselves,
-  in their own words. De Lapsis and Cyprian's letters on penance show his answer. Penance has the shape
-  it does because a rival claim to grant peace already existed. That claim had to be brought under order.
-  The discipline was not invented from nothing.
+  in their own words. De Lapsis and Cyprian's letters on penance show his answer. Cyprian calls penance
+  the rule of discipline already in force: a set time, public confession, and the laying on of hands by
+  the bishop and clergy. The confessors' notes cut across that rule, so their claim had to be brought
+  under order. The discipline was not invented from nothing.
 
 
   The tension shapes how Cyprian acts. In his crisis letters he must keep restating the bishop's power
@@ -80,10 +84,10 @@ description: >-
   Lapsis show both sides. Neither side depends on a rival's telling.
 
 
-  The forces around it hold the tension in place. The Decian persecution put confessors in one congregation
+  The forces around it frame the tension. The Decian persecution put confessors in one congregation
   on a mass scale. Their claim was not new: Tertullian, in On Modesty, already tells of sinners who ask
-  imprisoned martyrs for peace. The Valerianic persecution kept the tension as it was, and it ended the
-  phase in which the tension appears. The confessors' claim is itself a force. All three forces belong
+  imprisoned martyrs for peace. The Valerianic persecution ended the phase in which the tension
+  appears. The confessors' claim is itself a force. All three forces belong
   to the first phase. We find no claim of confessor authority in the texts of Augustine's years that we
   have read. We have not read all his sermons. In the texts we have read, the tension belongs to the first
   phase alone.
@@ -93,4 +97,3 @@ manifestations:
 - De Lapsis, Cyprian's argument for the bishop's control over readmission
 classification: tensional
 ---
-Taken from Doc_04 §3 (Candidate 8). relations[] carries the gravity<->gravity edges (G1, G2) and the gravity<->force edges (1A-1, 2A-1, 2B-2) named above.

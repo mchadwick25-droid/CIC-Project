@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-ep108
-  locus: secs. 7-14 (the journey through the holy places and Egypt)
+  locus: secs. 3, 7-14 (the journey through the holy places and Egypt; 'what race of men is there which does not send pilgrims to the holy places', sec. 3, npnf206 lines 20889-20890; before the Cross as though she beheld the Lord hanging upon it, sec. 9, lines 21098-21100; the infant Lord seen 'with the eyes of faith', sec. 10, lines 21137-21141; Nitria, the decision to dwell at Bethlehem, and the guest house for passing travellers, sec. 14, lines 21383-21412)
   license: public-domain
 retrieval:
   tier: 2
@@ -32,9 +32,8 @@ senses:
   informational: The founders' journey visited the holy places of Palestine and the monastic settlements
     of Egypt before settling at Bethlehem - and pilgrims kept coming afterward, sheltered at the
     hospice the community built for them.
-  evidential: The journey narrative survives in Jerome's epitaph for Paula; its broad sequence is
-    credible, its devotional scene-detail is genre-shaped.
-  personal: "At the holy places, in the telling this world kept, Paula saw with the eyes of faith what each place had held, most of all at the manger."
+  evidential: "Jerome tells the journey in his letter on Paula's death. He tells what she saw at the holy places as seen with the eyes of faith."
+  personal: "As Jerome tells it, Paula saw with the eyes of faith what the places had held. So it was at the cross and at the manger."
   translational: "This was the journey of a wealthy woman, her daughter, and their companions. What marked it was the decision to stay at Bethlehem after the visit."
 quick_meaning: Pilgrimage, or devout travel to the holy places; for us it ended in the choice
   to stay.
@@ -45,6 +44,5 @@ use_note:
     - "equating it with tourism or mass pilgrimage"
     - "presenting the devotional scene detail in Paula's journey as known fact"
   years: {from: 385, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from cleared Doc_06 Part B entry 4.

@@ -20,29 +20,17 @@ confidence:
     not its rejection.'
 sources:
 - source_id: ijc.source.chalcedon-acts
-  locus: the Definition and session extracts (the settlement's own claim to finality)
+  locus: "the Definition and session extracts (the settlement's own claim to finality); Session IV on the Egyptian bishops, printed as Canon XXX (cic/texts/npnf214_seven-ecumenical-councils.xml, lines 22512-22538)"
   license: public-domain
 relations:
 - {type: associated-with, target: ijc.force.leo-rejects-canon-28}
 name: Chalcedon's Verdict Fails to Produce Lasting Consensus [3A - ending/external]
 kind: ending
 matrix_cell: 3A
-description: "We trusted one mechanism across all our years. We would gather, argue, settle, and expect the settlement to bind. At the moment when the stakes are highest, it visibly fails to bind everyone. Some communities will not accept Chalcedon's settlement. They reject it at once, beginning in Egypt at the council itself. In the world's own experience, the last council of our years legislates as though all could agree. The refusal at the council itself shows this was no longer so. We cannot say how the communities that refused understood what began here. Our years close as the fracture opens."
+description: "We trusted one mechanism across all our years. We would gather, argue, settle, and expect the settlement to bind. At Chalcedon it visibly fails to bind everyone. Some communities will not accept Chalcedon's settlement. They reject it at once, beginning in Egypt at the council itself. In the world's own experience, the last council of our years legislates as though all could agree. The refusal at the council itself shows this was no longer so. We cannot say how the communities that refused understood what began here. Our years close as the fracture opens."
 manifestations:
 - a settlement intended as universal received, from its first days, as partisan by whole regions (the
-  Egyptian resistance beginning at the council itself - in the complete acts, carried here via the
-  scholarship, not this edition's extracts)
-- the conciliar mechanism's own trusted finality failing in the very act of its fullest use
+  Egyptian bishops at the council itself put off signing Leo's letter until their own archbishop
+  was ordained)
+- the conciliar mechanism's own trusted finality failing in the very act of its use at Chalcedon
 ---
-Derived from Doc_08 Force 3A-1: the "primacy-claiming collision" is 3B-1's territory
-- Canon 28 and Leo's rejection - NOT this force, whose content is the
-miaphysite rejection; this force connects to no gravity directly and is
-3B-1's external trigger only. A boundary-condition force per the
-Proportionality Principle. canon_cells: F3-T (did you have
-denominations - how did you handle other communities who called on
-Christ differently: the honest answer's endpoint is this fracture's
-beginning). VERIFICATION NOTE (this build, correcting its own first
-pass): the Egyptian bishops' plea was first cited to the vendored
-session extracts; a direct read of Percival's Session IV extract found
-it absent, and the record was corrected to via-authority sourcing
-before commit - the scene exists in the complete acts only.

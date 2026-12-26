@@ -9,17 +9,17 @@ canon_cells:
 - F3-P
 use_note:
   means: >-
-    Whether Augustine truly changed his mind on force stays open, since we know his earlier view only
-    from his own account.
+    Whether Augustine truly changed his mind on force stays open, since we know why he changed it only
+    from his own later account.
   not_for:
   - a claim that the change of mind is settled as either genuine or a story he built afterward
   - a claim that Cyprian's writings have anything corresponding to it
-  - a claim that we have a contemporaneous statement of the earlier view
+  - a claim that his own letters from the time settle why his view later changed
   - a claim about any practice of force that took its reasons from this position
   years:
     from: 391
     to: 430
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-via-authority
@@ -28,11 +28,31 @@ confidence:
   divergence_note: null
 sources:
 - source_id: lpc.source.augustine-correction-of-the-donatists
-  locus: Letter 185, §§25-26, the imperial-coercion defence, directly quoted and re-verified
+  locus: Letter 185, §§25-26, the imperial-coercion defence, directly quoted and re-verified; §25 opens
+    'before those laws were sent into Africa' and §26 tells of the law already published and of the terror
+    of these laws as a medicinal inconvenience (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 19623-19635)
   license: public-domain
 - source_id: lpc.source.augustine-letter-93-to-vincentius
   locus: Letter XCIII, §17, the retrospective account of the earlier, contrary opinion, directly quoted
-    and re-verified
+    and re-verified; §16, the cities once Donatist brought over by fear of the emperors' laws (cic/texts/npnf101_augustine-confessions-letters.xml,
+    lines 38234-38243)
+  license: public-domain
+- source_id: lpc.source.augustine-donatist-correspondence
+  locus: Letter XXIII, §7, to Maximin, written as presbyter -- he does not propose to compel men to embrace
+    the communion of any party, and there shall be no appeal to men's fear of the civil power (cic/texts/npnf101_augustine-confessions-letters.xml,
+    lines 24472-24480)
+  license: public-domain
+- source_id: lpc.source.augustine-answer-to-petilian
+  locus: Book II, Chapter 17, §38, Petilian's charge of persecution under the name of peace and unity,
+    as Augustine quotes it (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 16106);
+    the 1887 English edition's Preface to the anti-Donatist writings, on his principles of coercion finding
+    their natural development in the intolerance of the Papacy and the horrors of the Inquisition (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, line 10741; the volume's editor calls it the translator's historical preface, line 557, and it is signed by the translator, lines 10750-10752)
+  license: public-domain
+- source_id: lpc.source.lancel-actes-de-la-conference-de-carthage-411
+  locus: the Gesta of the 411 Conference, read against the Migne printing -- the Donatist mandate's heading,
+    the bishops of the catholic truth that suffers persecution and does not inflict it (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt,
+    lines 129600-129603 and 129671-129674)
   license: public-domain
 - source_id: lpc.source.shaw-sacred-violence
   locus: the standard modern treatment of the Donatist/Circumcellion violence Augustine's own coercion
@@ -46,41 +66,44 @@ relations:
   target: lpc.term.compel-them-to-come-in
 - type: associated-with
   target: lpc.force.illegal-to-established-shift
-claim: Augustine's three-phase development on coercion -- an early opinion against any compulsion (Letter
-  XCIII §17), a narrow and unsuccessful solicitation of legal protection (Letter 185 §§25-26, earlier
-  in his own episcopate), and finally a sustained defense of compulsion already in force -- records a
-  genuine change of mind, reached through pastoral experience of the Donatist schism, rather than a retrospective
-  self-presentation constructed after the fact to make an already-settled practice look like the outcome
-  of principled reconsideration.
+claim: >-
+  Augustine's change on force was a real change of mind. He came to it through his work as a pastor in
+  the Donatist schism. It was not a story he built afterward to make a settled practice look like the
+  fruit of careful thought. The change came in three steps. First he held that no one should be forced
+  into the church (Letter XCIII §17). Then, earlier in his own episcopate, before the laws that compelled were
+  sent into Africa, he joined in asking the emperors for a narrow protection that was not granted (Letter 185 §§25-26). Last,
+  he defended at length a compulsion already in force.
 held_against:
-- This world's own already-reviewed lexicon entry names, without adjudicating it, the live modern historiographical
-  question of 'whether the three-phase development is a genuine change of mind or a retrospective self-presentation'
-  (records/lpc/term/lpc.term.compel-them-to-come-in.md, senses.informational) -- every attestation of
-  the earlier, contrary opinion reaches this world's own record only through Augustine's own later retrospective
-  account of it (Letter XCIII §17), written after the later position was already argued, not through a
-  surviving contemporaneous statement of the earlier view from the time he is said to have held it.
-- This doctrine is known in this world's own corpus only through Augustine's own advocacy, in his own
-  defense, with no Donatist first-person answer surviving in this world's own Native record -- he writes,
-  on this world's own Doc_02 §2 finding, 'from a position of increasing institutional confidence relative
-  to Donatism specifically,' which sharpens rather than dilutes the risk that the earlier-opinion account
-  was shaped, in the telling, by the argument it now serves.
-- The modern historiography of religious coercion treats this same warrant as the most-cited patristic
-  ancestor of later inquisitorial practice -- a reception history this record does not adjudicate, but
-  which this world's own lexicon entry names as running 'over how far this position is the ancestor of
-  later inquisitorial practice, how far our own framing as pastoral correction should be credited,' a
-  question genuinely distinct from, and not settled by, the three-phase sequence's own internal consistency.
+- This world's own already-reviewed lexicon entry names, without adjudicating it, the live question of
+  'whether the three-phase development is a genuine change of mind or a retrospective self-presentation'
+  (records/lpc/term/lpc.term.compel-them-to-come-in.md, senses.informational). The earlier, contrary
+  opinion does stand in Augustine's own letters of the time. Writing as a presbyter to the Donatist bishop
+  Maximin, he said he did not mean to force anyone into the communion of any party, and that on his side
+  there would be no appeal to fear of the civil power (Letter XXIII §7). What reaches this world's own
+  record only through Augustine's own later account is why he left that opinion (Letter XCIII §17), written
+  when he was already arguing the later position.
+- This doctrine is argued in this world's own corpus by Augustine himself, in his own defense. The Donatist
+  side reaches it mostly as Augustine quotes it, as when he sets out Petilian's charge that the Catholics
+  persecute under the name of peace and unity (Answer to Petilian II.17.38). At the conference of 411
+  the Donatist bishops also called their own church the one that suffers persecution and does not inflict
+  it (Gesta of the Conference of Carthage). Augustine wrote both Letter
+  XCIII and Letter 185 when the laws that compelled were already in force (Letter XCIII §16; Letter 185
+  §26), which sharpens rather than dilutes the risk that his account of the earlier opinion was shaped,
+  in the telling, by the argument it now serves.
+- A nineteenth-century translator read this warrant as an ancestor of later persecution. The translator's preface in the 1887 English edition of his anti-Donatist writings says his principles of coercion found their natural
+  development in the intolerance of the Papacy and the horrors of the Inquisition.
 concedes: 'The three-phase sequence itself -- Letter XCIII §17''s own retrospective account of an earlier
-  opinion; Letter 185 §§25-26''s own narrow, unsuccessful solicitation of legal protection early in Augustine''s
-  episcopate; and the later, sustained defense -- is Documented and directly re-verified in this world''s
-  own already-built lexicon entry, which this world''s own construction (Doc_01) is explicitly bound against
-  compressing into one position. Cyprian''s own corpus contains nothing corresponding to any phase of
-  this development at all, since the controversy postdates him entirely. What remains genuinely open,
-  and what this record does not resolve, is the two historiographical questions this world''s own lexicon
-  entry names and declines to adjudicate: whether the sequence itself records a real change of mind or
-  a retrospective self-presentation, and how far the pastoral-correction framing should be credited against
-  the reception history that reads this position as an ancestor of later coercive practice.'
+  opinion, which Letter XXIII §7 shows him holding at the time; Letter 185 §§25-26''s own narrow, unsuccessful
+  solicitation of legal protection early in Augustine''s episcopate, sought before the laws that compelled were sent into Africa; and the
+  later, sustained defense -- is Documented and directly re-verified in this world''s own already-built
+  lexicon entry, which this world''s own construction (Doc_01) is explicitly bound against compressing
+  into one position. Cyprian''s own corpus contains nothing corresponding to any phase of this development
+  at all, since the controversy postdates him entirely. What remains genuinely open, and what this record
+  does not resolve, are the two questions this world''s own lexicon entry names and declines to adjudicate:
+  whether the sequence itself records a real change of mind or a retrospective self-presentation, and
+  how far Augustine''s own framing of the compulsion as a healing correction should be credited against
+  later readers who saw in it an ancestor of the Inquisition.'
 divergence_partners:
 - lpc.source.augustine-correction-of-the-donatists
 - lpc.source.augustine-letter-93-to-vincentius
 ---
-Re-derived from Doc_03_Lexicon_Candidate_List.md's own row for 'compel them to come in' ([CT], 'Relationship to present-day traditions, secondarily Meaning'), Doc_06_Full_Lexicon_Development.md §3's own contest-type specification, and records/lpc/term/lpc.term.compel-them-to-come-in.md's own already-authored, already-reviewed senses.informational closing paragraph, all read directly this session. relations[] carries one term edge (lpc.term.compel-them-to-come-in) and one force edge (lpc.force.illegal-to-established-shift, matrix cell 2B) named in this script's own docstring under RECIPROCITY -- the force describes the same underlying legal-capacity shift this doctrine's own third phase exercises, not a duplicate treatment of the doctrine itself; the force's own text independently names Doc_04 §2's decision not to advance the shift as a gravity, which this record does not revisit. This record does not adjudicate the historiographical questions it names, does not endorse or condemn the doctrine, and does not characterize the Donatists, matching the identical restraint the lexicon entry it draws on already states.

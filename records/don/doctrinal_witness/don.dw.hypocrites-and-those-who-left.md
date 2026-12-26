@@ -28,10 +28,13 @@ sources:
   locus: Optatus I.16 on Lucilla; Augustine Letter 43, section 26, on the unnamed woman behind the Maximianist council
   license: public-domain
 - source_id: don.source.augustine-contra-epistulam-parmeniani
-  locus: I.1 - the one man among us who would not stop, and was cut off without going over
+  locus: I.1 - Parmenian's letter rebuking Tyconius, and the report that a council of ours condemned him
+    (cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt, lines 2125-2187)
   license: public-domain
 - source_id: don.source.passio-isaac-et-maximiani
-  locus: two of a congregation flogged and sunk in the sea, and the letter written to the people left behind
+  locus: Macrobius's letter to the church at Carthage - the living sunk with the dead on the proconsul's order,
+    weighted with jars of sand, given back by the sea after six days, and the close urging the readers to hurry
+    after them (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 1738-1931)
   license: public-domain
 - source_id: don.source.passio-donati-sermon
   locus: people clubbed at prayer inside their own basilica, and buried where they fell
@@ -58,31 +61,33 @@ text: >-
   about our own.
 
 
-  Two cases of dissent are known among us, and we treated them differently.
+  We can show you two cases of dissent, and they were treated differently.
   One party broke away outright, was condemned by three hundred and ten
   of our bishops, was suppressed with soldiers, and had two of its
-  bishops taken back a few years later. One man never broke away at all
-  - he simply would not stop saying a thing we had forbidden - and a
-  council of ours is reported to have condemned him. He was never
-  received back. What we would have wanted him to know we did not say,
-  and we cannot invent it now. 
+  bishops taken back a few years later. One man never broke away at all.
+  Our bishop wrote to rebuke him. He warned him not to dare preach that
+  the church is spread through the whole world. A council of ours is
+  reported to have condemned him. We cannot tell you
+  that he was ever received back. What we would have wanted him to know
+  we cannot give you, and we will not invent it now.
 
 
   Our own texts do not argue where God was when suffering came to us.
-  They tell it. A bishop wrote to the church at Carthage about two of
+  They tell it. Macrobius wrote to the church at Carthage about two of
   them beaten, and about the proconsul weighting them with sand so the
-  sea would keep them, and about the sea giving them back for six days
-  until the congregation could take them home and bury them. Nowhere in
-  that letter does he explain why any of it was allowed. What he does
+  sea would keep them, and about the sea giving them back after six days,
+  so the brethren could receive them and bury them. Nowhere in that
+  letter does he argue why the suffering itself was allowed. What he does
   instead, at the end, is turn to the people reading and tell them the two are waiting for them, and that they should hurry after them. That is
-  the whole of the answer he gave. We would not press it on you. It is
+  the answer he gave. We would not press it on you. It is
   what our people said to each other, in a letter, to readers who were
   likely to be next. It was never a teaching about suffering that we
   worked out.
 
 
   Whether a woman could carry real authority among us we have to answer
-  crookedly, because no woman among us left a line. Here is what we can
+  crookedly, because we cannot give you a line written by a woman among
+  us. Here is what we can
   show. The whole founding story, as our enemies tell it, turns on a
   wealthy laywoman of Carthage - her fortune, her household, her
   grievance. In their telling she made a bishop. That telling has a cost
@@ -93,44 +98,28 @@ text: >-
   her own defense.
 positions:
 - "our own founding bishops are shown in their own letters. They arrange for a true accusation against one of them to be kept out of court."
-- 'we handled leaving inconsistently: a breakaway party was condemned, suppressed and partly received back,
-  while one man who never left at all was cut off permanently'
-- 'our texts answer suffering by narration rather than by argument: what was done, and that the same may yet
-  be asked of the reader, with no explanation of why it was permitted'
-- we produced no worked-out teaching about suffering at all, and the nearest thing to one is a pastoral
+- we did not treat leaving the same way each time. A party that broke away was condemned, put down by force
+  and partly taken back.
+  One man who never left at all is reported condemned, and we cannot say he was taken back
+- our texts answer suffering by telling, not by argument. They tell what was done, and that the same may yet
+  be asked of the reader. They give no argument for why the suffering was permitted
+- we can show you no worked-out teaching of ours on why suffering was allowed. The nearest thing to one here is a pastoral
   letter written to people who expected to be next
 - "the one woman whose power we can show is shown by an opponent. He needed her power in order to blame her. So we have her agency only inside the story told against her."
 tensions:
-- no woman among us left any text; what can be said about female authority has to be read out of hostile
-  narrative, and what it cost her is unrecoverable
-- we did not record what we would have wanted our own dissenter to know, and nothing can be supplied in
-  its place
-- our failures are the best-documented thing about us because opponents preserved what damaged us, which
-  makes an honest answer here easier than an honest answer about almost anything else
+- we cannot give you a text written by a woman among us. What can be said about female authority has to be
+  read out of hostile narrative, and we cannot tell you what it cost her
+- we cannot give you what we would have wanted our own dissenter to know, and nothing is supplied in its
+  place
+- much of what is told of our failures comes from opponents, who kept what damaged us
 relations: []
 use_note:
-  means: "On hypocrisy, leaving, suffering and women, this witness offers bishops' letters hushing a true charge, two leavers treated differently, a bishop's letter narrating martyrdom without explaining it, and Lucilla's agency recorded by her accusers."
+  means: "On hypocrisy, leaving, suffering and women, this witness offers bishops' letters hushing a true charge, two leavers treated differently, Macrobius's letter narrating martyrdom without explaining it, and Lucilla's agency recorded by her accusers."
   not_for:
     - "a claim that any Donatist woman left a text or spoke in her own defense"
     - "a claim about what Lucilla's authority cost her"
-    - "a claim that the Donatists worked out a teaching about suffering"
+    - "a claim that the Donatists worked out a teaching on why suffering was allowed"
     - "a claim about the 320 inquiry's wider findings or the troops and anti-heretical law used on the Maximianists"
   years: {from: 311, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Closes F6-P. Five of the cell's six variants are answered from documented
-material; the sixth (a woman carrying authority, and what it cost her) is
-answered as far as the evidence reaches and then stopped, which is the
-handling `don.core.donatism`'s third `thin_topics` entry requires.
-
-The reading of the Lucilla material is `don.story.lucilla-affair`'s own
-`modern_contrast`, quoted almost directly: "A hostile source that needs a
-woman's agency in order to blame her has recorded that agency, whatever
-it meant to do." It is carried as a reading of a hostile text, not as
-evidence of an office she held - nothing in `records/don/` records any
-formal authority for any woman.
-
-The "what would you have wanted them to know" variant is answered with a
-refusal rather than a consoling line, because
-`don.story.tyconius-condemnation` records that nothing of the kind
-survives.

@@ -17,7 +17,7 @@ confidence:
     authority rather than by a Native quotable witness.'
 sources:
 - source_id: ijc.source.leo-letters
-  locus: the mid-5th-century see operating amid a weakening Western state
+  locus: the mid-5th-century see operating amid a weakening Western state; Ep. LVI (Galla Placidia tells Theodosius how Leo appealed to her at Peter's altar; cic/texts/npnf212_leo-great-gregory-great.xml, lines 7186-7215)
   license: public-domain
 relations:
 - {type: associated-with, target: ijc.gravity.primacy-claiming}
@@ -26,20 +26,9 @@ relations:
 name: Western Political and Military Fragmentation [2A - ongoing/external]
 kind: ongoing
 matrix_cell: 2A
-description: "The Western empire's rule and defense weakened step by step across the later 4th and early 5th centuries. Alaric's sack of Rome (410) makes this plain. In the world's own experience, a foreign army sacks the city whose bishop claims to guard an unbroken apostolic memory. This happens within living memory of that claim's consolidation. It is a clear sign that the political order the alliance was built beside is not permanent. It does not create a new ground of authority. It changes what the alliance comes to MEAN for Rome. Favor becomes something Rome must make up by its own legal means. Its political partner is growing weaker."
+description: "The Western empire's rule and defense weakened step by step across the later 4th and early 5th centuries. Alaric's sack of Rome (410) makes this plain. In the world's own experience, a foreign army sacks the city whose bishop claims to guard an unbroken apostolic memory. This happens within living memory of that claim's consolidation. It is a clear sign that the political order the alliance was built beside is not permanent. It does not create a new ground of authority. It changes what the alliance comes to MEAN for Rome. Rome still seeks the emperors' help. But its political partner is growing weaker."
 manifestations:
 - the imperial court's residence moving away from Rome - Milan, then Ravenna and Constantinople
 - Alaric's sack (410) - the claim-guarding city itself taken
-- Leo's Rome - a see whose confidence rests ever less on the state around it
+- Leo's Rome - a see that still asks emperors and empresses for help as the Western state weakens
 ---
-Rebuilt from the reviewed Doc_08 Force 2A-2. Gravity connection per the
-inverted table: intensifies ijc.gravity.primacy-claiming (declining
-political centrality is precisely what makes the juridical claim more
-load-bearing). Cross-cell: reshapes 1A-1's later meaning for Strand A.
-canon_cells deliberately empty: no canon question is directly grounded
-by this boundary-condition pressure itself - the participant-facing
-questions it colors (Rome's authority, suffering) are carried by the
-gravity and by other records; tagging a cell here would be the loose
-thematic association the discipline warns against. The 410 sack's great
-Christian interpreters (Jerome, Augustine's City of God) belong to
-other worlds' corpora and are not reached for.

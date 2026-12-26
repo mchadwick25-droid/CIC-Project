@@ -28,7 +28,7 @@ modern_rendering: >-
 speaker_or_author: Jerome, Letter XXII to Eustochium
 license: verbatim
 modern_lens_note: >-
-  \"Those of my own order\" is the load-bearing phrase: this is clergy corruption named by a cleric, from inside, in a document he circulated. It is also polemic by a man with enemies, and the specificity of the shoes is a satirist's touch rather than a report.
+  The words "those of my own order" carry the weight. This is clergy corruption named by a cleric, from inside, in a letter he circulated. It is also polemic by a man with enemies. The shoes are a satirist's touch rather than a report.
 retrieval:
   tier: 1
   retrieve_when:
@@ -44,11 +44,5 @@ use_note:
     - "a factual report of clerical conduct rather than polemical satire"
     - "a claim that all or most clergy of Rome behaved this way"
   years: {from: 384, to: 384}
-  status: reviewed
+  status: provisional
 ---
-Opened for F3-P, served by hal.dw.church-failure alone. The witness cites sec. 28
-for "clergy corruption named from inside" and could not show it.
-
-The value is the vantage point, not the accusation. Any world can be accused from outside; this is
-a priest writing about priests, in a letter meant to be read around Rome, and it is what makes the
-witness's claim checkable rather than asserted.

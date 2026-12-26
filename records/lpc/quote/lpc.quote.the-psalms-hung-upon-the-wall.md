@@ -15,7 +15,7 @@ use_note:
     - "a claim that the deathbed was calm"
     - "a claim that a second witness confirms the sickroom"
   years: {from: 430, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -27,7 +27,9 @@ confidence:
 sources:
 - source_id: lpc.source.possidius-vita-augustini-weiskotten1919
   locus: Life of Augustine, chapter XXXI; English at cic/texts/possidius_vita-augustini_weiskotten1919.txt,
-    lines 4924-4938; Latin on the facing page, lines 4887-4899
+    lines 4924-4938; Latin on the facing page, lines 4887-4899; the sentence before (in private
+    talk he often told us that even good Christians should not die without repentance), English lines
+    4921-4924, Latin lines 4882-4887
   license: public-domain
 retrieval:
   tier: 1
@@ -56,8 +58,8 @@ text: And this he himself did in his last illness of which he died. For he comma
   and sound judgment.
 speaker_or_author: lpc.figure.possidius
 license: verbatim
-modern_lens_note: 'A modern listener may expect a calm deathbed. Possidius gives a man who had taught
-  that even good Christians must repent before death, doing it himself: reading psalms of repentance on
+modern_lens_note: 'A modern listener may expect a calm deathbed. Possidius gives a man who often told
+  his friends that even good Christians should repent before death, doing it himself: reading psalms of repentance on
   the wall and weeping. ''This'' is that repentance, named in the sentence just before.'
 modern_rendering: And he did this himself in the last illness of which he died. He ordered the very few
   penitential Psalms of David to be copied for him. As he lay in bed during his sickness, he would look
@@ -68,4 +70,3 @@ modern_rendering: And he did this himself in the last illness of which he died. 
   for prayer. Up to the very moment of his last illness he preached the Word of God in the church. He
   preached without ceasing, with vigor and power, with a clear mind and sound judgment.
 ---
-Possidius, Life of Augustine, chapter XXXI. English in Weiskotten's translation at cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 4924-4938; Latin on the facing page of the same edition, lines 4887-4899. The sentence before it, on Augustine's teaching that even baptized Christians should not die without repentance, is left out; the story lpc.story.the-psalms-on-the-wall tells it. The spaced semicolon is the OCR's. The passage carries the story lpc.story.the-psalms-on-the-wall.

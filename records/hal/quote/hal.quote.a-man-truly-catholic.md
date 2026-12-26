@@ -13,10 +13,10 @@ confidence:
   evidentiary_weight: load-bearing
   formation_confidence: Contested
   divergence_note: >-
-    Contested as evidence about Jerome. Sulpitius Severus is writing in Gaul, admiringly and at a distance, inside the Origenist controversy - and the sentence records a REVERSAL, that a man thought to follow Origen now condemns him entirely. It is a contemporary's view of Jerome's standing, not Jerome's own account of it.
+    Contested as evidence about Jerome. Sulpitius Severus is writing in Gaul, admiringly, inside the Origenist controversy, and gives the words to the traveler Postumianus, who had stayed with Jerome - and the sentence records a REVERSAL, that a man thought to follow Origen now condemns him entirely. It is a contemporary's view of Jerome's standing, not Jerome's own account of it.
 sources:
 - source_id: hal.source.sulpitius-dialogues
-  locus: "Dialogues, Dialogue I.7 (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 2859-2862)"
+  locus: "Dialogues, Dialogue I.7 (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 2859-2862); the traveler Postumianus, who stayed six months with Jerome, tells the account, Dialogue I.9 (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 2948-2952)"
   license: public-domain
 text: >-
   This fact influenced me greatly, that Hieronymus, a man truly Catholic and most skillful in the holy law, was thought at first to have been a follower of Origen, yet now, above most others, went the length of condemning the whole of his writings.
@@ -27,7 +27,7 @@ modern_rendering: >-
 speaker_or_author: Sulpitius Severus, Dialogues
 license: verbatim
 modern_lens_note: >-
-  'Catholic' here means in communion with the whole church and holding its faith - it is not the name of a denomination, and a modern reader who hears the later word has heard something that did not yet exist. The sentence is also a small piece of evidence about how reputations moved in this world: what made Jerome trustworthy to this writer was that he had changed his mind publicly.
+  'Catholic' here means in communion with the whole church and holding its faith - it is not the name of a denomination, and a modern reader who hears the later word has heard something that did not yet exist. The sentence also shows how reputations moved in this world: what weighed with this speaker was that a man so skilled in the holy law, once thought to follow Origen, now condemned all his writings.
 retrieval:
   tier: 1
   retrieve_when:
@@ -38,17 +38,11 @@ relations:
 - type: associated-with
   target: hal.dw.one-church
 use_note:
-  means: "Sulpitius Severus, writing in Gaul around 404, calls Jerome truly Catholic and notes he had turned from reputed follower of Origen to condemning all his writings."
+  means: "In the Dialogues of Sulpitius Severus, written in Gaul around 404, the traveler Postumianus calls Jerome truly Catholic and notes he had turned from reputed follower of Origen to condemning all his writings."
   not_for:
     - "a claim that 'Catholic' here names one church among several"
-    - "a claim that this is Jerome's own account of his orthodoxy rather than a distant admirer's view"
+    - "a claim that this is Jerome's own account of his orthodoxy rather than an admiring traveler's view"
     - "a claim that Jerome was never thought to follow Origen"
   years: {from: 393, to: 404}
-  status: reviewed
+  status: provisional
 ---
-Opened for F3-T, served by hal.dw.one-church alone, which cites this dialogue for
-"a man truly Catholic" and could not show it.
-
-Kept as an OUTSIDE view deliberately, and its register field says emic only because Sulpitius
-belongs to the same Latin ascetic movement. He is not of Bethlehem, he is writing in Gaul, and the
-distance is part of what the quote is evidence for.

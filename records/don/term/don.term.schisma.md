@@ -19,7 +19,13 @@ confidence:
     it specifically, and the record should not be read as carrying citation-level support.
 sources:
 - source_id: don.source.optatus-against-the-donatists
-  locus: Optatus's own case that the schism is the other side's act
+  locus: 'Optatus''s own case that the schism is the other side''s act; Book I, chs. 10-12: the sacraments which
+    you and we alike possess, Parmenian''s schismatics cut off like branches from the Vine, and Optatus''s charge
+    of schism, not heresy'
+  license: public-domain
+- source_id: don.source.augustine-answer-to-petilian
+  locus: 'Book II, ch. 36 (84): you are heretics, who on account of charges against certain men will not keep
+    Christian charity'
   license: public-domain
 - source_id: don.source.cyprian-de-unitate
   locus: the African theology of unity both sides argue from
@@ -41,15 +47,15 @@ false_friend:
 - heresy -- the dispute here is about legitimacy, not about the creed, which both sides share
 - a mutual parting of ways both parties would describe the same way
 senses:
-  informational: A word of accusation, not of self-description. Both African hierarchies hold the same Trinitarian
-    and Christological confession, so neither can call the other heretical; schism is the available charge, and
-    it is made in both directions. Which body departed depends entirely on which consecration one holds to be
-    valid.
-  evidential: Widely Accepted background rather than a checked citation in this build. The construction record
-    develops it in a single line and does not quote a passage where either party uses the word of the other.
+  informational: A word of accusation, not of self-description. Both African hierarchies held the same faith
+    and shared the same sacraments. So for a long time the charge each made was schism, and it ran in both directions.
+    By about 400 Augustine was calling us heretics too, but for our separation, not for our creed. Which body
+    departed turns on which consecration one holds to be valid.
+  evidential: Optatus, writing against us, calls us schismatics and not heretics. He answers Parmenian, who
+    wrote that schismatics are cut off from the Vine like dry branches.
   personal: The side the law recognized called us the schism. That was part of the ordinary experience of
     belonging here, and part of why the counter-naming mattered so much.
-  translational: '''The Donatist schism'' is the name the later church settled on, which already awards the argument
+  translational: '''The Donatist schism'' is the name our opponents gave us, and it already awards the argument
     to one party. From inside, the departure ran the other way.'
 quick_meaning: A tear in the church -- a charge each side made against the other. We never accepted it.
 distortion_risk: high
@@ -60,6 +66,5 @@ use_note:
     - "a claim that it means heresy, when both sides share the creed"
     - "a claim that both parties would describe the parting the same way"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 009 (Tier 3, 'No change'). FLAGGED AS THIN: development is Doc_03's one line plus Doc_05 SS6.1; no vendored passage is cited for the term's own contested usage.

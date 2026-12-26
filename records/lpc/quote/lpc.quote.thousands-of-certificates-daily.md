@@ -15,7 +15,7 @@ use_note:
     - "a claim that Cyprian said such letters should not exist"
     - "a claim about a motive beyond the one he gives, that the letters were given without examination and against the Gospel"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -26,6 +26,15 @@ sources:
 - source_id: lpc.source.cyprian-epistles
   locus: Epistle XIV (Oxford Ep. 20), section 2; English at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
     lines 30198-30207; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2992-3012
+  license: public-domain
+- source_id: lpc.source.cyprian-epistles
+  locus: Epistle LI, section 14 (one who took a certificate went or sent someone to the magistrate so as
+    not to sacrifice); English at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 33696-33707
+  license: public-domain
+- source_id: lpc.source.cyprian-de-lapsis
+  locus: De Lapsis 27 (those who did not sacrifice but defiled their conscience with certificates; the holder
+    says he has done what another did); English at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
+    lines 44358-44364
   license: public-domain
 retrieval:
   tier: 1
@@ -48,9 +57,9 @@ text: Moreover, when I found that those who had polluted their hands and mouths 
   as possible, the martyrs and confessors to the Lord’s commands.
 speaker_or_author: lpc.figure.cyprian
 license: verbatim
-modern_lens_note: A modern listener may take both 'certificates' to be one document. The 'wicked certificates'
-  are the Decian papers saying a person had sacrificed. The thousands given daily are the confessors'
-  letters of peace for the lapsed. Latin calls both libelli.
+modern_lens_note: A modern listener may take both 'certificates' as one paper. The 'wicked certificates'
+  were papers that said a person had made the sacrifice. Some got one from the magistrate and did not sacrifice. The thousands given each
+  day are the confessors' letters of peace for the lapsed. In Latin, both are libelli.
 modern_rendering: Some had stained their hands and mouths by touching what was sacrilege. Others had stained
   their consciences no less with wicked certificates. I found that these people were begging the martyrs
   everywhere. They were also corrupting the confessors with pushy and excessive pleas. As a result, thousands
@@ -58,4 +67,3 @@ modern_rendering: Some had stained their hands and mouths by touching what was s
   themselves. So I wrote letters to call the martyrs and confessors back to the Lord's commands, as far
   as my advice could.
 ---
-Cyprian, Epistle XIV in the ANF numbering (20 in the Oxford numbering), section 2. English in the ANF translation at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30198-30207. Latin in Hartel's edition at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2992-3012. The passage carries the force lpc.force.confessors-claim-to-grant-peace.

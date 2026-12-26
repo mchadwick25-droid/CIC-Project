@@ -22,7 +22,9 @@ sources:
 - source_id: witt.source.luther-open-letter-to-the-christian-nobility
   locus: >-
     Christian Nobility -- 'it is pure invention that pope, bishops, priests and monks are to be called
-    the spiritual estate'
+    the spiritual estate' (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 2159-2165);
+    clergy 'neither different from other Christians' nor above them, the cobbler, smith and farmer
+    in their office (lines 2245-2256); the temporal power 'of the spiritual estate' (lines 2299-2300)
   license: public-domain
 - source_id: witt.source.luther-brief-explanation-of-the-ten-commandments
   locus: the Kurze Form
@@ -34,12 +36,15 @@ sources:
   locus: To the Knights of the Teutonic Order
   license: public-domain
 - source_id: witt.source.luther-large-catechism
-  locus: the Large Catechism -- marriage as 'the most common and noblest estate'
+  locus: >-
+    the Large Catechism -- marriage as 'the most common and noblest estate,' preceding and surpassing the
+    other estates (cic/texts/luther_large-catechism_bente-dau1921.txt, lines 1707-1717); the estate of
+    fatherhood and motherhood (lines 1051-1053)
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: >-
-    the Apology -- 'states of perfection, i.e., holier and higher states than the rest, such as marriage,
-    rulership'
+    the Apology XXVII -- the adversaries' claim of 'holier and higher states than the rest,' above marriage
+    and rulership (cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 9762-9767)
   license: public-domain
 retrieval:
   tier: 2
@@ -65,8 +70,9 @@ relations:
 - type: associated-with
   target: witt.term.household
 plain_meaning: >-
-  We once split Christians into two groups. The clergy were the spiritual estate. Everyone else was the
-  temporal one. We call this a pure invention. Marriage, parenthood, and ruling are all equally holy.
+  Christians had been split into two groups. The clergy were the spiritual estate. Everyone else was the
+  temporal one. We call this a pure invention. All Christians are of the spiritual estate. Marriage, parenthood,
+  and ruling are estates God honors.
 world_word: spiritual and temporal estate -- 'pure invention' refused, the word kept for marriage and
   rule
 false_friend:
@@ -77,26 +83,23 @@ senses:
     at all but that of office.'' The temporal power too ''has become a member of the body of Christendom,
     and is of the spiritual estate, though its work is of a temporal nature.'' Then we reuse the word
     for what remains: marriage is ''not a peculiar estate, but the most common and noblest estate, which
-    pervades all Christendom.'' Our confession''s own words are ''states of perfection... such as marriage,
-    rulership'' -- the refused claim, in the confessional voice''s own phrasing.'
-  evidential: Luther-only, cross-register, for this exact pairing; the confession's own vocabulary differs
-    slightly ('states,' 'estates of life').
-  personal: A station, not a rank -- and the refusal that clergy hold a higher one, with the word kept
-    for marriage, parenthood, rule and trade as equally holy stations.
-  translational: 'Do not hear ''estate'' as property, or ''spiritual'' as inward piety: we mean a station
-    -- and the refusal that clergy are a higher one, with marriage, parenthood, rule and trade named as
-    holy stations of equal standing.'
-quick_meaning: A split we call pure invention. Every station in life is holy.
+    pervades all Christendom.'' The Apology mocks the claim that vows make ''holier and higher states
+    than the rest.'' The rest are lives such as marriage and rulership.'
+  evidential: Our founder makes this pairing. Our confession speaks instead of 'estates of life,' and its
+    Apology of 'states.'
+  personal: A station, not a rank. Clergy do not hold a higher one. The word is kept for marriage, parenthood,
+    rule and trade, holy stations none lower than the clergy.
+  translational: 'Do not hear ''estate'' as property, or ''spiritual'' as inward piety. We mean a station,
+    and we refuse that clergy hold a higher one. Marriage, parenthood, rule and trade are holy stations,
+    none lower than the clergy.'
+quick_meaning: A split we call pure invention. All Christians are of the spiritual estate.
 distortion_risk: high
 use_note:
-  means: "The spiritual and temporal estate meant the old division of Christians into clergy and everyone else, called a pure invention, every station being equally holy."
+  means: "The spiritual and temporal estate meant the old split of Christians into clergy and all the rest, which we call pure invention, since all Christians are of the spiritual estate."
   not_for:
     - "'estate' as property, or 'spiritual' as inward or pious"
     - "the priesthood claim itself"
     - "the mocked claimed status of the 'spiritual'"
   years: {from: 1520, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 6.1 (spiritual estate / temporal estate, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [AS][DR][TC][RT]. Author Gravity: Luther-only, cross-register, for the pairing -- confirmed. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

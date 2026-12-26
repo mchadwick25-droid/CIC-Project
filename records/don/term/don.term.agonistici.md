@@ -42,6 +42,9 @@ sources:
 - source_id: don.source.frend-the-donatist-church
   locus: the older native-social-protest reading
   license: in-copyright-consultation
+- source_id: don.source.optatus-against-donatists
+  locus: Book III, ch. IV -- Donatus, bishop of Bagai, calls his men to a set place; the translator's note 115 gives the Latin 'circumcelliones agonisticos' (cic/texts/optatus_against-the-donatists.txt, lines 1996-2000, 2578)
+  license: public-domain
 - source_id: don.source.boyd-ecclesiastical-edicts-theodosian-code
   locus: restates the hostile characterisation uncritically; not licensed for it
   license: public-domain
@@ -59,48 +62,43 @@ relations:
   target: don.term.refusal-of-imperial-legitimacy
 - type: associated-with
   target: don.term.persecutio
-plain_meaning: Augustine says some of us in the country called ourselves agonistici. It means contestants.
+plain_meaning: Optatus tells that one of our bishops called some of our country folk agonistici. It means contestants.
   Our opponents called us Circumcellions and said we were violent wanderers. That we existed is beyond
   doubt. What we were like, our opponents' books tell, not our own.
 world_word: agonistici
 false_friend:
 - '''Circumcellion'' as an accepted self-description rather than the opponents'' own label'
 - a vivid hostile portrait treated as reliable because it is detailed
-- a proxy for what ordinary members of this communion were like anywhere outside rural Numidia
-- a modern revolutionary or class-war movement read back into a fourth-century countryside
+- a proxy for what ordinary members of this communion were like
+- a revolutionary or class-war movement of later times read back into a fourth-century countryside
 senses:
-  informational: A rural group concentrated in Numidia, reported by Augustine to have called itself agonistici,
-    and called Circumcellions by its opponents. The hostile portrait is itinerancy, social marginality, attacks
-    on rival clergy and forced rebaptisms. Imperial legislation takes legal notice of the group by name. Its reported
-    involvement in the suppression of the Maximianists ties it to the sharpest internal crisis of the period.
-  evidential: 'The one place in this lexicon where three evidentiary tiers must be stated separately. Existence:
-    Documented, independently, in imperial law whose critical text is vendored and directly checked. Self-designation:
-    reaches this record only through Augustine''s report, which Doc_02 SS6 judges reliable as reportage while
-    still judging him a hostile interpreter. Character and scale: Contested, HIGH Author-Gravity risk, Dominant
-    Modern Reconstruction at best on Shaw''s reading. Doc_04 SS3.5 also confirms the phenomenon Supporting for
-    the Numidian regional sub-ecology only, not ecology-wide -- so any account that lets this group stand for
-    the movement as a whole has overreached the evidence.'
-  personal: In Numidia, belonging to this communion did not mean belonging to a minority. It meant belonging
-    to the church of one's own village. The open question is narrower than it looks. Did the violent character
-    our opponents describe fit the whole region? Or did it fit only a small, provocative part that the hostile
-    record let stand for the rest?
-  translational: '''Weren''t they basically a violent fringe?'' That is the question the evidence will not
+  informational: A rural group. Optatus tells that one of our bishops called its men agonistici, and its opponents
+    called it Circumcellions. The hostile portrait is itinerancy, social marginality, attacks on rival clergy
+    and forced rebaptisms. Imperial legislation takes legal notice of the group by name.
+  evidential: What is taught about this group must be kept in three parts. That the group existed is set
+    down in the emperor's own law, which names it and fines it in silver. The name agonistici you hear from
+    our opponents. Optatus tells that Donatus, our bishop at Bagai, called the men by that name. What the group was like, and how large it was, you hear
+    almost only from our opponents, so it stays open. Do not let this one group stand for the whole of our
+    communion.
+  personal: The open question is narrower than it looks. It is whether the violent character our opponents
+    describe fit the whole group, or only a small, provocative part that our opponents let stand for the
+    rest.
+  translational: '''Weren''t they basically a violent fringe?'' That is the question we cannot
     close. The name usually given to them, Circumcellions, was not their own. Almost all of the portrait
     comes from people with every reason to make them look dangerous. The one independent witness, an imperial
     law, shows only that they existed and were legislated against. A fair account leaves the question open
     and does not repeat the portrait as fact.'
-quick_meaning: Contestants. Augustine says our side called the country folk this, and their foes had another name.
+quick_meaning: Contestants. Optatus tells that one of our bishops called the country folk this, and their foes had another name.
 distortion_risk: high
-prior_sense: 'Agonistes is a contender at the games; agonistici carries that sense of one who strives in a contest.
-  The opponents'' word runs the other way: circum cellas, those who linger around the shrines.'
+prior_sense: 'Agonistes is a contender at the games, and agonistici carries that sense of one who strives
+  in a contest. The opponents'' word runs the other way: circum cellas, around the cellae.'
 use_note:
-  means: "Agonistici, 'contestants', is the name Augustine reports for the rural Numidian group opponents called Circumcellions; its existence is certain, its character unsettled."
+  means: "Agonistici, 'contestants', is the name Optatus says a Donatist bishop used for the rural group opponents called Circumcellions; its existence is certain, its character unsettled."
   not_for:
     - "a claim that 'Circumcellion' was an accepted self-description rather than the opponents' own label"
     - "a claim that the vivid hostile portrait is reliable because it is detailed"
-    - "a claim that this group shows what ordinary members were like outside rural Numidia"
+    - "a claim that this group shows what ordinary members of the communion were like"
     - "a claim that the group was a revolutionary or class-war movement"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 018 and SS2 (the roster's sole [CT] term; contest type Meaning + Historical scope) and `Lexicon-Chunks/donlex018_agonistici.md`. formation_confidence is set to Contested rather than to the Documented existence claim so the record does not read stronger than its weakest load-bearing component; the three-way split is stated in full in divergence_note and senses.evidential, per Doc_03 SS0 and Doc_04 SS3.5.

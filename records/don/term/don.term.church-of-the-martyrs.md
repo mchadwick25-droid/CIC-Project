@@ -32,6 +32,15 @@ sources:
 - source_id: don.source.frend-the-donatist-church
   locus: the standard modern account of the self-description
   license: in-copyright-consultation
+- source_id: don.source.acta-saturnini-abitinian-martyrs
+  locus: 'ch. XIX, the church of the martyrs set against the gatherings of the traditores (Ecclesiam martyrum
+    et conventicula traditorum); cic/texts/monumenta-vetera-donatistarum-303-340_migne-pl8.txt, lines 2254-2284'
+  license: public-domain
+- source_id: don.source.augustine-correction-of-the-donatists
+  locus: Letter 185, ch. 2, sec. 10 - our side said at the conference that the true Church is the one that
+    suffers persecution, not the one inflicting it (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    line 19431)
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -46,24 +55,23 @@ relations:
   target: don.term.deo-laudes
 plain_meaning: This is how we saw ourselves, and not for effect. We did not see ourselves as a group
   defined by what we left. We believed we were the communion that had gone on suffering for the truth.
-world_word: the church of the martyrs, as modern scholars call it
+world_word: ecclesia martyrum, the church of the martyrs
 false_friend:
 - a boast about spiritual superiority, rather than a claim about what actually happened
 - a title claimed by any persecuted church, when the point here is who did the persecuting
-- a fixed formal Latin title -- what survives is the self-understanding, not a quoted slogan
+- a fixed formal title of the communion, when the acts of the Abitina martyrs use the words as a contrast with the gatherings of the traditores
 senses:
-  informational: 'The positive counterpart to every refusal. Where ''Caecilianist'' and the rejection of ''catholic''
+  informational: 'The positive counterpart to our refusals. Where ''Caecilianist'' and the rejection of ''catholic''
     say what this communion will not concede, this says what it claims to be: the body proved true by having paid.
     It ties the martyr cult, the annual commemoration and the purity doctrine into one self-description -- suffering
-    as the visible evidence that the doctrine is held rather than merely stated.'
-  evidential: The underlying self-understanding is about as well attested as anything in this world, because it
-    survives in texts this communion wrote itself. The phrase used to name it is a modern scholarly summary, and
-    this record does not present it as a quotation.
+    as the visible proof that the doctrine is held rather than merely stated.'
+  evidential: The acts of the Abitina martyrs teach it, though we cannot be sure their teller was one of us. They set the church of the martyrs against the gatherings
+    of the traditores. Our sermon for the dead of Carthage teaches it too, and so do the passion of Marculus and
+    Macrobius's letter on Isaac and Maximianus.
   personal: Set against the rival's case, this was an argument and not a boast. One side had the emperor's
     favor. The other had its dead.
-  translational: '''Every church honours its martyrs'' -- but few define themselves by the claim that the other
-    church''s favor with the ruling power is exactly what disqualifies it. That inversion is what this name is
-    doing.'
+  translational: '''Every church honours its martyrs'' -- true, but this name says more. It says the true church
+    is the one that suffers persecution, not the one that inflicts it.'
 quick_meaning: The church of the martyrs -- what we are, not merely what we left.
 distortion_risk: medium
 use_note:
@@ -71,9 +79,8 @@ use_note:
   not_for:
     - "a claim that it is a boast of spiritual superiority rather than a claim about what happened"
     - "a claim that any persecuted church could take the title regardless of who did the persecuting"
-    - "a claim that it was a fixed formal Latin title or quoted slogan"
+    - "a claim that it was a fixed formal title of the communion"
     - "a claim about the commemorations and texts that carry it as a pattern"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 012 (Tier 2; full depth deliberately carried inside the Martyr/Martyrdom Tier-1 entry rather than promoted). Slug uses the Latin form for id stability; world_word keeps the English, since no fixed Latin title is quoted anywhere in the build.

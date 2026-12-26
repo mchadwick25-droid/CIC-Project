@@ -15,7 +15,7 @@ use_note:
     - "a claim that Lucian's grant stood without his condition that each case be set before the bishop"
     - "a claim that the confessors were either usurpers or heroes"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -68,13 +68,13 @@ narrative_tier_justification: 'Documented. Tier 1, Documented (Doc_09 SS3). Two 
   An attribution discipline matters here specifically: these letters are in Cyprian''s corpus and are
   not by Cyprian.'
 tellable_as: How one confessor asked another, not a bishop, to seek peace for his sister and two other women
-text: 'Celerinus was a confessor among us, and he wrote to Lucian, another confessor, in prison. He told Lucian of his own confession. Then he came to his grief: he told Lucian he was in the midst of great trouble. His sister had sacrificed. He asked Lucian to grant his wish and grieve with him over her death, a death of the spirit, for in that time of ruin she had fallen away from Christ. The letter was written at Easter, as the editor''s note says, in the paschal rejoicing, and Celerinus spent his days in tears, in sackcloth and ashes.
+text: 'Celerinus was a confessor among us, and he wrote to Lucian, another confessor, in prison. He told Lucian of his own confession. Then he came to his grief: he told Lucian he was in the midst of great trouble. It seemed plain to him that his sister had sacrificed. He asked Lucian to grant his wish and grieve with him over her death, a death of the spirit, for in that time of ruin she had fallen away from Christ. It was Easter, the days of paschal rejoicing, yet Celerinus spent his days in tears, in sackcloth and ashes.
 
 
-  She was not dead. What Celerinus grieved was a death he believed had happened to her soul -- which is why the letter carries a request. He asked Lucian to intervene, for her and for two other women, Numeria and Candida, whom Lucian also knew. He made the case for them: they had repented, and there were works to point to. Of Candida he said more. She had given gifts so that she would not have to sacrifice. She seems only to have gone up as far as the Tria Fata, and then come back down. So he knew she had not sacrificed.
+  She was not dead in body. Celerinus grieved a death he believed had happened to her soul. His letter also carried a request. He asked Lucian to intervene, for her and for two other women, Numeria and Candida, whom Lucian also knew. He made the case for them: they had repented, and there were works to point to. Of Candida he said more. She had given gifts so that she would not have to sacrifice. She seems only to have gone up as far as the Tria Fata, and then come back down. So he knew she had not sacrificed.
 
 
-  Lucian''s reply came back from the prison, and it granted what was asked. Before it did, it said what the prison had been like: by the emperor''s command they had been sentenced to die of hunger and thirst, and shut up in two cells to weaken them that way. Then he wrote that now they had reached the brightness itself. He greeted Numeria and Candida, and named the martyrs on whose authority he answered. He asked that the two women have peace, once each case had been set before the bishop and confession made. He signed off exhausted, greeting others whose names he had not written because he was already too tired, and asking them to forgive him.'
+  Lucian''s reply came back from the prison, and it granted what was asked. Before it did, it said what the prison had been like: by the emperor''s command they had been sentenced to die of hunger and thirst, and shut up in two cells to weaken them that way. Then he wrote that now they had reached the brightness itself. He asked Celerinus to greet Numeria and Candida, and he named the martyrs on whose authority he answered. He asked that the two women have peace, once each case had been set before the bishop and confession made. He signed off exhausted, greeting others whose names he had not written because he was already too tired, and asking them to forgive him.'
 telling: 'Celerinus was one of our confessors, a man who had confessed Christ, and he wrote to Lucian, another confessor, who was in prison.
 
 
@@ -155,10 +155,10 @@ telling_medium: 'Celerinus, who had confessed Christ, wrote to Lucian, another c
 
 
   He granted it in the name of Paulus and the other martyrs if each case went before the bishop and confession was made. Then the women would have peace.'
-telling_long: 'Celerinus, who had confessed Christ, was one of our confessors at Rome. Lucian, one of the Carthaginian confessors, was in prison, and not one letter had come from him since the two were last together.
+telling_long: 'Celerinus, who had confessed Christ, was one of our confessors. Lucian, another confessor, was far away in prison, and not one letter had come from him since the two were last together.
 
 
-  Then news reached Rome that Lucian had been tried and had confessed Christ before the magistrates. Celerinus was glad, and he wrote asking Lucian to pray that Celerinus too might be worthy to be crowned as a martyr with him.
+  Then news reached Celerinus that Lucian had been tried and had confessed Christ before the magistrates. Celerinus was glad, and he wrote asking Lucian to pray that Celerinus too might be worthy to be crowned as a martyr with him.
 
 
   But Celerinus was in great trouble too. His sister had fallen away from Christ, and it seemed plain to him that she had sacrificed and angered our Lord. To Celerinus she was dead in spirit, and he asked Lucian to grieve with him.
@@ -176,13 +176,13 @@ telling_long: 'Celerinus, who had confessed Christ, was one of our confessors at
   With Candida it was not so simple, for she had given gifts so that she would not have to sacrifice. She seems to have gone only as far as the Tria Fata, a spot on her way up to sacrifice, and then come back down. So Celerinus knew she had not sacrificed.
 
 
-  The clergy in charge had lately heard both cases and told the women to wait as they were until a new bishop was appointed.
+  Those who ruled there had lately heard both cases and told the women to wait as they were until a new bishop was appointed.
 
 
   Statius, Severianus and the other confessors who had come from Lucian joined the plea. The two women had met them at the harbor and brought them into the city. They had cared for sixty-five.
 
 
-  When Lucian answered from his prison, he said the letter had filled him with so much joy that it almost overcame him. Lucian had confessed trembling, before only the lesser magistrates. But when Celerinus confessed, Lucian said, his words had driven back the emperor himself.
+  When Lucian answered from his prison, he said the letter had filled him with so much joy that it almost overcame him. Lucian had confessed trembling, before only the lesser magistrates. But when Celerinus confessed, Lucian said, his words had driven back the great serpent himself, the pioneer of Antichrist.
 
 
   Lucian grieved for the women too, and wished he could speak of them without remembering so great a crime.
@@ -202,4 +202,3 @@ telling_long: 'Celerinus, who had confessed Christ, was one of our confessors at
 
   He sent greetings to many by name but left out the rest because he was already weary, and he asked them to forgive him.'
 ---
-Derived from Story-Chunks/lpcstory005_celerinus-writes-to-lucian.md, recast into first-person register (the letters of Celerinus and Lucian are already first-person; the surrounding narration is recast). 'Put to death by hunger and thirst' is at cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30705-30706. Two of the claim_guards entries turn Usage Guidance lines of the chunk ('the Representative must not resolve the tension...'; 'not one of these women speaks for herself') into the schema's barred-claim field.

@@ -106,7 +106,7 @@ def test_fleet_survey_world_counts_match_the_og10_baseline():
     Origen's succession sentence in the world's own words, since its "to the
     present day" spoke from after the world's years."""
     baseline = {
-        "pahc": 14, "syr": 0, "desert": 0, "hal": 0, "alx": 7, "ijc": 6,
+        "pahc": 14, "syr": 0, "desert": 0, "hal": 0, "alx": 6, "ijc": 6,
         "cappadocian": 0, "don": 5, "rzg": 9, "witt": 49, "gallic": 51,
     }
     for world, expected in baseline.items():

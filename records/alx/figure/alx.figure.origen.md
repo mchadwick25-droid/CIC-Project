@@ -22,6 +22,11 @@ sources:
 - source_id: alx.source.origen-contra-celsum
   locus: whole work
   license: public-domain
+- source_id: alx.source.eusebius-historia-ecclesiastica
+  locus: >-
+    VI.8 (his fame increased and his name became renowned everywhere, while Demetrius accused
+    him; cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 33216-33233)
+  license: public-domain
 names:
 - name: Origen
   tag: in-world
@@ -32,17 +37,5 @@ dates:
   died: 'c. 253/4, Tyre, after imprisonment and torture under Decius: ''At this time Origen died, being sixty-nine years of age'' (Eusebius)'
   floruit: 'head of catechetical instruction from his eighteenth year (Eusebius); Alexandria until the Demetrius rupture c. 231-234, then Caesarea'
 narratable: true
-bridge_line: The school's greatest and most contested teacher. The tradition honored him, built on his work, and warned about him. His standing was still unsettled in our last years.
+bridge_line: The school's renowned and contested teacher. The tradition honored him, built on his work, and warned about him. His standing was still unsettled in our last years.
 ---
-SYSTEMIC AUTHOR-GRAVITY FLAG (carried from the prior build's assessment,
-operative through every later step): Origen's surviving output is a
-large fraction of ALL surviving Alexandrian Christian literature; the
-screening question - is this the ecology's pattern or Origen's? - stays
-active wherever he is the main witness. His father Leonides's martyrdom
-(HE VI.1-2) is prime story material. Transmission caution: his most
-contested positions survive through interested intermediaries (Rufinus
-softening, Jerome quoting adversarially) - see
-alx.contested.origen-positions. Within this world's horizon his standing
-is UNRESOLVED AMBIVALENCE, not condemnation: the first Origenist
-controversy erupts only c. 399-400, the conciliar condemnation in 553 -
-both at or past the horizon's edge.

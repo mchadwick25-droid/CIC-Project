@@ -17,7 +17,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.origen-philocalia
-  locus: I
+  locus: "I (chapter heading: from the work on Principles and other works of Origen; Scripture, like man, of body, soul and spirit, I.11; cic/texts/origen_philocalia_lewis1911.txt, lines 44, 76)"
   license: public-domain
 - source_id: alx.source.clement-stromateis
   locus: passim
@@ -47,9 +47,7 @@ false_friend:
 senses:
   informational: 'The conviction that Scripture, like a person, has body, soul, and spirit: a plain sense
     and deeper senses, given by God so every reader is met at their depth.'
-  evidential: Origen's own statement of the method survives in Greek in the Philocalia; the practice is
-    visible across the commentaries. It was contested even inside Egypt - Nepos wrote against it, and
-    Dionysius answered with three days of open argument, not decree.
+  evidential: "Origen sets out the method himself in the first chapter of the Philocalia. The practice shows across his commentaries. It was contested even inside Egypt. Nepos wrote against it, and Dionysius answered with three days of open talk, not a decree."
   personal: "A hard or strange passage was an invitation, and the difficulty itself was read as God's teaching."
   translational: "'Did you read Genesis as science?' - no. Alexandrian teachers read it for what it says of God, Christ, and the soul, and thought the plain-only reading the shallow one."
 quick_meaning: Reading Scripture for its deeper senses as well as the plain one.
@@ -61,27 +59,5 @@ use_note:
     - "equating it with making the text mean anything or with denying that events happened"
     - "treating the systematized method as common to every Alexandrian teacher rather than concentrated in Origen"
   years: {from: 180, to: 265}
-  status: reviewed
+  status: provisional
 ---
-CONTEST (stated, per the lexicon discipline): contested from WITHIN
-Egyptian Christianity (alx.contested.allegory-from-within - Nepos) and
-from outside (Porphyry, HE VI.19 - see note below).
-Modern hearing: 'reading into the text.'
-World hearing: reading all the way down. Author-gravity: the
-systematized method is Origen-concentrated (the standing flag).
-
-The evidential claim ("Nepos wrote against it, and Dionysius answered
-with three days of open argument, not decree") is cited to Eusebius, HE
-VII.24 - "sitting with them from morning till evening for three
-successive days, I endeavored to correct what was written in it."
-
-Eusebius, HE VI.19 (npnf201, div `iii.xi.xix`, lines 34974-34987), quotes
-Porphyry by name attacking exactly this method:
-"Some persons, desiring to find a solution of the baseness of the
-Jewish Scriptures rather than abandon them, have had recourse to
-explanations inconsistent and incongruous with the words written...
-For they boast that the plain words of Moses are enigmas, and regard
-them as oracles full of hidden mysteries" - followed, after a short
-intervening editorial break ("Farther on he says:"), by "I
-refer to Origen, who is highly honored by the teachers of these
-doctrines." This claim is cited to HE VI.19, alongside VII.24.

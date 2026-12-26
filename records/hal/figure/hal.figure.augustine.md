@@ -14,7 +14,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.augustine-letters
-  locus: the Jerome correspondence (his own hand)
+  locus: "the Jerome correspondence (his own hand); Letter LXXI, sec. 4 (he would rather have a translation from the Seventy) (cic/texts/npnf101_augustine-confessions-letters.xml, lines 32516-32530); Letter LXXXII, sec. 35 (his objection to reading the Hebrew translation in church, still kept in this letter) (cic/texts/npnf101_augustine-confessions-letters.xml, lines 35730-35751)"
   license: public-domain
 - source_id: hal.source.jerome-augustine-letters
   locus: Ep. 112 and the exchange
@@ -34,17 +34,10 @@ dates:
 narratable: true
 bridge_line: >-
   the bishop across the sea who would not give way on the old Greek text of
-  the Old Testament. He was the most serious outsider in the long argument
+  the Old Testament. He was a serious outsider in the long argument
   over Jerome's Hebrew-first translation, and we have his objections in his
   own words
 relations:
 - type: associated-with
   target: hal.quote.no-one-preferred-to-the-seventy
 ---
-STRICTLY AN OUTSIDE VOICE: Augustine belongs to his own (not-yet-built)
-world; this record draws on him ONLY as the other side of the
-correspondence, per the cleared Doc_02 boundary. His resistance was a
-serious churchman's objection - continuity of the church's received text
-and the unity of Greek and Latin congregations - not obscurantism; records
-citing this figure must not flatten him into a foil. The correspondence is
-the rare fully two-sided evidence in this world's record.

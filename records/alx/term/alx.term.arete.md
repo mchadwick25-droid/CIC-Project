@@ -16,10 +16,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.clement-stromateis
-  locus: II, IV, VI, VII
+  locus: "I.20 (virtue is one in power, called prudence, temperance, manliness or righteousness as it shows; lines 29626-29628); VI.11 (by nature adapted for virtue, not possessed of it from birth; lines 47621-47622); VII.7 (by gnostic training virtue acquired, habit becomes nature, through the exercise of will; lines 51031-51036); VII.10 (to faith, knowledge; to knowledge, love; lines 51307-51316); VII.11 (the soul adorned with perfect virtue is the earthly image of the divine power, the joint result of nature, training and reason; lines 51548-51551); cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml; also II, IV, VI, VII passim"
   license: public-domain
 - source_id: alx.source.athanasius-vita-antonii
-  locus: "(whole)"
+  locus: "14 (after nearly twenty years training himself in solitude, Antony came forth with his soul free from blemish, altogether guided by reason and abiding in a natural state; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 31601-31616)"
   license: public-domain
 retrieval:
   tier: 1
@@ -36,22 +36,18 @@ false_friend:
 - excellence that practice alone produces
 - correct moral decisions made through good reasoning
 senses:
-  informational: On the inherited Greek account, virtue is a skill built by habituated practice - courage
-    trained like a muscle. Here virtue is something a soul receives rather than builds - the visible shape
-    of a desire genuinely reordered by formation, not a discipline layered on top of an unchanged soul.
-  evidential: Clement holds virtue, love, and knowledge of God together as one thing in the mature
-    believer, not three separate achievements; Athanasius's account of Antony shows virtue as what a
-    lifetime of formation leaves visible in a person.
-  personal: "Courage that came out of a soul changed by formation was what we called virtue. Training and will had their part, but they were not the whole."
+  informational: "Clement held that by nature we are fit for virtue, though we are not born with it. In the perfect soul, virtue comes from nature, training and reason all together. In one trained in the knowledge of God, habit becomes nature, and virtue is not lost. Such a soul is the earthly image of God's power."
+  evidential: "Clement holds that virtue is one in power. It is called prudence, self-control, courage or justice by where it shows. He also joins knowledge and love in the mature believer: knowledge grows from faith, and love from knowledge. Athanasius's account of Antony shows virtue as what a lifetime of formation leaves visible in a person."
+  personal: "Virtue was one, though we called it courage, self-control or justice by what it did. It came out of a soul changed by formation. Training and will had their part, but they were not the whole."
   translational: "Isn't virtue just excellence built through practice, like Aristotle taught? Practice had a place in Clement's account, but this world located virtue in the soul that formation has changed. Virtue was the visible fruit of that change."
 quick_meaning: "The fruit of a soul truly changed, with training and will playing a part."
 distortion_risk: high
 use_note:
   means: "Arete meant virtue as the fruit of a soul changed by formation, with training and will playing a part."
   not_for:
-    - "describing it as Aristotelian excellence built through repeated practice"
+    - "describing it as excellence built by practice alone, apart from nature and reason"
     - "presenting it as correct moral choices reached by good reasoning"
     - "treating Antony as plainly showing Alexandrian virtue, since he sits at the boundary of the school and desert traditions"
   years: {from: 180, to: 362}
-  status: reviewed
+  status: provisional
 ---

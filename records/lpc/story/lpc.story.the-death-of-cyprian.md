@@ -15,7 +15,7 @@ use_note:
     - "a claim that the Acta is a court transcript"
     - "a claim that we have any spectator's own account"
   years: {from: 258, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: B
   verification_state: verified-direct
@@ -98,7 +98,7 @@ text: 'This is how two early texts tell the death of our great bishop Cyprian, e
   In the morning a great crowd went with him. Pontius says he went out walled in on every side by a mixed crowd. The Acta says that a large crowd gathered at Sextus''s place, as the proconsul Galerius Maximus had ordered.
 
 
-  The proconsul read the sentence from a tablet. Pontius reports that it named Cyprian the standard-bearer of the sect and an enemy of the gods, an example to his own people, and said that with his blood discipline would begin to be made firm. The Acta gives the sentence in nearly the same words. On the sentence the two texts are not independent witnesses. The Acta gives Cyprian''s answer: he gave thanks to God.
+  The proconsul read the sentence from a tablet. Pontius reports that it named Cyprian the standard-bearer of the sect and an enemy of the gods, an example to his own people, and said that with his blood discipline would begin to be made firm. The Acta gives the sentence in nearly the same words. The Acta gives Cyprian''s answer: he gave thanks to God.
 
 
   Then the crowd of the brethren called out. The Acta gives their words: they asked to be beheaded with him. It goes on to say that an uproar rose among the brethren because of this, and a large crowd followed him.
@@ -288,4 +288,3 @@ telling_long: >-
 
   And so the blessed Cyprian suffered martyrdom.
 ---
-Derived from Story-Chunks/lpcstory006_the-death-of-cyprian.md, recast into first-person register. Quotations from Pontius are in cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 28160-28303, and the English renderings of the Acta are this build's own.

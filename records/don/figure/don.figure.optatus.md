@@ -15,7 +15,8 @@ confidence:
   divergence_note: null
 sources:
 - source_id: don.source.optatus-against-donatists
-  locus: the whole work
+  locus: the whole work; Book I.13-27 tells our beginnings (cic/texts/optatus_against-the-donatists.txt,
+    lines 173-306)
   license: public-domain
 - source_id: don.source.optatus-appendix-of-documents
   locus: the Appendix of Documents
@@ -29,7 +30,7 @@ dates:
   floruit: wrote Against the Donatists in a first edition c. 366-367, revised c. 385; this movement's own
     earliest substantial narrative source, hostile and external but contemporary
 narratable: true
-bridge_line: A Catholic bishop who wrote against us. Most of what can be shown of our early history is in his account.
+bridge_line: A Catholic bishop who wrote against us. Much of what can be shown of our early history is in his account.
 relations:
 - type: associated-with
   target: don.story.lucilla-consecration-dispute
@@ -42,4 +43,3 @@ relations:
 - type: associated-with
   target: don.quote.donatus-quid-est-imperatori
 ---
-Named, by name, as the source through which four of the nine built stories survive (don.story.lucilla-consecration-dispute, don.story.gesta-apud-zenophilum, don.story.acta-purgationis-felicis, don.story.council-of-cirta) -- this world's own Author Gravity problem (Doc_01 SS7 item 1; Doc_02 SS1) is, concretely, the fact that Optatus's own selecting hand stands between this world and nearly all of its own founding-era history. Naming him as a figure, the same way this project's own precedent names a hostile or opposing voice a Representative must still introduce (cappadocian.figure.julian), keeps that mediation visible rather than letting his own framing pass as neutral narration.

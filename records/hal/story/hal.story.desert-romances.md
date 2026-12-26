@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.jerome-vita-malchi
-  locus: whole work
+  locus: "whole work; secs. 1, 2 and the close (written to practise his pen; told him by Malchus himself; a history of chastity for the chaste) (cic/texts/npnf206_jerome-principal-works.xml, lines 31111-31123, 31137-31157, 31394-31400)"
   license: public-domain
 - source_id: hal.source.jerome-vita-hilarionis
   locus: whole work
@@ -31,7 +31,7 @@ relations:
   target: hal.gravity.ascetic-renunciation
 narrative_tier: 3
 narrative_tier_justification: 'Tier 3 (attributed/hagiographic narrative), settled by the
-  prior review: explicitly literary hagiographic romances about specific named
+  prior review: literary hagiographic lives of specific named
   individuals - which by the tier criteria excludes Tier 4 regardless of how thin their
   historical confidence is; evidence of what this world believed formation could look
   like, never of events.'
@@ -47,7 +47,7 @@ text: At Bethlehem, between translations, the scholar wrote two lives of holy me
   alone with God. Jerome closed the tale of Malchus by calling it a history of chastity for
   the chaste. Whether every adventure happened is another matter. 
 absent_detail: 'Nearly everything, by design: these are told as stories, with wonders in them; the reliability of the specific events is thin, and we tell them as our own storytelling, never as biography.'
-modern_contrast: 'A modern reader often hears these as reported biography - real adventures that happened to real, named men. This world''s own record frames it differently: these are consciously literary hagiographic romances, this world''s own answer to the popular romance genre aimed instead at heaven, valuable as evidence of what formation could be imagined to look like, never as history.'
+modern_contrast: 'A modern reader often hears these as reported biography - real adventures that happened to real, named men. This world''s own record frames it differently: Jerome wrote them to teach, and he says he heard Malchus''s tale from the old man himself and set it forth as a history of chastity for the chaste. We tell them as pictures of what formation could look like, and we make no claim that each event happened.'
 use_note:
   means: "Jerome's lives of Malchus and Hilarion, which show what this community imagined a formed life could look like; whether each event happened is left open."
   not_for:
@@ -56,6 +56,3 @@ use_note:
   years: {from: 390, to: 391}
   status: reviewed
 ---
-Derived from Doc_09a S9 (Tier 3 on the named-individual
-criterion). Serves F4-I as formation-ideal
-material.

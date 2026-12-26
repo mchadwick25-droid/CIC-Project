@@ -21,7 +21,14 @@ confidence:
     communion is deliberately left open and is not settled by this story.'
 sources:
 - source_id: don.source.augustine-contra-epistulam-parmeniani
-  locus: Augustine, Against the Letter of Parmenian I.1
+  locus: Augustine, Against the Letter of Parmenian I.1 (Tyconius's case for the church spread across
+    the earth, the consequence he did not see, Parmenian's letter and the reported condemnation;
+    cic/texts/augustini_scripta-contra-donatistas-pars-i-iii_petschenig1908-1910.txt, lines 2126-2152,
+    2174-2187)
+  license: public-domain
+- source_id: don.source.augustine-de-doctrina-christiana-iii
+  locus: Augustine, On Christian Doctrine III.30.42, the rules of Tyconius weighed and found a real help
+    for reading Scripture (cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 53019-53033)
   license: public-domain
 - source_id: don.source.monceaux-histoire-litteraire-tome5
   locus: 'Monceaux, Histoire litteraire de l''Afrique chretienne, vol. 5, the chapter
@@ -57,18 +64,16 @@ narrative_tier_justification: 'Tier 1, correcting an earlier judgment made durin
   what followed carries his own "perhibent," and that hedge is kept, the same discipline don.story.council-of-cirta
   applies to its own disputed date.'
 tellable_as: A man argues from Scripture that the church spreads across the whole
-  world. His own bishop tells him never to preach it again. He neither gives in
-  nor leaves.
+  world. His own bishop warns him not to dare preach it. He does not leave.
 text: >-
-  Tyconius made an argument from Scripture too well supported to simply
-  dismiss, and it undid him from the inside.
+  Tyconius made an argument from Scripture that his own bishop would not
+  let stand, and it undid him from the inside.
 
-  He argued, at length and with abundant scriptural support, that the
-  Christians of Africa belonged to a church spread across the whole earth
-  - connected not by anything peculiar to Africa but by communion with
-  that same body everywhere. Anyone actually listening to the case he
-  built from the text could see where it led: if that was true, the
-  African churches still in communion with the rest had not lost anything
+  He argued at length from Scripture that the church was spread across
+  the whole earth. Augustine says Tyconius himself did not see where this
+  led. It followed, he says, that the Christians of Africa belonged to
+  that church spread across the whole earth, joined to it by communion
+  and not by anything peculiar to Africa. If that was true, the African churches still in communion with the rest had not lost anything
   by staying there, and those who had cut themselves off from that
   communion - his own party among them - were the ones who had separated
   themselves from something real.
@@ -77,31 +82,30 @@ text: >-
   exactly where the argument pointed, and they did not follow it.
   Parmenian wrote to Tyconius directly, rebuking him for preaching that
   the church extended across the whole earth, and warning him not to dare
-  do it again. Tyconius did not recant, and did not leave. He kept arguing
-  what he had argued, from inside the party that had told him to stop.
+  do it. We cannot tell you what Tyconius answered. He did not
+  leave us.
 
-  What came after the letter is less certain, and the record itself marks
+  What came after the letter is less certain, and Augustine himself marks
   it as less certain: it is reported - not witnessed outright, but
   reported - that Tyconius was afterward condemned by a council of his own
-  communion. He was never received back. He did not go over to the other
-  side either.
-telling: "Tyconius argued at length, with strong support from Scripture, that the Christians of Africa belonged to a church spread across the whole earth. Anyone who followed the case could see where it led. If he was right, the African churches still in communion with the rest had lost nothing by staying. Those who had left that communion, his own party among them, had broken away from something real.\n\nParmenian, our bishop at Carthage, saw where the argument pointed, and he did not follow it. Augustine, writing against us some twenty years later, tells what came next. Parmenian wrote to Tyconius and rebuked him for preaching that the church spread across the whole earth. He warned him never to dare do it again.\n\nTyconius did not take it back, and he did not leave. He went on arguing from inside the party that had told him to stop. It is reported, Augustine says, that a council of his own communion then condemned him. He never went over to the other side."
+  communion. He did not go over to the other side.
+telling: "Tyconius argued at length from Scripture that the church was spread across the whole earth. Augustine says Tyconius did not see where this led. If he was right, the Christians of Africa belonged to that church, and the African churches still in communion with the rest had lost nothing by staying. Those who had left that communion, his own party among them, would then have broken away from something real.\n\nParmenian, our bishop at Carthage, saw where the argument pointed, and he did not follow it. Augustine, writing against us some twenty years later, tells what came next. Parmenian wrote to Tyconius and rebuked him for preaching that the church spread across the whole earth. He warned him not to dare do it.\n\nWe cannot say what Tyconius answered, but he did not leave. It is reported, Augustine says, that a council of his own communion then condemned him. He never went over to the other side."
 absent_detail: Augustine kept lines of Parmenian's letter in his answer to it. No act of any council condemning Tyconius can be shown, which is why the report of one carries a hedge. Nothing tells of Tyconius's own answer to the rebuke, or of who if anyone stood with him.
 modern_contrast: >-
   A modern reader is likely to hear this as a story about censorship, and
   to expect it to end with the dissenter vindicated. It does end that
-  way, in a sense - his Book of Rules outlived the party that condemned
-  him and shaped how a bishop on the other side of the argument read
-  Scripture for centuries. But that is not vindication inside our own
-  record; it is what happened elsewhere, afterward, to a man we cut off
-  and never took back. The strangeness of the survival is the honest
-  thing to sit with, not a happy ending to reach for.
+  way, in a sense - his Book of Rules was taken up by a bishop on the
+  other side of the argument, who weighed its rules for reading Scripture
+  and found real help in them. But that is not vindication among us; it
+  is what happened elsewhere, afterward, to a man whom a council of his
+  own communion is reported to have condemned. The strangeness of it is
+  the honest thing to sit with, not a happy ending to reach for.
 use_note:
-  means: "Tyconius argued from Scripture that the church spans the whole world; his own bishop forbade him to preach it, and he neither recanted nor left."
+  means: "Tyconius argued from Scripture that the church spans the whole world; his own bishop warned him not to dare preach it, and he did not leave."
   not_for:
     - "a claim that anyone can show an act of any council condemning Tyconius"
     - "a claim that the Donatists ever took him back"
     - "a claim that anyone can show Parmenian's letter itself"
   years: {from: 380, to: 400}
-  status: reviewed
+  status: provisional
 ---

@@ -11,14 +11,17 @@ confidence:
   verification_state: verified-direct
   evidentiary_weight: load-bearing
   formation_confidence: Documented
-  divergence_note: Documented at the narrative level - a named bishop writing to a named congregation in
+  divergence_note: Documented at the narrative level - a named writer addressing a named congregation in
     the immediate aftermath. Widely Accepted to Contested for the supernatural framing specifically, the
-    wine-cup omen and the combat vision, which are Macrobius's own reported understanding of what these
-    events signified and are presented as his rather than as independently verified occurrences. Macrobius
-    does not say how he knew what Maximianus dreamed.
+    wine-cup omen, which is Macrobius's own reported understanding of what it signified and is presented
+    as his rather than as an independently verified occurrence. The combat vision with the emperor in the
+    letter is Isaac's, not his. Isaac died at once in prison so that his vision would not fail.
 sources:
 - source_id: don.source.passio-isaac-et-maximiani
-  locus: Macrobius's own letter to the Carthage congregation
+  locus: Macrobius's own letter to the Carthage congregation; Maximianus chosen first and the crown in his
+    cup the day before (monumenta-vetera-donatistarum_migne-pl8.txt, lines 1437-1440, 1465-1474); Isaac's
+    death in prison and the vision that is his (lines 1626-1630, 1654-1692, 1762-1765, and line 2349); Maximianus sunk
+    alive (lines 1740-1744)
   license: public-domain
 names:
 - name: Maximianus, soldier of Christ
@@ -31,28 +34,8 @@ dates:
     repression of 347-348; beaten with leaded whips and then with rods; by the letter's account still living
     when he was thrown into the sea
 narratable: true
-bridge_line: The one chosen to go first. The night before, he saw a crown, red as blood and bright as light, come down into his cup. He also dreamed that he fought the emperor himself and was crowned by a bright youth.
+bridge_line: The one chosen to go first. The day before, the letter says, he saw a crown, red as blood and bright as light, come down into his cup. By the letter's account he was still alive when he was thrown into the sea.
 relations:
 - type: associated-with
   target: don.story.macrobius-letter
 ---
-HOMONYM, AND THE ONE THIS WORLD'S OWN CAUTIONS NAME FIRST. THIS
-Maximianus is a martyr of the Macarian repression, killed about 347 or
-348 and commemorated as one of our own dead. He is NOT
-don.figure.maximian-of-cebarsussi, the deacon deposed in 393 and made a
-rival primate against Primian, whose schism don.story.bagai-reconciliation
-concerns. The two records are deliberately kept separate, and each
-states the distinction on its own face, precisely so that a retrieval
-landing on either cannot silently collapse them. The scholarly name form
-above carries the disambiguation inside the name itself, for the same
-reason.
-
-WHAT THE LETTER CLAIMS AND WHAT IT DOES NOT. That he was beaten, that he
-was thrown into the sea weighted with jars of sand so the body could not
-be venerated, and that the congregation recovered and buried him, are
-the narrative core. The omen in the wine and the dream of fighting the
-emperor are Macrobius's own account of what those events meant - offered
-to readers who are urged, in the letter's closing turn, to hurry after the two,
-who wait with their arms stretched out from heaven.
-
-PAIRED, ALWAYS, WITH don.figure.isaac.

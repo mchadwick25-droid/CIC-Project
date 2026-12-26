@@ -22,7 +22,7 @@ confidence:
     about women's capacity. It may not use it to show what women's position was.
 sources:
 - source_id: desert.source.palladius-paradise-syriac
-  locus: "Book I, ch. xxxv, the opening of the section on holy women, in Budge's English (cic/texts/palladius_paradise-v1-syriac_budge1907.txt, line 1119)"
+  locus: "Book I, ch. xxxv, the opening of the section on holy women, in Budge's English (cic/texts/palladius_paradise-v1-syriac_budge1907.txt, line 1119; earlier chapters on women, ch. iij Potamiaena, ch. v Alexandra, ch. xxx Thais, lines 833, 847, 1061)"
   license: public-domain
 text: >-
   Now therefore it is necessary for us to remember also the chosen and mighty women unto whom God
@@ -35,12 +35,12 @@ modern_rendering: >-
 speaker_or_author: Palladius, opening his section on holy women
 license: verbatim
 modern_lens_note: >-
-  "Strength of will" is not a claim about equality in any modern sense; the sentence's own logic is
-  that women have no EXCUSE - the gift removes an alibi rather than conferring a standing. And
-  "necessary for us to remember also" concedes, in the same breath, that they were about to be
-  forgotten: the women arrive at chapter thirty-five, after thirty-four chapters of men, in a
-  section that has to argue for its own existence. Both halves of that are the evidence. A modern
-  reader who takes only the generous half, or only the grudging half, has taken half a sentence.
+  "Strength of will" is not a claim about equality in any modern sense; the sentence's own logic
+  is that women have no EXCUSE - the gift removes an alibi rather than conferring a standing.
+  And "necessary for us to remember also" names the women as an addition, at the head of the
+  part of the book set apart for holy women, though women such as Potamiaena, Alexandra and
+  Thais already appear in earlier chapters. Both halves of that matter. A modern reader who
+  takes only the generous half, or only the grudging half, has taken half a sentence.
 retrieval:
   tier: 2
   retrieve_when:
@@ -60,16 +60,5 @@ use_note:
     - "equality of standing, when the sentence removes an excuse rather than conferring standing"
     - "a woman's own voice, when it is a male author's editorial statement"
   years: {from: 419, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored file.
-
-Registered because this world's own account of its women's gap has been
-carried in prose since the prior build without a primary text under it.
-This is the tradition stating its own position in its own words, and it
-is more interesting than either a flat endorsement or a flat exclusion
-would be.
-
-The modern_rendering is a modern-English translation of the text field, not a summary; the original wording stays as the text field, shown at Level 3. This desert pass is quotes-only: the world's dw prose and limits already carry the plain register.
-
-The rendering follows the desert register: short sentences, everyday words, with translation fidelity kept; the original stays as the text field for Level 3.

@@ -14,7 +14,7 @@ use_note:
     - "a claim about how many held the doubt or where"
     - "a claim that the passage gives his reasons, which come after it"
   years: {from: 391, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -57,7 +57,7 @@ speaker_or_author: lpc.figure.augustine
 license: verbatim
 modern_lens_note: A modern listener may think doubt about hell is a modern thing. Augustine says some,
   'indeed very many', in his own time did not believe the punishment of the lost would be eternal. He
-  says they did not set themselves against Scripture. They 'soften down everything that seems hard'. He
+  says they did not set themselves directly against Scripture. They 'soften down everything that seems hard'. He
   calls this 'in vain'.
 modern_rendering: So it is in vain that some, indeed very many, lament the eternal punishment and the
   endless, unbroken torments of the lost. They say they do not believe it will be so. They do not set
@@ -65,4 +65,3 @@ modern_rendering: So it is in vain that some, indeed very many, lament the etern
   that seems hard. They give a milder sense to sayings they think were meant more to frighten than to
   be taken as literally true.
 ---
-Augustine, Enchiridion, chapter 112 (chapter CXII in the Latin text), the first sentence. English in the NPNF translation at cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23613-23620. Latin (Bruder, 1838) at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12480-12497 (OCR text, with misreads; a page break and footnotes at lines 12482-12490 sit inside the range and are not part of the passage). In the Latin, Frustra itaque nonnulli, immo quam plurimi is 'in vain, then, some, indeed very many', and humano miserantur adfectu is 'they pity from human feeling'. The rest of chapter 112 is left out. The passage carries the witness lpc.witness.punishment-without-end.

@@ -17,9 +17,10 @@ sources:
   locus: "SS2-14 (the staged withdrawal), SS46-47 (withdrawal as the daily-martyrdom successor once persecution ended, anchored by desert.search.white-martyrdom-citation), SS49-50 (the inner mountain)"
   license: public-domain
 - source_id: desert.source.apophthegmata-patrum
-  locus: "passim (the tradition's organizing act)"
+  locus: "passim (the tradition's organizing act); ch. IX nos. 394, 395, 422 (brothers go to the market or the city to sell their handiwork; cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, lines 858, 860, 914); Questions and Answers no. 659 (world, then common house, then cell; cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 2854) and no. 667 (the war in the heart is harder in solitude; cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt, line 2870)"
+  license: public-domain
 - source_id: desert.source.palladius-lausiac-history
-  locus: "ch. VII, XVIII (withdrawal as the ordinary shape of settlement life at Nitria and Kellia), ch. VIII (Amoun's own founding withdrawal into Nitria, before any monastery stood there)"
+  locus: "ch. VII, XVIII (withdrawal as the ordinary shape of settlement life at Nitria and Kellia), ch. VIII (Amoun's own founding withdrawal into Nitria, before any monastery stood there); ch. VII.2-5 (seven bakeries, doctors and confectioners, wine on sale, all self-supporting by linen-work; cic/texts/palladius_lausiac-history_clarke1918.txt, line 225)"
   license: public-domain
 - source_id: desert.source.kellia-excavations
   locus: "settlement pattern corroboration"
@@ -52,37 +53,24 @@ relations:
   target: desert.gravity.economic-embeddedness
 - type: associated-with
   target: desert.quote.taor-not-compelled-to-market
-plain_meaning: 'Withdrawal: leaving settled life for the desert''s edge as the whole work of formation. It was far more than a change of address.'
+plain_meaning: "Withdrawal: leaving settled life for the desert to take up the work of formation. It was far more than a change of address."
 world_word: anachoresis
 false_friend:
 - retreat as escape or opting out
 - a vacation or a temporary getaway
 senses:
   informational: "The defining act of this world: departing village or town life for marginal or remote land, where distance, solitude, and struggle are themselves the curriculum. Antony's own career shows its shape - a staged deepening from village edge to outer mountain to inner mountain, not one dramatic exit."
-  evidential: "Attested across every stream this world has: Athanasius's Life of Antony, the sayings tradition, Palladius, and the excavated settlements at Kellia. The documentary record also qualifies the rhetoric: the settlements sat on marginal land with real village trade ties, so 'flight to the desert' was never a total break. Two further witnesses corroborate that qualification, each with its own honest limit: business letters survive from a Melitian community whose representativeness for this world's mainstream strands is an unverified working assumption, and whose own organization its editors read as intermediary, no clean fit to this world's three strands; and modern scholarship on the same embeddedness thesis, whose specific claims stand unverified in themselves, corroborated here only by the other evidence already cited."
-  personal: To those who did it, withdrawal was the hardest kind of engagement, not the easiest. It meant facing the inner life with no cushion. Settled routine lets a person dodge that life. For Antony, once the persecution ended, withdrawal became a daily martyrdom of conscience.
-  translational: '''Withdrawal'' or ''retreat'' in the modern sense, a break to recharge or an escape from duty, reverses the meaning. It was lasting and bodily, and it was the whole point. The desert was the arena.'
-quick_meaning: "Leaving settled life for the desert, as the work of formation itself."
+  evidential: "Athanasius's Life of Antony, the sayings of our elders, and Palladius all tell of it. Their telling also tempers the talk of flight. At Nitria the monks worked at linen and so supported themselves. Seven bakeries served them, doctors and confectioners lived there, and wine was on sale. In our sayings, brothers go to the city to sell their handiwork and buy what they need."
+  personal: "To those who did it, withdrawal was a harder kind of engagement, not an easier one. It meant facing the inner life with no cushion. Settled routine lets a person dodge that life. For Antony, once the persecution ended, withdrawal became a daily martyrdom of conscience."
+  translational: "'Withdrawal' or 'retreat' in the modern sense, a break to recharge or an escape from duty, reverses the meaning. It was lasting and bodily, not a pause. The desert was the arena."
+quick_meaning: "Leaving settled life for the desert, to take up the work of formation."
 distortion_risk: high
 use_note:
-  means: "Anachoresis meant leaving village life for the desert as the whole work of formation, a staged and lasting deepening, not a change of address."
+  means: "Anachoresis meant leaving home for the desert to be formed there, in a step that lasted and often came in stages."
   not_for:
     - "Hearing it as retreat, escape, or a temporary getaway"
     - "Presenting desert settlements as cut off from villages, when they sat on marginal land with real trade ties"
     - "Treating the life of a rival community as representative of this world's mainstream"
   years: {from: 270, to: 430}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_06 SS1.1 (Tier 1; tags AS TC RT DR; anchors gravity
-1 per Doc_04). The Goehring embeddedness qualification is in the
-evidential sense deliberately - the tension with the world's own
-rhetoric is gravity 8's territory and is stated, not smoothed. Related
-Terms carried from Doc_06's cleared 24-edge reciprocity graph.
-
-Embeddedness claims cite Kellia, Nepheros, and Goehring jointly, never
-Goehring alone or unregistered; the personal sense's martyrdom-successor
-claim is anchored to the Vita SS46-47 locus, already anchored by
-desert.search.white-martyrdom-citation. A standing-rule caveat travels
-with the sense field carrying the claim it qualifies, not only the
-locus - so the Nepheros and Goehring cautions sit in the evidential
-sense above, not only in sources[].

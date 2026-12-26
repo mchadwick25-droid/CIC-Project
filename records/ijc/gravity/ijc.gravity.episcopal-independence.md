@@ -23,6 +23,12 @@ sources:
 - source_id: ijc.source.augustine-confessions
   locus: IX.7 (independent corroboration of the 386 standoff)
   license: public-domain
+- source_id: ijc.source.sozomen-he
+  locus: VII.25 (Theodosius confessed his sin in public in the church and kept the time of penance; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 42194-42198); VIII.20 (John did not yield to the empress but spoke against her in the church; cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 43902-43925)
+  license: public-domain
+- source_id: ijc.source.theodoret-he
+  locus: II.13 (Liberius before Constantius refuses to condemn a man unheard; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 9663-9749)
+  license: public-domain
 relations:
 - type: tension-with
   target: ijc.quote.no-power-but-of-god
@@ -42,36 +48,18 @@ relations:
 - {type: illustrated-by, target: ijc.quote.secular-ruler-ecclesiastical-cause}
 name: Episcopal Independence from Imperial Command [SUPPORTING - strand-bound]
 classification: supporting
-description: "A bishop can refuse an emperor. His power rests on sacramental and moral leverage. It does not rest on the rank or pedigree of his see. In 386 Ambrose held the basilica against a Homoian court. In 390 he excluded the emperor after Thessalonica. He demanded public penance, and the emperor did it. As we tell it, this ground belongs to one bishop's career. No bishop after Ambrose in our years claims authority this way. So it shapes less of the church than the alliance and the claims of primacy do. In Ambrose's own years, it shapes the Ambrosian sacramental-independence strand powerfully. It also works inside the frame those two set. It does not organize the whole church. Its short span limits how far it reaches. What we know of it is not weak. It is among the best known in our years. This leverage does not always restrain power. Callinicum (388) shows the same leverage used another way. It shielded arsonists from paying restitution. It did not check imperial violence. An honest account holds both."
+description: "A bishop can refuse an emperor. His power rests on sacramental and moral leverage. It does not rest on the rank or pedigree of his see. In 386 Ambrose held the basilica against a Homoian court. In 390 he excluded the emperor after Thessalonica. He called for penance. Later tellers say the emperor confessed his sin in public in the church. As we tell it, only one bishop keeps an emperor from the offering. Others stood against rulers too. Liberius refused the emperor Constantius, and John would not yield to the empress. No later bishop in our years brings an emperor to penance. So it shapes less of the church than the alliance and the claims of primacy do. In Ambrose's own years, it shapes the Ambrosian sacramental-independence strand powerfully. It also works inside the frame those two set. It does not organize the whole church. Its sharpest form, an emperor kept from the offering, has a short span. What we know of it is not weak. It is among the best known in our years. This leverage does not always restrain power. Callinicum (388) shows the same leverage used another way. It shielded arsonists from paying restitution. It did not check imperial violence. An honest account holds both."
 manifestations:
 - the 386 basilica standoff - refusal sustained by a singing congregation under siege
 - Callinicum (388) - the same leverage used to shield the burning of a synagogue and a Valentinian meeting-house
-  from imperial restitution, not to restrain state violence; the sharpest instance in our years
-  of this gravity's own capacity for harm, not only for good
-- Thessalonica (390) - an emperor excluded from the offering until public penance, after a massacre
-- the demonstrated limit that Strand A's later confidence absorbs without adopting its ground
+  from imperial restitution, not to restrain state violence; an instance of this gravity's own
+  capacity for harm, not only for good
+- Thessalonica (390) - an emperor kept from the offering after a massacre; later tellers add his public penance
 use_note:
-  means: "A bishop's authority to refuse an emperor rests on sacramental and moral leverage, not his see's rank; we tell of it only in Ambrose's career."
+  means: "A bishop's authority to refuse an emperor rests on sacramental and moral leverage, not his see's rank; we tell of an emperor kept from the offering only in Ambrose's career."
   not_for:
     - "a claim that this leverage was uniformly a force for restraint"
-    - "a claim that a bishop after Ambrose asserted authority on this same ground"
+    - "a claim that a bishop after Ambrose brought an emperor to penance"
   years: {from: 386, to: 390}
-  status: reviewed
+  status: provisional
 ---
-Rebuilt from the reviewed Doc_04 Candidate 4 (Supporting; Repetition
-and Persistence fail at world level by Doc_01's own finding - Strand C
-does not persist as an independent claim-making stream to 451 - while
-Formation passes strongest of any candidate within its bounded window;
-no Cross-Check divergence). Strand-bound to Strand C. The asymmetric
-matrix relationships (4 reinforces 1 without a comparable back-edge; 4
-reshapes 2 and 3) are encoded with the asymmetry documented here rather
-than in the relation type itself, since the closed vocabulary has no
-directional "reshapes" edge: the reinforcing 4→1 relationship stays
-associated-with; the reshaping 4↔2 and 4↔3 relationships are tension-with.
-Strand A later absorbs Ambrose's
-demonstrated leverage into its own confidence without adopting the
-sacramental ground (Doc_01 SS4). Forces per Doc_08: the ecological
-product of 2A-1 (the still-functioning Homoian court) meeting 1B-1's
-inherited commitments at one high-stakes point. canon_cells: F3-E (did
-the empire change what you were - this gravity is the record's
-strongest evidence that the alliance had asserted limits).

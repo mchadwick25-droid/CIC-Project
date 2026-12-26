@@ -27,7 +27,7 @@ modern_rendering: >-
 speaker_or_author: the Council of Nicaea, Canon VI
 license: verbatim
 modern_lens_note: >-
-  The authority appealed to is CUSTOM, not scripture and not an apostolic grant: what has been done is what should go on being done. That is how this world read a precedent - as law - and it is the opposite of the move a modern reader expects a church council to make. The clause about Rome is comparative, offered to explain Alexandria rather than to found anything, which is precisely what later centuries argued about.
+  The authority appealed to is CUSTOM, not scripture and not an apostolic grant. What has been done is what should go on being done. That is how this world read a precedent: as law. The clause about Rome is a comparison. It is offered to explain Alexandria, not to found anything, and that is just what later centuries argued about.
 retrieval:
   tier: 1
   retrieve_when:
@@ -44,11 +44,5 @@ use_note:
     - "a claim that the authority appealed to is scripture or an apostolic grant"
     - "a claim that the canon's meaning was settled rather than argued over for centuries"
   years: {from: 325, to: 325}
-  status: reviewed
+  status: provisional
 ---
-Opened for F2-I, served by ijc.dw.how-we-read alone, which cites Canon 6 for
-"precedent read as law" and could not show it.
-
-Chosen over Leo's Sermon III, the other locus that witness names, because the cell asks how this
-world read its authoritative texts and this is a case of reading in the act - a council settling a
-jurisdictional question by consulting what was already customary.

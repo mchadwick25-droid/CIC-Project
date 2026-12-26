@@ -228,3 +228,87 @@ of this pass.
 Both read "translation" on two consecutive runs of each grader (Haiku 4.5
 and Sonnet 4.6). `alx.quote.timothy-ordinary-questions` ("Answer: No."
 twice) stays as the source speaks it.
+
+---
+
+## Stretch revision of six records — 2026-12-19
+
+Six records were rewritten whole to what their vendored sources say: the
+witnesses `alx.dw.councils`, `alx.dw.empire`, `alx.dw.god` and
+`alx.dw.original-sin`, `alx.term.psyche`, and
+`alx.force.post-nicene-authority-shift`. The work order was Mark's, given
+on 2026-12-19 after the Ergo readability trial traced most Stretch-graded
+sentences to the built records. `Open_Gaps_Tracking.md` OG-61 carries the
+full account and what stays open.
+
+- Sources: every entry now names exact lines in `cic/texts/`. One source
+  record was added for a work already in the Library:
+  `alx.source.athanasius-contra-gentes`.
+- Bodies: emptied. The old text is kept word for word in
+  `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-19.md`.
+- Confidence: `formation_confidence` unchanged on five and lowered on the
+  force record, Widely Accepted to Inferential-Thin; `use_note.status`
+  set to provisional.
+- The force record: nine sentences and items of analytic framing left its
+  spoken fields because no source read states them. They are listed in
+  `alx.force.post-nicene-authority-shift.notes.md` in the evidence folder
+  (among them "enforcer of conciliar orthodoxy", "a new
+  doctrinal-boundary scope", "Its tools were exile, letter-networks, and
+  synods", "paradigmatic", "The teacher's kind of standing gave way to
+  it", and the two manifestations on asymmetries and on learning-formation
+  ending). Where a force record carries that frame is not decided here.
+- Evidence and notes per record:
+  `Build/Ministry/Operations/Audits/records_stretch_revision_2026-12-19/evidence/`.
+- Reviews: Opus, three rounds (the cap); files in
+  `Build/Ministry/Operations/Audits/alx_record_stretch_revision_*_2026-12-19.md`.
+  Round 3 found no blocking item.
+- Package rebuilt and repinned; the waiver count for
+  `m9:voicing-pair/alx` matched to the run (41 to 46).
+
+Disposition: Cleared review. The draft PR waits on Mark.
+
+---
+
+## Stretch fix pass — 2026-12-20
+
+19 records were changed in the fix pass that followed Mark's "Fix" of
+2026-12-20. `Open_Gaps_Tracking.md` OG-62 carries the account and what
+stays open.
+
+- Notes per record (old words, new words, passage):
+  `Build/Ministry/Operations/Audits/records_stretch_fix_2026-12-20/`.
+- Bodies of the changed records: emptied, and kept word for word in
+  `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20.md`.
+- Reviews: Opus, three rounds (the cap); files in
+  `Build/Ministry/Operations/Audits/alx_stretch_fix_*_2026-12-20.md`.
+- Package rebuilt and repinned; site page data recompiled; the Library
+  index regenerated.
+
+Disposition: Cleared review. The draft PR waits on Mark.
+
+## Full read of the remaining records — 2026-12-20
+
+Mark's word on the stretch-revision report was "Fix". This pass read every
+voiced alx record the first fifteen did not cover, 149 in all, sentence by
+sentence against the vendored texts, and fixed what was faulty. 141 changed;
+8 were read and left as they stood. With the six of the stretch revision,
+all 155 voiced alx records have been read. Source records were not in scope.
+
+- What was fixed: false limits the texts contradict, sentences that ran
+  against the teacher they voice, rankings and universals, and editors' words
+  voiced as the ancient author's. Open Gaps OG-63 lists the main ones.
+- Dates that rest only on an editor's dating were left as they stood; whether
+  the voice may say them is Mark's to rule (OG-63).
+- Notes per record: `Build/Ministry/Operations/Audits/records_full_read_2026-12-20/alx/`.
+- Bodies of the changed records: emptied (119), and kept word for word in
+  `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20_alx_full_read.md`.
+- Reviews: Opus, three rounds (the cap); round 3 passed with nothing blocking.
+  Files in `Build/Ministry/Operations/Audits/alx_full_read_*_2026-12-20.md`.
+- Waiver `m1:readability/alx` tightened 4 to 2. Embedded-quotation baseline
+  for alx 7 to 6. Waiver `m9:voicing-pair/alx` raised 53 to 94: the records
+  now cite Eusebius, Socrates and Palladius passage by passage, and those
+  shelf rows carry no `voice_of` yet (OG-63).
+- Package rebuilt and repinned; site page data recompiled; the Library index
+  regenerated.
+
+Disposition: Cleared review. The draft PR waits on Mark.

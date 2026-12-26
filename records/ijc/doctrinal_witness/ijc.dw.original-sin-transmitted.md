@@ -15,7 +15,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.leo-letters
-  locus: Ep. LIX.4 (to the clergy and people of Constantinople)
+  locus: Ep. LIX.4 (to the clergy and people of Constantinople; npnf212 lines 7396-7410)
   license: public-domain
 text: >-
   Yes, we taught that original sin passed down from Adam to everyone. We say so in plain words, in a letter written against a different error entirely. Writing to Constantinople against
@@ -31,7 +31,7 @@ positions:
   own act
 - the remedy is correspondingly total - the Word's assumption of the same nature that carried the
   transmitted guilt, argued from the same Adam/Christ typology Paul supplies
-- "this is stated in passing. It is the settled premise of an argument about Christ against Eutyches. It is not a treatise on sin in its own right. Our engagement with it is real but occasional"
+- "this is stated in passing. It is the settled premise of an argument about Christ against Eutyches. It is not a treatise on sin in its own right"
 tensions:
 - 'the vocabulary is this world''s own ("transmission of original sin"), but the fully worked Augustinian
   system (inherited guilt distinct from inherited mortality, its relation to concupiscence and baptism)
@@ -48,11 +48,5 @@ use_note:
     - "a claim that Leo here sets out the full Augustinian system of inherited guilt, concupiscence, and baptism"
     - "a claim that this is a treatise on sin rather than a passing premise of a Christological argument"
   years: {from: 449, to: 449}
-  status: reviewed
+  status: provisional
 ---
-
-Leo's anti-Eutychian correspondence states the doctrine of inherited
-guilt explicitly, in Pauline terms, as a premise the wider Christological
-argument depends on (file line 7398). ijc.limit.later-questions covers
-the one question this record does not reach: sola fide as a
-Reformation-era formulation.

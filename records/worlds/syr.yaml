@@ -18,8 +18,8 @@ state: admitted
 census_id: "syriac-edessa-nisibis"
 public_open: true
 package:
-  manifest_hash: "sha256:2d31870a8f3a0194c29a85629b35f75a67bb93e07e8574340c7923ae4f865f94"
-  location: "packages/syr/2026-12-17T05-02-02Z"
+  manifest_hash: "sha256:63f805d2869c529c04bcfdb32063818b4bee759be016f6a452ce094d0ac5c773"
+  location: "packages/syr/2026-12-20T05-15-03Z"
 thinness_statement: "Richest in hymns, doctrinal teaching, and covenant asceticism (Ephrem, Aphrahat); thinner on ordinary believers and women's own words."
 living_tradition_flag: true
 story_placement: false
@@ -40,11 +40,11 @@ card:
   - word: Jesus
     note: Jesus, the Only-Begotten, became truly human and heals sin and death like a physician.
   - word: Salvation and grace
-    note: Christ nailed sin to the cross, and salvation heals as much as it pardons.
+    note: Christ nailed sin to his cross, and Ephrem calls the Lord the Medicine of life.
   - word: Sin and forgiveness
     note: Aphrahat likens the sinner to the wounded and Christ to a physician who heals.
   - word: Free will and predestination
-    note: No fate compels the soul; on this, even their rival Bardaisan agreed.
+    note: God gave us free will. A dialogue from Bardaisan's school also calls freedom God's gift, yet gives Fate a share.
   - word: Heaven, hell and judgment
     note: Hymns sing death's rule broken and judgment just, but map no one's fate.
   - word: Suffering and death

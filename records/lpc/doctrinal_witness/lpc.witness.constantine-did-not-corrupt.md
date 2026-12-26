@@ -39,8 +39,8 @@ retrieval:
   - participant asks whether Constantine corrupted the church, or what we ourselves said about him
   - participant asks what Augustine said about the emperor Constantine
   prefer_instead:
-  - participant wants an outsider's own strangeness-perception of us, or whether we hid in catacombs --
-    those remain genuine absences this record does not touch
+  - participant wants to know whether we hid in catacombs -- that remains a genuine absence this record
+    does not touch
 claim_guards: []
 relations:
 - type: associated-with
@@ -73,4 +73,3 @@ text: A Donatist bishop named Petilian once told
   emperors, Jovian and Gratian, whom God did not grant the same long or peaceful reign. This was so that
   no one would become a Christian only to court a Constantine's own fortune.
 ---
-Grounded directly in Augustine, Answer to Petilian II SSSS202-205 and City of God V.25 -- both verified against the vendored XML at the line numbers above. Petilian's charge is that Christianity never found anything in kings save envy; Augustine's answer defends a right use of friendship with Christian kings and names Constantine as no foe to the Christian name, judging for Christ's unity. He does not take up, in those words, whether Constantine's reign corrupted the church, and he answers as a party to the dispute Constantine had judged. V.25's own argument is about why God granted a Christian emperor earthly prosperity. The other two sub-questions of F3-E (catacombs, an outsider's own strangeness-perception) remain genuine absences.

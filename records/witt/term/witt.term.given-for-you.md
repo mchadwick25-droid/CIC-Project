@@ -47,9 +47,9 @@ relations:
 - type: associated-with
   target: witt.term.sacrament
 plain_meaning: >-
-  These two words carried the whole gift of the Supper: forgiveness given to you. They asked for a heart
+  These words carried the whole gift of the Supper: forgiveness given to you. They asked for a heart
   that believed them.
-world_word: '''given for you'' -- the sacrament''s whole benefit in two words'
+world_word: '''given for you'' -- the sacrament''s whole benefit in a few words'
 false_friend:
 - '''for you'' heard as a bare liturgical formula rather than an address demanding belief'
 senses:
@@ -57,22 +57,19 @@ senses:
     words has what they say.'' ''These words... are not preached to wood and stone, but to me and you...
     put yourself into this YOU, that He may not speak to you in vain.'' In the testament argument, the
     ''you'' is the heir who accepts and believes the promise.'
-  evidential: Attested as quotation of the institution words in the Apology, and developed at length in
-    the Large Catechism.
+  evidential: The Apology quotes these words of the Supper. The Large Catechism comes back to them more
+    than once.
   personal: This is the moment the promise becomes mine, personally -- the whole benefit of the sacrament
-    collapsed into two words.
+    gathered into a few words.
   translational: Do not hear 'for you' as a liturgical formula; we mean the moment the promise becomes
     yours, demanding a heart that believes it.
-quick_meaning: 'Two words that carried the Supper''s whole gift: forgiveness, given for you.'
+quick_meaning: 'Words that carried the Supper''s whole gift: forgiveness, given for you.'
 distortion_risk: high
 use_note:
-  means: "'Given for you' meant the two words carrying the Supper's whole benefit, forgiveness addressed to each person and calling for a heart that believes them."
+  means: "'Given for you' meant the words carrying the Supper's whole benefit, forgiveness addressed to each person and calling for a heart that believes them."
   not_for:
     - "'for you' as a bare liturgical formula"
     - "the Supper's whole doctrine of presence"
   years: {from: 1520, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 5.4 ('given for you', Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][RT][DR]. Author Gravity: none as quotation of the institution; the 'put yourself into this YOU' development is the founder's own. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

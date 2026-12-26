@@ -1,0 +1,2 @@
+Sentences read: 12 | supported+fair: 12 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read whole; text matches NPNF 104 lines 8146-8147 (Reply to Faustus XXII.75); 'as he says Moses did' and the claim guard on Moses' wars stand on section 74 (lines 8128-8129, 'in wars carried on by divine command, he showed not ferocity but obedience'). No change.

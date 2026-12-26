@@ -1,0 +1,2 @@
+Sentences read: 16 | supported+fair: 16 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read; no change. text matches npnf104, Reply to Faustus XX.21 (lines 7154-7158); setting checked: Faustus's charge 'the idols into martyrs, to whom you pray' at line 7009 and Augustine's restatement at lines 7154-7155; guards scoped to the passage and true.

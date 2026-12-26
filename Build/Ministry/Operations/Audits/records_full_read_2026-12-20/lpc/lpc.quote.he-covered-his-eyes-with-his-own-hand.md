@@ -1,0 +1,2 @@
+Sentences read: 12 | supported+fair: 12 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read; no change. text matches the Latin at cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt, Acta 5.5 (lines 4923-4927); the Pontius contrast is true (anf05 lines 28260-28261, 'having with his own hands bound his eyes'); rendering of 'manu sua', 'lacinias manuales' faithful.

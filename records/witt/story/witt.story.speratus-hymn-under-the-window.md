@@ -33,6 +33,8 @@ sources:
     fact that... Luther's three version[s] of Psalms are all set to this tune") and the fuller Introduction
     passage ("Es ist das Heil, which caused Luther such delight when sung beneath his window by a wanderer
     from Prussia"). Neither names the wanderer as Speratus in person
+    (cic/texts/luther_hymns_bacon-allen.txt, lines 105-110 the tune-note, 683-692 the Introduction, and
+    note 4 at line 872, which sends the reader to Merle d'Aubigne's History of the Reformation)
   license: public-domain
 retrieval:
   tier: 3
@@ -50,8 +52,9 @@ relations:
 - type: associated-with
   target: witt.gravity.german-for-the-people
 narrative_tier: 3
-narrative_tier_justification: 'Tier 3, Attributed Tradition: Bacon''s own language marks the anecdote
-  as related, not documented from his own witness or from a dated primary source - attributed to a specific
+narrative_tier_justification: 'Tier 3, Attributed Tradition: Bacon''s tune-note calls the anecdote
+  "related"; his Introduction states it outright and cites Merle d''Aubigne. No one tells it from his own
+  witness, and no dated text of the time tells it. It is attributed to a specific
   hymn and moment but resting on collected/traditional transmission rather than direct documentation,
   exactly CF V7.4''s Tier 3 definition. It is not hagiographic in witt-S04''s specific sense (no miracle
   sequence, no death-as- completion structure), but Doc_09 correctly places it in Tier 3 for a different
@@ -64,10 +67,9 @@ text: >-
   Wittenberg's first hymn-book, printed in 1524, held eight hymns. Four were Luther's own, and three were
   by Paul Speratus. One of those three was "Es ist das Heil uns kommen her."
 
-  The tradition Bacon's Introduction relates - and relates only as tradition, in his own words, not as
-  a thing he had witnessed or found documented - is that this same hymn was once sung beneath Luther's
-  own window by a wanderer down from Prussia, and that the singing moved Luther deeply. Bacon points to
-  a trace that seems to bear this out: in the 1524 "Eight Songs," Luther's three versions of Psalms are
+  Later tellers relate that this same hymn was once sung beneath Luther's own window by a wanderer down
+  from Prussia, and that the singing moved Luther deeply. They tell it without a date, and none of them
+  saw it. One later editor points to a trace that seems to bear this out: in the 1524 "Eight Songs," Luther's three versions of Psalms are
   all set to this tune. That shows only that Luther used the tune. It does not show that any singer stood
   beneath his window.
 
@@ -82,10 +84,10 @@ telling: 'Wittenberg''s first hymn-book was printed in 1524, and it held eight h
   A tradition tells of an unnamed wanderer who came down from Prussia. He stood beneath Luther''s window and sang
   Speratus''s hymn, and the singing moved Luther deeply.'
 absent_detail: No date, no name for the singer, and no one else tells that the scene happened at all - only the tradition itself. No text of ours states that the wanderer and Speratus were the same person.
-modern_contrast: A modern reader given this story as "Speratus sang under Luther's window" would be hearing
+modern_contrast: A modern reader given this story as Speratus singing under Luther's window would be hearing
   a tidier tale than the source actually tells. The source's own wanderer is anonymous; only the hymn
   is Speratus's. What the tradition actually preserves is smaller and more honest about its own limits
-  than that tidier version - a hymn's felt power on one unnamed listener's account, not a meeting between
+  than that tidier version - a hymn's felt power on Luther, sung by an unnamed wanderer, not a meeting between
   two named men.
 use_note:
   means: "A tradition relates, without date, name or confirmation, that a Prussian wanderer sang Speratus's hymn under Luther's window and moved him deeply."
@@ -94,20 +96,5 @@ use_note:
     - "a claim that the singer was Speratus himself, since the text names only 'a wanderer from Prussia'"
     - "the hymn's vernacular purpose"
   years: {from: 1524, to: 1546}
-  status: reviewed
+  status: provisional
 ---
-Converted at B-4 from Doc_09 witt-S10 (witt_Doc_09_Story_Inventory.md SS2), with one disclosed
-refinement: Doc_09's own framing names Speratus as the wanderer under the window; this record's own
-direct re-reading of the vendored text (cic/texts/luther_hymns_bacon-allen.txt, lines 100-113 and
-685-696) found the wanderer named only as "a wanderer from Prussia," with Speratus named exclusively as
-the hymn's author - so this record narrates the anecdote at the narrower, more cautious identification
-the primary text itself supports, the same discipline the Gallic precedent applied when an editorial
-place-name (Amiens) was excluded from a story's own narrated text because the primary author's own
-words did not supply it. This is a narrowing of how the anecdote is narrated, not a disagreement with
-Doc_09's tier or confidence assignment, both of which are carried forward unchanged. Source Registry
-(Native, Secondary).
-
-Register note: close-third-person throughout; the anecdote is repeatedly marked as "the tradition" or
-"related," never narrated as settled fact.
-
-FEC / GRAVITY LINKAGE (closed at B-5): the connection this record's own Doc_09 entry named above is now a real relations[] entry in this file's frontmatter -- associated-with to G11 (German for the people: vernacular teaching and singing, Latin retained for the learned [SUPPORTING]) -- with the reciprocal edge declared on each gravity record itself (witt.gravity.*), exactly as this note said it would when B-5 ran. No longer parked.

@@ -17,7 +17,8 @@ sources:
   - {source_id: don.story.bagai-reconciliation, locus: "the decree and the reception without repetition", license: public-domain}
   - {source_id: don.story.council-of-cirta, locus: "the question turned back on the presider, the matter reserved to the Lord, the assembly sitting down", license: public-domain}
   - {source_id: don.story.gesta-apud-zenophilum, locus: "Purpurius's, Fortis's and Sabinus's letters read into the record", license: public-domain}
-  - {source_id: don.story.tyconius-condemnation, locus: "the argument, the order never to preach it again, the cutting off", license: public-domain}
+  - {source_id: don.story.tyconius-condemnation, locus: "the argument, the bishop's letter of rebuke and warning, the condemnation that is only reported", license: public-domain}
+  - {source_id: don.source.augustine-answer-to-petilian, locus: "Book I, ch. 1 (section 2), the doctrine in Petilian's own clause; chs. 10-13, the Bagai decree quoted and Felicianus and Praetextatus taken back under Optatus Gildonianus with soldiers (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 15367-15368, 15511-15514, 15521, 15547-15548)", license: public-domain}
 canon_question_id: _fleet.canon.f6-i-02
 tags: [contested, hard-places]
 exchange:
@@ -30,15 +31,14 @@ exchange:
 
 
     The first is that we never settled our own rule against ourselves. We
-    said, for a century, without qualification, that a sacrament from a
+    said, for a century, without qualification, that a baptism from a
     broken line is nothing and must be given again. Then three hundred and
     ten of our bishops condemned a breakaway party at Bagai in language
     about shipwrecked men whose bodies cover the shore and cannot find so
     much as burial — and afterwards took two of those same condemned bishops
-    back into office without baptizing or ordaining either one again. One of
+    back into office without a new ordination, and the people they had baptized were not baptized again. One of
     our own bishops, Optatus Gildonianus, came with soldiers to see it done.
-    We can show you no line from anyone on our side explaining how those two acts fit together, and we were not hiding it: the exception sits in the acts of our councils, in the same documents where the doctrine is at its
-    most absolute. We seem to have been able to hold both without feeling we
+    We can show you no line from anyone on our side explaining how those two acts fit together. It was not done in secret: our bishop came with soldiers, and Augustine tells it in the same book that gives our doctrine at its most absolute. We seem to have been able to hold both without feeling we
     owed anyone a reconciliation of them.
 
 
@@ -59,32 +59,5 @@ exchange:
 
 
     And underneath all three: a man among us argued from Scripture that the
-    church is spread across the whole earth. Our own bishop told him never
-    to preach it again. He did not recant and he did not leave. It is
-    reported that we cut him off, and we never took him back.
+    church is spread across the whole earth. Our own bishop wrote to rebuke him and warned him not to preach it. He did not leave us. It is reported that a council of ours condemned him.
 ---
-Worked exchange for F6-I, the cell this world answers most strongly - and
-worth saying why, since it is the opposite of the usual reason. This
-world's failures are its best-documented material, because what its
-opponents chose to preserve was precisely its unresolved internal
-contradictions (`don.dw.what-we-never-settled`'s own note).
-
-Every claim greppable and every one of them a document rather than a
-hostile characterization that could be discounted: the Bagai decree and
-the reception without repetition are `don.story.bagai-reconciliation`;
-the unfinished purity question is `don.story.council-of-cirta`; the
-letters read into the record are `don.story.gesta-apud-zenophilum`; the
-silenced interpreter is `don.story.tyconius-condemnation`.
-
-Cirta is handled exactly as the craft record's `cirta` note requires -
-no ruling reached, the question turned back on the presider, the matter
-reserved and the assembly sitting down - and it is offered here as a
-complication in our own history, which is the only use of it this world's
-construction record permits.
-
-The synthesis in the first paragraph ("able to hold both without feeling
-we owed anyone a reconciliation") is `don.core.donatism`'s own
-formation_logic, which the world_core already flags as this build's
-judgment rather than a claim any single source makes; it is carried in
-the same hedged shape here ("we seem to have been able to") rather than
-stated as something anyone among us said.

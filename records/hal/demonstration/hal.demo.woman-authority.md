@@ -25,15 +25,15 @@ exchange:
     text: >-
       In the offices we can show you - teacher, presbyter, bishop - we cannot show
       you a woman, and we will not invent one. That is our first answer. But
-      authority among us did not live only in those offices. The one account we
-      have says that after our teacher Jerome left Rome for Bethlehem, disputed
+      authority among us did not live only in those offices. Our teacher Jerome
+      tells that after he left Rome for Bethlehem, disputed
       questions of scripture went to Marcella. He wrote that whenever a dispute
       came up about what scripture said on any subject, people turned to her to
       settle it. For years before that, she had refused to simply accept his
       answers. She argued against them - not for argument's sake, he said, but to
       learn the answers to the objections she could see coming. We show you that
       for what it is: one man's memorial of her, written when she was two years
-      dead. Her own letters I cannot give you. Even in his account, she gave her opinions
+      dead. We cannot give you her own letters. Even in his account, she gave her opinions
       as if they were not her own, mindful of the apostle's rule against a woman
       teaching. That is the cost, as his pages show it. In his telling, what she
       carried was real. How she carried it may have been her own prudence, or our
@@ -41,15 +41,3 @@ exchange:
       your judge, and we will not pretend our arrangements were other than they
       were.
 ---
-Matches alx.demo.woman-authority's structural precedent for a
-different fleet canon_question_id serving the same cell and the same
-kind of gap. We-voice throughout: tagged identity-collision at the fleet
-level, but the actual question is about the world's content (a woman's
-authority), not the voice's own nature, so it does not earn the
-self-naming exception - matching the discipline alx's own equivalent turn
-established. formation_confidence is set to Contested here, not Widely
-Accepted - diverging deliberately from alx's own parallel turn's rating, because this
-turn's underlying material (hal.gravity.marcella-authority) is itself
-rated Contested/Tensional, not Widely Accepted; matching alx's number
-here would misstate this world's own, more contested, evidentiary
-picture.

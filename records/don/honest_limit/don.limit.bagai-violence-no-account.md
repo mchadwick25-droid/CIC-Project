@@ -16,7 +16,13 @@ confidence:
 sources:
 - source_id: don.source.augustine-correction-of-donatists-letter-185
   locus: the near-fatal attack on the Catholic bishop Maximianus of Bagai, 404 -- one of the specific,
-    named hostile allegations this record cannot confirm, deny, or contextualize from our own side
+    named hostile allegations this record cannot confirm, deny, or contextualize from our own side (Letter
+    185, secs. 26-27; cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19634-19645)
+  license: public-domain
+- source_id: don.source.augustine-answer-to-petilian
+  locus: Answer to the Letters of Petilian II.84 (sec. 184) -- Crispinus of Calama, having bought a farm,
+    put eighty souls through a second baptism, groaning under terror (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 17444-17447)
   license: public-domain
 relations:
 - type: associated-with
@@ -25,9 +31,9 @@ relations:
   target: don.dw.becoming-one-of-us
 statement: 'You ask whether we ever failed to hold our own people accountable for real harm. There are
   specific, named charges against us: a bishop beaten and nearly killed at Bagai; a converted presbyter
-  dragged from his house and beaten; men said to have been forced back to our own washing against their
-  will. These are not vague rumors -- they are dated, specific, and come from named men who say they witnessed
-  or suffered them. I cannot tell you our own side of any of them. I can show you no account from inside our own communion, answering these charges in our own words. I will not build you one out of what is
+  dragged from his house and beaten; people on a farm said to have been made to take our washing against
+  their will. These are not vague rumors. They name places and people. Our opponents bring
+  them, and say some were done to their own bishop and clergy. I cannot tell you our own side of any of them. I can show you no account from inside our own communion, answering these charges in our own words. I will not build you one out of what is
   not there.'
 why_sources_cannot_answer: 'Doc_09_Story_Inventory.md SS8 item 3 states this finding in full: hostile
   sources record ''specific, dated allegations'' -- the forced rebaptism of the ''Mappalians'' (Augustine,
@@ -43,13 +49,10 @@ nearest_material:
 - don.gravity.circumcellion-agonistici
 - don.contested.circumcellion-character
 use_note:
-  means: "No Donatist answer can be shown to specific, dated charges of violence, such as the near-fatal 404 attack on a bishop at Bagai, and none is supplied."
+  means: "No Donatist answer can be shown to specific charges of violence, such as the near-fatal 404 attack on a bishop at Bagai, and none is supplied."
   not_for:
     - "a claim that the charges of violence are vague rumors"
     - "a claim that anyone can show an account from inside the communion answering these charges"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Celled to F3-P ('Did your churches ever fail to hold their own people accountable for real harm -- and if so, what happened?') -- a direct match for exactly the shape of question this world's own record cannot answer from the inside. Distinguished from don.contested.circumcellion-character (a genuine, already-built scholarly contest over the group's typical CHARACTER and SCALE, register etic) -- this record's own limit is narrower and different in kind: not whether the hostile portrait is overstated, but whether THIS WORLD'S OWN RECORD can speak, in its own voice, to these SPECIFIC, dated, named episodes at all. It cannot, on either question. Per Doc_09 SS8 item 3's own discipline (quoted above), this record's own statement does not itself narrate the specific allegations' content in a way that could be mistaken for this world confirming, denying, or minimizing them -- it names the limit, once, at the level of generality Doc_09 itself uses. relations[] carries one edge, to don.gravity.circumcellion-agonistici (the D-A gravity this limit's own subject matter falls under) -- reciprocal edge added directly to that file after this script runs. No relations[] edge to don.contested.circumcellion-character specifically (a different claim, sourced and reasoned differently); nearest_material lists it instead, per that field's own job.
-
-`don.dw.becoming-one-of-us` cross-references the Mappalian/Crispinus charge this record already names, naming only that such a charge exists and pointing here for it, following the same discipline this record sets. This record's own text is unchanged.

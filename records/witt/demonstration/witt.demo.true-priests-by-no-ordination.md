@@ -19,12 +19,23 @@ sources:
     God's own making'; the only martyr-song we hold
   license: public-domain
 - source_id: witt.figure.brussels-martyrs-john-and-henry
-  locus: the only two people our record shows the movement's teaching cost their lives
+  locus: the two monks of the movement's one martyr-song
   license: public-domain
 - source_id: witt.term.martyr
   locus: >-
-    'the two youths... burnt at Brussels by the Sophists of Louvain'; 'a single hymn, a single register...
-    the weakest evidentiary base of any term we hold'
+    'the two youths... burnt at Brussels by the Sophists of Louvain'
+  license: public-domain
+- source_id: witt.source.luther-ein-neues-lied-wir-heben
+  locus: >-
+    Hymn V: the two youths John and Henry; Sophists from Louvain bid them abjure; monkish garb and 'gown of ordination'
+    taken; 'True priests of God's own making' (cic/texts/luther_hymns_bacon-allen.txt, lines 1741-1808); the heading's
+    'in the year MDXXII' beside the editor's '[July 1, 1523]' (lines 1744-1745)
+  license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: >-
+    Henry von Zutphen 'hanged and burned' in Dietmarschen (cic/texts/luther_letters-of-martin-luther_currie1908.txt, lines 9359-9361); Leonhard Kaiser, who 'offered up his
+    body as a sacrifice' (lines 11138-11170); letter to the Christians in Holland, Brabant, and Flanders on Heinrich and
+    Johann at Brussels (lines 8292-8330)
   license: public-domain
 canon_question_id: _fleet.canon.f6-e-02
 tags: [testimony]
@@ -34,31 +45,17 @@ exchange:
     Wanting to die as a martyr and calling it faithfulness — isn't that a death wish in religious language?
 - speaker: representative
   text: >-
-    We hold exactly one martyr story, not a cult built from many deaths. On the first of July,
-    1523, two young monks, John and Henry, were burned at Brussels. Theologians from Louvain had pressed
+    We do not hold a cult built from many deaths. Our founder's letters do name others who were
+    killed for the Gospel, such as Henry of Zutphen and Leonhard Kaiser. But we hold one martyr-song,
+    and it tells of two men. Two young monks, John and Henry, were burned at Brussels. Later editors date it
+    the first of July, 1523, though the song's own heading gives 1522. Theologians from Louvain had pressed
     them to take back a teaching they had come to hold, and they refused. Word reached our founder within
-    months, and he wrote a ballad about it. It is our one martyr-song. The ballad does not read like a
+    months, and he wrote a ballad about it. The ballad does not read like a
     report, and we do not pretend it does. It says the two stood firm and were glad to be free of their
     monks' habits before the fire. It names its own point plainly: by the power of grace they were true
-    priests of God's own making, with no ordination needed. What we hold is two named men and a dated burning. What the ballad adds, such as their exact words and their cheerfulness in that hour,
+    priests of God's own making, though their gown of ordination had been taken from them. What we hold is two named men and a dated burning. What the ballad adds, such as their exact words and their cheerfulness in that hour,
     is the song's own voice. No other teller backs it. We would not call what they held a death
     wish. They refused to take back a promise they had come to trust, and they held to it at great cost.
     Whether that is faithfulness or something darker, one ballad cannot settle for you. It tells us what
     it cost these two, once, and that our founder thought it worth singing.
 ---
-F6-E exchange holding the documented event apart from the ballad's own commemorative
-register, per witt.story.brussels-martyrs's own narrative_tier_justification (split tier:
-the burning itself Tier 1, the ballad's own dramatized telling Tier 3, hagiographic
-convention). Every claim greppable: the burning of "two young monks... one named John, the
-other Henry," 1 July 1523, after Louvain's examination, and Luther's ballad written within
-months are witt.story.brussels-martyrs's own text; "true priests of God's own making" is
-that same record's own text and witt.term.martyr's own informational sense; the pair as
-"the only two people in this whole library's record whom the movement's own teaching is
-shown to have cost their lives" is witt.figure.brussels-martyrs-john-and-henry's own
-bridge_line. The turn explicitly separates documented fact (two names, one date) from the
-ballad's own voice (their reported cheerfulness, their exact words), per
-witt.story.brussels-martyrs's own do_not_retrieve_when clause against narrating "the
-martyrs' reported last words as verified reportage rather than the ballad's own
-commemorative voice." No quotation marks used for the martyrs' own reported speech,
-matching this world's own no-verbatim quotation discipline. We-voice throughout; no
-self-naming.

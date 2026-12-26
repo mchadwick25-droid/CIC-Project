@@ -8,13 +8,13 @@ register: emic
 canon_cells:
 - F3-I
 use_note:
-  means: "Augustine tells his people that many of them will one day dispense the Lord's food, and that he once stood where they stand."
+  means: "Augustine tells his people that many of them will one day dispense the Lord's food, and that he was once where they are now."
   not_for:
     - "a claim about when or how Augustine was ordained"
     - "a claim that it describes an ordination rite"
     - "a claim that 'dispensers' means machines or pharmacists"
   years: {from: 395, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -52,11 +52,10 @@ speaker_or_author: lpc.figure.augustine
 license: verbatim
 modern_lens_note: 'A modern listener may hear ''dispensers'' as machines or pharmacists. The Latin word,
   dispensatores, means stewards who hand out the household''s rations, and Augustine uses it of the work
-  of the office. He sets the distance between bishop and hearers as small: he once sat where they sit,
+  of the office. He sets the distance between bishop and hearers as small: he was once where they are now,
   and he says he is speaking to many who will one day be bishops.'
 modern_rendering: For how many among this people will one day be stewards! I too was once where you are
   now. Now I am seen measuring out food to my fellow servants from this higher place. A few years ago
   I was in a lower place, receiving food with my fellow servants. I am speaking now as a bishop to lay
   people. But I know that I am speaking to many who will one day be bishops too.
 ---
-Augustine, Sermon 51 in the NPNF numbering (101 in the Maurist numbering), section 4. English at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 16779-16780. Latin at cic/texts/augustine_sermones-1-340-lat_migne-pl38.txt, lines 42457-42464 (OCR text; the sermon starts at line 42253). The passage opens in the middle of an argument. In the English, 'dispensers' translates dispensatores, the stewards of the household who give out rations; 'from this higher place' is the raised seat from which he speaks. The Latin has the plural, 'we were' and 'we received'; the English has the singular. 'Bishop to lay-men' is exact. The sermon carries the gravity lpc.gravity.pastoral-office-flock-keeping.

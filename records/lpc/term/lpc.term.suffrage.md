@@ -21,7 +21,7 @@ use_note:
     - "a claim that both phases share one word for it, when it is a pattern named from different figures and words"
     - "a claim that Augustine's episcopate came by the people's choice alone"
   years: {from: 246, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -35,17 +35,22 @@ sources:
 - source_id: lpc.source.cyprian-epistles
   locus: Epistle XXXIX -- 'your suffrage and God's judgment,' against a rival faction's 'ancient venom';
     verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 32372-32373;
-    Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 5904-5906
+    Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 5904-5906; Epistle LXVII 5 --
+    the episcopate conferred 'by the suffrage of the whole brotherhood' and by the sentence of the bishops
+    assembled; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 37556-37570
   license: public-domain
 - source_id: lpc.source.pontius-life-and-passion-of-cyprian
   locus: Pontius's Life of Cyprian, a third, non-episcopal witness -- 'by the judgment of God and the
-    favour of the people, he was chosen to the office of the priesthood and the degree of the episcopate while still a neophyte'; and, on 'even against his wishes', 'he humbly withdrew, giving place to men of older standing' with the crowd 'besieging the doors of the house'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 27817-27840
+    favour of the people, he was chosen to the office of the priesthood and the degree of the episcopate while still a neophyte'; and, on 'even against his wishes', 'he humbly withdrew, giving place to men of older standing' with the crowd 'besieging the doors of the house'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 27817-27840; Pontius 12 -- Cyprian 'had chosen me among his household companions to a voluntary exile'; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 28055-28057
   license: public-domain
 - source_id: lpc.source.augustine-general-correspondence
   locus: Letters XXXI and CCXIII carry Augustine's own accounts
   license: public-domain
 - source_id: lpc.source.possidius-vita-augustini-weiskotten1919
-  locus: Possidius's Vita, read in full; chapters IV and VIII carry Augustine's own two offices
+  locus: Possidius's Vita, read in full; chapters IV and VIII carry Augustine's own two offices; Chapter IV --
+    the people laid hands on him and demanded his ordination as presbyter while he wept; cic/texts/possidius_vita-augustini_weiskotten1919.txt,
+    lines 1802-1824; Chapter VIII -- all who heard clamored for it, he refused while his bishop lived,
+    and under compulsion he yielded; cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 2124-2146
   license: public-domain
 retrieval:
   tier: 2
@@ -64,28 +69,27 @@ false_friend:
 - the right to vote, with an expected franchise, a ballot, and a fixed procedure
 senses:
   informational: 'Cyprian''s own word for what elected him is ''your suffrage and God''s judgment,'' set
-    against a rival faction''s ''ancient venom.'' A deacon who knew him reports the same thing from outside:
+    against a rival faction''s ''ancient venom.'' Pontius, who knew him and went with him into exile, reports the same thing from outside:
     chosen ''by the judgment of God and the favour of the people... while still a neophyte.'' The pattern
     recurs in the second phase but not identically: Augustine was seized into the presbyterate at Hippo
     against his own wishes; his episcopate came by his predecessor''s designation and consecration, and,
     at the same event, by the acclamation of all who heard it, which he refused before yielding under
     compulsion. This is the entry point of the flock: how a man acquires the charge he will then be answerable
-    for, and why our authority carries an obligation running back toward the people.'
+    for.'
   evidential: Epistle XXXIX is directly quoted and re-verified at source; Pontius's Life of Cyprian is
     a third, non-episcopal witness, likewise re-verified; Letters XXXI and CCXIII carry Augustine's own
     accounts. Possidius's Vita has been read in full, and chapters IV and VIII are what this entry's own
     account of Augustine's two offices rests on. The pattern is attested through different figures and
     different words, at the same office in both phases, not one recurring term.
   translational: A modern listener will hear 'suffrage' as the right to vote, and expect a franchise,
-    a ballot, and a procedure. We mean neither. A corporate acclamation that carries real constitutive
-    force, in a community where the man acclaimed is expected to resist and where an organized faction
-    can oppose without stopping it.
+    a ballot, and a procedure. We mean neither. We mean the people's acclaim. With God's judgment and
+    the bishops, it truly puts a man in office. The man acclaimed may resist, as Cyprian and Augustine
+    both did. A faction worked against Cyprian's election, but it did not stop it.
   heard_today: A modern listener will hear 'suffrage' as the right to vote, and expect a franchise,
     a ballot, and a procedure.
-  meant_here: We mean a corporate acclamation that carries real constitutive force, in a community where
-    the man acclaimed is expected to resist and where an organized faction can oppose without stopping
-    it.
+  meant_here: We mean the people's acclaim. With God's judgment and the bishops, it truly puts a man
+    in office. The man acclaimed may resist, as Cyprian and Augustine both did. A faction worked against
+    Cyprian's election, but it did not stop it.
 quick_meaning: For us, suffrage is the voice of the people that puts a man into office. It can go against
   his own wishes.
 ---
-Derived from Doc_03 and Doc_06 §2 and Lexicon-Chunks/lpclex011_suffrage.md.

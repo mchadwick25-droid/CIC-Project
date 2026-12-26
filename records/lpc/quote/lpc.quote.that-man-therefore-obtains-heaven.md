@@ -11,10 +11,10 @@ use_note:
   means: "Augustine tells Nectarius that only the way that actually arrives gets a person to heaven, not every way that aspires to it."
   not_for:
     - "a claim about what Augustine thought of any one named religion"
-    - "a claim about what happens after death to people who followed another way"
+    - "a claim about the final lot of any one person who followed another way"
     - "a claim that Augustine speaks here for every Christian in his world"
   years: {from: 409, to: 409}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -32,7 +32,7 @@ retrieval:
   - participant asks whether every religion leads to heaven
   prefer_instead: []
 claim_guards:
-- The passage speaks of ways, not of any person; the speaker must not judge a person of another religion from it.
+- The passage speaks of ways and of those who walk them in general, not of any one person; the speaker must not judge a person of another religion from it.
 relations: []
 text: "That man, therefore, obtains heaven who walks in the way which not only aspires thitherward, but actually brings him thither, separating himself from others who keep to the ways which aspire heavenward without finally reaching heaven."
 speaker_or_author: lpc.figure.augustine
@@ -47,4 +47,3 @@ modern_rendering: 'So the man who reaches heaven is the one who walks the way th
   but actually brings him there. He parts from others, who keep to the ways that aim at heaven but never
   in the end reach it.'
 ---
-Augustine, Letter CIV, To Nectarius, section 12. English in the NPNF translation at cic/texts/npnf101_augustine-confessions-letters.xml, lines 42243-42264.

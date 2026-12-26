@@ -28,11 +28,14 @@ sources:
   locus: Christian Liberty's own paradox
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
-  locus: the Eight Wittenberg Sermons -- faith as the one 'must'
+  locus: the Eight Wittenberg Sermons -- faith given as an example of a 'must' (first sermon, 'Must' and 'Free'); 'a faith without love is not enough' (first sermon, after the sidenote Love)
   license: public-domain
 - source_id: witt.source.luther-large-catechism
   locus: >-
     the Large Catechism -- our own caveat against a bare 'faith alone' with nothing to stand on
+  license: public-domain
+- source_id: witt.source.luther-small-catechism
+  locus: the Small Catechism, the Sacrament of the Altar -- whoever believes 'Given for you' is really worthy and well prepared
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: the Augsburg Confession IV, XX
@@ -99,11 +102,12 @@ senses:
     highest, the most precious of all good works is faith in Christ,'' and every other good work receives
     its goodness from it, like a loan. Our confession says it before the Emperor: ''men cannot be justified
     before God by their own strength, merits, or works, but are freely justified for Christ''s sake, through
-    faith.'' It is not ''merely a knowledge of history... but to assent to the promise of God''; it comes
+    faith.'' It is not ''merely a knowledge of history''
+    but ''to assent to the promise of God''; it comes
     from outside -- ''faith is conceived from the Word''; ''faith cometh by hearing'' -- and its object
     is always a promise. In the parish we preach it as received: ''whosoever will put his trust in Him,
-    should be free from sin and a child of God,'' with the immediate warning that ''a faith without love
-    is not enough -- rather it is not faith at all.'' In the sermons it is the one ''must'': ''that which
+    should be free from sin and a child of God,'' with the warning, later in the same sermon, that ''a faith without love
+    is not enough--rather it is not faith at all.'' In the sermons faith is given as an example of a ''must'': ''that which
     necessity requires, and which must ever be unyielding.'' And in our own household catechism we state
     our own caveat against our own formula: our radicals ''assert that faith alone saves, and that works
     and external things avail nothing'' -- but ''faith must have something which it believes... upon which
@@ -111,7 +115,7 @@ senses:
     the bread, the absolution.'
   evidential: Found in the founder's treatises, sermons, household
     catechism, and both confessional documents.
-  personal: 'Nearly everything else we hold presupposes this word: what works receive their goodness from,
+  personal: 'Much else we hold rests on this word: what works receive their goodness from,
     what a sacrament is used by, why the conscience can be at rest, and what makes one worthy at the table.
     Our own confession can say the whole doctrine ''is to be referred to that conflict of the terrified
     conscience.'''
@@ -130,8 +134,5 @@ use_note:
     - "justification's technical shape"
     - "the free-will question"
   years: {from: 1520, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 2.1 (faith / 'faith alone', Tier 1, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][DR][TC][RT]. Author Gravity: none -- both voices, every register. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

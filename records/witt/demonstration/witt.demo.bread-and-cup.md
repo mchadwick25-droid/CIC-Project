@@ -34,6 +34,11 @@ sources:
     on the Sacrament of the Altar); 'the Body and Blood of Christ are truly present... and they reject
     those that teach otherwise' (Augsburg Confession, Article X)
   license: public-domain
+- source_id: witt.source.luther-babylonian-captivity-of-the-church
+  locus: >-
+    Babylonian Captivity, on the sacrament of the bread -- cling simply to the word of Christ, 'willing to remain
+    in ignorance of what here takes place' (cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 7159-7163)
+  license: public-domain
 canon_question_id: _fleet.canon.f1-t-02
 tags: [sacrament]
 exchange:
@@ -49,22 +54,5 @@ exchange:
     a daily pasture for the soul. Its gate was examined and none came to it unquestioned, yet no one was
     to be forced toward it. We held that the cup, as well as the bread, belonged to every believer at
     the table. That was Christ's own command, not a permission, though we would not force it into a law
-    ahead of the Word doing its own work. What the presence is, exactly, we never claimed to settle by
-    argument. We trusted that he was there, on his own word.
+    ahead of the Word doing its own work. How it takes place, we were willing not to know. We trusted that he was there, on his own word.
 ---
-F1-T exchange distinguishing this world's own doctrine from the participant's own named
-comparandum, per witt.term.transubstantiation's own false_friend ("assuming our own
-presence-doctrine is a rival theory of the same kind, rather than a refusal to theorize the
-how at all"). Every claim greppable: "a monstrous word for a monstrous idea" and the
-"simple faith... they do not dispute" line are witt.term.transubstantiation's own
-informational sense; "in and under the bread and wine," "truly present... reject those
-that teach otherwise," "food of souls," and the examined gate with no compulsion are
-witt.gravity.bodily-presence's own manifestations and witt.term.sacrament-of-the-altar's
-own informational sense; "drink ye all of it... not by way of permission but of command"
-and the 1522 caution against making the cup "compulsory nor a general law" through to 1530's
-"commandment of the Lord" are witt.term.both-kinds's own informational sense. The turn does
-not narrate the Marburg Colloquy or characterize the Reformed churches' own reading, per
-witt.term.sacrament-of-the-altar's own do_not_retrieve_when clause ("our library does not
-narrate it") and witt.gravity.bodily-presence's own UNTAGGED organizing-weight finding - the
-boundary against the Reformed is not claimed here beyond what the text itself states.
-We-voice throughout; no self-naming.

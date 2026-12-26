@@ -63,9 +63,9 @@ modern_rendering: >-
 speaker_or_author: Augustine of Hippo, writing after the sack of Rome
 license: verbatim
 modern_lens_note: >-
-  'Happy' translates beatus and means blessed or truly well-off, not cheerful. 'Worshippers of demons'
-  is Augustine's standard term for pagans, and the sting is deliberate - he is saying pagan emperors
-  got everything Christians boast of in theirs.
+  'Happy' means blessed or truly well-off, not cheerful. 'Worshippers of demons' is Augustine's term
+  for pagans. He grants that some pagan rulers got these same gifts of long rule and victory. So such
+  gifts are not what makes an emperor happy.
 retrieval:
   tier: 2
   retrieve_when:
@@ -80,30 +80,5 @@ use_note:
     - "a claim that 'happy' means cheerful rather than blessed"
     - "a claim that Augustine counts worldly success as the mark of a blessed Christian emperor"
   years: {from: 415, to: 415}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored file at npnf102 line
-11054, chapter number read from the markup's own n="24" attribute.
-
-DISCLOSED ELISIONS (superseded by the fix below): the discipline the milan-edict record's review
-established named three cuts here, but undercounted the third - the "if" list actually kept only 4 of
-12 clauses, not 6, and one kept clause was itself silently abridged mid-clause.
-
-The quote carries the chapter's own full sentence - Augustine's own
-single sentence, with all twelve "if" clauses in their original order
-and wording, through the sentence's own natural close ("the sacrifices
-of humility, contrition, and prayer"). This gives the list in full
-rather than a curated sample, without adding anything from outside it or
-changing what the record's own gloss argues: pagan emperors matched
-every conventional measure of success; what's left, for Augustine, is a
-list of restraints. The full chapter is at the locus and is short.
-
-WHY THIS QUOTE AND NOT A WARMER ONE. This world's registry is otherwise
-almost entirely composed of people who approved of the alliance, writing
-from inside it - Eusebius above all, whose figure record this world
-carries. Augustine is inside it too and takes it apart: every measure of
-imperial success the Christian empire congratulated itself on is
-conceded to the pagans in one sentence, and what is left is a list of
-restraints. It is the period's own answer to its own triumphalism, and
-without it this world only argues with the alliance from the outside
-(Ambrose) or not at all.

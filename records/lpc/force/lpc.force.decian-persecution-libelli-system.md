@@ -17,10 +17,15 @@ confidence:
     and De Lapsis (row 2, Confidence B); no divergence flagged for this force''s own bare occurrence.'
 sources:
 - source_id: lpc.source.cyprian-epistles
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: Epistle LI (to Antonianus) 13-14, those who received certificates set beside those who sacrificed,
+    going or sending to the magistrate and paying a price, lines 33674-33715; Epistle LXXXI (to Successus),
+    Valerian's rescript that bishops, presbyters and deacons be punished at once, lines 41160-41176;
+    cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml
   license: public-domain
 - source_id: lpc.source.cyprian-de-lapsis
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: On the Lapsed 4, the shepherd chiefly wounded in the wound of his flock, lines 43720-43730; 8,
+    they ran to the market-place of their own accord, lines 43828-43840; 27, the certificate as the
+    profession of one who denies, lines 44356-44366; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml
   license: public-domain
 - source_id: lpc.source.tertullian-de-pudicitia
   locus: On Modesty (De Pudicitia) XXII, adulterers and fornicators who seek peace from imprisoned martyrs;
@@ -44,38 +49,35 @@ relations:
 name: The Decian Persecution and the *libelli* System (250)
 kind: initiating
 description: >-
-  The Decian persecution was the first empire-wide persecution to be enforced in a planned way. It worked
-  through certificates recording that the holder had sacrificed. It did not mainly demand that Christians
-  give up their faith. It demanded a recorded act of compliance. A person could get one by performing
-  the sacrifice, or by paying to have it recorded. We know this from Cyprian's crisis correspondence and
-  from his De Lapsis.
+  The Decian persecution worked through certificates recording that the holder had sacrificed. Cyprian
+  counted the certificate itself as a denial of Christ. Some people sacrificed. Others never touched the
+  sacrifice. They went, or sent someone, to the magistrate and paid a price for a certificate that said
+  they had. We know this from Cyprian's crisis correspondence and from his De Lapsis.
 
 
-  It was felt less as an attack from outside than as a table emptied one certificate at a time. The demand
-  reached each person alone. It sorted the congregation into those who had stood and those who had not.
-  Both groups still belonged, still in the room. Cyprian wrote that when the flock is wounded, it is the
-  shepherd who is wounded most.
+  Cyprian grieved over those who fell of their own accord. Many ran to the market-place before they were
+  even seized. The demand reached into households. It sorted the congregation into those who had
+  stood and those who had not. Cyprian still counted the fallen among his brethren. He wrote that when
+  the flock is wounded, it is the shepherd who is wounded most.
 
 
-  This force made common the group that the whole penitential system exists to deal with. In one year,
-  many lapsed and many confessors stood in one congregation. The certificate was a new way to fall. The
-  pattern was not new, though. Tertullian, in On Modesty, already tells of sinners who ask imprisoned
-  martyrs for peace. So the force produced two things at once. One was the ongoing contest over members
-  who had failed, and the discipline for restoring them. The other was the confessors' rival claim to
-  grant peace, which pushes against it.
+  This force filled the church with the lapsed. The penitential discipline was set up to restore them.
+  Many lapsed and many confessors stood in one congregation. The certificate was a way to fall without
+  touching the sacrifice. The pattern was not new, though. Tertullian, in On Modesty, already tells of
+  sinners who ask imprisoned martyrs for peace. So the force produced two things at once. One was the
+  ongoing contest over members who had failed, and the discipline for restoring them. The other was the
+  confessors' rival claim to grant peace, which pushes against it.
 
 
   It also sharpened the bishop's answerability, which is sharpest when his people fail. And it gave this
-  world its densest crisis vocabulary: the lapsed, reconciliation, confessor, and the certificates of
-  both kinds.
+  world its crisis vocabulary: the lapsed, reconciliation, confessor, and the certificates of both kinds.
 
 
-  The later Valerianic persecution repeated this test. By then the community had built a discipline to
-  meet it.
+  A later persecution came under Valerian. His rescript ordered that bishops, presbyters and deacons be
+  punished at once. By then the church had settled a discipline for the lapsed.
 manifestations:
-- 'the libelli: certificates recording that the holder had sacrificed, obtainable by performing the sacrifice
-  or by paying to have it recorded'
+- 'the libelli: certificates recording that the holder had sacrificed, which some obtained without sacrificing,
+  by going or sending to the magistrate and paying a price'
 - '"[I]t is the shepherd that is chiefly wounded in the wound of his flock" (Cyprian)'
 matrix_cell: 1A
 ---
-Taken from Doc_08 §3 Force 1A-1 (Cell 1A, Initiating/External). relations[] carries the gravity<->force edges (G1, G2, G8) and the force<->force edges (2B-1, 2B-2, 2A-1) named above.

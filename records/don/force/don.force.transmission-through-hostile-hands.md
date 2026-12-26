@@ -27,7 +27,12 @@ sources:
     preserve it
   license: public-domain
 - source_id: don.source.augustine-answer-to-petilian
-  locus: Petilian's words surviving only because Augustine needed them in front of a reader to refute them
+  locus: Petilian's words surviving only because Augustine needed them in front of a reader to refute them;
+    Book II ch. 1 (Petilian's letter to his fellow priests and deacons, set down under his name and answered point by point); Book III ch. 40 (Petilian's charge that Augustine had left out two words in quoting him)
+  license: public-domain
+- source_id: don.source.acta-saturnini-abitinian-martyrs
+  locus: the opening of the acts of Saturninus and his companions (the acts written down so they would not
+    fade with the passing ages, and readers who would tell holy communion from profane bidden to read them)
   license: public-domain
 - source_id: don.source.petschenig-scripta-contra-donatistas-csel51-53
   locus: the critical edition of the anti-Donatist corpus - the manuscript channel itself made visible
@@ -43,54 +48,31 @@ description: >-
   those of Optatus and Augustine, before they reached us. This is the literature of the party that
   eventually won. It was kept by institutions with every reason to keep it.
 
-  This condition is documented as this world's central evidentiary problem.
+  This condition is a real problem for anyone who would know this world.
 
-  How this world experienced this condition cannot be recovered from the sources that survive. Its
-  record does not show its own people reflecting on it directly. No Donatist chronicle of Arles
+  How we lived with this is hard for you to see now. Our own
+  people seldom speak of it. Petilian did charge Augustine with leaving out two words when he quoted
+  him. No Donatist chronicle of Arles
   survives. No Donatist administrative account of the Macarian repression survives either. What
-  survives is only the martyr cult's narrative response to that repression.
+  survives is mostly the martyr cult's narrative response to that repression.
 
-  This is a genuine absence, not a silence we have filled. We cannot know what this world thought
-  it was doing when it produced its texts. Its own view of how they would or would not survive
-  cannot be recovered from what remains.
+  This is a genuine absence, not a silence we have filled. Yet the acts of the Abitinian martyrs do say
+  why they were written, though we cannot be sure their teller was one of us. They were written down
+  so that they would not fade as the ages passed. Readers who would tell holy communion from profane
+  are bidden to read them.
 
   This pattern of transmission is the specific reason so much of this world reaches us through one
-  hostile author's concerns. Petilian's own quoted words survive only because Augustine needed
-  them in front of a reader in order to refute them. That way of preserving a text selects for
+  hostile author's concerns. Petilian wrote a letter to his clergy, and Augustine
+  answered that letter clause by clause. That way of keeping a text selects for
   what can be refuted, not for fairness.
 
   The same pattern gives the small remainder that survives on its own its value. That remainder is
-  Tyconius's Liber Regularum, the martyr texts, and the inscriptions. Together they are the single
-  most valuable kind of evidence that survives.
+  Tyconius's Liber Regularum, the martyr texts, and the inscriptions. Together they are rare and of
+  great worth to us.
 manifestations:
 - Donatist literature surviving almost entirely as quotation embedded inside its own refutations
-- Petilian visible only to the extent his opponent chose to quote him - preservation selecting for refutability,
-  not fairness
+- Petilian's letter to his clergy, answered by Augustine clause by clause inside its own refutation
 - no Donatist chronicle of Arles and no Donatist administrative account of the Macarian repression at any
   point
 - the small independently-surviving remainder made disproportionately valuable by exactly this pattern
 ---
-Re-derived from the cleared Doc_08 (Cell 2B, Force 2B-2, all three layers; the transmission
-dimension Doc_08 SS9 certifies as explicitly addressed in this cell, and synthesized fully at Doc_08
-SS6). CROSS-CELL CONNECTION (Doc_08 SS4, Connection 8, outgoing): '2B-2 -> 3B-2 - the pattern
-established during the ongoing phase, survival through the hostile party's own quotation and
-refutation, becomes definitive and irreversible once the Caecilianist party's institutional victory
-is complete: the same mechanism operating throughout the window is what locks in, at the ending,
-exactly which small remainder of this world's own voice survives independently of it.' Carried as
-precondition-for don.force.caecilianist-victory-selects-survivors, reciprocal enabled-by declared
-there. Doc_08 SS4's own reading of this connection is that transmission is not a background
-condition running alongside this world's history but a single force operating identically at the
-ongoing and ending phases, determining more than any other force in the matrix what this
-construction can now know. GRAVITY LINKAGE: NONE, and deliberately so. Doc_08's Force Index carries
-an em-dash in this force's Connected Gravities column with the parenthetical 'cross-cutting; Section
-6', and Doc_08 SS8's Proportionality Principle states that this force and 3B-2 are the required
-transmission entries, treated as cross-cutting rather than gravity-specific - 'a distinct but
-equally genuine formation impact, not a lesser one'. No gravity relation is manufactured here to
-fill that column. TRANSMISSION SPECIFICITY (Doc_08 SS6, SS8): the mechanism is named specifically,
-not generically - the Caecilianist/Catholic institutional manuscript tradition, Optatus's own
-textual tradition and Augustine's own corpus, copied and circulated by the institutions that had
-every reason to preserve arguments made in their own favor. Doc_08 SS8 discloses one genuine limit
-on that specificity, which this record keeps rather than smoothing: the mechanism by which
-Tyconius's own condemned work survived as well as it did is NOT resolved, and Doc_02 SS2 explicitly
-states it does not need to be resolved. Canon_cells left empty, matching this world's gravity and
-force records generally.

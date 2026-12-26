@@ -41,7 +41,7 @@ use_note:
     - "a description of a practiced therapeutic or disciplinary routine in the community"
     - "Clement's picture generalized as the teaching of all Alexandrian Christians"
   years: {from: 180, to: 215}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Clement, in the Instructor, a book his editor says is addressed to converts from heathenism.
   source_says: Sin goes against reason, so the Word took charge of us. Doctors heal bodies; the Word alone
@@ -51,7 +51,7 @@ reading_card:
     confidence: Documented
   contributes: It shows formation as healing by persuasion, not force.
   whose_view: Clement's picture. Ordinary believers appear only as the taught, never as authors.
-  open: How far it shaped the unlettered majority is unknown; the evidence is all literate.
+  open: "How far it shaped believers who did not read, the book does not say."
   reads_differently_today: '''Passions of the soul'' means disordered appetites that need governing. It
     does not mean enthusiasm, almost the opposite.'
   sources:
@@ -64,7 +64,3 @@ reading_card:
     open: alx.contested.ecology-wide-primacy
     reads_differently_today: alx.quote.clement-instructor, modern_lens_note
 ---
-The Paedagogus's picture of Christ as the soul's physician-teacher.
-Serves F4-I (how formation worked) and F4-P ('I can't quiet my own
-head' - the world's answer begins from a Word who treats souls).
-Verified verbatim.

@@ -38,10 +38,11 @@ modern_rendering: >-
 speaker_or_author: Abbot Piamun, as Cassian records him
 license: verbatim
 modern_lens_note: >-
-  A coenobium is a common house under one elder; an anchorite lives apart. Sarabaites, in Cassian's
-  account, are monks under no elder and no rule, living as they please - the word is a slur and he
-  means it as one. The claim that anchorites are trained in the coenobium first is contested: it is
-  how Cassian's informants ordered it, not how every Egyptian monk actually came to the desert.
+  A coenobium is a common house under one elder. An anchorite lives apart. Sarabaites, in Cassian's
+  account, are monks under no elder and no rule, living as they please. Cassian uses the name with
+  contempt and means it that way. The claim that anchorites are trained in the coenobium first is
+  contested. It is how Cassian's informants ordered it, not how every Egyptian monk actually came to
+  the desert.
 retrieval:
   tier: 2
   retrieve_when:
@@ -55,31 +56,8 @@ use_note:
   not_for:
     - "a neutral census, when it is an anchorite's argument for his own order"
     - "a fact that every anchorite first trained in a cenobium, when it is Piamun's ideal"
-    - "Sarabaites as a fair description rather than a slur"
+    - "Sarabaites as a fair description rather than Cassian's hostile account"
   years: {from: 385, to: 429}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored file at npnf211 line
-42454. The ANF's inline cross-reference "See the note on c.
-vii." follows "Sarabaites" and is excised; the ligature in "Coenobites" is
-rendered as "oe" throughout; and two colons are rendered as semicolons
-("a single Elder; and of this kind", "recesses of the desert; and in
-this order"), because a colon followed by a space is not legal inside a
-YAML plain scalar. That is the one punctuation substitution in this
-record; nothing else is altered.
-
-THIS WORLD'S OWN THREE-STRAND STRUCTURE IS THIS PASSAGE. The build
-carries Strand A (anchoritic, Pispir and the inner mountain), Strand B
-(cenobitic, Tabennesi and the Pachomian federation) and Strand C
-(semi-anchoritic, Nitria, Kellia, Scetis). That division comes from
-here. It had been resting on an unreadable corpus and on modern
-scholarship; the sentence it derives from was vendored the whole time.
-
-WHAT MAKES IT EVIDENCE RATHER THAN A DIAGRAM, and why the divergence
-note matters: Piamun is not neutral. He is an anchorite arguing that the
-anchoritic life is the higher one, to a listener who says openly that
-"in this order we also hope to gain a place." Cassian then went to Gaul
-and founded coenobia. The scheme survives because it is useful, but a
-world that presented it as a flat description would be repeating a
-recruitment argument as though it were a census.
-
+Cassian, Conferences XVIII, ch. IV, in cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 42461-42470.

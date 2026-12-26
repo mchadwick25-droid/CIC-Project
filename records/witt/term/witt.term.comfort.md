@@ -35,11 +35,13 @@ sources:
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: >-
     the Augsburg Confession -- 'consciences cannot be set at rest through any works, but only by faith'
+    (melanchthon_augsburg-confession_anon-pg275.txt, Article XX Of Good Works, lines 546-549)
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: >-
     the Apology, opening and closing its chief article -- 'this alone brings sure and firm consolation
-    to pious minds'
+    to pious minds' (melanchthon_apology-augsburg-confession_bente-dau1921.txt, Article IV, lines 552-567
+    and 1422-1429)
   license: public-domain
 retrieval:
   tier: 2
@@ -76,8 +78,8 @@ senses:
     ''this alone brings sure and firm consolation to pious minds.'' Our ''many absolutions'' are for ''comfort
     or strengthening for our conscience''; baptism is ''a gracious covenant of comfort''; our hymn sings,
     ''his precious word assureth me; my solace, my sure rock is he.'''
-  evidential: Attested at the confession's opening statement and the Apology's own chief article, both
-    opened and closed on this word.
+  evidential: We say it in our confession's article on good works, and in the Apology's own chief article,
+    which opens and closes on this word.
   personal: This is what every sacrament and absolution exists to give us -- the setting-at-rest of a
     terrified conscience by a promise, not a feeling we work up ourselves.
   translational: Do not hear 'comfort' as mere reassurance; we mean the setting-at-rest of a terrified
@@ -90,8 +92,5 @@ use_note:
     - "comfort as mere reassurance or emotional support"
     - "certainty specifically"
   years: {from: 1519, to: 1545}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 9.1 (comfort / consolation, Tier 2 ↓ from Doc_03's estimate of 1). Register emic. Doc_06 tags: [SC][DR][RT]. Author Gravity: none. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

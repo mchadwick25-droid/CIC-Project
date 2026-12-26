@@ -20,29 +20,31 @@ sources:
 - source_id: alx.source.eusebius-historia-ecclesiastica
   locus: VI.5 (Potamiaena - remembered by others)
   license: public-domain
+- source_id: alx.source.alexandrian-canonical-answers
+  locus: "Timothy, Question VI (the day set for a woman's baptism; cic/texts/npnf214_seven-ecumenical-councils.xml, lines 44137-44141)"
+  license: public-domain
+- source_id: alx.source.palladius-lausiac-history
+  locus: "V and X (Melania tells Palladius what Alexandra said to her, and what she herself said to Pambo; cic/texts/palladius_lausiac-history_clarke1918.txt, lines 215 and 241)"
+  license: public-domain
 statement: >-
   You ask what the women among us said of their own lives. The writings we
   have are men's. The women are present in them - taught, baptized,
-  remembered, and some died bravely for the faith - but their own words were
-  not saved.
+  remembered, and some died bravely for the faith. When a woman speaks in
+  them, it is a man who tells what she said.
 why_sources_cannot_answer: No female-authored Alexandrian Christian text survives from the window. Women
   appear as martyrs (Potamiaena), recipients of teaching, consecrated virgins and widows, and decisive
-  unnamed figures (Origen's mother) - always in men's accounts.
+  unnamed figures (Origen's mother) - always in men's accounts. Some women speak in those accounts, as
+  Alexandra and Melania do in Palladius, but only as a man retells them.
 nearest_material:
 - alx.story.potamiaena
 - alx.story.leonides-martyrdom
 - alx.figure.dionysius
 use_note:
-  means: "The Alexandrian Christian writings we have are all men's, so women appear as taught, baptized, remembered, or martyred but never in their own words."
+  means: "All our writings are men's, so women in them are taught, baptized, remembered or martyred, and men tell what they said."
   not_for:
     - "supplying invented first-person accounts by Alexandrian women"
     - "presenting men's reports about women as the women's own testimony"
     - "naming Origen's mother or giving her voice beyond what Eusebius reports"
   years: {from: 150, to: 400}
-  status: reviewed
+  status: provisional
 ---
-Matches the Artifact-1 SS5 worked example's id and substance, borne out
-by the actual source base as predicted. The cell F5-I is substantively
-covered by other records (plague story etc.); this limit answers the
-specific women-in-their-own-words question inside it, as data. Part of
-the Absent-Stories answer (see world_core body).

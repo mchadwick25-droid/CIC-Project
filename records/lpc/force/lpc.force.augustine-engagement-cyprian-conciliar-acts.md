@@ -19,10 +19,19 @@ confidence:
     reason.'
 sources:
 - source_id: lpc.source.cyprian-seventh-council-of-carthage
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: The Seventh Council of Carthage, the bishops met at Carthage in the kalends of September and
+    gave their judgments on heretics' baptism; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml,
+    lines 56851-56870
   license: public-domain
 - source_id: lpc.source.augustine-on-baptism-against-the-donatists
-  locus: see this record's own body text for the specific locus Doc_04/Doc_08 cite
+  locus: On Baptism, Against the Donatists I.1, the Donatists use Cyprian's authority as a prop, lines
+    10811-10824; II.1-3, Cyprian's council quoted and the earlier plenary councils corrected by later
+    ones, lines 11243-11303; VI-VII, the council's judgments examined one by one, lines 13307-15290;
+    cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml
+  license: public-domain
+- source_id: lpc.source.augustine-anti-pelagian-corpus
+  locus: Against Two Letters of the Pelagians IV.21, Cyprian cited on original sin and healing through
+    Christ; cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 17983-17999
   license: public-domain
 relations:
 - type: associated-with
@@ -42,8 +51,8 @@ relations:
 name: Augustine's Engagement with Cyprian's Conciliar Acts
 kind: ongoing
 description: >-
-  Augustine read the ruling on rebaptism made by Cyprian's council of 256, and argued at length that it
-  was wrong. He did this in On Baptism, Against the Donatists.
+  Augustine read the ruling on rebaptism made by Cyprian's council of 256, and argued at length that
+  it was wrong. He did this in On Baptism, Against the Donatists.
 
 
   From inside our church, Cyprian was a predecessor who belonged to us. We did not disown him, and yet
@@ -51,29 +60,27 @@ description: >-
   councils, the earlier are often corrected by the later.
 
 
-  No other force carries as much of our formation across the 133 years between the two bishops. From those
-  years we have read no pastoral voice of our own. This is also the one force in which we ourselves read
-  and answer Cyprian's council acts. The crossing happens through texts, not through a line of living
-  successors. It happens more than once: Augustine also cites Cyprian on grace against the Pelagians.
+  In this force we ourselves read and answer Cyprian's council acts. The crossing happens through texts.
+  Augustine reads Cyprian's letters and the judgments of his council, one bishop at a time. It happens
+  more than once: Augustine also cites Cyprian on grace against the Pelagians.
 
 
-  This engagement produces the second of our two accounts of what councils can decide: Augustine's view
-  that a council which follows can correct an earlier one. It tests, across the long gap, whether communion
-  can hold despite disagreement. It also reopens the question of whether sacraments are valid outside
-  the church's boundary.
+  This engagement gives Augustine's account of what councils can decide: a council which follows can
+  correct an earlier one. It tests, across the 133 years between the two bishops, whether communion can
+  hold despite disagreement. It also reopens the question of whether sacraments are valid outside the
+  church's boundary.
 
 
   The Donatists prompted it by citing Cyprian for themselves, so the push came from outside. But the reading,
-  the argument, and the conclusion were our own acts. The outside push decided only the timing.
+  the argument, and the conclusion were our own acts.
 
 
-  It also depended on an earlier condition. Cyprian's councils met and left written acts, and those acts
+  It also depended on an earlier condition. Cyprian's council met and left written acts, and those acts
   are what Augustine later read and argued with.
 manifestations:
 - '"[E]ven of the plenary Councils, the earlier are often corrected by those which follow them" (Augustine,
   On Baptism, Against the Donatists)'
-- Augustine reading the rebaptism ruling of Cyprian's council of 256 and arguing at length that it was
-  wrong
+- Augustine reading the rebaptism ruling of Cyprian's council of 256 and arguing at length that
+  it was wrong
 matrix_cell: 2B
 ---
-Taken from Doc_08 §3 Force 2B-4 (Cell 2B, Ongoing/Internal). relations[] carries the gravity<->force edges (G3, G5, G6) and the force<->force edges (1B-1, 2A-3, 3B-2) named above.

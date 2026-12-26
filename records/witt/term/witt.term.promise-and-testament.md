@@ -29,14 +29,18 @@ sources:
     Babylonian Captivity -- 'what we call the mass is the promise of remission of sins made to us by God'
   license: public-domain
 - source_id: witt.source.luther-large-catechism
-  locus: the Large Catechism -- prayer grounded on 'besides this command also a promise'
+  locus: >-
+    the Large Catechism -- prayer offered 'at Thy commandment and promise, which cannot fail or deceive
+    me' (Third Part, on prayer; cic/texts/luther_large-catechism_bente-dau1921.txt, lines 3118-3124)
   license: public-domain
 - source_id: witt.source.melanchthon-augsburg-confession
   locus: >-
     the Augsburg Confession XIII -- sacraments as 'signs and testimonies of the will of God toward us'
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
-  locus: the Apology IV, XIII -- 'wherever there is a promise faith is required'
+  locus: >-
+    the Apology IV, XIII -- 'wherever there is a promise faith is required' (Apology IV, promise and faith
+    bound together; cic/texts/melanchthon_apology-augsburg-confession_bente-dau1921.txt, lines 928-935)
   license: public-domain
 retrieval:
   tier: 1
@@ -84,11 +88,12 @@ senses:
     testament, as every one knows, is a promise made by one about to die, in which he designates his bequest
     and appoints his heirs'; 'what we call the mass is the promise of remission of sins made to us by
     God.' A testament is received, not offered -- the whole difference between our mass and the sacrifice
-    we refused. Our confession makes the pair a rule of everything: 'wherever there is a promise faith
-    is required, and conversely,' and even prayer rests on it -- 'besides this command also a promise.'
+    we refused. Our confession, following Paul, binds the two together: wherever there is a promise, faith is required,
+    and the other way round. Our catechism grounds even prayer the same way, on God's 'commandment and
+    promise.'
   evidential: >-
-    Attested across the founder's New Testament preface, the sacramental treatises, and the confessional
-    documents alike.
+    We say it in the founder's treatise on the New Testament and in his treatises on the sacraments. We
+    say it in our confession and its Apology too.
   personal: >-
     Our sacraments and our prayer are grounded the same way. A promise comes first, and faith takes hold
     of it second.
@@ -104,8 +109,5 @@ use_note:
     - "'promise' as a hope for the future, or 'testament' as a book of the Bible"
     - "the Supper's whole doctrine"
   years: {from: 1520, to: 1531}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 2.7 (promise / testament, Tier 1, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [AS][TC][DR][RT]. Author Gravity: none -- the testament argument is the founder's own; 'promise' is confessional too. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

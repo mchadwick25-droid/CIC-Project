@@ -23,6 +23,12 @@ sources:
 - source_id: alx.source.socrates-historia-ecclesiastica
   locus: IV.25 (div at npnf202 line 13797)
   license: public-domain
+- source_id: alx.source.socrates-historia-ecclesiastica
+  locus: >-
+    IV.25 (blind from childhood, he learned through hearing and stored learning in his mind; he
+    was then regarded as the great bulwark of the true faith, answering the Arians;
+    cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 13804-13852)
+  license: public-domain
 names:
 - name: Didymus
   tag: in-world
@@ -35,33 +41,5 @@ dates:
     by later tradition as heading the catechetical school in its final line (not itself stated by the
     three loci cited here); blind from age four (''so he told me'' - Palladius, eyewitness)'
 narratable: true
-bridge_line: A blind teacher of Alexandria, remembered as heading the school. He took in Scripture through hearing and memory. He was among the last great voices of that tradition.
+bridge_line: A blind teacher of Alexandria. He took in Scripture through hearing and memory. Later tellers say he was held a great bulwark of the true faith against the Arians.
 ---
-Three independent testimonia (Palladius eyewitness; Jerome, who studied
-under him briefly, pre-quarrel; Socrates later) replace the prior
-build's UNVERIFIED encyclopedia dating - exactly the repair the corpus
-scrub predicted, re-verified here by direct read. HIS OWN WORKS are the
-world's sharpest source absence (Tura papyri, 1941; no PD English can
-exist): the late-horizon teaching
-tradition speaks through testimonia about its teacher, not through him.
-That absence is honest_limit material wherever a canon cell leans on it.
-Posthumous note, out-of-horizon: his 553-era condemnation-by-association
-does not exist for this world's voice.
-
-floruit and bridge_line attribute the school-headship/tenure claim to
-"later tradition" rather than to the three primary loci cited, since none
-of them makes that claim directly. Palladius Lausiac IV calls him "the
-blind author" and describes four visits over ten years, with no
-school/tenure claim; Jerome De Viris 109 lists his works and his age ("has
-already passed his eighty-third year"), no school/tenure claim; Socrates
-HE IV.25 is a full chapter (npnf202 lines 13797-13852: his blinding in
-childhood, his mastery of grammar, rhetoric, dialectics, arithmetic, and
-music, his three books on the Trinity, his commentaries on Origen's De
-Principiis, and Antony's "gnats and flies" saying to him) - substantial,
-but likewise with no school/tenure claim anywhere in it. The only vendored
-text calling Didymus "head of the catechetical school" is an NPNF editor's
-introductory note (npnf203, line ~44086: "He was a pupil both of Didymus,
-then head of the catechetical school"), not a primary source, and it is
-not cited by this record. This keeps the record honest about what its
-sources establish (his blindness, his interpretive gifts, his lifespan)
-versus what is traditional/editorial.

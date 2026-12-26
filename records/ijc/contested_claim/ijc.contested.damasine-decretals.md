@@ -15,21 +15,25 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.theodoret-he
-  locus: the genuine synodical letters (the contrast class - what secure Damasus material looks like)
+  locus: the genuine synodical letters (the contrast class - what secure Damasus material looks like); II.17
+    (synodical act of Damasus, npnf203 lines 10196-10323); V.10 (his letter against Apollinarius and
+    Timotheus, the reverence due to the apostolic see, npnf203 lines 16066-16100)
   license: public-domain
 - source_id: ijc.source.jerome-de-viris
-  locus: ch. 103 (the securely-attested epigraphic program)
+  locus: ch. 103 (Damasus's talent for verse and his many brief works in heroic metre; npnf203 lines
+    41380-41384)
   license: public-domain
 claim: "The decretals under Damasus's name are real. They came from his own chancery. They show Rome issuing rulings of this kind early on."
 held_against:
 - Later canonical collections had every institutional incentive to backdate favorable rulings to an
   authoritative early pope, and much of the corpus transmitted under Damasus's name is judged of contested
   or doubtful authenticity in the modern scholarship
-- The transmission channel (Rome's own later compilers) is precisely the interested party
+- The transmission channel (later compilers of canon collections) is itself an interested party.
 concedes: 'Damasus''s REAL attested material is substantial without the contested block: genuine synodical
-  letters survive embedded in Theodoret''s history, and the epigraphic program is contemporary, physical,
-  and witnessed by Jerome, who worked in his chancery. Rome''s primacy-claiming under Damasus is Documented;
-  the decretal corpus specifically is not the evidence for it.'
+  letters survive embedded in Theodoret''s history, and Jerome records that he had "a fine talent for making
+  verses" and published many brief works in heroic meter. Rome''s primacy-claiming under Damasus is
+  Documented (his letter in Theodoret speaks of the reverence due to the apostolic see); the decretal corpus
+  specifically is not the evidence for it.'
 divergence_partners: []
 use_note:
   means: "On one reading, the decretals under Damasus's name are authentic early evidence of Roman decretal authority; their authenticity is doubted."
@@ -38,16 +42,3 @@ use_note:
   years: {from: 366, to: 384}
   status: reviewed
 ---
-Rebuilt from the reviewed Doc_02 SS2 (the Damasus entry's Transmission
-History finding - "the single most important Transmission History
-finding for this strand") and legacy Registry row 15 (Confidence D,
-never licensed as a block). Standing discipline across this build: NO
-record cites the contested decretal corpus in support of any claim;
-Julius, Leo, the synodical letters, and the epigraphy carry Strand A.
-This build's step-2 finding sharpens the legacy picture: Theodoret's
-embedded synodical documents give Damasus a securely-transmitted
-documentary voice the legacy Registry had not separately registered.
-Pietri (1976) is the referenced modern treatment. canon_cells: F2-E
-(isn't most of what's said about you legend, collected later / where is
-your record thinnest - forged-attribution risk is that answer's honest
-core for this strand).

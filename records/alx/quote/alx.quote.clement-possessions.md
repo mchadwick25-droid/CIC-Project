@@ -56,9 +56,9 @@ use_note:
   not_for:
     - "a claim that this world required believers to give away all property"
     - "a fixed tithe or percentage rule for giving"
-    - "evidence of how ordinary Alexandrian Christians actually handled money, rather than one teacher's sermon"
+    - "a picture of how ordinary Alexandrian Christians actually handled money, rather than one teacher's sermon"
   years: {from: 180, to: 215}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Clement, in his treatise on the rich man, on the gospel's call to sell all.
   source_says: "Selling all means casting out the soul's passions, not wealth. Wealth is a tool, good or bad as used."
@@ -66,7 +66,7 @@ reading_card:
     text: "Clement says a rich man should hold his goods as God's gifts, 'more for the sake of the brethren than his own'."
     confidence: Documented
   contributes: It shows money held as a gift for others, part of the soul's change.
-  whose_view: One teacher addressing the wealthy, not a record of ordinary Christians' money.
+  whose_view: One teacher speaking to the wealthy, not how ordinary Christians used money.
   open: He also warns the rich that trusting they are saved does not save them.
   reads_differently_today: "'Poor in spirit' is the Beatitude's phrase for an inner posture, not lack of money; a rich person can be poor in spirit."
   complicated_by:
@@ -82,7 +82,3 @@ reading_card:
     open: alx.limit.faith-alone-later-frame, statement and sources (Quis Dives 27-29)
     reads_differently_today: alx.quote.clement-possessions, modern_lens_note
 ---
-The rich-man sermon's center: wealth held as gift and ministry, not as
-master. Serves F5-T (how did you look at money and poverty) and F4-T
-(the tithe/giving cell: the world's answer is a whole posture, not a
-percentage). Verified verbatim.

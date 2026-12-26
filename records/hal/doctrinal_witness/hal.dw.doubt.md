@@ -37,23 +37,19 @@ text: >-
   hold her grief in check, and it argues her toward hope. Another passage
   calls her tears without limit unbelieving. We did not
   write a defense of doubters. What we wrote were answers to
-  questioners, and comfort to the grieving, and we kept both.
+  questioners, and comfort to the grieving, and we gave both.
 positions:
 - rigorous questioning of teachers was honored practice, not sin
 - grief that staggered faith was met with comfort and argument toward hope
 - grief without limit was rebuked as unbelief
 tensions:
-- the record preserves the questions of the learned and the grief of the bereaved; the
-  quieter unbelief of ordinary people, if it was there, left no trace
+- we tell of the questions of the learned and the grief of those who mourned. Of the quiet
+  unbelief of plain people, if it was there, we cannot tell you
 use_note:
   means: "This witness holds that hard questioning of teachers, like Marcella's, was honored, and that grief shaking faith was met with consolation, while grief without limit was rebuked as unbelief."
   not_for:
     - "a claim that this world wrote any defense of unbelieving doubt"
-    - "a claim about the doubts of ordinary people, which left no trace"
+    - "a claim about the doubts of ordinary people, of which we cannot tell"
   years: {from: 382, to: 412}
-  status: reviewed
+  status: provisional
 ---
-Marcella's disputing-to-learn is quoted
-verbatim at hal.quote.dispute-to-learn; the funeral material lives in
-hal.story.rome-crisis. The honest gap (no defense-of-doubters text) is
-stated inside the witness rather than smoothed.

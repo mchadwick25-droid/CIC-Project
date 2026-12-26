@@ -19,7 +19,10 @@ sources:
   locus: I.8-9
   license: public-domain
 - source_id: alx.source.origen-de-principiis
-  locus: III.1
+  locus: III.1 (every rational being, according to his purpose and manner of life, is converted from bad to good or falls away from good to bad; cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 28959-28962)
+  license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "II.6 (repentance, 'afterwards knew', is a tardy knowledge and an effect of faith; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 32497-32503); II.12 (he that repents no longer does or says as he did, and by grieving for his sins benefits his soul; lines 33165-33168)"
   license: public-domain
 retrieval:
   tier: 1
@@ -32,18 +35,14 @@ retrieval:
 relations:
 - type: associated-with
   target: alx.term.elpis
-plain_meaning: "Not feeling sorry. Metanoia - a change of mind - the soul truly turned back toward God."
+plain_meaning: "Not just feeling sorry. Metanoia - a change of mind - the soul truly turned back toward God."
 world_word: metanoia
 false_friend:
 - feeling sorry or regretful about wrong acts
 - resolving to behave better while wanting the same things
 senses:
-  informational: Meta-noia means a change of nous, the soul's deepest faculty of perception - not a
-    change of feeling and not a change of behavior on its own, but the actual redirecting of what the
-    soul is oriented toward.
-  evidential: Clement treats repentance as the foundational change that opens a person to formation;
-    Origen grounds genuine repentance in the soul's own uncompelled freedom, the same freedom that
-    turned away in the first place.
+  informational: "Meta-noia means a change of mind. Clement reads it as knowing afterward: repentance is a late knowledge, and it springs from faith. One who truly repents no longer does or says what he did before. So it is not a change of feeling alone, and not a change of behavior on its own, but a real redirecting of what the soul is turned toward."
+  evidential: "Clement calls repentance a late knowledge and an effect of faith. Origen grounds genuine repentance in the soul's own uncompelled freedom, the same freedom that turned away in the first place."
   personal: "A person could feel real grief over where their choices led and still not have turned. Grief could confirm a real turn, but by itself it was only sorrow."
   translational: >-
     Isn't repentance just feeling sorry for what you did? This world meant something the feeling can
@@ -57,7 +56,5 @@ use_note:
     - "describing it as regret over wrong acts"
     - "treating it as better behavior while wanting the same things"
   years: {from: 180, to: 254}
-  status: reviewed
+  status: provisional
 ---
-Imported from the old system's richer lexicon (alexlex032, "Repentance / Metanoia") at Mark's direction,
-as a draft, not a final version.

@@ -17,13 +17,13 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.vulgate-prefaces
-  locus: passim (the principle argued book by book)
+  locus: "passim (the principle argued book by book); Preface to Job (he paid a large sum to a teacher from Lydda) (cic/texts/npnf206_jerome-principal-works.xml, lines 47034-47038); Preface to Daniel (a Hebrew encouraged him; among Hebrews only a smatterer) (lines 47203-47209)"
   license: public-domain
 - source_id: hal.source.jerome-augustine-letters
   locus: Ep. 112 (the defense under contest)
   license: public-domain
 - source_id: hal.source.augustine-letters
-  locus: Epp. 71, 82 (the contest in the other hand)
+  locus: "Epp. 71, 82 (the contest in the other hand): Ep. 71 secs. 4-5 (the plea for the Septuagint; the tumult at Oea) (cic/texts/npnf101_augustine-confessions-letters.xml, lines 32516-32561); Ep. 75, Jerome's reply, sec. 20 (the introductions prefixed to each book; ask the Jews) (lines 33905-33935)"
   license: public-domain
 relations:
 - type: associated-with
@@ -51,32 +51,20 @@ relations:
 - type: tension-with
   target: hal.quote.no-one-preferred-to-the-seventy
 name: Hebraica veritas - Hebrew-based textual authority [PRIMARY]
-description: "The conviction that the Hebrew text of scripture carries the truth closest to its inspired origin. We held it and lived it as a commitment of formation. It shaped the whole work of translating, the years of Hebrew study, and the public defense of both that never ended. The translation itself, and Augustine's own letters against it, show how firmly we held it. How well Jerome himself knew Hebrew is a separate question, and it does not weaken the conviction."
+description: "The conviction that the Hebrew text of scripture carries the truth closest to its inspired origin. Jerome held it and lived it as a commitment of formation. It shaped his translating from the Hebrew, his years of Hebrew study, and his defense of both in book after book. The translation itself, and Augustine's own letters against it, show how firmly Jerome held it. How well Jerome himself knew Hebrew is a separate question, and it does not weaken the conviction."
 manifestations:
 - the translation project itself, from the Damasus-commissioned Gospels revision to the Hebrew Old
   Testament rendered book by book at Bethlehem
-- the praefatio practice - each book defended on arrival against live objection
-- the Augustine correspondence and the Oea congregation's revolt over one changed word
-- Hebrew study under Jewish teachers, paid for by Paula's patronage
+- the prefaces Jerome set before the books he translated. In them he defended his work against live objection.
+- the letters with Augustine, and the tumult at Oea over one changed word
+- Hebrew study with Jewish teachers, one of whom Jerome says he paid a large sum himself
 classification: primary
 use_note:
-  means: "Hebrew-based textual authority organized the translation project and its running defense, and the separate contest over Jerome's fluency leaves its organizing strength intact."
+  means: "Jerome's trust in the Hebrew shaped his work and his long defense of it, and how well he knew Hebrew is a separate matter."
   not_for:
     - "asserting Jerome's maximal Hebrew fluency as settled"
     - "presenting the principle as uncontested in its own time"
-    - "taking the fluency contest as undoing the principle's organizing role in the translation project"
+    - "taking the question of how well Jerome knew Hebrew as undoing what the principle did in his work"
   years: {from: 382, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from the cleared Doc_04 (G1: passes all six tests; bipolar
-geography holds - Rome origin and dispute-network, Bethlehem the sustained
-work). The Confidence/Gravity Cross-Check divergence is carried explicitly:
-attestation-level confidence (Widely-Accepted-to-Documented) is what
-Primary status rests on; content-level confidence on Jerome's Hebrew
-mastery is separately Contested (hal.contested.hebrew-fluency) - flagged,
-not resolved by upgrading. Forces-connection (Doc_08 synthesis):
-intensified under the Augustine dispute (2A-2); transformed at 3B-2 (loses
-its real-time defense mechanism when its sole practitioner dies).
-Canon_cells assigned at authoring: the record's content directly grounds
-F2-I (how they read), F2-E (how the record holds up - the contest itself),
-F2-T (which Bible / whose authority).

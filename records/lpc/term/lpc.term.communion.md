@@ -37,12 +37,12 @@ relations:
 - type: associated-with
   target: lpc.term.the-people
 use_note:
-  means: "For Cyprian, communion was a real standing that could be lost, given back, and kept through sharp disagreement."
+  means: "For Cyprian, communion was a real standing that could be lost, given back, and kept when bishops disagreed sharply."
   not_for:
     - "a claim that it names only a rite or a general warmth of fellowship"
     - "a claim that either bishop used this word for the pattern across both phases, since that pattern is our own reading"
   years: {from: 246, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -67,12 +67,15 @@ sources:
   locus: Epistle IX 2 -- 'do penance for a set time, and according to the rules of discipline come to public confession, and by imposition of the hand of the bishop and clergy receive the right of communion'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29767-29773; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2566-2569
   license: public-domain
 - source_id: lpc.source.augustine-on-baptism-against-the-donatists
-  locus: On Baptism, Against the Donatists -- Augustine disputing Cyprian's own specific rebaptism ruling
-    at book length without placing him outside
+  locus: On Baptism, Against the Donatists, Book II 5-6 -- Augustine, who rejects Cyprian's rebaptism ruling,
+    quotes his council words on not depriving any one of the right of communion and says that he preserved
+    unity with those who differed from him; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 11325-11327
+    and 11356-11359
   license: public-domain
 - source_id: lpc.source.augustine-correction-of-the-donatists
-  locus: Letter 185's own pastoral-corrective register, recovering a separated party rather than expelling
-    one still inside
+  locus: Letter 185, SS23 (Chapter 6) -- the Church compelling 'her lost sons to return', recovering a
+    separated party rather than expelling one still inside; verified directly against cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 19598-19600
   license: public-domain
 retrieval:
   tier: 1
@@ -84,7 +87,7 @@ retrieval:
   - the participant is asking specifically about the Eucharist as a rite rather than about communion as
     a standing within the body -- ask about the rite specifically instead
 plain_meaning: For us, communion is a formal standing within the one body. You can lose it, and be given
-  it back. At the council of 256, Cyprian said no one would be put out of it for thinking differently.
+  it back. At the council of 256, on the baptism of heretics, Cyprian said no one would be put out of it for thinking differently.
 world_word: communion
 distortion_risk: high
 false_friend:
@@ -96,31 +99,29 @@ senses:
     outside -- and the whole community knows which, because the consequences are public: whether you are
     received, whether you may come to the table, whether your standing is the one you had before. What
     is remarkable is what it is meant to survive. At the council of 256, Cyprian held that no one should
-    be put out of communion for thinking differently. It holds across more than one lifetime, too: a century
-    on, one bishop argues at book length that the first one''s ruling was wrong, and argues with him,
-    not against his memory as an outsider''s. Communion is the name of belonging itself for us, so nearly
-    everything else touches it: reconciliation is its restoration, the lapsed are those who lost it, heresy
+    be put out of communion for thinking differently on the baptism of heretics. It holds across more than one lifetime, too. After Cyprian
+    died a martyr, one bishop argues at book length that Cyprian''s ruling was wrong, and argues with him,
+    not against his memory as an outsider''s. Communion names our belonging. Much else
+    we hold touches it: reconciliation is its restoration, the lapsed are those who lost it, heresy
     and schism are the questions of its boundary, and our two conciliar formulas argue about how its holders
     relate.'
-  evidential: 'The 256 Council preface carries our governing statement, directly quoted and re-verified
-    at source: ''judging no man, nor rejecting any one from the right of communion, if he should think
-    differently from us.'' On Baptism, Against the Donatists is the conduct evidence for the second phase
+  evidential: 'The 256 Council preface carries our governing statement, in Cyprian''s own words: ''judging no man, nor rejecting any one from the right of communion, if he should think
+    differently from us.'' On Baptism, Against the Donatists shows the second phase in deed
     -- disputing Cyprian''s specific ruling at book length without placing him outside; Letter 185 carries
-    the pastoral-corrective register. A full sweep returns roughly 120 occurrences in Cyprian''s corpus
+    the pastoral-corrective register. A full sweep, editorial notes left out, returns about a hundred occurrences in Cyprian''s corpus
     alone. The underlying quoted facts reach Documented; that they together name one cross-phase pattern,
     rather than two separate facts, is our own synthesis.'
   translational: A modern listener is likely to hear either a specific liturgical rite -- going up to
     receive -- or a general warmth of fellowship, and the second makes disagreement look like a failure
     of communion. We mean a formal, structural status of standing within the body, with public consequences,
-    that, on Cyprian's own principle, disagreement should not dissolve. Disagreement is expected among
+    that, on Cyprian's own principle, disagreement among bishops should not dissolve. Disagreement is expected among
     us; what would break communion is not arguing but separating.
   heard_today: A modern listener is likely to hear either a specific liturgical rite -- going up to
     receive -- or a general warmth of fellowship, and the second makes disagreement look like a failure
     of communion.
   meant_here: We mean a formal, structural status of standing within the body, with public consequences,
-    that, on Cyprian's own principle, disagreement should not dissolve. Disagreement is expected among
+    that, on Cyprian's own principle, disagreement among bishops should not dissolve. Disagreement is expected among
     us; what would break communion is not arguing but separating.
 quick_meaning: For us, communion is a real standing inside the one body. You can lose it, and be given
-  it back. Cyprian held that it should survive sharp disagreement.
+  it back. Cyprian held that it should survive sharp disagreement among bishops.
 ---
-Re-derived from Doc_06 SS2.1 (lpclex005, Tier 1, G3 Primary -- 'the name of belonging itself in this world') and Lexicon-Chunks/lpclex005_communion.md. formation_confidence set to Widely Accepted rather than Documented, per the chunk's own explicit self-rating (see script docstring, CONFIDENCE PER TERM) -- this is the one term in this batch where the chunk states its own formation_confidence directly rather than leaving this script to infer it. Relations: fourteen terms per this term's own Related-Terms line.

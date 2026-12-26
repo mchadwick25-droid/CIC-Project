@@ -22,13 +22,20 @@ confidence:
     here. It has still not been done, and this record does not pretend otherwise.
 sources:
 - source_id: don.source.optatus-against-the-donatists
-  locus: Book III -- 'Given by Capito and by Nasutius, Dignus, and the other Bishops of the party of Donatus'
+  locus: Book III -- 'Given by Capito and by Nasutius, Dignus, and the other Bishops of the party of Donatus';
+    the phrase used whenever they were questioned in court (Book III, ch. III, cic/texts/optatus_against-the-donatists.txt,
+    lines 1954-1958)
+  license: public-domain
+- source_id: don.source.passio-donati-sermon
+  locus: the preacher speaks of his own body as the Church, a loving mother (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt,
+    lines 320-322 and 631-635)
   license: public-domain
 - source_id: don.source.augustine-psalmus-contra-partem-donati
   locus: the rival's own naming of the group in a popular song
   license: public-domain
 - source_id: don.source.monceaux-histoire-litteraire-tome5
-  locus: the literary history of the earliest Donatist writers
+  locus: the literary history of the earliest Donatist writers; the preacher of the Passio Donati exalts his own
+    Church (cic/texts/monceaux_histoire-litteraire-afrique-chretienne-tome5_1920.txt, lines 3212-3214)
   license: public-domain
 retrieval:
   tier: 2
@@ -52,22 +59,18 @@ false_friend:
 - a personality cult built around a founder, in the modern sectarian sense
 - a settled self-description -- the preferred self-naming appears to have run the other way
 senses:
-  informational: 'Optatus preserves Donatist bishops signing a formal petition to Constantine as ''of the party
-    of Donatus'', and turns that phrase into an accusation: that they acknowledged belonging not to the Church
-    of Christ but to a man''s faction. The phrase is a legal self-designation in a document addressed to an emperor,
-    which is not the same thing as the name a community uses of itself in worship -- and Optatus''s own eagerness
-    to make the point implies the ordinary self-description ran the other way.'
-  evidential: 'Documented as text and checked directly; genuinely plural in voice, which is why Doc_03 tags it
-    [PV]. What is thin is the other side of the pair: no vendored source gives this communion''s own everyday
-    self-naming in its own words. Augustine''s usage, named twice in the construction record, has not
-    been checked.'
-  personal: 'The name this movement is remembered by was given to it by the people who defeated it. That
-    is no small irony. It is the same thing that shaped almost everything else that survives: our enemies
-    held the pen.'
-  translational: '''Didn''t they call themselves Donatists?'' In legal petitions and court proceedings,
-    in a sense. Optatus says they used the phrase whenever they were questioned in court. Whether they named
-    themselves so among themselves, the record cannot say. The only voice that kept the phrase kept it as
-    an accusation.'
+  informational: "Optatus quotes Donatist bishops signing a formal petition to Constantine as 'of the party of
+    Donatus'. He turns that phrase into an accusation: that they belonged not to the Church of Christ but to a
+    man's faction. The phrase is a legal self-designation in a document addressed to an emperor. That is not the
+    same thing as the name a community uses of itself in worship. In our sermon on the Carthage dead, the
+    preacher calls our body simply the Church, a loving mother."
+  evidential: "Optatus, who wrote against us, quotes our bishops' petition with its signature. He also says we
+    used the phrase whenever we were questioned in court. Our own preacher speaks of us simply as the Church."
+  personal: "Our own bishops signed with this phrase. Our rival took it up and used it against us, as a charge
+    that we followed a man and not Christ."
+  translational: "'Didn't they call themselves Donatists?' In legal petitions and court proceedings, in a sense.
+    Optatus says they used the phrase whenever they were questioned in court. Whether they named themselves so
+    among themselves, we cannot be sure. Optatus repeats the phrase only to accuse them."
 quick_meaning: The party of Donatus -- the phrase our rival turned into a charge against us.
 distortion_risk: medium
 use_note:
@@ -77,6 +80,5 @@ use_note:
     - "a claim that it was a founder-centered personality cult"
     - "a claim that it was the settled self-description, when the preferred self-naming appears to have run the other way"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 SS1 entry 005 (Tier 2, no promotion forwarded; naming-contest content carried at Doc_05 SS6.1). No deployment chunk built this cycle. Whether Augustine's own usage differs (Doc_03 SS6) is unchecked; divergence_note holds that point.

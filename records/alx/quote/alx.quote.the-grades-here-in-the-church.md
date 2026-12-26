@@ -32,7 +32,7 @@ modern_rendering: >-
 speaker_or_author: Clement of Alexandria, Stromateis
 license: verbatim
 modern_lens_note: >-
-  'Grades' translates prokopai, steps of advance - the offices are rungs, and Clement's interest is in what they imitate rather than in what they do. A participant asking whether this world's church maps onto a church today should see that the three names are already there and that the reasoning behind them is nothing a modern denomination would recognize.
+  'Grades' translates prokopai, steps of advance - the offices are rungs, and Clement's interest is in what they imitate rather than in what they do. A participant asking whether this world's church maps onto a church today should see that the three names are already there. Clement's reason for them is his own opinion about a heavenly order.
 retrieval:
   tier: 1
   retrieve_when:
@@ -49,7 +49,7 @@ use_note:
     - "a claim that this church's three offices match another church's"
     - "Clement's speculation generalized as Alexandrian church order"
   years: {from: 180, to: 215}
-  status: reviewed
+  status: provisional
 reading_card:
   setting: Clement, in Stromateis VI, on the true gnostic and the glory to come.
   source_says: Clement says the perfected believer is in truth a presbyter of the Church, not as ordained
@@ -60,8 +60,7 @@ reading_card:
     confidence: Documented
   contributes: It shows Clement tying the church's ranks to steps of advance in glory.
   whose_view: Clement's own speculation, 'according to my opinion', not how Alexandria's offices worked.
-  reads_differently_today: '''Grades'' translates prokopai, steps of advance. The three offices are named,
-    but the reasoning behind them is unlike any modern denomination''s.'
+  reads_differently_today: "'Grades' translates prokopai, steps of advance. The three offices are named. Clement's reason for them is a heavenly order of advance, which he calls his own opinion."
   sources:
     setting: alx.source.clement-stromateis, Stromateis VI.13, anf02 lines 47860-47895
     source_says: alx.source.clement-stromateis, Stromateis VI.13, anf02 lines 47866-47900
@@ -71,16 +70,3 @@ reading_card:
       47889
     reads_differently_today: alx.quote.the-grades-here-in-the-church, modern_lens_note
 ---
-Opened for F3-T, served by alx.term.episkopos alone, which cites this exact section
-and had nothing quotable.
-
-The quote runs from the subordinate "Since..." clause through the
-sentence it grounds ("For these taken up in the clouds..."), completing
-the thought: the ranks mirror an economy that carries a progression of
-its own. Verified verbatim against the vendored file
-(engine.m1.quote_verbatim), including the translator's own bracketed
-"[as deacons]". modern_rendering keeps the source's own logical
-direction: its "For" gives the second sentence as evidence for the
-first sentence's claim, not a consequence flowing from it, so the
-rendering reads "For those taken up in the clouds..." rather than "that
-is why."

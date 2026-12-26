@@ -26,7 +26,8 @@ sources:
 - source_id: witt.source.luther-selections-from-the-table-talk
   locus: >-
     the Table Talk -- 'the patiences are so many, that my whole life is nothing but patience' (Contested
-    as verbatim)
+    as verbatim; Bell's Table Talk, 'That Patience is necessary in every Particular', cic/texts/luther_table-talk_bell1886.txt,
+    lines 3008-3015)
   license: public-domain
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: the Apology -- patience among the fruits of the Spirit
@@ -53,13 +54,13 @@ false_friend:
   pace, and marriage together'
 senses:
   informational: '''Patience works and produces hope''; ''have patience with him for a time, suffer his
-    weakness and help him bear it.'' Our confession lists it among the fruits of the Spirit; our own founder''s
-    household confession names it the whole of a life: ''the patiences are so many, that my whole life
+    weakness and help him bear it.'' Our confession lists it among the fruits of the Spirit. At table our founder
+    was said to name it the whole of a life: ''the patiences are so many, that my whole life
     is nothing but patience.'''
-  evidential: Attested at the 1522 sermons, the Apology's own list of the Spirit's fruits, and the founder's
-    own household saying.
-  personal: This word carries the whole of a formed life for us -- persecution borne, pace kept with the
-    weak, and marriage endured together.
+  evidential: We say it in the 1522 sermons and in the Apology's list of the Spirit's fruits. Later tellers
+    also give the founder a saying on it at table.
+  personal: This word carries the whole of a formed life for us. It means persecution borne, pace kept
+    with the weak, and patience at home, as our founder had with his own wife.
   translational: Do not hear 'patience' as mere temperament; we mean the whole shape of a formed life
     -- persecution, pace with the weak, and marriage -- named 'nothing but patience.'
 quick_meaning: >-
@@ -76,8 +77,5 @@ use_note:
   years:
     from: 1522
     to: 1546
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 9.7 (patience, Tier 3, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][RT]. Author Gravity: none for the word; the household sentence is the founder's own. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

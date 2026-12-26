@@ -16,7 +16,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.clement-paidagogos
-  locus: I.6 (the illumination discussion)
+  locus: I.6 (the illumination discussion; being baptized we are illuminated; the work called grace, illumination, perfection and washing; illumination by which we see God clearly; the same fellowship between Him and all; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19290-19301, 19374-19402)
+  license: public-domain
+- source_id: alx.source.clement-protrepticus
+  locus: X (He invites to the laver, to salvation, to illumination; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, line 17844)
   license: public-domain
 retrieval:
   tier: 2
@@ -27,11 +30,10 @@ plain_meaning: "The light given at baptism. People called being baptized being e
 world_word: photismos
 false_friend:
 - a private mystical experience
-- intellectual enlightenment
+- insight won by one's own reasoning alone, apart from baptism and grace
 senses:
-  informational: 'Baptism''s oldest Alexandrian name: illumination - the washing that opens the eyes,
-    the entry into light shared with the whole community.'
-  evidential: The illumination language for baptism is standard across the tradition's catechetical material.
+  informational: "One of baptism's names is illumination: the washing by which we see God clearly. Clement also names the same work grace, perfection and washing, and he says all stand in the same fellowship with God."
+  evidential: "Clement speaks of baptism as light in two of his books: his call to the Greeks and his book on the Instructor."
   personal: "The promise at the water was new sight. Life after baptism was meant to look different, because the one seeing it had been changed."
   translational: "'Were you born again?' - this world spoke of regeneration and of enlightenment together, and Clement named the washing by its light: baptism as new birth and new sight."
 quick_meaning: 'The light of baptism: new birth spoken of as new sight.'
@@ -40,10 +42,8 @@ use_note:
   means: "Photismos meant illumination, the light given at baptism, so that to be baptized was called being enlightened."
   not_for:
     - "describing it as a private mystical experience"
-    - "equating it with intellectual enlightenment"
+    - "equating it with insight won by one's own reasoning alone, apart from baptism and grace"
     - "separating it from baptism's communal, sacramental setting"
   years: {from: 180, to: 215}
-  status: reviewed
+  status: provisional
 ---
-Modern hearing: enlightenment as private insight. World hearing: a
-communal, sacramental gift with a changed life attached.

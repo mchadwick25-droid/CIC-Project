@@ -28,7 +28,8 @@ sources:
     of Christ'
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
-  locus: the Eight Wittenberg Sermons -- 'I did nothing; the Word did it all'
+  locus: the Eight Wittenberg Sermons -- 'I did nothing; the Word did it all' (Second Sermon,
+    cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 14917-14918 and 14928-14935)
   license: public-domain
 - source_id: witt.source.luther-that-doctrines-of-men-are
   locus: That Doctrines of Men Are to Be Rejected
@@ -37,7 +38,9 @@ sources:
   locus: Secular Authority
   license: public-domain
 - source_id: witt.source.luther-large-catechism
-  locus: the Large Catechism -- 'accedat verbum ad elementum et fit sacramentum'
+  locus: the Large Catechism -- 'accedat verbum ad elementum et fit sacramentum' (Baptism,
+    cic/texts/luther_large-catechism_bente-dau1921.txt, lines 3861-3864); the congregation 'the mother
+    that begets and bears every Christian through the Word of God' (Creed, Third Article, lines 2798-2802)
   license: public-domain
 - source_id: witt.source.luther-small-catechism
   locus: the Small Catechism
@@ -98,7 +101,7 @@ relations:
 plain_meaning: The Word is God's own speech, the Gospel of Christ. It is the one thing we truly need.
   Joined to water or bread, it makes a sacrament. It even does the work of reform on its own, while we
   simply preach it.
-world_word: the Word -- God's own speech, the Gospel of Christ, 'the Word must do it'
+world_word: the Word -- God's own speech, the Gospel of Christ, 'the Word must do this thing'
 false_friend:
 - '''the Word'' heard as the Bible-as-book, a text one reads and interprets alone'
 - '''the Word did it all'' heard as modesty rather than a claim about who acts'
@@ -106,7 +109,7 @@ false_friend:
 senses:
   informational: '''One thing and one only is necessary for Christian life, righteousness and liberty.
     That one thing is the most holy Word of God, the Gospel of Christ.'' The Word is not talk: ''God''s
-    Word is not like some other silly prattle... but... the power of God.'' It begets us -- ''the mother
+    Word is not like some other silly prattle... but... the power of God.'' Through it the Church begets us -- ''the mother
     that begets and bears every Christian through the Word of God'' -- and it makes sacraments: ''when
     the Word is joined to the element or natural substance, it becomes a Sacrament.'' Its authority stands
     above every human one: ''the Bible has come to lie forgotten in the dust under the bench''; ''the
@@ -114,10 +117,10 @@ senses:
     our reform: ''his word should do the work alone, without our work... we have the jus verbi, but not
     the executio''; ''the Word must do this thing, and not we poor sinners''; ''I did nothing; the Word
     did it all.'''
-  evidential: The best-attested word in our whole lexicon, in six of eight registers we speak in; the
-    two absent are named rather than papered over.
-  personal: 'This is the agent hub of our whole ecology: the thing that ''must do it'' everywhere we look
-    -- our sacraments, our catechism, our office, our liberty, our song.'
+  evidential: Our founder speaks of it in his treatises, his sermons, his catechisms and his hymns, and
+    our confession speaks of it too.
+  personal: The Word is the one who acts among us. We see it at work in our sacraments, our catechism,
+    our office, our liberty and our song.
   translational: 'Do not hear ''the Word'' as a book we read alone, or ''the Word did it all'' as modesty:
     we mean a living, external speech-act of God that begets, makes sacraments, drives off the devil and
     reforms churches on its own -- heard, not merely read, and the reason a preacher may not use force.'
@@ -130,8 +133,5 @@ use_note:
     - "'the Word did it all' as modesty rather than a claim about who acts"
     - "Scripture's authority against named traditions"
   years: {from: 1520, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 3.1 (the Word / Word of God, Tier 1, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][DR][TC][RT]. Author Gravity: none -- both voices; the best-attested term in the lexicon. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

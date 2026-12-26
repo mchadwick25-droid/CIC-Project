@@ -11,11 +11,11 @@ use_note:
   means: "In 256 Cyprian's council said it would cast out no one for a different view, and Augustine called it wrong but never cast Cyprian out."
   not_for:
     - "a claim that the church never broke communion"
-    - "a claim that any text of ours states a link between the early separations and the rule, since that link is our own reading"
+    - "a claim that our rule against separation was held because of the early separations"
     - "a claim that Cyprian and Augustine reached the same ruling"
     - "a claim that Carthage and Rome stayed in communion through the 256 dispute"
   years: {from: 246, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -69,34 +69,32 @@ relations:
   target: lpc.gravity.collegial-communion-preserved
 positions:
 - We can argue that a colleague's ruling was wrong, at length, and still keep him at our table. One of
-  us said so when he opened the council that would settle the hardest question in the room. No bishop,
-  he said, sets himself up as a bishop of bishops. None forces a colleague to obey, since each has his
-  own proper right of judgment. He added that we judge no one, and reject no one from communion, for thinking
-  differently from us. A century and a half later, another of us argued at book length that the ruling
-  made that day was wrong. He never once suggested that the man who made it stood outside our communion.
-  Disagreement with a colleague, in our own life, is not a reason to separate.
-- Underneath the disagreement sits a belief our earlier bishop wrote down plainly. "The episcopate is
-  one, each part of which is held by each one for the whole." We read that as the reason a bishop can
-  differ from a colleague without breaking communion.
+  us said so when he opened the council on baptizing those who came from heresy. No bishop, he said, sets
+  himself up as a bishop of bishops. None forces a colleague to obey, since each has his own proper right
+  of judgment. He added that we judge no one, and reject no one from communion, for thinking differently
+  from us. A century and a half later, another of us argued at book length that the ruling made that day
+  was wrong. He never once suggested that the man who made it stood outside our communion. Disagreement
+  with a colleague, in our own life, is not a reason to separate.
+- Our earlier bishop also wrote that the bishops share one office. "The episcopate is one, each part of
+  which is held by each one for the whole."
 tensions:
-- We do not hold this rule because we have never broken it. In our own first years, we watched what breaking
-  it costs. A deacon's faction gathered apart in Carthage while our bishop was away in hiding. In that same span,
-  a rival bishop was set up at Rome over a disputed election. Both were real separations, inside our own
-  first phase, not a hypothetical this rule guards against in the abstract. We hold the rule that disagreement
-  must not become separation knowing, from the inside, what separation actually does.
+- We do not hold this rule because we have never broken it. In our own first years, we saw separation
+  from the inside. A deacon's faction gathered apart in Carthage while our bishop was away in hiding. In
+  that same span, a rival bishop was set up at Rome over a disputed election. Both were real separations,
+  inside our own first phase. Our bishop wrote against both. He called the rival bishop at Rome a head
+  set up outside the Church.
 claim_guards:
 - The passages we give put the deacon's faction in Carthage and the rival bishop in Rome; the speaker must not call the deacon a bishop or place the rival bishop in Carthage.
 - The passages we give do not say our rule against separation was held because of those two separations; the speaker must not state that link.
 text: >-
   We can argue that a colleague's ruling was wrong, at length, and still keep him at our table. One of
-  our bishops said so when he opened the council that would settle the hardest question in the room. No
+  our bishops said so when he opened the council on baptizing those who came from heresy. No
   bishop, he said, sets himself up as a bishop of bishops. None forces a colleague to obey. Every bishop
   has his own proper right of judgment. At that same council, he said we judge no one, and reject no one
   from communion, for thinking differently from us. A century and a half later, another of our bishops
   argued at book length that the ruling made that day was wrong. He never once put the man who made it
   outside our communion. In our own first years, we had seen separation from the inside. A deacon's faction
   gathered apart in Carthage while our bishop was away in hiding. In those same years, a rival bishop
-  was set up at Rome over a disputed election. We do not pretend those separations never happened. We
-  hold our rule against separation knowing, from what befell us, what it costs when it breaks.
+  was set up at Rome over a disputed election. We do not pretend those separations never happened. Our
+  bishop wrote against both, and he worked to bring the divided body at Rome back into unity.
 ---
-Taken from Doc_07_Integrated_Ecology_Analysis.md §2H (Boundary Structures), read in full, including its own Forces integration paragraph naming the Felicissimus schism and the roughly contemporaneous Novatianist rival consecration at Rome as 'both boundary failures of exactly the kind G3 exists to prevent, and both inside Cyprian's own phase.' Doc_06_Full_Lexicon_Development.md's own note that De Unitate was written 'amid the Felicissimus and Novatianist crises' grounds this record's own source citation directly. relations[] carries one gravity edge (G3, lpc.gravity.collegial-communion-preserved).

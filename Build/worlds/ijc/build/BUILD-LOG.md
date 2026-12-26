@@ -475,3 +475,13 @@ registry row under the standing rule that a change editing a live file also
 removes its commentary. The title was confirmed 2026-08-05 during the
 full-system review and matched the working recollection exactly; publisher,
 series and year were added then, and Confidence was raised from C to B.
+
+---
+
+## Full read of every record against its sources — 2026-12-20
+
+On Mark's "Fix" of 2026-12-20, all 128 voiced records of this world were read against the vendored texts, sentence by sentence. 103 changed and 25 were left as they stood. The corrections, the earlier decisions kept, the five recorded tellings that now differ from their audio, and the open questions for Mark are in `Open_Gaps_Tracking.md`, entry 64. One notes file per record is in `Build/Ministry/Operations/Audits/records_full_read_2026-12-20/ijc/`; the 102 record bodies that were emptied or cut are kept word for word in `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20_ijc_full_read.md`.
+
+Review: Opus, three rounds, the cap. Round 1: 14 revise, 2 pass, 44 blocking. Round 2: 16 pass, 6 non-blocking findings. Round 3: REVISE on one citation line range, set right by the build thread against the file and not seen by a reviewer; no fourth round. The review files are `Build/Ministry/Operations/Audits/ijc_full_read_review_round1_part*`, `ijc_full_read_recheck_round2_part*` and `ijc_full_read_recheck_round3_2026-12-20.md`, each with its disposition. Disposition of the records: Cleared review. Nothing here is Frozen, and no confidence mark was raised.
+
+Gates: `m1:readability/ijc` tightened from 47 to 32; the other ijc waivers unchanged. Package rebuilt and repinned; the site data file rebuilt.

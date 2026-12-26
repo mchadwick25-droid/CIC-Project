@@ -14,7 +14,7 @@ confidence:
   divergence_note: "Contested for incident-level attribution, the same basis desert.quote.antony-nicene-formula carries for material from this Vita: reported speech inside a bishop-author's own constructed narrative, written for his own purposes. The words themselves are quoted verbatim from the vendored file."
 sources:
 - source_id: desert.source.athanasius-vita-antonii
-  locus: "SS80 - Antony to the philosophers, immediately after demoniacs brought before them were healed at his signing of the cross (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 33169-33171)"
+  locus: "SS80 - Antony to the philosophers, immediately after demoniacs brought before them were healed at his signing of the cross (cic/texts/npnf204_athanasius-select-works-letters.xml, lines 33169-33171); SS80's opening, that these signs prove the faith of Christ the true religion (same file, lines 33153-33155); SS84, that it was not Antony who worked but the Lord by his means (same file, lines 33320-33324)"
   license: public-domain
 text: "Why marvel ye at this? We are not the doers of these things, but it is Christ who worketh them by means of those who believe on Him."
 modern_rendering: >-
@@ -22,8 +22,8 @@ modern_rendering: >-
   Christ who does them, by means of those who believe in him.
 speaker_or_author: desert.figure.antony
 license: verbatim
-modern_lens_note: "Reads today like modesty. In context it is a claim about agency: the healing is
-  evidence for Christ, not for Antony, and the same distinction is made about him again by the narrator at SS84 - see desert.quote.he-healed-by-the-name."
+modern_lens_note: "Reads today like modesty. In context it is a claim about agency: the healing
+  points to Christ, not to Antony. Athanasius makes the same point later. He says it was not Antony who worked, but the Lord who healed by his means."
 retrieval:
   tier: 1
   retrieve_when:
@@ -48,11 +48,5 @@ use_note:
     - "the narrator's own gloss on Antony's healings"
     - "the healing as a known historical incident"
   years: {from: 356, to: 362}
-  status: reviewed
+  status: provisional
 ---
-The operative Christology of this world, stated in one sentence: Christ is not a figure
-recalled but an agent presently working, and the monk is the means rather than the
-cause. It is the direct answer to a participant who reads this world's discipline as
-self-reliance, and the corpus had no record carrying it.
-
-The modern_rendering is a modern-English translation of the text field, not a summary; the original wording stays as the text field, shown at Level 3. This desert pass is quotes-only: the world's dw prose and limits already carry the plain register.

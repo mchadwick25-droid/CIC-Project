@@ -21,10 +21,15 @@ confidence:
     later label. No longer parked.'
 sources:
 - source_id: witt.source.luther-eight-wittenberg-sermons
-  locus: the Eight Wittenberg Sermons -- 'we have the jus verbi, but not the executio'
+  locus: the Eight Wittenberg Sermons -- 'we have the jus verbi, but not the executio' (Second Sermon,
+    cic/texts/luther_works-v2-selected_jacobs-spaeth1916.txt, lines 14862-14866); the change in the mass
+    should first have come with 'earnest prayer' and 'obtained the aid of the authorities' (First Sermon,
+    lines 14759-14766)
   license: public-domain
 - source_id: witt.source.luther-secular-authority-to-what-extent-it
-  locus: Secular Authority, Part One only -- 'God has ordained the two governments'
+  locus: Secular Authority -- 'God has ordained the two governments' (Part One,
+    cic/texts/luther_works-v3-selected_various1930.txt, line 12319); Part Two, 'How Far Secular Authority
+    Extends', the main part on how far its arm extends (lines 13133-13141)
   license: public-domain
 - source_id: witt.source.luther-ein-feste-burg-ist-unser-gott
   locus: the hymns, Hymn XXVI -- 'the kingdom ours remaineth'
@@ -96,14 +101,14 @@ senses:
     and pious people, and the secular, which restrains the unchristian and wicked.' Our confession draws
     the same line and says why: 'for the comforting of men's consciences, [we] were constrained to show
     the difference between the power of the Church and the power of the sword,' both 'held in reverence
-    and honor, as the chief blessings of God on earth.' We feel the distinction from within as the Word's
-    own limit: 'we have the jus verbi, but not the executio,' which is why a right reform had to obtain
-    the aid of the authorities. A second, different pairing uses the same English words: 'there are two
+    and honor, as the chief blessings of God on earth.' Our preaching has its own limit as well: 'we have the jus verbi, but not the executio.'
+    We preach, and leave the outcome to God. Our founder also says the change in the mass should first have
+    come with earnest prayer and the aid of the authorities. A second, different pairing uses the same English words: 'there are two
     kingdoms in the world mutually militating against each other... Satan reigns in the one... in the
     other kingdom Christ reigns' -- a spiritual-warfare pairing, not the church/civil one.
   evidential: >-
-    Attested at both voices; the treatise's own main part on the limits of obedience remains unread by
-    this build, disclosed as a real gap.
+    Our founder teaches it in his book on secular authority. The main part of that book shows how far
+    the ruler's power reaches. Our confession teaches it too, before the Emperor.
   personal: >-
     This distinction keeps the conscience from being ruled by the sword, and the sword from being the
     Church's instrument. We prayed for the prince in the petition for daily bread.
@@ -121,12 +126,5 @@ use_note:
     - "the Christ-against-Satan pairing as the same doctrine, which is contested"
     - "a reading of the word 'kingdom' beyond what our texts say"
   years: {from: 1522, to: 1530}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 7.1 (the two governments, Tier 1, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [AS][TC][DR][RT][CT]. Author Gravity: none -- both voices. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-CT status carried from Doc_06 SS2.2: contest type historical scope -- whether the later systematic label 'two kingdoms doctrine' applies as broadly to our founder's own usage as claimed. No secondary source is rowed in the Source Registry; Doc_06 names leads for the Registry owner (Cargill Thompson's 1969 article; Wright's 2010 study) but cites neither as a source.
-
-CT PARKING CLOSED AT B-6: this term's own [CT] content now has full contested_claim treatment at witt.contested.two-governments-historical-scope, held for G6 (the two governments), classified Supporting -- an extension argued, not assumed, in that record's own body note, on grounds distinguishable from the Primary-gravity floor the companion justification record satisfies directly. The contest itself is not resolved there -- it carries the same "no rowed source, in-text tension only" limit forward -- but the parking Doc_03/Doc_06 left owed to this document's B-6 pass is now closed.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

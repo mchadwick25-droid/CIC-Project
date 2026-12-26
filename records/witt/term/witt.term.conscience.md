@@ -20,10 +20,25 @@ sources:
   license: public-domain
 - source_id: witt.source.luther-eight-wittenberg-sermons
   locus: >-
-    the Eight Wittenberg Sermons -- liberty preached only to 'poor, humble, captive consciences'
+    the Eight Wittenberg Sermons -- 'many absolutions' to strengthen 'our timid consciences'
+    (luther_works-v2-selected_jacobs-spaeth1916.txt, Eighth Sermon, lines 15692-15696)
   license: public-domain
 - source_id: witt.source.luther-that-doctrines-of-men-are
-  locus: That Doctrines of Men Are to Be Rejected -- consciences burdened wrongly
+  locus: >-
+    That Doctrines of Men Are to Be Rejected -- consciences burdened wrongly; liberty preached only to
+    'poor, humble, captive consciences,' who may 'inform their consciences' (luther_works-v2-selected_jacobs-spaeth1916.txt,
+    Luther's preface, lines 15908-15920)
+  license: public-domain
+- source_id: witt.source.luther-answer-to-the-superchristian-superspiritual
+  locus: >-
+    Answer to Emser -- to approve what he holds wrong would be to 'sin unceasingly against my conscience'
+    (luther_works-v3-selected_various1930.txt, lines 19400-19410)
+  license: public-domain
+- source_id: witt.source.luther-secular-authority-to-what-extent-it
+  locus: >-
+    Secular Authority -- God 'has ordained the two governments' (luther_works-v3-selected_various1930.txt,
+    lines 12318-12320); rulers who lord it over men's conscience (lines 11912-11917); belief a matter
+    of every one's conscience (lines 13296-13298)
   license: public-domain
 - source_id: witt.source.luther-magnificat-translated-and-explained
   locus: the Magnificat, footnote only
@@ -82,12 +97,12 @@ relations:
   target: witt.term.grace
 - type: associated-with
   target: witt.term.obedience
-plain_meaning: Conscience is the inner court where our whole teaching plays out. Under God's Law, it feels
-  terror. Under God's promise, it finds comfort. It is not a guide that tells us right from wrong. It
-  is a court that stands accused, then is set free.
+plain_meaning: Conscience is the inner court where our teaching on faith plays out. Under God's Law, it
+  feels terror. Under God's promise, it finds comfort. It is more than a guide that tells us right from
+  wrong. It is a court that stands accused, then is set free.
 world_word: conscience -- 'terrified,' 'anxious,' 'captive'; the court where our doctrine is decided
 false_friend:
-- conscience heard as a moral compass, an inner voice telling right from wrong to be followed
+- conscience heard only as a moral compass, an inner voice telling right from wrong to be followed
 senses:
   informational: >-
     'God-fearing and anxious consciences find by experience that it brings the greatest consolation, because
@@ -100,25 +115,24 @@ senses:
     Christian liberty is preached 'only to poor, humble, captive consciences.' Even false worship is defined
     here: it 'concerns the conscience alone that seeks in its own works help, consolation, and salvation.'
   evidential: >-
-    The Apology's most repeated adjective in this connection, 'terrified,' occurs 29 times; attested in
-    every register we use.
+    'Terrified' is a word our Apology uses again and again for the troubled conscience.
+    Our founder's writings and our confession both speak of it.
   personal: >-
-    This is where all of our teaching landed. We referred justification by faith to it. We gave absolution
-    for it. We preached liberty to it. We told the two governments apart for its comfort.
+    So much of our teaching landed here. We referred justification by faith to it. We gave absolution
+    for it. We preached liberty to it. We told the two governments apart so that no ruler would lord it
+    over a man's conscience.
   translational: >-
-    Do not hear 'conscience' as a moral compass that guides right from wrong; we mean the place where
-    a person stands accused and is made sure -- terrified by the Law, comforted by the promise, not a
-    guide but a court.
-quick_meaning: The inner court terrified by the Law and comforted by the promise. Not a guide -- a court.
+    Do not hear 'conscience' as only a moral compass that guides right from wrong. We mean the place where
+    a person stands accused and is made sure: terrified by the Law, comforted by the promise, a court
+    more than a guide.
+quick_meaning: 'The inner court terrified by the Law and comforted by the promise. More than a guide:
+  a court.'
 distortion_risk: high
 use_note:
-  means: "Conscience meant the inner court where the doctrine is decided, terrified under the Law and set free by the promise, not a moral compass."
+  means: "Conscience meant the inner court where the doctrine is decided, terrified under the Law and set free by the promise, more than a moral compass."
   not_for:
-    - "conscience as an inner voice telling right from wrong, to be followed"
+    - "conscience as no more than an inner voice telling right from wrong"
     - "guilt as a feeling in general, outside this theological frame"
   years: {from: 1520, to: 1546}
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 2.8 (conscience, Tier 1, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][DR][TC][RT]. Author Gravity: none -- both voices; the Apology's most repeated adjective ('terrified,' 29 times). Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

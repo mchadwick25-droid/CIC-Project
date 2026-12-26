@@ -16,7 +16,7 @@ confidence:
     Documented as Ambrose's own letter in the standard English of the NPNF Ambrose volume, read directly at the section cited. Written to Theodosius after the massacre at Thessalonica; Ambrose is an interested party and the letter is also a political act.
 sources:
 - source_id: ijc.source.ambrose-epistles
-  locus: "Letter LI to the Emperor Theodosius, sec. 11 (cic/texts/npnf210_ambrose-select-works-letters.xml, lines 44159-44166)"
+  locus: "Letter LI to the Emperor Theodosius, sec. 11 (cic/texts/npnf210_ambrose-select-works-letters.xml, lines 44159-44166); secs. 6 and 12-14 (the deed at Thessalonica done on the emperor's orders; so many perished and he does not mourn; Ambrose a debtor to his kindness, dare not offer the sacrifice if he is present; things borne for love of him; lines 44074-44080 and 44168-44196)"
   license: public-domain
 text: >-
   I have written this, not in order to confound you, but that the examples of these kings may stir you up to put away this sin from your kingdom, for you will do it away by humbling your soul before God. You are a man, and it has come upon you, conquer it. Sin is not done away but by tears and penitence. Neither angel can do it, nor archangel. The Lord Himself, Who alone can say, “I am with you,” if we have sinned, does not forgive any but those who repent.
@@ -29,7 +29,7 @@ modern_rendering: >-
 speaker_or_author: Ambrose of Milan, Letter LI to Theodosius, sec. 11
 license: verbatim
 modern_lens_note: >-
-  Asked how to forgive someone who is not sorry, this world's answer is that it did not, and would not claim God does either. The man addressed had ordered thousands killed in a stadium and was not yet repentant, and Ambrose - who owed him his position and says in the same letter that he loves him - closed the altar and waited. The hard clause is the last one: not even the Lord 'forgives any but those who repent.' That is a real answer and a limited one. It says what the sinner owes; it does not say what the wronged person is supposed to do while waiting, and this world's record does not contain that page.
+  Asked how to forgive someone who is not sorry, this letter answers that sin is put away only by tears and repentance. It does not claim that God forgives without them. The man addressed had given the orders at Thessalonica in which so many perished, and he had not yet repented. Ambrose says in the same letter that he is in debt to the emperor's kindness, and that he bore other things for love of him. Even so, he would not offer the sacrifice with the emperor present, and he waited. The hard clause is the last one: the Lord does not 'forgive any but those who repent.' That is a real answer and a limited one. It says what the sinner owes. This letter does not say what the wronged person should do while waiting.
 retrieval:
   tier: 1
   retrieve_when:
@@ -43,13 +43,7 @@ use_note:
   means: "Ambrose urges Theodosius to humble himself, insisting sin is done away only by tears and penitence, and the Lord forgives only those who repent."
   not_for:
     - "a claim that this letter is a disinterested pastoral text rather than also a political act"
-    - "a claim that anything we wrote says what the wronged should do while awaiting repentance"
+    - "a claim that this letter says what the wronged should do while awaiting repentance"
   years: {from: 390, to: 390}
-  status: reviewed
+  status: provisional
 ---
-Opened for F4-P, which the rewritten classifier moved out of LIMIT-ONLY: ijc.limit.inner-life
-cites Ep. LI specifically, so the limit can be voiced by the passage it points at.
-
-The limit's own statement paraphrases this - 'forgiveness came as the end of repentance, not in place
-of it' - and could not show it. Chosen over ijc.quote.ambrose-dare-not-offer, which stands in F4-I and
-quotes the same letter at ch. 13: that one is the act, this one is the reason, and F4-P asks why.

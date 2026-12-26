@@ -32,8 +32,8 @@ modern_rendering: >-
 speaker_or_author: ijc.figure.leo
 license: verbatim
 modern_lens_note: >-
-  'Form' translates the technical Latin forma (the divine or human mode of being), not the ordinary
-  modern sense of shape or formality.
+  'Form' here means the divine or the human way of being, as the next words show: the Word and the
+  flesh. It is not the ordinary modern sense of shape or formality.
 retrieval:
   tier: 2
   retrieve_when:
@@ -46,14 +46,5 @@ use_note:
   not_for:
     - "a claim that 'form' means shape or outward appearance rather than the divine or human mode of being"
   years: {from: 449, to: 449}
-  status: reviewed
+  status: provisional
 ---
-Text verified verbatim against the vendored file (the
-edition's inline footnote markers stripped; "carrying out what
-appertains to the flesh" completes the sentence past the extraction
-window, verified in place). The Tome's most-quoted movement - the
-two-natures teaching Chalcedon's Definition takes up, in the letter
-that carried Rome's standing to a council its bishop did not attend.
-
-The text carries the source's own spaces before its two punctuation
-marks ("lie ," and "other ;"). No wording is changed.

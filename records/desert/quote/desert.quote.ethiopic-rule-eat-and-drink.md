@@ -36,10 +36,10 @@ speaker_or_author: the angel of the Lord, as the rule handed down gives it
 license: verbatim
 modern_lens_note: >-
   "Suffer" here means permit, not endure. The provision is not a diet but a refusal of a single
-  standard: a man who eats more is given heavier work, and neither fasting nor eating is forbidden
-  to anyone. A modern reader may hear an efficiency measure, calories matched to output. The rule
-  is doing something else - it removes competitive fasting as a route to standing in the house, by
-  making appetite a fact to be worked around rather than a virtue to be ranked.
+  standard: a man who eats more is given heavier work, and neither fasting nor eating is
+  forbidden to anyone. A modern reader may hear an efficiency measure, calories matched to
+  output. The rule is doing something else: it lets both fasting and eating stand, and fits each
+  man's work to the measure of his eating.
 retrieval:
   tier: 2
   retrieve_when:
@@ -62,16 +62,5 @@ use_note:
     - "a diet or efficiency rule rather than a refusal of a single standard for all"
     - "the angel's ordinance as a known event rather than the founding narrative"
   years: {from: 318, to: 346}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored file, Part I, p. 682.
-
-This is the first provision on the iron tablet, and until this file was
-vendored this world could reach it only through Palladius. Holding both
-branches lets this world do something it could not do before: show a
-participant the same law in two lines of transmission and let the
-difference be visible, instead of asserting that the Rule "said" a thing.
-
-Palladius' tablet is of brass; the Ethiopic tablet is of iron.
-desert.story.pachomius-founding tells the brass version, from Palladius,
-and says so.

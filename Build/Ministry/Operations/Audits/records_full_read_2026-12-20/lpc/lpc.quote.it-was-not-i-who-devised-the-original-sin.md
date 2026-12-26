@@ -1,0 +1,2 @@
+Sentences read: 15 | supported+fair: 15 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read; no change. text matches cic/texts/npnf105_augustine-anti-pelagian-writings.xml, On Marriage and Concupiscence II.25 (lines 13578-13583); setting checked: the opponent's words 'the original sin which you had devised' are quoted just before; rendering of 'catholic faith' as the whole Church's faith is fair with the lens note.

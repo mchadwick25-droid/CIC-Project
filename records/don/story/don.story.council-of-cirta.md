@@ -15,14 +15,15 @@ confidence:
   formation_confidence: Documented
   divergence_note: 'Documented at the narrative level, with the council''s own exact date disputed in the
     surviving record - 305, or 307, or later - and left disputed here rather than resolved by choosing.
-    The larger caveat is interpretive rather than chronological: this account reaches us only through Optatus,
-    who tells it in order to argue that the movement''s founders were self-interested traditores absolving
-    one another. The bare facts are treated as Documented; his framing of what "reserved to the Lord" meant
-    to the men who said it is treated as his own hostile reading, and no account of this council from our
-    own side exists to set against it.'
+    The larger caveat is interpretive rather than chronological: this account reaches us through our opponents
+    - Optatus''s telling and the council minutes set out against us - and Optatus tells it in order to argue
+    that the movement''s founders were self-interested traditores absolving one another. The bare facts are
+    treated as Documented; his framing of what "reserved to the Lord" meant to the men who said it is treated
+    as his own hostile reading.'
 sources:
 - source_id: don.source.optatus-appendix-of-documents
-  locus: the acts of the Council of Cirta, in the appendix dossier
+  locus: the acts of the Council of Cirta, in the appendix dossier (Appendix XI, the minutes as the
+    opponents' dossier gives them - Secundus questions each bishop, Purpurius turns on him, Secundus bids them sit)
   license: public-domain
 - source_id: don.source.optatus-against-the-donatists
   locus: Optatus, Against the Donatists I.14
@@ -65,7 +66,7 @@ text: >-
   Secundus of Tigisis, presiding, put the question to those gathered: had
   any of them, under the persecution, handed over the scriptures? One by
   one, several admitted that they had. Then Purpurius - the same man who
-  would later mock Caecilian in the Carthage basilica - turned the
+  would later mock Caecilian at Carthage - turned the
   question back on Secundus himself, taunting him not for having escaped
   but for having been released only after a long time among the soldiers,
   and the room began to mutter that he too must have given up the sacred
@@ -82,16 +83,16 @@ text: >-
   was cleared. The room simply agreed not to finish the question it had
   started.
 telling: "Before the quarrel over Caecilian began, the bishops of Numidia met at Cirta to make a bishop of their own. The year is disputed, 305 or 307 or later. Optatus tells the story of that meeting in his books against us.\n\nSecundus of Tigisis presided. He asked whether any of them had handed over the scriptures in the persecution. One by one, several said they had. It was the same charge we would soon bring against Felix, the bishop who made Caecilian.\n\nThen Purpurius turned the question back on Secundus. He taunted him for being let go only after a long time among the soldiers. The room began to mutter that Secundus too had given up the sacred books to buy his release.\n\nSecundus asked advice from his brother's son, called Secundus the Less, who told him to leave the whole affair to God. Secundus then asked the three bishops who had not been accused for their judgment. They were Victor of Garba, Felix of Rotarium and Nabor of Centurio. They said a case like this should be reserved to the Lord.\n\n\"Sit down, all,\" Secundus said. \"Thanks be to God,\" the assembly answered, and sat. No one was found guilty, and no one was cleared."
-absent_detail: We can show no account of this council from our own side - no minute, no later defense, no explanation
-  of what the phrase "reserved to the Lord" was understood to mean by the men who said it. Whether the
-  admissions were what Optatus takes them to be, and what the assembly thought it was doing when it sat
-  down, cannot be checked against anything.
+absent_detail: Our opponents set out the minutes of this council to shame our founders, and we tell little
+  of how our side answered them. Those minutes set down what was said there. They do not tell what the
+  three bishops meant when they left the case to God, or what the assembly thought it was doing when it
+  sat down.
 modern_contrast: >-
   A modern reader may expect founding figures either to be consistent or
   to be exposed. This scene is neither. The same men who would soon
   insist that a bishop's own purity decides whether a sacrament is real
-  at all sat in a room, found the question genuinely unanswerable about
-  themselves, and stopped. It is possible to read that as evasion, which
+  at all sat in a room, faced the question about themselves, and
+  stopped. It is possible to read that as evasion, which
   is how the man who recorded it read it. It is also possible to read it
   as an early and honest recognition of how little could actually be
   verified about who had done what under the persecution. The story does
@@ -101,7 +102,7 @@ use_note:
   not_for:
     - "a claim that the ruling was plainly evasion, as Optatus reads it"
     - "a claim that these founding figures were either consistent or exposed"
-    - "a claim that anyone can show a Donatist account of the council"
+    - "a claim about how our own side later answered the minutes of the council"
   years: {from: 305, to: 307}
-  status: reviewed
+  status: provisional
 ---

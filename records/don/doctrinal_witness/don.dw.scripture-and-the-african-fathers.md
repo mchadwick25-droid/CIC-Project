@@ -39,7 +39,12 @@ sources:
     is not a canonical authority for him; the Scriptures alone are such"'
   license: public-domain
 - source_id: don.source.migne-pl11-collatio-carthaginiensis
-  locus: three days of the same books quoted against each other, with no side moved
+  locus: three days of conference, and on the third, acts 265-266, the same books quoted against each other,
+    with no side moved (cic/texts/pl11-zeno-optatus-collatio-carthaginiensis_migne.txt, lines 130240-130311)
+  license: public-domain
+- source_id: don.source.tyconius-liber-regularum
+  locus: Rule V - the six days of the world's making read as a pattern for the church's six thousand years
+    (cic/texts/tyconius_liber-regularum_burkitt1894.txt, lines 10494-10503)
   license: public-domain
 retrieval:
   tier: 3
@@ -62,55 +67,38 @@ text: >-
 
 
   There is a harder reason we would not have said scripture settles
-  everything. We watched it fail to. For three days at Carthage two
-  churches quoted the same books at each other in front of an imperial
-  judge - wheat and tares against the world that does not know him - and
+  everything. We watched it fail to. At Carthage two churches met for
+  three days in front of an imperial judge and quoted the same books at
+  each other - wheat and tares against the world that does not know him - and
   at the end of it neither side had moved. When a text can be held by
   both parties to a hundred-year quarrel, something besides the text is
   deciding, and among us the something was this: whose hands, in an
   unbroken line, may hand the thing on.
 
 
-  Genesis as a question about how the world was made - no. We have to
-  tell you that nothing of ours says a word on it. That was not our
+  Genesis as a question about how the world was made - no. We can tell
+  you almost nothing of ours on it. That was not our
   fight, and we will not invent a position in it.
 positions:
 - our case rested on the African conciliar precedent under Cyprian as much as on scripture, and we took
   that precedent to make us the older party rather than the innovating one
 - the weight of that appeal is visible in what our opponents had to answer - that Cyprian is not a canonical
   authority and the Scriptures alone are
-- 'we had direct experience of scripture failing to settle the dispute: three days of the same books quoted by
-  both sides before an imperial judge moved nobody'
+- we saw scripture fail to settle the dispute. Three days at Carthage before an imperial judge, with the same
+  books quoted by both sides, moved nobody
 - what actually decided the question for us was the line of ordaining hands rather than a text
 tensions:
-- no statement of ours about the authority of scripture survives; this describes a habit of argument visible
-  in what had to be refuted, not a principle we set out
-- nothing in our record bears on how we read Genesis or on any question of that kind, and none is supplied
-  here
+- we can show no statement of ours on the authority of scripture. This is a habit of argument seen in what
+  had to be refuted, not a principle we set out
+- we can tell you almost nothing of how we read Genesis or of any question of that kind, and no position is
+  supplied here
 relations: []
 use_note:
-  means: "The Donatist case stood on two legs, scripture and Cyprian's African council, and scripture alone never settled the dispute, as three days of rival quotation at Carthage in 411 showed."
+  means: "The Donatist case stood on two legs, scripture and Cyprian's African council, and scripture alone never settled the dispute, as the three days at Carthage in 411 showed."
   not_for:
     - "a claim that anyone can show a Donatist statement on the authority of scripture"
     - "a claim about how the Donatists read Genesis or the making of the world"
     - "a claim about the pedigree's reach or Cyprian's staying in communion"
   years: {from: 311, to: 411}
-  status: reviewed
+  status: provisional
 ---
-Closes F2-T. The first variant is answered from documented ground: the
-Cyprianic dependence is stated in `don.term.purity-ministerial` ("a direct
-sharpening of Cyprian's mid-third-century African teaching"), and the
-counter-evidence is unusually clean - the NPNF editorial analysis of
-Contra Cresconium, verified directly in the vendored volume, records
-Augustine having to review Cyprian's relation to rebaptism, "who is not a
-canonical authority for him; the Scriptures alone are such." That is
-negative attestation of how heavily the appeal to Cyprian was pressing.
-The claim is carried at one remove - a nineteenth-century editor's
-summary of a work this compilation has not read through - and both
-sources[] entries say so rather than presenting it as a direct reading of
-Cresconius.
-
-The Genesis variant is refused outright. It is a modern controversy with
-no fourth-century North African counterpart in `records/don/`, and this
-world's `thin_topics` already names biblical interpretation as a
-disclosed absence.

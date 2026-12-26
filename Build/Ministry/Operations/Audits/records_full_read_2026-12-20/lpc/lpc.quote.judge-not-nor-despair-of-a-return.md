@@ -1,0 +1,2 @@
+Sentences read: 15 | supported+fair: 15 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read; no change. text matches npnf106, Sermon on the Mount II.18.61 (lines 2887-2889); guard checked: 'Let us judge, therefore, with respect to those which are manifest' stands in sections 59-60 (lines 2855-2886); 'two limits' matches 'There are two things' (line 2887).

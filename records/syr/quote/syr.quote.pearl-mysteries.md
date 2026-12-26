@@ -28,25 +28,18 @@ relations:
 text: On a certain day a pearl did I take up, my brethren; I saw in it mysteries pertaining to the Kingdom;
   semblances and types of the Majesty; it became a fountain, and I drank out of it mysteries of the Son.
 modern_rendering: >-
-  One day, my brothers, I picked up a pearl. In it I saw the mysteries of the
-  Kingdom - pictures and signs of the Majesty. It became a fountain, and from
-  it I drank the mysteries of the Son.
+  One day, my brothers, I picked up a pearl. In it I saw mysteries of the
+  Kingdom, likenesses and symbols of the Majesty. It became a fountain, and
+  from it I drank mysteries of the Son.
 speaker_or_author: syr.figure.ephrem
 license: verbatim
-modern_lens_note: 'A modern reader is likely to read ''pearl'' as an ordinary poetic
-  simile - description standing in for the thing it resembles. This world''s own
-  raza/shrara method (syr.term.raza-shrara) means something stronger: the pearl itself
-  participates in and shows the hidden truth it carries, not a decorative comparison.'
+modern_lens_note: >-
+  A modern reader may take 'pearl' as an ordinary poetic simile, a picture standing in for the thing it resembles. Ephrem claims more than that. He sees mysteries in the pearl, and it becomes a fountain he drinks from. Later in the same hymn he calls what he finds there types that speak without tongues.
 use_note:
   means: "Ephrem opens his first Pearl hymn by taking up a pearl and seeing in it mysteries of the Kingdom, types of the Majesty, and mysteries of the Son."
   not_for:
     - "an ordinary decorative simile rather than a symbol held to carry the truth it shows"
     - "a doctrinal definition drawn from a poetic image"
   years: {from: 340, to: 373}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim (The Pearl I.1), extended to the sentence's natural
-end - the raza method's own emblem: a whole world of mysteries read in
-one pearl held to the light.
-
-modern_rendering is a modern-English translation of this record's own text field, not a summary; nothing is added from the source beyond it. It keeps short sentences, everyday words, and translation fidelity, with the original wording staying as this record's text and shown at Level 3.

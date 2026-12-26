@@ -31,7 +31,7 @@ modern_rendering: >-
 speaker_or_author: Ephrem the Syrian, The Pearl, Hymn I
 license: verbatim
 modern_lens_note: >-
-  This is the method itself, not a decoration of it. The pearl is not a metaphor Ephrem chose to illustrate a doctrine he already held; turning it in the hand IS the argument, and the conclusion - that the Son cannot be comprehended - is reached by finding faces wherever he looks. A reader expecting a proposition with an image attached has the relation backwards.
+  Here the image carries the teaching instead of decorating it. Ephrem turns the pearl in his hand and finds faces on every side. Only then does he say he found out that the Son cannot be grasped, since he is wholly Light. A reader who expects a plain statement with a picture added should notice that the seeing comes first and the conclusion follows it.
 retrieval:
   tier: 1
   retrieve_when:
@@ -50,15 +50,5 @@ use_note:
     - "a definition of the Son's nature that resolves what the hymn says cannot be grasped"
     - "a claim that a translation reproduces Ephrem's Syriac verse exactly"
   years: {from: 340, to: 373}
-  status: reviewed
+  status: provisional
 ---
-syr.dw.reading cites the Pearl as "the method performed" without a quotable line; F2-T is served by
-that witness alone, and syr.term.raza-shrara likewise cites these hymns for the razê account with no
-quotable line. This quote fills that gap.
-
-The opening stanza is kept whole rather than excerpted to the memorable phrase, because the
-movement is the point - takes it up, sees mysteries, drinks, sets it on his palm, looks at it from one side, finds
-faces on every side, and only then concludes. Cutting to "it proved faces on all sides" would
-leave the conclusion without the seeing that produced it.
-
-modern_rendering is a modern-English translation of this record's own text field, not a summary; nothing is added from the source beyond it. The original wording stays as this record's text and is shown at Level 3.

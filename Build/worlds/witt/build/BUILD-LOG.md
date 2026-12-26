@@ -84,3 +84,40 @@ field is byte-identical. Authored by Opus. Sonnet 4.6 reads translation
 twice; Haiku 4.5 reads summary, recorded as a standing disagreement in
 `Open_Gaps_Tracking.md` OG-35. P3 Decision-Log Entry 37 carries the
 fleet-wide record of this pass.
+
+## Full read of every record — 2026-12-20
+
+Mark's word on the stretch-revision report was "Fix". This pass read every
+voiced witt record, 169 in all, sentence by sentence against the vendored
+texts, and fixed what was faulty. 161 changed; 8 were read and left as they
+stood. Source records were not in scope.
+
+- What was fixed: false limits the texts contradict (Marburg, the martyrs,
+  women's words, the saints, the visitation), sentences that ran past their
+  passage, rankings and universals, record-talk in the term records, and
+  editors' words voiced as the tradition's own. Open Gaps OG-113 lists the
+  main ones.
+- Dates that rest only on an editor's dating were left as they stood, and two
+  that the first pass dropped were put back; whether the voice may say them is
+  Mark's to rule (OG-113).
+- An earlier decision kept: OG-112 keeps the Peace of 1555 and the Twelve
+  Articles out of the voiced fields. The first pass had reversed that in five
+  records; those sentences are back to their earlier wording (OG-113).
+- Six sentences of the tested voice-and-stance passage were corrected; the
+  tested passage files were not edited (OG-113).
+- Notes per record: `Build/Ministry/Operations/Audits/records_full_read_2026-12-20/witt/`.
+- Bodies of the changed records: emptied (158), and kept word for word in
+  `Build/Ministry/Operations/Audits/Live_Commentary_Relocated_Notes_2026-12-20_witt_full_read.md`.
+- Reviews: Opus, three rounds (the cap). Round 3 asked for two blocking
+  corrections, which were applied; no fourth round was run. Files in
+  `Build/Ministry/Operations/Audits/witt_full_read_*_2026-12-20.md`.
+- Waiver `m1:readability/witt` tightened 60 to 27. No waiver was raised.
+  Two citations of `witt.source.philadelphia-edition-vols-iv` (kind
+  unvendored, though its volumes IV and VI are vendored) were taken out of
+  emic records for the fleet gate and kept in the notes files (OG-113).
+- Package rebuilt and repinned; site page data recompiled; the Library index
+  regenerated.
+
+Disposition: Cleared review, except `witt.term.indulgence` and
+`witt.term.pope-and-antichrist`, whose last corrections came in round 3 and
+wait on Mark's eye. The draft PR waits on Mark.

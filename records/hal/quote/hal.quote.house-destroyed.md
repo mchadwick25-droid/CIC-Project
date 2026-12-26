@@ -27,7 +27,7 @@ modern_rendering: >-
   bread is better than to lose the faith.
 speaker_or_author: hal.figure.jerome
 license: verbatim
-modern_lens_note: '"The heretics" is Jerome''s own polemical label for fellow Christians on the other side of the Pelagian controversy, not an outside religion. "Our house" names the Bethlehem monastic establishment, not a dwelling or a family line; "fleshly wealth" is archaic for material wealth.'
+modern_lens_note: '"The heretics" is Jerome''s own polemical label for fellow Christians whose teaching he opposed, not an outside religion. "Our house" names the Bethlehem monastic establishment, not a dwelling or a family line; "fleshly wealth" is archaic for material wealth.'
 retrieval:
   tier: 2
   retrieve_when:
@@ -36,15 +36,9 @@ retrieval:
 use_note:
   means: "Jerome, writing to Apronius after the 416 attack, says heretics destroyed the Bethlehem house's material wealth while its spiritual riches remained."
   not_for:
-    - "a claim that 'the heretics' were non-Christians; they were Christian opponents in the Pelagian quarrel"
+    - "a claim that 'the heretics' were non-Christians; they were Christians whose teaching Jerome opposed"
     - "a detailed account of the attack or of who led it"
   years: {from: 416, to: 417}
-  status: reviewed
+  status: provisional
 ---
-Verified verbatim against the vendored npnf206 (Ep. 139, div
-v.CXXXIX; the file's editorial gloss identifying 'our house' as the
-Bethlehem establishment elided from the quoted text). The old man's own
-summary of the attack's aftermath - loss stated without self-pity, the one
-place his notices of the disaster rise to testimony. Serves F6-P.
-
-This quote is spoken by a demonstration; its spoken form is rendered at the register bar, and the original stays as text for Level 3.
+The text is Ep. 139, div v.CXXXIX, at cic/texts/npnf206_jerome-principal-works.xml, lines 28596-28602.

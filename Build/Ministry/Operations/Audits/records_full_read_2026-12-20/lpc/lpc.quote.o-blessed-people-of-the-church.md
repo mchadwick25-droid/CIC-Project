@@ -1,0 +1,2 @@
+Sentences read: 15 | supported+fair: 15 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read and found sound, no change. text matches Pontius, Life of Cyprian 18 (anf05, lines 28267-28276); 'a kind of martyrdom' is fair for 'suffered with such a bishop... were crowned by God the Judge'; the passage names no other death that day.

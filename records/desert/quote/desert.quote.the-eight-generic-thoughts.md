@@ -17,6 +17,12 @@ sources:
   locus: "Praktikos ch. 6, in Luke Dysinger's English (cic/texts/evagrius_praktikos_dysinger.txt, lines 188-197)"
   address: "cic:evagrius_praktikos_dysinger.txt:6"
   license: cc-by-4.0
+- source_id: desert.source.palladius-lausiac-history
+  locus: "ch. XXXVIII, Evagrius ordained by Basil and Gregory and skilled in argument, in Clarke's translation (cic/texts/palladius_lausiac-history_clarke1918.txt, lines 455-457)"
+  license: public-domain
+- source_id: desert.source.cassian-conferences
+  locus: "Conference V (Conference of Abbot Serapion), ch. II, the eight principal faults with anger fourth and dejection fifth (cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 30132-30137); ch. XVIII, Serapion: everybody is agreed there are eight (line 30916)"
+  license: public-domain
 text: "There are eight generic [tempting-] thoughts (logismoi), that contain within themselves every [tempting-]thought: first is that of gluttony; and with it, sexual immorality; third, love of money; fourth, sadness; fifth, anger; sixth acedia; seventh, vainglory; eighth, pride. Whether these thoughts are able to disturb the soul or not is not up to us; but whether they linger or not, and whether they arouse passions or not; that is up to us."
 modern_rendering: >-
   There are eight general kinds of [tempting] thought, called logismoi, and these eight hold
@@ -26,7 +32,7 @@ modern_rendering: >-
   linger or not, and whether they stir up passions or not, is up to us.
 speaker_or_author: Evagrius Ponticus, in the Praktikos
 license: verbatim
-modern_lens_note: "The list is not a catalog of sins. A logismos is an intruding thought, and the closing clause is the whole ethic: whether it arrives is not up to you, whether it stays is. A modern reader who hears 'eight deadly sins' has already lost the distinction this chapter is drawing. 'acedia' is left untranslated because no English word carries it - see desert.quote.the-noonday-demon for what it actually looks like. The vendored file reads 'sixth acedia' without the comma the other seven have; that is the file, not a silent edit here."
+modern_lens_note: "The list is not a catalog of sins. A logismos is an intruding thought, and the closing clause draws the line: whether it arrives is not up to you, whether it stays is. A modern reader who hears 'eight deadly sins' has already lost the distinction this chapter is drawing. 'acedia' is left untranslated here. See desert.quote.the-noonday-demon for what it actually looks like. The vendored file reads 'sixth acedia' without the comma the other seven have; that is the file, not a silent edit here."
 retrieval:
   tier: 1
   retrieve_when:
@@ -45,22 +51,8 @@ use_note:
   means: "Evagrius's Praktikos names eight generic thoughts, from gluttony to pride, and says their arrival is not up to us but their lingering is."
   not_for:
     - "the thoughts as sins in themselves"
-    - "what ordinary desert monks taught, when Evagrius is this world's least typical author"
+    - "what all desert monks taught, when this is Evagrius's own wording and order of the eight"
     - "Cassian's Latin list of eight faults"
   years: {from: 385, to: 399}
-  status: reviewed
+  status: provisional
 ---
-The source of the list the Latin West later reworked into the seven deadly sins, in the words of the
-man who made it, in a world this corpus already claimed him for. desert.term.logismoi carried this
-taxonomy with the locus "the eight-fold taxonomy (Strand C's systematization; consult-only)" - named
-but unshowable - from the build's start until this file was vendored.
-
-The closing clause is why the record is load-bearing rather than decorative. "Whether these thoughts
-are able to disturb the soul or not is not up to us; but whether they linger or not, and whether they
-arouse passions or not; that is up to us." That single sentence is the charter for
-desert.term.nepsis and desert.term.antirrhesis alike: the discipline is not about having no thoughts,
-it is about what happens in the seconds after one arrives.
-
-Cassian's Conference V ch. II carries the same eight in Latin, and desert.quote.eight-principal-faults
-already held them from there. This is the Greek original the Latin is working from, which makes the
-pair a transmission witness as well as a doctrinal one.

@@ -1,0 +1,103 @@
+alx.core.alexandria: - `formation_logic` already fails the readability gate at the base (regate reports FK 19.8, FRE 11.8, not a regression). Not in this pass's scope.
+alx.core.alexandria: - `cautions` says Origen's "sermons to the congregation are not among the texts we can draw on". Rufinus's Latin of Origen's homilies on Numbers is vendored (cic/texts/rufinus-aquileia_origenes-werke-bd7-homilien-numeri_baehrens1921.txt) but has no alx source record, so the line is true of the world's sources as they stand. The lead may want to check it if that file is ever given a source record.
+alx.dw.church-failure: - The text now has "Later tellers say ..." followed by "Later he sent ...". Both are true; the second "he" is the emperor. Left for the lead's ear rather than rewording more.
+alx.dw.doubt: - Outside the flagged claims and not tested in this pass: "What we did not have is a language for a private crisis of faith", "They questioned inside the rule of faith, and they were expected to bring the question to a teacher rather than carry it alone", and the matching not_for line "a private crisis of faith as a category, which this world lacked". The first is a limit sentence; I did not search the world's texts to show it, so it stands as it was, untested.
+alx.dw.doubt: - The alx.dw.god notes ask whether the F1-P tag should stay on alx.dw.god or live only here; that is for the project lead.
+alx.dw.jesus: - "His death is the doctor entering the sickness" ties the physician image to the death; De Incarnatione 44 ties it to the Word's coming in a body. If the lead wants it exact, "His coming is the physician entering what was sick, to cure it" would stand on De Incarnatione 44 (lines 18256-18260), with that locus added. Not changed because no revision named it as wrong.
+alx.dw.was-jesus-god: None.
+alx.figure.athanasius: - The alx.dw.empire notes ask the lead whether the Festal Index (a later compiler's headnotes) is acceptable under alx.source.athanasius-festal-letters. This record now leans on it the same way.
+alx.figure.dionysius: None.
+alx.force.arian-controversy: - The revised alx.force.post-nicene-authority-shift notes ask where a force record's analytic frame should live. This record's manifestations[1] ("the Incarnation-grounded configuration of transformation forced into dominance") and the removed body note are of that kind; not changed here.
+alx.gravity.divine-pedagogy: None.
+alx.gravity.soul-transformation: - The description's staged scheme ("The steps are catechesis, purification, illumination, knowledge, and wisdom") was not named by any revision note and was not checked in this pass. It fits the COMMON.md "staged scheme" class if no passage sets out those five steps; it needs its own check against Paedagogus I and the Stromateis.
+alx.gravity.soul-transformation: - The manifestation "the purification-illumination-union progression in the school tradition (Stromateis)" carries the same open question.
+alx.gravity.teacher-bishop-tension: - "The two stood apart through all our years" and "never made one" were left as the gravity's own frame. Eusebius VI.3.8 shows the bishop entrusting the school, and the revised alx.dw.councils tells that Dionysius led the school before becoming bishop. These do not plainly contradict "two authorities", but the project lead may want the frame tested.
+alx.quote.no-festal-letter-was-written: - `modern_lens_note` still says "The emperor doing this was a Christian, forty years after the persecutions ended" and "That is the empire question answered from inside the record". Neither was named by a revision note. The Index entry names no emperor as the actor (it names Georgius; Constantius appears as consul, and Index XXXIII speaks of a "cessation of the persecution against the Orthodox" persecuted "in the time of Constantius", lines 64406-64409). "Forty years" was not checked against a passage. "the record" is record-talk under the voice rules; the regate passed it.
+alx.quote.no-festal-letter-was-written: - The open question from alx.dw.empire.notes.md (is the Festal Index acceptable under alx.source.athanasius-festal-letters or should it get its own source record) stands; this record already treats the Index under that source, and the new locus follows suit.
+alx.source.athanasius-festal-letters: - The body also held build facts that may be wanted elsewhere: the rights check (DC.Rights "Public Domain"), front matter at file line 908, Letter 39's canon-list section at line 68714, the serving map (F3, F4; Letter 39 for F2) and the Syriac-mediation note. They are preserved verbatim above for the project lead to relocate.
+alx.term.anastasis: - The same "soul reunited with God" claim stays in `plain_meaning` ("The soul reunited with God"), `quick_meaning` ("the soul rejoined to God"), `use_note.means` ("the reversal of death in both soul and body") and `senses.evidential` ("the soul's drift toward non-being"). These were not named by any revision note, and this targeted pass did not audit them; De Incarnatione 4-5 (lines 16250-16260) speaks of men turned toward corruption and non-being, which may carry the evidential line, but no located passage in 8-10 or 20-32 speaks of the soul rejoined to God. They need a full check.
+alx.term.anastasis: - `senses.evidential` is written as build commentary (file names, line numbers, "sourced", "thin/unsupported"). It is a spoken field under the voice rules; it was not named and not changed. The gates passed it.
+alx.term.eikon: None.
+alx.term.hamartia: - `senses.informational` (sin as an arrow turned toward lesser goods) and `senses.evidential` ("Genesis 3 and Romans 3:23 read sin as falling short of the mark; Clement's Paedagogus treats it as the soul's turning from wisdom toward lesser goods") were not named and not checked against Paedagogus I in this pass. "Lesser goods" in the rewritten fields is kept as the record's own wording; the closest located passage is De Incarnatione 5.1 ("turned to the things of corruption").
+alx.term.homoousios: None.
+alx.term.nous: - "most fully present" (plain_meaning, use_note.means) and "Formation, at its deepest" (senses.personal) are ranking words. Clement's passages say the image is in the mind and not in the body, which is close but does not grade degrees. Not named by any revision note; left for the project lead.
+lpc.gravity.collegial-communion-preserved: - "The Donatist schism tested it at its hardest edge" and "That last question is where it is tested hardest" keep a ranking word. The reader did not grade them; the Donatist case is the one where communion was broken, so they were left. A stricter pass may want "at its edge".
+lpc.gravity.collegial-communion-preserved: - Unchanged paragraphs were rewrapped in the folded description block; their words are the same.
+lpc.gravity.grace-and-human-incapacity: - Unchanged paragraphs were rewrapped in the folded description block; their words are the same.
+lpc.gravity.pastoral-office-flock-keeping: - "The Vandal invasion and the siege of Hippo": Letter CCXXVIII speaks of barbarians and sieges of towns but does not name the Vandals or Hippo's siege. Those names rest on the linked force record lpc.force.vandal-invasion-siege-of-hippo, not on a passage read here. Left in place as not flagged.
+lpc.gravity.pastoral-office-flock-keeping: - Unchanged paragraphs were rewrapped in the folded description block; their words are the same.
+lpc.gravity.sacramental-ordination-validity: - "Cyprian reasons about both questions in the same way" (rebaptism and the failed member) and the closing paragraph on how the link "runs one way only" are build synthesis with no locus in this record. The reader did not grade them faulty; left as they are.
+lpc.gravity.sacramental-ordination-validity: - "Unlike conciliar authority, it is not thin" compares with another record; left.
+lpc.gravity.sacramental-ordination-validity: - Unchanged paragraphs were rewrapped in the folded description block; their words are the same.
+lpc.term.certificates-letters-of-peace: None.
+lpc.term.communion: None.
+lpc.term.compel-them-to-come-in: None.
+lpc.term.the-flock: - "knows which of you did not come" (senses.translational, meant_here, false_friend) was not flagged by the report and I did not locate a passage for it in this pass; left as it was.
+lpc.witness.almsgiving-quenches-sin: None.
+lpc.witness.answerability-as-ground: - The divergence_note (not a spoken field) still describes the whole "unity/convergence reading" as the build's synthesis. It is now more cautious than the spoken fields need; left as it is under the rule not to edit confidence except to lower marks.
+lpc.witness.apostolic-succession-of-bishops: None.
+lpc.witness.baptism-as-new-birth: None. The ANF editor's footnote at line 38316 (on confirmation) is a modern note and is not voiced.
+lpc.witness.blamed-for-the-worlds-troubles: None.
+lpc.witness.communion-over-separation: None.
+lpc.witness.confessor-claim-vs-regulated-peace: - confidence.divergence_note (not spoken) still says "That the two were never fully reconciled into one settled rule is World Capsule Core's own synthesis". The spoken fields no longer say that. Left as it is, since this pass does not rewrite confidence notes; a later pass may want to align it.
+lpc.witness.confessor-claim-vs-regulated-peace: - retrieval.retrieve_when "what this world never fully settled about who may grant peace" left; still fair given the tension's first sentence.
+lpc.witness.days-before-the-sun: None.
+lpc.witness.grant-me-chastity-but-not-yet: None.
+lpc.witness.judged-on-the-life-lived-here: None.
+lpc.witness.no-salvation-outside-the-church: - A quoted span in `tensions[0]` and `text`, "an ever-burning Gehenna will burn up the condemned.", differs in case from the file ("An ever-burning Gehenna"). Pre-existing, outside the report's findings; left unchanged.
+lpc.witness.peace-for-the-dying-penitent: None.
+lpc.witness.scripture-above-councils: None.
+lpc.witness.the-only-son-and-the-trinity: None.
+lpc.witness.the-pattern-we-are-modelled-on: None.
+lpc.witness.tradition-tested-by-apostolic-warrant: None.
+lpc.witness.violence-commanded-not-cruel: None.
+syr.contested.bardaisan-nicene-floor: - This record is etic; its spoken-style fields (`held_against`, `concedes`, `use_note.means`) scored above grade 10 before this pass and still do (concedes FK 15.6, FRE 31.0; means FK 17.5). Regate reports no regression. Not rewritten, since only the attribution was in question.
+syr.contested.papa-primacy: - The 424 acts are outside the window and later than the world's own writings; they are used only in this etic record, named as outside the window.
+syr.contested.papa-primacy: - `use_note.years` still starts at 315; no remaining sentence pins 315. Left for the lead (same question as in the syr.term.catholicos notes).
+syr.contested.qyama-structure: - `held_against[1]` has a doubled name ("Malki Malki 2024"); a typo in a field outside this pass, left.
+syr.contested.qyama-structure: - The Synod of 410 canon on the son of the covenant (see Held claims) bears on this contest and may deserve a line if the lead wants it.
+syr.core.syriac: - `cautions` 2) calls the Abgar/Addai story "the legend" and says "It is not history." The revised syr.dw.gospel-harmony dropped "legend" from emic voice and asks the lead (its open question 1) whether emic self-labeling as legend is a project choice. Left as it is here, since this caution guards the voice and matches the Doctrine of Addai source record's licence (origin-story telling only).
+syr.core.syriac: - `thin_topics` keywords still list "daughters of the covenant, bnat qyama" (retrieval keywords, not spoken claims); left.
+syr.core.syriac: - The horizon still calls the flood church "the first Christian community life we can show at Edessa" without the originality hedge that syr.story.edessa-flood-201 carries (Bauer versus Barnard, unvendored). Left; flagged.
+syr.demo.authority: - None.
+syr.demo.room-for-doubt: None.
+syr.demo.someone-like-me: - "Our sharpest voice folded all three into a single word, deception." carries a ranking ("sharpest"); the revised syr.dw.unsettled instead says the poet called all three preachers of Error (Mitchell, Prose Refutations, line 1045 area). Not one of the flagged claims; left for a full audit.
+syr.demo.someone-like-me: - `confidence.divergence_note` still cites syr.dw.failures for a "documented one-sidedness"; syr.dw.failures (not assigned to me) still says "preserved with no other side" in its positions.
+syr.demo.unsettled: - None.
+syr.demo.woman-authority: - None.
+syr.dw.apostolic: - The revised syr.dw.gospel-harmony notes put "legend" to the lead as an open question. I followed the revised record (no emic "legend"). If the lead rules that the emic voice may call the story a legend, `text`, `positions[0]` and `not_for[1]` here could go back.
+syr.dw.cost-distance: - `tensions[0]` uses "survives" ("what survives is the leaders' and the martyrs' price"), record-talk under COMMON.md. Not part of the revision and not touched; flagged here.
+syr.dw.death-judgment: None.
+syr.dw.decides: - The vacancy sentence voices a figure ("about twenty years") that stands in the vendored file only in the modern editors' note (cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt 2514-2519). COMMON.md says a modern editor's note is never voiced. It was outside this pass's targeted claims, and syr.force.shapur-persecution, syr.gravity.authority-ambiguity and syr.contested.papa-primacy carry the same figure; I left it for a decision across all four.
+syr.dw.doubt: None.
+syr.figure.bardaisan: None.
+syr.figure.jacob-of-nisibis: - If the lead wants the body spelling aligned, the body would have to be cut under the body rule (any edit removes it).
+syr.figure.papa-bar-aggai: - The body called the Catholicos title "anachronistic" for him; the body is removed. The revised syr.term.catholicos says later tellers apply the title to him; no field of this figure record now speaks of the title.
+syr.figure.simeon-bar-sabbae: - None.
+syr.force.authority-ambiguity-condition: - None.
+syr.force.qyama-commitment: - None.
+syr.force.shapur-persecution: - Not part of this pass, noted for a fuller audit: "The Great Massacre falls in c. 344-345" and "traditionally 341" rest on no passage I read; the vacancy's "about twenty years by one count" is the Bar Hebraeus editors' report (see syr.dw.decides notes).
+syr.gravity.authority-ambiguity: - `manifestations[3]` voices "about twenty years by one count", which stands in the vendored file only as the editors' report of the Acts (cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt 2514-2519). Same question as in the syr.dw.decides notes.
+syr.gravity.authority-ambiguity: - `relations` keep syr.gravity.covenant-life as an association; the revised covenant-life notes ask the lead whether that link should stay as a builder's association only. Relations are not mine to change.
+syr.gravity.authority-ambiguity: - `use_note.years` start at 315; nothing now pins 315.
+syr.gravity.diatessaron-normative: - The Doctrine of Addai's "Diatessaron" is a manuscript reading (Cureton's MS has "Ditornon"; the St Petersburg MS "Diatessaron"), per the editor's note at addai lines 219-221. The revised syr.dw.gospel-harmony voices it as "the Diatessaron" too; matched.
+syr.gravity.persecution-endurance: - "Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state." Not part of the revision and not checked here. Later Greek histories tell of the emperor Valens moving against the assembly at Edessa within the window (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, Socrates IV.18 at lines 13194-13200 and Sozomen VI.18 at lines 38426-38482); whether that counts as "long persecution by the state" is a judgment for a fuller pass.
+syr.limit.f5-women-own-words: - "not one line written by one of them was kept" is the record's own central limit; I did not test it across all vendored texts in this pass.
+syr.quote.symeon-and-usthazanes: - None.
+syr.source.aphrahat-select-demonstrations: - The `work` field still reads "VI Of Monks (the bnay qyama teaching)"; it is a label of the NPNF title and was left.
+syr.source.ephrem-nisibene-hymns: - If the lead wants the spelling aligned with the revised records ("Valgesh"), the body would have to be cut under the repo gate; not done for a spelling alone.
+syr.story.choirs-tradition: - The Jacob details ("Bardaisan, a philosopher of Edessa's royal court"; "Mani, who founded a new religion"; "around the year 500") rest on the unvendored source and were not checked in this pass.
+syr.story.choirs-tradition: - Whether a 676 canon belongs in this story is a judgment call; it is the one vendored later witness with a world source record. The lead may prefer to drop the line instead.
+syr.story.edessa-flood-201: - The record's id and `use_note.years` keep 201, matching syr.dw.outsiders-empire, though the vendored edition's note computes 202 (line 368).
+syr.story.edessa-flood-201: - `narrative_tier_justification` ("compiled c. 540s") rests on Assemani's introduction (etic); not a spoken field; left.
+syr.story.qyama-morning: - None.
+syr.story.simeon-martyrdom: - `telling` gives the year as "disputed, 341 or about 344". Neither year stands in a vendored passage I read (Sozomen's editor notes 343; Bar Hebraeus's editors cite a codex giving year 655 of the Greeks). Not part of the revision; left.
+syr.term.ewangeliyon-da-mhallete: - `senses.translational` keeps "the four 'separated' Gospels displaced it only after this world's window closed". No passage read in this pass dates the change (Rabbula's rule is not vendored, per syr.dw.gospel-harmony notes). It was not among the claims the revision named; left and flagged.
+syr.term.ewangeliyon-da-mhallete: - `false_friend[1]` keeps "the harmony survives only in fragments and translations" (record-talk "survives" in a false_friend label). Not in question; left.
+syr.term.ewangeliyon-da-mhallete: - `world_word` stays "Ewangeliyon da-Mhallete": the record exists for that name. The spoken fields now say no writing of ours from our years uses it; whether the term record should stay in the world at all is for the lead (see syr.contested.diatessaron-name).
+syr.term.ihidaya: - `canon_cells` keeps C-I ("Who was Jesus, to you and your people?"), set because the term was taken as Christ's own title. With the double sense held, the record speaks of Christ only through Aphrahat's VI.6 line and Ephrem's pearl. I may not change canon_cells; the lead should decide whether C-I still fits.
+syr.term.madrasha: - "dominant vehicle" (`senses.informational`) and "chief vehicle" (`use_note.means`) are rankings no passage I read sets out. They are outside this targeted pass and were left; a full audit should test them.
+syr.term.madrasha: - "often acrostic" not checked in this pass.
+syr.voice.craft: - "twenty years of silence after Barba'shmin's death" and "We have watched a see stand empty twenty years" were kept as they are. The only vendored mention of about twenty years is the Bar Hebraeus editors' note citing the Acts (lines 2513-2514, "sedem Seleucientem post illius obitum vacasse, annos circiter viginti"), which is etic. Bar Hebraeus's own text says only that after Barbaschemin was killed the bishops set up no head, because all they had set up were slain (lines 2474-2489). Not part of the revised records' changes; flagged for the lead.
+syr.voice.craft: - The `voice_and_stance` paragraph on Jewish practice keeps "four of the twenty-three demonstrations"; syr.core.syriac counts at least nine against Jewish practice and reading, four on practice. Not in question here.
+worlds-syr-yaml: - `card.aliases` "Sons and Daughters of the Covenant" / "Bnay and bnat qyama" (kind: own): "bnat qyama" is held as an in-window name in syr.term.qyama (Held claim 2). Aliases are not topic wording, so they were left; flagged for the lead.

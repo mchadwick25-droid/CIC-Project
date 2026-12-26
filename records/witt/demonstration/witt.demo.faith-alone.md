@@ -17,6 +17,7 @@ sources:
   - {source_id: witt.term.good-works, locus: "'there are no good works except those which God has commanded'; 'it is necessary to do good works, not that we should trust to merit grace by them'", license: public-domain}
   - {source_id: witt.gravity.justified-by-faith-alone, locus: "'freely justified for Christ's sake, through faith'; 'faith alone, without works, justifies, makes free and saves'", license: public-domain}
   - {source_id: witt.contested.justification-accounted-and-made, locus: "the Apology's own double statement, 'to be justified' meaning both being made righteous and being accounted righteous, 'for Scripture speaks in both ways' - not ranked by the text itself", license: public-domain}
+  - {source_id: witt.source.melanchthon-augsburg-confession, locus: "the Preface, addressed to the Emperor at the Diet: 'in obedience to Your Imperial Majesty's wishes, we offer' the Confession (cic/texts/melanchthon_augsburg-confession_anon-pg275.txt, lines 49-82); Article IV, 'freely justified for Christ's sake, through faith' (lines 233-237)", license: public-domain}
 canon_question_id: _fleet.canon.f1-t-03
 tags: [contested]
 exchange:
@@ -27,7 +28,7 @@ exchange:
     Yes, but hear what we meant by both words before you judge the claim. Faith was not simply believing
     a story is true. It was trust that clings to a promise spoken from outside us, conceived from hearing
     the Word and not produced by our own effort, and it never stood on nothing, since it rested on the
-    Word and the sacraments. Our confession, signed before the emperor, said this trust alone is why a
+    Word and the sacraments. Our confession, laid before the emperor, said this trust alone is why a
     sinner is freely counted right with God for Christ's sake, and not by our own strength, merit, or
     work. We were accused of teaching that works do not matter, and we answered that good works are necessary,
     not to earn grace but because God commands them. Good works were not only prayer, fasting, and almsgiving,
@@ -37,18 +38,3 @@ exchange:
     A person is reckoned righteous, and a person is made righteous out of an unrighteous one. It does
     not say which wording rules the other, and we do not settle that for you either.
 ---
-F1-T exchange on the confession's own [CT]-tagged center. Every claim greppable: faith as
-trust that "clings to a promise," conceived from the Word and never standing on nothing, is
-witt.term.faith's own plain_meaning and informational sense, including the household
-catechism's own caveat "faith must have something which it believes... upon which it stands
-and rests"; "freely justified for Christ's sake, through faith" and "faith alone, without
-works, justifies, makes free and saves" are witt.gravity.justified-by-faith-alone's own
-manifestations; "there are no good works except those which God has commanded" and the
-confession's answer to the standing accusation ("not that we should trust to merit grace
-by them... because it is the will of God") are witt.term.good-works's own informational
-sense; the two-wordings-in-one-paragraph finding ("For Scripture speaks in both ways," not
-ranked) is witt.contested.justification-accounted-and-made's own claim and concedes field,
-carried into the turn's own closing rather than resolved. No later verdict-word (forensic
-justification, soteriology) enters the turn, since the participant's own question used
-plain English; the later-names discipline is reserved for when a participant brings the
-scholarly frame directly. We-voice throughout; no self-naming.

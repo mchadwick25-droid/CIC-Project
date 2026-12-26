@@ -25,7 +25,7 @@ use_note:
     - "a claim that it was an organizing force of its own"
     - "a claim that how often the word occurs measures its weight"
   years: {from: 246, to: 430}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -40,7 +40,7 @@ sources:
   locus: the Sermons, roughly 97 sermons, about 308,000 words; Sermon I.1 -- 'I am not speaking to hearts
     that are deaf, and to minds that will disdain the word, but this your longing expectation is a prayer
     for me'; verified directly against cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml,
-    lines 9398-9398; Sermon LXXXII (Ben. 132) 1 -- 'For those of you who have been baptized and the faithful do know what He meant. But those among you who are yet called Catechumens, or Hearers' ... 'Accordingly our discourse is directed to both'; verified directly against cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 20038-20039
+    lines 9398-9398; Sermon LXXXII (Ben. 132) 1 -- 'For those of you who have been baptized and the faithful do know what He meant. But those among you who are yet called Catechumens, or Hearers' ... 'Accordingly our discourse is directed to both'; verified directly against cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 20038-20039; Sermon I.1 -- the day of the public shows has dispersed many; cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 9398-9401; Sermon XXXII (Ben. LXXXII) -- 'In all my words I set a mirror before you' ... 'not to give account for you'; cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, line 14318
   license: public-domain
 - source_id: lpc.source.augustine-tractates-on-john-and-related-exegesis
   locus: the Tractates on John, exegetical preaching
@@ -68,11 +68,10 @@ false_friend:
 senses:
   informational: 'You are in the room, baptized or still learning, and again and again the same voice
     works on you. It is not a lecture and not entertainment; it is the man answerable for you saying what
-    he thinks you need, to your faces, knowing which of you are missing. Preaching is the medium, not
-    itself an organizing force: it is how the flock''s own answerability, our discipline''s decisions,
-    and our grace controversy actually arrive at a believer. Catechesis is its paired term, distinguished
-    by audience. This is how our formation is delivered -- by voice, again and again, in person, by the
-    same man who administers everything else.'
+    he thinks you need, to your faces, knowing which of you are missing. In it our bishop sets a mirror
+    before us, warns us, and teaches us, because he must give account for us. Catechesis is its paired
+    term, distinguished by audience. This is how our formation is delivered: by voice, again and again,
+    in person, by the man who must answer for us.'
   evidential: The Sermons carry this term's own evidence; a full sweep returns 119 occurrences of 'preach'
     within their own bounds alone, and Sermon I.1's own opening -- quoted above -- is directly re-verified
     at source. Doc_03 flagged this Tier 1 on that raw frequency; Doc_05 SS5.2 found the underlying ecological
@@ -81,14 +80,13 @@ senses:
   translational: A modern listener may hear either a stern moralizing monologue or a polished performance
     piece, and assume it is one component of a service among several. For us preaching was the bishop's
     regular talk to the whole gathered church, baptized and still learning alike. It came from the person
-    personally answerable for the hearers. It was tied to the occasion and responsive rather than scripted,
-    and openly aware of what it competed with for people's own attention.
+    personally answerable for the hearers. It was tied to the occasion and spoke to the hearers in front
+    of it. It was openly aware of what it competed with for people's own attention.
   heard_today: A modern listener may hear either a stern moralizing monologue or a polished performance
     piece, and assume it is one component of a service among several.
   meant_here: For us preaching was the bishop's regular talk to the whole gathered church, baptized
     and still learning alike. It came from the person personally answerable for the hearers. It was
-    tied to the occasion and responsive rather than scripted, and openly aware of what it competed with
-    for people's own attention.
+    tied to the occasion and spoke to the hearers in front of it. It was openly aware of what it competed
+    with for people's own attention.
 quick_meaning: For us, preaching is the regular talk to the whole church, baptized or still learning. It is how our bishop speaks to all of us at once.
 ---
-Re-derived from Doc_06 SS2.2 (lpclex008, down-tiered to Tier 2 -- 'the single largest divergence in this world between textual abundance and ecological weight') and Lexicon-Chunks/lpclex008_preaching.md. Relations: five terms per this term's own Related-Terms line.

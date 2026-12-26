@@ -15,12 +15,17 @@ confidence:
     at Rome in 313 and a council at Arles in 314, the order to investigate the accusation against Felix
     of Aptungi, and the coercion that followed. His own words reach us only through documents preserved
     in the dossier of the party that won, and no Donatist chronicle of Arles or of the imperial rulings
-    survives at all. The 313 approach to him was, on our side, one of three named exceptions to a stance
-    otherwise of refusing the state's standing to judge the church.
+    survives at all. The 313 approach to him was not our side's last. After the bishops he named ruled
+    against us, Donatus appealed to him again.
 sources:
 - source_id: don.source.optatus-appendix-of-documents
   locus: the imperial documents in the dossier, including the order that produced the Acta Purgationis
     Felicis
+  license: public-domain
+- source_id: don.source.optatus-against-the-donatists
+  locus: Against the Donatists I.22-25 - our bishops' petition to Constantine, the judges he granted,
+    and Donatus's appeal (cic/texts/optatus_against-the-donatists.txt, lines 255-287); III.3 - Donatus's
+    retort to the emperor's almoners (lines 1894-1904)
   license: public-domain
 - source_id: don.source.codex-theodosianus-book-16
   locus: the legislative sequence against this communion that begins in his reign and continues after it
@@ -35,31 +40,10 @@ dates:
     that year and a council at Arles in 314; he orders the inquiry into Felix of Aptungi that concludes
     in 314 or 315; coercive measures follow
 narratable: true
-bridge_line: The emperor our side petitioned in 313. For a century after that, we refused to accept
-  the emperor as a judge of the church at all.
+bridge_line: The emperor our side petitioned in 313. When the bishops he named ruled against us,
+  our side appealed to him again. Years later Donatus, our bishop at Carthage, asked what the emperor
+  had to do with the church.
 relations:
 - type: associated-with
   target: don.story.acta-purgationis-felicis
 ---
-STRICTLY AN OUTSIDE VOICE, marked etic on the same reasoning as
-don.figure.optatus-of-milevis and don.figure.augustine: an actor whose
-own acts and documents are part of the evidence, whose loyalty is
-entirely elsewhere, and who never narrates from inside this communion.
-
-HE IS ALSO THE SHARPEST EDGE OF THIS WORLD'S OWN CENTRAL TENSION. The
-stance is that the emperor has nothing to do with the church - the retort
-attributed to Donatus and the position held across the whole horizon.
-The record also shows this communion approaching imperial power for its
-own advantage at three specific moments, and the earliest of the three
-is the 313 approach to Constantine himself, arising alongside the rupture
-rather than decades later. That gap is not an embarrassment to manage:
-our own record states it plainly, in the same texts that state the
-principle at its most absolute, and naming it was never thought to
-require closing it.
-
-WHAT DOES NOT SURVIVE. There is no Donatist chronicle of Arles, no
-Donatist administrative account of any of these rulings, no
-documentary self-defense of any kind. This world's external forces reach
-us almost entirely through the acting or allied party's own record of
-them - which means the story of what Constantine did to this communion
-is told by the side he decided for.

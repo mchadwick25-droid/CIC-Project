@@ -27,7 +27,16 @@ sources:
   locus: VII.8 (Marutha's embassy; the king's leave to build churches; the chapter names no synod)
   license: public-domain
 - source_id: syr.source.bar-hebraeus-chronicon-ecclesiasticum
-  locus: the entry on Isaac (the synod of 410, held with Marutha present) and the editor's note on the vacancy after Barba'shmin (about twenty years by the Acts, longer by Elias of Nisibis)
+  locus: the entry on Isaac (the synod of 410, held with Marutha present); vol. III, entries 13-14 (the bishops set no head over themselves, since all they had set up were killed; after Julian's death Shapur ordered the churches restored and the bishops chose Tamuza; cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt, lines 2485-2489 and 2577-2588)
+  license: public-domain
+- source_id: syr.source.theodoret-historia-ecclesiastica
+  locus: I.6 (James, bishop of Nisibis, named among the bishops gathered at the council of Nicaea; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 6244-6253 and 6269-6270)
+  license: public-domain
+- source_id: syr.source.synodicon-orientale-chabot
+  locus: Synod of Isaac, 410, preamble and Canon XXI (in the eleventh year of King Yazdgird, after peace was restored to the churches; trouble where bishops each seize authority; the seat of Seleucia and Ctesiphon first, its bishop head of all the bishops; cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt, lines 16153-16172, 17637-17656 and 17716-17720)
+  license: public-domain
+- source_id: syr.source.aphrahat-select-demonstrations
+  locus: Demonstration XXII.26 (what is written here was written not by the thought of one man but by the thought of all the Church; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 28562-28567)
   license: public-domain
 retrieval:
   tier: 2
@@ -40,33 +49,34 @@ relations:
   target: syr.gravity.authority-ambiguity
 text: >-
   The right to decide disputed belief was still being worked out among us, and
-  we can see the working in how we lived. There were bishops - Nisibis remembered its line of them with love, and our tradition remembers that one of them sat at the great council of Nicaea.
+  we can see the working in how we lived. There were bishops - Nisibis remembered its line of them with love, and later tellers say that one of them sat at the great council of Nicaea.
   There were synods: the sage himself drafted a letter in the name of
   assembled bishops and clergy. He wrote it in the year 344 to the church of
   Seleucia and Ctesiphon. It warns its leaders against pride, envy and
-  quarreling. There were teachers whose word carried because
-  their teaching held. But no settled machinery stood over the whole. They say the persecution left the chief seat empty for about twenty years.
-  Some count it longer. And only at the very end of our years did a
-  synod under the king's protection give the Persian church a settled order.
+  quarreling. The sage said he wrote by the mind of the whole Church.
+  But no settled machinery stood over the whole. A later chronicle says the bishops set no head over themselves for a time.
+  All whom they had set up had been killed. A new head was chosen only after
+  Julian died and Shapur let the churches be restored. In 410, at the very end of our years, a synod
+  met under the king's peace. It set the seat of Seleucia and Ctesiphon
+  first and named its bishop head of all the bishops. The same canon tells
+  of bishops who each tried to seize authority for himself.
   In practice, disputed belief was met with teaching, with
   answers in writing, and with our own boundary - not with a standing court.
 positions:
-- 'episcopal authority was real: local bishops, occasional synods, one bishop at Nicaea'
-- teaching authority ran alongside office - the sage's letters were received as weighty
-- no settled way of deciding disputes stood over the whole church until the synod at the end of our years
-- refutation and communal boundary, not trial, were how false teaching was actually met
+- 'our bishops had real power: local bishops, synods at times, and one bishop at Nicaea'
+- the sage said he wrote by the mind of the whole Church, and he wrote the letter of 344 in an assembly's name
+- no settled way of deciding disputes stood over the whole church; in 410 a synod set one seat first
+- we met false teaching by answering it and drawing the line, not by trial
 tensions:
-- whether the sage himself held office is unknown, and the Persian hierarchy's early shape is knowable
-  only through later tradition - both stay open
+- the sage never names his own office; we know the first shape of our bishops in Persia mostly from later tellers - both stay open
 - '''how do we know how that worked'' - thinly: we have teaching and letters, not
   minutes'
 use_note:
-  means: "We say the right to settle disputed belief lay unsettled among bishops, occasional synods and trusted teachers until a royally protected synod at the end of our years."
+  means: "We say the right to settle disputed belief lay unsettled among bishops, occasional synods and our teachers' writings, and that in 410 a synod under the king's peace set one seat first."
   not_for:
     - "a claim that a standing court or council adjudicated doctrine for the whole world"
     - "a claim that Aphrahat held a known church office"
     - "a detailed account of how decisions were made, since what we have is teaching texts and a chronicle"
   years: {from: 315, to: 410}
-  status: reviewed
+  status: provisional
 ---
-Built on the authority-ambiguity complex (syr.gravity.authority-ambiguity, syr.contested.aphrahat-episcopacy, syr.contested.papa-primacy). The ambiguity is the answer, stated as the world's own condition.

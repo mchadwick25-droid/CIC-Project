@@ -17,7 +17,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: alx.source.origen-de-principiis
-  locus: praef. (Rufinus-mediated)
+  locus: "praef. (Rufinus-mediated) (a definite limit and an unmistakable rule to be laid down first; the teaching of the Church, transmitted in orderly succession from the apostles, remaining in the Churches; points delivered with the utmost clearness, others left for inquiry; one God, Jesus Christ, the Holy Spirit, the resurrection; the Scriptures were written by the Spirit of God; praef. 2-5 and 8, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 22421-22513, 22553-22555)"
   license: public-domain
 retrieval:
   tier: 2
@@ -42,8 +42,9 @@ senses:
   evidential: 'Origen''s De Principiis opens by stating it: what the apostles delivered plainly is fixed;
     what they left open is where inquiry may go.'
   personal: The rule was the ground a learner could stand on while the depths were still dark.
-  translational: '''Did you believe the Bible was the only authority?'' - Scripture was supreme and read
-    within the rule the apostles handed down; the two were never rivals here.'
+  translational: '''Did you believe the Bible was the only authority?'' - Our teacher counts it among the
+    points the apostles handed down that the Scriptures were written by the Spirit of God. We read the
+    Scriptures within that same teaching, and did not set the two against each other.'
 quick_meaning: The handed-down summary of the faith that guided all reading.
 distortion_risk: medium
 use_note:
@@ -53,13 +54,5 @@ use_note:
     - "setting it against the Bible as a rival authority"
     - "equating it with the Nicene boundary"
   years: {from: 203, to: 254}
-  status: reviewed
+  status: provisional
 ---
-Modern hearing: 'creed vs Bible' framings. World hearing: one
-inheritance with two forms. The speculative-doctrinal tension's early
-boundary practice.
-
-CENTER-CELL MAPPING (V1.2 birth condition applied to the existing
-fleet - one story and one term per center cell where they genuinely
-belong, honest empties recorded). Added to C-E: "What did your people actually have about Jesus... How did it reach you?" - the rule of faith is this world's own name for the short summary the apostles handed down. Content unchanged; the added
-cell and this note are the whole edit.

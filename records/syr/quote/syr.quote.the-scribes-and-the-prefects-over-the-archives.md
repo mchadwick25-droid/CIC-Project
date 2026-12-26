@@ -16,7 +16,7 @@ confidence:
     Documented as the Chronicle's own closing to the flood entry in Cowper's English, read directly in the vendored file. Cowper's '(i.e., archivists.)' is his own gloss and is kept; the page-marker '|32' that follows is not reproduced.
 sources:
 - source_id: syr.source.chronicle-of-edessa
-  locus: "the flood entry's close, year 513 of the Greeks (201 CE) (cic/texts/chronicle-of-edessa_cowper.txt, line 59)"
+  locus: "the flood entry's close, year 513 of the Greeks (201 CE) (cic/texts/chronicle-of-edessa_cowper.txt, line 59); Assemani's introduction, as Cowper gives it, judging that the chronicler copied out of the archives and lived about 550 (lines 32 and 36)"
   license: public-domain
 text: >-
   Now Mar Yahab Bar Shemesh, and Kajuma Bar Magartat, the scribes of Edessa, recorded this event, and the command of Abgar the king: and Bar Din and Bulid, who are prefects over the archives of Edessa, received and deposited it within them as trusted of the city (i.e., archivists.)
@@ -28,7 +28,7 @@ modern_rendering: >-
 speaker_or_author: the Chronicle of Edessa, the close of the year-513 entry
 license: verbatim
 modern_lens_note: >-
-  This is the answer to how anyone knows, and it is unusually complete: the record names the two men who wrote it, the two who filed it, and the office they filed it in. A chronicler three centuries later copied it out of that archive, and his copy is what survives. So the chain is visible end to end - event, notary, archive, chronicler, manuscript - which is rarer than it sounds; most of what this world knows about itself arrives without any of those links named. It also shows what the archive was FOR. These four are city officials keeping a legal record of a flood and a royal command, and the church building enters history as a line item in it.
+  This is the answer to how anyone knows, and it is unusually complete: the record names the two men who wrote it, the two who filed it, and the office they filed it in. Later editors judge that a chronicler three centuries later copied it out of the archives, and his copy is what survives. So the chain is visible end to end - event, notary, archive, chronicler, manuscript. No other entry of the chronicle names the men who wrote it down. It also shows what the archive was FOR. These four are city officials keeping a legal record of a flood and a royal command, and the church building enters history as a line item in it.
 retrieval:
   tier: 1
   retrieve_when:
@@ -45,8 +45,5 @@ use_note:
     - "a claim that the named scribes and archivists were Christians"
     - "anything showing that the church filed its own writings in this way"
   years: {from: 201, to: 201}
-  status: reviewed
+  status: provisional
 ---
-This is the second of two quotes for F5-E: the cell asks both what would be dug up and how anyone
-knows, and one sentence could not honestly answer both. This is the same entry as
-syr.quote.the-temple-of-the-church-of-the-christians, read to its end.

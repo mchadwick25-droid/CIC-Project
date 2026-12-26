@@ -18,7 +18,9 @@ confidence:
 sources:
 - source_id: lpc.source.prosper-epitoma-chronicon-mommsen1892
   locus: Epitoma Chronicon entry 1295, 'Gens Wandalorum ab Hispania ad Africam transit', entered under
-    the consuls of 427 -- cic/texts/prosper_chronica-minora-1-lat_mommsen1892.txt, lines 54069 and 54126
+    the consuls of 427 -- cic/texts/prosper_chronica-minora-1-lat_mommsen1892.txt, lines 54069 and 54126;
+    entry 1304, Augustine dies on the fifth day before the Kalends of September amid the assaults of the
+    besieging Vandals, entered under the consuls of 430 -- same file, lines 54202-54209
   license: public-domain
 - source_id: lpc.source.possidius-vita-augustini-weiskotten1919
   locus: Vita Augustini ch. XXIX, 'in the third month of the siege he succumbed to fever' -- cic/texts/possidius_vita-augustini_weiskotten1919.txt,
@@ -45,8 +47,6 @@ description: >-
   ends when he does.
 manifestations:
 - the siege of Hippo, begun in 430, in whose third month Augustine fell ill
-- Augustine's own death on 28 August 430, independently recorded by Prosper, a near-contemporary chronicler
-  writing in Gaul
+- Augustine's own death on 28 August 430, which the chronicler Prosper, who lived in the same age, also set down
 matrix_cell: 3A
 ---
-Taken from Doc_08 §3 Force 3A-1 (Cell 3A, Ending/External). relations[] carries the gravity<->force edge (G1) and the force<->force edge (3B-1) named above.

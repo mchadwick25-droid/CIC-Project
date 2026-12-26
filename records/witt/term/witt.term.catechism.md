@@ -39,7 +39,14 @@ sources:
 - source_id: witt.source.melanchthon-apology-of-the-augsburg-confession
   locus: >-
     the Apology XV -- 'with us the pastors and ministers of the churches are compelled publicly... to
-    instruct and hear the youth'
+    instruct and hear the youth' (melanchthon_apology-augsburg-confession_bente-dau1921.txt, Article XV,
+    lines 6896-6899)
+  license: public-domain
+- source_id: witt.source.luther-letters-currie
+  locus: >-
+    luther_letters-of-martin-luther_currie1908.txt, to the Elector John, May 20, 1530, the young 'so well
+    instructed in Scripture and Catechism' (lines 13716-13719); to Katherine Luther, February 7, 1546,
+    the little catechism, 'This book tells all about me' (lines 26705-26717)
   license: public-domain
 retrieval:
   tier: 1
@@ -100,13 +107,14 @@ senses:
     it 'every morning, and whenever I have time,' calling himself 'a child who is being taught the Catechism,'
     who 'must remain a child and pupil of the Catechism, and am glad so to remain.' The book exists because
     of a failure we report of ourselves: 'many pastors and preachers are very negligent in this,' and
-    the common people 'throw the book into a corner.' Our confession claims the practice before the Emperor:
-    'with us the pastors and ministers of the churches are compelled publicly to instruct and hear the
-    youth; and this ceremony produces the best fruits.'
+    many who think they know it 'throw the book into a corner.' Our confession claims the practice before
+    the Emperor: with us 'the pastors and ministers of the churches are compelled publicly [and privately]
+    to instruct and hear the youth; and this ceremony produces the best fruits.'
   evidential: >-
-    Documented as the whole of our 1529 output, in the founder's own voice and the confession's; whether
-    any household or parish actually kept it is a different question our library does not answer from
-    inside any household's own report.
+    We set it down in 1529 in the founder's own voice, and our confession speaks of it too. How far households
+    kept it we can show only in part. Our founder writes to the Elector that the young in his land are
+    well taught in Scripture and Catechism. He reminds his wife that she once said of the little catechism,
+    'This book tells all about me.'
   personal: >-
     This was our word for the whole of Scripture, made short enough to say and repeat. No one ever finished
     it. Our books set it for weekly examination, for singing at work, and as the gate to the Sacrament.
@@ -128,10 +136,5 @@ use_note:
   years:
     from: 1520
     to: 1546
-  status: reviewed
+  status: provisional
 ---
-Built from Doc_06 §5 entry 4.1 (catechism / 'the three parts', Tier 1, confirmed at Doc_03's own estimate). Register emic. Doc_06 tags: [SC][TC][RT]. Author Gravity: none for the practice; the household mechanism is the household entry's own. Quotations carried from Doc_06's own script-verified base (§10), not independently re-opened against the vendored files by this authoring pass.
-
-Reported-Experience Status (Doc_06 §5 entry 4.1): reported as our own self-understanding, not assessed for historical accuracy; the catechism program sits under the same divergence as household -- formationally central and prescriptively documented to the hour, while whether any household or parish actually held it is Inferential/Thin.
-
-Relations above are this batch's own reading of Doc_06's own Related Terms line for this entry, closed for structural reciprocity by this script's close_reciprocity() (see module docstring, disclosed-scope item 1) -- not Doc_06's own §7 candidate-return-link reconciliation pass, which was not separately re-run here.

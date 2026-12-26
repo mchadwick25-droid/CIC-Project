@@ -27,10 +27,16 @@ sources:
     by the rescript
   license: public-domain
 - source_id: don.source.passio-donati-sermon
-  locus: 'the commemorative sermon, and Mabillon''s annotation of its play on catholicus'
+  locus: 'the commemorative sermon, and its own turn on catholica, the name given where what public law
+    condemns is done unpunished (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 626-651)'
   license: public-domain
 - source_id: don.source.augustine-on-baptism-against-the-donatists
   locus: the Maximianist party condemned, suppressed, and received back without repetition
+  license: public-domain
+- source_id: don.source.augustine-answer-to-petilian
+  locus: III.39.45, the followers of Maximianus condemned by a council of 310 bishops, driven from the basilicas,
+    and later received back with those they had baptized (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    lines 18842-18845)
   license: public-domain
 - source_id: don.source.gregory-the-great-register-of-letters
   locus: four letters of the 590s still urging suppression, a council, and an inquiry into rebaptism in
@@ -46,7 +52,7 @@ retrieval:
   - participant asks whether we had denominations, or how we treated others who called on Christ differently
 text: >-
   Catholic means universal, and we claimed it, and refused to hand it
-  over. Both churches in every African town claimed it. The law settled
+  over. Both churches claimed it. The law settled
   the usage. The emperor's officials attached the word to the other
   party and went on attaching it, and you can watch that happen in the
   transcript of our own trial. Our bishop told the judge that before the
@@ -55,7 +61,7 @@ text: >-
   certain, he said, that after the contest the name belongs to those
   with whom the truth is found - and then said he was bound to follow
   the imperial rescript, which had already been pleased to call them by
-  it. He conceded the principle and was not free to act on it. So we
+  it. He conceded the principle and was not free to act on it. We
   called them Caecilianists instead, after the man whose consecration we
   would not accept. One of our own preachers turned their own word back on them, saying it named the place where
   wrong is done and nobody is punished for it.
@@ -65,10 +71,10 @@ text: >-
   only question was which building held it. When a party broke from us,
   we did not treat it as another body agreeing to differ. We condemned it in a
   council of three hundred and ten bishops, suppressed it, and then took
-  two of its bishops back without redoing anything. When one man among
-  us would not stop preaching that the church was spread over the whole
-  earth, it is reported that we cut him off, and we never received him
-  back. That is how we treated people who called on Christ differently
+  two of its bishops back without redoing anything. One man among
+  us preached that the church was spread over the whole earth. Our bishop
+  wrote to rebuke him and warned him not to dare. A council of ours is
+  reported to have condemned him. That is how we treated people who called on Christ differently
   from us. We did not live beside them as equals, and we were not always
   consistent.
 positions:
@@ -78,15 +84,13 @@ positions:
   withholding the title was a boundary act rather than a description
 - we held there was one church, and the only question was which building held it
 - we had no idea of parallel bodies agreeing to differ. A party that broke from us was condemned and
-  suppressed. Our one dissenting interpreter was cut off and never taken back
+  suppressed. A man among us who dissented is reported to have been condemned by our council
 tensions:
-- the counter-pun on catholicus reaches this telling through a modern editor's annotation of a sermon
-  whose own full Latin has not been read here, and is attributed to that editor rather than voiced as
-  ours
-- 'how we handled our own dissidents was not consistent: we condemned a party in the harshest terms available
-  and then received two of its bishops back with nothing repeated'
-- the absence of a documented descendant is a finding about the record rather than a demonstration that
-  nothing survived
+- the turn on the word catholica is one preacher's line in a single sermon, not a teaching we set down
+- how we handled our own dissidents was not consistent. We condemned a party in harsh terms, then took two
+  of its bishops back with nothing repeated
+- we cannot show a line from us to any church today. That is a limit of what we can show, not proof that
+  every one of us was gone
 relations: []
 use_note:
   means: "Both African churches claimed catholic, and the 411 judge conceded the name should follow the truth yet followed the rescript giving it to the rival."
@@ -96,22 +100,5 @@ use_note:
     - "a claim that the pun on catholicus comes from more than a single report"
     - "a claim about refusing the name as one act with refusing the rival's sacraments"
   years: {from: 311, to: 439}
-  status: reviewed
+  status: provisional
 ---
-Closes F3-T. The "is there a church today" variant is answered
-negatively and carefully: `don.core.donatism`'s own horizon states that
-"No continuous line to any present-day communion is documented at any
-point, and this world's own Living Tradition Status is not confirmed" -
-a statement about the record, which this witness reproduces as a
-statement about the record rather than upgrading into a claim of
-extinction.
-
-The `catholicus` material is `don.term.catholicus` and
-`don.story.conference-of-carthage-411`; the pun is carried with the same
-attribution hedge the term record insists on ("reported by a modern
-editor annotating a sermon whose own full Latin this build has not read
-... should be attributed that way if it is used").
-
-The "denominations" variant is answered with the two documented cases of
-this communion meeting difference - the Maximianists and Tyconius - and
-the answer names the inconsistency between them rather than resolving it.

@@ -17,7 +17,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: hal.source.vulgate-prefaces
-  locus: passim
+  locus: "passim; Preface to the Four Gospels, the old Latin revised against the Greek at the supreme bishop's command (cic/texts/npnf206_jerome-principal-works.xml, lines 46631-46647); Preface to Job, against those who charge his translation with censuring the Seventy (lines 47003-47005); Preface to Daniel, to Paula and Eustochium (lines 47267-47270); Preface to the Psalms, revised long ago at Rome, to Paula and Eustochium (lines 47360-47365)"
+  license: public-domain
+- source_id: hal.source.augustine-letters
+  locus: "Letter LXXI, sec. 5, the tumult at Oea over a word in Jonah (cic/texts/npnf101_augustine-confessions-letters.xml, lines 32540-32558)"
   license: public-domain
 retrieval:
   tier: 1
@@ -30,15 +33,16 @@ false_friend:
 - '"the Vulgate" as an already-standard, church-wide text (within this world''s own span the project
   was ongoing, partial, and contested)'
 senses:
-  informational: 'Not one act but a working life: the Gospels revised against the Greek in Rome under
-    a pope''s commission; then, at Bethlehem, book after book of the Hebrew scriptures rendered afresh,
-    each with its own preface explaining and defending the choices made.'
-  evidential: The prefaces and commentaries survive in Jerome's own hand; the project's contested
-    reception is independently attested through Augustine's letters. Its later standard status belongs
-    to centuries after this world's close.
-  personal: "Some finished work went first to Paula and Eustochium. It came with a dedication and a defense of the choices made."
-  translational: '"Is your Bible the same as ours?" - this world was making the Latin Bible later
-    generations received, and fighting over every disputed word while it did.'
+  informational: Not one act but a working life. In Rome the Gospels were revised against the Greek
+    at a pope's command. Then, at Bethlehem, book after book of the Hebrew scriptures was put into
+    Latin afresh. Prefaces explained and defended the choices made.
+  evidential: Jerome argues for the work in his own prefaces, book by book, against those who said
+    his translation slighted the Seventy. Augustine's letters show it disputed in our own day, as when
+    a word in Jonah stirred a tumult at Oea. In our day it was not yet the one Latin Bible of the whole
+    church.
+  personal: "Some finished work was sent to Paula and Eustochium. It came with a preface that named them and defended the choices made."
+  translational: '"Is your Bible the same as ours?" - we were making the Latin Bible that later people
+    read, and we argued over hard words while we did it.'
 quick_meaning: The lifelong Latin Bible project. We had no settled name for it.
 distortion_risk: high
 use_note:
@@ -47,11 +51,5 @@ use_note:
     - "presenting the translation as a standard church-wide text"
     - "treating Vulgata as this world's own name for the work"
   years: {from: 382, to: 420}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from cleared Doc_06 entry 2 (hal_lex02). The anachronism
-discipline (Doc_01 section 7's corrected reception finding) is carried in
-plain_meaning and false_friend: within the window the text coexisted with,
-and only gradually displaced, the older Latin versions.
-
-C-E: "What did your people actually have about Jesus - writings... How did it reach you?" - the translation labor is this world's literal answer to how the writings reached anyone.

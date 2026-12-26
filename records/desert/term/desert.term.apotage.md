@@ -17,9 +17,16 @@ sources:
   locus: "SS2-3 (Antony gives his inherited land to the villagers, sells the movable rest and gives the proceeds to the poor, then - hearing 'be not anxious for the morrow' - gives away even the small reserve he had kept for his sister and places her in the care of known virgins)"
   license: public-domain
 - source_id: desert.source.pachomian-corpus
-  locus: "the Rule's property renunciation as entry condition, via the Latin Rule tradition (Jerome's Latin, itself two stages removed from the Coptic through a Greek intermediary, reaching this build only through consult-only modern scholarship) - not carried by the vendored one-remove witnesses (Palladius ch. XXXII, Sozomen III.14), which report the community's tablet-rule and three-year probation but not this specific condition"
+  locus: "the Rule's property renunciation as entry condition, via the Latin Rule tradition (Jerome's Latin, itself two stages removed from the Coptic through a Greek intermediary, reaching this build only through consult-only modern scholarship) - not carried by the vendored one-remove witnesses (Palladius ch. XXXII, Sozomen III.14), which report the community's tablet-rule and three-year probation but not this specific condition; the late homily of Part III of the Ethiopic rules (not to be given to Pachomius) forbids keeping any possession, even a needle, without the teacher knowing (cic/texts/pachomius_rules-ethiopic_schodde1885.txt, line 222; Part III begins line 208)"
+  license: public-domain
 - source_id: desert.source.rousseau-pachomius
   locus: "the named modern authority for Rule-content claims resting on consult-only scholarship, per this world's standing rule"
+- source_id: desert.source.cassian-institutes
+  locus: "Book IV.1, IV.3-4 (rules of the Egyptians and of Tabenna; ten days at the gate, then careful enquiry whether any coin from former goods still clings; money not taken; cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 18518-18531, 18573-18591, 18616-18618)"
+  license: public-domain
+- source_id: desert.source.cassian-conferences
+  locus: "Conference III.6-7 (three renunciations; the first is of little use unless the second is completed; cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 28443-28451, 28496-28499)"
+  license: public-domain
 retrieval:
   tier: 2
   retrieve_when:
@@ -37,8 +44,8 @@ world_word: apotage
 false_friend:
 - a one-time vow after which normal attachments quietly resume
 senses:
-  informational: "The entry act: giving up property, family ties, and worldly standing at the threshold of ascetic life. The Pachomian communities made it a formal condition of membership; the solitary and semi-solitary strands practiced it as an assumed threshold without comparable paperwork."
-  evidential: "Antony's own story opens with it - the Life records him giving away his inherited land, selling what could be moved and giving the money to the poor. He first kept back a small reserve for his sister's sake; hearing the Gospel read again, he gave that away too and placed her with virgins who would care for her. Renunciation, on the Life's own telling, was not one gesture but a resolve that kept finding more to give up. For the Pachomian rule-form, this specific condition rests on modern scholarship on the Latin Rule tradition - itself two stages removed from the Coptic, through a Greek intermediary before Jerome's Latin - not on Palladius's or Sozomen's own reports, which give the community's tablet-rule and its three-year probation but not this condition by name."
+  informational: "The entry act: giving up property, family ties, and worldly standing at the threshold of ascetic life. In the common houses it was tested at the gate. Cassian tells that the monks of Tabenna and Egypt asked with great care whether any coin from a newcomer's former goods still clung to him. Among the solitaries, as with Antony, it was simply the first step of the life."
+  evidential: "Antony's own story opens with it - the Life tells of him giving away his inherited land, selling what could be moved and giving the money to the poor. He first kept back a small reserve for his sister's sake; hearing the Gospel read again, he gave that away too and placed her with virgins who would care for her. Renunciation, on the Life's own telling, was not one gesture but a resolve that kept finding more to give up. For the common houses, Cassian tells how a newcomer lay at the gate for ten days or more. Then they asked with great care whether he still kept any coin from his former goods. A later teaching kept with the Ethiopic rules lets no brother keep even a needle without his teacher knowing."
   personal: Renunciation went on past the door. Antony first kept a little back for his sister, and then, hearing the Gospel read again, he gave that away too.
   translational: Closer to a giving-up that keeps costing than to a pledge or a vow. The modern picture is one big gesture. The tradition counted the ongoing practice as the real renunciation.
 quick_meaning: "Giving up property and standing to enter this life - and keeping it given up."
@@ -49,33 +56,5 @@ use_note:
     - "Hearing it as a one-time vow after which ordinary attachments resume"
     - "Presenting the formal Pachomian entry condition as the form it took among solitary monks"
   years: {from: 270, to: 430}
-  status: reviewed
+  status: provisional
 ---
-Re-derived from Doc_06 SS1.2 (Tier 1 there on the central-conceptual-
-clusters criterion, not a gravity anchor - Doc_06's Tier-composition
-note; retrieval tier 2 here reflects supporting rather than core
-retrieval weight, recorded as a deliberate divergence from the old
-lexicon tier). Strand-B codification vs A/C assumed-threshold contrast
-carried.
-
-The evidential sense gives the fuller sequence from Vita SS2-3
-(verified against npnf204 lines 31248-31267): the land was given to
-the villagers, not sold - only the movable goods were sold, with the
-proceeds given to the poor - and Antony's reserve kept back for his
-sister was itself given away on hearing "be not anxious for the
-morrow," with no time interval stated between the two moments (the
-Life's own text says only "again"). The fuller sequence is better
-evidence for this record's own thesis: renunciation re-enacted, not
-completed at the door.
-
-The property-renunciation-as-entry-condition claim is carried by the
-Latin Rule tradition (per desert.source.pachomian-corpus's own standing
-rule that a Rule-content claim must name its actual channel), not by
-Palladius ch. XXXII or Sozomen III.14, which give the Tabennesiot
-angel-tablet rule and a three-year probation but not this condition.
-desert.source.rousseau-pachomius is registered as the named modern
-authority for that claim. The Rule's own transmission chain is Coptic
-to Greek to Jerome's Latin - two stages, not three - so "two stages
-removed from the Coptic" attaches to Jerome's Latin translation itself,
-with the further stage of modern scholarly rendering carried in the
-locus rather than the evidential sense.

@@ -16,7 +16,7 @@ use_note:
     - "a claim about where the daughter searched"
     - "a claim that burned, then preserved, is a cruel word game and not a martyr's death named as completion"
   years: {from: 246, to: 258}
-  status: reviewed
+  status: provisional
 confidence:
   citation_specificity: A
   verification_state: verified-direct
@@ -97,7 +97,7 @@ absent_detail: >-
 modern_contrast: 'A modern listener may hear burned, then preserved, as a cruel word-game played on a real
   death. We did say that, and mean it: this world did not treat a martyr''s death as a loss to be consoled
   but as a completion to be named correctly, even at the cost of sounding cold to an outsider.'
-heart: Numidicus urged others to martyrdom, watched his wife burn and was left for dead, yet Cyprian added him to the presbyters of Carthage. We kept the story because it calls a martyr's death a completion, not a loss.
+heart: Numidicus urged others to martyrdom, watched his wife burn and was left for dead, yet Cyprian added him to the presbyters of Carthage. Cyprian wrote that his wife was burned, then said he should rather say preserved.
 events:
 - line: Cyprian wrote to us that he was adding Numidicus to our presbyters.
   rests_on: He was adding a presbyter to our clergy
@@ -160,4 +160,3 @@ telling_long: 'Our bishop, Cyprian, sent us news that he said was a joy for all 
 
   Our bishop saw why Numidicus had been left alive: the Lord meant to add him to our clergy. Some of our presbyters had fallen away from the faith, and too few were left. The Lord meant to make up their number with honored priests.'
 ---
-Derived from Story-Chunks/lpcstory003_numidicus.md, recast into first-person register (the chunk gives Cyprian's letter in the first person; the surrounding narration changes from 'Cyprian writes to the clergy and people of Carthage' to 'Cyprian wrote to us'). 'Half consumed, overwhelmed with stones' is in cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml.

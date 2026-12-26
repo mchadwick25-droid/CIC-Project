@@ -14,7 +14,7 @@ confidence:
   divergence_note: null
 sources:
 - source_id: ijc.source.jerome-de-viris
-  locus: ch. 103 (npnf203 line 41380, verified verbatim)
+  locus: ch. 103 (npnf203 lines 41382-41383, verified verbatim)
   license: public-domain
 - source_id: ijc.source.socrates-he
   locus: IV.29 (the contested election, npnf202 line 14173)
@@ -40,19 +40,3 @@ dates:
 narratable: true
 bridge_line: "He was the bishop of Rome who wrote verse. Jerome says he had a fine talent for making verses and published many brief works in heroic meter."
 ---
-Strand A's consolidating figure. THE HARD FACT CARRIED WITH HIM: his
-election was violently contested - Socrates IV.29's own narrative
-records that "many lives were sacrificed in this contention" between
-his and Ursinus's parties, not merely the disputed election's chapter
-heading ("Sedition and Loss of Life"). Ammianus's own fuller
-pagan account (27.3) is vendored and quoted directly
-(ijc.quote.ammianus-sicininus-massacre, ijc.quote.ammianus-roman-luxury) -
-the casualty figure, 137 citizens killed in a single
-day, stands on Ammianus's own words rather than the vendored npnf202
-file's own editorial endnote quoting him. This world tells that fact
-rather than hiding it; it is F6 material. Source discipline: his genuine
-synodical letters (embedded in Theodoret) and the epigraphic program
-(witnessed by Jerome, his own sometime secretary) carry his record; the
-decretal corpus under his name stays unused
-(ijc.contested.damasine-decretals). Trout (2015) is the referenced
-modern treatment of the epigram program.

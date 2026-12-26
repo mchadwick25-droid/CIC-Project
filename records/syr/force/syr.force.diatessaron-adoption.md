@@ -15,7 +15,10 @@ confidence:
   divergence_note: null
 sources:
 - source_id: syr.source.diatessaron-arabic-harmony
-  locus: the harmony
+  locus: the Borgian heading and Section I (the Diatessaron compiled out of the four evangelists, opening with John 1 and running on into Luke 1 as one narrative; cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml, lines 2100-2112 and 2189-2215)
+  license: public-domain
+- source_id: syr.source.doctrine-of-addai
+  locus: the church at Edessa after Addai's preaching (a large multitude assembled day by day for the prayer of the service and the reading of the Old and New Testament, of the Diatessaron; cic/texts/addai_doctrine-of-addai.txt, line 65)
   license: public-domain
 - source_id: syr.source.aphrahat-select-demonstrations
   locus: Gospel citations passim
@@ -27,15 +30,8 @@ relations:
   target: syr.force.transmission-ending
 name: Early Adoption of the Harmonized Gospel [1B-3 - initiating/internal]
 kind: initiating
-description: Tatian's harmony becomes the standard lectionary Gospel of the Syriac-speaking churches early
-  enough that both anchor voices simply presuppose it - Aphrahat quotes it, Ephrem comments on it - and
-  the Gospel's normative devotional shape for this whole world is one continuous story.
+description: "Tatian's harmony, the Diatessaron, is the Gospel our church at Edessa reads. Our Teaching of Addai tells how a great crowd gathered day by day for the prayer of the service. They came to the reading of the Old and New Testament, of the Diatessaron. So in worship we hear the Gospel as one continuous story, woven from the four evangelists."
 manifestations:
-- the harmony as worship's shared narrative spine in both empires
-- Ephrem's dedicated commentary - an unusual textual investment in one text
+- the harmony read day by day in our church's worship at Edessa, as our Teaching of Addai tells
 matrix_cell: 1B
 ---
-Re-derived from Doc_08 1B-3: Documented for normative use in-window;
-the Dura-fragment and original-language disputes stay Contested and
-do not touch the use-claim. Seed of C5; its ending is a
-transmission-level force (3B-2), not a mid-window dynamic.

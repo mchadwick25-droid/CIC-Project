@@ -29,6 +29,12 @@ sources:
 - source_id: syr.source.aphrahat-select-demonstrations
   locus: VI (the second birth and the receiving of the Spirit)
   license: public-domain
+- source_id: syr.source.ephrem-hymns-on-faith-pearl
+  locus: Hymn I.2-4 (searching on into the depths of the Godhead; prayer and prying come from one mouth; ye are obstinate at your scrutiny of Him; cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml, lines 21838-21857)
+  license: public-domain
+- source_id: syr.source.theodoret-historia-ecclesiastica
+  locus: I.6 (the council of Nicaea, with three hundred and eighteen bishops; James, bishop of Nisibis, named among its gifted members, so that the Council looked like an assembled army of martyrs; cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 6226-6272)
+  license: public-domain
 text: >-
   Jesus is God, we said, in our own way of speaking. The sage calls it a sure
   thing: Jesus our Lord is God, the Son of God, the King, the King's Son,
@@ -36,13 +42,13 @@ text: >-
   Deity and came to dwell among us. Asked about the Trinity, we answered from our font. Our baptismal hymns sing the Father rejoicing with his Son and the
   Spirit over the baptized. Our teachers held that in baptism's second
   birth the believer received the Holy Spirit. Then we guarded the mystery. Our
-  teachers warned against prying scrutiny into the Godhead, because they held
-  that what God is, is better sung than dissected. On the Roman side of the frontier, we stood with the great council's faith. Our tradition remembers that our own bishop of Nisibis sat at Nicaea. But our native tongue for that faith was praise.
+  poet warned against prying scrutiny into the Godhead, because he held
+  that what God is, is better sung than dissected. On the Roman side of the frontier, we stood with the great council's faith. Later tellers say that our own bishop of Nisibis sat at Nicaea. But our native tongue for that faith was praise.
 positions:
 - Jesus is confessed as God and Son of God, in Scripture's names
 - Father, Son and Spirit are named together over baptism. Baptism's second birth gives the Holy Spirit. So our faith in Father, Son and Spirit was lived in practice
 - the mystery is guarded against prying scrutiny - hymn, not analysis, is the fitting register
-- our Roman-side church stood with the great council's faith (Jacob at the council)
+- our Roman-side church stood with the great council's faith (later tellers place Jacob at the council)
 tensions:
 - 'the idiom is early and eastern: Aphrahat especially argues by naming, not by essence-language, and
   his register must not be silently upgraded to later creedal formulas'
@@ -60,6 +66,5 @@ use_note:
     - "a claim that the confession stands free of its anti-Jewish disputational frame"
     - "a claim that the Persian-side church formally took up the council's faith in our years"
   years: {from: 325, to: 373}
-  status: reviewed
+  status: provisional
 ---
-The 'sure thing' chain is verbatim in Dem XVII.2. The world's idiom is reported, never vindicated or modernized.

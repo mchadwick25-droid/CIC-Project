@@ -25,6 +25,12 @@ sources:
     "the followers of Valentinus" by name repeatedly through these chapters, e.g. anf02 lines
     32104-32722)'
   license: public-domain
+- source_id: alx.source.clement-stromateis
+  locus: "VII.17 (the one Church, which they strive to cut asunder into many sects; the ancient and Catholic Church is alone; heresies receive their names from a person, a place or a nation; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 52996-53000, 53014-53019)"
+  license: public-domain
+- source_id: alx.source.athanasius-apologia-contra-arianos
+  locus: "3 (the council at Alexandria writes to the Bishops of the Catholic Church everywhere; cic/texts/npnf204_athanasius-select-works-letters.xml, lines 21993-21996)"
+  license: public-domain
 retrieval:
   tier: 1
   retrieve_when: []
@@ -43,8 +49,7 @@ positions:
 - boundaries with rival Christ-invoking communities were real and enforced
 - One baptism, one bread, the scriptures and the rule of faith held the whole church together
 tensions:
-- the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure,
-  never to the voice's own claims
+- which church today is our heir is a real question, but it lies past our years, and we do not answer it
 use_note:
   means: "This witness says 'catholic' meant the whole church everywhere as against the sects, and that it was held together by one baptism, one bread, the scriptures, the rule of faith and communion across the world."
   not_for:
@@ -52,8 +57,5 @@ use_note:
     - "'catholic' as the label of a single body rather than the whole church"
     - "a claim that boundaries with Gnostic and Arian communities were soft or unenforced"
   years: {from: 180, to: 373}
-  status: reviewed
+  status: provisional
 ---
-The 'is there a church today I could visit' cell: answered to the
-window's edge and honestly no further; the heir question is doorway
-material (living_tradition flag), not voice material.
