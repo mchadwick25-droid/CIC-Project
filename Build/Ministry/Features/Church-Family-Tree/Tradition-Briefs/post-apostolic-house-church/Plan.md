@@ -1,97 +1,96 @@
-# Plan: Post-Apostolic Household-Church Christianity
+# Plan: The Scattered Households
 
-Kind: tradition · Parts: 4 (Mark's ruling of 2026-12-07 adds a fourth to the top of 3)
+Kind: tradition · Parts: 3 of a top of 3
 
-**The center** (one line, as they would say it): They were God's church living as strangers in each city: they met in one another's houses on the Lord's day to give thanks over the bread and cup, shared what they had with every brother and sister in need, held their scattered churches together by letters and their elders, and would die rather than curse the Christ who saved them.
+**The center** (one line, as they would say it): We are God's church, living in our own homelands as foreigners: on the Lord's day, the day Christ rose, we give thanks over the bread and cup; we share what God gives with the widow, the orphan, the prisoner and the stranger; we keep Christ's flock at peace with its elders; and before the judge we say, I am a Christian.
 
 **The weights**
 
 | What their own record dwells on | Share of the record (155 own rows) | Share of the brief |
 |---|---|---|
-| Suffering and witness | 21% | 20% |
-| Giving and care | 12% | 12% |
-| Gathering and thanksgiving | 10% | 11% |
-| Letters and visitors | 10% | 6% |
+| Suffering and witness | 21% | 18% |
+| Giving and care | 12% | 15% |
+| Gathering and thanksgiving | 10% | 15% |
+| Letters and visitors | 10% | 9% |
 | Home and household | 10% | 9% |
-| Leaders and order | 9% | 7% |
-| Quarrels and false teachers | 8% | 5% |
-| Repentance, the fallen taken back | 7% | 8% |
-| Neighbors and rulers | 7% | 6% |
-| Baptism and teaching | 4% | 3% |
-| Faith in Christ | 3% | 3% |
-| What came of them (later witnesses) | — | 10% |
+| Leaders and order | 9% | 12% |
+| Quarrels and false teachers | 8% | 8% |
+| Living among neighbors and rulers | 7% | 6% |
+| Repentance and discipline | 7% | 2% |
+| Baptism and teaching | 4% | 1% |
+| Faith in Christ | 3% | 1% |
+| What came of them: Smyrna's letter copied; Rome's letter, the Teaching and the Shepherd read | later witnesses | 4% |
 
-What came of them is told short in part 1, heaviest first (Smyrna's account kept, the Shepherd read, Rome's letter), and in full in part 4. Witness and the fallen sit a little over, as part 3 carries the center's refusal.
+Suffering and repentance sit low: their fullest rows are told at their homes (Mark, 2026-12-17, "do less in the tradition brief").
 
-Lopsided: leaders wrote the long writings, Rome is over-weighted, and members speak almost only at trials. Said once.
+Lopsided, said once in part 1: leaders and teachers wrote the long writings, Rome speaks most, and ordinary believers, women and slaves speak in their own words almost only at their trials.
 
-**Whose record this is, and where the brief says so:** their own churches' letters, bishops, a handbook, a teacher's defence, trial records, much kept by Eusebius. Part 1, the lopsided sentence.
+**Whose record this is, and where the brief says so:** their churches' and overseers' letters, a handbook, visions, a teacher's pleas, trial records, much kept by Eusebius; Pliny credited as hostile, Eusebius as late. Part 1, after the center.
 
-## Part 1: Above the bath of Timotheus
+## Part 1: The newly baptized
 
-**Told short:** At Rome, the prefect Rusticus asked Justin, a Christian teacher, where his people met. Not in one place, Justin said, for their God is not bound to a place. In the second century, churches like his met in houses, living as strangers in their own homelands. On the Lord's day they gave thanks over bread and cup, and fed widows, orphans and prisoners from a common fund. Letters held the churches together. A Bithynian governor freed those who cursed Christ and killed those who held firm. Justin and his companions told Rusticus they were Christians and were beheaded. Copyists later passed on Smyrna's account of Polycarp's death.
+The whole picture, from the generations after the apostles to Victor's time. Names its main happenings and tells none.
 
-**Rows:** R99, R106, R40, R13, R88, R16, R2, R10, R19, R18, R164, R190, R70, R185, R186, R125, R37, R36, R41, R100, R144, R101.
+**Told short:** At Rome about 150, the newly baptized were led to the gathered believers. They greeted one another with a kiss, and the one presiding gave thanks over bread and a cup. Helpers took shares to the absent. In the generations after the apostles, churches like this said they lived in their own cities as foreigners. They met on the Lord's day, the day Christ rose, gave to widows, orphans and prisoners, and prized peace with their elders. Before governors, Blandina, a slave at Lyon, and Vestia at Carthage said, I am a Christian. Smyrna's church wrote how its old overseer Polycarp was burned, and believers copied it hand to hand.
 
-The refusal is told as acts (R37, R36, R41, R100, R144, R101). Rome's letter and its quarrel make one paragraph of people acting.
+**Rows:** R91, R92, R96, R56, R106, R33, R50, R95, R109, R108, R82, R168, R46, R34, R39, R40, R74, R129, R150, R121, R122, R164, R190, R125, R28
 
-## Part 2: The newly washed
+Named, told at home: Ignatius in chains; Polycarp's death (his church keeping his bones, R74, is told here); Blandina at Lyon, about 177; Vestia at Carthage, 180; Victor and Asia. Leaders told where the sources differ (R46, R34).
 
-**Told short:** At Rome, about 150, Justin told the emperor what his church did when a new believer came up from the water. They led him to where the brothers and sisters were gathered, prayed, greeted one another with a kiss, and gave thanks over bread and a cup. They met each Sunday, the day God made the world and Christ rose, and after the reading those with money gave so that the leader could feed widows, orphans and strangers. Masters persuaded their slaves to believe, and then called them brothers. Outsiders said these meals hid crimes, and at Rome household slaves were tortured until they confessed to them.
+## Part 2: The young against the old
 
-**Rows:** R92, R91, R26, R28, R93, R96, R94, R95, R108, R109, R53, R97, R98, R38, R39, R135, R174.
+From Clement's time to Soter's. Says aloud that it goes back to the start. One story, told through to its end: Corinth's quarrel and Rome's answer.
 
-One Sunday at Rome, in order; other places join it as links, never a sentence each.
+**Told short:** Back at the start, in the time of Clement, third after the apostles to lead Rome's church, the young at Corinth rose against the old and put out their elders. Rome's church wrote to them; only its side survives. The apostles, it said, had arranged for tested men to follow them; elders who served without blame could not rightly be removed. Let whoever caused the split leave, and let Christ's flock live at peace with its elders. Three trusted men carried it. When Soter led Rome's church, Corinth read his letter on the Lord's day, as it still read the first, and praised Rome's gifts to churches in every city.
 
-## Part 3: Shut out at Lyon
+**Rows:** R6, R2, R11, R1, R8, R9, R10, R13, R12, R16, R18, R17, R111
 
-**Told short:** About 177, the Christians of Vienne and Lyon in Gaul were shut out of houses, baths and markets. Their own pagan slaves, frightened by soldiers, said they ate children. Pothinus, their overseer, past ninety, was dragged to the judge. Under torture Blandina, a slave, kept saying: I am a Christian, and we do nothing wicked. About ten denied Christ. One of them, Biblias, was tortured again, came to herself and asked how people who would not taste an animal's blood could eat children. The witnesses blamed none of the fallen, and many came back. Their church rejoiced, they wrote, like a mother receiving alive the children she bore dead.
+Corinth's side is lost: Rome's judgments stay in Rome's voice.
 
-**Rows:** R128, R127, R131, R179, R129, R178, R181, R180, R130.
+## Part 3: Before the prefects of Rome
 
-One place, in order: the refusal, and mercy to those who fell.
+From Justin's years at Rome to Commodus. Steps back aloud from Soter's time to Justin's. One story: Rome's believers before Rome's judges.
 
-## Part 4: Sent on from Smyrna
+**Told short:** Back at Rome, while the teacher Justin lived there, a woman who had learned Christ's teaching urged her husband to change. When he would not, she divorced him; he accused her of being a Christian. The prefect Urbicus punished her teacher, Ptolemaeus. Justin and his companions stood before the prefect Rusticus. God is not bound to one place, Justin said. Euelpistus, a slave of Caesar, said Christ had set him free; Charito said she was a Christian by God's gift. They were beheaded, and believers took their bodies in secret. Under the emperor Commodus the churches had peace, and many great families turned to the faith with their whole households.
 
-**Told short:** Soldiers took Ignatius, an overseer of Antioch, in chains to Rome, and he wrote to the churches of Asia. Polycarp and Smyrna's elders sent his letters on. When Polycarp died, Smyrna's church asked Philomelium to send its letter on, and copyists, Eusebius and Jerome kept it. A handbook told its people to share all with a brother in need. Hermas of Rome set down visions in the Shepherd, which Irenaeus quoted as Scripture, Eusebius saw read in churches, and Athanasius listed for newcomers.
+**Rows:** R97, R98, R174, R99, R100, R144, R101, R146, R145
 
-**Rows:** R42, R43, R124, R46, R48, R49, R54, R56, R62, R65, R190, R164, R148, R20, R33, R23, R85, R168, R78, R82, R185, R86, R186, R187, R125.
+Justin is introduced here, once. R145 is in Eusebius's voice.
 
+The fit: 110, 110 and 110 words; nothing squeezed.
 
 ## Across the brief
 
-**Opening**
-- Part 1: Rusticus asks Justin where they meet (R99). "In the second century" by the center's end.
-- Part 2: the newly washed brought to the gathered brothers (R92). Rome, about 150.
-- Part 3: shut out of houses, baths and markets (R128). Vienne and Lyon, about 177.
-- Part 4: Ignatius in chains (R42).
+**Opening:** part 1, the newly baptized led in, the kiss, the thanksgiving (R92); part 2, the young against the old (R6); part 3, the wife and her husband (R97).
 
-**Quotes:** R106 (part 1), R28 (part 2), R82 (part 4).
+**Quotes:** part 1: R106, who they said they were; R82, giving; R28, the gathered bread, in the ending. Parts 2 and 3: reported speech.
 
-**Ending**
-- Part 1: the account of Polycarp's death copied on, and the Shepherd read (R164, R185), after Justin's companions are buried (R101).
-- Part 2: household slaves tortured at Rome to confess the made-up crimes (R174).
-- Part 3: the virgin mother receiving alive those she bore dead (R130).
-- Part 4: Athanasius lists the Shepherd for newcomers (R125).
+**Ending:** part 1, newcomers at Alexandria in 367 set the Teaching, with its prayer over the scattered bread (R125, R28); part 2, Corinth reading Rome's letters (R17, R111); part 3, great families turning with whole households (R145).
+
+**Said plainly:** overseer, helper, prefect, "a slave of Caesar", Soter, Commodus, Asia, each glossed the first time in each part; "foreigners" told through R106 beside the center.
 
 **Out, and where it goes**
 
 | A piece of the record | Its one home | Home exists? |
 |---|---|---|
-| Polycarp's arrest, stadium, fire, "eighty-six years", year (R67, R69, R70, R72, R73, R76, R115, R147, R163) | polycarp-of-smyrna | yes |
-| Ignatius's road and beasts; Philadelphia (R42-R44, R55, R124, R159-R162) | ignatius-of-antioch | yes |
-| Justin's own turn; Crescens (R87, R172, R173) | justin-martyr | yes |
-| Hermas's household, marriage rule, prophet tested, repentance (R77, R79, R80, R165-R167) | hermas | yes |
-| Polycrates; Irenaeus the peacemaker (R119, R120, R123) | polycrates-of-ephesus; irenaeus-of-lyon | yes |
-| The New Prophecy put out (R133) | montanism-the-new-prophecy | yes |
-| Octavius's answer (R140) | latin-apologists | yes |
-| Apollonius; Rome's converted households; Rome's line of bishops and gifts (R111, R114, R126, R145, R146) | roman-church-third-century | yes |
-| Carpus, Papylus, Agathonice (R141-R143, R182, R183) | story: the witnesses of Pergamum | waiting list |
-| The Easter quarrel in full (R117, R118, R121) | story, or the person briefs as now | waiting list |
+| Ignatius (R42-R45, R47, R49, R51-R55, R124, R159-R162, R188, R189) | ignatius-of-antioch | yes |
+| Polycarp, his letter, Smyrna's martyrs (R57-R73, R75, R76, R115, R118, R147, R148, R163, R192, R193) | polycarp-of-smyrna | yes |
+| Vienne and Lyon (R127, R128, R130, R131, R178-R181) | story: lyon-vienne-177 | yes |
+| Pergamum (R141-R143, R182, R183) | story: pergamum-witnesses | yes |
+| Carthage (R149, R151, R184) | story: scillitan-martyrs-180 | yes |
+| Jude's grandsons (R177) | story: grandsons-of-jude | yes |
+| The Easter quarrel (R116, R117, R119, R120, R123, R126) | story: easter-quarrel-victor | yes |
+| Pliny and Trajan (R36-R38, R41) | pliny-the-younger | yes |
+| Hermas (R77-R81, R83-R86, R165-R167, R185, R186) | hermas | yes |
+| Justin's plea, turn, baptism, Bar Kokhba (R87-R90, R93, R94, R169-R173) | justin-martyr | yes |
+| Rome's bishops counted (R114) | roman-church-third-century | yes |
+| The New Prophecy (R133) | montanism-the-new-prophecy | yes |
+| Celsus (R135, R136); Caecilius and Octavius (R137-R140) | origen; latin-apologists | yes |
+| Melito's petition (R152) | greek-apologists-second-century | yes |
+| Teaching on Christ (R48, R102) | the teaching segment | yes |
 | Rome's martyrs of the apostles' time (R7) | an apostolic-era entry | waiting list |
-| The Scillitans (R149-R151, R184) | Latin Africa before Tertullian | waiting list |
-| Jude's grandsons (R177) | churches of Palestine | waiting list |
-| Christ truly born and suffered; Christ as God (R48, R102) | teaching segment | yes |
-| Every other row: the rest of the research file's rows, as Card-Handover.md lists them | the card | yes |
+| Every other row | the card | yes |
 
-**To the card:** how each source names its leaders (R8, R34, R45, R56, R78); no year for Rome's letter, Ignatius or Polycarp's death (R76, R147, R148); Corinth's side lost (R2, R11); Victor's quarrel's end (R122); the Didache's one manuscript (R134); Pliny's ministrae (R39); the census leads the sources do not hold.
+**To the card:** no year for Rome's letter, Ignatius, Polycarp, Justin's trial or Soter (R76, R147, R148); part 3's step back rests on Irenaeus's order of Rome's leaders (R114); Justin's "one place" (R94) beside R99; how sources name leaders (R8, R45, R78); Eusebius sets the Shepherd and Teaching aside (R187); the 1873 find (R134); ministrae (R39); Lucian's Peregrine (R132, R153, R154); census leads not held.
+
+**Flags for Mark:** none. Lyon's rows kept here by the research (R127, R128, R130, R131, R178-R181) go to the Lyon story under his 2026-12-17 ruling.

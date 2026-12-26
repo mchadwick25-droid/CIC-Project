@@ -3,42 +3,75 @@ story_or_list: list
 whose: writers
 part_one: whole
 talks_down: no
-witness: kept
+witness: broken
 match: yes
+once_in_order: yes
 
-## Part one, heard alone (written before opening part two)
+Subject: The Scattered Households (`post-apostolic-house-church`), tradition, three parts: "The newly baptized", "The young against the old", "Before the prefects of Rome". Heard once, in order, part one first and alone. "l." is the line number in each part's .txt file.
 
-**Question 1, part one only.** This is about the small Christian groups of the second century, scattered through the Roman Empire's cities. Each called itself God's church living as a stranger in its city. They met in each other's houses on Sunday to give thanks over bread and a cup. They shared with members in need, some even selling themselves to feed others. Letters and elders held the groups together: Rome wrote to Corinth about elders, Ignatius wrote to the churches on his way to death, Polycarp passed the letters on. Outsiders like Pliny and Rusticus hunted them, and many died rather than curse Christ. Justin's group at Rome, meeting above a bath, was one of them. It frames it with Justin's trial and beheading. Why it matters: these households are the church between the apostles and the later, larger church, holding together without one place or building.
+# Part one alone (written before opening part two)
 
-**Whole picture or episode?** Whole. Paragraph 3 gives the center plainly: who they were, how they met, what they shared, what held them together, and what they would die for. The Justin trial is the frame, not the whole of it.
+**Question 1 on part one:** The scattered churches of the generations after the apostles, about 100 to 200: small gatherings in cities from Antioch and Smyrna to Rome, Lyon and Carthage. They baptized after fasting, met on the Lord's day to give thanks over bread and wine, sent shares to the absent, fed widows, orphans and strangers, and called themselves strangers in their own cities. Their writings differ on who led them, one overseer or elders together or leaders they chose. Officials questioned and tortured them, and many died saying "I am a Christian." Rome's leader Victor tried to cut off Asia's churches over the date of the Easter fast. Their letters and handbook survived through copyists, Eusebius and Athanasius. It matters because this is the church between the apostles and the age of councils, told in its own words.
 
-## The whole brief
+**Whole or episode:** whole. Part one gives the full span, from Trajan's time to Victor's and the later keeping of their books. It reads as a survey by witnesses more than one story with a line through it.
 
-**1. Retell it.** In the second century, Christians across the Roman cities met in small house churches, each calling itself God's church living as a stranger where it was. On Sunday, the day of creation and of Christ's rising, they gathered in homes. New believers fasted and were washed, then joined the prayers and the kiss. A presider gave thanks over bread and a cup of wine and water, and deacons carried shares to the absent. They read the Gospels and the prophets, pooled money for widows, orphans, the sick, prisoners and strangers, and called their slaves brothers. Letters and elders tied the scattered groups together: Rome to Corinth, Ignatius to Smyrna, Polycarp to Philippi. Outsiders mocked them as workers and women, accused them of eating children, and killed them. At Rome, Justin and his companions were beheaded. At Lyon and Vienne in 177, the church was shut out of public life; Pothinus, past ninety, was dragged to court, the slave Blandina held out under torture, and some who had denied, like Biblias, came back and confessed. The connection: this is how the church lived between the apostles and the later imperial church, without buildings or one centre, held by meals, sharing, letters and a readiness to die.
+# The whole brief
 
-**2. Story or list?** List, for the middle of the brief. Part three is a story, and the Justin trial that frames part one is a story. But part one, paragraphs 5 to 13, and nearly all of part two run one source to a paragraph: the letter to Diognetus, the Teaching, Rome's letter, Pliny, Ignatius; then Justin's Apology, the Teaching, Aristides, Hermas, Ignatius, Aristides again, Celsus. Each paragraph opens on who wrote, not on who acted ("Hermas, a Christian of Rome, wrote down his visions in a book called the Shepherd"; "Aristides ... told an emperor in his own Apology"). That is quotations linked by commentary and sources named in place of what happened (bar 14). Part two's opening scene (the newly washed led to the assembly) is a real moment, but it turns at once into "Justin ... described this to the emperor".
+## 1. Retell it
 
-**3. Whose story?** Writers, by bar 26's own test: a run of documents or witnesses, one to a paragraph, in parts one and two. The people are there (Euelpistus, Charito, Tavias's house, Blandina, Biblias), and the practices are theirs. But the voice that carries most of parts one and two is the recorder's, and part one paragraph 15 stops to report on the record itself ("Their leaders wrote most of what survives ...").
+These were the churches of the century after the apostles, small gatherings scattered through the cities of the empire, each calling itself God's church living as a stranger in its city. They baptized after fasting, met on the Lord's day to give thanks over bread and a mixed cup, carried shares to the absent, and fed widows, orphans, prisoners and strangers, some fasting days to do it. They were led in different ways: one overseer at Antioch, overseer and elders together at Smyrna, overseers chosen by the church in the Teaching. When Corinth's church put out some of its elders, Rome's church wrote to call it back to peace with them, and generations later Corinth still read Rome's letters aloud on the Lord's day. Before governors and prefects, from Bithynia to Lyon, Carthage and Rome, slaves, women, teachers and senators said "I am a Christian" and died for it; their churches gathered their bones and bodies. Rome and Asia split over when to end the Easter fast. It matters because this is the church between the apostles and the councils, in its own words, and the line from it to every later tradition runs through these households.
 
-**4. Talks down?** No. Sentences are linked and adult. The densest run (part one paragraph 3) is short sentences, but each carries a full idea, not one bare act.
+## 2. Story or list?
 
-**5. Witness?** Kept, overall. The narrator does not preach or debunk, and the Lyon miracle is attributed ("The letter says it was revealed to Attalus"). Three lines lean the other way and are noted in the rows below: "the Christ who had saved them" (part one), "the made-up crimes" (part two), and the praise in part three's last paragraph, given in the narrator's voice before "the letter says" arrives.
+List, in part one. Parts two and three are stories: Corinth's quarrel and Rome's letter run as one line of people acting, and the woman, her husband, Ptolemaeus, Justin and Apollonius stand before named prefects in order.
 
-**6. Match with Center.txt?** Yes. My retelling holds every clause of the center: strangers in each city, house meetings on the Lord's day with bread and cup, sharing with any in need, letters and elders, death rather than cursing Christ.
+Part one meets the seat page's own definition of a list in two ways.
+- It sums up and then tells again. Paragraph 2 (part one, line 3) gives the Lord's day thanks, the sharing with widow, orphan and stranger, peace with elders, and "I am a Christian" before the judge. Paragraphs at lines 11 to 17 then tell each of these again, one witness at a time. The center has to come in the first minute (bar 11), but here it arrives as a summary that the rest of the part then walks back through.
+- It names sources in place of what happened. Line 7 ("Their story comes down in their own words: letters, a handbook, visions, pleas to the emperor and records of their trials...") and line 21 (copyists, Eusebius, Athanasius in 367) are reports about the record. Between them, lines 11 to 15 go Ignatius told, Polycarp wrote, the handbook told, the Teaching said, Aristides told, Hermas wrote: a tour of documents more than people acting.
+
+## 3. Whose story?
+
+Writers, in part one; the people's in parts two and three. Part one is mostly heard through who wrote what: of its eleven paragraphs, lines 5, 7, 11, 13, 15 and 21 lead with a writer or a book, and its last paragraph is about copyists, Eusebius and Athanasius. The people act on their own in lines 1, 9, 17 and 19. In part three, Eusebius frames the last two paragraphs ("says Eusebius", "by Eusebius's account"), but the acts there are the people's.
+
+## 4. Did it talk down?
+
+No. Sentences are linked as an adult narrator links them. The three trial answers in part three, line 7, are short and one act each, but they are the record's own pattern of answers and read as such.
+
+## 5. Did the narrator stay a witness?
+
+Broken, at one clause. Part one, line 3: "They gave thanks on the Lord's day, the first day of the week, when Christ rose." The rising is told in the narrator's voice as fact, not as their reason for the day. Center.txt holds the same words in the first person ("the day Christ rose, we give thanks"), where it is their belief; in the narrator's third person it is heard as the narrator's claim (bar 24). Elsewhere the narrator keeps attribution well: "the letter said", "says Eusebius", "by the grace of God" given to Eusebius, Pliny's "twisted, excessive superstition" given to Pliny, and "only Rome's side of the quarrel survives".
+
+## 6. Does the retelling match Center.txt?
+
+Yes. All five strands of the center are in my retelling: God's church as strangers in their homelands, the Lord's day thanks over bread and cup, sharing with widow, orphan, prisoner and stranger, keeping the flock at peace with its elders, and "I am a Christian" before the judge. From part one alone I heard the elders strand as a difference in how churches were led; part two made it peace with the elders.
+
+## 7. Heard twice, or a step back I could not follow?
+
+No event told twice, and the steps back were spoken: part two's "back at the start, in the time of Clement" and part three's "back in the years when Justin... lived at Rome". Two smaller repeats are in the rows: Eusebius keeping their writings (part one, lines 7 and 21) and Eusebius introduced again in part three.
+
+## Rows
 
 | Bar | Sentence | What you heard |
 |---|---|---|
-| 11 | Part one, para 1-2: Rusticus questions Justin, then "Justin's church was one of many small gatherings ..." | Center arrives well inside the first minute. No problem; noted as working. |
-| 12 | Part one, para 1: "He lived above a man named Martinus, at the bath of Timothinus, and knew of no meeting but the one there." | Strong opening image. Justin's name comes early, not held back. Fine. |
-| 13 | Part three, para 1: "Eusebius of Caesarea kept that letter in his history more than a century later" | Eusebius was already introduced in part one para 9 with the same "writing early in the fourth century" job. Heard as a second introduction. |
-| 13 | Part one, para 15-17 return to Justin's trial after paras 5-13 | The frame jumps back to the opening scene after a long run of other sources; I had to remember where we had left Justin. |
-| 16 | Part two, para 15: "Aristides wrote that Christians persuaded their slaves to believe because they loved them." | Second Aristides paragraph; flatter than the first (fasting two or three days). Reads as a summary of a source, not his own words. |
-| 17 | Part one, para 15: "Their leaders wrote most of what survives; ordinary members, women and slaves among them, speak almost only at trials like this one." | A stock how-we-know sentence, a comment on the record. |
-| 17 | Part three, para 1: "nearly all we know of them comes from it." | Another how-we-know line, same pattern as part one para 15. |
-| 17 | Part three, para 11: "The witnesses spoke up for everyone and accused no one; they set everyone free, and bound no one." | Sounds like a heroic, wise-sounding line in the narrator's own voice; the attribution ("the letter says") comes only in the next sentence but one. Also a witness concern (praise as narrator's). |
-| 17 | Part one, para 3: "many would die rather than curse the Christ who had saved them." | "who had saved them" is their belief told in the narrator's voice; could be heard as the narrator's own confession. |
-| 17 | Part two, para 17: "Terrible torments forced them to confess to the made-up crimes charged against them." | "made-up" is the narrator's judgment, from Justin's side; probably defensible as fact, but heard as taking sides. |
-| 19 | Part three, para 11, last line: "The church, their virgin mother ... had great joy in receiving back alive those she had borne as dead." | On subject and from the record. Good ending; the whole brief ends on Lyon, not on the house churches in general. |
-| 20 | Part two, paras 11-17 | The run of writer after writer (Justin, Aristides, Hermas, Ignatius, Aristides, Celsus, Justin) is where I lost where part two was going; no thread joins paragraph 13 (Hermas on bad deacons) to paragraph 15 (Ignatius greeting households). |
-| 21 | Part two, para 17: "fullers, cleaners of new cloth" | Gloss fine. "women's rooms" left unexplained but clear enough. |
-| 21 | Part one, para 13: "overseer" | Used without saying it is the word later rendered "bishop"; a listener may not know it names an office. |
+| 11 | P1 l.3, the center paragraph | The center comes as hearsay ("their letters called each church...") and ends near word 155, at the edge of the first minute. |
+| 20 | P1 l.3: "In the generations after the apostles, their letters called each church like this one God's church..." | "Their" follows "the apostles", so I heard the apostles' letters, not the churches' own. |
+| 17 | P1 l.7: "Their story comes down in their own words: letters, a handbook, visions, pleas to the emperor and records of their trials." | A how-we-know sentence, and the next sentence says what is missing from the record. |
+| 17 | P1 l.5 "whose writer no one knows"; l.11 "No one knows who wrote it, or where, or when." | "No one knows" twice in one part; the second is a sentence that only says what is missing, in a three. |
+| 21 | P1 l.9: "two slave women who were called servers" | "Servers" unexplained; after "helpers, called deacons" I could not tell whether they held a church office. |
+| 20 | P1 l.11: "Ignatius ... told the believers at Smyrna to do nothing of the church's without the overseer, as soldiers took him in chains to Rome." | The chains arrive at the end of a long sentence, with no word on why he was going to Rome. |
+| 20 | P1 l.19: "Victor tried to cut Asia's churches off from the common unity" | "The common unity" is an odd phrase in plain English; I had to guess it meant communion. |
+| 13 / 19 | P1 l.21: "Smyrna's account of Polycarp's death passed from copyist to copyist, and Eusebius set it in his history. In 367 Athanasius..." | Eusebius keeping their writings, told already at l.7; the part's close spends two of its three sentences on copyists and later bishops before the prayer. |
+| 12 / 20 | P2 l.1: "Rome's church described the quarrel that way, back at the start, in the time of Clement..." | The opening tells the quarrel as fact, then backs into who said it; "back at the start" of what was unclear for a moment. |
+| 20 | P2 l.7: "...to say, I will leave, go wherever you want and do what the people decide..." | Spoken aloud, "go wherever you want" sounds like the letter telling the leaver where to go, not the leaver's own words. |
+| 20 | P2 l.7: "Many believers, the letter said, had gone to prison to free others..." | No link to the quarrel; I did not hear why the letter said it. |
+| 20 | P2 l.11: "Later, while Soter led Rome's church..." | "Later" with no sense of how much later; I could not place it. |
+| 20 | P2 l.13: "That Sunday, the Lord's day, Corinth had read the Romans' letter." | "That Sunday" has nothing before it to point to. |
+| 20 | P3 l.5: "...in all his time at Rome, his second stay there, he had known no meeting but that one." | "That one" needs the listener to infer the meeting was at his lodging; the aside about a second stay breaks it. |
+| 20 | P3 l.9: "Rusticus sentenced those who had refused to sacrifice to the gods and obey the emperor's command to be whipped and put to death." | Heard as "the emperor's command to be whipped", until the sentence ended. |
+| 13 | P3 l.11: "says Eusebius, the historian of Caesarea" | Eusebius introduced again after part one introduced him. |
+| 20 | P3 l.11: "...and was beheaded as if by its decree, under an old law that would not free anyone brought to judgment who refused to take back their confession." | Over 30 words with "as if by its decree" in the middle; I lost how the Senate and the law fitted together. |
+| 19 | P3 l.13: "In those same years, by Eusebius's account, many at Rome of great wealth and family turned..." | The brief ends on a later writer's summary rather than on the people. |
+
+## Not weighed
+
+`/tmp/sh_look.txt` lists 57 core rows of the record not told (bar 27, 28). This seat does not open the record, so it does not weigh them.

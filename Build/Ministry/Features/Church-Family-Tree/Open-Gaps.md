@@ -4486,3 +4486,11 @@ Open:
 - (e) The two new "continued as" edges (VIII.60 and VIII.55) are graded Inferential-Thin, on the evidence opened in this pass, although both churches are held alive today. Whether a grade rates the claim or the evidence opened is Mark's call.
 - (f) E-59 rests on a mirror of the Murphy report. The US reports of 2002, the Ryan report and the Ferns report are not opened. Its map year, 2009, rests on the mirror's file path, as its note says.
 - (g) The E-30 contested_claim record holds four sides, all from the one REMHI report.
+
+560. **The Scattered Households redo, one file, waits for Mark's approval (2026-12-17).** Updates Open-Gaps 556 and the Scattered Households audio and video entry (2026-12-17). Mark ruled "Go ahead with scattered redo", that the tradition brief does less where stories have their own briefs, and "1, one-file trial" (Decision-Log, 2026-12-17). The redo is in `Tradition-Briefs/post-apostolic-house-church/`, on draft pull request #2043: one continuous file of 1,815 words, told in time order. It passed the outside review and its check, the whole hearing and the last check. The card check gives 7 worded fixes (`Final_Check.md`), applied at release.
+
+Open:
+- (a) Mark approves the brief on its page, or names what to change.
+- (b) The people list gives Clement the year 96 and Ignatius 107, years the held sources do not give and the research's Do not say bars. The card check recommends removing the named-voice row "Ignatius", which repeats his person entry, and asks whether Clement's row keeps 96 as a hidden sort key or goes. Owner: Mark.
+- (c) The one-file form breaks the part rule in `Length.md` (about 525 words a part) and the site's player plays briefs in parts. If Mark likes the trial, a named change order for `Length.md`, `standard/telling.md` and the player follows. Until then the 15 era 10 tradition cards and the era 7–9 traditions keep the part rule. Owner: Mark.
+- (d) No recording: recordings are on hold.

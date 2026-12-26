@@ -1,0 +1,53 @@
+```
+seat: reassessing
+story_or_list: story
+whose: people
+part_one: one part
+talks_down: no
+witness: kept
+match: yes
+once_in_order: yes
+```
+
+Heard once, straight through, as one continuous file (one-file trial). Center.txt opened only at question 6.
+
+1. **Retell it.** This was the church in the generation after the apostles: small, scattered congregations across the Roman world, in Rome, Corinth, Bithynia, Smyrna, Philippi, Lyon and Carthage, who called themselves strangers living in their own homelands. It opens with Rome writing to Corinth, where some elders had been put out of office. Rome argues that the leaders came down from the apostles, pleads for love and one body, and asks whoever caused the strife to step aside. No one knows how that ended. Then the outside world looks in: Pliny tortures two women servers and finds only "superstition". Ignatius and Polycarp put the overseer at the center and tell elders to care for widows, orphans and the poor. The Teaching, Aristides, Hermas and an old sermon show how newcomers learned the two ways, were baptized, confessed before the Lord's-day meal, fasted to feed the poor, called slaves brothers, and believed in one maker God, in Jesus as God and judge, and in a God who does not remember wrongs. Justin then lays it all out for the emperor: Jesus crucified under Pilate as Son of God, the Spirit, bodies raised, baptism as enlightenment, bread and cup as Jesus's flesh and blood, Sunday readings and a common fund. The cost follows: Ptolemaeus, then Justin and his companions beheaded, Polycarp put to death in old age, Blandina at Lyon, Vestia at Carthage. Corinth is still reading Rome's old letter generations later. At the end Rome's overseer Victor tries to cut off Asia's churches over the Easter fast, and Irenaeus pleads for peace. It closes on the Teaching's prayer that the scattered church be gathered like broken bread. Why it matters: this is the seed of baptism, the Lord's Supper, Sunday, bishops and martyrs' days that later churches all claim, shown while it was still small, poor in standing, and arguing about who leads.
+
+2. **Story or list?** Story. The Corinth quarrel, Pliny's trial, the woman and Ptolemaeus, Justin's trial at Martinus's house, Blandina and Victor's quarrel are people acting. The middle (from Ignatius to the Teaching's closing line, about six minutes) comes close to a list: a different witness for nearly every paragraph, with the Teaching returned to four times, Aristides three and Hermas three. Each paragraph still tells what believers did or held, not about the book, so I heard it as a gathered picture, not a run of sources. It was the stretch where I most nearly drifted.
+
+3. **Whose story?** The people's. Line 7 says plainly that most long writings come from leaders and teachers, and the brief then lets ordinary people speak where they can: the former Christians before Pliny, the two servers, the woman who left her husband, Paeon ("from our parents"), Euelpistus, Charito, Blandina, Vestia. The middle leans on writers' voices, but what those sentences tell is the people's practice.
+
+4. **Did it talk down?** No. Sentences are linked, the hard ideas (Justin's second and third place, the bread as flesh and blood, Irenaeus on fasting) are left at full weight.
+
+5. **Did the narrator stay a witness?** Kept. Every belief is put in a source's mouth ("Aristides said", "Smyrna's believers said", "In Rome's eyes"). Rome's letter is named as "the only side of the quarrel that survives". Pliny's "superstition" and the "made-up crimes" are kept in Pliny's and Justin's voices. Slavery is told without softening: masters and slaves both, and slaves persuaded to become Christians. For someone reassessing, that evenness is what made me trust it.
+
+6. **Center.txt.** My retelling matches it: strangers in their own homelands; thanks over bread and cup on the Lord's day; sharing with widow, orphan, prisoner and stranger; peace with the elders; "I am a Christian" before the judge. All five are told plainly in the first ~140 words (line 5), and each comes back as story later. The one piece of the center I did not hear early is "the day Christ rose", which arrives with Justin (line 65).
+
+7. **Heard twice, or a step back I could not follow?** No event told twice, and I could follow the order. Three notes: line 5 lists what the brief then tells at length, so the opening minute previews the whole; baptism and the bread-and-cup meal are each told twice, once from the Teaching and once from Justin, which I heard as two witnesses, not a repeat; and the ending steps from Victor's quarrel back to the Teaching's undated prayer. I heard that last step as a closing frame, not a jump in time.
+
+| Bar | Sentence | What you heard |
+|---|---|---|
+| 21, 12 | "Irenaeus, a later overseer of Lyon, sets the letter in the time of Clement, a leader of Rome's church who, he says, had seen the apostles." | Two new names and two glosses in one sentence, in the opening minute, before I know the story. "Overseer" is used here and only explained at line 11. |
+| 20 | "If the strife had come about because of him, he was to say, he would leave, go wherever they wished and do what the people commanded." | Speech inside speech. I lost whose voice this was for a moment. |
+| 20, 21 | Lines 11 and 13: the apostles appoint "overseers, or bishops", then Corinth's removed leaders are "the elders". | I could not tell whether overseers and elders are the same people here. Later (line 29) Polycarp is the overseer with elders beside him, so they sound different. A listener trying to see how leadership changed needs to know. |
+| 21 | "Pliny had two slave women, called ministrae, or servers, questioned under torture." | "Servers" did not tell me what they did in the church. I was left guessing. |
+| 20 | Lines 29 to 53, the middle run from Ignatius to the Teaching's last line. | Witness after witness, one per paragraph, with three books returned to again and again. I lost when and where I was. |
+| 17 | "whose writer and date no one knows" (line 33) and "its preacher and date unknown" (line 49). | The same phrase pattern twice. |
+| 21, 16 | "Brothers, you should think of Jesus Christ as of God." | "As of God" sounds old and is ambiguous to the ear: "like God" or "as God"? For a reassessing listener this is a key line on who Christ was to them. |
+| 16 | "By terrible torments they forced them to admit the made-up crimes charged against the Christians." | "Made-up crimes" could be any crimes. I wanted to know what they were accused of, if Justin says. "Terrible torments" sounds old. |
+| 20 | "Long after the quarrel over Corinth's elders, its church had an overseer, Dionysius, who wrote to the Romans, whose overseer was Soter." | Two names chained by "who" and "whose". Soter is heard once and never again. |
+| 17 | "At Carthage in North Africa, a woman named Vestia, brought with others before the Roman governor Saturninus, answered: I am a Christian." | A one-sentence scene that stands alone. It echoes Blandina and Charito just before, and I did not hear why Carthage mattered. |
+| 20 | "told Victor that the dispute was over the way of fasting as well as the day." | I could not follow what "the way of fasting" meant on one hearing. |
+| 17 | "No old source tells whether Corinth took its elders back." (line 23) and "The old record does not say how the quarrel ended." (line 97) | Two sentences that only say what is missing, matched to each other. I valued the honesty, but the second one sounded like a set piece. |
+
+## Mark's test
+
+**Who they were.** Small, scattered congregations in the generation after the apostles, across the empire from Rome and Corinth to Bithynia, Smyrna, Lyon and Carthage. Men and women of every age and rank, slaves of Caesar and household servants among them, some now Christian "from our parents". They saw themselves as foreigners in their own homelands. Elders, overseers and helpers led them. They met where each could. The brief shows one house only, Justin's meeting above Martinus, and never says outright that they met in homes, though the tradition is named for it.
+
+**What they believed.** One God, maker of heaven and earth, with no other beside him. Jesus Christ, crucified under Pilate, Son of God, to be thought of as God, judge of the living and the dead, who gave his blood for them. The prophetic Spirit, held in the third place. Baptism in the name of Father, Son and Spirit, for forgiveness, new birth and "enlightenment". Bread and cup as the flesh and blood of Jesus. Bodies raised like seeds. A God who pities the creature he made and does not remember wrongs. The Lord coming on the clouds. Faith confessed in deeds, not only in calling him Lord.
+
+**How they lived it out.** Sunday gatherings before dawn or at a house: Gospels and prophets read, thanks over bread and cup, a kiss of peace, shares carried to the absent. Newcomers taught the two ways, then fasting, prayer and baptism. Confession and making peace before the meal. Fasting to feed a poor believer, taking strangers home, ransoming captives, a common fund for widows, orphans, the sick, prisoners and strangers. Taxes paid and the emperor served in everything but sacrifice. "I am a Christian" before the judge, and martyrs' bones gathered and honored each year.
+
+**How it changed over its life.** The brief shows change by its order. It does not draw the change together for me. I could trace it: a quarrel over plural elders at Corinth; then Ignatius's "nothing without the overseer"; then, by about 189, Rome's one overseer trying to cut off whole provinces. Persecution grows over the same span, from Pliny's questions to beheadings in Rome and the arena at Lyon. A second generation takes the faith "from our parents". Corinth keeps reading Rome's old letter, and Rome keeps giving to other churches. I had to assemble these myself, and the overseer-and-elder confusion (line 11 against line 29) made the leadership change harder to see.
+
+**Did it meet the test for me?** Mostly yes. I left knowing who they were, what they believed and how they lived it, and the beliefs now carry real weight: Christ, the Spirit, baptism, the meal, the body raised, mercy. It fell short in two places. Change over the tradition's life is there but only shown by order, never drawn together. "House church" is the tradition's name, yet I heard only one house. It was too much in the middle six minutes, where the witness-by-paragraph run (Teaching, Aristides, Hermas, each returned to) made me lose time and place. The Vestia sentence and the Dionysius-to-Soter chain added names without adding much.
