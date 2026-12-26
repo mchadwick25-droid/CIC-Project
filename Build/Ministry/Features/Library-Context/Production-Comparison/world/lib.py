@@ -53,9 +53,9 @@ def main():
         run = subprocess.run([sys.executable, "-m", "library_search.cli", "--index", M + "don.sqlite", "--models", M + "models", "search", g.question, "--lang", g.lang, "--entry", "don", "--limit", "8", "--json"], cwd=SRC + "library-search", capture_output=True, text=True)
         try: found = json.loads(run.stdout)
         except ValueError: print("search failed", run.stderr[-300:]); return
-        items = found if isinstance(found, list) else found.get("results") or found.get("hits") or []
+        items = found[g.lang]["hits"]
         for h in items:
-            f, a, b = h.get("file"), h.get("line_start") or h.get("start_line") or h.get("lines", [0, 0])[0], h.get("line_end") or h.get("end_line") or h.get("lines", [0, 0])[-1]
+            f, a, b = h["file"], h["line_start"], h["line_end"]
             places.append((f, a)); print(f"\n{f}:{a}-{b}\n   {' '.join(str(h.get('text') or h.get('snippet') or '').split())[:420]}")
     log(g.c, vars(g), places)
 main()
